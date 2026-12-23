@@ -67,3 +67,13 @@ Okuma parçaları senin yazdığın özgün metinler olsun: basamak 1-2'de 20-60
 - Dolgu cümleyle uzatma: metindeki her cümle sorunun işine yarasın ya da gerçekçi çeldirici olsun.
 Kaynak kuralı aynı: hiçbir gerçek sınav ya da yayınevi sorusunu, kurgusunu, düzeneğini kopyalama ya da uyarlama. Yelken camadanı, silindirli kilit, tahterevalli, lunapark boy sınırı, gözleme, sunum tabağı, toryum, imalathane mumu, yumurta kolisi, robot halkası gibi çıkmış kurgular YASAK.
 Konunun mevcut 27 sorusunu önce oku; aynı kurguyu tekrarlama.
+
+## Baştan anlat: `icerik/anlat-<id>.json` (konular.json'da 4. değer 1 olur)
+`{"konu","parca":[{"baslik","adim":[{"yaz","sekil?"}],"soru":{"kok","sik"[3],"dogru","neden"[3, doğruda null],"evet":"Evet: ..."},"yine":[...],"soru2":{...}}]}`. 5-13 parça, 2-4 adım (en çok 45 kelime), her parçada en az bir şekil.
+Dört gözlü incelemeden çıkan kurallar:
+- Sınavda gereken bilgi ANA adımda durur. `yine` yalnız başka bir anlatımdır; bilen çocuk onu görmez, sonraki parçalar ona gönderme yapamaz.
+- `yine` ile `soru2` aynı beceriyi ele alır.
+- Kısayol yalnız her durumda doğruysa verilir. İstisnası varsa istisna aynı adımda söylenir. Benzetme ters sonuç doğurmamalı (toplama çağrıştıran koli gibi).
+- Önce neden, sonra kural. Daha anlatılmamış terim ya da benzetme kullanılmaz.
+- `neden` suçlamaz: "çarptın" yerine "çarpılınca 6 çıkar, oysa…". Renkler tutarlı: aynı kavram hep aynı renk.
+- Parça bitince konunun 1. ve 2. basamak soruları çözülebilir olmalı; son parça hepsini birleştirir.

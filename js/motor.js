@@ -21,7 +21,10 @@ export function konuBasla(d,id,t){if(!d.konu[id]){d.konu[id]=yeniKonu();d.konu[i
 // Yoklama bitti: 4+ doğru ise konu bekletilip 7. gün yoklanır; değilse ilk kırılan basamağa göre yol açılır.
 export function yoklamaBitti(d,id,sonuc,t){if(d.konu[id]?.ilk)return 'tekrar';const k=konuBasla(d,id,t);k.ilk={d:sonuc.filter(x=>x.dogru).length,n:5,t};
   if(k.ilk.d>=4){k.asama='bekle7';k.sonra=t+7*GUN;k.adim=ADIMLAR.length;if(d.aktif===id)d.aktif='';return 'biliyor'}
-  k.adim=1;return sonuc.some(x=>x.basamak===1&&!x.dogru)?'temel':'orta'}
+  k.adim=1;if(sonuc.some(x=>x.basamak===1&&!x.dogru)){k.anlat??={i:0,iste:1};return 'temel'}return 'orta'}
+// "Baştan anlat": parça parça ilerler, kaldığı parçayı saklar. Zorunlu adım değildir.
+export const anlatGerek=(k,z)=>!!(z?.anlat&&k?.asama==='calis'&&k.anlat&&(k.anlat.iste||k.anlat.i>0)&&!k.anlat.bitti);
+export function anlatParca(d,id,i,n,zor,t){const k=d.konu[id]||konuBasla(d,id,t);const a=k.anlat??={i:0};a.i=i;a.zor=(a.zor||[]).filter(x=>x!==i-1);if(zor)a.zor.push(i-1);if(i>=n){a.bitti=t;a.i=0;if(k.asama!=='calis'&&d.aktif===id)d.aktif=''}return a}
 export function adimBitti(d,id,adimId,t){const k=d.konu[id];const n=adimNo(adimId);if(n>=k.adim)k.adim=n+1;
   if(k.adim>=ADIMLAR.length&&k.asama==='calis'){k.asama='bekle7';k.sonra=t+7*GUN;if(d.aktif===id)d.aktif=''}return k}
 // 7. ve 21. gün kanıtı. 5'te 4 geçer.
@@ -53,6 +56,8 @@ export function plan(d,konular,t){
   const tz=tuzakVakti(d,t);if(tz.length&&(dk<hedef)){is.push({tur:'tuzak',adet:Math.min(3,tz.length),dk:2});dk+=2}
   let id=d.aktif&&d.konu[d.aktif]?.asama==='calis'?d.aktif:Object.keys(d.konu).find(k=>d.konu[k].asama==='calis');let neden='';
   if(!id){const o=oner(d,konular);if(o){id=o.id;neden=o.neden}}
+  const A=d.konu[d.aktif]?.anlat;if(A&&A.i>0&&!A.bitti&&konular.find(k=>k.id===d.aktif)?.anlat)id=d.aktif;
+  if(id&&(id===d.aktif&&A?.i>0&&!A.bitti||anlatGerek(d.konu[id],konular.find(k=>k.id===id)))){if(dk<hedef||!is.length)is.push({tur:'anlat',konu:id,dk:6});return is}
   if(id){let n=d.konu[id]?.adim||0;while(n<ADIMLAR.length&&(dk<hedef||!is.some(x=>x.tur==='adim'))){if(is.some(x=>x.tur==='adim')&&dk+ADIMLAR[n].dk>hedef+2)break;if(dk>=hedef&&is.length)break;is.push({tur:'adim',konu:id,adim:ADIMLAR[n].id,dk:ADIMLAR[n].dk,neden});neden='';dk+=ADIMLAR[n].dk;n++;if(n===1)break}}
   return is}
 export function islendi(d,t,dk,soru=0){const g=d.gunler[gunAd(t)]??={dk:0,soru:0};g.dk+=dk;g.soru+=soru;return g}
@@ -84,6 +89,6 @@ export function onar(x){const b=bos();if(!x||typeof x!=='object'||Array.isArray(
   for(const k in b)if(k!=='yarim'&&typeof x[k]===typeof b[k]&&x[k]!==null&&Array.isArray(x[k])===Array.isArray(b[k]))b[k]=x[k];
   b.ayar={...bos().ayar,...b.ayar};if(![5,10,20].includes(b.dakika))b.dakika=10;if(!say(b.basla))b.basla=0;
   const ASAMA=['calis','bekle7','bekle21','kapandi'],puan=p=>nes(p)&&say(p.d)&&say(p.n)&&say(p.t)?p:null,konu={};
-  for(const [i,k] of Object.entries(b.konu))if(nes(k)&&ASAMA.includes(k.asama)){const adim=say(k.adim)?Math.max(0,Math.min(ADIMLAR.length,k.adim)):0;konu[i]={...k,adim,sorular:nes(k.sorular)?Object.fromEntries(Object.entries(k.sorular).filter(([,q])=>nes(q)&&say(q.t))):{},ilk:puan(k.ilk),yedi:puan(k.yedi),yirmibir:puan(k.yirmibir),tarih:say(k.tarih)?k.tarih:0,sonra:say(k.sonra)?k.sonra:0};if(k.asama==='calis'&&adim>=ADIMLAR.length)konu[i].adim=ADIMLAR.length-1}b.konu=konu;
+  for(const [i,k] of Object.entries(b.konu))if(nes(k)&&ASAMA.includes(k.asama)){const adim=say(k.adim)?Math.max(0,Math.min(ADIMLAR.length,k.adim)):0;konu[i]={...k,anlat:nes(k.anlat)&&say(k.anlat.i)?{...k.anlat,zor:Array.isArray(k.anlat.zor)?k.anlat.zor.filter(say):[]}:undefined,adim,sorular:nes(k.sorular)?Object.fromEntries(Object.entries(k.sorular).filter(([,q])=>nes(q)&&say(q.t))):{},ilk:puan(k.ilk),yedi:puan(k.yedi),yirmibir:puan(k.yirmibir),tarih:say(k.tarih)?k.tarih:0,sonra:say(k.sonra)?k.sonra:0};if(k.asama==='calis'&&adim>=ADIMLAR.length)konu[i].adim=ADIMLAR.length-1}b.konu=konu;
   b.hafta=b.hafta.filter(h=>nes(h)&&say(h.t)&&['iyi','engel','plan'].every(a=>typeof h[a]==='string'));b.gordum=Object.fromEntries(Object.entries(b.gordum).filter(([,n])=>say(n)));b.tuzak=b.tuzak.filter(t=>nes(t)&&typeof t.q==='string'&&typeof t.konu==='string'&&say(t.sonra)&&say(t.t));b.deneme=b.deneme.filter(t=>nes(t)&&say(t.t)&&nes(t.ders)&&Array.isArray(t.konular)&&Object.values(t.ders).every(v=>nes(v)&&say(v.d)&&say(v.y)));b.gunler=Object.fromEntries(Object.entries(b.gunler).filter(([,g])=>nes(g)&&say(g.dk)));
   if(nes(x.yarim)&&nes(x.yarim.is)&&say(x.yarim.t))b.yarim=x.yarim;return b}

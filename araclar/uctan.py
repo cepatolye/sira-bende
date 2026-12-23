@@ -94,6 +94,13 @@ with sync_playwright() as pw:
     p.goto(URL+'#/prova');p.wait_for_selector('.cip');cek(p,'27-prova');p.locator('#ana .dg').first.click();p.wait_for_selector('.numara');cek(p,'28-provasoru',True);p.click('#ile');p.click('#bit');p.click('#bit');p.wait_for_selector('details');cek(p,'29-provason',True)
     p.goto(URL+'#/gorusme');p.wait_for_selector('#h1');p.fill('#h1','Üslü sayıları anladım');p.fill('#h3','Akşam 7de masaya otururum');p.click('#hk');p.wait_for_selector('#hs .kutu');cek(p,'31-gorusme',True)
     p.goto(URL+'#/konu/uslu');p.wait_for_selector('.adimlar')
+    p.click('[data-e="anlat:uslu"]');AL=json.load(open(kok+'/icerik/anlat-uslu.json'))['parca']
+    for j in range(3):
+        p.wait_for_selector('.anla')
+        for _ in AL[j]['adim']:p.locator('#ab .dg').first.click()
+        p.locator(f".siklar .sik[data-i='{AL[j]['soru']['dogru']}'] button").click();cek(p,f'33-anlat{j}',True);p.locator('#ab .dg').click()
+    p.click('#ay');p.wait_for_selector('.sayfa');'4. parça' in metin(p) or hatalar.append('anlatım kaldığı yerden sürmüyor')
+    p.goto(URL+'#/konu/uslu');p.wait_for_selector('.adimlar')
     if p.locator('#dahaSoru').count():
         p.click('#dahaSoru');p.wait_for_selector('.numara');cek(p,'32-dahasoru',True);p.click('#bit');p.click('#bit');p.wait_for_selector('details')
     for d in('matematik','turkce'):
