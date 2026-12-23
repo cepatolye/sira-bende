@@ -97,7 +97,7 @@ with sync_playwright() as pw:
     p.click('[data-e="anlat:uslu"]');AL=json.load(open(kok+'/icerik/anlat-uslu.json'))['parca']
     for j in range(3):
         p.wait_for_selector('.anla')
-        for _ in AL[j]['adim']:p.locator('#ab .dg').first.click()
+        for _ in range(sum(max(1,len(a.get('satir',[]))) for a in AL[j]['adim'])):p.locator('#ab .dg').first.click()
         p.locator(f".siklar .sik[data-i='{AL[j]['soru']['dogru']}'] button").click();cek(p,f'33-anlat{j}',True);p.locator('#ab .dg').click()
     p.click('#ay');p.wait_for_selector('.sayfa');'4. parça' in metin(p) or hatalar.append('anlatım kaldığı yerden sürmüyor')
     p.goto(URL+'#/konu/uslu');p.wait_for_selector('.adimlar')

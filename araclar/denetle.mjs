@@ -53,9 +53,9 @@ for(const {ders,id} of secili){
  if(ders==='matematik'&&kisaYaz<kisa/2)E(`basamak 1-2: ${kisa} sorudan ${kisaYaz} şıksız`);
  // Baştan anlat: icerik/anlat-<id>.json (konular.json'da işaretliyse zorunlu)
  {const ay=path.join(kok,'anlat-'+id+'.json'),var_=fs.existsSync(ay),ist=liste[ders].find(x=>x[0]===id)[3];if(!!ist!==var_)E('anlat dosyası ile konular.json uyuşmuyor');
- if(var_){const L=JSON.parse(fs.readFileSync(ay,'utf8'));if(L.konu!==id)E('anlat konu');const P=L.parca||[];if(P.length<5||P.length>13)E('anlat 5-13 parça');
+ if(var_){const L=JSON.parse(fs.readFileSync(ay,'utf8'));if(L.konu!==id)E('anlat konu');const P=L.parca||[];if(P.length<5||P.length>32)E('anlat 5-32 parça');
   const met=(s,y,n)=>{if(!s||kelime(s)>n)E(y+` boş ya da ${n} kelimeden uzun (${kelime(s)})`);if(/<[a-zA-Z\/]/.test(s))E(y+': HTML');for(const t of['__','\\*\\*','=='])if((s.match(new RegExp(t,'g'))||[]).length%2)E(y+': işaret çifti')};
-  P.forEach((p,i)=>{const y='anlat '+(i+1);met(p.baslik,y+' başlık',9);if(!(p.adim?.length>=2&&p.adim.length<=4))E(y+' 2-4 adım');if(!(p.yine?.length>=1&&p.yine.length<=3))E(y+' yine 1-3');[...p.adim,...p.yine].forEach((a,j)=>{met(a.yaz,y+' adım '+(j+1),45);if(a.sekil)svg(a.sekil,y+' şekil')});if(!p.adim.concat(p.yine).some(a=>a.sekil))E(y+': hiç şekil yok');
+  P.forEach((p,i)=>{const y='anlat '+(i+1);met(p.baslik,y+' başlık',9);if(!(p.adim?.length>=2&&p.adim.length<=8))E(y+' 2-8 adım');if(!(p.yine?.length>=1&&p.yine.length<=3))E(y+' yine 1-3');[...p.adim,...p.yine].forEach((a,j)=>{met(a.yaz,y+' adım '+(j+1),45);if(a.satir){if(a.satir.length<2||a.satir.length>5)E(y+' 2-5 satır');a.satir.forEach(x=>met(x,y+' satır',12))}if(a.sekil)svg(a.sekil,y+' şekil')});if(!p.adim.concat(p.yine).some(a=>a.sekil||a.satir))E(y+': hiç şekil ya da kâğıt örneği yok');
    for(const q of[p.soru,p.soru2]){if(!q){E(y+' soru yok');continue}met(q.kok,y+' kök',30);met(q.evet,y+' evet',22);if(q.sik?.length!==3||new Set(q.sik).size!==3)E(y+' 3 farklı şık');if(q.neden?.length!==3||q.neden[q.dogru]!==null||q.neden.some((z,j)=>j!==q.dogru&&!z))E(y+' neden');if(q.sekil)svg(q.sekil,y+' soru')}})}}
  // Ek havuz: icerik/havuz-<id>.json (varsa)
  const hy=path.join(kok,'havuz-'+id+'.json');

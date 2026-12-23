@@ -2,7 +2,7 @@
 export const kacis=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const kapanis=(s,i,d)=>{for(;i<s.length;i++){if(s[i]==='{')d++;else if(s[i]==='}'&&--d===0)return i}return -1};
 export function bicim(s){
-  s=String(s??'').replace(/ × 10\^/g,'\u00a0×\u00a010^').replace(/(^|[\s“(*_])-(?=\p{L})/gu,'$1-\u2060');let o='',ac={};const isaret={'**':'strong','==':'mark','__':'u'};
+  s=String(s??'').replace(/ × 10\^/g,'\u00a0×\u00a010^').replace(/(\d) ([×÷+−]) (?=\d+(?![\d^{}]* [×÷+−]))/g,'$1\u00a0$2\u00a0').replace(/(^|[\s“(*_])-(?=\p{L})/gu,'$1-\u2060');let o='',ac={};const isaret={'**':'strong','==':'mark','__':'u'};
   for(let i=0;i<s.length;){
     const iki=s.slice(i,i+2);
     if(iki==='{{'){const e=kapanis(s,i+2,2);if(e>0){const ic=s.slice(i+2,e-1);let d=0,b=-1;for(let j=0;j<ic.length;j++){if(ic[j]==='{')d++;if(ic[j]==='}')d--;if(ic[j]==='|'&&!d){b=j;break}}

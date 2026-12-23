@@ -2,77 +2,468 @@
  "konu": "uslu",
  "parca": [
   {
-   "baslik": "Kâğıdı katla, sayıyı gör",
+   "bolum": "Kuvvet ne demek?",
+   "baslik": "Önce çarpmayı hatırlayalım",
    "adim": [
     {
-     "yaz": "Eline bir kâğıt al ve ikiye katla. Her katlayışta kat sayısı **2 katına** çıkar.",
-     "sekil": "<svg viewBox='0 0 320 134'><text class='c-yazi' x='44' y='24' font-size='13' text-anchor='middle'>düz kâğıt</text><rect class='c-dolu2' x='8' y='96' width='72' height='6' rx='1'/><text class='c-yazi' x='44' y='124' font-size='15' text-anchor='middle'>1 kat</text><text class='c-yazi' x='124' y='24' font-size='13' text-anchor='middle'>1. katlama</text><rect class='c-dolu2' x='106' y='96' width='36' height='6' rx='1'/><rect class='c-dolu' x='106' y='89' width='36' height='6' rx='1'/><text class='c-yazi' x='124' y='124' font-size='15' text-anchor='middle'>2 kat</text><text class='c-yazi' x='204' y='24' font-size='13' text-anchor='middle'>2. katlama</text><rect class='c-dolu2' x='195' y='96' width='18' height='6' rx='1'/><rect class='c-dolu' x='195' y='89' width='18' height='6' rx='1'/><rect class='c-dolu2' x='195' y='82' width='18' height='6' rx='1'/><rect class='c-dolu' x='195' y='75' width='18' height='6' rx='1'/><text class='c-yazi' x='204' y='124' font-size='15' text-anchor='middle'>4 kat</text><text class='c-yazi' x='284' y='24' font-size='13' text-anchor='middle'>3. katlama</text><rect class='c-dolu2' x='278' y='96' width='12' height='6' rx='1'/><rect class='c-dolu' x='278' y='89' width='12' height='6' rx='1'/><rect class='c-dolu2' x='278' y='82' width='12' height='6' rx='1'/><rect class='c-dolu' x='278' y='75' width='12' height='6' rx='1'/><rect class='c-dolu2' x='278' y='68' width='12' height='6' rx='1'/><rect class='c-dolu' x='278' y='61' width='12' height='6' rx='1'/><rect class='c-dolu2' x='278' y='54' width='12' height='6' rx='1'/><rect class='c-dolu' x='278' y='47' width='12' height='6' rx='1'/><text class='c-yazi' x='284' y='124' font-size='15' text-anchor='middle'>8 kat</text></svg>"
+     "yaz": "Bu konunun tamamı çarpma üstüne kurulu. O yüzden en baştan, çarpmadan başlıyoruz."
     },
     {
-     "yaz": "3 kez katladın: 2 × 2 × 2 = 8 kat. Aynı sayıyı yan yana yazmak uzun sürer. Kısası: 2^{3} = 8"
+     "yaz": "3 tabak var. Her tabakta 2 kurabiye duruyor.",
+     "sekil": "<svg viewBox='0 0 320 50'><rect class='c-cizgi' x='88' y='8' width='40' height='34' rx='5'/><circle class='c-dolu2' cx='101' cy='25' r='5.0'/><circle class='c-dolu2' cx='115' cy='25' r='5.0'/><rect class='c-cizgi' x='140' y='8' width='40' height='34' rx='5'/><circle class='c-dolu2' cx='153' cy='25' r='5.0'/><circle class='c-dolu2' cx='167' cy='25' r='5.0'/><rect class='c-cizgi' x='192' y='8' width='40' height='34' rx='5'/><circle class='c-dolu2' cx='205' cy='25' r='5.0'/><circle class='c-dolu2' cx='219' cy='25' r='5.0'/></svg>"
     },
     {
-     "yaz": "Alttaki 2’ye **taban** denir: çarpılan sayı. Üstteki küçük 3’e **üs** denir: kaç tane 2’yi çarptığını söyler."
+     "yaz": "Hepsini sayalım: 2 + 2 + 2 = 6. Üç tane 2’yi **topladık**."
+    },
+    {
+     "yaz": "Aynı sayıyı tekrar tekrar toplamanın kısa yolu **çarpmadır**: 3 × 2 = 6"
+    },
+    {
+     "yaz": "Birlikte yapalım. 4 tabak, her birinde 5 kurabiye olsun.",
+     "satir": [
+      "5 + 5 + 5 + 5",
+      "4 tane 5 var",
+      "4 × 5 = 20"
+     ]
+    },
+    {
+     "yaz": "Sıra değişse de sonuç değişmez: 3 × 2 de 6, 2 × 3 de 6. İkisine de “üç tane 2” diyebilirsin."
     }
    ],
    "soru": {
-    "kok": "3^{2} kaça eşittir?",
+    "kok": "7 + 7 + 7 hangi çarpmayla aynıdır?",
     "sik": [
-     "6",
-     "9",
-     "5"
+     "7 × 7",
+     "3 × 7",
+     "3 + 7"
     ],
     "dogru": 1,
     "neden": [
-     "3 ile 2 çarpılınca 6 çıkar. Ama üs çarpan değil, sayaç: 3’ten iki tane yazıp çarp.",
+     "7’den kaç tane yazılmış, say. Üç tane var.",
      null,
-     "3 ile 2 toplanınca 5 çıkar. Üs ise 3’ten kaç tane çarpılacağını söyler."
+     "Burada 3 ile 7 toplanmaz. Üç tane 7 var, bu 3 × 7 demek."
     ],
-    "evet": "Evet: iki tane 3, yani 3 × 3 = 9."
+    "evet": "Evet: üç tane 7 var, 3 × 7 = 21."
    },
    "yine": [
     {
-     "yaz": "Bir de karelerle bak. 4 sıra ve her sırada 4 kare var. Toplam 4 × 4 = 16 kare. Bunu 4^{2} diye yazarız.",
-     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='112' y='6' width='24' height='24' rx='0'/><rect class='c-dolu' x='112' y='30' width='24' height='24' rx='0'/><rect class='c-dolu' x='112' y='54' width='24' height='24' rx='0'/><rect class='c-dolu' x='112' y='78' width='24' height='24' rx='0'/><rect class='c-dolu' x='136' y='6' width='24' height='24' rx='0'/><rect class='c-dolu' x='136' y='30' width='24' height='24' rx='0'/><rect class='c-dolu' x='136' y='54' width='24' height='24' rx='0'/><rect class='c-dolu' x='136' y='78' width='24' height='24' rx='0'/><rect class='c-dolu' x='160' y='6' width='24' height='24' rx='0'/><rect class='c-dolu' x='160' y='30' width='24' height='24' rx='0'/><rect class='c-dolu' x='160' y='54' width='24' height='24' rx='0'/><rect class='c-dolu' x='160' y='78' width='24' height='24' rx='0'/><rect class='c-dolu' x='184' y='6' width='24' height='24' rx='0'/><rect class='c-dolu' x='184' y='30' width='24' height='24' rx='0'/><rect class='c-dolu' x='184' y='54' width='24' height='24' rx='0'/><rect class='c-dolu' x='184' y='78' width='24' height='24' rx='0'/><text class='c-yazi' x='160' y='124' font-size='14' text-anchor='middle'>4 sıra, her sırada 4 kare</text></svg>"
+     "yaz": "Parmağınla say. 7 bir, 7 iki, 7 üç. Kaç tane 7 saydın? Üç tane.",
+     "sekil": "<svg viewBox='0 0 320 70'><rect class='c-cizgi' x='14.5' y='8' width='89' height='34' rx='5'/><circle class='c-dolu2' cx='26' cy='25' r='4.0'/><circle class='c-dolu2' cx='37' cy='25' r='4.0'/><circle class='c-dolu2' cx='48' cy='25' r='4.0'/><circle class='c-dolu2' cx='59' cy='25' r='4.0'/><circle class='c-dolu2' cx='70' cy='25' r='4.0'/><circle class='c-dolu2' cx='81' cy='25' r='4.0'/><circle class='c-dolu2' cx='92' cy='25' r='4.0'/><rect class='c-cizgi' x='115.5' y='8' width='89' height='34' rx='5'/><circle class='c-dolu2' cx='127' cy='25' r='4.0'/><circle class='c-dolu2' cx='138' cy='25' r='4.0'/><circle class='c-dolu2' cx='149' cy='25' r='4.0'/><circle class='c-dolu2' cx='160' cy='25' r='4.0'/><circle class='c-dolu2' cx='171' cy='25' r='4.0'/><circle class='c-dolu2' cx='182' cy='25' r='4.0'/><circle class='c-dolu2' cx='193' cy='25' r='4.0'/><rect class='c-cizgi' x='216.5' y='8' width='89' height='34' rx='5'/><circle class='c-dolu2' cx='228' cy='25' r='4.0'/><circle class='c-dolu2' cx='239' cy='25' r='4.0'/><circle class='c-dolu2' cx='250' cy='25' r='4.0'/><circle class='c-dolu2' cx='261' cy='25' r='4.0'/><circle class='c-dolu2' cx='272' cy='25' r='4.0'/><circle class='c-dolu2' cx='283' cy='25' r='4.0'/><circle class='c-dolu2' cx='294' cy='25' r='4.0'/><text class='c-yazi' x='160' y='63' font-size='14' text-anchor='middle'>3 tane 7</text></svg>"
     },
     {
-     "yaz": "Üstteki 2, “4’ten iki tane yaz ve çarp” demek. “4 kere 2” demek değil."
+     "yaz": "“Üç tane 7” demenin kısa yolu 3 × 7."
     }
    ],
    "soru2": {
-    "kok": "2^{4} kaça eşittir?",
+    "kok": "6 + 6 + 6 + 6 hangi çarpmayla aynıdır?",
     "sik": [
-     "8",
-     "6",
-     "16"
+     "4 × 6",
+     "6 × 6",
+     "4 + 6"
     ],
-    "dogru": 2,
+    "dogru": 0,
     "neden": [
-     "2 × 4 = 8 olur ama burada dört tane 2 çarpılacak: 2 × 2 × 2 × 2.",
-     "2 + 4 = 6 olur ama burada dört tane 2 çarpılacak: 2 × 2 × 2 × 2.",
-     null
+     null,
+     "6’dan kaç tane var, say. Dört tane.",
+     "Dört tane 6 var; bu 4 × 6 demek, 4 + 6 değil."
     ],
-    "evet": "Evet: 2 × 2 × 2 × 2 = 16."
+    "evet": "Evet: dört tane 6, yani 4 × 6 = 24."
    }
   },
   {
-   "baslik": "Eksiyle çarpmak karşıya geçirir",
+   "bolum": "Kuvvet ne demek?",
+   "baslik": "Bu kez aynı sayıyı çarpalım",
    "adim": [
     {
-     "yaz": "Sayı doğrusunda 1’de duruyorsun. (−2) ile çarpmak iki iş yapar: uzaklığını 2 katına çıkarır ve seni **0’ın öbür tarafına** geçirir. Bir tane (−2) çarptık: (−2)^{1} = −2",
-     "sekil": "<svg viewBox='0 0 320 70'><line class='c-cizgi' x1='20' y1='40' x2='306' y2='40'/><line class='c-cizgi' x1='34' y1='35' x2='34' y2='45'/><text class='c-yazi' x='34' y='62' font-size='13' text-anchor='middle'>−8</text><line class='c-cizgi' x1='55' y1='35' x2='55' y2='45'/><line class='c-cizgi' x1='76' y1='35' x2='76' y2='45'/><text class='c-yazi' x='76' y='62' font-size='13' text-anchor='middle'>−6</text><line class='c-cizgi' x1='97' y1='35' x2='97' y2='45'/><line class='c-cizgi' x1='118' y1='35' x2='118' y2='45'/><text class='c-yazi' x='118' y='62' font-size='13' text-anchor='middle'>−4</text><line class='c-cizgi' x1='139' y1='35' x2='139' y2='45'/><line class='c-cizgi' x1='160' y1='35' x2='160' y2='45'/><text class='c-yazi' x='160' y='62' font-size='13' text-anchor='middle'>−2</text><line class='c-cizgi' x1='181' y1='35' x2='181' y2='45'/><line class='c-cizgi' x1='202' y1='35' x2='202' y2='45'/><text class='c-yazi' x='202' y='62' font-size='13' text-anchor='middle'>0</text><line class='c-cizgi' x1='223' y1='35' x2='223' y2='45'/><text class='c-yazi' x='223' y='62' font-size='13' text-anchor='middle'>1</text><line class='c-cizgi' x1='244' y1='35' x2='244' y2='45'/><text class='c-yazi' x='244' y='62' font-size='13' text-anchor='middle'>2</text><line class='c-cizgi' x1='265' y1='35' x2='265' y2='45'/><line class='c-cizgi' x1='286' y1='35' x2='286' y2='45'/><text class='c-yazi' x='286' y='62' font-size='13' text-anchor='middle'>4</text><circle class='c-dolu2' cx='223' cy='40' r='6'/><path class='c-vurgu' d='M223 36 Q191.5 -5.9 160 36'/><circle class='c-dolu2' cx='160' cy='40' r='6'/></svg>"
+     "yaz": "Aynı sayıyı tekrar tekrar toplamıştık. Peki tekrar tekrar **çarparsak** ne olur?"
     },
     {
-     "yaz": "Bir kez daha (−2) ile çarp: yine karşıya geçtin, 4’e geldin. İki tane (−2) çarptık: (−2)^{2} = 4",
-     "sekil": "<svg viewBox='0 0 320 92'><line class='c-cizgi' x1='20' y1='62' x2='306' y2='62'/><line class='c-cizgi' x1='34' y1='57' x2='34' y2='67'/><text class='c-yazi' x='34' y='84' font-size='13' text-anchor='middle'>−8</text><line class='c-cizgi' x1='55' y1='57' x2='55' y2='67'/><line class='c-cizgi' x1='76' y1='57' x2='76' y2='67'/><text class='c-yazi' x='76' y='84' font-size='13' text-anchor='middle'>−6</text><line class='c-cizgi' x1='97' y1='57' x2='97' y2='67'/><line class='c-cizgi' x1='118' y1='57' x2='118' y2='67'/><text class='c-yazi' x='118' y='84' font-size='13' text-anchor='middle'>−4</text><line class='c-cizgi' x1='139' y1='57' x2='139' y2='67'/><line class='c-cizgi' x1='160' y1='57' x2='160' y2='67'/><text class='c-yazi' x='160' y='84' font-size='13' text-anchor='middle'>−2</text><line class='c-cizgi' x1='181' y1='57' x2='181' y2='67'/><line class='c-cizgi' x1='202' y1='57' x2='202' y2='67'/><text class='c-yazi' x='202' y='84' font-size='13' text-anchor='middle'>0</text><line class='c-cizgi' x1='223' y1='57' x2='223' y2='67'/><text class='c-yazi' x='223' y='84' font-size='13' text-anchor='middle'>1</text><line class='c-cizgi' x1='244' y1='57' x2='244' y2='67'/><text class='c-yazi' x='244' y='84' font-size='13' text-anchor='middle'>2</text><line class='c-cizgi' x1='265' y1='57' x2='265' y2='67'/><line class='c-cizgi' x1='286' y1='57' x2='286' y2='67'/><text class='c-yazi' x='286' y='84' font-size='13' text-anchor='middle'>4</text><circle class='c-dolu2' cx='223' cy='62' r='6'/><path class='c-vurgu' d='M223 58 Q191.5 16.1 160 58'/><circle class='c-dolu2' cx='160' cy='62' r='6'/><path class='c-vurgu' d='M160 58 Q223 -8.2 286 58'/><circle class='c-dolu2' cx='286' cy='62' r='6'/></svg>"
+     "yaz": "Bir kâğıdı ikiye katla: 2 kat oldu. Bir daha katla: 4 kat. Bir daha: 8 kat.",
+     "sekil": "<svg viewBox='0 0 320 134'><text class='c-yazi' x='44' y='24' font-size='13' text-anchor='middle'>düz kâğıt</text><rect class='c-dolu2' x='8' y='96' width='72' height='6' rx='1'/><text class='c-yazi' x='44' y='124' font-size='15' text-anchor='middle'>1 kat</text><text class='c-yazi' x='124' y='24' font-size='13' text-anchor='middle'>1. katlama</text><rect class='c-dolu2' x='106' y='96' width='36' height='6' rx='1'/><rect class='c-dolu' x='106' y='89' width='36' height='6' rx='1'/><text class='c-yazi' x='124' y='124' font-size='15' text-anchor='middle'>2 kat</text><text class='c-yazi' x='204' y='24' font-size='13' text-anchor='middle'>2. katlama</text><rect class='c-dolu2' x='195' y='96' width='18' height='6' rx='1'/><rect class='c-dolu' x='195' y='89' width='18' height='6' rx='1'/><rect class='c-dolu2' x='195' y='82' width='18' height='6' rx='1'/><rect class='c-dolu' x='195' y='75' width='18' height='6' rx='1'/><text class='c-yazi' x='204' y='124' font-size='15' text-anchor='middle'>4 kat</text><text class='c-yazi' x='284' y='24' font-size='13' text-anchor='middle'>3. katlama</text><rect class='c-dolu2' x='278' y='96' width='12' height='6' rx='1'/><rect class='c-dolu' x='278' y='89' width='12' height='6' rx='1'/><rect class='c-dolu2' x='278' y='82' width='12' height='6' rx='1'/><rect class='c-dolu' x='278' y='75' width='12' height='6' rx='1'/><rect class='c-dolu2' x='278' y='68' width='12' height='6' rx='1'/><rect class='c-dolu' x='278' y='61' width='12' height='6' rx='1'/><rect class='c-dolu2' x='278' y='54' width='12' height='6' rx='1'/><rect class='c-dolu' x='278' y='47' width='12' height='6' rx='1'/><text class='c-yazi' x='284' y='124' font-size='15' text-anchor='middle'>8 kat</text></svg>"
     },
     {
-     "yaz": "Üçüncü kez çarp: yine karşıya, −8’e. (−2)^{3} = −8. Eksi taban çift üste **artı**, tek üste **eksi** çıkar.",
-     "sekil": "<svg viewBox='0 0 320 122'><line class='c-cizgi' x1='20' y1='92' x2='306' y2='92'/><line class='c-cizgi' x1='34' y1='87' x2='34' y2='97'/><text class='c-yazi' x='34' y='114' font-size='13' text-anchor='middle'>−8</text><line class='c-cizgi' x1='55' y1='87' x2='55' y2='97'/><line class='c-cizgi' x1='76' y1='87' x2='76' y2='97'/><text class='c-yazi' x='76' y='114' font-size='13' text-anchor='middle'>−6</text><line class='c-cizgi' x1='97' y1='87' x2='97' y2='97'/><line class='c-cizgi' x1='118' y1='87' x2='118' y2='97'/><text class='c-yazi' x='118' y='114' font-size='13' text-anchor='middle'>−4</text><line class='c-cizgi' x1='139' y1='87' x2='139' y2='97'/><line class='c-cizgi' x1='160' y1='87' x2='160' y2='97'/><text class='c-yazi' x='160' y='114' font-size='13' text-anchor='middle'>−2</text><line class='c-cizgi' x1='181' y1='87' x2='181' y2='97'/><line class='c-cizgi' x1='202' y1='87' x2='202' y2='97'/><text class='c-yazi' x='202' y='114' font-size='13' text-anchor='middle'>0</text><line class='c-cizgi' x1='223' y1='87' x2='223' y2='97'/><text class='c-yazi' x='223' y='114' font-size='13' text-anchor='middle'>1</text><line class='c-cizgi' x1='244' y1='87' x2='244' y2='97'/><text class='c-yazi' x='244' y='114' font-size='13' text-anchor='middle'>2</text><line class='c-cizgi' x1='265' y1='87' x2='265' y2='97'/><line class='c-cizgi' x1='286' y1='87' x2='286' y2='97'/><text class='c-yazi' x='286' y='114' font-size='13' text-anchor='middle'>4</text><circle class='c-dolu2' cx='223' cy='92' r='6'/><path class='c-vurgu' d='M223 88 Q191.5 46.1 160 88'/><circle class='c-dolu2' cx='160' cy='92' r='6'/><path class='c-vurgu' d='M160 88 Q223 21.8 286 88'/><circle class='c-dolu2' cx='286' cy='92' r='6'/><path class='c-vurgu' d='M286 88 Q160 -7.9 34 88'/><circle class='c-dolu2' cx='34' cy='92' r='6'/></svg>"
+     "yaz": "Her katlayışta kat sayısı **2 ile çarpılıyor**. Üç kez katladık: 2 × 2 × 2"
+    },
+    {
+     "yaz": "Bunu birlikte hesaplayalım. Hepsini bir anda yapma, **ikişer ikişer** git.",
+     "satir": [
+      "2 × 2 × 2",
+      "önce ilk ikisi: 2 × 2 = 4",
+      "sonra kalan 2 ile: 4 × 2 = 8"
+     ]
+    },
+    {
+     "yaz": "Bir tane daha: üç tane 5 çarpalım.",
+     "satir": [
+      "5 × 5 × 5",
+      "5 × 5 = 25",
+      "25 × 5 = 125"
+     ]
     }
    ],
    "soru": {
-    "kok": "(−1)^{6} kaça eşittir?",
+    "kok": "3 × 3 × 3 kaç eder?",
+    "sik": [
+     "9",
+     "27",
+     "6"
+    ],
+    "dogru": 1,
+    "neden": [
+     "3 × 3 = 9 doğru, ama bir 3 daha kaldı. 9’u da 3 ile çarp.",
+     null,
+     "3 ile 3 çarpılınca 9 eder, 6 değil. Sonra bir 3 daha var."
+    ],
+    "evet": "Evet: 3 × 3 = 9, sonra 9 × 3 = 27."
+   },
+   "yine": [
+    {
+     "yaz": "Yavaş yavaş gidelim. Bulduğunu kenara yaz, kalanla çarp.",
+     "satir": [
+      "4 × 4 × 4",
+      "4 × 4 = 16 (bunu yaz)",
+      "16 × 4 = 64"
+     ]
+    },
+    {
+     "yaz": "Kaç tane sayı varsa hepsini kullanmalısın. Kullandığının altını çiz, unutmazsın."
+    }
+   ],
+   "soru2": {
+    "kok": "2 × 2 × 2 × 2 kaç eder?",
+    "sik": [
+     "8",
+     "16",
+     "4"
+    ],
+    "dogru": 1,
+    "neden": [
+     "8’e kadar doğru geldin, bir tane 2 daha var: 8 × 2.",
+     null,
+     "4, yalnız ilk iki 2’nin sonucu. İki tane 2 daha var."
+    ],
+    "evet": "Evet: 2, 4, 8, 16."
+   }
+  },
+  {
+   "bolum": "Kuvvet ne demek?",
+   "baslik": "Uzun yazmayalım: üslü sayı",
+   "adim": [
+    {
+     "yaz": "2 × 2 × 2 yazmak kolay. Ama yirmi tane 2 çarpacak olsan? Yazması bile yorar."
+    },
+    {
+     "yaz": "Bunun kısa yazılışı var. 2’yi bir kez yaz, kaç tane olduğunu **sağ üstüne küçük** yaz: 2^{3}",
+     "sekil": "<svg viewBox='0 0 320 96'><text class='c-yazi' x='150' y='66' font-size='46' text-anchor='middle'>2</text><text class='c-yazi' x='176' y='40' font-size='26' text-anchor='middle'>3</text><line class='c-cizgi' x1='188' y1='34' x2='222' y2='24'/><text class='c-yazi' x='228' y='28' font-size='13' text-anchor='start'>üs: kaç tane</text><line class='c-cizgi' x1='134' y1='58' x2='104' y2='66'/><text class='c-yazi' x='98' y='70' font-size='13' text-anchor='end'>taban: hangi sayı</text></svg>"
+    },
+    {
+     "yaz": "Büyük yazılan 2’ye **taban** denir. Hangi sayıyı çarptığını söyler."
+    },
+    {
+     "yaz": "Üstteki küçük 3’e **üs** denir. O sayıdan **kaç tane** çarptığını söyler."
+    },
+    {
+     "yaz": "2^{3} “iki üssü üç” diye okunur. Buna “2’nin 3. kuvveti” de denir. İkisi aynı şey."
+    },
+    {
+     "yaz": "Birlikte açalım: 5^{2} ne demek?",
+     "satir": [
+      "taban 5, üs 2",
+      "2 tane 5 yaz: 5 × 5",
+      "5 × 5 = 25"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "4 × 4 × 4 × 4 × 4 kısaca nasıl yazılır?",
+    "sik": [
+     "5^{4}",
+     "4^{5}",
+     "4 × 5"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Yerleri değişmiş. Çarpılan sayı 4, o büyük yazılır. Kaç tane olduğu üste gider.",
+     null,
+     "4 × 5, beş tane 4’ün **toplamıdır**. Burada 4’ler çarpılıyor."
+    ],
+    "evet": "Evet: çarpılan sayı 4, beş tane var."
+   },
+   "yine": [
+    {
+     "yaz": "İki soru sor. **Hangi sayı çarpılıyor?** Onu büyük yaz. **Kaç tane var?** Onu üste küçük yaz."
+    },
+    {
+     "yaz": "Deneyelim: 6 × 6 × 6",
+     "satir": [
+      "Hangi sayı? 6",
+      "Kaç tane? 3",
+      "Yazılışı: 6^{3}"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "7 × 7 × 7 kısaca nasıl yazılır?",
+    "sik": [
+     "3^{7}",
+     "7^{3}",
+     "7 × 3"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Çarpılan sayı 7. O altta büyük yazılır.",
+     null,
+     "7 × 3, üç tane 7’nin toplamıdır. Burada 7’ler çarpılıyor."
+    ],
+    "evet": "Evet: 7’den üç tane, 7^{3}."
+   }
+  },
+  {
+   "bolum": "Kuvvet ne demek?",
+   "baslik": "2³, 2 × 3 değildir",
+   "adim": [
+    {
+     "yaz": "En çok yapılan yanlış bu: 2^{3} görünce 2 ile 3’ü çarpmak. Neden olmadığına bakalım."
+    },
+    {
+     "yaz": "2 × 3 = 6, üç tane 2’nin **toplamıdır**. 2^{3} ise üç tane 2’nin **çarpımıdır**.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-cizgi' x='40' y='6' width='150' height='30' rx='0'/><text class='c-yazi' x='115' y='26.5' font-size='14' text-anchor='middle'>2 + 2 + 2 = 6</text><rect class='c-cizgi' x='190' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='235' y='26.5' font-size='14' text-anchor='middle'>2 × 3</text><rect class='c-cizgi' x='40' y='36' width='150' height='30' rx='0'/><text class='c-yazi' x='115' y='56.5' font-size='14' text-anchor='middle'>2 × 2 × 2 = 8</text><rect class='c-cizgi' x='190' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='235' y='56.5' font-size='14' text-anchor='middle'>2³</text></svg>"
+    },
+    {
+     "yaz": "Demek ki üsteki sayıyla çarpma yapılmaz. O yalnız **sayaçtır**: kaç tane yazacağını söyler."
+    },
+    {
+     "yaz": "Birlikte: 3^{4} kaç?",
+     "satir": [
+      "3 × 3 × 3 × 3",
+      "3 × 3 = 9",
+      "9 × 3 = 27",
+      "27 × 3 = 81"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "5^{3} kaç eder?",
+    "sik": [
+     "15",
+     "125",
+     "25"
+    ],
+    "dogru": 1,
+    "neden": [
+     "5 ile 3 çarpılmış. Oysa üç tane 5 yaz: 5 × 5 × 5.",
+     null,
+     "İki tane 5’i çarptın. Üs 3, bir tane 5 daha var."
+    ],
+    "evet": "Evet: 5 × 5 = 25, 25 × 5 = 125."
+   },
+   "yine": [
+    {
+     "yaz": "4^{2}’yi karelerle görelim. 4 sıra ve her sırada 4 kare var. Toplam 4 × 4 = 16.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='112' y='6' width='24' height='24' rx='0'/><rect class='c-dolu' x='112' y='30' width='24' height='24' rx='0'/><rect class='c-dolu' x='112' y='54' width='24' height='24' rx='0'/><rect class='c-dolu' x='112' y='78' width='24' height='24' rx='0'/><rect class='c-dolu' x='136' y='6' width='24' height='24' rx='0'/><rect class='c-dolu' x='136' y='30' width='24' height='24' rx='0'/><rect class='c-dolu' x='136' y='54' width='24' height='24' rx='0'/><rect class='c-dolu' x='136' y='78' width='24' height='24' rx='0'/><rect class='c-dolu' x='160' y='6' width='24' height='24' rx='0'/><rect class='c-dolu' x='160' y='30' width='24' height='24' rx='0'/><rect class='c-dolu' x='160' y='54' width='24' height='24' rx='0'/><rect class='c-dolu' x='160' y='78' width='24' height='24' rx='0'/><rect class='c-dolu' x='184' y='6' width='24' height='24' rx='0'/><rect class='c-dolu' x='184' y='30' width='24' height='24' rx='0'/><rect class='c-dolu' x='184' y='54' width='24' height='24' rx='0'/><rect class='c-dolu' x='184' y='78' width='24' height='24' rx='0'/><text class='c-yazi' x='160' y='124' font-size='14' text-anchor='middle'>4 sıra, her sırada 4 kare</text></svg>"
+    },
+    {
+     "yaz": "4 × 2 yapsaydık 8 bulurduk. Kareleri say: 16 tane. Doğrusu 4 × 4."
+    }
+   ],
+   "soru2": {
+    "kok": "6^{2} kaç eder?",
+    "sik": [
+     "12",
+     "36",
+     "8"
+    ],
+    "dogru": 1,
+    "neden": [
+     "6 ile 2 çarpılmış. İki tane 6 yazıp çarp: 6 × 6.",
+     null,
+     "6 ile 2 toplanmış. İki tane 6 yazıp çarp: 6 × 6."
+    ],
+    "evet": "Evet: 6 × 6 = 36."
+   }
+  },
+  {
+   "bolum": "Kuvvet ne demek?",
+   "baslik": "Kolay olanlar: üs 1, taban 1, taban 10",
+   "adim": [
+    {
+     "yaz": "Bazı kuvvetler için uzun uzun çarpmana gerek yok. Üç kolay durum var."
+    },
+    {
+     "yaz": "**Üs 1 ise** o sayıdan bir tane vardır, sayı aynen kalır: 7^{1} = 7. Üssü yazılmamış her sayının üssü 1’dir: 5 = 5^{1}"
+    },
+    {
+     "yaz": "**Taban 1 ise** sonuç hep 1’dir. 1 × 1 × 1 yine 1. Yani 1^{9} = 1"
+    },
+    {
+     "yaz": "**Taban 10 ise** bak ne oluyor.",
+     "satir": [
+      "10 × 10 = 100: iki tane 10, iki sıfır",
+      "100 × 10 = 1000: üç tane 10, üç sıfır"
+     ]
+    },
+    {
+     "yaz": "Demek ki üs kaçsa 1’in yanına **o kadar sıfır** konur.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-cizgi' x='55' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='95' y='26.5' font-size='14' text-anchor='middle'>10²</text><rect class='c-cizgi' x='135' y='6' width='130' height='30' rx='0'/><text class='c-yazi' x='200' y='26.5' font-size='14' text-anchor='middle'>100</text><rect class='c-cizgi' x='55' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='95' y='56.5' font-size='14' text-anchor='middle'>10³</text><rect class='c-cizgi' x='135' y='36' width='130' height='30' rx='0'/><text class='c-yazi' x='200' y='56.5' font-size='14' text-anchor='middle'>1000</text><rect class='c-cizgi' x='55' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='95' y='86.5' font-size='14' text-anchor='middle'>10⁶</text><rect class='c-cizgi' x='135' y='66' width='130' height='30' rx='0'/><text class='c-yazi' x='200' y='86.5' font-size='14' text-anchor='middle'>1.000.000</text></svg>"
+    }
+   ],
+   "soru": {
+    "kok": "10^{4} kaç eder?",
+    "sik": [
+     "40",
+     "10.000",
+     "1000"
+    ],
+    "dogru": 1,
+    "neden": [
+     "10 ile 4 çarpılmış. Üs 4: 1’in yanına dört sıfır koy.",
+     null,
+     "Üç sıfır var. Üs 4, bir sıfır daha gerekli."
+    ],
+    "evet": "Evet: 1’in yanına dört sıfır."
+   },
+   "yine": [
+    {
+     "yaz": "Sıfırları sayarak yaz: 10^{5}",
+     "satir": [
+      "önce 1 yaz",
+      "yanına beş sıfır: 100000",
+      "okunsun diye nokta koy: 100.000"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "1^{7} kaç eder?",
+    "sik": [
+     "7",
+     "1",
+     "8"
+    ],
+    "dogru": 1,
+    "neden": [
+     "1 ile 7 çarpılmış. Yedi tane 1’i çarp: 1 × 1 × 1…",
+     null,
+     "1 ile 7 toplanmış. Yedi tane 1’i çarp."
+    ],
+    "evet": "Evet: 1’i kaç kez çarparsan çarp 1."
+   }
+  },
+  {
+   "bolum": "Kuvvet ne demek?",
+   "baslik": "Eksi sayıları çarpmayı hatırlayalım",
+   "adim": [
+    {
+     "yaz": "Bazen taban eksi olur. Eksi sayı, **sıfırın altındaki** sayıdır. Hava −3 derece: sıfırın 3 altı."
+    },
+    {
+     "yaz": "Önünde işaret olmayan sayı **artıdır**: 6 demek +6 demek. Eksi sayıyı paranteze alırız ki çarpı ile eksi yan yana karışmasın: 6 × (−3)"
+    },
+    {
+     "yaz": "Eksi sayıları iki işe ayırarak çarpacağız. Önce işaretlere bakmadan sayıları çarp. Sonra işarete karar ver."
+    },
+    {
+     "yaz": "İşaretler **aynıysa** sonuç artı, **farklıysa** sonuç eksi olur.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-cizgi' x='55' y='6' width='120' height='30' rx='0'/><text class='c-yazi' x='115' y='26.5' font-size='14' text-anchor='middle'>(+) × (+)</text><rect class='c-cizgi' x='175' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='220' y='26.5' font-size='14' text-anchor='middle'>artı</text><rect class='c-cizgi' x='55' y='36' width='120' height='30' rx='0'/><text class='c-yazi' x='115' y='56.5' font-size='14' text-anchor='middle'>(−) × (−)</text><rect class='c-cizgi' x='175' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='220' y='56.5' font-size='14' text-anchor='middle'>artı</text><rect class='c-cizgi' x='55' y='66' width='120' height='30' rx='0'/><text class='c-yazi' x='115' y='86.5' font-size='14' text-anchor='middle'>(+) × (−)</text><rect class='c-cizgi' x='175' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='220' y='86.5' font-size='14' text-anchor='middle'>eksi</text><rect class='c-cizgi' x='55' y='96' width='120' height='30' rx='0'/><text class='c-yazi' x='115' y='116.5' font-size='14' text-anchor='middle'>(−) × (+)</text><rect class='c-cizgi' x='175' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='220' y='116.5' font-size='14' text-anchor='middle'>eksi</text></svg>"
+    },
+    {
+     "yaz": "“İki eksi neden artı?” Eksi, **tersine çevir** demektir. Bir şeyi iki kez ters çevirirsen ilk hâline döner."
+    },
+    {
+     "yaz": "Birlikte: (−4) × (−5)",
+     "satir": [
+      "sayılar: 4 × 5 = 20",
+      "işaretler aynı: artı",
+      "sonuç: 20"
+     ]
+    },
+    {
+     "yaz": "Bir de şu: 6 × (−3)",
+     "satir": [
+      "sayılar: 6 × 3 = 18",
+      "6 artı, 3 eksi: işaretler farklı",
+      "sonuç: −18"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "(−3) × (−2) kaç eder?",
+    "sik": [
+     "−6",
+     "6",
+     "−5"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Sayılar doğru. İşaretler aynı, ikisi de eksi. Aynıysa sonuç artı.",
+     null,
+     "Sayılar toplanmış. Burada çarpma var: 3 × 2."
+    ],
+    "evet": "Evet: 3 × 2 = 6, işaretler aynı, sonuç artı."
+   },
+   "yine": [
+    {
+     "yaz": "Işık düğmesini düşün. Her eksi, düğmeye bir kez basmak. Bir kez basarsan ışık değişir. İki kez basarsan eski hâline döner."
+    },
+    {
+     "yaz": "(−3) × (−2)’de iki eksi var: iki kez bastın, artıya döndün. Sonuç 6."
+    }
+   ],
+   "soru2": {
+    "kok": "(−4) × 2 kaç eder?",
+    "sik": [
+     "8",
+     "−8",
+     "−2"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Sayılar doğru. Ama yalnız bir eksi var, işaretler farklı.",
+     null,
+     "Toplanmış. Burada çarpma var: 4 × 2 = 8, sonra işaret."
+    ],
+    "evet": "Evet: 4 × 2 = 8, işaretler farklı, sonuç −8."
+   }
+  },
+  {
+   "bolum": "Kuvvet ne demek?",
+   "baslik": "Taban eksi olunca",
+   "adim": [
+    {
+     "yaz": "(−2)^{3} ne demek? Üç tane (−2) yaz ve çarp. Kural aynı, yalnız işarete dikkat edeceğiz."
+    },
+    {
+     "yaz": "İki tane ile başlayalım: (−2)^{2}",
+     "satir": [
+      "(−2) × (−2)",
+      "iki eksi, sonuç artı",
+      "= 4"
+     ]
+    },
+    {
+     "yaz": "Bir tane daha ekleyelim: (−2)^{3}",
+     "satir": [
+      "(−2) × (−2) × (−2)",
+      "ilk ikisi: 4",
+      "4 × (−2) = −8"
+     ]
+    },
+    {
+     "yaz": "Bir tane daha: (−2)^{4}",
+     "satir": [
+      "bir önceki sonuç: −8",
+      "(−8) × (−2) = 16"
+     ]
+    },
+    {
+     "yaz": "İşaret hep değişti: artı, eksi, artı. Her (−2) seni sıfırın öbür tarafına atıyor.",
+     "sekil": "<svg viewBox='0 0 320 122'><line class='c-cizgi' x1='20' y1='92' x2='306' y2='92'/><line class='c-cizgi' x1='34' y1='87' x2='34' y2='97'/><text class='c-yazi' x='34' y='114' font-size='13' text-anchor='middle'>−8</text><line class='c-cizgi' x1='55' y1='87' x2='55' y2='97'/><line class='c-cizgi' x1='76' y1='87' x2='76' y2='97'/><text class='c-yazi' x='76' y='114' font-size='13' text-anchor='middle'>−6</text><line class='c-cizgi' x1='97' y1='87' x2='97' y2='97'/><line class='c-cizgi' x1='118' y1='87' x2='118' y2='97'/><text class='c-yazi' x='118' y='114' font-size='13' text-anchor='middle'>−4</text><line class='c-cizgi' x1='139' y1='87' x2='139' y2='97'/><line class='c-cizgi' x1='160' y1='87' x2='160' y2='97'/><text class='c-yazi' x='160' y='114' font-size='13' text-anchor='middle'>−2</text><line class='c-cizgi' x1='181' y1='87' x2='181' y2='97'/><line class='c-cizgi' x1='202' y1='87' x2='202' y2='97'/><text class='c-yazi' x='202' y='114' font-size='13' text-anchor='middle'>0</text><line class='c-cizgi' x1='223' y1='87' x2='223' y2='97'/><text class='c-yazi' x='223' y='114' font-size='13' text-anchor='middle'>1</text><line class='c-cizgi' x1='244' y1='87' x2='244' y2='97'/><text class='c-yazi' x='244' y='114' font-size='13' text-anchor='middle'>2</text><line class='c-cizgi' x1='265' y1='87' x2='265' y2='97'/><line class='c-cizgi' x1='286' y1='87' x2='286' y2='97'/><text class='c-yazi' x='286' y='114' font-size='13' text-anchor='middle'>4</text><circle class='c-dolu2' cx='223' cy='92' r='6'/><path class='c-vurgu' d='M223 88 Q191.5 46.1 160 88'/><circle class='c-dolu2' cx='160' cy='92' r='6'/><path class='c-vurgu' d='M160 88 Q223 21.8 286 88'/><circle class='c-dolu2' cx='286' cy='92' r='6'/><path class='c-vurgu' d='M286 88 Q160 -7.9 34 88'/><circle class='c-dolu2' cx='34' cy='92' r='6'/></svg>"
+    },
+    {
+     "yaz": "Kural çıktı. Eksi tabanın üssü **çift** sayıysa sonuç **artı**, **tek** sayıysa sonuç **eksi**."
+    }
+   ],
+   "soru": {
+    "kok": "(−1)^{6} kaç eder?",
     "sik": [
      "−1",
      "1",
@@ -80,52 +471,75 @@
     ],
     "dogru": 1,
     "neden": [
-     "6 tane (−1) var. 6 çift sayı: 6 kez karşıya geçince artı tarafa dönersin.",
+     "6 tane (−1) var. 6 çift sayı, eksiler ikişer ikişer artıya döner.",
      null,
-     "Üs ile taban çarpılınca −6 çıkar. Oysa altı tane (−1) çarpılacak; kaç kez karşıya geçtiğini say."
+     "(−1) ile 6 çarpılmış. Oysa altı tane (−1) çarpılacak."
     ],
-    "evet": "Evet: üs çift, sonuç artı."
+    "evet": "Evet: üs çift, sonuç artı 1."
    },
    "yine": [
     {
-     "yaz": "Işık düğmesini düşün. Bir kez basarsan ışık değişir, iki kez basarsan eski hâline döner. Eksi de öyle: her eksi çarpanda işaret değişir."
+     "yaz": "Eksileri ikişer ikişer eşleştir. Her çift eksi artı olur. Eşi olmayan eksi kalırsa sonuç eksidir.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-dolu' x='104' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='117' y='32' font-size='16' text-anchor='middle'>−</text><rect class='c-dolu' x='134' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='147' y='32' font-size='16' text-anchor='middle'>−</text><text class='c-yazi' x='132' y='62' font-size='15' text-anchor='middle'>artı</text><text class='c-yazi' x='172' y='33' font-size='18' text-anchor='middle'>×</text><rect class='c-dolu2' x='186' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='199' y='32' font-size='16' text-anchor='middle'>−</text><text class='c-yazi' x='199' y='62' font-size='15' text-anchor='middle'>eksi kaldı</text></svg>"
     },
     {
-     "yaz": "(−3)^{2} = (−3) × (−3): iki eksi, işaret iki kez değişti, sonuç artı 9. (−3)^{3} için bir eksi daha var, sonuç −27."
+     "yaz": "(−3)^{3} için deneyelim.",
+     "satir": [
+      "üç eksi: bir çift, bir tek kaldı → eksi",
+      "3 × 3 × 3 = 27",
+      "sonuç: −27"
+     ]
     }
    ],
    "soru2": {
-    "kok": "(−2)^{3} kaça eşittir?",
+    "kok": "(−5)^{2} kaç eder?",
     "sik": [
-     "8",
-     "−6",
-     "−8"
+     "−25",
+     "25",
+     "−10"
     ],
-    "dogru": 2,
+    "dogru": 1,
     "neden": [
-     "Büyüklük doğru. Üç eksi var: işaret üç kez değişti, eksi kaldı.",
-     "(−2) ile 3 çarpılınca −6 çıkar. Oysa üç tane (−2) çarpılacak.",
-     null
+     "Sayı doğru. İki eksi bir çift oluşturur, sonuç artı.",
+     null,
+     "(−5) ile 2 çarpılmış. Oysa (−5) × (−5) yazmalısın."
     ],
-    "evet": "Evet: üç eksi çarpan var, sonuç eksi: −8."
+    "evet": "Evet: iki eksi eşleşti, sonuç 25."
    }
   },
   {
-   "baslik": "Parantez kimi koruyor?",
+   "bolum": "Kuvvet ne demek?",
+   "baslik": "Parantez varsa, yoksa",
    "adim": [
     {
-     "yaz": "Üs, yalnız **hemen solundakine** bakar. Solunda parantez varsa içindekilerin hepsini alır."
+     "yaz": "(−3)^{2} ile −3^{2} birbirine çok benziyor. Ama sonuçları farklı. Farkı yaratan tek şey **parantez**."
     },
     {
-     "yaz": "(−3)^{2}: üssün solunda parantez var. Eksi de içeride, o da iki kez yazılır: (−3) × (−3) = 9"
+     "yaz": "Kural kısa: üs, yalnız **hemen solunda duran** şeyi çoğaltır."
     },
     {
-     "yaz": "−3^{2}: üssün solunda yalnız 3 var. Önce 3 × 3 = 9, sonra dışarıda bekleyen eksi: −9",
+     "yaz": "(−3)^{2}: üssün solunda parantez var. İçindeki her şey, eksi de dâhil, iki kez yazılır.",
+     "satir": [
+      "(−3) × (−3)",
+      "iki eksi, sonuç artı",
+      "= 9"
+     ]
+    },
+    {
+     "yaz": "−3^{2}: üssün solunda yalnız 3 var. Eksi bir kez yazılır, başta bekler.",
+     "satir": [
+      "−(3 × 3)",
+      "3 × 3 = 9",
+      "eksiyi önüne koy: −9"
+     ]
+    },
+    {
+     "yaz": "Yan yana görelim.",
      "sekil": "<svg viewBox='0 0 320 72'><rect class='c-cizgi' x='20' y='6' width='110' height='30' rx='0'/><text class='c-yazi' x='75' y='26.5' font-size='14' text-anchor='middle'>(−3)²</text><rect class='c-cizgi' x='130' y='6' width='170' height='30' rx='0'/><text class='c-yazi' x='215' y='26.5' font-size='14' text-anchor='middle'>(−3) × (−3) = 9</text><rect class='c-cizgi' x='20' y='36' width='110' height='30' rx='0'/><text class='c-yazi' x='75' y='56.5' font-size='14' text-anchor='middle'>−3²</text><rect class='c-cizgi' x='130' y='36' width='170' height='30' rx='0'/><text class='c-yazi' x='215' y='56.5' font-size='14' text-anchor='middle'>−(3 × 3) = −9</text></svg>"
     }
    ],
    "soru": {
-    "kok": "−5^{2} kaça eşittir?",
+    "kok": "−5^{2} kaç eder?",
     "sik": [
      "25",
      "−25",
@@ -133,22 +547,26 @@
     ],
     "dogru": 1,
     "neden": [
-     "Parantez olsaydı doğruydu. Burada üs yalnız 5’i görüyor, eksi dışarıda bekliyor.",
+     "Parantez olsaydı doğruydu. Burada üs yalnız 5’i görüyor, eksi dışarıda.",
      null,
-     "5 ile 2 çarpılmış. Önce 5 × 5, sonra eksi."
+     "5 ile 2 çarpılmış. Önce 5 × 5, sonra eksiyi koy."
     ],
-    "evet": "Evet: 5 × 5 = 25, eksi dışarıda bekledi: −25."
+    "evet": "Evet: 5 × 5 = 25, eksiyi önüne koyduk: −25."
    },
    "yine": [
     {
-     "yaz": "Üssü açıp yazarken kopyala-yapıştır yaptığını düşün. (−4)^{2} için parantezi olduğu gibi iki kez yapıştırırsın: (−4) × (−4) = 16"
+     "yaz": "Parantezi bir kutu gibi düşün. Eksi kutunun içindeyse kutuyla birlikte çoğalır. Dışındaysa bir tane kalır."
     },
     {
-     "yaz": "−4^{2} için yalnız 4’ü kopyalarsın. Eksi bir tane ve en başta duruyor: −(4 × 4) = −16"
+     "yaz": "4 ile bakalım.",
+     "satir": [
+      "(−4)^{2} = (−4) × (−4) = 16",
+      "−4^{2} = −(4 × 4) = −16"
+     ]
     }
    ],
    "soru2": {
-    "kok": "Hangisinin sonucu artı bir sayıdır?",
+    "kok": "Hangisinin sonucu artıdır?",
     "sik": [
      "−2^{4}",
      "(−2)^{3}",
@@ -156,30 +574,53 @@
     ],
     "dogru": 2,
     "neden": [
-     "Burada üs yalnız 2’yi görüyor. 16’nın önündeki eksi kalır.",
-     "Eksi parantezin içinde ama üs tek. Eksi taban, tek üs: sonuç eksi.",
+     "Eksi dışarıda, bir tane. 16’nın önünde kalır: −16.",
+     "Eksi içeride ama üs tek. Bir eksi eşsiz kalır, sonuç −8.",
      null
     ],
-    "evet": "Evet: dört eksi çarpan var, sonuç +16."
+    "evet": "Evet: dört eksi, ikişer ikişer eşleşti: 16."
    }
   },
   {
-   "baslik": "2⁰ neden 1?",
+   "bolum": "Sıfır ve eksi üs",
+   "baslik": "Üs sıfır olursa",
    "adim": [
     {
-     "yaz": "8’den başlayalım ve her adımda **2’ye bölelim**: 8, 4, 2… Üs de her adımda 1 azalıyor: 3, 2, 1… Bu bir merdiven gibi.",
+     "yaz": "2^{0} ne demek? “Sıfır tane 2” deyince insanın aklına 0 geliyor. Ama cevap 0 değil. Neden, birlikte bulalım."
+    },
+    {
+     "yaz": "8’den başla. 8 = 2^{3}. Şimdi her adımda **2’ye böl**.",
      "sekil": "<svg viewBox='0 0 320 168'><rect class='c-dolu' x='10' y='16' width='36' height='96' rx='2'/><text class='c-yazi' x='28' y='132' font-size='15' text-anchor='middle'>8</text><text class='c-yazi' x='26' y='160' font-size='16' text-anchor='middle'>2<tspan font-size='11' dy='-7'>3</tspan></text><rect class='c-dolu' x='62' y='64' width='36' height='48' rx='2'/><text class='c-yazi' x='80' y='132' font-size='15' text-anchor='middle'>4</text><text class='c-yazi' x='78' y='160' font-size='16' text-anchor='middle'>2<tspan font-size='11' dy='-7'>2</tspan></text><text class='c-yazi' x='54' y='104' font-size='12' text-anchor='middle'>÷2</text><rect class='c-dolu' x='114' y='88' width='36' height='24' rx='2'/><text class='c-yazi' x='132' y='132' font-size='15' text-anchor='middle'>2</text><text class='c-yazi' x='130' y='160' font-size='16' text-anchor='middle'>2<tspan font-size='11' dy='-7'>1</tspan></text><text class='c-yazi' x='106' y='104' font-size='12' text-anchor='middle'>÷2</text></svg>"
     },
     {
-     "yaz": "Bir basamak daha in. 2’yi 2’ye böl: 1. Üs de 1’den 0’a iner. Demek ki 2^{0} = 1",
+     "yaz": "Sayılara bak: 8, 4, 2. Üslere bak: 3, 2, 1. Sayı 2’ye bölündükçe **üs 1 azalıyor**."
+    },
+    {
+     "yaz": "Aynı yolda bir adım daha atalım.",
+     "satir": [
+      "2’yi 2’ye böl: 2 ÷ 2 = 1",
+      "üs 1 azalsın: 1’den 0’a",
+      "demek ki 2^{0} = 1"
+     ]
+    },
+    {
+     "yaz": "Merdivende yeri burası.",
      "sekil": "<svg viewBox='0 0 320 168'><rect class='c-dolu' x='10' y='16' width='36' height='96' rx='2'/><text class='c-yazi' x='28' y='132' font-size='15' text-anchor='middle'>8</text><text class='c-yazi' x='26' y='160' font-size='16' text-anchor='middle'>2<tspan font-size='11' dy='-7'>3</tspan></text><rect class='c-dolu' x='62' y='64' width='36' height='48' rx='2'/><text class='c-yazi' x='80' y='132' font-size='15' text-anchor='middle'>4</text><text class='c-yazi' x='78' y='160' font-size='16' text-anchor='middle'>2<tspan font-size='11' dy='-7'>2</tspan></text><text class='c-yazi' x='54' y='104' font-size='12' text-anchor='middle'>÷2</text><rect class='c-dolu' x='114' y='88' width='36' height='24' rx='2'/><text class='c-yazi' x='132' y='132' font-size='15' text-anchor='middle'>2</text><text class='c-yazi' x='130' y='160' font-size='16' text-anchor='middle'>2<tspan font-size='11' dy='-7'>1</tspan></text><text class='c-yazi' x='106' y='104' font-size='12' text-anchor='middle'>÷2</text><rect class='c-dolu2' x='166' y='100' width='36' height='12' rx='2'/><text class='c-yazi' x='184' y='132' font-size='15' text-anchor='middle'>1</text><text class='c-yazi' x='182' y='160' font-size='16' text-anchor='middle'>2<tspan font-size='11' dy='-7'>0</tspan></text><text class='c-yazi' x='158' y='104' font-size='12' text-anchor='middle'>÷2</text></svg>"
     },
     {
-     "yaz": "5’le, 10’la, hangi sayıyla denersen dene aynı yere varırsın. Taban 0 değilse **sıfırıncı kuvvet 1’dir**."
+     "yaz": "5’le de 100’le de denesen hep 1 çıkar. Taban 0 olmadıkça, **sıfırıncı kuvvet her zaman 1’dir**."
+    },
+    {
+     "yaz": "Parantez burada da önemli.",
+     "satir": [
+      "(−5)^{0} = 1",
+      "−5^{0}: üs yalnız 5’i görür, 5^{0} = 1",
+      "eksiyi önüne koy: −1"
+     ]
     }
    ],
    "soru": {
-    "kok": "7^{0} kaça eşittir?",
+    "kok": "7^{0} kaç eder?",
     "sik": [
      "0",
      "7",
@@ -187,23 +628,23 @@
     ],
     "dogru": 2,
     "neden": [
-     "Sıfır tane 7 “hiç yok” gibi geliyor. Ama 7^{2} = 49, 7^{1} = 7. Bir kez daha 7’ye böl: 1.",
-     "7, 7^{1} demek. Bir basamak daha inip 7’yi 7’ye böl.",
+     "Akla ilk 0 geliyor. Ama merdiveni hatırla: 7^{1} = 7, bir adım in: 7 ÷ 7.",
+     "7, 7^{1} demek. Bir adım daha in: 7 ÷ 7.",
      null
     ],
-    "evet": "Evet: 7 ÷ 7 = 1, merdivenin o basamağı hep 1."
+    "evet": "Evet: 7 ÷ 7 = 1."
    },
    "yine": [
     {
-     "yaz": "10’la inelim: 10^{3} = 1000, 10^{2} = 100, 10^{1} = 10. Her inişte bir sıfır gidiyor.",
+     "yaz": "10 ile daha kolay görünür. Her inişte bir sıfır gidiyor.",
      "sekil": "<svg viewBox='0 0 320 132'><rect class='c-cizgi' x='60' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='105' y='26.5' font-size='14' text-anchor='middle'>10³</text><rect class='c-cizgi' x='150' y='6' width='110' height='30' rx='0'/><text class='c-yazi' x='205' y='26.5' font-size='14' text-anchor='middle'>1000</text><rect class='c-cizgi' x='60' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='105' y='56.5' font-size='14' text-anchor='middle'>10²</text><rect class='c-cizgi' x='150' y='36' width='110' height='30' rx='0'/><text class='c-yazi' x='205' y='56.5' font-size='14' text-anchor='middle'>100</text><rect class='c-cizgi' x='60' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='105' y='86.5' font-size='14' text-anchor='middle'>10¹</text><rect class='c-cizgi' x='150' y='66' width='110' height='30' rx='0'/><text class='c-yazi' x='205' y='86.5' font-size='14' text-anchor='middle'>10</text><rect class='c-cizgi' x='60' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='105' y='116.5' font-size='14' text-anchor='middle'>10⁰</text><rect class='c-cizgi' x='150' y='96' width='110' height='30' rx='0'/><text class='c-yazi' x='205' y='116.5' font-size='14' text-anchor='middle'>?</text></svg>"
     },
     {
-     "yaz": "10’dan da bir sıfır gidince geriye 1 kalır. 10^{0} = 1"
+     "yaz": "10’dan da bir sıfır gitsin. Geriye 1 kalır. 10^{0} = 1"
     }
    ],
    "soru2": {
-    "kok": "5^{0} + 3^{1} kaça eşittir?",
+    "kok": "5^{0} + 3 kaç eder?",
     "sik": [
      "3",
      "4",
@@ -211,56 +652,145 @@
     ],
     "dogru": 1,
     "neden": [
-     "5^{0} sıfır değil, 1’dir: 1 + 3.",
+     "5^{0} sıfır değil 1’dir. 1 + 3 yap.",
      null,
-     "5 ile 3 toplanmış. Oysa 5^{0} = 1 ve 3^{1} = 3."
+     "5 ile 3 toplanmış. Oysa 5^{0} = 1."
     ],
     "evet": "Evet: 1 + 3 = 4."
    }
   },
   {
-   "baslik": "Merdivenden inmeye devam: eksi üs",
+   "bolum": "Sıfır ve eksi üs",
+   "baslik": "Merdiven 1’in altına iner",
    "adim": [
     {
-     "yaz": "1’de durmak zorunda değiliz. 1’i de 2’ye böl: yarım, yani {{1|2}}. Üs 0’dan −1’e iner: 2^{−1} = {{1|2}}",
+     "yaz": "Merdivende 1’e geldik. Durmak zorunda değiliz, 1’i de 2’ye bölebiliriz."
+    },
+    {
+     "yaz": "1 ekmeği 2’ye böl: **yarım** ekmek. Bunu {{1|2}} diye yazarız. Üstteki 1 aldığın parça, alttaki 2 kaça böldüğün.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-dolu2' x='40' y='10' width='120' height='34' rx='0'/><rect class='c-cizgi' x='160' y='10' width='120' height='34' rx='0'/><text class='c-yazi' x='160' y='64' font-size='14' text-anchor='middle'>2 eş parçanın 1 tanesi</text></svg>"
+    },
+    {
+     "yaz": "Üs yine 1 azaldı. 0’dan 1 eksiltince −1 olur: 2^{−1} = {{1|2}}",
      "sekil": "<svg viewBox='0 0 320 168'><rect class='c-dolu' x='10' y='16' width='36' height='96' rx='2'/><text class='c-yazi' x='28' y='132' font-size='15' text-anchor='middle'>8</text><text class='c-yazi' x='26' y='160' font-size='16' text-anchor='middle'>2<tspan font-size='11' dy='-7'>3</tspan></text><rect class='c-dolu' x='62' y='64' width='36' height='48' rx='2'/><text class='c-yazi' x='80' y='132' font-size='15' text-anchor='middle'>4</text><text class='c-yazi' x='78' y='160' font-size='16' text-anchor='middle'>2<tspan font-size='11' dy='-7'>2</tspan></text><text class='c-yazi' x='54' y='104' font-size='12' text-anchor='middle'>÷2</text><rect class='c-dolu' x='114' y='88' width='36' height='24' rx='2'/><text class='c-yazi' x='132' y='132' font-size='15' text-anchor='middle'>2</text><text class='c-yazi' x='130' y='160' font-size='16' text-anchor='middle'>2<tspan font-size='11' dy='-7'>1</tspan></text><text class='c-yazi' x='106' y='104' font-size='12' text-anchor='middle'>÷2</text><rect class='c-dolu2' x='166' y='100' width='36' height='12' rx='2'/><text class='c-yazi' x='184' y='132' font-size='15' text-anchor='middle'>1</text><text class='c-yazi' x='182' y='160' font-size='16' text-anchor='middle'>2<tspan font-size='11' dy='-7'>0</tspan></text><text class='c-yazi' x='158' y='104' font-size='12' text-anchor='middle'>÷2</text><rect class='c-dolu2' x='218' y='106' width='36' height='6' rx='2'/><text class='c-yazi' x='236' y='132' font-size='15' text-anchor='middle'>½</text><text class='c-yazi' x='234' y='160' font-size='16' text-anchor='middle'>2<tspan font-size='11' dy='-7'>−1</tspan></text><text class='c-yazi' x='210' y='98' font-size='12' text-anchor='middle'>÷2</text></svg>"
     },
     {
-     "yaz": "Yarımı da 2’ye böl: çeyrek, yani {{1|4}}. Üs −2 oldu: 2^{−2} = {{1|4}} = {{1|2^{2}}}",
+     "yaz": "Yarımı da 2’ye böl: **çeyrek**. Ekmeğin 4 eş parçasından biri: {{1|4}}. Üs −2 oldu: 2^{−2} = {{1|4}}",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-dolu2' x='40' y='10' width='60' height='34' rx='0'/><rect class='c-cizgi' x='100' y='10' width='60' height='34' rx='0'/><rect class='c-cizgi' x='160' y='10' width='60' height='34' rx='0'/><rect class='c-cizgi' x='220' y='10' width='60' height='34' rx='0'/><text class='c-yazi' x='160' y='64' font-size='14' text-anchor='middle'>4 eş parçanın 1 tanesi</text></svg>"
+    },
+    {
+     "yaz": "Merdivenin tamamı bu. Sağa indikçe sayı küçülüyor ama **eksiye düşmüyor**.",
      "sekil": "<svg viewBox='0 0 320 168'><rect class='c-dolu' x='10' y='16' width='36' height='96' rx='2'/><text class='c-yazi' x='28' y='132' font-size='15' text-anchor='middle'>8</text><text class='c-yazi' x='26' y='160' font-size='16' text-anchor='middle'>2<tspan font-size='11' dy='-7'>3</tspan></text><rect class='c-dolu' x='62' y='64' width='36' height='48' rx='2'/><text class='c-yazi' x='80' y='132' font-size='15' text-anchor='middle'>4</text><text class='c-yazi' x='78' y='160' font-size='16' text-anchor='middle'>2<tspan font-size='11' dy='-7'>2</tspan></text><text class='c-yazi' x='54' y='104' font-size='12' text-anchor='middle'>÷2</text><rect class='c-dolu' x='114' y='88' width='36' height='24' rx='2'/><text class='c-yazi' x='132' y='132' font-size='15' text-anchor='middle'>2</text><text class='c-yazi' x='130' y='160' font-size='16' text-anchor='middle'>2<tspan font-size='11' dy='-7'>1</tspan></text><text class='c-yazi' x='106' y='104' font-size='12' text-anchor='middle'>÷2</text><rect class='c-dolu2' x='166' y='100' width='36' height='12' rx='2'/><text class='c-yazi' x='184' y='132' font-size='15' text-anchor='middle'>1</text><text class='c-yazi' x='182' y='160' font-size='16' text-anchor='middle'>2<tspan font-size='11' dy='-7'>0</tspan></text><text class='c-yazi' x='158' y='104' font-size='12' text-anchor='middle'>÷2</text><rect class='c-dolu2' x='218' y='106' width='36' height='6' rx='2'/><text class='c-yazi' x='236' y='132' font-size='15' text-anchor='middle'>½</text><text class='c-yazi' x='234' y='160' font-size='16' text-anchor='middle'>2<tspan font-size='11' dy='-7'>−1</tspan></text><text class='c-yazi' x='210' y='98' font-size='12' text-anchor='middle'>÷2</text><rect class='c-dolu2' x='270' y='109' width='36' height='3' rx='2'/><text class='c-yazi' x='288' y='132' font-size='15' text-anchor='middle'>¼</text><text class='c-yazi' x='286' y='160' font-size='16' text-anchor='middle'>2<tspan font-size='11' dy='-7'>−2</tspan></text><text class='c-yazi' x='262' y='98' font-size='12' text-anchor='middle'>÷2</text></svg>"
     },
     {
-     "yaz": "Yolu şu: üssün eksisini at, **1’i çıkan sayıya böl**. 10^{−1} = {{1|10}} = 0,1 ve 10^{−2} = {{1|100}} = 0,01"
-    },
-    {
-     "yaz": "Eksi üs sonucu eksi yapmaz. Taban eksiyse yine önce üssün eksisini at: (−2)^{3} = −8, öyleyse (−2)^{−3} = −{{1|8}}. (−2)^{2} = 4, öyleyse (−2)^{−2} = {{1|4}}"
+     "yaz": "Demek ki üssün eksi olması sayıyı eksi yapmaz. **Bölündüğünü** söyler. Yarım ekmek az ekmektir, eksi ekmek değildir."
     }
    ],
    "soru": {
-    "kok": "3^{−2} kaça eşittir?",
+    "kok": "Çeyrekten sonra bir adım daha inelim. 2^{−3} kaç eder?",
     "sik": [
-     "−9",
-     "{{1|9}}",
-     "−6"
+     "−8",
+     "{{1|8}}",
+     "{{1|6}}"
     ],
     "dogru": 1,
     "neden": [
-     "Üsteki eksi sonucu eksi yapmaz. Üssün eksisini at: 3^{2} = 9. Sonra 1’i 9’a böl.",
+     "Üsteki eksi sayıyı eksi yapmaz. Çeyreği 2’ye böl: ekmeğin 8 eş parçasından biri.",
      null,
-     "3 ile −2 çarpılınca −6 çıkar. Oysa üssün eksisini atıp 1’i 3^{2}’ye böleceksin."
+     "Çeyreği 2’ye bölünce alttaki 4, 2 ile çarpılır: 8."
     ],
-    "evet": "Evet: 3^{2} = 9, sonra 1’i 9’a böldün."
+    "evet": "Evet: çeyreğin yarısı sekizde bir."
    },
    "yine": [
     {
-     "yaz": "Elinde bir pasta olsun. 2^{−1}: pastayı 2’ye böl, bir dilimi al. 2^{−3}: üç kez yarıla, 8 eş dilim olur, birini al: {{1|8}}"
+     "yaz": "Ekmeği üç kez ortadan kes: 2 parça, 4 parça, 8 parça. Birini al: {{1|8}}",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-dolu2' x='40' y='10' width='30' height='34' rx='0'/><rect class='c-cizgi' x='70' y='10' width='30' height='34' rx='0'/><rect class='c-cizgi' x='100' y='10' width='30' height='34' rx='0'/><rect class='c-cizgi' x='130' y='10' width='30' height='34' rx='0'/><rect class='c-cizgi' x='160' y='10' width='30' height='34' rx='0'/><rect class='c-cizgi' x='190' y='10' width='30' height='34' rx='0'/><rect class='c-cizgi' x='220' y='10' width='30' height='34' rx='0'/><rect class='c-cizgi' x='250' y='10' width='30' height='34' rx='0'/><text class='c-yazi' x='160' y='64' font-size='14' text-anchor='middle'>8 eş parçanın 1 tanesi</text></svg>"
     },
     {
-     "yaz": "Dilim küçücük ama “eksi pasta” diye bir şey yok. Taban 1’den büyük bir sayıysa sonuç 0 ile 1 arasındadır."
+     "yaz": "Üç kez kestin, üs −3. Bir kez kesseydin −1 olurdu."
     }
    ],
    "soru2": {
-    "kok": "10^{−1} kaça eşittir?",
+    "kok": "2^{−2} hangisidir?",
+    "sik": [
+     "−4",
+     "{{1|4}}",
+     "{{1|2}}"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Eksi üs sayıyı eksi yapmaz, böler. Ekmeği iki kez ortadan kes.",
+     null,
+     "Bu bir kez kesmek, yani 2^{−1}. İki kez kes."
+    ],
+    "evet": "Evet: iki kez kestin, dörtte biri."
+   }
+  },
+  {
+   "bolum": "Sıfır ve eksi üs",
+   "baslik": "Eksi üssün kısa yolu",
+   "adim": [
+    {
+     "yaz": "Her seferinde merdiven çizmeyelim. Merdivenden çıkan kısa bir yol var."
+    },
+    {
+     "yaz": "**1.** Üssün eksisini görmezden gel, kuvveti hesapla. **2.** Bulduğunu {{1|…}} kesrinin **altına** yaz. Hepsi bu."
+    },
+    {
+     "yaz": "Birlikte: 3^{−2} kaç?",
+     "satir": [
+      "eksiyi görmezden gel: 3^{2}",
+      "3 × 3 = 9",
+      "altına yaz: {{1|9}}"
+     ]
+    },
+    {
+     "yaz": "Bir tane daha: 5^{−1}",
+     "satir": [
+      "eksiyi görmezden gel: 5^{1} = 5",
+      "altına yaz: {{1|5}}"
+     ]
+    },
+    {
+     "yaz": "10’da sonuç virgüllü de yazılır. 1 lirayı 10’a böl: 10 kuruş, yani 0,10 lira. Sondaki 0 yazılmasa da olur: **0,1**"
+    },
+    {
+     "yaz": "1 lirayı 100’e bölersen 1 kuruş, yani 0,01 lira. Demek ki:",
+     "satir": [
+      "10^{−1} = {{1|10}} = 0,1",
+      "10^{−2} = {{1|100}} = 0,01"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "4^{−2} kaç eder?",
+    "sik": [
+     "−16",
+     "{{1|16}}",
+     "−8"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Eksi üs sayıyı eksi yapmaz. 16’yı bulmuşsun, 1’in altına yaz.",
+     null,
+     "4 ile −2 çarpılmış. Önce 4 × 4 = 16, sonra 1’in altına yaz."
+    ],
+    "evet": "Evet: 4 × 4 = 16, altına yazdın."
+   },
+   "yine": [
+    {
+     "yaz": "İki işi ayır. Üsteki **sayı** kaç tane yazacağını, önündeki **eksi** aşağı ineceğini söyler."
+    },
+    {
+     "yaz": "6^{−2} için:",
+     "satir": [
+      "sayı 2: 6 × 6 = 36",
+      "eksi: aşağı in, {{1|36}}"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "10^{−1} kaç eder?",
     "sik": [
      "0,1",
      "−10",
@@ -269,24 +799,191 @@
     "dogru": 0,
     "neden": [
      null,
-     "Eksi üs sonucu eksi yapmaz. 1’i 10’a böl.",
-     "10^{0} = 1’den 1 çıkarmak gibi düşünme; merdivende 10’a bölüyoruz: 1 ÷ 10."
+     "Eksi üs sayıyı eksi yapmaz. 10’u 1’in altına yaz.",
+     "Merdivende 1 çıkarmıyoruz, 10’a bölüyoruz: 1 ÷ 10."
     ],
-    "evet": "Evet: 1 ÷ 10 = 0,1."
+    "evet": "Evet: {{1|10}} = 0,1."
    }
   },
   {
-   "baslik": "Çarparken say",
+   "bolum": "Sıfır ve eksi üs",
+   "baslik": "Eksi üs kesrin altındaysa",
    "adim": [
     {
-     "yaz": "2^{3} × 2^{2} yazalım. Birinde üç tane 2 var, ötekinde iki tane. Hepsi çarpım olduğuna göre yan yana dizilir.",
+     "yaz": "Bazen eksi üs zaten kesrin altında durur: {{1|2^{−3}}}. Ne yapacağız?"
+    },
+    {
+     "yaz": "Alttakini biliyoruz: 2^{−3} = {{1|8}}. Yani soru şu: 1’in içinde kaç tane **sekizde bir** var?",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-dolu2' x='40' y='10' width='30' height='34' rx='0'/><rect class='c-cizgi' x='70' y='10' width='30' height='34' rx='0'/><rect class='c-cizgi' x='100' y='10' width='30' height='34' rx='0'/><rect class='c-cizgi' x='130' y='10' width='30' height='34' rx='0'/><rect class='c-cizgi' x='160' y='10' width='30' height='34' rx='0'/><rect class='c-cizgi' x='190' y='10' width='30' height='34' rx='0'/><rect class='c-cizgi' x='220' y='10' width='30' height='34' rx='0'/><rect class='c-cizgi' x='250' y='10' width='30' height='34' rx='0'/><text class='c-yazi' x='160' y='64' font-size='14' text-anchor='middle'>8 eş parçanın 1 tanesi</text></svg>"
+    },
+    {
+     "yaz": "Şekle bak, bir bütün 8 parça. Demek ki 8 tane var. {{1|2^{−3}}} = 8 = 2^{3}"
+    },
+    {
+     "yaz": "Kısası: eksi üs **karşı tarafa geçince artı olur**. Üstteyse alta iner, alttaysa üste çıkar."
+    },
+    {
+     "yaz": "Birlikte: {{1|5^{−2}}}",
+     "satir": [
+      "alttaki eksi üs üste çıkar, artı olur",
+      "5^{2} = 25"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "{{1|3^{−2}}} kaç eder?",
+    "sik": [
+     "{{1|9}}",
+     "9",
+     "−9"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Bu 3^{−2}’nin kendisi. Burada 3^{−2} altta, üste çıkınca üssü artı olur.",
+     null,
+     "Eksi üs sayıyı eksi yapmaz. Üste çıkar: 3^{2}."
+    ],
+    "evet": "Evet: üste çıktı, 3^{2} = 9."
+   },
+   "yine": [
+    {
+     "yaz": "Bir bütünde kaç yarım var? 2 tane. Yarım 2^{−1} idi. Öyleyse {{1|2^{−1}}} = 2",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-dolu2' x='40' y='10' width='120' height='34' rx='0'/><rect class='c-cizgi' x='160' y='10' width='120' height='34' rx='0'/><text class='c-yazi' x='160' y='64' font-size='14' text-anchor='middle'>2 eş parçanın 1 tanesi</text></svg>"
+    },
+    {
+     "yaz": "Kaç çeyrek var? 4 tane. {{1|2^{−2}}} = 4 = 2^{2}"
+    }
+   ],
+   "soru2": {
+    "kok": "{{1|10^{−2}}} kaç eder?",
+    "sik": [
+     "0,01",
+     "100",
+     "20"
+    ],
+    "dogru": 1,
+    "neden": [
+     "0,01, 10^{−2}’nin kendisi. Burada altta duruyor, üste çıkar.",
+     null,
+     "10 ile 2 çarpılmış. 10^{2} iki sıfırlı sayıdır."
+    ],
+    "evet": "Evet: 10^{2} = 100."
+   }
+  },
+  {
+   "bolum": "Sıfır ve eksi üs",
+   "baslik": "Hem taban hem üs eksiyse",
+   "adim": [
+    {
+     "yaz": "(−2)^{−3} karışık görünüyor çünkü iki eksi var. Ama bu iki eksinin **işi farklı**."
+    },
+    {
+     "yaz": "**Üsteki** eksi “kesrin altına in” der. **Tabandaki** eksi sonucun işaretine karışır. Sırayla yapalım."
+    },
+    {
+     "yaz": "Birlikte: (−2)^{−3}",
+     "satir": [
+      "üssün eksisini görmezden gel: (−2)^{3}",
+      "üs tek, sonuç eksi: −8",
+      "altına yaz: {{1|−8}}",
+      "eksiyi en öne al: −{{1|8}}"
+     ]
+    },
+    {
+     "yaz": "Eksi neden öne geçti? 1 artı, 8 eksi. **İşaretler farklı**, bölmede de sonuç eksidir. O eksiyi başa yazarız."
+    },
+    {
+     "yaz": "Bir de çift üs: (−2)^{−2}",
+     "satir": [
+      "üssün eksisini görmezden gel: (−2)^{2}",
+      "üs çift, sonuç artı: 4",
+      "altına yaz: {{1|4}}"
+     ]
+    },
+    {
+     "yaz": "Üs −2 de olsa −4 de olsa **çift** sayılır. İşaret için yalnız tek mi çift mi, ona bak."
+    }
+   ],
+   "soru": {
+    "kok": "(−3)^{−2} kaç eder?",
+    "sik": [
+     "−{{1|9}}",
+     "{{1|9}}",
+     "−9"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Taban eksi ama üs çift. İki eksi eşleşir, sonuç artı.",
+     null,
+     "Üsteki eksi kesrin altına indirir. Üs çift, işaret de artı."
+    ],
+    "evet": "Evet: (−3)^{2} = 9, altına yazdın."
+   },
+   "yine": [
+    {
+     "yaz": "Kâğıda hep şu iki satırı yaz, karışmaz.",
+     "satir": [
+      "1. satır: eksisiz üsle hesapla",
+      "2. satır: 1’in altına yaz"
+     ]
+    },
+    {
+     "yaz": "(−5)^{−1} için:",
+     "satir": [
+      "(−5)^{1} = −5",
+      "altına yaz: {{1|−5}}",
+      "eksiyi en öne al: −{{1|5}}"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "(−10)^{−3} kaç eder?",
+    "sik": [
+     "{{1|1000}}",
+     "−{{1|1000}}",
+     "−30"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Üs 3, tek. Taban eksi olduğu için sonuç eksi kalır.",
+     null,
+     "(−10) ile 3 çarpılmış. Üç tane (−10) çarp: −1000, sonra altına yaz."
+    ],
+    "evet": "Evet: (−10)^{3} = −1000, altına yazdın."
+   }
+  },
+  {
+   "bolum": "Kuvvetlerle işlem",
+   "baslik": "Aynı tabanlar çarpılırsa",
+   "adim": [
+    {
+     "yaz": "2^{3} × 2^{2} yapacağız. Kural ezberlemeyelim. Açıp yazalım, kural kendisi çıkacak."
+    },
+    {
+     "yaz": "2^{3} üç tane 2, 2^{2} iki tane 2 demek. Aralarında da çarpı var.",
      "sekil": "<svg viewBox='0 0 320 72'><rect class='c-dolu' x='74' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='87' y='32' font-size='16' text-anchor='middle'>2</text><rect class='c-dolu' x='104' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='117' y='32' font-size='16' text-anchor='middle'>2</text><rect class='c-dolu' x='134' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='147' y='32' font-size='16' text-anchor='middle'>2</text><text class='c-yazi' x='117' y='62' font-size='15' text-anchor='middle'>2<tspan font-size='11' dy='-7'>3</tspan></text><text class='c-yazi' x='172' y='33' font-size='18' text-anchor='middle'>×</text><rect class='c-dolu2' x='186' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='199' y='32' font-size='16' text-anchor='middle'>2</text><rect class='c-dolu2' x='216' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='229' y='32' font-size='16' text-anchor='middle'>2</text><text class='c-yazi' x='214' y='62' font-size='15' text-anchor='middle'>2<tspan font-size='11' dy='-7'>2</tspan></text></svg>"
     },
     {
-     "yaz": "Say: çarpılan toplam 5 tane 2 var. Demek ki 2^{3} × 2^{2} = 2^{5}. **Üsleri topladık**, çünkü 2’leri saydık. Taban hâlâ 2."
+     "yaz": "Hepsini yan yana yazıp sayalım.",
+     "satir": [
+      "2 × 2 × 2 × 2 × 2",
+      "5 tane 2 var",
+      "yani 2^{5}"
+     ]
     },
     {
-     "yaz": "İki uyarı. Tabanlar aynı değilse bu yol çalışmaz: 2^{3} × 3^{2} için üsler toplanmaz. Araya **+** gelirse de çalışmaz: 2^{3} + 2^{2} = 8 + 4 = 12, 2^{5} değil."
+     "yaz": "Üç taneye iki tane daha ekledik: 3 + 2 = 5. Demek ki tabanlar aynıysa çarparken **üsler toplanır**, taban aynı kalır."
+    },
+    {
+     "yaz": "Birlikte: 7^{4} × 7^{5}",
+     "satir": [
+      "tabanlar aynı mı? Evet, 7",
+      "üsleri topla: 4 + 5 = 9",
+      "sonuç: 7^{9}"
+     ]
+    },
+    {
+     "yaz": "Üssü yazılmayan sayının üssü 1’di. O yüzden 3 × 3^{4} = 3^{1} × 3^{4} = 3^{5}"
     }
    ],
    "soru": {
@@ -298,49 +995,150 @@
     ],
     "dogru": 1,
     "neden": [
-     "Üsler doğru toplanmış ama taban da çarpılmış. Yan yana duranlar hâlâ 5.",
+     "Üsler doğru toplanmış. Ama taban değişmez: yan yana duranlar hâlâ 5.",
      null,
-     "Üsler çarpılmış. Dört tane 5 ile iki tane 5’i yan yana diz ve say."
+     "Üsler çarpılmış. Dört tane 5’in yanına iki tane 5 koy ve say."
     ],
-    "evet": "Evet: 4 + 2 = 6 tane 5 çarpılıyor."
+    "evet": "Evet: 4 + 2 = 6 tane 5 var."
    },
    "yine": [
     {
-     "yaz": "Taşları yan yana dizelim. Hepsinde 3 yazıyor ve aralarında hep **çarpı** var: 4 taş, sonra 3 taş daha.",
+     "yaz": "Taşları dizelim. Hepsinde 3 yazıyor.",
      "sekil": "<svg viewBox='0 0 320 72'><rect class='c-dolu' x='44' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='57' y='32' font-size='16' text-anchor='middle'>3</text><rect class='c-dolu' x='74' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='87' y='32' font-size='16' text-anchor='middle'>3</text><rect class='c-dolu' x='104' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='117' y='32' font-size='16' text-anchor='middle'>3</text><rect class='c-dolu' x='134' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='147' y='32' font-size='16' text-anchor='middle'>3</text><text class='c-yazi' x='102' y='62' font-size='15' text-anchor='middle'>3<tspan font-size='11' dy='-7'>4</tspan></text><text class='c-yazi' x='172' y='33' font-size='18' text-anchor='middle'>×</text><rect class='c-dolu2' x='186' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='199' y='32' font-size='16' text-anchor='middle'>3</text><rect class='c-dolu2' x='216' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='229' y='32' font-size='16' text-anchor='middle'>3</text><rect class='c-dolu2' x='246' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='259' y='32' font-size='16' text-anchor='middle'>3</text><text class='c-yazi' x='229' y='62' font-size='15' text-anchor='middle'>3<tspan font-size='11' dy='-7'>3</tspan></text></svg>"
     },
     {
-     "yaz": "Taşın üstündeki sayı değişmedi, yalnız çarpılan taş sayısı arttı: 3^{4} × 3^{3} = 3^{7}"
+     "yaz": "Say: 7 taş. Üstlerindeki sayı değişti mi? Hayır, hâlâ 3. Sonuç 3^{7}."
     }
    ],
    "soru2": {
-    "kok": "2^{4} + 2^{4} kaça eşittir?",
+    "kok": "2^{6} × 2 hangisine eşittir?",
     "sik": [
-     "2^{8}",
-     "32",
-     "16"
+     "2^{6}",
+     "4^{6}",
+     "2^{7}"
     ],
-    "dogru": 1,
+    "dogru": 2,
     "neden": [
-     "Üsler ancak çarpmada toplanır. Burada artı var: 16 + 16.",
-     null,
-     "2^{4} = 16. Ondan iki tane var."
+     "Sondaki 2 de bir tane 2. Altı tanenin yanına bir tane daha geldi.",
+     "Taban değişmez. Altı tane 2’ye bir tane 2 daha eklendi.",
+     null
     ],
-    "evet": "Evet: arada + var, o yüzden hesapladık: 16 + 16 = 32."
+    "evet": "Evet: 6 + 1 = 7 tane 2."
    }
   },
   {
-   "baslik": "Bölerken sil",
+   "bolum": "Kuvvetlerle işlem",
+   "baslik": "Kural ne zaman çalışmaz?",
    "adim": [
     {
-     "yaz": "2^{5} ÷ 2^{3} yazalım. Alttaki her 2, üstteki bir 2’yi götürür. Geriye 2 tane 2 kalır: 2^{2}. **Üsleri çıkardık**: 5 − 3 = 2",
+     "yaz": "Üsleri toplamak için iki şart var: **tabanlar aynı** olacak ve aralarında **çarpı** olacak."
+    },
+    {
+     "yaz": "Tabanlar farklıysa: 2^{3} × 3^{2}. Üsler toplanmaz, ayrı ayrı hesapla.",
+     "satir": [
+      "2^{3} = 8",
+      "3^{2} = 9",
+      "8 × 9 = 72"
+     ]
+    },
+    {
+     "yaz": "Arada artı varsa: 2^{3} + 2^{2}. Tabanlar aynı ama yine toplanmaz. Hesapla.",
+     "satir": [
+      "2^{3} = 8",
+      "2^{2} = 4",
+      "8 + 4 = 12"
+     ]
+    },
+    {
+     "yaz": "2^{5} ise 32 eder. 12 ile 32 aynı değil. Yani artıda üsleri toplayan **yanlış** bulur."
+    },
+    {
+     "yaz": "Aynı sayıdan birkaç tane varsa kısa yol olur: 2^{4} + 2^{4}",
+     "satir": [
+      "iki tane 2^{4} var: 2 × 2^{4}",
+      "2 = 2^{1}: 2^{1} × 2^{4}",
+      "üsleri topla: 2^{5}"
+     ]
+    },
+    {
+     "yaz": "Bu, taban da 2 olduğu için oldu. 3^{4} + 3^{4} = 2 × 3^{4}. Burada 2 ile 3 farklı taban, **birleşmez**, öyle kalır."
+    }
+   ],
+   "soru": {
+    "kok": "3^{2} + 3^{1} kaç eder?",
+    "sik": [
+     "27",
+     "12",
+     "9"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Üsler toplanıp 3^{3} yapılmış. Arada artı var, ayrı ayrı hesapla: 9 ve 3.",
+     null,
+     "9, yalnız 3^{2}. Yanına 3^{1} = 3 gelecek."
+    ],
+    "evet": "Evet: 9 + 3 = 12."
+   },
+   "yine": [
+    {
+     "yaz": "Taş örneğine dön. Taşlar yan yana **çarpılıyordu**, o yüzden sayıp tek üs yazabildik. Artıda taşlar birleşmez."
+    },
+    {
+     "yaz": "Artı görünce hep aynı iş:",
+     "satir": [
+      "her birini ayrı hesapla",
+      "sonra topla"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "2^{3} + 2^{3} kaç eder?",
+    "sik": [
+     "64",
+     "16",
+     "12"
+    ],
+    "dogru": 1,
+    "neden": [
+     "2^{6} yapılmış. Arada artı var: 8 + 8.",
+     null,
+     "2^{3}, 6 değil 8’dir. 8 + 8 yap."
+    ],
+    "evet": "Evet: 8 + 8 = 16."
+   }
+  },
+  {
+   "bolum": "Kuvvetlerle işlem",
+   "baslik": "Aynı tabanlar bölünürse",
+   "adim": [
+    {
+     "yaz": "Bölme, kesir çizgisiyle de yazılır: 6 ÷ 2 = {{6|2}}. Üstteki sayıya **pay**, alttakine **payda** denir."
+    },
+    {
+     "yaz": "6’yı 2 × 3 diye yaz: {{2 × 3|2}}. 2 ile çarpıp 2’ye bölersen başa dönersin, 3 kalır. Yani üstte ve altta **çarpılan** aynı sayıyı çizebilirsin."
+    },
+    {
+     "yaz": "2^{5} ÷ 2^{3} için üste beş tane 2, alta üç tane 2 yaz. Eşleri çiz.",
      "sekil": "<svg viewBox='0 0 320 102'><text class='c-yazi' x='26' y='30' font-size='12' text-anchor='middle'>pay</text><rect class='c-dolu' x='56' y='8' width='32' height='32' rx='5'/><text class='c-yazi' x='72' y='30' font-size='16' text-anchor='middle'>2</text><rect class='c-dolu' x='98' y='8' width='32' height='32' rx='5'/><text class='c-yazi' x='114' y='30' font-size='16' text-anchor='middle'>2</text><rect class='c-dolu' x='140' y='8' width='32' height='32' rx='5'/><text class='c-yazi' x='156' y='30' font-size='16' text-anchor='middle'>2</text><rect class='c-dolu' x='182' y='8' width='32' height='32' rx='5'/><text class='c-yazi' x='198' y='30' font-size='16' text-anchor='middle'>2</text><rect class='c-dolu' x='224' y='8' width='32' height='32' rx='5'/><text class='c-yazi' x='240' y='30' font-size='16' text-anchor='middle'>2</text><line class='c-cizgi' x1='48' y1='50' x2='272' y2='50'/><text class='c-yazi' x='26' y='80' font-size='12' text-anchor='middle'>payda</text><rect class='c-dolu2' x='56' y='60' width='32' height='32' rx='5'/><text class='c-yazi' x='72' y='82' font-size='16' text-anchor='middle'>2</text><line class='c-vurgu' x1='54' y1='96' x2='90' y2='4'/><rect class='c-dolu2' x='98' y='60' width='32' height='32' rx='5'/><text class='c-yazi' x='114' y='82' font-size='16' text-anchor='middle'>2</text><line class='c-vurgu' x1='96' y1='96' x2='132' y2='4'/><rect class='c-dolu2' x='140' y='60' width='32' height='32' rx='5'/><text class='c-yazi' x='156' y='82' font-size='16' text-anchor='middle'>2</text><line class='c-vurgu' x1='138' y1='96' x2='174' y2='4'/><text class='c-yazi' x='214' y='82' font-size='13' text-anchor='middle'>2 tane kaldı</text></svg>"
     },
     {
-     "yaz": "Alttaki daha çoksa? 2^{3} ÷ 2^{5}: üstte hiç 2 kalmaz, altta iki tane kalır: {{1|2^{2}}}. Çıkarma da aynısını söyler: 3’ten 5 adım geri git (2, 1, 0, −1, −2): 2^{−2}"
+     "yaz": "Ne kaldı, bakalım.",
+     "satir": [
+      "üstte 5 tane vardı",
+      "3 tanesi gitti",
+      "2 tane kaldı: 2^{2} = 4"
+     ]
     },
     {
-     "yaz": "Üs eksi olsa da kural değişmez. 5^{−2} × 5^{6} için topla: −2 + 6 = 4, sonuç 5^{4}"
+     "yaz": "5 − 3 = 2 yaptık. Demek ki tabanlar aynıysa bölerken **üsler çıkarılır**, taban aynı kalır."
+    },
+    {
+     "yaz": "Birlikte: 7^{9} ÷ 7^{4}",
+     "satir": [
+      "tabanlar aynı mı? Evet, 7",
+      "üsleri çıkar: 9 − 4 = 5",
+      "sonuç: 7^{5}"
+     ]
     }
    ],
    "soru": {
@@ -352,21 +1150,238 @@
     ],
     "dogru": 1,
     "neden": [
-     "Üsler bölünmüş. Alttaki iki tane 3, üstteki iki tane 3’ü götürür: 6 − 2.",
+     "Üsler bölünmüş. Altı tane 3’ten iki tanesini sil, kaç kaldı?",
      null,
      "Tabanlar da bölünmüş. Geriye kalanlar hâlâ 3."
     ],
-    "evet": "Evet: 6 tane 3’ten 2’si gitti, 4 tane kaldı."
+    "evet": "Evet: 6 tane 3’ten 2’si gitti, 4 kaldı."
    },
    "yine": [
     {
-     "yaz": "Kesir gibi yaz: üstte 3 × 3 × 3 × 3, altta 3 × 3. Alttaki her 3 için üstten bir 3 sil. Üstte 3 × 3 kalır."
+     "yaz": "Açıp silelim: 3^{4} ÷ 3^{2}",
+     "satir": [
+      "üst: 3 × 3 × 3 × 3",
+      "alt: 3 × 3",
+      "altta iki tane var, üstten iki tane sil",
+      "üstte 3 × 3 kaldı: 3^{2}"
+     ]
     },
     {
-     "yaz": "Yani 3^{4} ÷ 3^{2} = 3^{2}. Kaç tane kaldığını bulmak için çıkarırsın: 4 − 2"
+     "yaz": "Silmek eksiltmektir: 4 − 2 = 2."
     }
    ],
    "soru2": {
+    "kok": "{{10^{7}|10^{3}}} hangisine eşittir?",
+    "sik": [
+     "10^{10}",
+     "10^{4}",
+     "1^{4}"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Üsler toplanmış, o çarpmanın kuralı. Bölerken çıkar.",
+     null,
+     "Taban aynı kalır: 10. Yalnız üsler çıkarılır."
+    ],
+    "evet": "Evet: 7 − 3 = 4."
+   }
+  },
+  {
+   "bolum": "Kuvvetlerle işlem",
+   "baslik": "Yarısı, çeyreği, iki katı",
+   "adim": [
+    {
+     "yaz": "Sınavda çok çıkar: “2^{10}’un yarısı kaçtır?” Akla hemen 2^{5} gelir. Yanlış. Bakalım neden."
+    },
+    {
+     "yaz": "Yarısını almak **2’ye bölmektir**.",
+     "satir": [
+      "2^{10} ÷ 2",
+      "2 = 2^{1}: 2^{10} ÷ 2^{1}",
+      "üsleri çıkar: 10 − 1 = 9",
+      "sonuç: 2^{9}"
+     ]
+    },
+    {
+     "yaz": "Üs yarıya inmedi, yalnız **1 azaldı**. Küçük sayıyla dene: 2^{3} = 8. Yarısı 4, yani 2^{2}."
+    },
+    {
+     "yaz": "Çeyreği almak 4’e bölmektir.",
+     "satir": [
+      "4 = 2^{2}",
+      "2^{10} ÷ 2^{2} = 2^{8}"
+     ]
+    },
+    {
+     "yaz": "İki katı ise 2 ile çarpmaktır.",
+     "satir": [
+      "2^{10} × 2^{1}",
+      "üsleri topla: 2^{11}"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "2^{20}’nin yarısı hangisidir?",
+    "sik": [
+     "2^{10}",
+     "2^{19}",
+     "1^{20}"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Üs yarıya bölünmüş. Sayıyı 2’ye bölmek, bir tane 2 eksiltmektir.",
+     null,
+     "Taban bölünmüş. Taban 2 kalır, yirmi tane 2’den biri gider."
+    ],
+    "evet": "Evet: bir tane 2 gitti, 19 tane kaldı."
+   },
+   "yine": [
+    {
+     "yaz": "Kâğıt katlamayı hatırla. Her katlayış iki katına çıkarıyordu. Yarısına dönmek için **bir kat** açarsın, katların yarısını değil.",
+     "sekil": "<svg viewBox='0 0 320 134'><text class='c-yazi' x='44' y='24' font-size='13' text-anchor='middle'>düz kâğıt</text><rect class='c-dolu2' x='8' y='96' width='72' height='6' rx='1'/><text class='c-yazi' x='44' y='124' font-size='15' text-anchor='middle'>1 kat</text><text class='c-yazi' x='124' y='24' font-size='13' text-anchor='middle'>1. katlama</text><rect class='c-dolu2' x='106' y='96' width='36' height='6' rx='1'/><rect class='c-dolu' x='106' y='89' width='36' height='6' rx='1'/><text class='c-yazi' x='124' y='124' font-size='15' text-anchor='middle'>2 kat</text><text class='c-yazi' x='204' y='24' font-size='13' text-anchor='middle'>2. katlama</text><rect class='c-dolu2' x='195' y='96' width='18' height='6' rx='1'/><rect class='c-dolu' x='195' y='89' width='18' height='6' rx='1'/><rect class='c-dolu2' x='195' y='82' width='18' height='6' rx='1'/><rect class='c-dolu' x='195' y='75' width='18' height='6' rx='1'/><text class='c-yazi' x='204' y='124' font-size='15' text-anchor='middle'>4 kat</text><text class='c-yazi' x='284' y='24' font-size='13' text-anchor='middle'>3. katlama</text><rect class='c-dolu2' x='278' y='96' width='12' height='6' rx='1'/><rect class='c-dolu' x='278' y='89' width='12' height='6' rx='1'/><rect class='c-dolu2' x='278' y='82' width='12' height='6' rx='1'/><rect class='c-dolu' x='278' y='75' width='12' height='6' rx='1'/><rect class='c-dolu2' x='278' y='68' width='12' height='6' rx='1'/><rect class='c-dolu' x='278' y='61' width='12' height='6' rx='1'/><rect class='c-dolu2' x='278' y='54' width='12' height='6' rx='1'/><rect class='c-dolu' x='278' y='47' width='12' height='6' rx='1'/><text class='c-yazi' x='284' y='124' font-size='15' text-anchor='middle'>8 kat</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "2^{6}’nın iki katı hangisidir?",
+    "sik": [
+     "2^{12}",
+     "4^{6}",
+     "2^{7}"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Üs iki katına çıkmış. Sayıyı 2 ile çarpmak, bir tane 2 eklemektir.",
+     "Taban iki katına çıkmış. Taban 2 kalır.",
+     null
+    ],
+    "evet": "Evet: bir tane 2 eklendi."
+   }
+  },
+  {
+   "bolum": "Kuvvetlerle işlem",
+   "baslik": "Eksi sayılarla toplama, çıkarma",
+   "adim": [
+    {
+     "yaz": "Az sonra üslerde 3 − 5 gibi işlemler çıkacak. Önce onu hatırlayalım. Bir sayı doğrusu çiz: sıfırın solu eksi, sağı artı."
+    },
+    {
+     "yaz": "Kural: **toplarken sağa**, **çıkarırken sola** yürü."
+    },
+    {
+     "yaz": "3 − 5 için 3’te dur, 5 adım sola git.",
+     "satir": [
+      "2, 1, 0, −1, −2",
+      "sonuç: −2"
+     ]
+    },
+    {
+     "yaz": "−2 + 6 için −2’de dur, 6 adım sağa git.",
+     "satir": [
+      "−1, 0, 1, 2, 3, 4",
+      "sonuç: 4"
+     ]
+    },
+    {
+     "yaz": "İki eksi toplanırsa borç gibi düşün: −2 + (−3)",
+     "satir": [
+      "2 lira borcun vardı",
+      "3 lira borç daha geldi",
+      "5 lira borç: −5"
+     ]
+    },
+    {
+     "yaz": "En şaşırtanı: 3 − (−2). Eksi sayıyı **çıkarırken** yön ters döner, sağa yürürsün.",
+     "satir": [
+      "3 + 2",
+      "sonuç: 5"
+     ]
+    },
+    {
+     "yaz": "Bu yalnız iki eksi **yan yana** gelince olur. −3 − 2’de yan yana değiller. Orada sola yürürsün: −5"
+    }
+   ],
+   "soru": {
+    "kok": "2 − 6 kaç eder?",
+    "sik": [
+     "4",
+     "−4",
+     "−8"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Sıra ters olmuş. 2’de dur, 6 adım sola git: sıfırı geçersin.",
+     null,
+     "2 artıydı. 2’den başla, −2’den değil."
+    ],
+    "evet": "Evet: 1, 0, −1, −2, −3, −4."
+   },
+   "yine": [
+    {
+     "yaz": "Asansörü düşün. 2. kattasın, 6 kat aşağı iniyorsun. Zemin 0. Bodrum katlar −1, −2… Kaçıncı kattasın?"
+    },
+    {
+     "yaz": "1, 0, −1, −2, −3, −4. Bodrumun 4. katındasın: −4"
+    }
+   ],
+   "soru2": {
+    "kok": "4 − (−1) kaç eder?",
+    "sik": [
+     "3",
+     "5",
+     "−5"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Eksi sayıyı çıkarırken yön ters döner. Yan yana iki eksi artı olur: 4 + 1.",
+     null,
+     "Büyüklük doğru, işaret değil. 4’ten 1 adım sağa git."
+    ],
+    "evet": "Evet: 4 + 1 = 5."
+   }
+  },
+  {
+   "bolum": "Kuvvetlerle işlem",
+   "baslik": "Üsler eksiyken de aynı",
+   "adim": [
+    {
+     "yaz": "Ya altta daha çok varsa? 2^{3} ÷ 2^{5}. Üstte üç tane, altta beş tane 2 var."
+    },
+    {
+     "yaz": "Silelim.",
+     "satir": [
+      "üstteki 3 tanenin hepsi gitti, yerinde 1 kaldı",
+      "altta 2 tane 2 kaldı",
+      "sonuç: {{1|2^{2}}} = {{1|4}}"
+     ]
+    },
+    {
+     "yaz": "Kuralla da aynısı çıkar.",
+     "satir": [
+      "üsleri çıkar: 3 − 5 = −2",
+      "2^{−2} = {{1|4}}"
+     ]
+    },
+    {
+     "yaz": "Kural hiç değişmiyor: çarparken üsleri **topla**, bölerken **çıkar**."
+    },
+    {
+     "yaz": "Birlikte: 5^{−2} × 5^{6}",
+     "satir": [
+      "üsleri topla: −2 + 6",
+      "−2’den 6 adım sağa: 4",
+      "sonuç: 5^{4}"
+     ]
+    },
+    {
+     "yaz": "Dikkat isteyen: 5^{3} ÷ 5^{−2}",
+     "satir": [
+      "üsleri çıkar: 3 − (−2)",
+      "iki eksi yan yana, artı olur: 3 + 2 = 5",
+      "sonuç: 5^{5}"
+     ]
+    }
+   ],
+   "soru": {
     "kok": "5^{3} ÷ 5^{4} hangisine eşittir?",
     "sik": [
      "5^{−1}",
@@ -376,27 +1391,79 @@
     "dogru": 0,
     "neden": [
      null,
-     "Sıra önemli: üstteki üsten alttakini çıkar. 3 − 4 = −1",
-     "Üsler toplanmış, o çarpmanın kuralı. Bölmede çıkar: 3 − 4"
+     "Sıra önemli. Öndekinden sonrakini çıkar: 3 − 4.",
+     "Üsler toplanmış. Bölmede çıkarılır: 3 − 4."
     ],
     "evet": "Evet: 3 − 4 = −1, yani beşte bir."
+   },
+   "yine": [
+    {
+     "yaz": "Sayı doğrusunda yürü gibi düşün. Çıkarmak sola yürümektir. 3’ten 4 adım sola: 2, 1, 0, −1."
+    },
+    {
+     "yaz": "2^{−3} × 2^{5} için toplamaktır, sağa yürü.",
+     "satir": [
+      "−3’ten 5 adım sağa",
+      "−2, −1, 0, 1, 2",
+      "sonuç: 2^{2}"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "2^{4} ÷ 2^{−1} hangisine eşittir?",
+    "sik": [
+     "2^{3}",
+     "2^{5}",
+     "2^{−4}"
+    ],
+    "dogru": 1,
+    "neden": [
+     "4 − 1 yapılmış. Ama üs −1: 4 − (−1). İki eksi yan yana, artı olur.",
+     null,
+     "Üsler çarpılmış. Bölerken çıkarılır: 4 − (−1)."
+    ],
+    "evet": "Evet: 4 − (−1) = 4 + 1 = 5."
    }
   },
   {
-   "baslik": "Paket içinde paket",
+   "bolum": "Kuvvetlerle işlem",
+   "baslik": "Üssün de üssü varsa",
    "adim": [
     {
-     "yaz": "(2^{3})^{2} ne demek? Parantezin içi bir paket: üç tane 2. Dışarıdaki üs “bu paketten 2 tane çarp” diyor.",
+     "yaz": "(2^{3})^{2} ne demek? Parantezin içini bir **paket** say. Pakette üç tane 2 var."
+    },
+    {
+     "yaz": "Dışarıdaki 2 “bu paketten iki tane yaz ve çarp” diyor.",
      "sekil": "<svg viewBox='0 0 320 72'><rect class='c-dolu' x='59' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='72' y='32' font-size='16' text-anchor='middle'>2</text><rect class='c-dolu' x='89' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='102' y='32' font-size='16' text-anchor='middle'>2</text><rect class='c-dolu' x='119' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='132' y='32' font-size='16' text-anchor='middle'>2</text><text class='c-yazi' x='102' y='62' font-size='15' text-anchor='middle'>1. paket</text><text class='c-yazi' x='157' y='33' font-size='18' text-anchor='middle'>×</text><rect class='c-dolu2' x='171' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='184' y='32' font-size='16' text-anchor='middle'>2</text><rect class='c-dolu2' x='201' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='214' y='32' font-size='16' text-anchor='middle'>2</text><rect class='c-dolu2' x='231' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='244' y='32' font-size='16' text-anchor='middle'>2</text><text class='c-yazi' x='214' y='62' font-size='15' text-anchor='middle'>2. paket</text></svg>"
     },
     {
-     "yaz": "2 pakette 3’er tane 2 var: 2 × 3 = 6 tane. (2^{3})^{2} = 2^{6}. Üsleri **çarptık**. Üs eksi olsa da aynı: (2^{−3})^{2} = 2^{−6}"
+     "yaz": "Sayalım.",
+     "satir": [
+      "2 paket var",
+      "her pakette 3 tane 2",
+      "2 × 3 = 6 tane 2: 2^{6}"
+     ]
     },
     {
-     "yaz": "Bu fikir farklı görünen tabanları **eşitler**. 8 aslında bir paket: 8 = 2^{3}. Öyleyse 8^{4} = (2^{3})^{4} = 2^{12}. Sınavda en çok bu işe yarar."
+     "yaz": "Demek ki üssün üssü varsa **üsler çarpılır**."
     },
     {
-     "yaz": "Karıştırma: 2^{3} × 2^{2} iki ayrı gruptu, üsleri topladık. (2^{3})^{2} aynı paketin tekrarı, üsleri çarptık."
+     "yaz": "Birlikte: (5^{4})^{3}",
+     "satir": [
+      "3 paket, her birinde 4 tane 5",
+      "4 × 3 = 12",
+      "sonuç: 5^{12}"
+     ]
+    },
+    {
+     "yaz": "Üs eksi de olsa aynı: (2^{−3})^{2}",
+     "satir": [
+      "−3 × 2 = −6",
+      "sonuç: 2^{−6}"
+     ]
+    },
+    {
+     "yaz": "Şununla karıştırma: 2^{3} × 2^{2} yan yana iki sayı, üsleri **topla**. (2^{3})^{2} üst üste iki üs, üsleri **çarp**."
     }
    ],
    "soru": {
@@ -410,20 +1477,77 @@
     "neden": [
      "Üsler toplanmış. Burada 4 paket var, her birinde iki tane 5.",
      null,
-     "Dört tane 2 çarpılıp 16 bulunmuş. 4 paket, her pakette 2 tane: 4 × 2"
+     "4 paket × 2 tane kaç eder? Bir daha çarp."
     ],
-    "evet": "Evet: 4 paket × 2 tane = 8 tane 5."
+    "evet": "Evet: 4 paket, her birinde 2 tane: 8."
    },
    "yine": [
     {
-     "yaz": "Paketleri açıp yazalım: (3^{4})^{2} = 3^{4} × 3^{4}. Bunu biliyorsun, üsleri topla: 4 + 4 = 8, sonuç 3^{8}"
+     "yaz": "Paketleri açıp yazalım: (3^{4})^{2}",
+     "satir": [
+      "3^{4} × 3^{4}",
+      "çarpmada üsler toplanır: 4 + 4 = 8",
+      "3^{8}"
+     ]
     },
     {
-     "yaz": "Toplamak yerine kısadan git: 2 tane 4, yani 2 × 4 = 8. Çarpma buradan geliyor."
+     "yaz": "4 + 4 demek 2 tane 4 demek: 2 × 4. Çarpma buradan geliyor."
     }
    ],
    "soru2": {
-    "kok": "9^{2} hangisine eşittir? (9 = 3^{2})",
+    "kok": "(7^{3})^{3} hangisine eşittir?",
+    "sik": [
+     "7^{6}",
+     "7^{9}",
+     "7^{27}"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Üsler toplanmış. 3 paket var, her birinde 3 tane 7.",
+     null,
+     "3 × 3 = 9 eder. 3 paket, her birinde 3 tane."
+    ],
+    "evet": "Evet: 3 × 3 = 9 tane 7."
+   }
+  },
+  {
+   "bolum": "Kuvvetlerle işlem",
+   "baslik": "Farklı tabanları aynı yapmak",
+   "adim": [
+    {
+     "yaz": "8 × 2^{4} sorulsa? Tabanlar farklı görünüyor: 8 ve 2. Ama 8’in içinde 2’ler saklı."
+    },
+    {
+     "yaz": "8 = 2 × 2 × 2, yani 8 = 2^{3}. En çok çıkanlar bunlar. Şimdilik buraya bak; sınavda tablo olmayacak, o güne kadar aklında kalsınlar.",
+     "sekil": "<svg viewBox='0 0 320 342'><rect class='c-dolu' x='60' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='105' y='26.5' font-size='14' text-anchor='middle'>sayı</text><rect class='c-dolu' x='150' y='6' width='110' height='30' rx='0'/><text class='c-yazi' x='205' y='26.5' font-size='14' text-anchor='middle'>üslü hâli</text><rect class='c-cizgi' x='60' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='105' y='56.5' font-size='14' text-anchor='middle'>4</text><rect class='c-cizgi' x='150' y='36' width='110' height='30' rx='0'/><text class='c-yazi' x='205' y='56.5' font-size='14' text-anchor='middle'>2²</text><rect class='c-cizgi' x='60' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='105' y='86.5' font-size='14' text-anchor='middle'>8</text><rect class='c-cizgi' x='150' y='66' width='110' height='30' rx='0'/><text class='c-yazi' x='205' y='86.5' font-size='14' text-anchor='middle'>2³</text><rect class='c-cizgi' x='60' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='105' y='116.5' font-size='14' text-anchor='middle'>16</text><rect class='c-cizgi' x='150' y='96' width='110' height='30' rx='0'/><text class='c-yazi' x='205' y='116.5' font-size='14' text-anchor='middle'>2⁴</text><rect class='c-cizgi' x='60' y='126' width='90' height='30' rx='0'/><text class='c-yazi' x='105' y='146.5' font-size='14' text-anchor='middle'>32</text><rect class='c-cizgi' x='150' y='126' width='110' height='30' rx='0'/><text class='c-yazi' x='205' y='146.5' font-size='14' text-anchor='middle'>2⁵</text><rect class='c-cizgi' x='60' y='156' width='90' height='30' rx='0'/><text class='c-yazi' x='105' y='176.5' font-size='14' text-anchor='middle'>64</text><rect class='c-cizgi' x='150' y='156' width='110' height='30' rx='0'/><text class='c-yazi' x='205' y='176.5' font-size='14' text-anchor='middle'>2⁶</text><rect class='c-cizgi' x='60' y='186' width='90' height='30' rx='0'/><text class='c-yazi' x='105' y='206.5' font-size='14' text-anchor='middle'>9</text><rect class='c-cizgi' x='150' y='186' width='110' height='30' rx='0'/><text class='c-yazi' x='205' y='206.5' font-size='14' text-anchor='middle'>3²</text><rect class='c-cizgi' x='60' y='216' width='90' height='30' rx='0'/><text class='c-yazi' x='105' y='236.5' font-size='14' text-anchor='middle'>27</text><rect class='c-cizgi' x='150' y='216' width='110' height='30' rx='0'/><text class='c-yazi' x='205' y='236.5' font-size='14' text-anchor='middle'>3³</text><rect class='c-cizgi' x='60' y='246' width='90' height='30' rx='0'/><text class='c-yazi' x='105' y='266.5' font-size='14' text-anchor='middle'>81</text><rect class='c-cizgi' x='150' y='246' width='110' height='30' rx='0'/><text class='c-yazi' x='205' y='266.5' font-size='14' text-anchor='middle'>3⁴</text><rect class='c-cizgi' x='60' y='276' width='90' height='30' rx='0'/><text class='c-yazi' x='105' y='296.5' font-size='14' text-anchor='middle'>25</text><rect class='c-cizgi' x='150' y='276' width='110' height='30' rx='0'/><text class='c-yazi' x='205' y='296.5' font-size='14' text-anchor='middle'>5²</text><rect class='c-cizgi' x='60' y='306' width='90' height='30' rx='0'/><text class='c-yazi' x='105' y='326.5' font-size='14' text-anchor='middle'>125</text><rect class='c-cizgi' x='150' y='306' width='110' height='30' rx='0'/><text class='c-yazi' x='205' y='326.5' font-size='14' text-anchor='middle'>5³</text></svg>"
+    },
+    {
+     "yaz": "Birlikte: 8 × 2^{4}",
+     "satir": [
+      "8 yerine 2^{3} yaz: 2^{3} × 2^{4}",
+      "üsleri topla: 3 + 4 = 7",
+      "sonuç: 2^{7}"
+     ]
+    },
+    {
+     "yaz": "Bir adım zoru: 8^{4} kaç tane 2’dir?",
+     "satir": [
+      "8 yerine 2^{3} yaz, parantezi unutma: (2^{3})^{4}",
+      "üsleri çarp: 3 × 4 = 12",
+      "sonuç: 2^{12}"
+     ]
+    },
+    {
+     "yaz": "Tabloyu unutursan sayıyı hep aynı sayıya **böl**. Önce 2’yi dene, bölünmezse 3’ü, sonra 5’i.",
+     "satir": [
+      "81: 2’ye bölünmez, 3’ü dene",
+      "81 → 27 → 9 → 3 → 1",
+      "4 kez böldün: 81 = 3^{4}"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "9^{2} hangisine eşittir?",
     "sik": [
      "3^{4}",
      "3^{2}",
@@ -432,24 +1556,152 @@
     "dogru": 0,
     "neden": [
      null,
-     "3^{2} yalnız bir tane 9 eder. Burada 9’dan iki tane var.",
-     "9, 3 × 2 değil; 9 = 3 × 3, yani 3^{2}."
+     "3^{2} yalnız bir tane 9 eder. Burada iki tane 9 var.",
+     "9 = 3 × 3, yani 3^{2}. 3 × 2 değil."
     ],
-    "evet": "Evet: 9^{2} = (3^{2})^{2} = 3^{4}."
+    "evet": "Evet: (3^{2})^{2} = 3^{4}."
+   },
+   "yine": [
+    {
+     "yaz": "Açarak gidelim: 9^{2}",
+     "satir": [
+      "9 × 9",
+      "her 9’u aç: 3 × 3 × 3 × 3",
+      "4 tane 3: 3^{4}"
+     ]
+    },
+    {
+     "yaz": "Kısa yol da aynı yere çıkar: (3^{2})^{2}, üsleri çarp, 2 × 2 = 4."
+    }
+   ],
+   "soru2": {
+    "kok": "4 × 2^{5} hangisine eşittir?",
+    "sik": [
+     "8^{5}",
+     "2^{7}",
+     "2^{10}"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Tabanlar çarpılmış. Önce 4 yerine 2^{2} yaz.",
+     null,
+     "Yan yana iki sayı var, üsler toplanır: 2 + 5."
+    ],
+    "evet": "Evet: 2^{2} × 2^{5} = 2^{7}."
    }
   },
   {
-   "baslik": "Üsler aynıysa tabanlar birleşir",
+   "bolum": "Kuvvetlerle işlem",
+   "baslik": "Hangisi daha büyük?",
    "adim": [
     {
-     "yaz": "2^{3} × 5^{3} için üç tane 2 ve üç tane 5 var. Onları **eşleştir**: her çift 2 × 5 = 10 eder.",
+     "yaz": "2^{10} mu büyük, 8^{3} mü? Tabanlar farklıyken göz kararı bakmak yanıltır."
+    },
+    {
+     "yaz": "Önce **tabanları aynı yap**.",
+     "satir": [
+      "8 = 2^{3}",
+      "8^{3} = (2^{3})^{3} = 2^{9}",
+      "şimdi 2^{10} ile 2^{9}’a bak"
+     ]
+    },
+    {
+     "yaz": "Hangisinde daha çok 2 çarpılmış? 2^{10}’da. Taban 1’den büyük ve aynıysa **üssü büyük olan büyüktür**."
+    },
+    {
+     "yaz": "Üsler eksi olunca da aynı: 2^{−2} ile 2^{−3}",
+     "satir": [
+      "−2, −3’ten büyüktür",
+      "yani 2^{−2} büyük",
+      "kontrol: çeyrek, sekizde birden büyük"
+     ]
+    },
+    {
+     "yaz": "Taban eşitlenmiyorsa **üsleri** eşitle: 2^{30} ile 3^{20}",
+     "satir": [
+      "2^{30} = (2^{3})^{10} = 8^{10}",
+      "3^{20} = (3^{2})^{10} = 9^{10}",
+      "9, 8’den büyük: 3^{20} büyük"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Hangisi en büyüktür?",
+    "sik": [
+     "4^{3}",
+     "2^{5}",
+     "8^{1}"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Hepsini 2’nin kuvveti yap. 4^{3} = 2^{6}. 5 ile 6’yı karşılaştır.",
+     "8’in kendisi 2^{3}. Taban büyük ama üs çok küçük."
+    ],
+    "evet": "Evet: 4^{3} = 2^{6}, ötekiler 2^{5} ve 2^{3}."
+   },
+   "yine": [
+    {
+     "yaz": "Küçük sayılarda hesaplayıp bakabilirsin.",
+     "satir": [
+      "4^{3} = 64",
+      "2^{5} = 32",
+      "8^{1} = 8"
+     ]
+    },
+    {
+     "yaz": "Sayılar büyüyünce hesaplamak zor olur. O zaman tabanları aynı yapıp yalnız üslere bak."
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisi en büyüktür?",
+    "sik": [
+     "3^{−4}",
+     "3^{−1}",
+     "3^{−2}"
+    ],
+    "dogru": 1,
+    "neden": [
+     "−4 en küçük üs. 3^{−4} = {{1|81}}, minicik bir parça.",
+     null,
+     "−1, −2’den büyük. {{1|3}} ile {{1|9}}’u karşılaştır."
+    ],
+    "evet": "Evet: {{1|3}}, {{1|9}} ve {{1|81}}’den büyük."
+   }
+  },
+  {
+   "bolum": "Kuvvetlerle işlem",
+   "baslik": "Üsler aynı, tabanlar farklıysa",
+   "adim": [
+    {
+     "yaz": "2^{3} × 5^{3}. Tabanlar farklı ama bu kez **üsler aynı**. Bunun da kolay bir yolu var."
+    },
+    {
+     "yaz": "Üç tane 2, üç tane 5 var. Çarpmada sıra önemli değil, onları **eşleştirelim**. Her çift 2 × 5 = 10.",
      "sekil": "<svg viewBox='0 0 320 72'><rect class='c-dolu' x='48' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='61' y='32' font-size='16' text-anchor='middle'>2</text><rect class='c-dolu' x='78' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='91' y='32' font-size='16' text-anchor='middle'>5</text><text class='c-yazi' x='76' y='62' font-size='15' text-anchor='middle'>10</text><text class='c-yazi' x='116' y='33' font-size='18' text-anchor='middle'>×</text><rect class='c-dolu2' x='130' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='143' y='32' font-size='16' text-anchor='middle'>2</text><rect class='c-dolu2' x='160' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='173' y='32' font-size='16' text-anchor='middle'>5</text><text class='c-yazi' x='158' y='62' font-size='15' text-anchor='middle'>10</text><text class='c-yazi' x='198' y='33' font-size='18' text-anchor='middle'>×</text><rect class='c-dolu3' x='212' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='225' y='32' font-size='16' text-anchor='middle'>2</text><rect class='c-dolu3' x='242' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='255' y='32' font-size='16' text-anchor='middle'>5</text><text class='c-yazi' x='240' y='62' font-size='15' text-anchor='middle'>10</text></svg>"
     },
     {
-     "yaz": "Üç tane 10 oldu: 2^{3} × 5^{3} = 10^{3}. Üs aynıysa **tabanları çarp, üsse dokunma**."
+     "yaz": "Üç çift oldu.",
+     "satir": [
+      "10 × 10 × 10",
+      "yani 10^{3}",
+      "= 1000"
+     ]
     },
     {
-     "yaz": "Bölmede de öyle: 6^{5} ÷ 3^{5} = 2^{5}, çünkü 6 ÷ 3 = 2. Kısaca: taban aynıysa üslerle, üs aynıysa tabanlarla uğraş."
+     "yaz": "Demek ki üsler aynıysa **tabanlar çarpılır, üs aynı kalır**."
+    },
+    {
+     "yaz": "Bölmede de öyle: 6^{5} ÷ 3^{5}",
+     "satir": [
+      "üsler aynı: 5",
+      "tabanları böl: 6 ÷ 3 = 2",
+      "sonuç: 2^{5}"
+     ]
+    },
+    {
+     "yaz": "Kendine hep sor: **Aynı olan ne?** Aynı olana dokunma, öbürüyle işlem yap.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-dolu' x='7' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='52' y='26.5' font-size='14' text-anchor='middle'></text><rect class='c-dolu' x='97' y='6' width='108' height='30' rx='0'/><text class='c-yazi' x='151' y='26.5' font-size='14' text-anchor='middle'>çarpma</text><rect class='c-dolu' x='205' y='6' width='108' height='30' rx='0'/><text class='c-yazi' x='259' y='26.5' font-size='14' text-anchor='middle'>bölme</text><rect class='c-cizgi' x='7' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='52' y='56.5' font-size='14' text-anchor='middle'>taban aynı</text><rect class='c-cizgi' x='97' y='36' width='108' height='30' rx='0'/><text class='c-yazi' x='151' y='56.5' font-size='14' text-anchor='middle'>üsleri topla</text><rect class='c-cizgi' x='205' y='36' width='108' height='30' rx='0'/><text class='c-yazi' x='259' y='56.5' font-size='14' text-anchor='middle'>üsleri çıkar</text><rect class='c-cizgi' x='7' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='52' y='86.5' font-size='14' text-anchor='middle'>üs aynı</text><rect class='c-cizgi' x='97' y='66' width='108' height='30' rx='0'/><text class='c-yazi' x='151' y='86.5' font-size='14' text-anchor='middle'>tabanları çarp</text><rect class='c-cizgi' x='205' y='66' width='108' height='30' rx='0'/><text class='c-yazi' x='259' y='86.5' font-size='14' text-anchor='middle'>tabanları böl</text></svg>"
     }
    ],
    "soru": {
@@ -461,19 +1713,19 @@
     ],
     "dogru": 1,
     "neden": [
-     "Tabanlar doğru çarpılmış ama üsler de toplanmış. Kaç çift 4 × 5 var? Üç.",
+     "Tabanlar doğru. Ama üs aynı kalır: üç tane 4 × 5 çifti var.",
      null,
      "Tabanlar toplanmış. Her çift 4 × 5 = 20 eder."
     ],
-    "evet": "Evet: üç tane 4 × 5 çifti var, yani 20^{3}."
+    "evet": "Evet: üç çift 20, yani 20^{3}."
    },
    "yine": [
     {
-     "yaz": "Üç arkadaş, her birinin elinde bir 2 bir de 3 olsun. Her biri kendi elindekileri çarpsın: 6, 6, 6.",
+     "yaz": "Üç arkadaş var. Her birinin elinde bir 2, bir 3. Herkes kendi elindekini çarpsın: 6, 6, 6.",
      "sekil": "<svg viewBox='0 0 320 72'><rect class='c-dolu' x='48' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='61' y='32' font-size='16' text-anchor='middle'>2</text><rect class='c-dolu' x='78' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='91' y='32' font-size='16' text-anchor='middle'>3</text><text class='c-yazi' x='76' y='62' font-size='15' text-anchor='middle'>6</text><text class='c-yazi' x='116' y='33' font-size='18' text-anchor='middle'>×</text><rect class='c-dolu2' x='130' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='143' y='32' font-size='16' text-anchor='middle'>2</text><rect class='c-dolu2' x='160' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='173' y='32' font-size='16' text-anchor='middle'>3</text><text class='c-yazi' x='158' y='62' font-size='15' text-anchor='middle'>6</text><text class='c-yazi' x='198' y='33' font-size='18' text-anchor='middle'>×</text><rect class='c-dolu3' x='212' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='225' y='32' font-size='16' text-anchor='middle'>2</text><rect class='c-dolu3' x='242' y='10' width='26' height='32' rx='5'/><text class='c-yazi' x='255' y='32' font-size='16' text-anchor='middle'>3</text><text class='c-yazi' x='240' y='62' font-size='15' text-anchor='middle'>6</text></svg>"
     },
     {
-     "yaz": "Sonra üçü çarpılır: 6 × 6 × 6 = 6^{3}. Demek ki 2^{3} × 3^{3} = 6^{3}"
+     "yaz": "Şimdi üçünü çarp: 6 × 6 × 6 = 6^{3}. Demek ki 2^{3} × 3^{3} = 6^{3}"
     }
    ],
    "soru2": {
@@ -485,33 +1737,49 @@
     ],
     "dogru": 1,
     "neden": [
-     "Üsler de çıkarılmış. Üs aynıyken yalnız tabanları böl, üs kalsın.",
+     "Üsler de çıkarılmış. Aynı olana dokunma, üs 4 kalsın.",
      null,
-     "Tabanlar çıkarılmış. Bölme var: 12 ÷ 4"
+     "Tabanlar çıkarılmış. Bölme var: 12 ÷ 4."
     ],
     "evet": "Evet: 12 ÷ 4 = 3, üs 4 kaldı."
    }
   },
   {
-   "baslik": "10’un kuvvetleri virgülü yürütür",
+   "bolum": "10’un kuvvetleri",
+   "baslik": "10 ile çarpınca virgül sağa",
    "adim": [
     {
-     "yaz": "3,2’yi 10 ile çarp: 32. Bir daha: 320. Her 10, sayıyı 10 kat büyütür ve virgül **bir adım sağa** gider.",
+     "yaz": "10’un kuvvetlerinde uzun uzun çarpmaya gerek yok. Virgülü yürütmek yeter."
+    },
+    {
+     "yaz": "3,2 lirayı 10 ile çarp: 32 lira. Rakamlar aynı kaldı, virgül **bir adım sağa** gitti.",
      "sekil": "<svg viewBox='0 0 320 144'><text class='c-yazi' x='150' y='28' font-size='19' text-anchor='end'>3,2</text><text class='c-yazi' x='166' y='28' font-size='14' text-anchor='start'></text><text class='c-yazi' x='150' y='60' font-size='19' text-anchor='end'>32</text><text class='c-yazi' x='166' y='60' font-size='14' text-anchor='start'>× 10</text><text class='c-yazi' x='150' y='92' font-size='19' text-anchor='end'>320</text><text class='c-yazi' x='166' y='92' font-size='14' text-anchor='start'>× 10 × 10</text><text class='c-yazi' x='150' y='124' font-size='19' text-anchor='end'>3200</text><text class='c-yazi' x='166' y='124' font-size='14' text-anchor='start'>× 10 × 10 × 10</text></svg>"
     },
     {
-     "yaz": "3,2 × 10^{3} demek “virgülü 3 adım sağa götür” demek: 3200. Rakam bitince boş yerlere 0 yazılır."
+     "yaz": "Rakam bitince boş kalan yere **0** yazılır. 32’den sonra 320 böyle oldu."
     },
     {
-     "yaz": "Eksi üs bölmekti, yani ters yöne gider: 3,2 × 10^{−2} için virgül 2 adım **sola** gider: 0,032",
-     "sekil": "<svg viewBox='0 0 320 112'><text class='c-yazi' x='150' y='28' font-size='19' text-anchor='end'>3,2</text><text class='c-yazi' x='166' y='28' font-size='14' text-anchor='start'></text><text class='c-yazi' x='150' y='60' font-size='19' text-anchor='end'>0,32</text><text class='c-yazi' x='166' y='60' font-size='14' text-anchor='start'>÷ 10</text><text class='c-yazi' x='150' y='92' font-size='19' text-anchor='end'>0,032</text><text class='c-yazi' x='166' y='92' font-size='14' text-anchor='start'>÷ 10 ÷ 10</text></svg>"
+     "yaz": "Birlikte: 4,56 × 10^{3}",
+     "satir": [
+      "üs 3: üç adım sağa",
+      "45,6 → 456 → 4560",
+      "sonuç: 4560"
+     ]
     },
     {
-     "yaz": "Virgülü görünmeyen sayıda virgül **en sondadır**: 6 = 6,0. Sola yürütürken oradan başla."
+     "yaz": "Virgülü görünmeyen sayıda virgül **en sondadır**: 7 = 7,0"
+    },
+    {
+     "yaz": "Öyleyse 7 × 10^{4}:",
+     "satir": [
+      "üs 4: dört adım sağa",
+      "dört tane 0 gelir",
+      "sonuç: 70.000"
+     ]
     }
    ],
    "soru": {
-    "kok": "4,5 × 10^{2} kaça eşittir?",
+    "kok": "4,5 × 10^{2} kaç eder?",
     "sik": [
      "0,045",
      "4500",
@@ -519,22 +1787,68 @@
     ],
     "dogru": 2,
     "neden": [
-     "Virgül sola gitmiş. Üs artı: sayı büyümeli, virgül sağa.",
-     "Virgülün ilk adımı 4,5’i 45 yapar; ikinci adım bir tane 0 ekler.",
+     "Virgül sola gitmiş. 10’la çarpınca sayı büyür, virgül sağa gider.",
+     "Bir adım fazla. Birinci adım 45, ikinci adım 450.",
      null
     ],
     "evet": "Evet: 45, sonra 450."
    },
    "yine": [
     {
-     "yaz": "Parayla düşün. 7 lirayı 10^{2} ile çarparsan 100 katı olur: 700 lira. 10^{−2} ile çarparsan yüzde biri kalır: 7 kuruş, yani 0,07 lira."
+     "yaz": "Kalemini virgülün üstüne koy. Üs kaçsa o kadar kez sağa atlat. Her atlayışta bir rakamı geç."
     },
     {
-     "yaz": "Yönü şaşırırsan sor: sayı büyümeli mi, küçülmeli mi? Üs artıysa büyür, eksiyse küçülür."
+     "yaz": "2,75 × 10^{2} için:",
+     "satir": [
+      "1. atlayış: 27,5",
+      "2. atlayış: 275"
+     ]
     }
    ],
    "soru2": {
-    "kok": "6 × 10^{−3} kaça eşittir?",
+    "kok": "0,6 × 10^{3} kaç eder?",
+    "sik": [
+     "600",
+     "60",
+     "0,0006"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "İki adım gitmişsin. Üs 3: 6, 60, 600.",
+     "Virgül sola gitmiş. Üs artı, sayı büyümeli."
+    ],
+    "evet": "Evet: 6, 60, 600."
+   }
+  },
+  {
+   "bolum": "10’un kuvvetleri",
+   "baslik": "Eksi üste virgül sola",
+   "adim": [
+    {
+     "yaz": "10^{−2} ne demekti? {{1|100}}. Yani 10^{−2} ile çarpmak, 100’e **bölmek** demek."
+    },
+    {
+     "yaz": "Bölünce sayı küçülür, virgül bu kez **sola** gider.",
+     "sekil": "<svg viewBox='0 0 320 112'><text class='c-yazi' x='150' y='28' font-size='19' text-anchor='end'>3,2</text><text class='c-yazi' x='166' y='28' font-size='14' text-anchor='start'></text><text class='c-yazi' x='150' y='60' font-size='19' text-anchor='end'>0,32</text><text class='c-yazi' x='166' y='60' font-size='14' text-anchor='start'>÷ 10</text><text class='c-yazi' x='150' y='92' font-size='19' text-anchor='end'>0,032</text><text class='c-yazi' x='166' y='92' font-size='14' text-anchor='start'>÷ 10 ÷ 10</text></svg>"
+    },
+    {
+     "yaz": "Birlikte: 45 × 10^{−3}",
+     "satir": [
+      "45’in virgülü en sonda: 45,0",
+      "üç adım sola: 4,5 → 0,45 → 0,045",
+      "sonuç: 0,045"
+     ]
+    },
+    {
+     "yaz": "Rakam bitince yine 0 yazılır. Virgülün solu boş kalırsa oraya da 0 konur: ,45 değil **0,45**."
+    },
+    {
+     "yaz": "Akılda kalsın. Üs **artı**: sayı büyür, sağa. Üs **eksi**: sayı küçülür, sola."
+    }
+   ],
+   "soru": {
+    "kok": "6 × 10^{−3} kaç eder?",
     "sik": [
      "0,006",
      "6000",
@@ -543,24 +1857,79 @@
     "dogru": 0,
     "neden": [
      null,
-     "Sayı büyümüş. Üs eksi, küçülmesi gerekirdi.",
-     "Üsteki eksi, sayıyı eksi yapmaz; küçültür."
+     "Sayı büyümüş. Üs eksi, küçülmeliydi: virgül sola.",
+     "Üsteki eksi sayıyı eksi yapmaz, küçültür."
     ],
-    "evet": "Evet: 6,0 → 0,6 → 0,06 → 0,006."
+    "evet": "Evet: 0,6 sonra 0,06 sonra 0,006."
+   },
+   "yine": [
+    {
+     "yaz": "Parayla düşün. 7 lirayı 100’e bölersen 7 kuruş olur: 0,07 lira. İşte 7 × 10^{−2} budur."
+    },
+    {
+     "yaz": "Adım adım:",
+     "satir": [
+      "7,0",
+      "1. adım: 0,7",
+      "2. adım: 0,07"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "25 × 10^{−1} kaç eder?",
+    "sik": [
+     "250",
+     "2,5",
+     "0,25"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Sağa gitmiş. Üs eksi, sola gitmeli.",
+     null,
+     "İki adım gitmiş. Üs −1, bir adım yeter."
+    ],
+    "evet": "Evet: bir adım sola, 2,5."
    }
   },
   {
-   "baslik": "Sayıyı basamaklarına ayır: çözümleme",
+   "bolum": "10’un kuvvetleri",
+   "baslik": "Sayıyı basamaklarına ayırmak",
    "adim": [
     {
-     "yaz": "Her basamağın bir 10 kuvveti vardır. Birler 10^{0}, onlar 10^{1}, yüzler 10^{2}. Virgülün sağı eksiye geçer: onda birler 10^{−1}, yüzde birler 10^{−2}",
+     "yaz": "347 sayısında 3, aslında 300 demek. 4, 40 demek. 7 ise 7 demek. Her rakamın değeri **yerine** bağlı."
+    },
+    {
+     "yaz": "Bunu 10’un kuvvetleriyle yazalım.",
+     "satir": [
+      "300 = 3 × 100 = 3 × 10^{2}",
+      "40 = 4 × 10 = 4 × 10^{1}",
+      "7 = 7 × 1 = 7 × 10^{0}"
+     ]
+    },
+    {
+     "yaz": "Hepsini toplayınca: 347 = 3 × 10^{2} + 4 × 10^{1} + 7 × 10^{0}. Buna **çözümleme** denir."
+    },
+    {
+     "yaz": "Virgülün sağında üs eksiye geçer: onda birler 10^{−1}, yüzde birler 10^{−2}, binde birler 10^{−3}.",
      "sekil": "<svg viewBox='0 0 320 102'><rect class='c-dolu' x='12.5' y='6' width='70' height='30' rx='0'/><text class='c-yazi' x='47.5' y='26.5' font-size='14' text-anchor='middle'>onlar</text><rect class='c-dolu' x='82.5' y='6' width='70' height='30' rx='0'/><text class='c-yazi' x='117.5' y='26.5' font-size='14' text-anchor='middle'>birler</text><rect class='c-dolu' x='152.5' y='6' width='75' height='30' rx='0'/><text class='c-yazi' x='190' y='26.5' font-size='14' text-anchor='middle'>onda bir</text><rect class='c-dolu' x='227.5' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='267.5' y='26.5' font-size='14' text-anchor='middle'>yüzde bir</text><rect class='c-cizgi' x='12.5' y='36' width='70' height='30' rx='0'/><text class='c-yazi' x='47.5' y='56.5' font-size='14' text-anchor='middle'>4</text><rect class='c-cizgi' x='82.5' y='36' width='70' height='30' rx='0'/><text class='c-yazi' x='117.5' y='56.5' font-size='14' text-anchor='middle'>0</text><rect class='c-cizgi' x='152.5' y='36' width='75' height='30' rx='0'/><text class='c-yazi' x='190' y='56.5' font-size='14' text-anchor='middle'>7</text><rect class='c-cizgi' x='227.5' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='267.5' y='56.5' font-size='14' text-anchor='middle'>5</text><rect class='c-cizgi' x='12.5' y='66' width='70' height='30' rx='0'/><text class='c-yazi' x='47.5' y='86.5' font-size='14' text-anchor='middle'>10¹</text><rect class='c-cizgi' x='82.5' y='66' width='70' height='30' rx='0'/><text class='c-yazi' x='117.5' y='86.5' font-size='14' text-anchor='middle'>10⁰</text><rect class='c-cizgi' x='152.5' y='66' width='75' height='30' rx='0'/><text class='c-yazi' x='190' y='86.5' font-size='14' text-anchor='middle'>10⁻¹</text><rect class='c-cizgi' x='227.5' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='267.5' y='86.5' font-size='14' text-anchor='middle'>10⁻²</text></svg>"
     },
     {
-     "yaz": "40,75 = 4 × 10^{1} + 7 × 10^{−1} + 5 × 10^{−2}. Rakamı basamağının kuvvetiyle çarpıp topladık. Birler basamağı 0 olduğu için yazılmadı."
+     "yaz": "Tablodaki sayı 40,75. Yazalım.",
+     "satir": [
+      "4 onluk: 4 × 10^{1}",
+      "birler 0, yazmaya gerek yok",
+      "7 onda bir: 7 × 10^{−1}",
+      "5 yüzde bir: 5 × 10^{−2}",
+      "topla: 4 × 10^{1} + 7 × 10^{−1} + 5 × 10^{−2}"
+     ]
     },
     {
-     "yaz": "Tersini sorarlarsa rakamları yerine koy, **yazılmayan basamağa 0** yaz: 3 × 10^{2} + 6 × 10^{−1} = 300,6"
+     "yaz": "Tersini de sorarlar: 3 × 10^{2} + 6 × 10^{−1}",
+     "satir": [
+      "yüzler 3, onda birler 6",
+      "aradaki onlar ve birler yok: 0 yaz",
+      "sonuç: 300,6"
+     ]
     }
    ],
    "soru": {
@@ -572,18 +1941,19 @@
     ],
     "dogru": 1,
     "neden": [
-     "2’nin kuvveti 10^{−2}, yani yüzde birler. Onda birlere 0 yaz.",
+     "10^{−2} yüzde birler basamağıdır. Onda birlere 0 yaz.",
      null,
-     "10^{−2} virgülün sağındadır; 2 birler basamağına gelmez."
+     "10^{−2} virgülün sağındadır. 2, birler basamağına gelmez."
     ],
     "evet": "Evet: onlar 5, birler 0, onda birler 0, yüzde birler 2."
    },
    "yine": [
     {
-     "yaz": "Parayla düşün: 50 lira 2 kuruş. 5 tane onluk var, 2 tane de liranın yüzde biri. Aradaki boş yerler 0: 50,02"
+     "yaz": "Kutu çiz. Üstlerine kuvvetleri yaz, rakamı kendi kutusuna koy, boş kutuya 0 yaz.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-dolu' x='40' y='6' width='60' height='30' rx='0'/><text class='c-yazi' x='70' y='26.5' font-size='14' text-anchor='middle'>10¹</text><rect class='c-dolu' x='100' y='6' width='60' height='30' rx='0'/><text class='c-yazi' x='130' y='26.5' font-size='14' text-anchor='middle'>10⁰</text><rect class='c-dolu' x='160' y='6' width='60' height='30' rx='0'/><text class='c-yazi' x='190' y='26.5' font-size='14' text-anchor='middle'>10⁻¹</text><rect class='c-dolu' x='220' y='6' width='60' height='30' rx='0'/><text class='c-yazi' x='250' y='26.5' font-size='14' text-anchor='middle'>10⁻²</text><rect class='c-cizgi' x='40' y='36' width='60' height='30' rx='0'/><text class='c-yazi' x='70' y='56.5' font-size='14' text-anchor='middle'>5</text><rect class='c-cizgi' x='100' y='36' width='60' height='30' rx='0'/><text class='c-yazi' x='130' y='56.5' font-size='14' text-anchor='middle'>0</text><rect class='c-cizgi' x='160' y='36' width='60' height='30' rx='0'/><text class='c-yazi' x='190' y='56.5' font-size='14' text-anchor='middle'>0</text><rect class='c-cizgi' x='220' y='36' width='60' height='30' rx='0'/><text class='c-yazi' x='250' y='56.5' font-size='14' text-anchor='middle'>2</text></svg>"
     },
     {
-     "yaz": "Şaşırınca basamak tablosu çiz: … 10^{1}, 10^{0}, virgül, 10^{−1}, 10^{−2}. Rakamı kendi kutusuna koy, boş kutulara 0."
+     "yaz": "Virgül hep 10^{0} ile 10^{−1} arasındadır. Oku: 50,02"
     }
    ],
    "soru2": {
@@ -595,28 +1965,40 @@
     ],
     "dogru": 2,
     "neden": [
-     "Virgülden sonraki ilk basamakta 0 var. 8 ikinci basamakta.",
-     "Virgülün sağındaki basamakların üssü eksidir.",
+     "Virgülden sonra ilk rakam 0. 8 ikinci sırada.",
+     "Virgülün sağındaki üsler eksidir.",
      null
     ],
-    "evet": "Evet: 8 yüzde birler basamağında."
+    "evet": "Evet: 8 ikinci sırada, yüzde birlerde."
    }
   },
   {
-   "baslik": "Uzun sayılara kısa ad: bilimsel gösterim",
+   "bolum": "10’un kuvvetleri",
+   "baslik": "Bilimsel gösterim nedir?",
    "adim": [
     {
-     "yaz": "Güneş bize yaklaşık 150.000.000 km uzakta. Kısası: 1,5 × 10^{8}. Kural: öndeki sayı **1 ya da daha büyük, 10’dan küçük** olacak. Yani virgülün solunda, 0 olmayan tek rakam kalacak.",
-     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-cizgi' x='15' y='6' width='120' height='30' rx='0'/><text class='c-yazi' x='75' y='26.5' font-size='14' text-anchor='middle'>15 × 10⁷</text><rect class='c-cizgi' x='135' y='6' width='170' height='30' rx='0'/><text class='c-yazi' x='220' y='26.5' font-size='14' text-anchor='middle'>15 büyük: olmaz</text><rect class='c-cizgi' x='15' y='36' width='120' height='30' rx='0'/><text class='c-yazi' x='75' y='56.5' font-size='14' text-anchor='middle'>0,15 × 10⁹</text><rect class='c-cizgi' x='135' y='36' width='170' height='30' rx='0'/><text class='c-yazi' x='220' y='56.5' font-size='14' text-anchor='middle'>0,15 küçük: olmaz</text><rect class='c-cizgi' x='15' y='66' width='120' height='30' rx='0'/><text class='c-yazi' x='75' y='86.5' font-size='14' text-anchor='middle'>1,5 × 10⁸</text><rect class='c-cizgi' x='135' y='66' width='170' height='30' rx='0'/><text class='c-yazi' x='220' y='86.5' font-size='14' text-anchor='middle'>uygun</text></svg>"
+     "yaz": "Güneş bize yaklaşık 150.000.000 kilometre uzakta. Bu sıfırları saymak bile zor. Kısa yazmanın bir yolu olsa…"
     },
     {
-     "yaz": "**Büyük sayı:** 52.000’de virgül en sonda. 5’in arkasına gelene kadar **4 adım** sola gitti: 5,2. Öndeki sayı küçüldü, 10^{4} ile dengele: 5,2 × 10^{4}"
+     "yaz": "Var: 1,5 × 10^{8}. Buna **bilimsel gösterim** denir. Bir sayı, çarpı, 10’un bir kuvveti."
     },
     {
-     "yaz": "**Küçük sayı:** 0,0052’de virgül 5’in arkasına **3 adım** sağa gitti: 5,2. Bu kez öndeki sayı büyüdü, 10^{−3} ile dengele: 5,2 × 10^{−3}"
+     "yaz": "Öndeki sayının bir şartı var: **1 ya da 1’den büyük, 10’dan küçük** olacak."
     },
     {
-     "yaz": "**Düzeltme:** 37 × 10^{4} uygun değil. 37’yi 3,7 yap: 10 kat küçüldü. Üssü 1 artırıp dengele: 3,7 × 10^{5}"
+     "yaz": "Kolay sınaması: virgülün solunda **tek rakam** olacak, o rakam da **0 olmayacak**.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-cizgi' x='25' y='6' width='120' height='30' rx='0'/><text class='c-yazi' x='85' y='26.5' font-size='14' text-anchor='middle'>15 × 10⁷</text><rect class='c-cizgi' x='145' y='6' width='150' height='30' rx='0'/><text class='c-yazi' x='220' y='26.5' font-size='14' text-anchor='middle'>iki rakam: olmaz</text><rect class='c-cizgi' x='25' y='36' width='120' height='30' rx='0'/><text class='c-yazi' x='85' y='56.5' font-size='14' text-anchor='middle'>0,15 × 10⁹</text><rect class='c-cizgi' x='145' y='36' width='150' height='30' rx='0'/><text class='c-yazi' x='220' y='56.5' font-size='14' text-anchor='middle'>solda 0: olmaz</text><rect class='c-cizgi' x='25' y='66' width='120' height='30' rx='0'/><text class='c-yazi' x='85' y='86.5' font-size='14' text-anchor='middle'>1,5 × 10⁸</text><rect class='c-cizgi' x='145' y='66' width='150' height='30' rx='0'/><text class='c-yazi' x='220' y='86.5' font-size='14' text-anchor='middle'>uygun</text></svg>"
+    },
+    {
+     "yaz": "Üçü de aynı uzaklık. Ama kurala uyan yalnız biri. Herkes aynı biçimde yazsın diye böyle anlaşılmış."
+    },
+    {
+     "yaz": "Birlikte bakalım: 9 × 10^{4} uygun mu?",
+     "satir": [
+      "9 = 9,0",
+      "solda tek rakam var, 0 değil",
+      "uygun"
+     ]
     }
    ],
    "soru": {
@@ -628,22 +2010,153 @@
     ],
     "dogru": 2,
     "neden": [
-     "Üçünün değeri aynı ama 37, 10’dan büyük. Virgülün solunda tek rakam olmalı.",
-     "Üçünün değeri aynı ama 0,37, 1’den küçük. Virgülün solundaki rakam 0 olmamalı.",
+     "37’de virgülün solunda iki rakam var. Tek olmalı.",
+     "Virgülün solunda 0 var. O rakam 0 olamaz.",
      null
     ],
-    "evet": "Evet: virgülün solunda tek rakam var ve 0 değil."
+    "evet": "Evet: solda tek rakam var, o da 3."
    },
    "yine": [
     {
-     "yaz": "Tahterevalli gibi düşün. Öndeki sayı 10 kat inerse üs 1 çıkar; öndeki 10 kat çıkarsa üs 1 iner. Değer hep aynı kalır.",
-     "sekil": "<svg viewBox='0 0 320 162'><rect class='c-dolu' x='50' y='6' width='110' height='30' rx='0'/><text class='c-yazi' x='105' y='26.5' font-size='14' text-anchor='middle'>öndeki</text><rect class='c-dolu' x='160' y='6' width='110' height='30' rx='0'/><text class='c-yazi' x='215' y='26.5' font-size='14' text-anchor='middle'>kuvvet</text><rect class='c-cizgi' x='50' y='36' width='110' height='30' rx='0'/><text class='c-yazi' x='105' y='56.5' font-size='14' text-anchor='middle'>3700</text><rect class='c-cizgi' x='160' y='36' width='110' height='30' rx='0'/><text class='c-yazi' x='215' y='56.5' font-size='14' text-anchor='middle'>10²</text><rect class='c-cizgi' x='50' y='66' width='110' height='30' rx='0'/><text class='c-yazi' x='105' y='86.5' font-size='14' text-anchor='middle'>370</text><rect class='c-cizgi' x='160' y='66' width='110' height='30' rx='0'/><text class='c-yazi' x='215' y='86.5' font-size='14' text-anchor='middle'>10³</text><rect class='c-cizgi' x='50' y='96' width='110' height='30' rx='0'/><text class='c-yazi' x='105' y='116.5' font-size='14' text-anchor='middle'>37</text><rect class='c-cizgi' x='160' y='96' width='110' height='30' rx='0'/><text class='c-yazi' x='215' y='116.5' font-size='14' text-anchor='middle'>10⁴</text><rect class='c-cizgi' x='50' y='126' width='110' height='30' rx='0'/><text class='c-yazi' x='105' y='146.5' font-size='14' text-anchor='middle'>3,7</text><rect class='c-cizgi' x='160' y='126' width='110' height='30' rx='0'/><text class='c-yazi' x='215' y='146.5' font-size='14' text-anchor='middle'>10⁵</text></svg>"
+     "yaz": "Öndeki sayıyı kapıdan geçir. 10 ve üstü giremez. 1’den küçük giremez. 1 girer. 10’un altındaki 9,9 da, 9,999 da girer."
     },
     {
-     "yaz": "Sonunda kontrol et: asıl sayı 1’den küçükse üs eksi, 10 ya da daha büyükse üs artı çıkar."
+     "yaz": "Deneyelim.",
+     "satir": [
+      "12,4: büyük, giremez",
+      "0,8: küçük, giremez",
+      "6,05: girer"
+     ]
     }
    ],
    "soru2": {
+    "kok": "Hangisi bilimsel gösterim **değildir**?",
+    "sik": [
+     "1 × 10^{3}",
+     "10 × 10^{2}",
+     "9,9 × 10^{7}"
+    ],
+    "dogru": 1,
+    "neden": [
+     "1 olabilir. Şart “1 ya da daha büyük” diyordu.",
+     null,
+     "9,9 sayısı 10’dan küçük, uygun."
+    ],
+    "evet": "Evet: 10 olmaz, 10’dan küçük olmalı."
+   }
+  },
+  {
+   "bolum": "10’un kuvvetleri",
+   "baslik": "Büyük sayıyı bilimsel yazmak",
+   "adim": [
+    {
+     "yaz": "52.000’i bilimsel gösterimle yazalım. Virgül görünmüyor, demek ki en sonda."
+    },
+    {
+     "yaz": "Virgülü **ilk rakamın arkasına** kadar götür, adımları say.",
+     "satir": [
+      "52.000 → 5200 → 520 → 52 → 5,2",
+      "4 adım gittik",
+      "5,2 × 10^{4}"
+     ]
+    },
+    {
+     "yaz": "Neden 10^{4}? Virgülü 4 adım sola götürünce sayıyı küçülttük. Eski değerine dönsün diye 10^{4} ile çarptık."
+    },
+    {
+     "yaz": "Birlikte: 306.000",
+     "satir": [
+      "ilk rakam 3, virgül onun arkasına",
+      "5 adım: 3,06000",
+      "sondaki sıfırları at: 3,06",
+      "sonuç: 3,06 × 10^{5}"
+     ]
+    },
+    {
+     "yaz": "Sıfırı ne zaman atarsın? **Virgülün sağında ve en sondaysa.** 3,50 lira ile 3,5 lira aynı para. Ama 3,06’daki 0 ortada, o kalır. 300’ün sıfırları da kalır, orada virgül yok."
+    }
+   ],
+   "soru": {
+    "kok": "7400’ün bilimsel gösterimi hangisidir?",
+    "sik": [
+     "74 × 10^{2}",
+     "7,4 × 10^{3}",
+     "7,4 × 10^{2}"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Değeri doğru ama 74, 10’dan büyük. Bir adım daha git.",
+     null,
+     "Adımları yeniden say: 740, 74, 7,4. Kaç adım?"
+    ],
+    "evet": "Evet: üç adım gittin, 10^{3}."
+   },
+   "yine": [
+    {
+     "yaz": "İlk rakamdan sonra **virgüle kadar** kaç rakam var, say. O sayı üstür. Virgül görünmüyorsa en sondadır. 7400’de 7’den sonra 4, 0, 0: 3 tane."
+    },
+    {
+     "yaz": "90.000 için:",
+     "satir": [
+      "9’dan sonra 4 rakam var",
+      "9 × 10^{4}"
+     ]
+    },
+    {
+     "yaz": "352,4 için:",
+     "satir": [
+      "3’ten virgüle kadar 5 ve 2 var: 2 rakam",
+      "3,524 × 10^{2}"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "250.000’in bilimsel gösterimi hangisidir?",
+    "sik": [
+     "2,5 × 10^{5}",
+     "25 × 10^{4}",
+     "2,5 × 10^{4}"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Değeri doğru ama öndeki 25, 10’dan büyük.",
+     "2’den sonra kaç rakam var, say: 5, 0, 0, 0, 0."
+    ],
+    "evet": "Evet: 2’den sonra 5 rakam var."
+   }
+  },
+  {
+   "bolum": "10’un kuvvetleri",
+   "baslik": "Küçük sayıyı bilimsel yazmak",
+   "adim": [
+    {
+     "yaz": "Şimdi çok küçük bir sayı: 0,0052. Bu kez virgül **sağa** gidecek."
+    },
+    {
+     "yaz": "Virgülü, 0 olmayan **ilk rakamın arkasına** götür.",
+     "satir": [
+      "0,0052 → 0,052 → 0,52 → 5,2",
+      "3 adım gittik",
+      "5,2 × 10^{−3}"
+     ]
+    },
+    {
+     "yaz": "Neden eksi? Virgülü sağa götürünce sayıyı büyüttük. Eski küçük değerine dönsün diye 10^{−3} ile çarptık."
+    },
+    {
+     "yaz": "Birlikte: 0,00091",
+     "satir": [
+      "ilk rakam 9, virgül onun arkasına",
+      "4 adım sağa: 9,1",
+      "sonuç: 9,1 × 10^{−4}"
+     ]
+    },
+    {
+     "yaz": "Kontrolü kolay. Asıl sayı 1’den küçükse üs **eksi**, 10 ya da daha büyükse **artı** çıkar. Arada kalan sayı zaten hazırdır, üs 0’dır: 5,2 = 5,2 × 10^{0}"
+    }
+   ],
+   "soru": {
     "kok": "0,008’in bilimsel gösterimi hangisidir?",
     "sik": [
      "8 × 10^{3}",
@@ -652,11 +2165,113 @@
     ],
     "dogru": 1,
     "neden": [
-     "Bu 8000 eder. 0,008 çok küçük; üs eksi olmalı.",
+     "Bu 8000 eder. 0,008 çok küçük, üs eksi olmalı.",
      null,
-     "Değer doğru ama öndeki 0,8, 1’den küçük. Virgülü bir adım daha götür."
+     "Değeri doğru ama solda 0 var. Virgülü bir adım daha götür."
     ],
-    "evet": "Evet: öndeki sayı 1000 kat büyüdü, 10^{−3} onu dengeledi."
+    "evet": "Evet: üç adım sağa gittin, 10^{−3}."
+   },
+   "yine": [
+    {
+     "yaz": "Parmağını virgüle koy, 8’in arkasına kadar atlat.",
+     "satir": [
+      "0,008",
+      "1: 0,08",
+      "2: 0,8",
+      "3: 8"
+     ]
+    },
+    {
+     "yaz": "Üç atlayış. Sayı 1’den küçüktü, üs eksi: 8 × 10^{−3}"
+    }
+   ],
+   "soru2": {
+    "kok": "0,06’nın bilimsel gösterimi hangisidir?",
+    "sik": [
+     "6 × 10^{−1}",
+     "6 × 10^{2}",
+     "6 × 10^{−2}"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Adımları say: 0,6 sonra 6. İki adım.",
+     "Bu 600 eder. Sayı 1’den küçük, üs eksi olmalı.",
+     null
+    ],
+    "evet": "Evet: iki adım sağa, 10^{−2}."
+   }
+  },
+  {
+   "bolum": "10’un kuvvetleri",
+   "baslik": "Öndeki sayı değişirse üs de değişir",
+   "adim": [
+    {
+     "yaz": "Aynı sayı birkaç biçimde yazılabilir. Hepsinin değeri aynıdır, bak.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='55' y='6' width='120' height='30' rx='0'/><text class='c-yazi' x='115' y='26.5' font-size='14' text-anchor='middle'>öndeki sayı</text><rect class='c-dolu' x='175' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='220' y='26.5' font-size='14' text-anchor='middle'>çarpı</text><rect class='c-cizgi' x='55' y='36' width='120' height='30' rx='0'/><text class='c-yazi' x='115' y='56.5' font-size='14' text-anchor='middle'>3,7</text><rect class='c-cizgi' x='175' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='220' y='56.5' font-size='14' text-anchor='middle'>10⁵</text><rect class='c-cizgi' x='55' y='66' width='120' height='30' rx='0'/><text class='c-yazi' x='115' y='86.5' font-size='14' text-anchor='middle'>37</text><rect class='c-cizgi' x='175' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='220' y='86.5' font-size='14' text-anchor='middle'>10⁴</text><rect class='c-cizgi' x='55' y='96' width='120' height='30' rx='0'/><text class='c-yazi' x='115' y='116.5' font-size='14' text-anchor='middle'>370</text><rect class='c-cizgi' x='175' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='220' y='116.5' font-size='14' text-anchor='middle'>10³</text></svg>"
+    },
+    {
+     "yaz": "Aşağı indikçe öndeki sayı 10 kat **büyüyor**, üs 1 **azalıyor**. Biri artınca öteki azalıyor ki değer değişmesin."
+    },
+    {
+     "yaz": "Tahterevalli gibi: bir uç çıkarsa öteki iner. Öndeki 10 kat **küçülürse** üs 1 **artar**."
+    },
+    {
+     "yaz": "Bununla yarım yazılmışları düzelt: 37 × 10^{4}",
+     "satir": [
+      "37 büyük, 3,7 olmalı",
+      "10 kat küçüldü, üs 1 artsın",
+      "3,7 × 10^{5}"
+     ]
+    },
+    {
+     "yaz": "Tersi de olur: 0,4 × 10^{6}",
+     "satir": [
+      "0,4 küçük, 4 olmalı",
+      "10 kat büyüdü, üs 1 azalsın",
+      "4 × 10^{5}"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "24 × 10^{−5} bilimsel gösterimle nasıl yazılır?",
+    "sik": [
+     "2,4 × 10^{−6}",
+     "2,4 × 10^{−4}",
+     "24 × 10^{−4}"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Öndeki küçüldü, üs artmalı. −5’ten 1 adım sağa git.",
+     null,
+     "24 hâlâ 10’dan büyük. Önce onu 2,4 yap."
+    ],
+    "evet": "Evet: −5 + 1 = −4."
+   },
+   "yine": [
+    {
+     "yaz": "Emin olamazsan öndeki sayıyı açıp üsleri topla.",
+     "satir": [
+      "24 = 2,4 × 10^{1}",
+      "2,4 × 10^{1} × 10^{−5}",
+      "1 + (−5) = −4",
+      "2,4 × 10^{−4}"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "0,5 × 10^{8} bilimsel gösterimle nasıl yazılır?",
+    "sik": [
+     "5 × 10^{9}",
+     "5 × 10^{7}",
+     "0,5 × 10^{7}"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Öndeki 10 kat büyüdü. Denge için üs azalmalı.",
+     null,
+     "Öndeki hâlâ 0,5. Virgülün solunda 0 olamaz."
+    ],
+    "evet": "Evet: öndeki büyüdü, üs 7’ye indi."
    }
   }
  ]

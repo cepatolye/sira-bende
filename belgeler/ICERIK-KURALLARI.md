@@ -77,3 +77,12 @@ Dört gözlü incelemeden çıkan kurallar:
 - Önce neden, sonra kural. Daha anlatılmamış terim ya da benzetme kullanılmaz.
 - `neden` suçlamaz: "çarptın" yerine "çarpılınca 6 çıkar, oysa…". Renkler tutarlı: aynı kavram hep aynı renk.
 - Parça bitince konunun 1. ve 2. basamak soruları çözülebilir olmalı; son parça hepsini birleştirir.
+
+### Baştan anlat: ayrıntı ölçüsü (sürüm 0.6)
+Ölçü şudur: konuyu hiç bilmeyen, okulu yıllar önce bırakmış biri tek başına anlayabilmeli.
+- Her adımda tek bilgi. İki bilgi varsa iki adım.
+- Gereken eski bilgi (çarpma, eksi sayı, kesir, virgül) konunun içinde, kullanılmadan hemen önce anlatılır.
+- Kural önce verilmez: açıp yazılır, sayılır, kural sonunda çıkar.
+- Her parçada kâğıtta satır satır birlikte çözülen örnek (`satir`) olur; satır atlanmaz.
+- Kısa yolun ne zaman çalışmadığı aynı parçada söylenir.
+- Parça sayısı serbesttir (5-32), `bolum` ile kümelenir.
