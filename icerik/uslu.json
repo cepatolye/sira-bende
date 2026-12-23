@@ -1,0 +1,1105 @@
+{
+ "id": "uslu",
+ "ders": "matematik",
+ "ad": "Üslü ifadeler",
+ "soz": "Bu konu bitince üslü sayılarla rahatça işlem yapacak, çok büyük ve çok küçük sayıları tek satırda yazıp karşılaştırabileceksin.",
+ "nerede": "Telefon hafızası, uzaydaki uzaklıklar, mikroskoptaki hücreler ve ikiye katlanarak çoğalan her şey üslü sayılarla anlatılır.",
+ "onkosul": [],
+ "temel": [
+  {
+   "baslik": "Tekrarlı çarpma",
+   "metin": "Üs, tabanın kaç kez çarpan olarak yazılacağını söyler. Tabanla üs birbiriyle çarpılmaz.",
+   "ornek": "2^{4} = 2 × 2 × 2 × 2 = 16   (2 × 4 = 8 değil)"
+  },
+  {
+   "baslik": "Eksi işaretli çarpma",
+   "metin": "Aynı işaretlilerin çarpımı artı, farklı işaretlilerin çarpımı eksidir. Eksi çarpanların sayısı çiftse sonuç artı, tekse eksi olur.",
+   "ornek": "(−2) × (−2) = 4   ·   (−2) × (−2) × (−2) = −8"
+  },
+  {
+   "baslik": "Ondalık basamaklar",
+   "metin": "Virgülün sağındaki ilk basamak onda birler, ikincisi yüzde birler, üçüncüsü binde birlerdir. 10 ile çarpınca virgül sağa, 10’a bölünce sola kayar.",
+   "ornek": "0,03 = {{3|100}}   ·   0,03 × 10 = 0,3"
+  }
+ ],
+ "hap": [
+  {
+   "baslik": "Üs, kimin üssü?",
+   "metin": "Üs hemen solundakine aittir. Parantez varsa eksi de çarpılır; yoksa eksi en sona kalır. Parantez içindeki eksi taban çift üste artı, tek üste eksi olur.",
+   "ornek": "(−3)^{2} = 9   ·   −3^{2} = −9   ·   (−2)^{3} = −8",
+   "tuzak": "−3^{2} ile (−3)^{2}’yi aynı sanmak."
+  },
+  {
+   "baslik": "Eksi üs ters çevirir",
+   "metin": "Eksi üs sayıyı eksi yapmaz; çarpmaya göre tersini aldırır. Sıfırdan farklı her sayının sıfırıncı kuvveti 1’dir.",
+   "ornek": "2^{−3} = {{1|2^{3}}} = {{1|8}}   ·   7^{0} = 1",
+   "tuzak": "2^{−3} için −8 ya da −6 yazmak."
+  },
+  {
+   "baslik": "Taban aynıysa üslere bak",
+   "metin": "Aynı tabanlar çarpılırken üsler toplanır, bölünürken üsler çıkarılır. Taban hiç değişmez. Toplama ve çıkarmada böyle bir kural yoktur.",
+   "ornek": "5^{4} × 5^{3} = 5^{7}   ·   5^{4} ÷ 5^{3} = 5^{1}",
+   "tuzak": "5^{4} × 5^{3} için 25^{7} yazmak ya da 5^{4} + 5^{3} için 5^{7} demek."
+  },
+  {
+   "baslik": "Kuvvetin kuvveti, ortak üs",
+   "metin": "Kuvvetin kuvveti alınırken üsler çarpılır. Tabanlar farklı ama üsler aynıysa tabanlar çarpılır ya da bölünür, üs ortak kalır.",
+   "ornek": "(2^{3})^{4} = 2^{12}   ·   2^{5} × 5^{5} = 10^{5}",
+   "tuzak": "(2^{3})^{4} için üsleri toplayıp 2^{7} yazmak."
+  },
+  {
+   "baslik": "10’un kuvvetleriyle çözümleme",
+   "metin": "Birler basamağı 10^{0}’dır. Sola gittikçe üs 1 artar, sağa gittikçe 1 azalır; virgülden sonraki ilk basamak 10^{−1}’dir. Sıfır olan basamak yazılmayabilir.",
+   "ornek": "40,07 = 4 × 10^{1} + 7 × 10^{−2}",
+   "tuzak": "Aradaki sıfır basamağını atlayıp 7’yi onda birler sanmak."
+  },
+  {
+   "baslik": "Bilimsel gösterim",
+   "metin": "a × 10^{n} yazılır; a, 1 ya da 1’den büyük ve **10’dan küçük** olur. Virgül sola kaydıkça üs artar, sağa kaydıkça azalır; sayının değeri değişmez.",
+   "ornek": "52.000 = 5,2 × 10^{4}   ·   0,0052 = 5,2 × 10^{−3}",
+   "tuzak": "52 × 10^{3} yazıp bırakmak: değer doğru ama bilimsel gösterim değil."
+  }
+ ],
+ "gorsel": [
+  {
+   "baslik": "Üs 1 azalınca sayı yarılanır",
+   "svg": "<svg viewBox='0 0 320 170'><rect class='c-dolu' x='21' y='24' width='28' height='80'/><text class='c-yazi' x='35' y='124' font-size='14' text-anchor='middle'>8</text><text class='c-yazi' x='35' y='152' font-size='16' text-anchor='middle'>2<tspan font-size='12' dy='-6'>3</tspan></text><text class='c-yazi' x='60' y='98' font-size='12' text-anchor='middle'>÷2</text><rect class='c-dolu' x='71' y='64' width='28' height='40'/><text class='c-yazi' x='85' y='124' font-size='14' text-anchor='middle'>4</text><text class='c-yazi' x='85' y='152' font-size='16' text-anchor='middle'>2<tspan font-size='12' dy='-6'>2</tspan></text><text class='c-yazi' x='110' y='98' font-size='12' text-anchor='middle'>÷2</text><rect class='c-dolu' x='121' y='84' width='28' height='20'/><text class='c-yazi' x='135' y='124' font-size='14' text-anchor='middle'>2</text><text class='c-yazi' x='135' y='152' font-size='16' text-anchor='middle'>2<tspan font-size='12' dy='-6'>1</tspan></text><text class='c-yazi' x='160' y='98' font-size='12' text-anchor='middle'>÷2</text><rect class='c-dolu2' x='171' y='94' width='28' height='10'/><text class='c-yazi' x='185' y='124' font-size='14' text-anchor='middle'>1</text><text class='c-yazi' x='185' y='152' font-size='16' text-anchor='middle'>2<tspan font-size='12' dy='-6'>0</tspan></text><text class='c-yazi' x='210' y='98' font-size='12' text-anchor='middle'>÷2</text><rect class='c-dolu3' x='221' y='99' width='28' height='5'/><text class='c-yazi' x='235' y='124' font-size='14' text-anchor='middle'>1/2</text><text class='c-yazi' x='235' y='152' font-size='16' text-anchor='middle'>2<tspan font-size='12' dy='-6'>−1</tspan></text><text class='c-yazi' x='260' y='98' font-size='12' text-anchor='middle'>÷2</text><rect class='c-dolu3' x='271' y='101.5' width='28' height='2.5'/><text class='c-yazi' x='285' y='124' font-size='14' text-anchor='middle'>1/4</text><text class='c-yazi' x='285' y='152' font-size='16' text-anchor='middle'>2<tspan font-size='12' dy='-6'>−2</tspan></text><line class='c-cizgi' x1='12' y1='104' x2='308' y2='104'/></svg>",
+   "balon": [
+    {
+     "x": 11,
+     "y": 20,
+     "metin": "2^{3} = 8. Buradan sağa yürü."
+    },
+    {
+     "x": 58,
+     "y": 50,
+     "metin": "Hep yarıya iniyoruz: 2^{0} bu yüzden 1."
+    },
+    {
+     "x": 74,
+     "y": 52,
+     "metin": "Bir adım daha: 2^{−1} yarım eder."
+    },
+    {
+     "x": 90,
+     "y": 54,
+     "metin": "Küçülür ama hiç eksiye düşmez."
+    }
+   ]
+  },
+  {
+   "baslik": "305,27’nin basamakları",
+   "svg": "<svg viewBox='0 0 320 130'><rect class='c-dolu' x='20' y='20' width='52' height='44'/><text class='c-yazi' x='46' y='48' font-size='16' text-anchor='middle'>3</text><text class='c-yazi' x='46' y='92' font-size='16' text-anchor='middle'>10<tspan font-size='12' dy='-6'>2</tspan></text><rect class='c-dolu' x='72' y='20' width='52' height='44'/><text class='c-yazi' x='98' y='48' font-size='16' text-anchor='middle'>0</text><text class='c-yazi' x='98' y='92' font-size='16' text-anchor='middle'>10<tspan font-size='12' dy='-6'>1</tspan></text><rect class='c-dolu' x='124' y='20' width='52' height='44'/><text class='c-yazi' x='150' y='48' font-size='16' text-anchor='middle'>5</text><text class='c-yazi' x='150' y='92' font-size='16' text-anchor='middle'>10<tspan font-size='12' dy='-6'>0</tspan></text><rect class='c-dolu3' x='192' y='20' width='52' height='44'/><text class='c-yazi' x='218' y='48' font-size='16' text-anchor='middle'>2</text><text class='c-yazi' x='218' y='92' font-size='16' text-anchor='middle'>10<tspan font-size='12' dy='-6'>−1</tspan></text><rect class='c-dolu3' x='244' y='20' width='52' height='44'/><text class='c-yazi' x='270' y='48' font-size='16' text-anchor='middle'>7</text><text class='c-yazi' x='270' y='92' font-size='16' text-anchor='middle'>10<tspan font-size='12' dy='-6'>−2</tspan></text><text class='c-yazi' x='184' y='60' font-size='16' text-anchor='middle'>,</text><text class='c-yazi' x='98' y='120' font-size='12' text-anchor='middle'>tam kısım</text><text class='c-yazi' x='244' y='120' font-size='12' text-anchor='middle'>ondalık kısım</text></svg>",
+   "balon": [
+    {
+     "x": 14,
+     "y": 32,
+     "metin": "3 yüzlükte: 3 × 10^{2}"
+    },
+    {
+     "x": 47,
+     "y": 70,
+     "metin": "Birler basamağı hep 10^{0}’dır."
+    },
+    {
+     "x": 63,
+     "y": 70,
+     "metin": "Virgülü geçince üs eksiye döner."
+    },
+    {
+     "x": 31,
+     "y": 32,
+     "metin": "0 yazılmasa da yerini tutar."
+    }
+   ]
+  }
+ ],
+ "kagit": [
+  {
+   "soru": "{{2^{5} × 4^{3}|8^{2}}} işleminin sonucu kaçtır?",
+   "satir": [
+    {
+     "yaz": "4^{3} = (2^{2})^{3} = 2^{6}",
+     "balon": "Tabanları eşitle: 4’ü 2’nin kuvveti yap."
+    },
+    {
+     "yaz": "8^{2} = (2^{3})^{2} = 2^{6}",
+     "balon": "8 de 2’nin kuvveti; üsler çarpılır."
+    },
+    {
+     "yaz": "2^{5} × 2^{6} = 2^{11}",
+     "balon": "Pay: çarpmada üsleri topla."
+    },
+    {
+     "yaz": "2^{11} ÷ 2^{6} = 2^{5}",
+     "balon": "Bölmede üsleri çıkar."
+    },
+    {
+     "yaz": "2^{5} = 32",
+     "balon": "2’yi beş kez çarp."
+    }
+   ],
+   "sonuc": "32"
+  },
+  {
+   "soru": "0,00045 × 6.000.000 işleminin sonucunu bilimsel gösterimle yaz.",
+   "satir": [
+    {
+     "yaz": "0,00045 = 4,5 × 10^{−4}",
+     "balon": "Virgül 4 basamak sağa kaydı, üs −4."
+    },
+    {
+     "yaz": "6.000.000 = 6 × 10^{6}",
+     "balon": "Altı tane sıfır var."
+    },
+    {
+     "yaz": "4,5 × 6 = 27",
+     "balon": "Önce katsayıları çarp."
+    },
+    {
+     "yaz": "10^{−4} × 10^{6} = 10^{2}",
+     "balon": "Sonra üsleri topla: −4 + 6 = 2."
+    },
+    {
+     "yaz": "27 × 10^{2} = 2,7 × 10^{3}",
+     "balon": "27, 10’dan büyük: virgül sola, üs 1 artar."
+    }
+   ],
+   "sonuc": "2,7 × 10^{3}"
+  },
+  {
+   "soru": "(−3)^{2}, −3^{2} ve 3^{−2} sayılarını küçükten büyüğe sırala.",
+   "satir": [
+    {
+     "yaz": "(−3)^{2} = (−3) × (−3) = 9",
+     "balon": "Parantez var: eksi de iki kez çarpılır."
+    },
+    {
+     "yaz": "−3^{2} = −(3 × 3) = −9",
+     "balon": "Parantez yok: eksi en sona kalır."
+    },
+    {
+     "yaz": "3^{−2} = {{1|3^{2}}} = {{1|9}}",
+     "balon": "Eksi üs ters çevirir, sayı eksi olmaz."
+    },
+    {
+     "yaz": "−9 < {{1|9}} < 9",
+     "balon": "Eksi sayı en küçük, kesir ortada."
+    }
+   ],
+   "sonuc": "−3^{2} < 3^{−2} < (−3)^{2}"
+  }
+ ],
+ "sorular": [
+  {
+   "id": "uslu-01",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "(−2)^{5} işleminin sonucu kaçtır?",
+   "cevap": "-32",
+   "ipucu": [
+    "−2’yi 5 kez yan yana yazıp çarp.",
+    "Eksi çarpanların sayısı tek; işaret ne olur?"
+   ],
+   "cozum": [
+    "(−2) × (−2) × (−2) × (−2) × (−2)",
+    "2^{5} = 32; eksi sayısı tek, sonuç −32"
+   ],
+   "sure": 35,
+   "kontrol": {
+    "ifade": "(-2)**5",
+    "sonuc": -32
+   }
+  },
+  {
+   "id": "uslu-02",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "5^{−2} ifadesinin değeri aşağıdakilerden hangisidir?",
+   "sik": [
+    "−25",
+    "{{1|25}}",
+    "−10",
+    "{{1|10}}"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Eksi üssü sayının işareti sandın; eksi üs ters çevirir.",
+    null,
+    "Tabanla üssü çarptın.",
+    "Ters çevirdin ama 5^{2} yerine 5 × 2 yaptın."
+   ],
+   "ipucu": [
+    "Eksi üs, sayının çarpmaya göre tersini aldırır.",
+    "Önce 5^{2}’yi bul, sonra 1’i ona böl."
+   ],
+   "cozum": [
+    "5^{−2} = {{1|5^{2}}}",
+    "= {{1|25}}"
+   ],
+   "sure": 35,
+   "kontrol": {
+    "ifade": "5**-2",
+    "sonuc": 0.04
+   }
+  },
+  {
+   "id": "uslu-03",
+   "rol": "yoklama",
+   "basamak": 2,
+   "kok": "{{3^{4} × 3^{5}|3^{7}}} işleminin sonucu kaçtır?",
+   "cevap": "9",
+   "ipucu": [
+    "Tabanlar aynı; sayıları tek tek açmana gerek yok.",
+    "Payda çıkarılacak: önce 4 + 5, sonra ondan 7 eksik."
+   ],
+   "cozum": [
+    "3^{4} × 3^{5} = 3^{9}",
+    "3^{9} ÷ 3^{7} = 3^{2} = 9"
+   ],
+   "sure": 45,
+   "kontrol": {
+    "ifade": "3**4*3**5/3**7",
+    "sonuc": 9
+   }
+  },
+  {
+   "id": "uslu-04",
+   "rol": "yoklama",
+   "basamak": 3,
+   "metin": "Mert’in fotoğraf makinesindeki hafıza kartının boş alanı 2^{35} bayttır. Makinenin çektiği her fotoğraf 2^{22} bayt yer kaplıyor.",
+   "kok": "Bu boş alana en çok kaç fotoğraf sığar?",
+   "sik": [
+    "2^{13}",
+    "2^{57}",
+    "1^{13}",
+    "2^{−13}"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Bölme yerine çarpma kuralını uyguladın, üsleri topladın.",
+    "Tabanları da böldün; bölmede taban aynı kalır.",
+    "Bölünen ile bölenin yerini değiştirdin."
+   ],
+   "ipucu": [
+    "Boş alanı bir fotoğrafın kapladığı yere böl.",
+    "Aynı tabanla bölmede üslere ne yapılır?"
+   ],
+   "cozum": [
+    "2^{35} ÷ 2^{22} = 2^{35 − 22}",
+    "= 2^{13} fotoğraf"
+   ],
+   "sure": 60,
+   "kontrol": {
+    "ifade": "2**35/2**22",
+    "sonuc": 8192
+   }
+  },
+  {
+   "id": "uslu-05",
+   "rol": "yoklama",
+   "basamak": 4,
+   "metin": "Bir gözlem merkezi uzaydaki iki araca radyo sinyaliyle komut gönderiyor. Sinyal dakikada 1,8 × 10^{7} km yol alıyor. K aracı merkeze 5,4 × 10^{8} km, L aracı 9 × 10^{7} km uzaklıkta.\nMerkez iki araca **aynı anda** birer komut gönderiyor. Araçlar komutu aldıkları anda, hiç beklemeden merkeze cevap sinyali yolluyor. Bu sürede uzaklıklar değişmiyor.",
+   "kok": "L’nin cevabı merkeze ulaştıktan kaç dakika sonra K’nin cevabı ulaşır?",
+   "sik": [
+    "25",
+    "60",
+    "70",
+    "50"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Yalnız gidiş sürelerini karşılaştırdın; cevap bir de geri dönüyor.",
+    "Bu, K’nin cevabının komuttan itibaren geçen süresi; L’ninkini çıkarmadın.",
+    "İki gidiş dönüş süresini topladın; soru aradaki farkı istiyor.",
+    null
+   ],
+   "ipucu": [
+    "Süre = yol ÷ dakikada alınan yol. Katsayıları ve 10’un kuvvetlerini ayrı ayrı böl.",
+    "Her araç için gidiş ve dönüşü birlikte hesapla, sonra farkı al."
+   ],
+   "cozum": [
+    "K’ye gidiş: (5,4 × 10^{8}) ÷ (1,8 × 10^{7}) = 3 × 10^{1} = 30 dk",
+    "L’ye gidiş: (9 × 10^{7}) ÷ (1,8 × 10^{7}) = 5 dk",
+    "Cevapların gelişi: K 60. dakikada, L 10. dakikada",
+    "60 − 10 = 50 dakika"
+   ],
+   "sure": 120,
+   "kontrol": {
+    "ifade": "2*(5.4*10**8)/(1.8*10**7)-2*(9*10**7)/(1.8*10**7)",
+    "sonuc": 50
+   }
+  },
+  {
+   "id": "uslu-06",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Bir kâğıt şerit her seferinde tam ortadan ikiye katlanıyor. 6 kez katlanınca üst üste kaç kat kâğıt olur?",
+   "cevap": "64",
+   "ipucu": [
+    "Bir katlamada 2, iki katlamada 4 kat olur. Bu örüntüyü sürdür.",
+    "Her katlama kat sayısını 2 ile çarpar; 6 katlamada 6 tane 2 çarpılır."
+   ],
+   "cozum": [
+    "Her katlamada kat sayısı 2 ile çarpılır.",
+    "2 × 2 × 2 × 2 × 2 × 2 = 2^{6} = 64"
+   ],
+   "sure": 45,
+   "kontrol": {
+    "ifade": "2**6",
+    "sonuc": 64
+   }
+  },
+  {
+   "id": "uslu-07",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "−3^{2} işleminin sonucu kaçtır?",
+   "cevap": "-9",
+   "ipucu": [
+    "Parantez yok. Üs yalnız hangi sayıya ait?",
+    "Önce 3^{2}’yi bul, eksiyi en son koy."
+   ],
+   "cozum": [
+    "Üs yalnız 3’e ait: 3^{2} = 9",
+    "Başındaki eksiyle sonuç −9"
+   ],
+   "sure": 30,
+   "kontrol": {
+    "ifade": "-(3**2)",
+    "sonuc": -9
+   }
+  },
+  {
+   "id": "uslu-08",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Çözümlenmiş biçimi 4 × 10^{1} + 7 × 10^{−2} olan sayı aşağıdakilerden hangisidir?",
+   "sik": [
+    "40,7",
+    "4,07",
+    "40,07",
+    "400,07"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "10^{−2}’yi onda birler sandın; o yüzde birlerdir.",
+    "4’ü birler basamağına yazdın; 10^{1} onlardır.",
+    null,
+    "4’ü yüzler basamağına yazdın; 10^{1}, 10 eder."
+   ],
+   "ipucu": [
+    "10^{1} hangi basamak, 10^{−2} hangi basamak?",
+    "Adı geçmeyen birler ve onda birler basamaklarına 0 yaz."
+   ],
+   "cozum": [
+    "4 × 10^{1} = 40",
+    "7 × 10^{−2} = 0,07",
+    "40 + 0,07 = 40,07"
+   ],
+   "sure": 40,
+   "kontrol": {
+    "ifade": "4*10**1+7*10**-2",
+    "sonuc": 40.07
+   }
+  },
+  {
+   "id": "uslu-09",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "8^{4} = 2^{n} olduğuna göre n kaçtır?",
+   "cevap": "12",
+   "ipucu": [
+    "8’i 2’nin kuvveti olarak yaz.",
+    "Kuvvetin kuvvetinde üsler çarpılır."
+   ],
+   "cozum": [
+    "8 = 2^{3}",
+    "8^{4} = (2^{3})^{4} = 2^{12}, n = 12"
+   ],
+   "sure": 40,
+   "kontrol": {
+    "ifade": "Math.log2(8**4)",
+    "sonuc": 12
+   }
+  },
+  {
+   "id": "uslu-10",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "{{6^{5}|3^{5}}} işleminin sonucu kaçtır?",
+   "cevap": "32",
+   "ipucu": [
+    "Tabanlar farklı ama üsler aynı.",
+    "Önce tabanları böl, üssü ortak bırak."
+   ],
+   "cozum": [
+    "6^{5} ÷ 3^{5} = (6 ÷ 3)^{5}",
+    "= 2^{5} = 32"
+   ],
+   "sure": 45,
+   "kontrol": {
+    "ifade": "6**5/3**5",
+    "sonuc": 32
+   }
+  },
+  {
+   "id": "uslu-11",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "0,000372 sayısının bilimsel gösterimi aşağıdakilerden hangisidir?",
+   "sik": [
+    "37,2 × 10^{−5}",
+    "3,72 × 10^{−4}",
+    "3,72 × 10^{4}",
+    "3,72 × 10^{−6}"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Değeri aynı ama 37,2, 10’dan küçük değil; bilimsel gösterim sayılmaz.",
+    null,
+    "Üssün işareti ters: bu sayı 37.200 eder.",
+    "Virgülü en sona kadar saydın; 3’ün hemen sağına kadar saymalısın."
+   ],
+   "ipucu": [
+    "Virgülü ilk sıfır olmayan rakamın hemen sağına taşı.",
+    "Kaç basamak kaydı? Sayı 1’den küçük olduğuna göre üssün işareti ne olur?"
+   ],
+   "cozum": [
+    "Virgül 3’ün sağına 4 basamak kayar: 3,72",
+    "Sayı 1’den küçük, üs −4",
+    "0,000372 = 3,72 × 10^{−4}"
+   ],
+   "sure": 50,
+   "kontrol": {
+    "ifade": "(0.000372).toExponential()",
+    "sonuc": "3.72e-4"
+   }
+  },
+  {
+   "id": "uslu-12",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Matbaada çalışan Feride, bir yaprağının kalınlığı 8 × 10^{−5} m olan kâğıtlardan 500 yapraklık bir deste hazırlıyor.",
+   "kok": "Bu destenin kalınlığı kaç santimetredir?",
+   "sik": [
+    "4",
+    "0,04",
+    "40",
+    "0,4"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Bu, metre cinsinden sonuç; santimetreye çevirmedin.",
+    "Metreyi santimetreye çevirirken 100 yerine 1000 ile çarptın.",
+    "Metreyi santimetreye çevirirken 100 yerine 10 ile çarptın."
+   ],
+   "ipucu": [
+    "500’ü 5 × 10^{2} diye yazıp çarp.",
+    "Bulduğun sonuç metre; 1 m = 100 cm."
+   ],
+   "cozum": [
+    "8 × 10^{−5} × 5 × 10^{2} = 40 × 10^{−3}",
+    "= 4 × 10^{−2} m",
+    "4 × 10^{−2} × 10^{2} = 4 cm"
+   ],
+   "sure": 75,
+   "kontrol": {
+    "ifade": "8*10**-5*500*100",
+    "sonuc": 4
+   }
+  },
+  {
+   "id": "uslu-13",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Bir köyün 2^{12} litrelik su deposunun yarısı dolu. Yangına karşı bu suyun tamamı, her biri 4^{3} litre alan boş varillere aktarılacak.",
+   "kok": "Su kaç varili tam doldurur?",
+   "sik": [
+    "64",
+    "1",
+    "256",
+    "32"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Deponun tamamını dolu saydın; yalnız yarısı dolu.",
+    "Yarısını alırken üssü yarıya indirdin: 2^{12}’nin yarısı 2^{6} değil, 2^{11}’dir.",
+    "4^{3}’ü 2^{3} gibi aldın; 4^{3} = 2^{6}’dır.",
+    null
+   ],
+   "ipucu": [
+    "2^{12}’nin yarısı, 2^{12} ÷ 2’dir. Üs nasıl değişir?",
+    "4^{3}’ü 2’nin kuvveti olarak yaz, sonra böl."
+   ],
+   "cozum": [
+    "Su: 2^{12} ÷ 2 = 2^{11} litre",
+    "Varil: 4^{3} = (2^{2})^{3} = 2^{6} litre",
+    "2^{11} ÷ 2^{6} = 2^{5} = 32 varil"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "2**12/2/4**3",
+    "sonuc": 32
+   }
+  },
+  {
+   "id": "uslu-14",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Tarım kursunda Onur, bir pirinç tanesinin ortalama kütlesini 2 × 10^{−2} gram olarak ölçüyor. Elinde 5 **kilogramlık** bir pirinç çuvalı var.",
+   "kok": "Çuvalda yaklaşık kaç pirinç tanesi vardır?",
+   "sik": [
+    "2,5 × 10^{2}",
+    "1 × 10^{2}",
+    "2,5 × 10^{5}",
+    "2,5 × 10^{1}"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Kilogramı grama çevirmeden böldün.",
+    "Bölmek yerine çarptın.",
+    null,
+    "Üsteki eksiyi görmeyip 2 × 10^{2}’ye böldün."
+   ],
+   "ipucu": [
+    "İki kütleyi de aynı birime çevir: 5 kg kaç gramdır?",
+    "5 × 10^{3} sayısını 2 × 10^{−2}’ye böl; üsleri çıkarırken eksiye dikkat et."
+   ],
+   "cozum": [
+    "5 kg = 5 × 10^{3} g",
+    "5 ÷ 2 = 2,5",
+    "10^{3} ÷ 10^{−2} = 10^{3 + 2} = 10^{5}",
+    "2,5 × 10^{5} tane"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "5*1000/(2*10**-2)",
+    "sonuc": 250000
+   }
+  },
+  {
+   "id": "uslu-15",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Kenarı 2^{6} cm, kalınlığı 2^{−4} cm olan kare biçiminde bir mukavva var. 1. adımda mukavva 4 eş kareye kesiliyor. Bundan sonraki her adımda eldeki **her** kare yine 4 eş kareye kesiliyor. Şekilde başlangıç ile ilk iki adım gösterilmiştir.\n3. adımın sonunda elde edilen karelerin tamamı, kenarları çakışacak biçimde tek bir sütun hâlinde üst üste konuyor. Oluşan dikdörtgenler prizması, içine tam sığan bir kutuya yerleştiriliyor.",
+   "kok": "Bu kutunun hacmi kaç santimetreküptür?",
+   "sekil": "<svg viewBox='0 0 320 120'><rect class='c-dolu' x='20' y='14' width='80' height='80'/><rect class='c-dolu' x='120' y='14' width='80' height='80'/><line class='c-ince' x1='160' y1='14' x2='160' y2='94'/><line class='c-ince' x1='120' y1='54' x2='200' y2='54'/><rect class='c-dolu' x='220' y='14' width='80' height='80'/><line class='c-ince' x1='240' y1='14' x2='240' y2='94'/><line class='c-ince' x1='260' y1='14' x2='260' y2='94'/><line class='c-ince' x1='280' y1='14' x2='280' y2='94'/><line class='c-ince' x1='220' y1='34' x2='300' y2='34'/><line class='c-ince' x1='220' y1='54' x2='300' y2='54'/><line class='c-ince' x1='220' y1='74' x2='300' y2='74'/><text class='c-yazi' x='60' y='112' font-size='12' text-anchor='middle'>başlangıç</text><text class='c-yazi' x='160' y='112' font-size='12' text-anchor='middle'>1. adım</text><text class='c-yazi' x='260' y='112' font-size='12' text-anchor='middle'>2. adım</text></svg>",
+   "sik": [
+    "2^{2}",
+    "2^{8}",
+    "2^{5}",
+    "2^{12}"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Bu yalnız kulenin yüksekliği; taban alanıyla çarpmadın.",
+    null,
+    "Taban alanı yerine karenin kenarını kullandın.",
+    "Mukavvanın alanını buldun, kalınlığı hesaba katmadın."
+   ],
+   "ipucu": [
+    "Her adımda kare sayısı 4 katına çıkar, kenar yarıya iner.",
+    "3. adımdan sonra kaç kare var, bir karenin kenarı ne? Yükseklik = kare sayısı × kalınlık."
+   ],
+   "cozum": [
+    "3. adımda kare sayısı: 4^{3} = 2^{6}",
+    "Bir karenin kenarı: 2^{6} ÷ 2^{3} = 2^{3} cm",
+    "Yükseklik: 2^{6} × 2^{−4} = 2^{2} cm",
+    "Hacim: 2^{3} × 2^{3} × 2^{2} = 2^{8} cm³"
+   ],
+   "sure": 140,
+   "kontrol": {
+    "ifade": "(2**6/2**3)**2*(4**3*2**-4)",
+    "sonuc": 256
+   }
+  },
+  {
+   "id": "uslu-16",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Şekildeki tabloda her satırdaki, her sütundaki ve her köşegendeki üç sayının **çarpımı** birbirine eşittir. Bazı kutular boş bırakılmış, iki kutuya ▲ ve ■ yazılmıştır.",
+   "kok": "▲ × ■ çarpımı aşağıdakilerden hangisine eşittir?",
+   "sekil": "<svg viewBox='0 0 320 170'><rect class='c-dolu' x='85' y='10' width='150' height='150'/><line class='c-ince' x1='135' y1='10' x2='135' y2='160'/><line class='c-ince' x1='185' y1='10' x2='185' y2='160'/><line class='c-ince' x1='85' y1='60' x2='235' y2='60'/><line class='c-ince' x1='85' y1='110' x2='235' y2='110'/><text class='c-yazi' x='110' y='41' font-size='16' text-anchor='middle'>0,25</text><text class='c-yazi' x='160' y='41' font-size='16' text-anchor='middle'>8</text><text class='c-yazi' x='210' y='41' font-size='16' text-anchor='middle'>■</text><text class='c-yazi' x='110' y='91' font-size='16' text-anchor='middle'>▲</text><text class='c-yazi' x='160' y='91' font-size='16' text-anchor='middle'>2</text><text class='c-yazi' x='110' y='141' font-size='16' text-anchor='middle'>1</text><text class='c-yazi' x='210' y='141' font-size='16' text-anchor='middle'>16</text></svg>",
+   "sik": [
+    "2^{7}",
+    "2^{10}",
+    "2^{3}",
+    "4^{7}"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "▲ ile ■’yi doğru buldun ama üsleri toplamak yerine çarptın.",
+    "Bu, ortak çarpım; ya da ▲’yı ■’ye böldün. Soru çarpımı istiyor.",
+    "Üsleri topladın ama tabanları da çarptın; taban 2 kalmalı."
+   ],
+   "ipucu": [
+    "Üç sayısı da belli olan bir köşegen var; ortak çarpımı oradan bul.",
+    "0,25’i {{1|4}} = 2^{−2} diye yaz, bütün sayıları 2’nin kuvvetine çevir."
+   ],
+   "cozum": [
+    "Sayılar: 0,25 = 2^{−2}, 8 = 2^{3}, 2 = 2^{1}, 1 = 2^{0}, 16 = 2^{4}",
+    "Köşegen: 2^{−2} × 2^{1} × 2^{4} = 2^{3}, ortak çarpım budur.",
+    "Üst satır: 2^{−2} × 2^{3} × ■ = 2^{3} → ■ = 2^{2}",
+    "Sol sütun: 2^{−2} × ▲ × 2^{0} = 2^{3} → ▲ = 2^{5}",
+    "▲ × ■ = 2^{5} × 2^{2} = 2^{7}"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "(()=>{const o=0.25*2*16;return (o/(0.25*1))*(o/(0.25*8))})()",
+    "sonuc": 128
+   }
+  },
+  {
+   "id": "uslu-17",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Bir kütüphane, elindeki eski gazetelerin 1,2 × 10^{7} sayfasını tarayıp saklayacak. Taranan her sayfa 5 × 10^{6} bayt yer tutuyor. Alınacak disklerin her biri 4 × 10^{12} bayt alıyor.\nTeknik ekip, diskler uzun ömürlü olsun diye her diskin en az beşte birini boş bırakma kararı alıyor.",
+   "kok": "Bütün sayfaları saklamak için en az kaç disk alınmalıdır?",
+   "sik": [
+    "15",
+    "18",
+    "188",
+    "19"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Boş bırakılacak beşte biri hesaba katmadın.",
+    "18,75’i aşağı yuvarladın; kalan sayfalar için bir disk daha gerekir.",
+    "Bölerken 10’un kuvvetinde bir basamak kaydırdın.",
+    null
+   ],
+   "ipucu": [
+    "Önce bütün sayfaların kaplayacağı yeri bilimsel gösterimle bul.",
+    "Bir diskin kullanılabilir kısmı 4 × 10^{12}’nin beşte dördüdür."
+   ],
+   "cozum": [
+    "Toplam: 1,2 × 10^{7} × 5 × 10^{6} = 6 × 10^{13} bayt",
+    "Bir diskte kullanılabilen: 4 × 10^{12} × {{4|5}} = 3,2 × 10^{12} bayt",
+    "(6 × 10^{13}) ÷ (3,2 × 10^{12}) = 60 ÷ 3,2 = 18,75",
+    "18 disk yetmez, 19 disk alınmalı."
+   ],
+   "sure": 140,
+   "kontrol": {
+    "ifade": "Math.ceil(1.2*10**7*5*10**6/(4*10**12*4/5))",
+    "sonuc": 19
+   }
+  },
+  {
+   "id": "uslu-18",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "(2^{−3})^{−2} işleminin sonucu kaçtır?",
+   "cevap": "64",
+   "ipucu": [
+    "Kuvvetin kuvveti: üsler çarpılır.",
+    "İki eksi sayının çarpımının işareti nedir?"
+   ],
+   "cozum": [
+    "(−3) × (−2) = 6",
+    "2^{6} = 64"
+   ],
+   "sure": 40,
+   "kontrol": {
+    "ifade": "(2**-3)**-2",
+    "sonuc": 64
+   }
+  },
+  {
+   "id": "uslu-19",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "0,04 = a × 10^{−4} olduğuna göre a kaçtır?",
+   "cevap": "400",
+   "ipucu": [
+    "10^{−4} on binde birdir. 0,04’te kaç tane on binde bir var?",
+    "0,04’ü virgülden sonra dört basamaklı yaz: 0,0400."
+   ],
+   "cozum": [
+    "0,04 = 4 × 10^{−2}",
+    "10^{−2} = 10^{2} × 10^{−4}",
+    "4 × 10^{2} × 10^{−4} = 400 × 10^{−4}, a = 400"
+   ],
+   "sure": 50,
+   "kontrol": {
+    "ifade": "Math.round(0.04/10**-4)",
+    "sonuc": 400
+   }
+  },
+  {
+   "id": "uslu-20",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Fizik kulübünde Lale, bir lambanın önüne üst üste cam filtreler koyuyor. Her filtre, üzerine gelen ışığın yalnız yarısını geçiriyor. Lambadan çıkan ışık 2^{10} birim.",
+   "kok": "En arkaya 2^{−2} birim ışık ulaşması için kaç filtre gerekir?",
+   "sik": [
+    "8",
+    "5",
+    "12",
+    "20"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "10’dan 2 çıkardın; 2^{−2}’ye inmek için 2^{0}’ın da altına geçmelisin.",
+    "Üssü yarıya böldün; her filtre sayıyı yarıya, üssü ise 1 azaltır.",
+    null,
+    "Üsleri çarptın."
+   ],
+   "ipucu": [
+    "Yarıya inmek 2’ye bölmektir. Üs her filtrede kaç azalır?",
+    "Üs 10’dan −2’ye inecek; sayı doğrusunda adımları say."
+   ],
+   "cozum": [
+    "Her filtre 2’ye böler, üs 1 azalır.",
+    "10’dan −2’ye: 10 − (−2) = 12",
+    "12 filtre gerekir."
+   ],
+   "sure": 75,
+   "kontrol": {
+    "ifade": "Math.log2(2**10/2**-2)",
+    "sonuc": 12
+   }
+  },
+  {
+   "id": "uslu-21",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Kimya öğretmeni iki kaptaki tuzu hassas terazide tartıp sonuçları tahtaya çözümlenmiş yazıyor:\n1. kap: 3 × 10^{1} + 5 × 10^{−1} + 2 × 10^{−3} gram\n2. kap: 4 × 10^{0} + 6 × 10^{−2} gram",
+   "kok": "1. kaptaki tuz, 2. kaptakinden kaç gram fazladır?",
+   "sik": [
+    "26,46",
+    "26,442",
+    "25,902",
+    "34,562"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "1. kabı 30,52 okudun; 10^{−3} binde birler, araya 0 girmeli.",
+    null,
+    "2. kabı 4,6 okudun; 10^{−2} yüzde birlerdir.",
+    "Farkı almak yerine topladın."
+   ],
+   "ipucu": [
+    "İki sayıyı da basamak basamak yaz; adı geçmeyen basamağa 0 koy.",
+    "Virgülleri alt alta getirip çıkar."
+   ],
+   "cozum": [
+    "1. kap: 30 + 0,5 + 0,002 = 30,502 g",
+    "2. kap: 4 + 0,06 = 4,06 g",
+    "30,502 − 4,060 = 26,442 g"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "Math.round((3*10**1+5*10**-1+2*10**-3-(4*10**0+6*10**-2))*1000)/1000",
+    "sonuc": 26.442
+   }
+  },
+  {
+   "id": "uslu-22",
+   "rol": "kanit7",
+   "basamak": 4,
+   "metin": "Bir laboratuvarda iki kap inceleniyor. X kabında 2^{10} bakteri var ve bakteri sayısı her 20 dakikanın sonunda 2 katına çıkıyor. Y kabında 4^{10} bakteri var; bu kaba ilaç damlatıldığı için bakteri sayısı her 30 dakikanın sonunda yarıya iniyor.\nİki kap aynı anda incelenmeye başlanıyor.",
+   "kok": "İki kaptaki bakteri sayıları ilk kez eşit olduğunda her bir kapta kaç bakteri vardır?",
+   "sik": [
+    "2^{16}",
+    "2^{15}",
+    "2^{14}",
+    "2^{24}"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Üslerin tam ortasını aldın; X daha sık değiştiği için ortada buluşmazlar.",
+    "Süreleri karıştırdın: 20 dakikada bir değişen X, 30 dakikada bir değişen Y.",
+    "Y’nin de çoğaldığını düşündün; Y’de sayı yarıya iniyor."
+   ],
+   "ipucu": [
+    "4^{10}’u 2’nin kuvveti olarak yaz.",
+    "1 saatte X’in üssü kaç artar, Y’nin üssü kaç azalır? Aradaki fark kaç saatte kapanır?"
+   ],
+   "cozum": [
+    "Y: 4^{10} = 2^{20}",
+    "1 saatte X’in üssü 3 artar, Y’nin üssü 2 azalır.",
+    "Üsler arasındaki fark 20 − 10 = 10, saatte 5 kapanır: 2 saat",
+    "X: 2^{10 + 6} = 2^{16}, Y: 2^{20 − 4} = 2^{16}"
+   ],
+   "sure": 140,
+   "kontrol": {
+    "ifade": "(()=>{for(let t=0;t<=600;t+=10){const x=10+Math.floor(t/20),y=20-Math.floor(t/30);if(x===y)return 2**x}})()",
+    "sonuc": 65536
+   }
+  },
+  {
+   "id": "uslu-23",
+   "rol": "kanit21",
+   "basamak": 2,
+   "kok": "16^{3} sayısı aşağıdakilerden hangisine eşittir?",
+   "sik": [
+    "2^{7}",
+    "4^{5}",
+    "8^{3}",
+    "2^{12}"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "(2^{4})^{3} işleminde üsleri çarpmak yerine topladın.",
+    "(4^{2})^{3} işleminde üsleri çarpmak yerine topladın.",
+    "Tabanı yarıya bölüp üssü aynı bıraktın; 16^{3}, 8^{3}’ün 8 katıdır.",
+    null
+   ],
+   "ipucu": [
+    "16’yı 2’nin kuvveti olarak yaz.",
+    "Bütün seçenekleri 2’nin kuvvetine çevirip karşılaştır."
+   ],
+   "cozum": [
+    "16^{3} = (2^{4})^{3} = 2^{12}",
+    "Ötekiler: 4^{5} = 2^{10}, 8^{3} = 2^{9}, 2^{7}"
+   ],
+   "sure": 50,
+   "kontrol": {
+    "ifade": "Math.log2(16**3)",
+    "sonuc": 12
+   }
+  },
+  {
+   "id": "uslu-24",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Hasan Dede’nin dikdörtgen biçimindeki zeytinliğinin alanı 3^{7} m², eni 3^{3} m’dir. Zeytinliğin çevresini bir kez yürüyerek dolaşıyor.",
+   "kok": "Hasan Dede kaç metre yürür?",
+   "sik": [
+    "108",
+    "162",
+    "216",
+    "4374"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "En ile boyu topladın, 2 ile çarpmadın.",
+    "Yalnız iki uzun kenarı hesaba kattın.",
+    null,
+    "Alanı 2 ile çarptın; çevre için kenar uzunlukları toplanır."
+   ],
+   "ipucu": [
+    "Boyu bulmak için alanı ene böl.",
+    "Çevre toplama ister: üslü sayıların değerlerini bulup topla."
+   ],
+   "cozum": [
+    "Boy: 3^{7} ÷ 3^{3} = 3^{4} = 81 m",
+    "En: 3^{3} = 27 m",
+    "Çevre: 2 × (81 + 27) = 216 m"
+   ],
+   "sure": 75,
+   "kontrol": {
+    "ifade": "2*(3**7/3**3+3**3)",
+    "sonuc": 216
+   }
+  },
+  {
+   "id": "uslu-25",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Bir laboratuvarda gözenek çapı 5 × 10^{−5} m olan bir süzgeç var. Çapı gözenek çapından küçük olan tanecikler süzgeçten geçiyor, büyük olanlar üstte kalıyor. Dört taneciğin çapı şöyle:\nK: 3,2 × 10^{−5} m\nL: 8 × 10^{−6} m\nM: 30 × 10^{−5} m\nN: 0,75 × 10^{−4} m",
+   "kok": "Süzgeçten geçen taneciklerin tamamı hangisidir?",
+   "sik": [
+    "Yalnız K",
+    "K ve L",
+    "K ve N",
+    "K, L ve N"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "L’nin katsayısı 8 diye büyük sandın; 8 × 10^{−6} = 0,8 × 10^{−5}’tir.",
+    null,
+    "N’nin katsayısı 0,75 diye küçük sandın; 0,75 × 10^{−4} = 7,5 × 10^{−5}’tir. L’yi de atladın.",
+    "L doğru, ama N = 7,5 × 10^{−5} m gözenekten büyüktür."
+   ],
+   "ipucu": [
+    "Katsayılara bakıp karar verme; önce hepsinde 10’un kuvvetini aynı yap.",
+    "Hepsini 10^{−5} cinsinden yaz ve katsayıları 5 ile karşılaştır."
+   ],
+   "cozum": [
+    "K = 3,2 × 10^{−5}",
+    "L = 8 × 10^{−6} = 0,8 × 10^{−5}",
+    "M = 30 × 10^{−5}",
+    "N = 0,75 × 10^{−4} = 7,5 × 10^{−5}",
+    "5’ten küçük katsayılar: 3,2 ve 0,8 → K ve L geçer."
+   ],
+   "sure": 85,
+   "kontrol": {
+    "ifade": "Object.entries({K:3.2*10**-5,L:8*10**-6,M:30*10**-5,N:0.75*10**-4}).filter(e=>e[1]-5*10**-5< 0).map(e=>e[0]).join(\" ve \")",
+    "sonuc": "K ve L"
+   }
+  },
+  {
+   "id": "uslu-26",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Matematik şenliğindeki bir oyunda masada dört kart var. Kartların üzerinde şunlar yazıyor:\n(−2)^{3}    −2^{2}    (−1)^{10}    3^{2}\nOyuncu iki kart seçip değerlerini **çarpıyor**. Masada kalan iki kartın değerlerini ise birbiriyle **topluyor**. Bulduğu iki sonucun toplamı oyuncunun puanı oluyor.",
+   "kok": "Bu oyunda alınabilecek en yüksek puan ile en düşük puan arasındaki fark kaçtır?",
+   "sik": [
+    "117",
+    "96",
+    "33",
+    "104"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "−2^{2}’yi 4 aldın; parantez olmadığı için değeri −4’tür.",
+    "42’den −75’i çıkarırken eksiyi kaybettin: 42 − (−75) = 42 + 75.",
+    "Yalnız çarpımları karşılaştırdın, masada kalan kartların toplamını eklemedin."
+   ],
+   "ipucu": [
+    "Önce dört kartın değerini bul; parantezli ve parantezsiz eksiye dikkat et.",
+    "En yüksek için iki eksi kartı, en düşük için en küçük eksiyle en büyük artıyı çarpmayı dene; kalanları toplamayı unutma."
+   ],
+   "cozum": [
+    "Kartlar: −8, −4, 1, 9",
+    "En yüksek: (−8) × (−4) + (1 + 9) = 32 + 10 = 42",
+    "En düşük: (−8) × 9 + (−4 + 1) = −72 − 3 = −75",
+    "Öteki seçimlerin puanları −43 ve −3; arada kalıyor.",
+    "42 − (−75) = 117"
+   ],
+   "sure": 140,
+   "kontrol": {
+    "ifade": "(()=>{const k=[(-2)**3,-(2**2),(-1)**10,3**2],t=k.reduce((a,b)=>a+b),p=[];for(let i=0;i<4;i++)for(let j=i+1;j<4;j++)p.push(k[i]*k[j]+t-k[i]-k[j]);return Math.max(...p)-Math.min(...p)})()",
+    "sonuc": 117
+   }
+  },
+  {
+   "id": "uslu-27",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Bir ilçede 4,5 × 10^{4} ev bulunuyor. Su idaresi, evlerin beşte birinde birer musluğun damlattığını belirliyor. Damlatan her musluktan **saatte** 2 × 10^{3} damla akıyor ve bir damlanın hacmi 5 × 10^{−5} litre.\nİdare, boşa giden suyu halka anlatmak için bir afiş hazırlıyor: “Damlatan musluklarımızdan 25 günde akan su, her biri 1,8 × 10^{4} litre alan ... tankeri doldurur.”",
+   "kok": "Afişteki boşluğa hangi sayı yazılmalıdır?",
+   "sik": [
+    "150",
+    "120",
+    "300",
+    "30"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Bütün evlerde musluk damlatıyor saydın; yalnız beşte birinde damlatıyor.",
+    "Beşte bir yerine geri kalan beşte dördü aldın.",
+    "10’un kuvvetlerini toplarken üssü 1 fazla buldun.",
+    null
+   ],
+   "ipucu": [
+    "Önce tek musluktan bir günde kaç litre aktığını bul: saatlik damla × 24 × bir damlanın hacmi.",
+    "Sonra 25 günle ve damlatan musluk sayısıyla çarp, en son tankerin hacmine böl."
+   ],
+   "cozum": [
+    "Damlatan musluk: 4,5 × 10^{4} ÷ 5 = 9 × 10^{3}",
+    "Bir musluk, 1 saat: 2 × 10^{3} × 5 × 10^{−5} = 10^{−1} litre",
+    "Bir musluk, 25 gün: 0,1 × 24 × 25 = 60 litre",
+    "Hepsi: 60 × 9 × 10^{3} = 5,4 × 10^{5} litre",
+    "(5,4 × 10^{5}) ÷ (1,8 × 10^{4}) = 3 × 10 = 30 tanker"
+   ],
+   "sure": 150,
+   "kontrol": {
+    "ifade": "4.5*10**4/5*2*10**3*24*25*5*10**-5/(1.8*10**4)",
+    "sonuc": 30
+   }
+  }
+ ],
+ "hata": [
+  {
+   "soru": "2^{5} + 2^{5} işleminin sonucu kaçtır?",
+   "satir": [
+    "İki terimin de tabanı 2, üssü 5",
+    "Tabanlar aynı, üsleri topla: 2^{5 + 5}",
+    "2^{10} = 1024"
+   ],
+   "yanlis": 1,
+   "neden": "Üsleri toplama kuralı çarpma içindir. Burada toplama var; aynı sayıdan iki tane bulunuyor.",
+   "dogrusu": "2^{5} + 2^{5} = 2 × 2^{5} = 2^{6} = 64"
+  },
+  {
+   "soru": "0,0063 × 10^{8} sayısını bilimsel gösterimle yaz.",
+   "satir": [
+    "0,0063 = 6,3 × 10^{3}",
+    "Üsleri topla: 3 + 8 = 11",
+    "Sonuç: 6,3 × 10^{11}"
+   ],
+   "yanlis": 0,
+   "neden": "0,0063, 1’den küçük bir sayı; 6,3 × 10^{3} ise 6300 eder. Virgül sağa 3 basamak kayınca üs −3 olmalı.",
+   "dogrusu": "0,0063 = 6,3 × 10^{−3}; −3 + 8 = 5, sonuç 6,3 × 10^{5}"
+  },
+  {
+   "soru": "4^{3} × 2^{−2} işleminin sonucu kaçtır?",
+   "satir": [
+    "4^{3} = (2^{2})^{3} = 2^{6}",
+    "2^{6} × 2^{−2} = 2^{4}",
+    "2^{4} = 2 × 4 = 8"
+   ],
+   "yanlis": 2,
+   "neden": "Üs, tabanla çarpılacak sayı değildir; tabanın kaç kez çarpılacağını söyler.",
+   "dogrusu": "2^{4} = 2 × 2 × 2 × 2 = 16"
+  }
+ ],
+ "soy": [
+  {
+   "cumle": [
+    {
+     "t": "Deniz, dedesinin eski bir satranç takımını parlatıyor.",
+     "g": false
+    },
+    {
+     "t": "Dedesi ona bir oyun öneriyor.",
+     "g": false
+    },
+    {
+     "t": "İlk kareye 1 fasulye koyacak, sonraki her kareye bir öncekinin iki katını koyacak.",
+     "g": true
+    },
+    {
+     "t": "Fasulyeler geçen yaz bahçeden toplanmış.",
+     "g": false
+    },
+    {
+     "t": "Deniz ilk sıradaki 8 kareyi dolduruyor.",
+     "g": true
+    },
+    {
+     "t": "Doldurduğu son karede kaç fasulye vardır?",
+     "g": true
+    }
+   ],
+   "asil": "1’den başlayıp 7 kez ikiye katla: 2^{7} = 128 fasulye."
+  },
+  {
+   "cumle": [
+    {
+     "t": "Bilim kulübü yıl sonu sergisine hazırlanıyor.",
+     "g": false
+    },
+    {
+     "t": "Aslı serginin afişini mor renkle yaptı.",
+     "g": false
+    },
+    {
+     "t": "Mikroskopta boyu 2 × 10^{−6} m olan bir bakteri görülüyor.",
+     "g": true
+    },
+    {
+     "t": "Afişte bu bakterinin çizimi 10 cm boyunda olacak.",
+     "g": true
+    },
+    {
+     "t": "Sergiye velilerin de gelmesi bekleniyor.",
+     "g": false
+    },
+    {
+     "t": "Çizim, gerçeğin kaç katı büyüklüktedir?",
+     "g": true
+    }
+   ],
+   "asil": "10 cm = 10^{−1} m; 10^{−1} ÷ (2 × 10^{−6}) = 5 × 10^{4} katı."
+  }
+ ]
+}

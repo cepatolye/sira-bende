@@ -1,0 +1,1182 @@
+{
+ "id": "denklem",
+ "ders": "matematik",
+ "ad": "Doğrusal denklemler",
+ "soz": "Bir durumu denkleme çevirip çözebilecek, tablodan grafiğe geçebilecek ve eğimin ne anlattığını söyleyebileceksin.",
+ "nerede": "Sabit hızla artan ya da azalan her şeyde: dolan depo, eriyen mum, saat başı ücret, rampanın dikliği. İki seçenekten hangisinin ne zaman eşitlendiğini de denklem söyler.",
+ "onkosul": [
+  "cebirsel"
+ ],
+ "temel": [
+  {
+   "baslik": "Eşitlik bir terazidir",
+   "metin": "Dengedeki bir terazinin bir kefesine ne yaparsan öbürüne de yap, denge bozulmaz. Denklem çözmek, bu yolla bilinmeyeni bir kefede yalnız bırakmaktır.",
+   "ornek": "x + 5 = 12 → iki taraftan 5 çıkar → x = 7"
+  },
+  {
+   "baslik": "Eksi sayılarla işlem",
+   "metin": "Aynı işaretli iki sayının çarpımı ve bölümü artı, ters işaretlilerinki eksidir. Çıkarma yapmak, o sayının tersini eklemektir.",
+   "ornek": "−3 − (−5) = −3 + 5 = 2 ve −12 ÷ 4 = −3"
+  },
+  {
+   "baslik": "Parantez açmak",
+   "metin": "Parantezin önündeki sayı içerideki her terimle çarpılır. Öndeki sayı eksiyse içerideki bütün işaretler değişir.",
+   "ornek": "−2(x − 3) = −2x + 6"
+  }
+ ],
+ "hap": [
+  {
+   "baslik": "Bilinmeyeni yalnız bırak",
+   "metin": "Bilinmeyenli terimleri bir tarafa, sayıları öbür tarafa topla. Karşıya geçen terimin işareti değişir, çünkü iki taraftan aynı şeyi çıkarmış olursun. En son katsayıya böl.",
+   "ornek": "5x − 4 = 2x + 11 → 3x = 15 → x = 5",
+   "tuzak": "2x karşıya geçerken işareti değişmezse 7x çıkar; oysa iki taraftan 2x eksiltmen gerekir."
+  },
+  {
+   "baslik": "Kesirliyse paydaları temizle",
+   "metin": "İki taraftaki **her terimi** paydaların en küçük ortak katıyla çarp. Paydalar gider, tam sayılı bir denklem kalır.",
+   "ornek": "{{x|2}} + {{x|3}} = 10 → 3x + 2x = 60 → x = 12",
+   "tuzak": "Kesirleri çarpıp yanlarındaki tam sayıyı çarpmamak dengeyi bozar."
+  },
+  {
+   "baslik": "Nokta: önce x, sonra y",
+   "metin": "(a, b) yazımında ilk sayı sağa ya da sola, ikinci sayı yukarı ya da aşağı gidişi anlatır. x ekseni üstünde y = 0, y ekseni üstünde x = 0 olur.",
+   "ornek": "(−3, 2): orijinden 3 sola, 2 yukarı",
+   "tuzak": "(2, −3) ile (−3, 2) aynı nokta sanılır; sayılar yer değişince nokta da değişir."
+  },
+  {
+   "baslik": "Doğrusal ilişki: eşit adım",
+   "metin": "x eşit adımlarla artarken y hep aynı miktarda değişiyorsa ilişki doğrusaldır. y = ax + b yazılır: ==a adım başına değişim, b başlangıç değeri==.",
+   "ornek": "Depoda 20 L var, dakikada 5 L doluyor → y = 5x + 20",
+   "tuzak": "Başlangıçla dakikalık artışın yerini karıştırıp y = 20x + 5 yazmak."
+  },
+  {
+   "baslik": "Grafik için iki nokta yeter",
+   "metin": "x = 0 yaz, y eksenini kestiği yeri bul. y = 0 yaz, x eksenini kestiği yeri bul. İki noktadan cetvelle geç. İkisi de orijin çıkarsa x = 1 yazıp bir nokta daha bul.",
+   "ornek": "2x + 3y = 12 → (0, 4) ve (6, 0)",
+   "tuzak": "x = 0 yazınca bulunan nokta x eksenine işaretlenir; oysa o nokta y eksenindedir."
+  },
+  {
+   "baslik": "Eğim = dikey ÷ yatay",
+   "metin": "Eğim, 1 birim sağa gidince kaç birim çıktığındır. Soldan sağa çıkan doğruda artı, inende eksidir. Denklem y = mx + n biçimindeyken eğim m sayısıdır.",
+   "ornek": "3 birim sağa, 6 birim yukarı → eğim = {{6|3}} = 2",
+   "tuzak": "2y = 6x + 4 için eğime 6 demek; önce y yalnız kalmalı, eğim 3."
+  }
+ ],
+ "gorsel": [
+  {
+   "baslik": "Denklemin fotoğrafı: y = 2x + 2",
+   "svg": "<svg viewBox='0 0 320 238'><line x1='76' y1='214' x2='76' y2='22' class='c-ince'/><line x1='100' y1='214' x2='100' y2='22' class='c-ince'/><line x1='124' y1='214' x2='124' y2='22' class='c-ince'/><line x1='172' y1='214' x2='172' y2='22' class='c-ince'/><line x1='196' y1='214' x2='196' y2='22' class='c-ince'/><line x1='220' y1='214' x2='220' y2='22' class='c-ince'/><line x1='244' y1='214' x2='244' y2='22' class='c-ince'/><line x1='76' y1='214' x2='244' y2='214' class='c-ince'/><line x1='76' y1='190' x2='244' y2='190' class='c-ince'/><line x1='76' y1='142' x2='244' y2='142' class='c-ince'/><line x1='76' y1='118' x2='244' y2='118' class='c-ince'/><line x1='76' y1='94' x2='244' y2='94' class='c-ince'/><line x1='76' y1='70' x2='244' y2='70' class='c-ince'/><line x1='76' y1='46' x2='244' y2='46' class='c-ince'/><line x1='76' y1='22' x2='244' y2='22' class='c-ince'/><line x1='70' y1='166' x2='258' y2='166' class='c-cizgi'/><polyline points='252,162 258,166 252,170' class='c-cizgi'/><line x1='148' y1='220' x2='148' y2='8' class='c-cizgi'/><polyline points='144,14 148,8 152,14' class='c-cizgi'/><text x='266' y='170' class='c-yazi' font-size='12' text-anchor='middle'>x</text><text x='138' y='12' class='c-yazi' font-size='12' text-anchor='middle'>y</text><text x='76' y='180' class='c-yazi' font-size='12' text-anchor='middle'>−3</text><text x='100' y='180' class='c-yazi' font-size='12' text-anchor='middle'>−2</text><text x='124' y='180' class='c-yazi' font-size='12' text-anchor='middle'>−1</text><text x='172' y='180' class='c-yazi' font-size='12' text-anchor='middle'>1</text><text x='196' y='180' class='c-yazi' font-size='12' text-anchor='middle'>2</text><text x='220' y='180' class='c-yazi' font-size='12' text-anchor='middle'>3</text><text x='244' y='180' class='c-yazi' font-size='12' text-anchor='middle'>4</text><text x='143' y='218' class='c-yazi' font-size='12' text-anchor='end'>−2</text><text x='143' y='194' class='c-yazi' font-size='12' text-anchor='end'>−1</text><text x='143' y='146' class='c-yazi' font-size='12' text-anchor='end'>1</text><text x='143' y='122' class='c-yazi' font-size='12' text-anchor='end'>2</text><text x='143' y='98' class='c-yazi' font-size='12' text-anchor='end'>3</text><text x='143' y='74' class='c-yazi' font-size='12' text-anchor='end'>4</text><text x='143' y='50' class='c-yazi' font-size='12' text-anchor='end'>5</text><text x='143' y='26' class='c-yazi' font-size='12' text-anchor='end'>6</text><text x='143' y='180' class='c-yazi' font-size='12' text-anchor='end'>0</text><line x1='100' y1='214' x2='196' y2='22' class='c-vurgu'/><line x1='172' y1='70' x2='196' y2='70' class='c-cizgi'/><line x1='196' y1='70' x2='196' y2='22' class='c-cizgi'/><text x='184' y='84' class='c-yazi' font-size='12' text-anchor='middle'>1</text><text x='203' y='50' class='c-yazi' font-size='12' text-anchor='start'>2</text><circle cx='148' cy='118' r='5' class='c-dolu'/><circle cx='148' cy='118' r='2' class='c-vurgu'/><circle cx='124' cy='166' r='5' class='c-dolu'/><circle cx='124' cy='166' r='2' class='c-vurgu'/><text x='204' y='24' class='c-yazi' font-size='13' text-anchor='start'>y = 2x + 2</text></svg>",
+   "balon": [
+    {
+     "x": 46.3,
+     "y": 49.6,
+     "metin": "x = 0 iken y = 2: başlangıç değeri burada görünür."
+    },
+    {
+     "x": 38.8,
+     "y": 69.7,
+     "metin": "y = 0 iken x = −1: doğru x eksenini burada keser."
+    },
+    {
+     "x": 61.3,
+     "y": 19.3,
+     "metin": "1 sağa gidince 2 yukarı çıkıyor: eğim 2."
+    }
+   ]
+  },
+  {
+   "baslik": "Eğimin işareti yolun yönüdür",
+   "svg": "<svg viewBox='0 0 320 150'><line x1='12' y1='115' x2='100' y2='115' class='c-ince'/><line x1='18' y1='105' x2='94' y2='29' class='c-vurgu'/><text x='56' y='138' class='c-yazi' font-size='13' text-anchor='middle'>eğim artı</text><line x1='116' y1='115' x2='204' y2='115' class='c-ince'/><line x1='122' y1='29' x2='198' y2='105' class='c-vurgu'/><text x='160' y='138' class='c-yazi' font-size='13' text-anchor='middle'>eğim eksi</text><line x1='220' y1='115' x2='308' y2='115' class='c-ince'/><line x1='226' y1='67' x2='302' y2='67' class='c-vurgu'/><text x='264' y='138' class='c-yazi' font-size='13' text-anchor='middle'>eğim 0</text></svg>",
+   "balon": [
+    {
+     "x": 17.5,
+     "y": 44,
+     "metin": "Soldan sağa tırmanıyor: x artınca y artar."
+    },
+    {
+     "x": 50,
+     "y": 44,
+     "metin": "Soldan sağa iniyor: x artınca y azalır."
+    },
+    {
+     "x": 82.5,
+     "y": 44,
+     "metin": "Ne çıkıyor ne iniyor: y hep aynı, eğim 0."
+    }
+   ]
+  }
+ ],
+ "kagit": [
+  {
+   "soru": "{{2x − 1|3}} − {{x + 2|4}} = 5 denklemini çöz.",
+   "satir": [
+    {
+     "yaz": "ekok(3, 4) = 12, her terimi 12 ile çarp",
+     "balon": "Paydalardan tek hamlede kurtulmak için."
+    },
+    {
+     "yaz": "4(2x − 1) − 3(x + 2) = 60",
+     "balon": "5 de çarpıldı; payları paranteze aldım."
+    },
+    {
+     "yaz": "8x − 4 − 3x − 6 = 60",
+     "balon": "−3 içerideki iki terimi de çarpar."
+    },
+    {
+     "yaz": "5x − 10 = 60",
+     "balon": "x'leri kendi arasında, sayıları kendi arasında topladım."
+    },
+    {
+     "yaz": "5x = 70, x = 14",
+     "balon": "Önce 10 ekle, sonra 5'e böl."
+    },
+    {
+     "yaz": "Kontrol: {{27|3}} − {{16|4}} = 9 − 4 = 5",
+     "balon": "Yerine yazınca tutuyor, içim rahat."
+    }
+   ],
+   "sonuc": "x = 14"
+  },
+  {
+   "soru": "3x − 2y = 6 doğrusunu çiz ve eğimini bul.",
+   "satir": [
+    {
+     "yaz": "x = 0 → −2y = 6 → y = −3",
+     "balon": "y eksenini kestiği nokta: (0, −3)."
+    },
+    {
+     "yaz": "y = 0 → 3x = 6 → x = 2",
+     "balon": "x eksenini kestiği nokta: (2, 0)."
+    },
+    {
+     "yaz": "(0, −3) ve (2, 0) noktalarından cetvelle geç",
+     "balon": "İki nokta bir doğruyu belirler."
+    },
+    {
+     "yaz": "2 sağa, 3 yukarı",
+     "balon": "Soldaki noktadan sağdakine yürüdüm."
+    },
+    {
+     "yaz": "Eğim = {{3|2}}",
+     "balon": "Dikey 3, yatay 2; tırmanıyor, işaret artı."
+    }
+   ],
+   "sonuc": "Eğim {{3|2}}"
+  },
+  {
+   "soru": "24 cm'lik bir mum yanarken saatte 3 cm kısalıyor. Boyu kaç saat sonra 9 cm olur?",
+   "satir": [
+    {
+     "yaz": "Saat: 0, 1, 2, 3 · Boy: 24, 21, 18, 15",
+     "balon": "Küçük tablo, ilişkiyi göz önüne serer."
+    },
+    {
+     "yaz": "y = 24 − 3x",
+     "balon": "Başlangıç 24, her saat 3 eksiliyor."
+    },
+    {
+     "yaz": "9 = 24 − 3x",
+     "balon": "Boy 9 cm isteniyor: y yerine 9."
+    },
+    {
+     "yaz": "3x = 15",
+     "balon": "3x'i sola, 9'u sağa geçirdim."
+    },
+    {
+     "yaz": "x = 5",
+     "balon": "Tabloyu sürdür: 12, 9. Beşinci saat tutuyor."
+    }
+   ],
+   "sonuc": "5 saat"
+  }
+ ],
+ "hata": [
+  {
+   "soru": "4x + 7 = x − 8 denklemini çöz.",
+   "satir": [
+    "4x + 7 = x − 8",
+    "4x + x = −8 − 7",
+    "5x = −15",
+    "x = −3"
+   ],
+   "yanlis": 1,
+   "neden": "Sağdaki x sola geçerken işareti değişmedi. İki taraftan x çıkarılınca solda 4x − x kalır.",
+   "dogrusu": "4x − x = −8 − 7 → 3x = −15 → x = −5"
+  },
+  {
+   "soru": "2y − 6x = 8 doğrusunun eğimini bul.",
+   "satir": [
+    "2y − 6x = 8",
+    "2y = 6x + 8",
+    "Eğim, x'in katsayısı olan 6'dır",
+    "Doğru 1 birim sağda 6 birim yükselir"
+   ],
+   "yanlis": 2,
+   "neden": "x'in katsayısı ancak y yalnızken eğimi verir. Burada y'nin önünde hâlâ 2 var.",
+   "dogrusu": "İki taraf 2'ye bölünür: y = 3x + 4. Eğim 3'tür."
+  },
+  {
+   "soru": "{{x|2}} − 3 = {{x|5}} denklemini çöz.",
+   "satir": [
+    "{{x|2}} − 3 = {{x|5}}",
+    "5x − 3 = 2x",
+    "3x = 3",
+    "x = 1"
+   ],
+   "yanlis": 1,
+   "neden": "İki taraf 10 ile çarpılırken kesirler çarpıldı ama 3 olduğu gibi kaldı.",
+   "dogrusu": "5x − 30 = 2x → 3x = 30 → x = 10"
+  }
+ ],
+ "soy": [
+  {
+   "cumle": [
+    {
+     "t": "Kasabada her bahar bisiklet şenliği yapılır.",
+     "g": false
+    },
+    {
+     "t": "Bisiklet kiralamak isteyen bir kez 40 TL kayıt ücreti öder.",
+     "g": true
+    },
+    {
+     "t": "Kiralama yeri eski istasyon binasının yanındadır.",
+     "g": false
+    },
+    {
+     "t": "Kayıttan sonra her saat için 25 TL alınır.",
+     "g": true
+    },
+    {
+     "t": "Nisan mavi bir bisiklet seçmiştir.",
+     "g": false
+    },
+    {
+     "t": "Nisan gün sonunda toplam 165 TL ödemiştir.",
+     "g": true
+    },
+    {
+     "t": "Buna göre Nisan bisikleti kaç saat kiralamıştır?",
+     "g": true
+    }
+   ],
+   "asil": "40 + 25x = 165 ise x kaçtır?"
+  },
+  {
+   "cumle": [
+    {
+     "t": "Köyün su deposu tepenin üstündedir.",
+     "g": false
+    },
+    {
+     "t": "Sabah depoda 600 litre su vardır.",
+     "g": true
+    },
+    {
+     "t": "Halil depoyu geçen yaz boyamıştır.",
+     "g": false
+    },
+    {
+     "t": "Sulama başlayınca depodan dakikada 15 litre su çekilir.",
+     "g": true
+    },
+    {
+     "t": "O gün hava 28 derecedir.",
+     "g": false
+    },
+    {
+     "t": "Sulama sırasında depoya su girmez.",
+     "g": true
+    },
+    {
+     "t": "Depoda 150 litre su kalması için sulama kaç dakika sürmelidir?",
+     "g": true
+    }
+   ],
+   "asil": "600 − 15x = 150 ise x kaçtır?"
+  }
+ ],
+ "sorular": [
+  {
+   "id": "denklem-01",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "Şekildeki terazi dengededir ve üç paketin kütlesi eşittir. Bir paket kaç kilogramdır?",
+   "sekil": "<svg viewBox='0 0 320 150'><line x1='60' y1='60' x2='260' y2='60' class='c-cizgi'/><line x1='160' y1='60' x2='160' y2='125' class='c-cizgi'/><polygon points='135,135 185,135 160,120' class='c-dolu'/><line x1='25' y1='60' x2='115' y2='60' class='c-vurgu'/><line x1='205' y1='60' x2='295' y2='60' class='c-vurgu'/><rect x='27' y='40' width='19' height='19' class='c-dolu'/><text x='36.5' y='54' class='c-yazi' font-size='12' text-anchor='middle'>?</text><rect x='48' y='40' width='19' height='19' class='c-dolu'/><text x='57.5' y='54' class='c-yazi' font-size='12' text-anchor='middle'>?</text><rect x='69' y='40' width='19' height='19' class='c-dolu'/><text x='78.5' y='54' class='c-yazi' font-size='12' text-anchor='middle'>?</text><rect x='91' y='40' width='23' height='19' class='c-dolu3'/><text x='102.5' y='54' class='c-yazi' font-size='12' text-anchor='middle'>2</text><rect x='228' y='32' width='44' height='27' class='c-dolu3'/><text x='250' y='50' class='c-yazi' font-size='13' text-anchor='middle'>17</text><text x='70' y='80' class='c-yazi' font-size='12' text-anchor='middle'>3 paket + 2 kg</text><text x='250' y='80' class='c-yazi' font-size='12' text-anchor='middle'>17 kg</text></svg>",
+   "cevap": "5",
+   "ipucu": [
+    "İki kefeden de aynı ağırlığı alırsan denge bozulmaz.",
+    "İki kefeden 2 kg alınca solda yalnız üç paket kalır."
+   ],
+   "cozum": [
+    "3x + 2 = 17",
+    "İki taraftan 2 çıkar: 3x = 15",
+    "İki tarafı 3'e böl: x = 5"
+   ],
+   "sure": 40,
+   "kontrol": {
+    "ifade": "(17-2)/3",
+    "sonuc": 5
+   }
+  },
+  {
+   "id": "denklem-02",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "Koordinat sistemindeki K noktası hangi sıralı ikiliyle gösterilir?",
+   "sekil": "<svg viewBox='0 0 320 238'><line x1='40' y1='214' x2='40' y2='22' class='c-ince'/><line x1='64' y1='214' x2='64' y2='22' class='c-ince'/><line x1='88' y1='214' x2='88' y2='22' class='c-ince'/><line x1='112' y1='214' x2='112' y2='22' class='c-ince'/><line x1='136' y1='214' x2='136' y2='22' class='c-ince'/><line x1='184' y1='214' x2='184' y2='22' class='c-ince'/><line x1='208' y1='214' x2='208' y2='22' class='c-ince'/><line x1='232' y1='214' x2='232' y2='22' class='c-ince'/><line x1='256' y1='214' x2='256' y2='22' class='c-ince'/><line x1='280' y1='214' x2='280' y2='22' class='c-ince'/><line x1='40' y1='214' x2='280' y2='214' class='c-ince'/><line x1='40' y1='190' x2='280' y2='190' class='c-ince'/><line x1='40' y1='166' x2='280' y2='166' class='c-ince'/><line x1='40' y1='142' x2='280' y2='142' class='c-ince'/><line x1='40' y1='94' x2='280' y2='94' class='c-ince'/><line x1='40' y1='70' x2='280' y2='70' class='c-ince'/><line x1='40' y1='46' x2='280' y2='46' class='c-ince'/><line x1='40' y1='22' x2='280' y2='22' class='c-ince'/><line x1='34' y1='118' x2='294' y2='118' class='c-cizgi'/><polyline points='288,114 294,118 288,122' class='c-cizgi'/><line x1='160' y1='220' x2='160' y2='8' class='c-cizgi'/><polyline points='156,14 160,8 164,14' class='c-cizgi'/><text x='302' y='122' class='c-yazi' font-size='12' text-anchor='middle'>x</text><text x='150' y='12' class='c-yazi' font-size='12' text-anchor='middle'>y</text><text x='40' y='132' class='c-yazi' font-size='12' text-anchor='middle'>−5</text><text x='64' y='132' class='c-yazi' font-size='12' text-anchor='middle'>−4</text><text x='88' y='132' class='c-yazi' font-size='12' text-anchor='middle'>−3</text><text x='112' y='132' class='c-yazi' font-size='12' text-anchor='middle'>−2</text><text x='136' y='132' class='c-yazi' font-size='12' text-anchor='middle'>−1</text><text x='184' y='132' class='c-yazi' font-size='12' text-anchor='middle'>1</text><text x='208' y='132' class='c-yazi' font-size='12' text-anchor='middle'>2</text><text x='232' y='132' class='c-yazi' font-size='12' text-anchor='middle'>3</text><text x='256' y='132' class='c-yazi' font-size='12' text-anchor='middle'>4</text><text x='280' y='132' class='c-yazi' font-size='12' text-anchor='middle'>5</text><text x='155' y='218' class='c-yazi' font-size='12' text-anchor='end'>−4</text><text x='155' y='194' class='c-yazi' font-size='12' text-anchor='end'>−3</text><text x='155' y='170' class='c-yazi' font-size='12' text-anchor='end'>−2</text><text x='155' y='146' class='c-yazi' font-size='12' text-anchor='end'>−1</text><text x='155' y='98' class='c-yazi' font-size='12' text-anchor='end'>1</text><text x='155' y='74' class='c-yazi' font-size='12' text-anchor='end'>2</text><text x='155' y='50' class='c-yazi' font-size='12' text-anchor='end'>3</text><text x='155' y='26' class='c-yazi' font-size='12' text-anchor='end'>4</text><text x='155' y='132' class='c-yazi' font-size='12' text-anchor='end'>0</text><circle cx='64' cy='46' r='5' class='c-dolu'/><circle cx='64' cy='46' r='2' class='c-vurgu'/><text x='66' y='37' class='c-yazi' font-size='14' text-anchor='middle'>K</text></svg>",
+   "sik": [
+    "(3, −4)",
+    "(4, 3)",
+    [
+     "(−4, 3)"
+    ],
+    "(−4, −3)"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Önce yukarı gidişi yazdın; ilk sayı hep x eksenindeki yerdir.",
+    "Uzaklıklar doğru ama nokta orijinin solunda, x eksi olmalı.",
+    null,
+    "Solda olduğu için iki sayıya da eksi verdin; nokta x ekseninin üstünde, y artı."
+   ],
+   "ipucu": [
+    "Orijinden başla, önce sağa ya da sola yürü.",
+    "Sola gidiş eksi, yukarı çıkış artıdır."
+   ],
+   "cozum": [
+    "Orijinden 4 birim sola: x = −4",
+    "Sonra 3 birim yukarı: y = 3",
+    "Nokta (−4, 3)"
+   ],
+   "sure": 35,
+   "kontrol": {
+    "ifade": "[0-4,0+3]",
+    "sonuc": [
+     -4,
+     3
+    ]
+   }
+  },
+  {
+   "id": "denklem-03",
+   "rol": "yoklama",
+   "basamak": 2,
+   "kok": "3(x − 2) = x + 8 denklemini sağlayan x kaçtır?",
+   "cevap": "7",
+   "ipucu": [
+    "Önce parantezi aç; 3 iki terimi de çarpar.",
+    "x'leri sola, sayıları sağa topla."
+   ],
+   "cozum": [
+    "3x − 6 = x + 8",
+    "3x − x = 8 + 6",
+    "2x = 14, x = 7"
+   ],
+   "sure": 50,
+   "kontrol": {
+    "ifade": "aralik(-100,100).filter(x => 3*(x-2) === x+8).join()*1",
+    "sonuc": 7
+   }
+  },
+  {
+   "id": "denklem-04",
+   "rol": "yoklama",
+   "basamak": 3,
+   "metin": "Bir halı yıkama atölyesi, halıyı evden alıp geri getirmek için bir kez 90 TL, yıkama için metrekare başına 45 TL alıyor. Melek'in faturası 450 TL tutmuştur.",
+   "kok": "Melek kaç metrekare halı yıkatmıştır?",
+   "sik": [
+    [
+     "8"
+    ],
+    "6",
+    "10",
+    "12"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Taşıma ücretini geliş ve gidiş için iki kez düştün; bir kez alınıyor.",
+    "450'yi doğrudan 45'e böldün; içinde 90 TL taşıma ücreti de var.",
+    "90'ı çıkarmak yerine ekledin; taşıma ücreti zaten 450'nin içinde."
+   ],
+   "ipucu": [
+    "Faturanın hangi kısmı halının büyüklüğüne bağlı değil?",
+    "Metrekare x olsun: 45x ile sabit ücretin toplamı 450."
+   ],
+   "cozum": [
+    "45x + 90 = 450",
+    "45x = 360",
+    "x = 8"
+   ],
+   "sure": 70,
+   "kontrol": {
+    "ifade": "(450-90)/45",
+    "sonuc": 8
+   }
+  },
+  {
+   "id": "denklem-05",
+   "rol": "yoklama",
+   "basamak": 4,
+   "metin": "Bir serada iki su deposu var. A deposunun suyu sabit hızla boşalırken aynı anda B deposu sabit hızla doluyor. Grafik, depolardaki su miktarının zamana göre değişimini gösteriyor. Başlangıçta A'da 120 litre, B'de 20 litre su vardır. 10. dakikada iki depodaki su miktarı eşitlenmiştir. A deposu 30. dakikada tamamen boşalmıştır. B deposu 250 litreliktir ve A boşaldıktan sonra da dolmayı sürdürmüştür.",
+   "kok": "A deposunun tamamen boşaldığı anda B deposunda kaç litre su vardır?",
+   "sekil": "<svg viewBox='0 0 320 208'><line x1='45' y1='170' x2='302' y2='170' class='c-cizgi'/><polyline points='296,166 302,170 296,174' class='c-cizgi'/><line x1='45' y1='170' x2='45' y2='14' class='c-cizgi'/><polyline points='41,20 45,14 49,20' class='c-cizgi'/><text x='300' y='200' class='c-yazi' font-size='12' text-anchor='end'>süre (dakika)</text><text x='52' y='16' class='c-yazi' font-size='12' text-anchor='start'>su (litre)</text><line x1='125' y1='170' x2='125' y2='90' class='c-ince'/><line x1='45' y1='50' x2='285' y2='170' class='c-vurgu'/><line x1='45' y1='150' x2='201' y2='33' class='c-cizgi'/><text x='40' y='54' class='c-yazi' font-size='12' text-anchor='end'>120</text><text x='40' y='154' class='c-yazi' font-size='12' text-anchor='end'>20</text><text x='40' y='184' class='c-yazi' font-size='12' text-anchor='end'>0</text><text x='125' y='185' class='c-yazi' font-size='12' text-anchor='middle'>10</text><text x='285' y='185' class='c-yazi' font-size='12' text-anchor='middle'>30</text><text x='241' y='136' class='c-yazi' font-size='14' text-anchor='start'>A</text><text x='201' y='54' class='c-yazi' font-size='14' text-anchor='start'>B</text></svg>",
+   "sik": [
+    "180",
+    "140",
+    "240",
+    [
+     "200"
+    ]
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "B'ye giren 180 litreyi buldun, başta içinde olan 20 litreyi eklemedin.",
+    "A'dan çıkan suyun B'ye aktığını varsaydın; B kendi hızıyla doluyor.",
+    "10 dakikada 80 litreyse 30 dakikada 3 katı olur diye düşündün; B sıfırdan başlamadığı için oran kurulmaz.",
+    null
+   ],
+   "ipucu": [
+    "Önce A'nın dakikada kaç litre boşaldığını bul, sonra 10. dakikaya git.",
+    "10. dakikada B'deki su A'dakine eşit. B 20 litreden oraya 10 dakikada gelmiş."
+   ],
+   "cozum": [
+    "A dakikada 120 ÷ 30 = 4 litre boşalır.",
+    "10. dakikada A'da 120 − 40 = 80 litre var; B'de de 80 litre var.",
+    "B 10 dakikada 80 − 20 = 60 litre dolmuş: dakikada 6 litre.",
+    "B: y = 6x + 20",
+    "x = 30 için y = 180 + 20 = 200"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "(()=>{const a=t=>120-120/30*t;const hiz=(a(10)-20)/10;return 20+hiz*30})()",
+    "sonuc": 200
+   }
+  },
+  {
+   "id": "denklem-06",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Bir sayının 4 katının 3 eksiği 21'dir. Bu sayı kaçtır?",
+   "cevap": "6",
+   "ipucu": [
+    "Sayıya x de, cümleyi soldan sağa yaz.",
+    "\"4 katının 3 eksiği\" 4x − 3 demektir."
+   ],
+   "cozum": [
+    "4x − 3 = 21",
+    "4x = 24",
+    "x = 6"
+   ],
+   "sure": 35,
+   "kontrol": {
+    "ifade": "(21+3)/4",
+    "sonuc": 6
+   }
+  },
+  {
+   "id": "denklem-07",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Tablodaki x ile y arasında doğrusal bir ilişki vardır. \"?\" yerine hangi sayı gelmelidir?",
+   "sekil": "<svg viewBox='0 0 320 76'><rect x='10' y='8' width='130' height='30' class='c-dolu'/><text x='75' y='27' class='c-yazi' font-size='12' text-anchor='middle'>x</text><rect x='140' y='8' width='42.5' height='30' class='c-cizgi'/><text x='161.3' y='27' class='c-yazi' font-size='12' text-anchor='middle'>1</text><rect x='182.5' y='8' width='42.5' height='30' class='c-cizgi'/><text x='203.8' y='27' class='c-yazi' font-size='12' text-anchor='middle'>2</text><rect x='225' y='8' width='42.5' height='30' class='c-cizgi'/><text x='246.3' y='27' class='c-yazi' font-size='12' text-anchor='middle'>3</text><rect x='267.5' y='8' width='42.5' height='30' class='c-cizgi'/><text x='288.8' y='27' class='c-yazi' font-size='12' text-anchor='middle'>4</text><rect x='10' y='38' width='130' height='30' class='c-dolu'/><text x='75' y='57' class='c-yazi' font-size='12' text-anchor='middle'>y</text><rect x='140' y='38' width='42.5' height='30' class='c-cizgi'/><text x='161.3' y='57' class='c-yazi' font-size='12' text-anchor='middle'>5</text><rect x='182.5' y='38' width='42.5' height='30' class='c-cizgi'/><text x='203.8' y='57' class='c-yazi' font-size='12' text-anchor='middle'>8</text><rect x='225' y='38' width='42.5' height='30' class='c-cizgi'/><text x='246.3' y='57' class='c-yazi' font-size='12' text-anchor='middle'>11</text><rect x='267.5' y='38' width='42.5' height='30' class='c-cizgi'/><text x='288.8' y='57' class='c-yazi' font-size='12' text-anchor='middle'>?</text></svg>",
+   "cevap": "14",
+   "ipucu": [
+    "x birer birer artıyor. y kaçar kaçar artıyor?",
+    "Doğrusal ilişkide artış miktarı hiç değişmez."
+   ],
+   "cozum": [
+    "5 → 8 → 11: her adımda 3 artıyor.",
+    "11 + 3 = 14"
+   ],
+   "sure": 35,
+   "kontrol": {
+    "ifade": "11+(8-5)",
+    "sonuc": 14
+   }
+  },
+  {
+   "id": "denklem-08",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Şekildeki rampanın eğimi kaçtır?",
+   "sekil": "<svg viewBox='0 0 320 120'><polygon points='30,85 270,85 270,25' class='c-dolu'/><rect x='262' y='77' width='8' height='8' class='c-cizgi'/><text x='150' y='104' class='c-yazi' font-size='12' text-anchor='middle'>yatay uzunluk: 12 m</text><text x='276' y='59' class='c-yazi' font-size='12' text-anchor='start'>3 m</text></svg>",
+   "sik": [
+    "4",
+    [
+     "{{1|4}}"
+    ],
+    "{{1|5}}",
+    "9"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Yatay uzunluğu dikeye böldün; eğimde dikey üstte olur.",
+    null,
+    "3'ü iki uzunluğun toplamına böldün; paydaya yalnız yatay uzunluk yazılır.",
+    "İki uzunluğun farkını aldın; eğim bir bölme işlemidir."
+   ],
+   "ipucu": [
+    "Eğim, yükselişin yatay yola oranıdır.",
+    "Dikey uzunluğu paya, yatay uzunluğu paydaya yaz."
+   ],
+   "cozum": [
+    "Eğim = dikey ÷ yatay = {{3|12}}",
+    "Sadeleştir: {{1|4}}"
+   ],
+   "sure": 40,
+   "kontrol": {
+    "ifade": "3/12",
+    "sonuc": 0.25
+   }
+  },
+  {
+   "id": "denklem-09",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "{{x + 1|2}} + {{x|3}} = 8 denklemini sağlayan x kaçtır?",
+   "cevap": "9",
+   "ipucu": [
+    "2 ile 3'ün en küçük ortak katı kaç?",
+    "Her terimi 6 ile çarp; 8'i de unutma."
+   ],
+   "cozum": [
+    "3(x + 1) + 2x = 48",
+    "5x + 3 = 48",
+    "5x = 45, x = 9"
+   ],
+   "sure": 60,
+   "kontrol": {
+    "ifade": "aralik(-100,100).filter(x => 3*(x+1)+2*x === 6*8).join()*1",
+    "sonuc": 9
+   }
+  },
+  {
+   "id": "denklem-10",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "2x + 5y = 40 doğrusu x eksenini (a, 0), y eksenini (0, b) noktasında kesiyor. a + b kaçtır?",
+   "cevap": "28",
+   "ipucu": [
+    "x ekseni üstündeki her noktada y = 0'dır.",
+    "Denklemde bir kez y = 0, bir kez x = 0 yaz."
+   ],
+   "cozum": [
+    "y = 0 → 2x = 40 → a = 20",
+    "x = 0 → 5y = 40 → b = 8",
+    "a + b = 28"
+   ],
+   "sure": 60,
+   "kontrol": {
+    "ifade": "40/2+40/5",
+    "sonuc": 28
+   }
+  },
+  {
+   "id": "denklem-11",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "3y − 2x = 12 doğrusunun eğimi kaçtır?",
+   "sik": [
+    "−2",
+    [
+     "{{2|3}}"
+    ],
+    "−{{2|3}}",
+    "4"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "x'in katsayısını olduğu yerden okudun; önce y yalnız kalmalı.",
+    null,
+    "y'yi yalnız bıraktın ama 2x karşıya geçerken işareti değişmedi.",
+    "Bu, doğrunun y eksenini kestiği yer; eğim x'in katsayısıdır."
+   ],
+   "ipucu": [
+    "Denklemi y = mx + n biçimine getir.",
+    "2x'i karşıya geçir, sonra her terimi 3'e böl."
+   ],
+   "cozum": [
+    "3y = 2x + 12",
+    "y = {{2|3}}x + 4",
+    "Eğim {{2|3}}"
+   ],
+   "sure": 55,
+   "kontrol": {
+    "ifade": "(()=>{const y=x=>(12+2*x)/3;return y(3)-y(0)})()/3",
+    "sonuc": 0.6666666666666666
+   }
+  },
+  {
+   "id": "denklem-12",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Zeynep'in kumbarasında 90 TL var ve her hafta 35 TL ekliyor. Ağabeyi Baran'ın 420 TL'si var, o da her hafta 20 TL harcıyor.",
+   "kok": "Kaç hafta sonra ikisinin parası eşit olur?",
+   "sik": [
+    "22",
+    "10",
+    "17",
+    [
+     "6"
+    ]
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Haftalık miktarları birbirinden çıkardın: 330 ÷ 15. Biri artıp öbürü azalırken fark her hafta 55 TL kapanır.",
+    "Yalnız Zeynep'in eklediğini hesaba kattın: 330 ÷ 35 yaklaşık 10 eder, ama Baran'ın parası da azalıyor.",
+    "Yalnız Baran'ın harcamasını hesaba kattın: 330 ÷ 20 yaklaşık 17 eder, ama Zeynep'in parası da artıyor.",
+    null
+   ],
+   "ipucu": [
+    "x hafta sonra her birinin parasını ayrı ayrı yaz.",
+    "Zeynep: 90 + 35x, Baran: 420 − 20x. İkisini eşitle."
+   ],
+   "cozum": [
+    "90 + 35x = 420 − 20x",
+    "55x = 330",
+    "x = 6",
+    "Kontrol: 90 + 210 = 300 ve 420 − 120 = 300"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "aralik(0,100).filter(x => 90+35*x === 420-20*x).join()*1",
+    "sonuc": 6
+   }
+  },
+  {
+   "id": "denklem-13",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Tam dolu bir elektrikli bisikletin bataryası sürüş boyunca sabit hızla azalıyor. Grafik ilk saatleri gösteriyor: 3 saatlik sürüşün sonunda batarya %76 doludur.",
+   "kok": "Batarya, sürüşün başlangıcından kaç saat sonra %20'ye düşer?",
+   "sekil": "<svg viewBox='0 0 320 208'><line x1='45' y1='170' x2='302' y2='170' class='c-cizgi'/><polyline points='296,166 302,170 296,174' class='c-cizgi'/><line x1='45' y1='170' x2='45' y2='14' class='c-cizgi'/><polyline points='41,20 45,14 49,20' class='c-cizgi'/><text x='300' y='200' class='c-yazi' font-size='12' text-anchor='end'>süre (saat)</text><text x='52' y='16' class='c-yazi' font-size='12' text-anchor='start'>doluluk (%)</text><line x1='45' y1='63.6' x2='105' y2='63.6' class='c-ince'/><line x1='105' y1='170' x2='105' y2='63.6' class='c-ince'/><line x1='45' y1='30' x2='205' y2='119.6' class='c-vurgu'/><circle cx='105' cy='63.6' r='5' class='c-dolu'/><circle cx='105' cy='63.6' r='2' class='c-vurgu'/><text x='40' y='34' class='c-yazi' font-size='12' text-anchor='end'>100</text><text x='40' y='67.6' class='c-yazi' font-size='12' text-anchor='end'>76</text><text x='40' y='184' class='c-yazi' font-size='12' text-anchor='end'>0</text><text x='105' y='185' class='c-yazi' font-size='12' text-anchor='middle'>3</text></svg>",
+   "sik": [
+    [
+     "10"
+    ],
+    "7",
+    "13",
+    "2,5"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "%76'dan %20'ye inişi hesapladın; baştaki 3 saat dışarıda kaldı.",
+    "Baştan itibaren süreyi buldun, sonra 3 saati bir daha ekledin.",
+    "%20'yi 8'e böldün; oysa azalan kısım 80'dir."
+   ],
+   "ipucu": [
+    "3 saatte yüzde kaç azalmış? Bir saate düşeni bul.",
+    "Baştan %20'ye kadar toplam azalma 80'dir."
+   ],
+   "cozum": [
+    "3 saatte 100 − 76 = 24 azalma: saatte 8",
+    "y = 100 − 8x",
+    "20 = 100 − 8x → 8x = 80",
+    "x = 10"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "(100-20)/((100-76)/3)",
+    "sonuc": 10
+   }
+  },
+  {
+   "id": "denklem-14",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Bir kütüphanenin girişi yerden 45 cm yüksektedir. Kapıya çıkan rampanın yatay uzunluğu 360 cm'dir ve tekerlekli sandalye için fazla diktir. Belediye, yüksekliği değiştirmeden rampayı uzatarak eğimi {{1|12}} yapacaktır.",
+   "kok": "Rampanın yatay uzunluğu kaç santimetre artırılmalıdır?",
+   "sik": [
+    "540",
+    "315",
+    [
+     "180"
+    ],
+    "900"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Yeni yatay uzunluğun tamamını buldun; soru yalnız eklenecek kısmı istiyor.",
+    "Yatay uzunluktan yüksekliği çıkardın; eğim bir bölmedir, fark değil.",
+    null,
+    "Yeni uzunlukla eskisini topladın; artış için farkları gerekir."
+   ],
+   "ipucu": [
+    "Eğimi {{1|12}} olan rampada yatay uzunluk, yüksekliğin kaç katıdır?",
+    "Önce olması gereken yatay uzunluğu bul, sonra var olanla karşılaştır."
+   ],
+   "cozum": [
+    "{{45|x}} = {{1|12}}",
+    "x = 45 × 12 = 540",
+    "540 − 360 = 180"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "45*12-360",
+    "sonuc": 180
+   }
+  },
+  {
+   "id": "denklem-15",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Bir park planı, her birimi 10 metre olan koordinat sistemine çizilmiştir. Denklemi 3x + 4y = 24 olan doğru bir yürüyüş yoludur; x eksenini A'da, y eksenini B'de keser. Yol ile eksenler arasında kalan üçgen bölge çimlenecektir. Yalnız, bu bölgenin orijindeki köşesinde, iki kenarı eksenlerin üstünde olan ve bir kenarı planda 2 birim gelen kare havuz vardır; havuzun olduğu yere çim ekilmeyecektir. Bir çuval çim tohumu 40 metrekareye yeter.",
+   "kok": "Çimleme için kaç çuval tohum gerekir?",
+   "sekil": "<svg viewBox='0 0 320 221'><line x1='72.5' y1='197' x2='72.5' y2='22' class='c-ince'/><line x1='97.5' y1='197' x2='97.5' y2='22' class='c-ince'/><line x1='122.5' y1='197' x2='122.5' y2='22' class='c-ince'/><line x1='147.5' y1='197' x2='147.5' y2='22' class='c-ince'/><line x1='172.5' y1='197' x2='172.5' y2='22' class='c-ince'/><line x1='197.5' y1='197' x2='197.5' y2='22' class='c-ince'/><line x1='222.5' y1='197' x2='222.5' y2='22' class='c-ince'/><line x1='247.5' y1='197' x2='247.5' y2='22' class='c-ince'/><line x1='272.5' y1='197' x2='272.5' y2='22' class='c-ince'/><line x1='47.5' y1='172' x2='272.5' y2='172' class='c-ince'/><line x1='47.5' y1='147' x2='272.5' y2='147' class='c-ince'/><line x1='47.5' y1='122' x2='272.5' y2='122' class='c-ince'/><line x1='47.5' y1='97' x2='272.5' y2='97' class='c-ince'/><line x1='47.5' y1='72' x2='272.5' y2='72' class='c-ince'/><line x1='47.5' y1='47' x2='272.5' y2='47' class='c-ince'/><line x1='47.5' y1='22' x2='272.5' y2='22' class='c-ince'/><line x1='47.5' y1='197' x2='286.5' y2='197' class='c-cizgi'/><polyline points='280.5,193 286.5,197 280.5,201' class='c-cizgi'/><line x1='47.5' y1='197' x2='47.5' y2='8' class='c-cizgi'/><polyline points='43.5,14 47.5,8 51.5,14' class='c-cizgi'/><text x='294.5' y='201' class='c-yazi' font-size='12' text-anchor='middle'>x</text><text x='37.5' y='12' class='c-yazi' font-size='12' text-anchor='middle'>y</text><text x='72.5' y='211' class='c-yazi' font-size='12' text-anchor='middle'>1</text><text x='97.5' y='211' class='c-yazi' font-size='12' text-anchor='middle'>2</text><text x='122.5' y='211' class='c-yazi' font-size='12' text-anchor='middle'>3</text><text x='147.5' y='211' class='c-yazi' font-size='12' text-anchor='middle'>4</text><text x='172.5' y='211' class='c-yazi' font-size='12' text-anchor='middle'>5</text><text x='197.5' y='211' class='c-yazi' font-size='12' text-anchor='middle'>6</text><text x='222.5' y='211' class='c-yazi' font-size='12' text-anchor='middle'>7</text><text x='247.5' y='211' class='c-yazi' font-size='12' text-anchor='middle'>8</text><text x='272.5' y='211' class='c-yazi' font-size='12' text-anchor='middle'>9</text><text x='42.5' y='176' class='c-yazi' font-size='12' text-anchor='end'>1</text><text x='42.5' y='151' class='c-yazi' font-size='12' text-anchor='end'>2</text><text x='42.5' y='126' class='c-yazi' font-size='12' text-anchor='end'>3</text><text x='42.5' y='101' class='c-yazi' font-size='12' text-anchor='end'>4</text><text x='42.5' y='76' class='c-yazi' font-size='12' text-anchor='end'>5</text><text x='42.5' y='51' class='c-yazi' font-size='12' text-anchor='end'>6</text><text x='42.5' y='26' class='c-yazi' font-size='12' text-anchor='end'>7</text><text x='42.5' y='211' class='c-yazi' font-size='12' text-anchor='end'>0</text><polygon points='47.5,197 247.5,197 47.5,47' class='c-dolu3'/><rect x='47.5' y='147' width='50' height='50' class='c-dolu'/><line x1='32.5' y1='35.8' x2='267.5' y2='212' class='c-vurgu'/><text x='72.5' y='176' class='c-yazi' font-size='12' text-anchor='middle'>havuz</text><text x='57.5' y='41' class='c-yazi' font-size='14' text-anchor='start'>B</text><text x='251.5' y='189' class='c-yazi' font-size='14' text-anchor='start'>A</text><text x='172.5' y='117' class='c-yazi' font-size='13' text-anchor='start'>3x + 4y = 24</text></svg>",
+   "sik": [
+    "60",
+    "110",
+    [
+     "50"
+    ],
+    "5"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Üçgenin tamamını çimledin; havuzun yeri çıkarılmalı.",
+    "Üçgen yerine 8'e 6 dikdörtgenin alanını aldın; üçgen onun yarısıdır.",
+    null,
+    "Bir birim kareyi 10 m² saydın; kenarı 10 m olan kare 100 m²'dir."
+   ],
+   "ipucu": [
+    "Önce A ve B noktalarını bul: bir kez y = 0, bir kez x = 0 yaz.",
+    "Planda bir birim karenin gerçekte kaç metrekare olduğunu hesapla."
+   ],
+   "cozum": [
+    "y = 0 → x = 8, A(8, 0) · x = 0 → y = 6, B(0, 6)",
+    "Üçgen: 8 × 6 ÷ 2 = 24 birimkare",
+    "Havuz: 2 × 2 = 4 birimkare, çim: 20 birimkare",
+    "1 birimkare = 10 m × 10 m = 100 m², çim: 2000 m²",
+    "2000 ÷ 40 = 50 çuval"
+   ],
+   "sure": 140,
+   "kontrol": {
+    "ifade": "((24/3)*(24/4)/2-2*2)*10*10/40",
+    "sonuc": 50
+   }
+  },
+  {
+   "id": "denklem-16",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Bir düğün salonunda aynı tür sandalyeler üst üste konarak istifleniyor. Üstteki her sandalye alttakinin içine geçtiği için istif, eklenen her sandalyede aynı miktarda yükseliyor. 4 sandalyelik istif 100 cm, 7 sandalyelik istif 118 cm yüksekliğindedir. İstifler 12 cm yüksekliğindeki tekerlekli bir arabaya konup depoya taşınacaktır. Arabayla birlikte ölçülen toplam yükseklik tam 208 cm olduğunda istif depo kapısından ucu ucuna geçiyor.",
+   "kok": "Kapıdan ucu ucuna geçen istifte kaç sandalye vardır?",
+   "sekil": "<svg viewBox='0 0 320 180'><line x1='20' y1='150' x2='300' y2='150' class='c-cizgi'/><rect x='40' y='68' width='50' height='82' class='c-dolu'/><rect x='40' y='62' width='50' height='6' class='c-dolu2'/><rect x='40' y='56' width='50' height='6' class='c-dolu2'/><rect x='40' y='50' width='50' height='6' class='c-dolu2'/><line x1='98' y1='150' x2='98' y2='50' class='c-ince'/><line x1='94' y1='150' x2='102' y2='150' class='c-ince'/><line x1='94' y1='50' x2='102' y2='50' class='c-ince'/><text x='103' y='104' class='c-yazi' font-size='12' text-anchor='start'>100 cm</text><text x='65' y='170' class='c-yazi' font-size='12' text-anchor='middle'>4 sandalye</text><rect x='185' y='68' width='50' height='82' class='c-dolu'/><rect x='185' y='62' width='50' height='6' class='c-dolu2'/><rect x='185' y='56' width='50' height='6' class='c-dolu2'/><rect x='185' y='50' width='50' height='6' class='c-dolu2'/><rect x='185' y='44' width='50' height='6' class='c-dolu2'/><rect x='185' y='38' width='50' height='6' class='c-dolu2'/><rect x='185' y='32' width='50' height='6' class='c-dolu2'/><line x1='243' y1='150' x2='243' y2='32' class='c-ince'/><line x1='239' y1='150' x2='247' y2='150' class='c-ince'/><line x1='239' y1='32' x2='247' y2='32' class='c-ince'/><text x='248' y='95' class='c-yazi' font-size='12' text-anchor='start'>118 cm</text><text x='210' y='170' class='c-yazi' font-size='12' text-anchor='middle'>7 sandalye</text></svg>",
+   "sik": [
+    [
+     "20"
+    ],
+    "22",
+    "19",
+    "16"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Arabanın 12 cm'sini hesaba katmadın; o iki sandalyelik yer kaplıyor.",
+    "İlk sandalyenin üstüne eklenenleri saydın; en alttaki sandalyeyi eklemedin.",
+    "4 sandalyelik istifin üstüne eklenenleri buldun; baştaki 4 dışarıda kaldı."
+   ],
+   "ipucu": [
+    "İki istif arasında kaç sandalye ve kaç santimetre fark var?",
+    "Tek sandalyenin yüksekliğini bul, sonra istifin payına düşen yüksekliği hesapla."
+   ],
+   "cozum": [
+    "3 sandalye 118 − 100 = 18 cm ekliyor: biri 6 cm",
+    "Tek sandalye: 100 − 3 × 6 = 82 cm",
+    "İstifin payı: 208 − 12 = 196 cm",
+    "82 + 6(n − 1) = 196",
+    "6(n − 1) = 114, n − 1 = 19, n = 20"
+   ],
+   "sure": 140,
+   "kontrol": {
+    "ifade": "(()=>{const a=(118-100)/(7-4);return (208-12-100)/a+4})()",
+    "sonuc": 20
+   }
+  },
+  {
+   "id": "denklem-17",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Elif, şarjı %20 olan telefonunu prize takıyor. Telefon önce hızlı moda giriyor, bir süre sonra kendiliğinden normal moda geçiyor. İki modda da şarj sabit hızla artıyor. Grafikte hızlı bölümün eğimi, normal bölümün eğiminin 3 katıdır. Normal modda şarj 10 dakikada yüzde 5 puan artmaktadır, örneğin %50'den %55'e çıkar. Telefon prize takıldıktan 50 dakika sonra şarj %85 olmuştur.",
+   "kok": "Telefon normal moda geçtiği anda şarjı yüzde kaçtır?",
+   "sekil": "<svg viewBox='0 0 320 208'><line x1='45' y1='170' x2='302' y2='170' class='c-cizgi'/><polyline points='296,166 302,170 296,174' class='c-cizgi'/><line x1='45' y1='170' x2='45' y2='14' class='c-cizgi'/><polyline points='41,20 45,14 49,20' class='c-cizgi'/><text x='300' y='200' class='c-yazi' font-size='12' text-anchor='end'>süre (dakika)</text><text x='52' y='16' class='c-yazi' font-size='12' text-anchor='start'>şarj (%)</text><line x1='45' y1='42.5' x2='275' y2='42.5' class='c-ince'/><line x1='275' y1='170' x2='275' y2='42.5' class='c-ince'/><polyline points='45,140 229,50 275,42.5' class='c-vurgu'/><text x='40' y='46.5' class='c-yazi' font-size='12' text-anchor='end'>85</text><text x='40' y='144' class='c-yazi' font-size='12' text-anchor='end'>20</text><text x='40' y='184' class='c-yazi' font-size='12' text-anchor='end'>0</text><text x='275' y='185' class='c-yazi' font-size='12' text-anchor='middle'>50</text><text x='118.6' y='92' class='c-yazi' font-size='12' text-anchor='end'>hızlı</text><text x='256.6' y='33.5' class='c-yazi' font-size='12' text-anchor='middle'>normal</text></svg>",
+   "sik": [
+    "60",
+    "40",
+    "75",
+    [
+     "80"
+    ]
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Hızlı modda eklenen miktarı buldun; başlangıçtaki 20'yi eklemedin.",
+    "Bu, hızlı modun kaç dakika sürdüğü; soru o andaki şarjı istiyor.",
+    "50 dakikanın tamamını hızlı mod saydın: 50 × 1,5.",
+    null
+   ],
+   "ipucu": [
+    "İki modda bir dakikada kaç puan arttığını yaz.",
+    "Hızlı mod x dakika sürdüyse normal mod 50 − x dakika sürmüştür. Toplam artış 65."
+   ],
+   "cozum": [
+    "Normal: dakikada 5 ÷ 10 = 0,5 · Hızlı: 3 × 0,5 = 1,5",
+    "Toplam artış: 85 − 20 = 65",
+    "1,5x + 0,5(50 − x) = 65",
+    "x + 25 = 65, x = 40 dakika",
+    "Geçiş anı: 20 + 1,5 × 40 = 80"
+   ],
+   "sure": 150,
+   "kontrol": {
+    "ifade": "(()=>{const n=5/10,h=3*n;const t=aralik(0,50).filter(x => h*x+n*(50-x) === 85-20);return t.length === 1 ? 20+h*t[0] : 0})()",
+    "sonuc": 80
+   }
+  },
+  {
+   "id": "denklem-18",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "(a, 7) noktası y = 3x − 5 doğrusunun üzerindedir. a kaçtır?",
+   "cevap": "4",
+   "ipucu": [
+    "Doğrunun üstündeki nokta denklemi sağlar.",
+    "x yerine a, y yerine 7 yaz."
+   ],
+   "cozum": [
+    "7 = 3a − 5",
+    "3a = 12",
+    "a = 4"
+   ],
+   "sure": 45,
+   "kontrol": {
+    "ifade": "(7+5)/3",
+    "sonuc": 4
+   }
+  },
+  {
+   "id": "denklem-19",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "Grafikteki d doğrusunun denklemi hangisidir?",
+   "sekil": "<svg viewBox='0 0 320 238'><line x1='76' y1='214' x2='76' y2='22' class='c-ince'/><line x1='100' y1='214' x2='100' y2='22' class='c-ince'/><line x1='148' y1='214' x2='148' y2='22' class='c-ince'/><line x1='172' y1='214' x2='172' y2='22' class='c-ince'/><line x1='196' y1='214' x2='196' y2='22' class='c-ince'/><line x1='220' y1='214' x2='220' y2='22' class='c-ince'/><line x1='244' y1='214' x2='244' y2='22' class='c-ince'/><line x1='76' y1='214' x2='244' y2='214' class='c-ince'/><line x1='76' y1='190' x2='244' y2='190' class='c-ince'/><line x1='76' y1='142' x2='244' y2='142' class='c-ince'/><line x1='76' y1='118' x2='244' y2='118' class='c-ince'/><line x1='76' y1='94' x2='244' y2='94' class='c-ince'/><line x1='76' y1='70' x2='244' y2='70' class='c-ince'/><line x1='76' y1='46' x2='244' y2='46' class='c-ince'/><line x1='76' y1='22' x2='244' y2='22' class='c-ince'/><line x1='70' y1='166' x2='258' y2='166' class='c-cizgi'/><polyline points='252,162 258,166 252,170' class='c-cizgi'/><line x1='124' y1='220' x2='124' y2='8' class='c-cizgi'/><polyline points='120,14 124,8 128,14' class='c-cizgi'/><text x='266' y='170' class='c-yazi' font-size='12' text-anchor='middle'>x</text><text x='114' y='12' class='c-yazi' font-size='12' text-anchor='middle'>y</text><text x='76' y='180' class='c-yazi' font-size='12' text-anchor='middle'>−2</text><text x='100' y='180' class='c-yazi' font-size='12' text-anchor='middle'>−1</text><text x='148' y='180' class='c-yazi' font-size='12' text-anchor='middle'>1</text><text x='172' y='180' class='c-yazi' font-size='12' text-anchor='middle'>2</text><text x='196' y='180' class='c-yazi' font-size='12' text-anchor='middle'>3</text><text x='220' y='180' class='c-yazi' font-size='12' text-anchor='middle'>4</text><text x='244' y='180' class='c-yazi' font-size='12' text-anchor='middle'>5</text><text x='119' y='218' class='c-yazi' font-size='12' text-anchor='end'>−2</text><text x='119' y='194' class='c-yazi' font-size='12' text-anchor='end'>−1</text><text x='119' y='146' class='c-yazi' font-size='12' text-anchor='end'>1</text><text x='119' y='122' class='c-yazi' font-size='12' text-anchor='end'>2</text><text x='119' y='98' class='c-yazi' font-size='12' text-anchor='end'>3</text><text x='119' y='74' class='c-yazi' font-size='12' text-anchor='end'>4</text><text x='119' y='50' class='c-yazi' font-size='12' text-anchor='end'>5</text><text x='119' y='26' class='c-yazi' font-size='12' text-anchor='end'>6</text><text x='119' y='180' class='c-yazi' font-size='12' text-anchor='end'>0</text><line x1='100' y1='22' x2='196' y2='214' class='c-vurgu'/><circle cx='124' cy='70' r='5' class='c-dolu'/><circle cx='124' cy='70' r='2' class='c-vurgu'/><circle cx='172' cy='166' r='5' class='c-dolu'/><circle cx='172' cy='166' r='2' class='c-vurgu'/><text x='94' y='34' class='c-yazi' font-size='14' text-anchor='end'>d</text></svg>",
+   "sik": [
+    "y = 2x + 4",
+    [
+     "y = −2x + 4"
+    ],
+    "y = 4x − 2",
+    "y = −{{1|2}}x + 4"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "y eksenini doğru okudun; doğru soldan sağa indiği için eğim eksi olmalı.",
+    null,
+    "Kesim noktasıyla eğimin yerini değiştirdin; x'in önüne eğim gelir.",
+    "Yatayı dikeye böldün; 2 birim sağda 4 birim iniyor."
+   ],
+   "ipucu": [
+    "Doğru y eksenini kaçta kesiyor?",
+    "Bu noktadan x eksenine kadar kaç birim sağa, kaç birim aşağı gidiliyor?"
+   ],
+   "cozum": [
+    "y eksenini 4'te keser: n = 4",
+    "2 sağa, 4 aşağı: eğim = −{{4|2}} = −2",
+    "y = −2x + 4"
+   ],
+   "sure": 60,
+   "kontrol": {
+    "ifade": "(()=>{const m=(0-4)/(2-0);return \"y=\"+m+\"x+\"+4})()",
+    "sonuc": "y=-2x+4"
+   }
+  },
+  {
+   "id": "denklem-20",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Bir dağcı ekibi, denizden yüksekliği 900 m olan köyden yaylaya çıkıyor. Köyde sıcaklık 18 °C'dir. Her 200 m yükselişte sıcaklık 1 °C düşüyor. Ekip yaylaya vardığında termometre 6 °C gösteriyor.",
+   "kok": "Yaylanın denizden yüksekliği kaç metredir?",
+   "sik": [
+    "2400",
+    [
+     "3300"
+    ],
+    "1500",
+    "2100"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Köyden yaylaya kaç metre çıkıldığını buldun; köy zaten 900 metrede.",
+    null,
+    "Köyün yüksekliğini eklemek yerine çıkardın; ekip yukarı gidiyor.",
+    "Sıcaklık 6 °C düştü sandın; 18'den 6'ya düşüş 12 °C'dir."
+   ],
+   "ipucu": [
+    "Sıcaklık toplam kaç derece düşmüş?",
+    "Her derece 200 m tırmanış demek; başlangıç yüksekliğini de düşün."
+   ],
+   "cozum": [
+    "Düşüş: 18 − 6 = 12 °C",
+    "Tırmanış: 12 × 200 = 2400 m",
+    "900 + 2400 = 3300 m"
+   ],
+   "sure": 75,
+   "kontrol": {
+    "ifade": "900+(18-6)*200",
+    "sonuc": 3300
+   }
+  },
+  {
+   "id": "denklem-21",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Bir çini atölyesinde fırın yakıldıktan sonra sıcaklığı sabit hızla artıyor. Usta bazı ölçümleri tabloya yazmıştır. Çiniler, fırın 445 °C olunca içeri konacaktır.",
+   "kok": "Çiniler, fırın yakıldıktan kaç dakika sonra içeri konur?",
+   "sekil": "<svg viewBox='0 0 320 76'><rect x='10' y='8' width='130' height='30' class='c-dolu'/><text x='75' y='27' class='c-yazi' font-size='12' text-anchor='middle'>Süre (dk)</text><rect x='140' y='8' width='56.7' height='30' class='c-cizgi'/><text x='168.3' y='27' class='c-yazi' font-size='12' text-anchor='middle'>10</text><rect x='196.7' y='8' width='56.7' height='30' class='c-cizgi'/><text x='225' y='27' class='c-yazi' font-size='12' text-anchor='middle'>20</text><rect x='253.3' y='8' width='56.7' height='30' class='c-cizgi'/><text x='281.7' y='27' class='c-yazi' font-size='12' text-anchor='middle'>35</text><rect x='10' y='38' width='130' height='30' class='c-dolu'/><text x='75' y='57' class='c-yazi' font-size='12' text-anchor='middle'>Sıcaklık (°C)</text><rect x='140' y='38' width='56.7' height='30' class='c-cizgi'/><text x='168.3' y='57' class='c-yazi' font-size='12' text-anchor='middle'>85</text><rect x='196.7' y='38' width='56.7' height='30' class='c-cizgi'/><text x='225' y='57' class='c-yazi' font-size='12' text-anchor='middle'>145</text><rect x='253.3' y='38' width='56.7' height='30' class='c-cizgi'/><text x='281.7' y='57' class='c-yazi' font-size='12' text-anchor='middle'>235</text></svg>",
+   "sik": [
+    "60",
+    "74",
+    "80",
+    [
+     "70"
+    ]
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "85 °C'den sonra geçen süreyi buldun; ilk 10 dakika eksik kaldı.",
+    "445'i doğrudan 6'ya böldün: yaklaşık 74. Fırın 0 °C'den başlamıyor.",
+    "60 dakikanın üstüne 20 ekledin; 85 °C, 10. dakikada ölçülmüş.",
+    null
+   ],
+   "ipucu": [
+    "10. ve 20. dakikalar arasında kaç derece artmış?",
+    "85 °C'den 445 °C'ye kaç derece var ve bu kaç dakika sürer?"
+   ],
+   "cozum": [
+    "10 dakikada 60 °C artıyor: dakikada 6 °C",
+    "445 − 85 = 360 °C",
+    "360 ÷ 6 = 60 dakika",
+    "10 + 60 = 70. dakika"
+   ],
+   "sure": 85,
+   "kontrol": {
+    "ifade": "(()=>{const h=(145-85)/(20-10);return (235-145)/(35-20) === h ? 10+(445-85)/h : 0})()",
+    "sonuc": 70
+   }
+  },
+  {
+   "id": "denklem-22",
+   "rol": "kanit7",
+   "basamak": 4,
+   "metin": "35 katlı bir iş merkezinde A ve B adında iki asansör var. A asansörü 18. kattan aşağı inmeye başlıyor ve her katı 3 saniyede iniyor. B asansörü, A hareket ettikten 4 saniye sonra zemin kattan (0. kat) yukarı çıkmaya başlıyor ve her katı 2 saniyede çıkıyor. Asansörler aynı kata geldiği anda A o katta 6 saniye duruyor, sonra aynı hızla zemin kata kadar iniyor. B ise hiç durmadan çıkmayı sürdürüyor.",
+   "kok": "A asansörü zemin kata ulaştığı anda B asansörü kaçıncı kattadır?",
+   "sik": [
+    [
+     "28"
+    ],
+    "25",
+    "30",
+    "18"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "A'nın 6 saniyelik duruşunu atladın; B o sürede 3 kat daha çıkıyor.",
+    "B'nin 4 saniye geç başladığını atladın; bu sürede 2 kat çıkamadı.",
+    "Karşılaşmadan sonra B'nin çıktığı kat sayısını buldun; o anda bulunduğu katı eklemedin."
+   ],
+   "ipucu": [
+    "A'nın hareketinden t saniye sonra iki asansörün katını ayrı ayrı yaz.",
+    "18 − {{t|3}} = {{t − 4|2}} denklemi karşılaşma anını verir."
+   ],
+   "cozum": [
+    "18 − {{t|3}} = {{t − 4|2}}",
+    "108 − 2t = 3t − 12 → 5t = 120 → t = 24",
+    "Karşılaşma katı: 18 − 8 = 10",
+    "A'nın zemine varması: 6 + 10 × 3 = 36 saniye daha",
+    "B bu sürede 36 ÷ 2 = 18 kat çıkar: 10 + 18 = 28"
+   ],
+   "sure": 150,
+   "kontrol": {
+    "ifade": "(()=>{const t=aralik(4,54).filter(t => 6*18-2*t === 3*(t-4));const kat=18-t[0]/3;const son=t[0]+6+kat*3;return (son-4)/2})()",
+    "sonuc": 28
+   }
+  },
+  {
+   "id": "denklem-23",
+   "rol": "kanit21",
+   "basamak": 2,
+   "kok": "−2(x − 5) = 3x − 15 denklemini sağlayan x kaçtır?",
+   "cevap": "5",
+   "ipucu": [
+    "−2 parantezdeki iki terimi de çarpar.",
+    "−2 ile −5'in çarpımı artı olur."
+   ],
+   "cozum": [
+    "−2x + 10 = 3x − 15",
+    "10 + 15 = 3x + 2x",
+    "25 = 5x, x = 5"
+   ],
+   "sure": 55,
+   "kontrol": {
+    "ifade": "aralik(-100,100).filter(x => -2*(x-5) === 3*x-15).join()*1",
+    "sonuc": 5
+   }
+  },
+  {
+   "id": "denklem-24",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Genişliği 12 m olan bir samanlığın çatısı ortadan iki yana eşit iniyor. Duvarlar 3 m yüksekliğindedir. Çatının eğimi {{2|5}}'tir; yani yatayda her 5 m için 2 m yükseliyor.",
+   "kok": "Çatının en yüksek noktası T'nin yerden yüksekliği kaç metredir?",
+   "sekil": "<svg viewBox='0 0 320 160'><rect x='64' y='82' width='192' height='48' class='c-dolu'/><polygon points='64,82 256,82 160,43.6' class='c-dolu2'/><line x1='160' y1='43.6' x2='160' y2='82' class='c-ince'/><line x1='40' y1='130' x2='280' y2='130' class='c-cizgi'/><text x='160' y='34' class='c-yazi' font-size='14' text-anchor='middle'>T</text><text x='262' y='110' class='c-yazi' font-size='12' text-anchor='start'>3 m</text><text x='160' y='148' class='c-yazi' font-size='12' text-anchor='middle'>12 m</text></svg>",
+   "sik": [
+    "7,8",
+    "2,4",
+    [
+     "5,4"
+    ],
+    "18"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Yatay uzunluğu 12 m aldın; çatı ortada tepe yaptığı için yatay yol yarısıdır.",
+    "Yalnız çatının yükselişini buldun; altında 3 m duvar var.",
+    null,
+    "Eğimi ters çevirdin: 6 × {{5|2}} = 15 aldın, üstüne duvarı ekledin."
+   ],
+   "ipucu": [
+    "Duvarın üstünden tepenin altına kadar yatay uzunluk kaç metre?",
+    "Yükseliş = eğim × yatay uzunluk."
+   ],
+   "cozum": [
+    "Yatay: 12 ÷ 2 = 6 m",
+    "Yükseliş: 6 × {{2|5}} = 2,4 m",
+    "3 + 2,4 = 5,4 m"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "3+12/2*2/5",
+    "sonuc": 5.4
+   }
+  },
+  {
+   "id": "denklem-25",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Esma bir romanın {{1|3}}'ini ilk hafta, romanın tamamının {{2|5}}'ini ikinci hafta okumuştur. Geriye 64 sayfa kalmıştır.",
+   "kok": "Roman kaç sayfadır?",
+   "sik": [
+    "160",
+    "192",
+    [
+     "240"
+    ],
+    "320"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "{{2|5}}'i kalan sayfaların kesri saydın; metin romanın tamamı diyor.",
+    "64 sayfayı romanın {{1|3}}'i saydın; kalan kısım {{4|15}}'tir.",
+    null,
+    "64 sayfayı romanın {{1|5}}'i saydın; kalan kısım {{4|15}}'tir."
+   ],
+   "ipucu": [
+    "Romanın sayfa sayısına x de; okunanlarla kalanın toplamı x'tir.",
+    "{{x|3}} + {{2x|5}} + 64 = x denklemini 15 ile çarp."
+   ],
+   "cozum": [
+    "{{x|3}} + {{2x|5}} + 64 = x",
+    "5x + 6x + 960 = 15x",
+    "4x = 960",
+    "x = 240"
+   ],
+   "sure": 85,
+   "kontrol": {
+    "ifade": "aralik(1,1000).filter(x => 5*x+6*x+15*64 === 15*x).join()*1",
+    "sonuc": 240
+   }
+  },
+  {
+   "id": "denklem-26",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Bir atölyede dikdörtgen kartonlardan üstü açık kutu yapılıyor. Kartonun uzun kenarı, kısa kenarının 2 katından 3 cm fazladır. Kartonun dört köşesinden, kenarı 4 cm olan birer kare kesilip atılıyor. Sonra kenarlar yukarı katlanıyor ve 4 cm yüksekliğinde bir kutu oluşuyor. Kutunun dikdörtgen tabanının çevresi 58 cm'dir.",
+   "kok": "Kutunun hacmi kaç santimetreküptür?",
+   "sekil": "<svg viewBox='0 0 320 170'><rect x='36' y='20' width='248' height='112' class='c-dolu'/><rect x='36' y='20' width='32' height='32' class='c-dolu2'/><rect x='252' y='20' width='32' height='32' class='c-dolu2'/><rect x='36' y='100' width='32' height='32' class='c-dolu2'/><rect x='252' y='100' width='32' height='32' class='c-dolu2'/><rect x='68' y='52' width='184' height='48' class='c-ince'/><text x='160' y='81' class='c-yazi' font-size='12' text-anchor='middle'>kutunun tabanı</text><text x='52' y='40' class='c-yazi' font-size='12' text-anchor='middle'>4 cm</text><text x='160' y='152' class='c-yazi' font-size='12' text-anchor='middle'>uzun kenar</text><text x='30' y='80' class='c-yazi' font-size='12' text-anchor='end'>kısa</text><text x='30' y='94' class='c-yazi' font-size='12' text-anchor='end'>kenar</text></svg>",
+   "sik": [
+    [
+     "552"
+    ],
+    "1080",
+    "1736",
+    "138"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Her kenardan 4 cm'yi bir kez düştün; kesim iki uçtan da yapılıyor, 8 cm gider.",
+    "Kartonun kendi ölçüleriyle çarptın; kutunun tabanı daha küçük.",
+    "Taban alanını buldun; hacim için yükseklikle de çarpman gerekir."
+   ],
+   "ipucu": [
+    "Kısa kenar x ise uzun kenar 2x + 3. Kesimden sonra her kenar kaç cm kısalır?",
+    "Tabanın kenarları x − 8 ve 2x − 5. Çevreyi 58'e eşitle."
+   ],
+   "cozum": [
+    "Taban kenarları: x − 8 ve (2x + 3) − 8 = 2x − 5",
+    "2(x − 8 + 2x − 5) = 58",
+    "3x − 13 = 29, x = 14",
+    "Taban: 6 cm ve 23 cm",
+    "Hacim: 6 × 23 × 4 = 552"
+   ],
+   "sure": 150,
+   "kontrol": {
+    "ifade": "(()=>{const x=aralik(9,100).filter(x => 2*((x-8)+(2*x+3-8)) === 58);return (x[0]-8)*(2*x[0]+3-8)*4})()",
+    "sonuc": 552
+   }
+  },
+  {
+   "id": "denklem-27",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Bir köy yolu, her birimi 50 metre olan koordinat sisteminde bir doğruyla gösterilmiştir. x ekseninin artı yönü doğuyu, y ekseninin artı yönü kuzeyi gösterir. Yol boyunca elektrik direkleri eşit aralıklarla dikilmiştir. İlk direk (0, 2), ikinci direk (4, 4) noktasındadır; öbür direkler aynı doğru üzerinde, doğuya doğru aynı düzenle sürer. Yeni yapılan bir ev E(12, 3) noktasındadır. Eve elektrik, evin tam kuzeyindeki direkten düz bir kabloyla verilecektir.",
+   "kok": "Kablo hangi direkten çekilir ve kuşbakışı uzunluğu kaç metredir?",
+   "sekil": "<svg viewBox='0 0 320 216'><line x1='92' y1='192' x2='92' y2='22' class='c-ince'/><line x1='126' y1='192' x2='126' y2='22' class='c-ince'/><line x1='160' y1='192' x2='160' y2='22' class='c-ince'/><line x1='194' y1='192' x2='194' y2='22' class='c-ince'/><line x1='228' y1='192' x2='228' y2='22' class='c-ince'/><line x1='262' y1='192' x2='262' y2='22' class='c-ince'/><line x1='58' y1='158' x2='262' y2='158' class='c-ince'/><line x1='58' y1='124' x2='262' y2='124' class='c-ince'/><line x1='58' y1='90' x2='262' y2='90' class='c-ince'/><line x1='58' y1='56' x2='262' y2='56' class='c-ince'/><line x1='58' y1='22' x2='262' y2='22' class='c-ince'/><line x1='58' y1='192' x2='276' y2='192' class='c-cizgi'/><polyline points='270,188 276,192 270,196' class='c-cizgi'/><line x1='58' y1='192' x2='58' y2='8' class='c-cizgi'/><polyline points='54,14 58,8 62,14' class='c-cizgi'/><text x='284' y='196' class='c-yazi' font-size='12' text-anchor='middle'>x</text><text x='48' y='12' class='c-yazi' font-size='12' text-anchor='middle'>y</text><text x='92' y='206' class='c-yazi' font-size='12' text-anchor='middle'>1</text><text x='126' y='206' class='c-yazi' font-size='12' text-anchor='middle'>2</text><text x='160' y='206' class='c-yazi' font-size='12' text-anchor='middle'>3</text><text x='194' y='206' class='c-yazi' font-size='12' text-anchor='middle'>4</text><text x='228' y='206' class='c-yazi' font-size='12' text-anchor='middle'>5</text><text x='262' y='206' class='c-yazi' font-size='12' text-anchor='middle'>6</text><text x='53' y='162' class='c-yazi' font-size='12' text-anchor='end'>1</text><text x='53' y='128' class='c-yazi' font-size='12' text-anchor='end'>2</text><text x='53' y='94' class='c-yazi' font-size='12' text-anchor='end'>3</text><text x='53' y='60' class='c-yazi' font-size='12' text-anchor='end'>4</text><text x='53' y='26' class='c-yazi' font-size='12' text-anchor='end'>5</text><text x='53' y='206' class='c-yazi' font-size='12' text-anchor='end'>0</text><line x1='58' y1='124' x2='262' y2='22' class='c-vurgu'/><circle cx='58' cy='124' r='5' class='c-dolu'/><circle cx='58' cy='124' r='2' class='c-vurgu'/><circle cx='194' cy='56' r='5' class='c-dolu'/><circle cx='194' cy='56' r='2' class='c-vurgu'/><text x='68' y='140' class='c-yazi' font-size='12' text-anchor='start'>1. direk</text><text x='202' y='72' class='c-yazi' font-size='12' text-anchor='start'>2. direk</text></svg>",
+   "sik": [
+    "3. direk, 250 m",
+    "4. direk, 150 m",
+    "4. direk, 400 m",
+    [
+     "4. direk, 250 m"
+    ]
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "12'yi 4'e bölünce aralık sayısı çıkar; x = 0'daki ilk direği de saymalısın.",
+    "Yolun y eksenini 2'de kestiğini atladın; x = 12 için y yalnız 6 değil.",
+    "Direğin x eksenine uzaklığını aldın; ev 3 birim yukarıda, o kısım çıkarılmalı.",
+    null
+   ],
+   "ipucu": [
+    "Evin tam kuzeyindeki noktanın x değeri evinkiyle aynıdır.",
+    "Yolun denklemini yaz: 4 doğuya 2 kuzeye gidiyor, y eksenini 2'de kesiyor."
+   ],
+   "cozum": [
+    "Eğim = {{2|4}} = {{1|2}}, yol: y = {{1|2}}x + 2",
+    "x = 12 için y = 6 + 2 = 8: direk (12, 8)",
+    "Direklerin x değerleri 0, 4, 8, 12: bu 4. direk",
+    "Evle direk arası: 8 − 3 = 5 birim",
+    "5 × 50 = 250 m"
+   ],
+   "sure": 140,
+   "kontrol": {
+    "ifade": "(()=>{const y=2+(4-2)/4*12;return (12/4+1)+\". direk, \"+(y-3)*50+\" m\"})()",
+    "sonuc": "4. direk, 250 m"
+   }
+  }
+ ]
+}

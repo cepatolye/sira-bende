@@ -1,0 +1,1115 @@
+{
+ "id": "mantik",
+ "ders": "turkce",
+ "ad": "Sözel mantık",
+ "soz": "Uzun ve karışık görünen bir mantık sorusunu tabloya döküp eleyerek çözebileceksin.",
+ "nerede": "Ders programı hazırlarken, gezi planı yaparken, kimin hangi işi yapacağını ayarlarken aynı düşünceyi kullanırsın.",
+ "onkosul": [],
+ "temel": [
+  {
+   "baslik": "Olumlu ve olumsuz cümle",
+   "metin": "\"Ne kırmızı ne mavi\" iki rengi birden eler. Cümle olumsuz ek taşımasa da anlamı olumsuzdur. Mantık sorusunda olumsuz bilgi de bilgidir; tabloya eksi olarak yazılır.",
+   "ornek": "\"Ali ne çay ne süt içti.\" → Ali'nin çay ve süt kutusuna eksi koy."
+  },
+  {
+   "baslik": "Yer ve zaman sözcükleri",
+   "metin": "Önce, sonra, sağında, solunda, arasında, üstünde gibi sözcükler yer bildirir. Yanlarına \"hemen\" gelirse arada kimse yoktur. \"Hemen\" yoksa arada başkaları bulunabilir.",
+   "ornek": "\"Ece, Can'dan önce geldi.\" → Aralarında biri olabilir."
+  }
+ ],
+ "hap": [
+  {
+   "baslik": "Önce iskeleti çiz",
+   "metin": "Soruyu ikinci kez okumadan önce kutuları çiz: sıralama için yan yana, kat için üst üste, eşleştirme için tablo. Bilgiyi aklında değil kâğıtta tut.",
+   "ornek": "5 gün varsa: Pt | Sa | Ça | Pe | Cu",
+   "tuzak": "Her şeyi kafadan yürütmeye çalışmak; üçüncü bilgide ilki unutulur."
+  },
+  {
+   "baslik": "Kesin bilgiden başla",
+   "metin": "Verilen sıraya uymak zorunda değilsin. Yeri belli olanı ilk yaz, sonra ona bağlı bilgiye geç. En genel bilgiyi sona bırak.",
+   "ornek": "\"Pelin üçüncü.\" → İlk yazılacak bilgi budur.",
+   "tuzak": "İlk maddeden başlayıp belirsiz bilgiyle tahmin yürütmek."
+  },
+  {
+   "baslik": "Hemen varsa çift yap",
+   "metin": "\"Hemen sonra\", \"yan yana\", \"ertesi gün\" ifadeleri iki kişiyi yapıştırır. İkisini tek parça gibi düşün ve boş yerlere bu parçayı oturtmayı dene.",
+   "ornek": "\"Ozan, Nehir'den hemen sonra.\" → [Nehir–Ozan]",
+   "tuzak": "Çiftin sırasını ters yazmak; kimin önde olduğunu cümleden bir daha oku."
+  },
+  {
+   "baslik": "Artı koy, satırı kapat",
+   "metin": "Herkese farklı bir şey düşüyorsa bir artı koyduğunda aynı satırın ve aynı sütunun kalan kutularına eksi koy. Tek boş kalan kutu cevabı kendisi söyler.",
+   "ornek": "Ece–ayran artı → Ayran sütunu herkese kapandı.",
+   "tuzak": "Artıyı koyup sütunu kapatmayı unutmak; aynı şey iki kişiye verilir."
+  },
+  {
+   "baslik": "Kesin mi, olabilir mi?",
+   "metin": "\"Kesinlikle doğru\" bütün dizilişlerde doğru olandır. \"Olabilir\" için uygun tek diziliş yeter. \"Kesinlikle yanlış\" ise hiçbir dizilişte olmayandır.",
+   "ornek": "Bir dizilişte bozuluyorsa kesin değildir.",
+   "tuzak": "İlk bulduğun dizilişte doğru çıkanı kesin sanmak."
+  },
+  {
+   "baslik": "Tıkanınca iki yol aç",
+   "metin": "Bir yer iki kişiye de uyuyorsa durma, iki küçük tablo çiz ve ikisini de sonuna kadar götür. Kurala ters düşen yol elenir; kalanlarda ortak olan kesindir.",
+   "ornek": "1. yol: çift 1–2'de · 2. yol: çift 4–5'te",
+   "tuzak": "Yollardan yalnız birini deneyip ötekini hiç açmamak."
+  }
+ ],
+ "gorsel": [
+  {
+   "baslik": "Eşleştirme tablosu nasıl dolar?",
+   "svg": "<svg viewBox='0 0 320 162'><rect class='c-dolu' x='13' y='6' width='70' height='30'/><rect class='c-dolu' x='83' y='6' width='56' height='30'/><text class='c-yazi' x='111' y='25.5' font-size='14' text-anchor='middle'>Çay</text><rect class='c-dolu' x='139' y='6' width='56' height='30'/><text class='c-yazi' x='167' y='25.5' font-size='14' text-anchor='middle'>Süt</text><rect class='c-dolu' x='195' y='6' width='56' height='30'/><text class='c-yazi' x='223' y='25.5' font-size='14' text-anchor='middle'>Ayran</text><rect class='c-dolu' x='251' y='6' width='56' height='30'/><text class='c-yazi' x='279' y='25.5' font-size='14' text-anchor='middle'>Su</text><rect class='c-dolu2' x='13' y='36' width='70' height='30'/><text class='c-yazi' x='48' y='55.5' font-size='14' text-anchor='middle'>Ece</text><rect class='c-cizgi' x='83' y='36' width='56' height='30'/><text class='c-yazi' x='111' y='55.5' font-size='14' text-anchor='middle'>−</text><rect class='c-cizgi' x='139' y='36' width='56' height='30'/><text class='c-yazi' x='167' y='55.5' font-size='14' text-anchor='middle'>−</text><rect class='c-cizgi' x='195' y='36' width='56' height='30'/><text class='c-yazi' x='223' y='55.5' font-size='14' text-anchor='middle'>+</text><rect class='c-cizgi' x='251' y='36' width='56' height='30'/><text class='c-yazi' x='279' y='55.5' font-size='14' text-anchor='middle'>−</text><rect class='c-dolu2' x='13' y='66' width='70' height='30'/><text class='c-yazi' x='48' y='85.5' font-size='14' text-anchor='middle'>Ali</text><rect class='c-cizgi' x='83' y='66' width='56' height='30'/><text class='c-yazi' x='111' y='85.5' font-size='14' text-anchor='middle'>+</text><rect class='c-cizgi' x='139' y='66' width='56' height='30'/><text class='c-yazi' x='167' y='85.5' font-size='14' text-anchor='middle'>−</text><rect class='c-cizgi' x='195' y='66' width='56' height='30'/><text class='c-yazi' x='223' y='85.5' font-size='14' text-anchor='middle'>−</text><rect class='c-cizgi' x='251' y='66' width='56' height='30'/><text class='c-yazi' x='279' y='85.5' font-size='14' text-anchor='middle'>−</text><rect class='c-dolu2' x='13' y='96' width='70' height='30'/><text class='c-yazi' x='48' y='115.5' font-size='14' text-anchor='middle'>Can</text><rect class='c-cizgi' x='83' y='96' width='56' height='30'/><text class='c-yazi' x='111' y='115.5' font-size='14' text-anchor='middle'>−</text><rect class='c-cizgi' x='139' y='96' width='56' height='30'/><rect class='c-cizgi' x='195' y='96' width='56' height='30'/><text class='c-yazi' x='223' y='115.5' font-size='14' text-anchor='middle'>−</text><rect class='c-cizgi' x='251' y='96' width='56' height='30'/><rect class='c-dolu2' x='13' y='126' width='70' height='30'/><text class='c-yazi' x='48' y='145.5' font-size='14' text-anchor='middle'>Nur</text><rect class='c-cizgi' x='83' y='126' width='56' height='30'/><text class='c-yazi' x='111' y='145.5' font-size='14' text-anchor='middle'>−</text><rect class='c-cizgi' x='139' y='126' width='56' height='30'/><rect class='c-cizgi' x='195' y='126' width='56' height='30'/><text class='c-yazi' x='223' y='145.5' font-size='14' text-anchor='middle'>−</text><rect class='c-cizgi' x='251' y='126' width='56' height='30'/></svg>",
+   "balon": [
+    {
+     "x": 70,
+     "y": 31,
+     "metin": "Kesin bilgi: Ece ayran içti, artı koy."
+    },
+    {
+     "x": 70,
+     "y": 68,
+     "metin": "Artının sütunu kapandı, hepsi eksi."
+    },
+    {
+     "x": 35,
+     "y": 31,
+     "metin": "Ece'nin satırı da kapandı."
+    },
+    {
+     "x": 51,
+     "y": 86,
+     "metin": "Boş kalan kutular: hâlâ iki yol var."
+    }
+   ]
+  },
+  {
+   "baslik": "Bitişik çiftin iki yeri",
+   "svg": "<svg viewBox='0 0 320 150'><text class='c-yazi' x='160' y='18' font-size='13' text-anchor='middle'>Barış, Asya'nın hemen arkasında; Can sonda</text><rect class='c-dolu' x='20' y='34' width='64' height='34'/><rect class='c-dolu' x='92' y='34' width='64' height='34'/><rect class='c-dolu' x='164' y='34' width='64' height='34'/><rect class='c-dolu3' x='236' y='34' width='64' height='34'/><text class='c-yazi' x='52' y='56' font-size='13' text-anchor='middle'>Asya</text><text class='c-yazi' x='124' y='56' font-size='13' text-anchor='middle'>Barış</text><text class='c-yazi' x='196' y='56' font-size='13' text-anchor='middle'>?</text><text class='c-yazi' x='268' y='56' font-size='13' text-anchor='middle'>Can</text><rect class='c-dolu' x='20' y='92' width='64' height='34'/><rect class='c-dolu' x='92' y='92' width='64' height='34'/><rect class='c-dolu' x='164' y='92' width='64' height='34'/><rect class='c-dolu3' x='236' y='92' width='64' height='34'/><text class='c-yazi' x='52' y='114' font-size='13' text-anchor='middle'>?</text><text class='c-yazi' x='124' y='114' font-size='13' text-anchor='middle'>Asya</text><text class='c-yazi' x='196' y='114' font-size='13' text-anchor='middle'>Barış</text><text class='c-yazi' x='268' y='114' font-size='13' text-anchor='middle'>Can</text></svg>",
+   "balon": [
+    {
+     "x": 84,
+     "y": 34,
+     "metin": "Can'ın yeri kesin, önce o yazılır."
+    },
+    {
+     "x": 27,
+     "y": 34,
+     "metin": "Birinci yol: çift başta."
+    },
+    {
+     "x": 50,
+     "y": 73,
+     "metin": "İkinci yol: çift ortada."
+    }
+   ]
+  }
+ ],
+ "kagit": [
+  {
+   "soru": "Aslı, Bora, Ceyda ve Deren yan yana dört koltukta oturuyor. Ceyda en sağda. Aslı, Bora'nın hemen solunda. Deren en solda değil. Soldan ikinci koltukta kim var?",
+   "satir": [
+    {
+     "yaz": "1: ?   2: ?   3: ?   4: Ceyda",
+     "balon": "Dört kutu çizdim, kesin bilgiyi yazdım."
+    },
+    {
+     "yaz": "[Aslı–Bora] bitişik",
+     "balon": "\"Hemen solunda\" dediği için ikisini yapıştırdım."
+    },
+    {
+     "yaz": "1. yol: Aslı 1, Bora 2, Deren 3",
+     "balon": "Çift başta olabilir."
+    },
+    {
+     "yaz": "2. yol: Deren 1, Aslı 2, Bora 3 ✗",
+     "balon": "Deren en solda olamaz, bu yol elendi."
+    },
+    {
+     "yaz": "Aslı – Bora – Deren – Ceyda",
+     "balon": "Tek diziliş kaldı."
+    }
+   ],
+   "sonuc": "Bora"
+  },
+  {
+   "soru": "Kaya, Lara, Mina ve Nuri farklı içecekler içti: çay, süt, ayran, limonata. Kaya ne çay ne süt içti. Lara ayran içti. Mina süt içmedi. Nuri ne içti?",
+   "satir": [
+    {
+     "yaz": "Kişiler satıra, içecekler sütuna: 4 × 4 tablo",
+     "balon": "Eşleştirme sorusunda tablo işi yarılar."
+    },
+    {
+     "yaz": "Lara–ayran: +",
+     "balon": "Kesin bilgiden başladım, ayran sütununu kapattım."
+    },
+    {
+     "yaz": "Kaya: çay −, süt −, ayran − → limonata +",
+     "balon": "Satırda tek boş kutu kaldı."
+    },
+    {
+     "yaz": "Mina: süt −, ayran −, limonata − → çay +",
+     "balon": "Limonata da gidince Mina'ya çay kaldı."
+    },
+    {
+     "yaz": "Nuri: süt +",
+     "balon": "Son kalan içecek son kişiye."
+    }
+   ],
+   "sonuc": "Süt"
+  },
+  {
+   "soru": "K, L, M, N, P kolileri üst üste duruyor. K en altta. M, L'nin hemen üstünde. P, M'den daha yukarıda. N en üstte değil. Hangi kolilerin yeri kesindir?",
+   "satir": [
+    {
+     "yaz": "Alttan üste: 1: K   2: ?   3: ?   4: ?   5: ?",
+     "balon": "Üst üste kutular çizdim, K'yi yazdım."
+    },
+    {
+     "yaz": "1. yol: L 2, M 3 → N 4, P 5",
+     "balon": "N üstte olamaz, 4'e iner."
+    },
+    {
+     "yaz": "2. yol: L 3, M 4 → P 5, N 2",
+     "balon": "P, M'nin üstünde olmalı."
+    },
+    {
+     "yaz": "3. yol: L 4, M 5 → P'ye yer yok ✗",
+     "balon": "M en üstteyse P üstüne çıkamaz."
+    },
+    {
+     "yaz": "Kalan iki yolda ortak: K 1, P 5",
+     "balon": "Ortak olan kesin, değişen kesin değil."
+    }
+   ],
+   "sonuc": "K en altta, P en üstte; ötekilerin yeri kesin değil."
+  }
+ ],
+ "sorular": [
+  {
+   "id": "mantik-01",
+   "rol": "yoklama",
+   "basamak": 1,
+   "metin": "Okul kantininde Elif, Baran, Can ve Derya tek sıra hâlinde beklemektedir. Sıra hakkında verilen tek bilgi şudur: Baran, Elif'in **hemen** arkasındadır. Başka hiçbir bilgi verilmemiştir.",
+   "kok": "Buna göre aşağıdakilerden hangisi kesin olarak söylenebilir?",
+   "sik": [
+    "Elif sıranın en önündedir.",
+    "Baran sıranın en sonundadır.",
+    "Elif ile Baran'ın arasında kimse yoktur.",
+    "Can, Derya'nın önündedir."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Olabilir ama bilgi bunu söylemiyor; Elif'in önünde başkaları da durabilir.",
+    "\"Arkasında\" sözünü \"en arkada\" diye okudun; Baran'ın arkasında da biri olabilir.",
+    null,
+    "Can ile Derya hakkında hiç bilgi yok."
+   ],
+   "ipucu": [
+    "\"Hemen\" sözcüğü burada ne anlatıyor?",
+    "Elif ile Baran'ı bitişik iki kutu gibi çiz, bu kutunun yerini değiştirmeyi dene."
+   ],
+   "cozum": [
+    "\"Hemen arkasında\" demek, aralarında kimse yok demektir.",
+    "Elif–Baran çifti sıranın başında, ortasında ya da sonunda olabilir; öteki yargılar bu yüzden kesin değildir."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "mantik-02",
+   "rol": "yoklama",
+   "basamak": 1,
+   "metin": "Zehra, Murat, Sude ve Emre'nin birer hayvanı vardır. Hayvanlar kedi, kuş, balık ve tavşandır; herkesinki farklıdır. Zehra'nın hayvanı balıktır. Murat'ın hayvanı kedi ya da kuş değildir. Sude'nin hayvanı kuş değildir.",
+   "kok": "Buna göre Sude'nin hayvanı hangisidir?",
+   "sik": [
+    "Kedi",
+    "Tavşan",
+    "Balık",
+    "Kuş"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Tavşan Murat'a kalıyor; onun için kedi, kuş ve balık elendi.",
+    "Balık Zehra'nın; aynı hayvan iki kişide olamaz.",
+    "Sude'nin hayvanının kuş olmadığı açıkça söyleniyor."
+   ],
+   "ipucu": [
+    "Önce kesin bilgiyi yaz: Zehra–balık.",
+    "Balık gidince Murat'a hangi hayvan kalıyor?"
+   ],
+   "cozum": [
+    "Zehra balık; balığı ötekilerden sil.",
+    "Murat kedi, kuş ve balık değil; öyleyse tavşan.",
+    "Sude için kedi ve kuş kaldı, kuş değil; öyleyse kedi."
+   ],
+   "sure": 45
+  },
+  {
+   "id": "mantik-03",
+   "rol": "yoklama",
+   "basamak": 2,
+   "metin": "Bir kütüphane, hafta içi her gün bir etkinlik düzenleyecektir: masal, satranç, resim, kodlama ve drama.\n• Satranç çarşamba günüdür.\n• Masal, satrançtan önceki bir gündedir.\n• Kodlama, masalın hemen ertesi günüdür.\n• Resim, dramadan sonraki bir gündedir.",
+   "kok": "Buna göre perşembe günü hangi etkinlik vardır?",
+   "sik": [
+    "Resim",
+    "Kodlama",
+    "Masal",
+    "Drama"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Resim ile dramanın sırasını ters çevirdin; resim daha sonra, cuma günü.",
+    "Kodlama masalın ertesi günü; masal satrançtan önce olduğu için kodlama salıya düşüyor.",
+    "Masal satrançtan, yani çarşambadan önce olmalı.",
+    null
+   ],
+   "ipucu": [
+    "Beş kutu çiz, çarşambaya satrancı yaz.",
+    "Masal ile kodlama bitişik bir çift; çarşambadan önceki iki kutuya bak."
+   ],
+   "cozum": [
+    "Çarşamba: satranç.",
+    "Masal pazartesi ya da salı olabilir; salı olsa kodlama çarşambaya düşer, orası dolu. Masal pazartesi, kodlama salı.",
+    "Perşembe ve cuma kaldı; resim dramadan sonra. Perşembe drama, cuma resim."
+   ],
+   "sure": 60
+  },
+  {
+   "id": "mantik-04",
+   "rol": "yoklama",
+   "basamak": 3,
+   "metin": "Köy şenliğinde yapılan koşuyu Hıdır, Nazlı, Kerem, Ayşe ve Tuna tamamlamış, aynı anda bitiren olmamıştır. Sonuç kâğıdı yağmurda ıslandığı için sıralama okunamamış, muhtar da izleyenlere sormuştur. İzleyenler şunları hatırlamaktadır:\n• Nazlı yarışı üçüncü bitirmiştir.\n• Ayşe, Kerem'den önce bitirmiştir.\n• Tuna, Nazlı'dan sonra bitirmiştir.\n• Hıdır birinci olmamıştır.\nMuhtar, bu bilgilerle yarışın birincisine verilecek sepeti kime uzatacağını düşünmektedir.",
+   "kok": "Bu bilgilere göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+   "sik": [
+    "Kerem ikinci olmuştur.",
+    "Ayşe birinci olmuştur.",
+    "Tuna sonuncu olmuştur.",
+    "Hıdır, Kerem'den önce bitirmiştir."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Olabilir ama ikinci sırada Hıdır da bulunabilir.",
+    null,
+    "Tuna dördüncü de olabilir; o zaman sonuncu Kerem ya da Hıdır'dır.",
+    "Bu ikisini karşılaştıran bir bilgi yok; iki sıra da mümkün."
+   ],
+   "ipucu": [
+    "Birinci sıraya kimler **olamaz**, tek tek ele.",
+    "Nazlı üçüncü, Tuna ondan sonra; Kerem'in önünde de biri var."
+   ],
+   "cozum": [
+    "Nazlı 3. sırada; Tuna 4 ya da 5.",
+    "Birinci Nazlı, Tuna, Hıdır olamaz; Kerem de olamaz, önünde Ayşe var.",
+    "Birincilik için tek kişi kalır: Ayşe.",
+    "2, 4 ve 5. sıralar birden çok biçimde dolabildiği için öteki yargılar kesin değildir."
+   ],
+   "sure": 85
+  },
+  {
+   "id": "mantik-05",
+   "rol": "yoklama",
+   "basamak": 4,
+   "metin": "İlçe kütüphanesinde görev almak isteyen altı gönüllü vardır: Selin, Onur, Melek, Yusuf, Asya ve Deniz. Kütüphane müdürü; pazartesi, çarşamba ve cuma günleri için bir çizelge hazırlayacaktır. Her gün iki gönüllü çalışacak, her gönüllü haftada yalnız bir gün gelecektir. Müdür, gönüllülerle konuşmuş ve çizelgede şu koşullara uymaya söz vermiştir:\n• Selin ile Onur aynı köyden geldikleri için aynı gün görev alacaktır.\n• Melek, Selin'in görevli olduğu günden önceki bir günde çalışacaktır.\n• Yusuf'un cuma günleri antrenmanı vardır, o gün gelemeyecektir.\n• Asya ile Yusuf farklı günlerde görev alacaktır.\nDeniz'in ise özel bir isteği yoktur; hangi gün boş kalırsa o gün gelebileceğini söylemiştir. Müdür çizelgeye başlayınca bu koşullara uyan birden fazla çizelge yapılabildiğini fark etmiştir. Yine de bazı bilgiler, hangi çizelge seçilirse seçilsin değişmemektedir.",
+   "kok": "Buna göre aşağıdakilerden hangisi hazırlanabilecek çizelgelerin hepsinde doğrudur?",
+   "sik": [
+    "Yusuf pazartesi günü görevlidir.",
+    "Asya cuma günü görevlidir.",
+    "Melek ile Deniz farklı günlerde görevlidir.",
+    "Melek ile Yusuf aynı gün görevlidir."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Selin ile Onur çarşamba gelirse doğru; cuma gelirlerse Yusuf çarşamba da çalışabilir.",
+    "Yalnız Selin ile Onur çarşamba geldiğinde olur; cuma onlarınsa Asya cuma çalışamaz.",
+    null,
+    "Bir çizelgede doğru çıkar ama Melek, Asya ile de eşleşebilir."
+   ],
+   "ipucu": [
+    "Bir günü tek başına dolduran çifti bul ve onların gününe göre iki durum yaz.",
+    "Selin ile Onur pazartesi olamaz. Çarşamba ve cuma için iki ayrı tablo çiz."
+   ],
+   "cozum": [
+    "Melek Selin'den önce geldiği için Selin–Onur pazartesi olamaz: ya çarşamba ya cuma.",
+    "Çarşamba ise: Melek pazartesi. Yusuf cuma gelemez, o da pazartesi. Asya ile Deniz cumaya kalır.",
+    "Cuma ise: pazartesi ve çarşamba öteki dört kişinindir. Asya ile Yusuf ayrı günlerde olduğundan Melek ile Deniz'e her günde birer yer kalır.",
+    "İki durumda da Melek ile Deniz ayrı günlerdedir."
+   ],
+   "sure": 150
+  },
+  {
+   "id": "mantik-06",
+   "rol": "calis",
+   "basamak": 1,
+   "metin": "Dört arkadaş piknik alanına farklı saatlerde gelmiştir. Naz, Umut'tan önce gelmiştir. Umut, Ela'dan önce gelmiştir. Kaan ise Ela'dan sonra gelmiştir.",
+   "kok": "Buna göre piknik alanına üçüncü gelen kimdir?",
+   "sik": [
+    "Ela",
+    "Umut",
+    "Kaan",
+    "Naz"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Umut'tan önce yalnız Naz var; Umut ikinci.",
+    "Kaan, Ela'dan sonra geldi; dördüncü.",
+    "Naz herkesten önce geldi; birinci."
+   ],
+   "ipucu": [
+    "Adları soldan sağa, erkenden geçe doğru yaz.",
+    "Naz–Umut–Ela sırasını kurdun; Kaan nereye gelir?"
+   ],
+   "cozum": [
+    "Naz, Umut'tan; Umut da Ela'dan önce: Naz–Umut–Ela.",
+    "Kaan, Ela'dan sonra: Naz–Umut–Ela–Kaan.",
+    "Üçüncü Ela'dır."
+   ],
+   "sure": 35
+  },
+  {
+   "id": "mantik-07",
+   "rol": "calis",
+   "basamak": 1,
+   "metin": "Ece'nin doğum günü ilkbahar aylarından birindedir: mart, nisan ya da mayıs. Ece, \"Doğduğum ay 31 çekiyor.\" demiştir. Mart ve mayıs 31, nisan 30 gündür.",
+   "kok": "Buna göre aşağıdakilerden hangisi kesinlikle yanlıştır?",
+   "sik": [
+    "Ece martta doğmuştur.",
+    "Ece nisanda doğmuştur.",
+    "Ece mayısta doğmuştur.",
+    "Ece ilkbaharda doğmuştur."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Kesin değil ama olabilir; mart 31 gündür. Soru, olamayacak olanı istiyor.",
+    null,
+    "Bu da mümkün; mayıs 31 gündür. \"Kesin değil\" ile \"yanlış\" aynı şey değildir.",
+    "Bu kesinlikle doğru; soru kökündeki \"yanlıştır\" sözünü atladın."
+   ],
+   "ipucu": [
+    "Bilgiye uymayan ayı ele.",
+    "Kesin yanlış, hiçbir durumda gerçekleşemeyen demektir."
+   ],
+   "cozum": [
+    "31 çeken aylar mart ve mayıs; ikisi de olabilir.",
+    "Nisan 30 gündür, bilgiyle çelişir; kesinlikle yanlıştır."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "mantik-08",
+   "rol": "calis",
+   "basamak": 1,
+   "metin": "Bir şifrede her harfin yerine alfabede ondan hemen sonra gelen harf yazılmaktadır. Örneğin KAR sözcüğü LBS olur.\nAlfabe: A B C Ç D E F G Ğ H I İ J K L M N O Ö P R S Ş T U Ü V Y Z",
+   "kok": "Buna göre MASA sözcüğünün şifreli yazılışı hangisidir?",
+   "sik": [
+    "NBTB",
+    "LZRZ",
+    "NBSB",
+    "NBŞB"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "S'den sonra Ş gelir; Ş harfini atladın.",
+    "Bir sonraki yerine bir önceki harfi yazdın.",
+    "Üçüncü harfi değiştirmeyi unuttun; S olduğu gibi kaldı.",
+    null
+   ],
+   "ipucu": [
+    "Her harfi alfabede bul, bir sağa geç.",
+    "Türk alfabesinde S'nin sağında hangi harf var?"
+   ],
+   "cozum": [
+    "M → N, A → B",
+    "S → Ş, A → B",
+    "Sonuç: NBŞB"
+   ],
+   "sure": 40
+  },
+  {
+   "id": "mantik-09",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "Dört katlı bir binanın her katında bir aile oturmaktadır: Aksoy, Bulut, Çınar ve Demir. Aksoy ailesi 1. kattadır. Demir ailesi, Bulut ailesinin hemen üstündeki kattadır. Çınar ailesi 4. katta oturmamaktadır.",
+   "kok": "Buna göre 3. katta hangi aile oturmaktadır?",
+   "sik": [
+    "Bulut",
+    "Demir",
+    "Çınar",
+    "Aksoy"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Çifti ters kurdun; Demir üstte, Bulut altta olmalı.",
+    "Çınar 3. katta olursa Bulut ile Demir'e bitişik iki kat kalmaz.",
+    "Aksoy'un 1. katta olduğu verilmiş."
+   ],
+   "ipucu": [
+    "Katları alttan üste dört kutu olarak çiz.",
+    "Bulut–Demir çifti hangi iki kata sığar, ikisini de dene."
+   ],
+   "cozum": [
+    "1. kat Aksoy. Bulut–Demir çifti ya 2–3 ya 3–4.",
+    "2–3 olursa Çınar 4. kata kalır; bu yasak.",
+    "Öyleyse Çınar 2, Bulut 3, Demir 4."
+   ],
+   "sure": 55
+  },
+  {
+   "id": "mantik-10",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "Ada, Berk, Cemre ve Doruk farklı birer sporla uğraşmaktadır: yüzme, okçuluk, voleybol, masa tenisi. Yüzmeyi Ada seçmiştir. Berk ne okçuluk ne voleybol seçmiştir. Cemre okçulukla uğraşmamaktadır.",
+   "kok": "Buna göre aşağıdakilerden hangisi yanlıştır?",
+   "sik": [
+    "Berk masa tenisiyle uğraşmaktadır.",
+    "Cemre voleybolla uğraşmaktadır.",
+    "Doruk voleybolla uğraşmaktadır.",
+    "Ada yüzmeyle uğraşmaktadır."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Bu doğru; Berk için üç spor elenince masa tenisi kalıyor. Soru yanlış olanı istiyor.",
+    "Bu doğru; Cemre'ye okçuluk dışında yalnız voleybol kalıyor.",
+    null,
+    "Bu, doğrudan verilen bilgi; soru yanlış olanı istiyor."
+   ],
+   "ipucu": [
+    "Dört kişi, dört sporluk bir tablo çiz; verilenlere artı ve eksi koy.",
+    "Önce Berk'i bul, sonra Cemre'ye bak."
+   ],
+   "cozum": [
+    "Ada yüzme. Berk okçuluk, voleybol ve yüzme değil: masa tenisi.",
+    "Cemre okçuluk değil: voleybol. Doruk'a okçuluk kalır.",
+    "Yanlış olan, Doruk'un voleybolla uğraştığıdır."
+   ],
+   "sure": 60
+  },
+  {
+   "id": "mantik-11",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "Bir kutu oyununda **yeşil** kart 2 kare ileri, **mavi** kart 1 kare geri götürür. **Sarı** kart ise bir önceki kartın hareketini aynen tekrarlatır. Taşı 5. karede olan Melis sırayla şu kartları çekmiştir: yeşil, sarı, mavi, sarı, yeşil.",
+   "kok": "Buna göre Melis'in taşı kaçıncı karededir?",
+   "sik": [
+    "8.",
+    "9.",
+    "12.",
+    "4."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Sarı kartları hiç oynamadın.",
+    null,
+    "İkinci sarı kartı da 2 ileri saydın; ondan önceki kart maviydi.",
+    "Yalnız hareketleri topladın, başlangıçtaki 5. kareyi eklemedin."
+   ],
+   "ipucu": [
+    "Her karttan sonra taşın yerini yaz.",
+    "Sarı karta gelince bir önceki karta bak; iki sarının işi aynı değil."
+   ],
+   "cozum": [
+    "Yeşil: 5 → 7, sarı (yeşili tekrarlar): 7 → 9",
+    "Mavi: 9 → 8, sarı (maviyi tekrarlar): 8 → 7",
+    "Yeşil: 7 → 9"
+   ],
+   "sure": 55
+  },
+  {
+   "id": "mantik-12",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Bir köy okulunun öğrencileri cumartesi günü beş yer gezecektir: müze, kale, değirmen, şelale ve pazar. Her yere bir kez uğranacak, gezinin sırasını öğrenciler belirleyecektir. Öğretmenleri, ulaşım ve açılış saatlerini düşünerek üç kural koymuştur:\n• Değirmene, şelaleden önce gidilecektir.\n• Kale, müzenin hemen ardından gezilecektir.\n• Pazar ne ilk ne de son durak olacaktır.\nDört öğrenci tahtaya birer gezi sırası yazmış, öğretmen bunlardan yalnız birinin bütün kurallara uyduğunu söylemiştir.",
+   "kok": "Buna göre kurallara uyan gezi sırası hangisidir?",
+   "sik": [
+    "Müze – Kale – Şelale – Pazar – Değirmen",
+    "Değirmen – Müze – Pazar – Kale – Şelale",
+    "Değirmen – Şelale – Müze – Kale – Pazar",
+    "Değirmen – Pazar – Müze – Kale – Şelale"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "İkinci ve üçüncü kurala uyuyor ama değirmen şelaleden sonra kalmış.",
+    "Kale müzeden sonra ama **hemen** ardından değil; araya pazar girmiş.",
+    "İlk iki kurala uyuyor ama pazar son durak olmuş.",
+    null
+   ],
+   "ipucu": [
+    "Sırayı kendin kurma; her kuralı alıp dört sıraya tek tek uygula.",
+    "Önce pazarın yerine bak, sonra müze ile kalenin bitişik olup olmadığına."
+   ],
+   "cozum": [
+    "Pazar kuralı: pazarı sonda olan sıra elenir.",
+    "Müze–kale kuralı: arasına pazar giren sıra elenir.",
+    "Değirmen–şelale kuralı: şelalesi önde olan sıra elenir.",
+    "Geriye Değirmen – Pazar – Müze – Kale – Şelale kalır."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "mantik-13",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Okulun yıl sonu dinletisinde Arda, Lale, Sinem ve Volkan sırayla sahneye çıkmıştır. Her biri farklı bir çalgı çalmıştır: bağlama, gitar, kemençe ve yan flüt. Dinletiyi kaçıran Hüma, arkadaşlarından şu bilgileri toplamıştır:\n• Sahneye ilk çıkan öğrenci gitar çalmıştır.\n• Volkan üçüncü sırada çıkmış ve bağlama çalmıştır.\n• Lale, kemençe çalan öğrenciden hemen önce çıkmıştır.\n• Arda ne gitar ne yan flüt çalmıştır.\nHüma bu bilgilerle programın tamamını yeniden yazabilmiştir.",
+   "kok": "Buna göre dördüncü sırada sahneye çıkan öğrenci ve çaldığı çalgı hangisidir?",
+   "sik": [
+    "Sinem – gitar",
+    "Sinem – yan flüt",
+    "Arda – kemençe",
+    "Lale – yan flüt"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Kişi doğru; ama gitar çalan ilk sırada çıkmıştı.",
+    null,
+    "Eşleşme doğru, sıra değil; Arda Lale'nin hemen arkasında, ikinci.",
+    "Lale'nin arkasında kemençe çalan biri var; Lale son sırada olamaz."
+   ],
+   "ipucu": [
+    "Üç satırlı tablo çiz: sıra, ad, çalgı. Volkan'ı ve gitarı hemen yaz.",
+    "Arda'nın çalgısını eleyerek bul; sonra Lale'nin yerini ara."
+   ],
+   "cozum": [
+    "1. sıra gitar; 3. sıra Volkan–bağlama.",
+    "Arda gitar, yan flüt ve bağlama çalmamış: kemençe. Yeri 2 ya da 4.",
+    "4 olsa Lale 3. sırada olurdu, orası Volkan'ın. Öyleyse Arda 2, Lale 1 ve gitar.",
+    "4. sıraya Sinem ve yan flüt kalır."
+   ],
+   "sure": 90
+  },
+  {
+   "id": "mantik-14",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Derya, odasındaki rafa altı kitabı soldan sağa yan yana dizmiştir: roman, şiir, masal, anı, gezi ve deneme. Kardeşi, kitaplara bakmadan sırayı bulmak istemiş; Derya da ona üç ipucu vermiştir:\n• Şiir kitabı rafın iki ucundan birindedir.\n• Masal kitabı ile anı kitabı yan yanadır.\n• Roman, gezi kitabının solundadır ve ikisinin arasında tam iki kitap vardır.\nKardeşi biraz düşündükten sonra \"Birden çok diziliş çıkıyor ama bazıları hiç olamaz.\" demiştir.",
+   "kok": "Buna göre aşağıdakilerden hangisi kesinlikle yanlıştır?",
+   "sik": [
+    "Deneme ile anı yan yanadır.",
+    "Deneme rafın en sağındadır.",
+    "Şiir rafın en solundadır.",
+    "Gezi rafın en sağındadır."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Olabilir: şiir, roman, masal, anı, gezi, deneme dizilişi bütün ipuçlarına uyar.",
+    "Olabilir; şiir iki ucun ikisine de gelebilir.",
+    "Olabilir: şiir, deneme, roman, masal, anı, gezi dizilişinde gezi sondadır."
+   ],
+   "ipucu": [
+    "Roman ile gezinin arasındaki iki yere hangi kitaplar girebilir?",
+    "Araya şiir giremez. Deneme girerse masal ile anı yan yana kalabilir mi?"
+   ],
+   "cozum": [
+    "Roman ile gezi arasında iki kitap var; şiir uçta olduğu için araya giremez.",
+    "Araya deneme girseydi masal ile anıdan biri içeride, öteki dışarıda kalır, yan yana olamazlardı.",
+    "Demek ki arada masal ile anı var: roman, (masal–anı), gezi.",
+    "Anının komşuları masal ile roman ya da gezidir; deneme anının yanında olamaz."
+   ],
+   "sure": 90
+  },
+  {
+   "id": "mantik-15",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Bir ortaokulun bahçesinde sebze yetiştirilmektedir. Bahçe kulübündeki beş öğrenci (Ebru, Fırat, Gizem, Harun ve İpek) hafta içi birer gün bahçede çalışacak, her biri farklı bir iş yapacaktır. Yapılacak işler sulama, çapalama, budama, gübreleme ve etiketlemedir. Kulüp öğretmeni çizelgenin tamamını asmayı unutmuş, tahtaya yalnız şu notları yazmıştır:\n• Budama çarşamba günü yapılacaktır.\n• Gizem, budamanın hemen ertesi günü çalışacaktır.\n• Gübrelemeyi Fırat yapacaktır ve Fırat'ın günü Gizem'in gününden sonradır.\n• Etiketleme, sulamanın hemen ertesi günü yapılacaktır.\n• İpek ne sulama ne de budama yapacaktır.\nÖğrenciler notları okuyunca bazılarının günü ve işi hemen belli olmuş, iki arkadaşları için ise birden fazla seçenek kalmıştır. Bu iki öğrenci, öğretmene sormadan kendi işlerinden emin olamayacaklarını söylemiştir.",
+   "kok": "Tahtadaki notlara göre aşağıdakilerden hangisi kesin olarak söylenebilir?",
+   "sik": [
+    "Harun sulama yapacaktır.",
+    "Ebru çarşamba günü çalışacaktır.",
+    "İpek pazartesi günü çalışacaktır.",
+    "Gizem çapalama yapacaktır."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Olabilir ama sulama Ebru'ya da kalabilir; ikisini ayıran bir not yok.",
+    "Harun da çarşamba çalışabilir; Ebru ile Harun yer değiştirebiliyor.",
+    "Pazartesi sulama günü; İpek ise sulama yapmıyor.",
+    null
+   ],
+   "ipucu": [
+    "Beş gün, üç satır: gün, iş, öğrenci. Önce günü kesin olanları yaz.",
+    "Sulama–etiketleme bitişik bir çift; haftanın hangi iki gününe sığıyor?"
+   ],
+   "cozum": [
+    "Çarşamba budama; perşembe Gizem; Gizem'den sonra yalnız cuma var: Fırat, gübreleme.",
+    "Sulama–etiketleme çifti yalnız pazartesi–salıya sığar.",
+    "Perşembeye, yani Gizem'e çapalama kalır.",
+    "İpek sulama ve budama yapmaz: salı, etiketleme.",
+    "Ebru ile Harun sulama ve budamayı paylaşır; hangisinin hangisi olduğu belli değildir."
+   ],
+   "sure": 140
+  },
+  {
+   "id": "mantik-16",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Okulda düzenlenen münazarada altı öğrenci sırayla konuşacaktır: Nehir, Ozan, Pelin, Rıza, Sena ve Taylan. Konuşma sırasını hazırlayan Ferit, listeyi evde unutmuş; aklında yalnız şunlar kalmıştır:\n• Pelin üçüncü sırada konuşacaktır.\n• Ozan, Nehir'den hemen sonra konuşacaktır.\n• Rıza ne ilk ne de son konuşmacıdır.\n• Taylan, Sena'dan önce konuşacaktır; ama aralarında başka konuşmacılar bulunabilir.\nFerit bu bilgilerle boş bir kâğıda olası sıraları tek tek yazmaya başlamış, birden çok sıra çıktığını görünce listeyi tamamlayamamıştır. Bunun üzerine sırayı bilen arkadaşı Nuray'ı aramıştır. Nuray, \"Sana listeyi okumayacağım ama tek bir bilgi vereceğim. Bunu öteki bilgilerine eklersen geriye tek bir sıra kalacak.\" demiştir. Ferit, Nuray'ın verdiği bilgiyi yazdıktan sonra altı ismi de hiç kuşku duymadan yerine yerleştirmiştir.",
+   "kok": "Buna göre Nuray'ın verdiği bilgi aşağıdakilerden hangisi olabilir?",
+   "sik": [
+    "Sena son sırada konuşacak.",
+    "Taylan ilk sırada konuşacak.",
+    "Rıza beşinci sırada konuşacak.",
+    "Rıza ikinci sırada konuşacak."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Bu bilgiyle üç ayrı sıra kalıyor; Nehir–Ozan çifti başta da ortada da olabiliyor.",
+    "Güçlü görünüyor ama üç sıra kalıyor; Rıza, Sena ve çiftin yeri hâlâ değişebiliyor.",
+    null,
+    "Taylan ilk, Rıza ikinci olur; ama Sena dördüncü ya da altıncı olabilir."
+   ],
+   "ipucu": [
+    "Önce ek bilgi olmadan bütün sıraları yaz. Nehir–Ozan çiftinin yeri kaç türlü olabilir?",
+    "Çift 1–2, 4–5 ya da 5–6 olabilir. Toplam beş sıra çıkmalı; her bilgi kaçını bırakıyor, say."
+   ],
+   "cozum": [
+    "Pelin 3. sırada; Nehir–Ozan çifti 1–2, 4–5 ya da 5–6 olabilir.",
+    "1–2 ise: Rıza 4, Taylan 5, Sena 6 ya da Taylan 4, Rıza 5, Sena 6.",
+    "4–5 ise: Taylan 1, Rıza 2, Sena 6.",
+    "5–6 ise: Taylan 1 ve Rıza 2, Sena 4 ya da Sena 2, Rıza 4.",
+    "Rıza bu beş sıranın yalnız birinde beşincidir; öteki bilgiler ikişer ya da üçer sıra bırakır."
+   ],
+   "sure": 150
+  },
+  {
+   "id": "mantik-17",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Bir el sanatları atölyesinde kutuların üstüne ürünün adı değil, kodu yazılmaktadır. Kodlar şu kurallarla oluşturulur:\n1. Ürünün adındaki harfler sayılır, bu sayı kodun en başına yazılır.\n2. Harf sayısı **çift** ise ad tersten yazılır; **tek** ise harflerin sırası değiştirilmez.\n3. Bundan sonra her **ünlü** harfin yerine alfabede ondan hemen **sonra** gelen harf, her **ünsüz** harfin yerine alfabede ondan hemen **önce** gelen harf yazılır.\nÖrneğin KALEM beş harflidir. Sırası değişmez, K yerine J, A yerine B, L yerine K, E yerine F, M yerine L yazılır ve kod 5JBKFL olur.\nAtölyeye yeni gelen Ilgaz dört ürünün kodunu hazırlamış, ustası bunlardan yalnız birinin doğru olduğunu görmüştür. Usta, öteki kodların her birinde bir kuralın yanlış uygulandığını söylemiştir.\nAlfabe: A B C Ç D E F G Ğ H I İ J K L M N O Ö P R S Ş T U Ü V Y Z",
+   "kok": "Buna göre Ilgaz'ın doğru hazırladığı kod hangi ürüne aittir?",
+   "sik": [
+    "SEPET → 5ŞFÖFR",
+    "VAZO → 4ÖYBÜ",
+    "KUTU → 4JÜŞÜ",
+    "FENER → 5EDMDP"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Sepet beş harfli, yani tek; ters çevrilmemesi gerekirdi.",
+    null,
+    "Harf değişimleri doğru ama kutu dört harfli; önce ters çevrilmeliydi.",
+    "Ünsüzler doğru; ama E yerine bir sonraki harf F yazılmalıydı, bir önceki yazılmış."
+   ],
+   "ipucu": [
+    "Önce yalnız ikinci kuralı denetle: hangi adlar ters çevrilmeliydi?",
+    "Kalan adlarda ünlülere bak; ünlü ileri, ünsüz geri gider."
+   ],
+   "cozum": [
+    "Çift harfliler: VAZO ve KUTU ters yazılır. Tek harfliler: SEPET ve FENER sırasını korur.",
+    "SEPET kodunda sıra ters çevrilmiş, KUTU kodunda çevrilmemiş; ikisi elenir.",
+    "FENER: F→E, E→F, N→M, E→F, R→P. Kod 5EFMFP olmalıydı; elenir.",
+    "VAZO tersten OZAV: O→Ö, Z→Y, A→B, V→Ü. Kod 4ÖYBÜ, doğru."
+   ],
+   "sure": 140
+  },
+  {
+   "id": "mantik-18",
+   "rol": "kanit7",
+   "basamak": 2,
+   "metin": "Bir otoparkta beş araç soldan sağa yan yana durmaktadır: beyaz, kırmızı, mavi, siyah, gri. Beyaz araç tam ortadadır. Kırmızı araç, beyazın hemen solundadır. Mavi araç kırmızının yanında değildir. Mavi araç en sağda da değildir.",
+   "kok": "Buna göre en sağdaki araç hangi renktir?",
+   "sik": [
+    "Yalnız gri olabilir",
+    "Yalnız siyah olabilir",
+    "Siyah ya da gri",
+    "Mavi"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Siyah ile griyi ayıran bilgi yok; ikisi de en sağda olabilir.",
+    "Siyahın yeri hakkında bilgi verilmedi; gri de en sağda olabilir.",
+    null,
+    "Mavinin en sağda olmadığı açıkça söyleniyor."
+   ],
+   "ipucu": [
+    "Beş kutu çiz; önce beyazı, sonra kırmızıyı yaz.",
+    "Mavi 1. yerde olamaz çünkü 2. yerde kırmızı var; geriye ne kaldı?"
+   ],
+   "cozum": [
+    "Beyaz 3, kırmızı 2.",
+    "Mavi 1 olamaz (kırmızının yanı), 5 olamaz: mavi 4.",
+    "1 ve 5 siyah ile griye kalır; hangisinin sağda olduğu belli değildir."
+   ],
+   "sure": 60
+  },
+  {
+   "id": "mantik-19",
+   "rol": "kanit7",
+   "basamak": 2,
+   "metin": "Bir kursun kuralı şudur: \"Devamsızlığı 3 günü geçen hiçbir öğrenci sertifika alamaz.\" Kurs sonunda Ilgın sertifika almış, Bora alamamıştır. Kursta başka bilgi paylaşılmamıştır.",
+   "kok": "Buna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+   "sik": [
+    "Ilgın'ın devamsızlığı 3 günü geçmemiştir.",
+    "Ilgın kursa hiç ara vermeden gelmiştir.",
+    "Bora'nın devamsızlığı 3 günü geçmiştir.",
+    "Devamsızlığı az olan herkes sertifika almıştır."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Bilgiyi aştın; Ilgın 1, 2 ya da 3 gün gelmemiş olabilir.",
+    "Kuralı ters çevirdin; Bora başka bir nedenle de sertifika alamamış olabilir.",
+    "Kural kimin alamayacağını söylüyor, kimin kesin alacağını değil."
+   ],
+   "ipucu": [
+    "Kural kimler için kesin konuşuyor?",
+    "Devamsızlığı 3 günü geçseydi Ilgın sertifika alabilir miydi?"
+   ],
+   "cozum": [
+    "Devamsızlığı 3 günü geçen, sertifika alamaz.",
+    "Ilgın sertifika aldığına göre bu gruba girmiyor.",
+    "Bora için ve öteki öğrenciler için kuraldan kesin bir sonuç çıkmaz."
+   ],
+   "sure": 55
+  },
+  {
+   "id": "mantik-20",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Mert, Aylin, Cihan ve Duru yarıyıl tatilinde küçük bir masa tenisi turnuvası düzenlemiştir. Herkes öteki üç kişiyle birer maç yapmış, masa tenisinde beraberlik olmadığı için her maçın bir kazananı olmuştur. Turnuva bitince skor kâğıdı kaybolmuş, geriye şu bilgiler kalmıştır:\n• Mert bütün maçlarını kazanmıştır.\n• Duru hiç maç kazanamamıştır.\n• Aylin, Cihan'a yenilmiştir.\nArkadaşlar bu üç bilgiyle altı maçın sonucunu da yeniden yazabileceklerini söylemektedir.",
+   "kok": "Buna göre aşağıdakilerden hangisi doğrudur?",
+   "sik": [
+    "Cihan yalnız bir maç kazanmıştır.",
+    "Duru, Aylin'i yenmiştir.",
+    "Mert ile Cihan eşit sayıda maç kazanmıştır.",
+    "Aylin yalnız Duru'yu yenmiştir."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Cihan'ın Duru'ya karşı maçını unuttun; Duru hiç kazanamadığına göre Cihan iki maç aldı.",
+    "Duru'nun hiç maç kazanamadığı verilmiş.",
+    "Mert üç maç kazandı; Cihan ise Mert'e yenildi.",
+    null
+   ],
+   "ipucu": [
+    "Altı maçı alt alta yaz: Mert–Aylin, Mert–Cihan...",
+    "Duru'nun oynadığı üç maçı ötekiler kazandı."
+   ],
+   "cozum": [
+    "Mert üç maçını da kazandı; Aylin ve Cihan, Mert'e yenildi.",
+    "Duru hiç kazanamadı; Aylin ve Cihan, Duru'yu yendi.",
+    "Aylin, Cihan'a yenildi. Öyleyse Aylin'in tek galibiyeti Duru'ya karşıdır; Cihan'ın iki galibiyeti vardır."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "mantik-21",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Bir ilçeden beş köye cumartesi sabahları birer minibüs kalkmaktadır. Köyler Akpınar, Bademli, Çamlıca, Dereköy ve Elmalı; kalkış saatleri 08.00, 09.00, 10.00, 11.00 ve 12.00'dir. Her saatte yalnız bir minibüs kalkar. Duraktaki çizelgenin yazıları silinmiştir. Şoförler şunları söylemektedir:\n• Dereköy minibüsü, Akpınar minibüsünden tam iki saat sonra kalkar.\n• Elmalı minibüsü 11.00'den önce kalkmaz.\n• Bademli minibüsü 08.00'de kalkmaz.\nDurakta bekleyen Zerrin, bu bilgilerle olası çizelgeleri çıkarmaya çalışmaktadır.",
+   "kok": "Buna göre aşağıdakilerden hangisi doğru olabilir?",
+   "sik": [
+    "Akpınar minibüsü 11.00'de kalkar.",
+    "Çamlıca minibüsü 12.00'de kalkar.",
+    "Dereköy minibüsü 09.00'da kalkar.",
+    "Çamlıca minibüsü 10.00'da kalkar."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Öyle olsa Dereköy'ün 13.00'te kalkması gerekirdi; böyle bir saat yok.",
+    null,
+    "Öyle olsa Akpınar'ın 07.00'de kalkması gerekirdi; böyle bir saat yok.",
+    "Bu durumda Akpınar 09.00, Dereköy 11.00, Elmalı 12.00 olur; Bademli 08.00'e kalır, bu da yasak."
+   ],
+   "ipucu": [
+    "\"Olabilir\" soruluyor; bütün kurallara uyan tek bir örnek bulman yeter.",
+    "Akpınar 08.00, 09.00 ya da 10.00 olabilir; her durumu ayrı satıra yaz."
+   ],
+   "cozum": [
+    "Akpınar–Dereköy: 08–10, 09–11 ya da 10–12.",
+    "Akpınar 11.00 ve Dereköy 09.00 bu yüzden olamaz.",
+    "Çamlıca 10.00 olursa Akpınar 09.00, Dereköy 11.00 olmalı; Bademli 08.00'e düşer, olamaz.",
+    "Akpınar 08, Bademli 09, Dereköy 10, Elmalı 11, Çamlıca 12: bütün bilgilere uyar."
+   ],
+   "sure": 90
+  },
+  {
+   "id": "mantik-22",
+   "rol": "kanit7",
+   "basamak": 4,
+   "metin": "Bir halk eğitim merkezinde yapılan takı tasarımı kursuna altı kişi katılmaktadır: Halil, Irmak, Jale, Koray, Leyla ve Musa. Katılımcılar, şekilde görüldüğü gibi yuvarlak bir masanın çevresindeki altı sandalyeye oturmaktadır. Sandalyeler saat yönünde 1'den 6'ya kadar numaralanmıştır; 6 numaradan sonra yeniden 1 numara gelir. Her sandalyenin tam karşısında bir sandalye vardır: 1 ile 4, 2 ile 5, 3 ile 6 karşı karşıyadır. Kursun öğreticisi oturma düzeni için şu bilgileri vermiştir:\n• Halil 1 numaralı sandalyede oturmaktadır.\n• Irmak ile Koray tam karşı karşıya oturmaktadır.\n• Musa, saat yönünde Jale'den hemen sonraki sandalyededir.\nLeyla'nın yeri hakkında ise bir şey söylememiş, \"Onun sandalyesinin nerede olabileceğini siz bulun.\" demiştir. Katılımcılar birden çok oturma düzeni bulmuş ama hepsinde ortak bir nokta olduğunu fark etmiştir.",
+   "kok": "Buna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 210'><circle class='c-dolu' cx='160' cy='105' r='48'/><text class='c-yazi' x='160' y='110' font-size='14' text-anchor='middle'>Masa</text><circle class='c-dolu2' cx='160.0' cy='27.0' r='17'/><text class='c-yazi' x='160' y='32' font-size='14' text-anchor='middle'>1</text><circle class='c-dolu2' cx='227.5' cy='66.0' r='17'/><text class='c-yazi' x='227.5' y='71' font-size='14' text-anchor='middle'>2</text><circle class='c-dolu2' cx='227.5' cy='144.0' r='17'/><text class='c-yazi' x='227.5' y='149' font-size='14' text-anchor='middle'>3</text><circle class='c-dolu2' cx='160.0' cy='183.0' r='17'/><text class='c-yazi' x='160' y='188' font-size='14' text-anchor='middle'>4</text><circle class='c-dolu2' cx='92.5' cy='144.0' r='17'/><text class='c-yazi' x='92.5' y='149' font-size='14' text-anchor='middle'>5</text><circle class='c-dolu2' cx='92.5' cy='66.0' r='17'/><text class='c-yazi' x='92.5' y='71' font-size='14' text-anchor='middle'>6</text></svg>",
+   "sik": [
+    "Irmak, Halil'in yanında oturmaktadır.",
+    "Musa, Halil'in karşısında oturmaktadır.",
+    "Leyla, Halil'in yanında oturmaktadır.",
+    "Koray, Leyla'nın yanında oturmaktadır."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Irmak 2 ya da 6'da olabilir ama 3 ya da 5'te de olabilir.",
+    "Jale 3, Musa 4 ise doğru; ama Jale 4, Musa 5 de olabiliyor.",
+    null,
+    "Irmak ile Koray yer değiştirince bu bozuluyor."
+   ],
+   "ipucu": [
+    "Irmak ile Koray 1–4 çiftine oturamaz; geriye hangi karşılıklı çiftler kalıyor?",
+    "2–5 ve 3–6 için iki şekil çiz; kalan üç sandalyede Jale–Musa bitişik olmalı."
+   ],
+   "cozum": [
+    "Halil 1'de olduğu için Irmak–Koray ya 2–5 ya 3–6'dadır.",
+    "2–5 ise boşlar 3, 4, 6: bitişik olan 3–4'e Jale–Musa gelir, Leyla 6'dadır.",
+    "3–6 ise boşlar 2, 4, 5: bitişik olan 4–5'e Jale–Musa gelir, Leyla 2'dedir.",
+    "2 de 6 da 1'in yanıdır; Leyla her durumda Halil'in yanındadır."
+   ],
+   "sure": 140
+  },
+  {
+   "id": "mantik-23",
+   "rol": "kanit21",
+   "basamak": 2,
+   "metin": "Bir dolabın şifresi şöyle saklanmaktadır: Önce her rakam, kendisini 9'a tamamlayan rakamla değiştirilir. Sonra çıkan sayı tersten yazılır. Örneğin 1302 önce 8697, sonra 7968 olur.",
+   "kok": "Buna göre 2715 şifresi nasıl saklanır?",
+   "sik": [
+    "7284",
+    "5172",
+    "5938",
+    "4827"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "İlk adım doğru; ama tersten yazmayı unuttun.",
+    "Yalnız tersten yazdın; rakamları 9'a tamamlamadın.",
+    "Rakamları 9'a değil 10'a tamamladın.",
+    null
+   ],
+   "ipucu": [
+    "İki adım var; ilkinin sonucunu ayrı bir yere yaz.",
+    "2'yi 9'a tamamlayan rakam 7'dir; ötekileri de böyle bul."
+   ],
+   "cozum": [
+    "2 → 7, 7 → 2, 1 → 8, 5 → 4: 7284",
+    "Tersten yaz: 4827"
+   ],
+   "sure": 50
+  },
+  {
+   "id": "mantik-24",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Orman haftasında köyün girişine beş fidan dikilmiştir: çam, meşe, ıhlamur, kestane ve akçaağaç. Bir yıl sonra fidanları ölçen öğrencilerin not defteri kaybolmuş, akıllarında yalnız şu karşılaştırmalar kalmıştır:\n• Çam, meşeden uzundur.\n• Ihlamur, çamdan uzundur.\n• Kestane, meşeden uzundur.\n• Akçaağaç, meşeden kısadır.\nFidanların hiçbiri aynı boyda değildir. Öğrenciler bu dört bilgiyle hangi fidanları karşılaştırabileceklerini, hangilerini yeniden ölçmeleri gerektiğini tartışmaktadır.",
+   "kok": "Buna göre hangi iki fidanın boyu, yeniden ölçülmeden karşılaştırılamaz?",
+   "sik": [
+    "Ihlamur ile kestane",
+    "Ihlamur ile meşe",
+    "Akçaağaç ile kestane",
+    "Akçaağaç ile ıhlamur"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Karşılaştırılır: ıhlamur çamdan, çam meşeden uzun.",
+    "Karşılaştırılır: kestane meşeden uzun, akçaağaç meşeden kısa.",
+    "Karşılaştırılır: ıhlamur zincirin en üstünde, akçaağaç meşenin de altında."
+   ],
+   "ipucu": [
+    "Uzundan kısaya doğru ok çiz; tek zincir çıkmayacak.",
+    "Kestane yalnız meşeyle karşılaştırılmış; üst tarafta kiminle bağı yok?"
+   ],
+   "cozum": [
+    "Birinci kol: ıhlamur > çam > meşe > akçaağaç.",
+    "İkinci kol: kestane > meşe > akçaağaç.",
+    "İki kol meşede birleşir; üstte kestaneyi ıhlamura bağlayan bilgi yoktur."
+   ],
+   "sure": 85
+  },
+  {
+   "id": "mantik-25",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Altı izci iki çadıra yerleşecektir: Alper, Burcu, Cenk, Derin, Esra ve Fikret. Çadırlardan biri sarı, öteki mavidir ve her çadırda üç izci kalacaktır. Kamp lideri yerleşimi izcilere bırakmış, yalnız şu üç koşula uyulmasını istemiştir:\n• Burcu ile Cenk farklı çadırlarda kalacaktır.\n• Esra ile Fikret aynı çadırda kalacaktır.\n• Derin sarı çadırda kalacaktır.\nİzciler birkaç değişik yerleşim bulmuş, sonunda içlerinden birinin çadırının hiç değişmediğini fark etmiştir.",
+   "kok": "Buna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+   "sik": [
+    "Burcu mavi çadırda kalacaktır.",
+    "Cenk sarı çadırda kalacaktır.",
+    "Alper sarı çadırda kalacaktır.",
+    "Esra ile Burcu aynı çadırda kalacaktır."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Burcu ile Cenk yer değiştirebilir; Burcu sarıda da olabilir.",
+    "Bir yerleşimde doğru; Cenk mavi çadırda da kalabilir.",
+    null,
+    "Esra ile Fikret'in yanındaki kişi Cenk de olabilir."
+   ],
+   "ipucu": [
+    "Esra ile Fikret'in çadırında kaç kişilik yer kalıyor?",
+    "Burcu ile Cenk ayrı çadırlarda; Esra ile Fikret'in yanındaki üçüncü kişi mutlaka bu ikisinden biri."
+   ],
+   "cozum": [
+    "Burcu ile Cenk'ten biri Esra–Fikret'in çadırındadır; bu çadır üç kişiyle dolar.",
+    "Öteki çadıra Alper, Derin ve Burcu ile Cenk'ten öteki kalır.",
+    "Derin sarıda olduğu için Alper de sarıdadır."
+   ],
+   "sure": 85
+  },
+  {
+   "id": "mantik-26",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Bir ortaokul, il genelindeki çevre çalıştayına dört kişilik bir ekip gönderecektir. Okulun çevre kulübünde uzun süredir çalışan yedi öğrenci aday listesine yazılmıştır: Ahsen, Barış, Canan, Davut, Eylül, Furkan ve Gamze. Ekip, öğrencilerin çalışma alanlarına ve ders programlarına göre şu kurallarla oluşturulacaktır:\n• Ahsen ekibe alınırsa Barış da alınacaktır.\n• Canan ile Davut'tan yalnız biri alınacaktır.\n• Eylül ile Furkan aynı anda ekipte olmayacaktır.\n• Gamze ekibe alınmazsa Ahsen alınacaktır.\nRehber öğretmen önce adaylarla tek tek görüşmüştür. Görüşmelerin sonunda ekibe **Eylül'ün alınması kesinleşmiş**, kalan üç kişi için ise kurallara uyan seçenekler kâğıda yazılmıştır. Öğretmen, listeye bakınca bir öğrencinin bütün seçeneklerde yer aldığını görmüş ve hazırlıklara başlaması için ona hemen haber vermiştir.",
+   "kok": "Buna göre öğretmenin haber verdiği öğrenci kimdir?",
+   "sik": [
+    "Gamze",
+    "Ahsen",
+    "Canan",
+    "Barış"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Birçok seçenekte var; ama Ahsen ile Barış alınırsa Gamze dışarıda kalabiliyor.",
+    "Barış ile Gamze alındığında Ahsen'e gerek kalmıyor.",
+    "Canan'ın yerine Davut da alınabilir; ikisinden hangisi olduğu belli değil.",
+    null
+   ],
+   "ipucu": [
+    "Eylül alındı; Furkan için ne söyleyebilirsin? Canan ile Davut'tan kaç kişi gelir?",
+    "Geriye iki yer ve üç aday kalıyor: Ahsen, Barış, Gamze. Üç ikiliyi de kurallarla dene."
+   ],
+   "cozum": [
+    "Eylül var, Furkan yok. Canan ile Davut'tan bir kişi gelir; iki yer kalır.",
+    "Kalan adaylar Ahsen, Barış, Gamze.",
+    "Ahsen–Gamze olmaz: Ahsen varsa Barış da olmalı.",
+    "Ahsen–Barış olur, Barış–Gamze olur.",
+    "İki seçenekte de ortak olan Barış'tır."
+   ],
+   "sure": 140
+  },
+  {
+   "id": "mantik-27",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Bir gençlik merkezinde \"Atölye Günü\" düzenlenecektir. Gün boyunca altı atölye yapılacaktır: robotik, mozaik, fotoğraf, ebru, astronomi ve seramik. Merkezde iki salon vardır ve her salonda birbiri ardına üç seans yapılacaktır. Böylece her atölyenin kendine ait bir salonu ve seansı olacaktır. Görevli Şule, programı hazırlarken eğitmenlerin isteklerini not etmiş ve kesin olan bilgiyi tabloya hemen yazmıştır:\n• Ebru atölyesi 1. Salon'da, birinci seansta yapılacaktır.\n• Astronomi atölyesi üçüncü seansta yapılacaktır.\n• Robotik ile fotoğraf atölyeleri aynı salonda yapılacaktır.\n• Mozaik ile robotik atölyeleri aynı seansta, farklı salonlarda yapılacaktır.\nSeramik eğitmeni ise her saate ve her salona uyabileceğini söylemiştir. Şule bu bilgilerle birkaç değişik program hazırlayabileceğini görmüş, ilan etmeden önce olamayacak durumları belirlemek istemiştir.",
+   "kok": "Buna göre aşağıdakilerden hangisi mümkün **değildir**?",
+   "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='15' y='6' width='90' height='30'/><text class='c-yazi' x='60' y='25.5' font-size='12' text-anchor='middle'>Seans</text><rect class='c-dolu' x='105' y='6' width='100' height='30'/><text class='c-yazi' x='155' y='25.5' font-size='12' text-anchor='middle'>1. Salon</text><rect class='c-dolu' x='205' y='6' width='100' height='30'/><text class='c-yazi' x='255' y='25.5' font-size='12' text-anchor='middle'>2. Salon</text><rect class='c-dolu2' x='15' y='36' width='90' height='30'/><text class='c-yazi' x='60' y='55.5' font-size='12' text-anchor='middle'>Birinci</text><rect class='c-cizgi' x='105' y='36' width='100' height='30'/><text class='c-yazi' x='155' y='55.5' font-size='12' text-anchor='middle'>Ebru</text><rect class='c-cizgi' x='205' y='36' width='100' height='30'/><rect class='c-dolu2' x='15' y='66' width='90' height='30'/><text class='c-yazi' x='60' y='85.5' font-size='12' text-anchor='middle'>İkinci</text><rect class='c-cizgi' x='105' y='66' width='100' height='30'/><rect class='c-cizgi' x='205' y='66' width='100' height='30'/><rect class='c-dolu2' x='15' y='96' width='90' height='30'/><text class='c-yazi' x='60' y='115.5' font-size='12' text-anchor='middle'>Üçüncü</text><rect class='c-cizgi' x='105' y='96' width='100' height='30'/><rect class='c-cizgi' x='205' y='96' width='100' height='30'/></svg>",
+   "sik": [
+    "Mozaik atölyesinin üçüncü seansta yapılması",
+    "Fotoğraf atölyesinin üçüncü seansta yapılması",
+    "Seramik atölyesinin birinci seansta yapılması",
+    "Astronomi atölyesinin 1. Salon'da yapılması"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Mümkün: 1. Salon ebru, robotik, fotoğraf sırasıyla dolabilir.",
+    "Mümkün: 2. Salon seramik, mozaik, astronomi sırasıyla dolabilir.",
+    "Mümkün: 1. Salon ebru, mozaik, astronomi sırasıyla dolabilir."
+   ],
+   "ipucu": [
+    "Mozaik ile robotik bir seansın iki salonunu da dolduruyor. Hangi seans buna uygun?",
+    "Birinci seansta ebru, üçüncü seansta astronomi var."
+   ],
+   "cozum": [
+    "Mozaik ile robotik aynı seansta, iki salonu birden doldurur.",
+    "Birinci seansta ebru olduğu için o seans olamaz.",
+    "Üçüncü seansta astronomi olduğu için o seans da olamaz.",
+    "Öyleyse mozaik ile robotik ikinci seanstadır; mozaik üçüncü seansta yapılamaz."
+   ],
+   "sure": 140
+  }
+ ],
+ "hata": [
+  {
+   "soru": "Ece, Fuat, Gül ve Hakan sırada bekliyor. Ece en önde değil. Gül, Fuat'ın hemen arkasında. Hakan, Gül'ün arkasında. En önde kim var?",
+   "satir": [
+    "Ece en önde değil; 1. yere Ece yazılmaz.",
+    "Gül, Fuat'ın hemen arkasında: sıra Gül–Fuat olur.",
+    "Hakan, Gül'ün arkasında: Gül–Fuat çiftinden sonra gelir.",
+    "En öne Gül kalır."
+   ],
+   "yanlis": 1,
+   "neden": "Arkadaki Gül'dür; çift ters yazılmış. Cümlede ilk geçen ad, sırada ilk demek değildir.",
+   "dogrusu": "Sıra Fuat–Gül olur. Hakan Gül'den sonra, Ece de en önde değil; en önde Fuat vardır."
+  },
+  {
+   "soru": "Can, Derin ve Ege kırmızı, mavi, sarı defterlerden birer tane aldı. Can kırmızıyı, Derin maviyi almadı. Ege'nin defteri hakkında ne söylenebilir?",
+   "satir": [
+    "Can'ın defteri mavi ya da sarıdır.",
+    "Derin'in defteri kırmızı ya da sarıdır.",
+    "Can mavi, Derin sarı alırsa Ege'ye kırmızı kalır.",
+    "Öyleyse Ege'nin defteri kesinlikle kırmızıdır."
+   ],
+   "yanlis": 3,
+   "neden": "Yalnız bir yol denenmiş. Can mavi, Derin kırmızı alırsa Ege'ye sarı kalır.",
+   "dogrusu": "Ege'nin defteri kırmızı, sarı ya da mavi olabilir; bu bilgilerle rengi kesin değildir."
+  },
+  {
+   "soru": "Kural: \"Kütüphane kapalıysa ışıkları yanmaz.\" Bu akşam kütüphanenin ışıkları yanmıyor. Kütüphane kesinlikle kapalı mıdır?",
+   "satir": [
+    "Kural: Kapalıysa ışık yanmaz.",
+    "Bilgi: Bu akşam ışık yanmıyor.",
+    "Kural ters yönden de geçerlidir: ışık yanmıyorsa kütüphane kapalıdır.",
+    "Kütüphane kesinlikle kapalıdır."
+   ],
+   "yanlis": 2,
+   "neden": "Kural tek yönlüdür. Işık başka bir nedenle, örneğin elektrik kesildiği için de yanmıyor olabilir.",
+   "dogrusu": "Kütüphane kapalı olabilir ama bu kesin değildir. Kuraldan kesin çıkan şudur: Işık yanıyorsa kütüphane açıktır."
+  }
+ ],
+ "soy": [
+  {
+   "cumle": [
+    {
+     "t": "Sahil kasabasında o sabah hava açıktı.",
+     "g": false
+    },
+    {
+     "t": "Limana beş tekne sırayla yanaştı.",
+     "g": true
+    },
+    {
+     "t": "Kaptanlar uzaktan birbirine el salladı.",
+     "g": false
+    },
+    {
+     "t": "Mavi tekne, beyaz tekneden hemen sonra yanaştı.",
+     "g": true
+    },
+    {
+     "t": "Yeşil tekne üçüncü sırada geldi.",
+     "g": true
+    },
+    {
+     "t": "Çocuklar iskelede balıkları seyrediyordu.",
+     "g": false
+    }
+   ],
+   "asil": "Beş teknelik sırada üçüncü yer doluyken bitişik beyaz–mavi çifti hangi sıralara gelebilir?"
+  },
+  {
+   "cumle": [
+    {
+     "t": "Üç arkadaş uzun zamandır hafta sonunu bekliyordu.",
+     "g": false
+    },
+    {
+     "t": "Biri sinemaya, biri müzeye, biri parka gitti.",
+     "g": true
+    },
+    {
+     "t": "Akşam buluşup günlerini anlattılar.",
+     "g": false
+    },
+    {
+     "t": "İdil kapalı bir yere gitmedi.",
+     "g": true
+    },
+    {
+     "t": "Tolga müzeye gitmediğini söyledi.",
+     "g": true
+    },
+    {
+     "t": "Bahar en çok yol yorgunluğundan söz etti.",
+     "g": false
+    },
+    {
+     "t": "Sinema ve müze kapalı yerlerdi.",
+     "g": true
+    }
+   ],
+   "asil": "Üç kişi üç yere dağılırken iki kişinin gitmediği yer biliniyor; kim nereye gitti?"
+  }
+ ]
+}

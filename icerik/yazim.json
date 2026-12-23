@@ -1,0 +1,1083 @@
+{
+ "id": "yazim",
+ "ders": "turkce",
+ "ad": "Yazım ve noktalama",
+ "soz": "Bu konu bitince de, ki, mi ile öteki yazım kurallarını cümlede tanıyacak, boş bırakılan yere hangi işaretin neden geldiğini söyleyebileceksin.",
+ "nerede": "Mesajda, dilekçede, ilanda işe yarar. Bir virgül ya da ayrı yazılan bir “de” söylediğin şeyin anlamını değiştirebilir.",
+ "onkosul": [],
+ "temel": [
+  {
+   "baslik": "Ek mi, sözcük mü?",
+   "metin": "Ek, sözcüğe yapışır ve tek başına duramaz. Bağlaç ise ayrı bir sözcüktür. İkisi aynı sesle söylenebilir; farkı cümledeki görevleri belirler.",
+   "ornek": "Kitap **evde** kaldı. (ek) · Bu **ev de** satıldı. (bağlaç)"
+  },
+  {
+   "baslik": "Özel ad nedir?",
+   "metin": "Tek bir varlığa verilen ad özel addır: kişi, şehir, göl, dil. Aynı türden varlıkların ortak adı ise tür adıdır ve cümle içinde küçük harfle başlar.",
+   "ornek": "Nehir (kişi adı) · nehir (akarsu)"
+  },
+  {
+   "baslik": "Yüklem ve yargı",
+   "metin": "Yüklem, cümlenin yargısını bildirir. Virgülün neyi ayırdığını anlamak için önce yüklemleri say: Birden çok yüklem varsa birden çok yargı vardır.",
+   "ornek": "Kapıyı **açtı**, içeri **girdi**. (iki yargı)"
+  }
+ ],
+ "hap": [
+  {
+   "baslik": "de/da: çıkar, oku",
+   "metin": "“De/da”yı çıkar, cümleyi oku. Cümle ayakta kalıyorsa bağlaçtır, **ayrı** yazılır. Cümle bozuluyorsa ektir, **bitişik** yazılır.",
+   "ornek": "Ben **de** geldim. · Kalem ben**de** kaldı.",
+   "tuzak": "Ayrı yazılan “de/da” hiçbir zaman “te/ta” olmaz: “kitap ta” değil, “kitap da”."
+  },
+  {
+   "baslik": "ki ve mi",
+   "metin": "-ki'den sonra -ler gelebiliyorsa ektir, bitişir. İki yargıyı bağlayan “ki” ayrıdır. “Mi” önündeki sözcükten **hep ayrı** yazılır, sonraki ekleri yanına alır.",
+   "ornek": "evde**ki**(ler) · Duydum **ki** gelmişsin. · Gelir **mi**sin?",
+   "tuzak": "Sanki, oysaki, mademki, belki, hâlbuki, çünkü kalıplaşmıştır; bunlarda ki bitişik yazılır."
+  },
+  {
+   "baslik": "Büyük harf ve kesme",
+   "metin": "Özel ad büyük harfle başlar, gelen çekim eki kesmeyle ayrılır. Yapım eki, çokluk eki ve bunlardan sonraki ekler kesmeyle ayrılmaz.",
+   "ornek": "Van'da · Zeynep Hanım'a · Türkçeyi · Ayşeler",
+   "tuzak": "Akrabalık sözü kişi adından sonra küçük yazılır: “Elmas teyze”; saygı sözü büyük yazılır: “Kenan Bey”."
+  },
+  {
+   "baslik": "Birleşik sözcük, sayı, kısaltma",
+   "metin": "“Şey” hep ayrıdır; hiçbir, birkaç, birçok bitişiktir. “Etmek” ile kurulan sözde ses düşer ya da türerse bitişir. Sayılar yazıyla ayrı ayrı yazılır.",
+   "ornek": "her şey · fark etmek · affetmek · otuz iki · 5 kg",
+   "tuzak": "Sıra bildirirken nokta ile ek birlikte kullanılmaz: “5.'nci” değil, “5.” ya da “5'inci”."
+  },
+  {
+   "baslik": "Virgül, noktalı virgül, iki nokta",
+   "metin": "Virgül eş görevli sözcükleri, sıralı cümleleri, ara sözü, seslenmeyi ayırır. Noktalı virgül, içinde virgül olan grupları ayırır. İki nokta örnek ya da açıklama getirir.",
+   "ornek": "Sepete elma, armut; kasaya biber, soğan koydu.",
+   "tuzak": "Yüklem saymadan virgülün görevine karar verme: Ayrılan sözcük de olabilir, cümle de."
+  },
+  {
+   "baslik": "Öteki işaretler",
+   "metin": "Nokta sıra ve kısaltma bildirir. Tırnak, sözü aynen aktarır. Ünlem duygu gösterir. Üç nokta “devamı var” der. Kısa çizgi ara sözü ayırır ya da yer adlarını bağlar.",
+   "ornek": "Babam, “Yarın 2. perona gelin.” dedi.",
+   "tuzak": "İçinde “ne zaman, neden” geçen her cümle soru değildir: “Neden geldiğini biliyorum.”"
+  }
+ ],
+ "gorsel": [
+  {
+   "baslik": "de/da için karar yolu",
+   "svg": "<svg viewBox='0 0 320 200'><rect class='c-dolu' x='90' y='10' width='140' height='36' rx='8'/><text class='c-yazi' x='160' y='33' font-size='14' text-anchor='middle'>de/da'yı çıkar, oku</text><path class='c-cizgi' d='M130 46 L80 90'/><path class='c-cizgi' d='M190 46 L240 90'/><rect class='c-dolu3' x='10' y='90' width='140' height='36' rx='8'/><text class='c-yazi' x='80' y='113' font-size='14' text-anchor='middle'>Cümle ayakta</text><rect class='c-dolu2' x='170' y='90' width='140' height='36' rx='8'/><text class='c-yazi' x='240' y='113' font-size='14' text-anchor='middle'>Cümle bozuldu</text><path class='c-cizgi' d='M80 126 L80 150'/><path class='c-cizgi' d='M240 126 L240 150'/><text class='c-yazi' x='80' y='168' font-size='15' text-anchor='middle'>AYRI: ben de</text><text class='c-yazi' x='240' y='168' font-size='15' text-anchor='middle'>BİTİŞİK: evde</text></svg>",
+   "balon": [
+    {
+     "x": 50,
+     "y": 14,
+     "metin": "Tahmin etme, gerçekten çıkarıp oku."
+    },
+    {
+     "x": 25,
+     "y": 54,
+     "metin": "“Ben geldim.” Cümle duruyor, yalnız “dahi” anlamı gitti."
+    },
+    {
+     "x": 75,
+     "y": 54,
+     "metin": "“Kitap ev kaldı.” Olmadı, demek ki ek."
+    }
+   ]
+  },
+  {
+   "baslik": "Virgül ile noktalı virgül",
+   "svg": "<svg viewBox='0 0 320 180'><rect class='c-dolu3' x='10' y='40' width='130' height='70' rx='10'/><rect class='c-dolu2' x='180' y='40' width='130' height='70' rx='10'/><text class='c-yazi' x='75' y='28' font-size='14' text-anchor='middle'>meyve</text><text class='c-yazi' x='245' y='28' font-size='14' text-anchor='middle'>sebze</text><text class='c-yazi' x='75' y='80' font-size='16' text-anchor='middle'>elma , armut</text><text class='c-yazi' x='245' y='80' font-size='16' text-anchor='middle'>biber , soğan</text><line class='c-vurgu' x1='160' y1='35' x2='160' y2='115'/><text class='c-yazi' x='160' y='138' font-size='16' text-anchor='middle'>;</text><text class='c-yazi' x='160' y='164' font-size='13' text-anchor='middle'>Virgül grubun içinde, noktalı virgül arada.</text></svg>",
+   "balon": [
+    {
+     "x": 23,
+     "y": 44,
+     "metin": "Virgül aynı sepettekileri ayırır."
+    },
+    {
+     "x": 50,
+     "y": 72,
+     "metin": "Noktalı virgül iki sepeti birbirinden ayırır."
+    },
+    {
+     "x": 77,
+     "y": 44,
+     "metin": "Bu sepetin içinde yine virgül var."
+    }
+   ]
+  }
+ ],
+ "kagit": [
+  {
+   "soru": "“Bu kış ta köyde ki evimize gidecekmiyiz?” cümlesindeki üç yazım yanlışını bul.",
+   "satir": [
+    {
+     "yaz": "kış __ta__ · köyde __ki__ · gidecek__mi__yiz",
+     "balon": "Önce bütün de, ki, mi'lerin altını çizdim."
+    },
+    {
+     "yaz": "“Bu kış köydeki evimize…” → cümle ayakta",
+     "balon": "“Ta”yı çıkardım, bozulmadı. Bağlaç, ayrı ve “da” olmalı."
+    },
+    {
+     "yaz": "köydekiler → oluyor",
+     "balon": "-ler eklenebiliyor, demek ki ek. Bitişecek."
+    },
+    {
+     "yaz": "gidecek miyiz",
+     "balon": "Soru eki öncesinden ayrılır, sonraki ek ona bitişir."
+    },
+    {
+     "yaz": "Bu kış da köydeki evimize gidecek miyiz?",
+     "balon": "Üç düzeltmeyi yerine koyup baştan okudum."
+    }
+   ],
+   "sonuc": "Bu kış da köydeki evimize gidecek miyiz?"
+  },
+  {
+   "soru": "“Dedem pazardan meyve olarak elma( ) armut( ) sebze olarak biber( ) soğan aldı( )” cümlesine işaretleri yerleştir.",
+   "satir": [
+    {
+     "yaz": "yüklem: aldı → tek yargı",
+     "balon": "Yüklemi buldum. Tek cümle var."
+    },
+    {
+     "yaz": "[elma armut] [biber soğan]",
+     "balon": "Aynı türden olanları kutuya aldım."
+    },
+    {
+     "yaz": "elma , armut     biber , soğan",
+     "balon": "Kutunun içindekiler eş görevli, virgül yeter."
+    },
+    {
+     "yaz": "armut ; sebze olarak",
+     "balon": "İki kutunun arası, virgülden güçlü bir işaret ister."
+    },
+    {
+     "yaz": "aldı .",
+     "balon": "Yargı tamamlandı, soru ya da duygu yok."
+    }
+   ],
+   "sonuc": "Dedem pazardan meyve olarak elma, armut; sebze olarak biber, soğan aldı."
+  },
+  {
+   "soru": "Virgülün görevini bul: “Komşumuz, emekli bir postacı, bütün sokağı adıyla tanırdı.”",
+   "satir": [
+    {
+     "yaz": "yüklem: tanırdı → tek yargı",
+     "balon": "Virgül cümleleri ayırmıyor, bunu eledim."
+    },
+    {
+     "yaz": "Komşumuz [emekli bir postacı] bütün sokağı…",
+     "balon": "İki virgülün arasını kutuya aldım."
+    },
+    {
+     "yaz": "“Komşumuz bütün sokağı adıyla tanırdı.”",
+     "balon": "Kutuyu çıkarıp okudum, cümle bozulmadı."
+    },
+    {
+     "yaz": "emekli bir postacı = komşumuz",
+     "balon": "İkinci bir kişi değil, komşuyu açıklıyor."
+    }
+   ],
+   "sonuc": "Virgüller ara sözü ayırıyor."
+  }
+ ],
+ "hata": [
+  {
+   "soru": "“Kitabım okul( )da kaldı.” cümlesinde “da” ayrı mı yazılır, bitişik mi?",
+   "satir": [
+    "“Da”yı çıkarıp okuyorum: “Kitabım okul kaldı.”",
+    "Cümle bozuldu.",
+    "Cümle bozulduysa bağlaçtır, ayrı yazılır.",
+    "Cevap: “okul da kaldı”."
+   ],
+   "yanlis": 2,
+   "neden": "Çıkarınca cümlenin bozulması, onun bağlaç değil ek olduğunu gösterir. Bağlaç çıkarılınca cümle ayakta kalır.",
+   "dogrusu": "Cümle bozulduysa ektir, bitişik yazılır. Sonuç: “Kitabım okulda kaldı.”"
+  },
+  {
+   "soru": "“Türkçe” sözcüğüne “-nin” eki nasıl getirilir?",
+   "satir": [
+    "Türkçe bir dilin adıdır, özel addır.",
+    "Özel ad olduğu için büyük harfle başlar.",
+    "Özel ada gelen her ek kesmeyle ayrılır.",
+    "Cevap: “Türkçe'nin”."
+   ],
+   "yanlis": 2,
+   "neden": "Her ek değil. Özel ada yapım eki gelmişse ondan sonraki ekler de kesmesiz yazılır. “Türkçe”deki -çe yapım ekidir.",
+   "dogrusu": "Yapım ekinden sonra gelen ekler kesmeyle ayrılmaz. Sonuç: “Türkçenin”."
+  },
+  {
+   "soru": "“Otobüsün ne zaman geleceğini bilmiyorum( )” cümlesinin sonuna hangi işaret gelir?",
+   "satir": [
+    "Cümlede “ne zaman” sözü geçiyor.",
+    "Cümlenin yüklemi “bilmiyorum”.",
+    "Soru sözü geçen her cümle soru cümlesidir.",
+    "Cevap: soru işareti."
+   ],
+   "yanlis": 2,
+   "neden": "Soru sözünün geçmesi yetmez. Bu cümle cevap beklemiyor, bir durumu haber veriyor.",
+   "dogrusu": "Cümle soru sormuyorsa sonuna nokta gelir. Sonuç: “Otobüsün ne zaman geleceğini bilmiyorum.”"
+  }
+ ],
+ "soy": [
+  {
+   "cumle": [
+    {
+     "t": "Elif, okul gazetesinin yazı işlerinden sorumludur.",
+     "g": false
+    },
+    {
+     "t": "Gazete her ayın ilk pazartesi günü çıkar.",
+     "g": false
+    },
+    {
+     "t": "Bu ay okurlardan gelen yazılar da yayımlanacaktır.",
+     "g": false
+    },
+    {
+     "t": "Yazılardan birinde “Sende bizimle gel.” cümlesi vardır.",
+     "g": true
+    },
+    {
+     "t": "Cümlenin yazarı “sen dahi gel” demek istemiştir.",
+     "g": true
+    },
+    {
+     "t": "Elif bu cümledeki yazım yanlışını nasıl düzeltmelidir?",
+     "g": true
+    }
+   ],
+   "asil": "“Dahi” anlamındaki “de” nasıl yazılır?"
+  },
+  {
+   "cumle": [
+    {
+     "t": "Murat, köydeki bakkal dükkânında dayısına yardım ediyor.",
+     "g": false
+    },
+    {
+     "t": "Dükkân sabah erkenden açılıyor.",
+     "g": false
+    },
+    {
+     "t": "Dayısı ondan raflar için bir liste yazmasını istedi.",
+     "g": false
+    },
+    {
+     "t": "Murat listeye “Üst rafa pirinç, bulgur( ) alt rafa sabun, deterjan konacak.” yazdı.",
+     "g": true
+    },
+    {
+     "t": "Ayraçlı yer, içinde virgül bulunan iki grubun arasındadır.",
+     "g": true
+    },
+    {
+     "t": "Buraya hangi noktalama işareti gelmelidir?",
+     "g": true
+    }
+   ],
+   "asil": "Virgüllü iki grubu birbirinden hangi işaret ayırır?"
+  }
+ ],
+ "sorular": [
+  {
+   "id": "yazim-01",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "“Bu filmi ben de izledim.” cümlesindeki “de” neden ayrı yazılmıştır?",
+   "sik": [
+    "Bir yerde bulunmayı bildirdiği için",
+    "“Ben” sözcüğünden sonra geldiği için",
+    "Cümleye “dahi, bile” anlamı kattığı için",
+    "Yüklemden hemen önce geldiği için"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Bulunma bildiren -de ektir ve bitişik yazılır. Burada bir yer yok.",
+    "Önündeki sözcük belirlemez: “Kalem bende.” cümlesinde bitişiktir.",
+    null,
+    "Cümledeki yeri değil, görevi önemlidir."
+   ],
+   "ipucu": [
+    "“De”yi çıkarıp cümleyi yeniden oku.",
+    "Çıkarınca cümle ayakta kalıyor, yalnız bir anlam eksiliyor. Eksilen anlam ne?"
+   ],
+   "cozum": [
+    "“Bu filmi ben izledim.” cümlesi bozulmadı.",
+    "Eksilen anlam: başkaları izledi, ben dahi izledim.",
+    "Öyleyse bu “de” bağlaçtır ve ayrı yazılır."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "yazim-02",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "“Eyvah, sütü ocakta unuttum( )”\nTelaş bildiren bu cümlenin sonuna hangi noktalama işareti getirilmelidir?",
+   "sik": [
+    "Ünlem işareti (!)",
+    "Soru işareti (?)",
+    "İki nokta (:)",
+    "Noktalı virgül (;)"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Cümle bir şey sormuyor, telaş anlatıyor.",
+    "Ardından açıklama ya da örnek gelmiyor.",
+    "Cümle bitiyor; noktalı virgül cümlenin içinde kullanılır."
+   ],
+   "ipucu": [
+    "Cümleyi sesli oku. Sesin nasıl çıkıyor?",
+    "“Eyvah” sözü telaş ve korku anlatır. Duyguyu gösteren işareti düşün."
+   ],
+   "cozum": [
+    "“Eyvah” telaş bildirir.",
+    "Sevinç, korku, telaş gibi duygu bildiren cümlelerin sonuna ünlem konur."
+   ],
+   "sure": 35
+  },
+  {
+   "id": "yazim-03",
+   "rol": "yoklama",
+   "basamak": 2,
+   "kok": "Aşağıdaki cümlelerin hangisinde “ki”nin yazımı yanlıştır?",
+   "sik": [
+    "Duvardaki saat beş dakika geri kalmış.",
+    "Öyle yorulmuştu ki yemeği bile beklemedi.",
+    "Seninki benim çantamdan daha hafif.",
+    "Masada ki vazoyu pencerenin önüne aldım."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "“Hangi saat?” sorusuna cevap veren -ki ektir; bitişik yazımı doğru.",
+    "Burada “ki” iki yargıyı bağlıyor; ayrı yazımı doğru.",
+    "“Senin çantan” yerine geçen -ki ektir; bitişik yazımı doğru.",
+    null
+   ],
+   "ipucu": [
+    "Her “ki”nin yanına -ler eklemeyi dene.",
+    "“Duvardakiler, seninkiler” oluyor. Ayrı yazılan ama -ler alabilen “ki”yi ara."
+   ],
+   "cozum": [
+    "“Masadakiler” denebiliyor, demek ki bu -ki ektir.",
+    "Ek bitişik yazılır: “Masadaki vazoyu”.",
+    "Öteki cümlelerde yazım doğrudur."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "yazim-04",
+   "rol": "yoklama",
+   "basamak": 3,
+   "metin": "Yayla köyündeki süt kooperatifi, kapısına bir duyuru asacaktı. Duyuruyu ortaokul öğrencisi Zelal yazdı, asılmadan önce ablasına okuttu:\n(I) Süt alımı 12 Mart Perşembe günü başlayacaktır.\n(II) Sabah 07.30'dan sonra gelen güğümler ertesi güne kalacaktır.\n(III) Her üretici en çok iki güğüm getirebilir.\n(IV) Boş güğümler aynı gün kooperatif'ten geri alınacaktır.\nAblası duyuruyu dikkatle okudu, sonra kalemi eline aldı: “Bilgiler tamam ama bir cümledeki kesme işareti fazla.” dedi. Zelal o cümleyi bulup düzeltti, duyuruyu kapıya astı.",
+   "kok": "Zelal numaralanmış cümlelerin hangisini düzeltmiştir?",
+   "sik": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Belirli bir tarih bildiren ay ve gün adları büyük harfle başlar; kesme de yok, yazım doğru.",
+    "Sayılara gelen ekler kesmeyle ayrılır; “07.30'dan” doğru.",
+    "Bu cümlede kesme işareti hiç yok, yazım da doğru.",
+    null
+   ],
+   "ipucu": [
+    "Kesme işareti olan cümlelere bak.",
+    "Kesme özel ada, sayıya ya da kısaltmaya gelen eki ayırır. Hangisi bunlardan biri değil?"
+   ],
+   "cozum": [
+    "II. cümlede kesme bir sayıdan sonra gelmiş: doğru.",
+    "IV. cümlede “kooperatif” sıradan bir tür adıdır, özel ad değildir.",
+    "Doğrusu: “kooperatiften”."
+   ],
+   "sure": 75
+  },
+  {
+   "id": "yazim-05",
+   "rol": "yoklama",
+   "basamak": 4,
+   "metin": "Aşağıdaki metinde noktalama işareti konmayan dört yer numaralanmıştır.\n\nMahallemizin kütüphanesi küçüktür ama içi hep kalabalıktır. Kapıdan girince sizi üç şey karşılar(1) eski kâğıt kokusu, sobanın çıtırtısı ve Nermin Hanım'ın gülümsemesi. Nermin Hanım kitapları kendine göre dizmiştir. Alt raflarda masallar, bilmeceler(2) üst raflarda romanlar, gezi yazıları durur. Geçen kış oraya ilk gittiğimde ne okuyacağımı bilmiyordum. Nermin Hanım bir süre yüzüme baktı, sonra gülümsedi. “Sen en çok neyi merak edersin(3)” dedi. Omuz silktim, çünkü bunu bana daha önce kimse sormamıştı. Bana kapağında solgun bir deniz feneri olan ince bir kitap uzattı. “On sayfa oku, sevmezsen geri getir.” dedi. Kitabı o gece bitirdim, sabah ilk iş geri götürdüm ve yenisini istedim. “Demek denizi sevdin.” dedi. Evet(4) sevmiştim. O günden sonra her çarşamba o kapıdan içeri girerim.",
+   "kok": "Numaralanmış yerlere sırasıyla hangi noktalama işaretleri getirilmelidir?",
+   "sik": [
+    "(,) (;) (?) (:)",
+    "(:) (;) (?) (,)",
+    "(:) (,) (.) (,)",
+    "(;) (:) (?) (!)"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "İlk yerde “üç şey” sözünü açan bir sıralama var; onu virgül değil iki nokta haber verir.",
+    null,
+    "Üçüncü yerde Nermin Hanım soru soruyor; nokta olmaz. İkinci yerde de iki grup birbirine karışıyor.",
+    "İki nokta ile noktalı virgülün görevleri yer değiştirmiş."
+   ],
+   "ipucu": [
+    "Önce en emin olduğun yerden başla: 3 numarada bir soru var.",
+    "1 numaradan sonra “üç şey” tek tek sayılıyor. 2 numara ise virgüllü iki grubun tam arasında."
+   ],
+   "cozum": [
+    "(1): “Üç şey” açıklanıp sıralanacak, iki nokta gelir.",
+    "(2): İçinde virgül olan iki grup ayrılıyor, noktalı virgül gelir.",
+    "(3): “Neyi merak edersin” sorudur, soru işareti gelir.",
+    "(4): “Evet” gibi kabul bildiren sözden sonra virgül gelir."
+   ],
+   "sure": 130
+  },
+  {
+   "id": "yazim-06",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Aşağıdakilerin hangisinde soru eki “mi” doğru yazılmıştır?",
+   "sik": [
+    "Yarın bize gelecek misin?",
+    "Yarın bize gelecekmisin?",
+    "Yarın bize gelecek mi sin?",
+    "Yarın bize gelecekmi sin?"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "“Mi” önündeki sözcükten her zaman ayrı yazılır.",
+    "“Mi”den sonra gelen ekler ona bitişir: “misin”.",
+    "Ayrılması gereken yer birleşmiş, bitişmesi gereken yer ayrılmış."
+   ],
+   "ipucu": [
+    "“Mi”nin önünde boşluk olmalı mı?",
+    "“Mi” öncesinden ayrılır, kendisinden sonraki eki yanına alır."
+   ],
+   "cozum": [
+    "“Mi” önündeki sözcükten ayrılır: “gelecek mi”.",
+    "Kişi eki “mi”ye bitişir: “gelecek misin”."
+   ],
+   "sure": 35
+  },
+  {
+   "id": "yazim-07",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "“Pazardan biber, domates, maydanoz aldık.” cümlesinde virgüller ne için kullanılmıştır?",
+   "sik": [
+    "Sıralı cümleleri birbirinden ayırmak için",
+    "Seslenme bildiren sözü ayırmak için",
+    "Art arda gelen eş görevli sözcükleri ayırmak için",
+    "Cümleye sonradan giren ara sözü ayırmak için"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Cümlede tek yüklem var: “aldık”. Ayrılacak ikinci bir cümle yok.",
+    "Kimseye seslenilmiyor.",
+    null,
+    "Biber, domates ve maydanoz ara açıklama değil, alınan şeylerin kendisi."
+   ],
+   "ipucu": [
+    "“Ne aldık?” diye sor.",
+    "Üç sözcük de aynı soruya cevap veriyor, yani görevleri aynı."
+   ],
+   "cozum": [
+    "“Ne aldık?” sorusunun cevabı: biber, domates, maydanoz.",
+    "Aynı görevdeki sözcüklerin arasına virgül konur."
+   ],
+   "sure": 35
+  },
+  {
+   "id": "yazim-08",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Aşağıdaki cümlelerin hangisinde kesme işareti bir kişi adına gelen eki ayırmaktadır?",
+   "sik": [
+    "Buraya 2019'da taşındık.",
+    "Mert'in bisikleti kapının önünde duruyor.",
+    "Çuvalın 20 kg'dan ağır olduğu anlaşıldı.",
+    "Bu yaz Van'da bir hafta kaldık."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Kesme burada bir sayıya gelen eki ayırıyor.",
+    null,
+    "Kesme burada bir kısaltmaya gelen eki ayırıyor.",
+    "Van özel addır ama kişi değil, yer adıdır."
+   ],
+   "ipucu": [
+    "Her kesmenin önündeki sözcüğe bak.",
+    "Önündeki şey bir sayı mı, kısaltma mı, yer mi, insan mı?"
+   ],
+   "cozum": [
+    "“Mert” bir kişinin adıdır.",
+    "Özel ada gelen “-in” eki kesmeyle ayrılmıştır."
+   ],
+   "sure": 35
+  },
+  {
+   "id": "yazim-09",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "Aşağıdaki cümlelerin hangisinde “de/da”nın yazımı yanlıştır?",
+   "sik": [
+    "Kardeşim de satranç kursuna yazıldı.",
+    "Anahtarı arabada unutmuşuz.",
+    "Ne aradı ne de mesaj attı.",
+    "İstersen bu soruyu sende çözebilirsin."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "“O dahi yazıldı” anlamı var; ayrı yazımı doğru.",
+    "Anahtarın bulunduğu yeri bildiriyor; bitişik yazımı doğru.",
+    "“Ne … ne de” bağlacındaki “de” ayrı yazılır; doğru.",
+    null
+   ],
+   "ipucu": [
+    "Her birinde “de/da”yı çıkar ve cümleyi oku.",
+    "Bitişik yazılmış ama çıkarınca cümleyi bozmayan birini ara."
+   ],
+   "cozum": [
+    "“İstersen bu soruyu sen çözebilirsin.” cümlesi bozulmuyor.",
+    "“Sen dahi çözebilirsin” anlamı var, yani bağlaç.",
+    "Doğrusu: “sen de”."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "yazim-10",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "Aşağıdaki cümlelerin hangisinde sayının yazımı doğrudur?",
+   "sik": [
+    "Görevli bize 3'er bilet verdi.",
+    "Takımımız ligi 5.'nci bitirdi.",
+    "Toplantı 14.45'te sona erdi.",
+    "Dedem geçen ay yetmişüç yaşına girdi."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Üleştirme sayıları yazıyla yazılır: “üçer”.",
+    "Nokta zaten “-inci” demektir; ikisi birlikte olmaz: “5.” ya da “5'inci”.",
+    null,
+    "Yazıyla yazılan sayılarda her sözcük ayrıdır: “yetmiş üç”."
+   ],
+   "ipucu": [
+    "“Üçer, beşinci, yetmiş üç, 14.45” yazımlarını tek tek düşün.",
+    "Saat ile dakika arasına nokta konur, gelen ek kesmeyle ayrılır."
+   ],
+   "cozum": [
+    "Saat ve dakika nokta ile ayrılır: 14.45.",
+    "Rakama gelen ek kesmeyle ayrılır: 14.45'te.",
+    "Ötekilerin doğrusu: üçer, 5. ya da 5'inci, yetmiş üç."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "yazim-11",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "Altı çizili sözlerden hangisinin yazımı yanlıştır?",
+   "sik": [
+    "Akşam olmadan __herşey__ hazırdı.",
+    "Sokakta __hiçbir__ ışık yanmıyordu.",
+    "Bu işi __birkaç__ günde bitiririz.",
+    "Yokluğunu hemen __fark ettim__."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "“Hiçbir” bitişik yazılır; doğru.",
+    "“Birkaç” bitişik yazılır; doğru.",
+    "“Fark etmek”te ses düşmesi ya da türemesi yok, ayrı yazılır; doğru."
+   ],
+   "ipucu": [
+    "Hangi sözler kalıplaşıp bitişmiş: hiçbir, birkaç, birçok…",
+    "“Şey” sözcüğü önündeki sözcükten hep ayrı durur."
+   ],
+   "cozum": [
+    "“Şey” her zaman ayrı yazılır: bir şey, her şey, çok şey.",
+    "Doğrusu: “her şey”."
+   ],
+   "sure": 45
+  },
+  {
+   "id": "yazim-12",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Barış, sınıfın mesaj grubuna gezi bilgisini yazacaktı. Mesajı göndermeden önce bir kez daha okudu:\n“Arkadaşlar, yarınki geziye gelecekler bu akşam bana yazsın. Otobüs 08.15'te okulun önünden kalkacak. Hava serin olacakmış, montunuzu da alın. Unutmayın ki otobüs kimseyi beklemez. Aranızda yolculukta midesi bulanan varmı? Ön koltukları onlara ayıralım.”\nBarış bir sözcüğün yazımının yanlış olduğunu fark etti. Düzelttikten sonra mesajı gönderdi. Beş dakika içinde on iki kişi cevap yazdı.",
+   "kok": "Barış mesajdaki hangi sözün yazımını düzeltmiştir?",
+   "sik": [
+    "yarınki",
+    "montunuzu da",
+    "Unutmayın ki",
+    "varmı"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "“Hangi gezi?” sorusuna cevap veren -ki ektir; bitişik yazımı doğru.",
+    "“Montunuzu dahi” anlamı var; “da” ayrı, doğru.",
+    "İki yargıyı bağlayan “ki” ayrı yazılır; doğru.",
+    null
+   ],
+   "ipucu": [
+    "Mesajdaki de, ki ve mi'lerin altını çiz.",
+    "Üçü arasında istisnası olmayan, hep ayrı duran hangisi?"
+   ],
+   "cozum": [
+    "“Yarınki”: ek, bitişik, doğru.",
+    "“Montunuzu da” ve “Unutmayın ki”: bağlaç, ayrı, doğru.",
+    "Soru eki hep ayrıdır: “var mı”."
+   ],
+   "sure": 75
+  },
+  {
+   "id": "yazim-13",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Yusuf, ninesinin turşu tarifini unutulmasın diye bir deftere geçiriyordu. Ninesi anlattı, Yusuf yazdı. İlk sayfanın başına şu cümleyi koydu:\n“Bu turşu için dört malzeme gerekir( ) salatalık, sarımsak, kaya tuzu, sirke.”\nSonra durdu. Ayraçla gösterdiği yere hangi işareti koyacağını düşündü. Ninesi güldü: “Orada nefes al oğlum, sonra malzemeleri say. İşaret de bunu göstersin.” dedi. Yusuf işareti koydu, sayfanın kenarına da nedenini not etti.",
+   "kok": "Yusuf'un koyduğu işaret ve yazdığı neden hangisidir?",
+   "sik": [
+    "Noktalı virgül; çünkü malzemeler virgülle ayrılıyor.",
+    "İki nokta; çünkü ardından sözü edilen malzemeler sayılıyor.",
+    "Üç nokta; çünkü sayılacak başka malzemeler de var.",
+    "Nokta; çünkü malzemeler yeni bir cümle oluşturuyor."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Noktalı virgül virgüllü grupları birbirinden ayırır. Burada tek bir liste var.",
+    null,
+    "Dört malzemenin dördü de sayılmış, eksik kalan yok.",
+    "“Salatalık, sarımsak…” bir cümle değil, “dört malzeme”nin açılımıdır."
+   ],
+   "ipucu": [
+    "“Dört malzeme” sözünü okuyunca aklına hangi soru geliyor?",
+    "“Neymiş onlar?” sorusunun cevabı işaretten hemen sonra geliyor."
+   ],
+   "cozum": [
+    "Cümle “dört malzeme” diyor ve hemen ardından onları sayıyor.",
+    "Kendisinden sonra açıklama ya da örnek gelen cümlenin sonuna iki nokta konur."
+   ],
+   "sure": 75
+  },
+  {
+   "id": "yazim-14",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Ayça, yaz tatilinde gördüklerini bir gezi günlüğüne yazdı. Günlükten dört cümle şöyleydi:\n(I) Cumartesi sabahı Van Gölü'nün kıyısında kahvaltı yaptık.\n(II) Çayı, komşumuz Elmas teyze demledi.\n(III) Rehberimiz Kenan bey bize eski evleri anlattı.\n(IV) Dönerken ilçenin güneyindeki taş köprüden geçtik.\nDefteri okuyan babası, “Bir cümlede büyük harfle başlaması gereken bir söz küçük kalmış.” dedi. Ayça defteri yeniden eline aldı ve o sözü hemen buldu.",
+   "kok": "Babasının sözünü ettiği yanlış, numaralanmış cümlelerin hangisindedir?",
+   "sik": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "“Van Gölü” bütünüyle özel addır, iki sözcük de büyük başlar; doğru.",
+    "“Teyze” gibi akrabalık bildiren sözler kişi adından sonra küçük yazılır; doğru.",
+    null,
+    "“Güney” burada yalnız yön bildiriyor, bir bölgenin adı değil; küçük yazımı doğru."
+   ],
+   "ipucu": [
+    "Kişi adlarından sonra gelen sözlere bak: teyze ve bey.",
+    "Akrabalık sözleri küçük kalır. Saygı sözleri için kural farklıdır."
+   ],
+   "cozum": [
+    "Kişi adıyla kullanılan saygı ve unvan sözleri büyük başlar.",
+    "Doğrusu: “Kenan Bey”.",
+    "“Elmas teyze”de akrabalık sözü küçük yazılır, yanlış yoktur."
+   ],
+   "sure": 75
+  },
+  {
+   "id": "yazim-15",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Defne, virgülün görevlerini renklerle çalışıyor. Her görev için bir renk seçmiş:\n• Mavi: eş görevli sözcükleri ayırır.\n• Yeşil: sıralı cümleleri ayırır.\n• Turuncu: ara sözü ayırır.\n• Mor: seslenme sözünden sonra gelir.\n\nSonra bir gazete haberinden şu cümleleri defterine geçirmiş. Her cümleyi, içindeki virgüllerin görevine göre tek renge boyayacak:\n\n(1) Köyün değirmeni, dedemin çocukluğunu geçirdiği o taş bina, yıllardır çalışmıyordu.\n(2) Bu bahar gençler toplandı, çatıyı onardı, su yolunu temizledi.\n(3) Açılış günü kapının önünde un çuvalları, bakır kaplar, eski fenerler vardı.\n(4) Usta, ilk çuvalı sen getir!\n(5) Taşlar önce ağır ağır döndü, sonra hızlandı.\n\nDefne dördüncü cümlede biraz duraklamış. “Burada usta bir iş mi yapıyor, yoksa biri ona mı sesleniyor?” diye düşünmüş, cümlenin yüklemine bakınca kararını vermiş.",
+   "kok": "Defne cümleleri sırasıyla hangi renklere boyamalıdır?",
+   "sik": [
+    "turuncu – yeşil – mavi – mor – yeşil",
+    "turuncu – mavi – mavi – mor – yeşil",
+    "mavi – yeşil – mavi – mor – yeşil",
+    "turuncu – yeşil – mavi – mavi – yeşil"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "İkinci cümlede ayrılanlar sözcük değil yargı: toplandı, onardı, temizledi.",
+    "Birinci cümlede “o taş bina” değirmeni açıklayan ara sözdür, ikinci bir varlık değil.",
+    "Dördüncü cümlede “sen getir” deniyor; “usta” seslenilen kişidir."
+   ],
+   "ipucu": [
+    "Her cümlede yüklemleri say. Birden çok yüklem varsa virgül cümleleri ayırıyor olabilir.",
+    "Birinci cümlede iki virgülün arasını çıkarıp oku. Cümle bozulmuyorsa orası ara sözdür."
+   ],
+   "cozum": [
+    "1: “dedemin … o taş bina” değirmeni açıklıyor; ara söz, turuncu.",
+    "2: toplandı, onardı, temizledi; üç yargı var, yeşil.",
+    "3: çuvallar, kaplar, fenerler; eş görevli sözcükler, mavi.",
+    "4: “Usta” seslenme sözüdür, mor.",
+    "5: döndü, hızlandı; iki yargı var, yeşil."
+   ],
+   "sure": 140
+  },
+  {
+   "id": "yazim-16",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Okul dergisinin yazı kurulunda her yazı iki kişinin elinden geçer. Bu ay Nehir, bir arkadaşının “Karanlık” adlı anısını okudu. Yazıdan dört cümle şöyleydi:\n\n(1) Bende küçükken karanlıktan çok korkardım.\n(2) Koridorda ki lamba sönünce yorganın altına saklanırdım.\n(3) Bir gece dedem yanıma oturdu, “Gündüz duran eşyalar gece kıpırdar mı?” diye sordu.\n(4) Işığı yaktık, odada hiç bir şey yerinden oynamamıştı.\n\nNehir bu cümlelerde yazım yanlışı olduğunu düşündüğü dört yeri işaretledi. Yanlarına kendi düzeltmelerini yazdı ve yazıyı derginin danışmanı Selim Öğretmen'e götürdü. Selim Öğretmen düzeltmelere tek tek baktı. “Üç düzeltmen yerinde olmuş, eline sağlık.” dedi. “Ama birinde yazarın doğru yazdığı sözü sen bozmuşsun. O yeri eski hâline getirelim, yazı baskıya hazır olsun.” Nehir işaretlediği yerleri bir kez daha okudu, geri alması gereken düzeltmeyi buldu ve sildi.",
+   "kok": "Nehir hangi düzeltmesini geri almalıdır?",
+   "sik": [
+    "“Bende” → “Ben de”",
+    "“Koridorda ki” → “Koridordaki”",
+    "“kıpırdar mı” → “kıpırdarmı”",
+    "“hiç bir” → “hiçbir”"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "“Ben dahi korkardım” anlamı var. Bağlaç ayrı yazılır, düzeltme yerinde.",
+    "“Hangi lamba?” sorusuna cevap veren -ki ektir; düzeltme yerinde.",
+    null,
+    "“Hiçbir” bitişik yazılır; düzeltme yerinde."
+   ],
+   "ipucu": [
+    "Her okun sol tarafındaki yazımı kendin kontrol et.",
+    "Biri zaten doğruydu. de, ki ve mi'den hangisi her zaman ayrı yazılır?"
+   ],
+   "cozum": [
+    "“Ben de”: bağlaç, ayrı; düzeltme doğru.",
+    "“Koridordaki”: ek, bitişik; düzeltme doğru.",
+    "“Hiçbir” bitişik; düzeltme doğru.",
+    "Soru eki her zaman ayrıdır: “kıpırdar mı” zaten doğruydu."
+   ],
+   "sure": 130
+  },
+  {
+   "id": "yazim-17",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Bir ilçede çocuk şenliği düzenlenecektir. Şenlik afişini hazırlayan ekip, sayıların yazımı için önce dört kural belirlemiştir:\n1. kural: Saat ile dakika arasına nokta konur.\n2. kural: Rakama gelen çekim eki kesme işaretiyle ayrılır.\n3. kural: Sıra bildirmek için rakamdan sonra ya nokta ya ek kullanılır, ikisi birden kullanılmaz.\n4. kural: “-er, -ar, -şer, -şar” ekiyle paylaştırma bildiren sayılar rakamla değil yazıyla yazılır.\n\nAfişin taslağında şu maddeler yer almaktadır:\n(I) Şenlik 24 Mayıs Pazar günü saat 10.30'da başlayacaktır.\n(II) Halat çekme takımları 8'er kişiden oluşacaktır.\n(III) Çuval yarışında 1. ve 2. olan öğrencilere kitap verilecektir.\n(IV) Yarışma kayıtları 20 Mayıs'a kadar okullarda yapılacaktır.\n\nAfiş basılmadan önce maddeler bu dört kurala göre denetlenmiş, yalnız bir maddenin bir kurala uymadığı görülmüştür. O madde düzeltilmiş, afiş çarşının girişine ve okulların panolarına asılmıştır.",
+   "kok": "Kurala uymayan madde ile uymadığı kural hangi seçenekte doğru eşleştirilmiştir?",
+   "sik": [
+    "I. madde – 1. kural",
+    "II. madde – 4. kural",
+    "III. madde – 3. kural",
+    "II. madde – 2. kural"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "10.30 yazımında saat ile dakika arasında nokta var; kurala uygun.",
+    null,
+    "“1.” ve “2.” yazımında yalnız nokta var, ayrıca ek yok; kurala uygun.",
+    "Madde doğru ama neden yanlış: kesme konmuş, sorun sayının rakamla yazılması."
+   ],
+   "ipucu": [
+    "Önce kurala uymayan maddeyi bul, sonra kuralın numarasına bak.",
+    "Maddelerden birinde sayı “her takıma kaç kişi” diye paylaştırma bildiriyor."
+   ],
+   "cozum": [
+    "I: 10.30'da; nokta ve kesme yerinde.",
+    "III: 1. ve 2.; yalnız nokta var, yerinde.",
+    "II: 8'er paylaştırma bildiriyor ve rakamla yazılmış.",
+    "4. kurala göre doğrusu: “sekizer”."
+   ],
+   "sure": 130
+  },
+  {
+   "id": "yazim-18",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "“Dolapta neler var neler: reçel, turşu, erişte, salça( )”\nYazar, sayılanların burada bitmediğini sezdirmek istiyor. Ayraçla gösterilen yere hangi işareti koymalıdır?",
+   "sik": [
+    "Nokta (.)",
+    "Virgül (,)",
+    "Noktalı virgül (;)",
+    "Üç nokta (…)"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Nokta cümleyi kapatır, “daha var” duygusunu vermez.",
+    "Virgülden sonra yeni bir sözcük gelmeliydi; cümle burada bitiyor.",
+    "Ayrılacak ikinci bir grup yok.",
+    null
+   ],
+   "ipucu": [
+    "“Ve benzerleri” demenin noktalama ile bir yolu var.",
+    "Okurun aklında listeyi sürdüren işareti düşün."
+   ],
+   "cozum": [
+    "Yazar örneklerin sürdüğünü sezdirmek istiyor.",
+    "Benzer örneklerin sürebileceğini göstermek için cümle sonuna üç nokta konur."
+   ],
+   "sure": 45
+  },
+  {
+   "id": "yazim-19",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "Aşağıdaki cümlelerin hangisinde kesme işareti yanlış kullanılmıştır?",
+   "sik": [
+    "Dayım gelecek hafta Ankara'ya gidecek.",
+    "Bu fotoğraf 1998'de çekilmiş.",
+    "Yabancı konuklar Türkçe'yi çabuk öğrendi.",
+    "Göçerler yazı Toros Dağları'nda geçirir."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Şehir adına gelen çekim eki kesmeyle ayrılır; doğru.",
+    "Rakama gelen ek kesmeyle ayrılır; doğru.",
+    null,
+    "Dağ adına gelen çekim eki kesmeyle ayrılır; doğru."
+   ],
+   "ipucu": [
+    "Kesmenin önündeki sözcüklerden biri yapım eki almış.",
+    "“Türk” özel adına -çe eklenince türeyen sözcük, sonraki ekleri kesmesiz alır."
+   ],
+   "cozum": [
+    "“Türkçe”, “Türk” özel adından -çe yapım ekiyle türemiştir.",
+    "Özel ada gelen yapım eki ve ondan sonraki ekler kesmeyle ayrılmaz.",
+    "Doğrusu: “Türkçeyi”."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "yazim-20",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Hasat bitince Derin'in ailesi, şehirdeki doktorlarına bir kutu elma göndermeye karar verdi. Kutuyu babası bantladı, etiketi Derin yazdı:\n“Alıcı: Dr. Sema Yıldız\nAdres: Çınar Mah. Gül Sok. Kayseri\nİçerik: 5 kg. elma”\nKargo görevlisi etikete baktı, gülümsedi: “Yazın çok okunaklı. Yalnız kısaltmalardan birinin sonuna nokta konmaz.” dedi. Derin fazla noktayı sildi, kutu akşam kamyonuyla yola çıktı.",
+   "kok": "Derin hangi kısaltmanın noktasını silmiştir?",
+   "sik": [
+    "kg.",
+    "Dr.",
+    "Mah.",
+    "Sok."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "“Doktor” sözcüğünün kısaltması noktayla yazılır; doğru.",
+    "“Mahalle” sözcüğünün kısaltması noktayla yazılır; doğru.",
+    "“Sokak” sözcüğünün kısaltması noktayla yazılır; doğru."
+   ],
+   "ipucu": [
+    "Kısaltmalardan biri ötekiler gibi unvan ya da adres sözü değil.",
+    "cm, km, lt gibi ölçü kısaltmalarını düşün. Sonlarında nokta var mı?"
+   ],
+   "cozum": [
+    "Dr., Mah. ve Sok. noktayla yazılan kısaltmalardır.",
+    "Ölçü birimlerinin kısaltmalarına nokta konmaz.",
+    "Doğrusu: “5 kg elma”."
+   ],
+   "sure": 65
+  },
+  {
+   "id": "yazim-21",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Hakan, mahalle takımının maç sonu konuşmasını okul panosu için yazıya döktü. Yazıda başkasının ağzından çıktığı gibi aktarılan tek bir söz vardı ama Hakan orada tırnak işaretlerini unutmuştu:\n(I) Antrenörümüz takımın iyi çalıştığını söyledi.\n(II) Antrenörümüz Sahada birbirinize güvenin dedi.\n(III) Antrenörümüz yeni kaptanın kim olacağını sordu.\n(IV) Antrenörümüz pazartesi erken gelmemizi istedi.\nPanoya bakan arkadaşı eksikliği hemen gördü. Hakan kalemini çıkarıp bir cümleye tırnak işaretlerini ekledi.",
+   "kok": "Hakan tırnak işaretlerini hangi cümleye eklemiştir?",
+   "sik": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Söz, Hakan'ın kendi cümlesine çevrilmiş (“çalıştığını söyledi”); tırnak gerekmez.",
+    null,
+    "Sorulan şey olduğu gibi verilmemiş, dolaylı aktarılmış; tırnak gerekmez.",
+    "“Erken gelmemizi istedi” antrenörün kendi sözcükleri değil; tırnak gerekmez."
+   ],
+   "ipucu": [
+    "Hangi cümlede antrenörün sesini doğrudan duyuyorsun?",
+    "Cümlenin ortasında büyük harfle başlayan bir söz var."
+   ],
+   "cozum": [
+    "I, III ve IV'te söz Hakan'ın cümlesine karışmış, dolaylı aktarılmış.",
+    "II'de antrenörün sözü değiştirilmeden verilmiş.",
+    "Doğrusu: Antrenörümüz, “Sahada birbirinize güvenin.” dedi."
+   ],
+   "sure": 75
+  },
+  {
+   "id": "yazim-22",
+   "rol": "kanit7",
+   "basamak": 4,
+   "metin": "Aşağıdaki metinde noktalama işareti konmayan dört yer numaralanmıştır.\n\nHalk pazarının en erkenci satıcısı Rıza Usta'dır. Güneş doğmadan gelir(1) tezgâhını sessizce kurar. Tezgâhın bir yanına kaşık, kepçe, tahta tabak(2) öbür yanına kekik, nane, ıhlamur dizer. Onu tanımayanlar bu iki işin nasıl yan yana geldiğini merak eder. Ağaçtan gelen kaşık da dağdan gelen kekik de onun gözünde aynı emeğin ürünüdür. Geçen hafta küçük bir kız tezgâhın önünde durdu, kaşıklara uzun uzun baktı. Rıza Usta elindeki çakıyı bırakmadan konuştu. “Kızım(3) tahta kaşık acele sevmez.” dedi. Sonra yarım kalmış bir kaşığı eline aldı. Onu yonttu, zımparaladı(4) bir bezle sildi. Kız bu sessiz gösteriyi gözünü kırpmadan izledi. Kaşık bitince Rıza Usta onu kıza uzattı, karşılığında yalnızca bir gülümseme aldı. O sabah pazarda en kazançlı alışverişi belki de ikisi yapmıştı.",
+   "kok": "Numaralanmış yerlerin hangisine, virgülle ayrılmış iki grubu birbirinden ayırmak için noktalı virgül getirilmelidir?",
+   "sik": [
+    "1",
+    "3",
+    "4",
+    "2"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Burada iki kısa yargı ayrılıyor (gelir, kurar) ve içlerinde virgül yok; virgül yeter.",
+    "“Kızım” seslenme sözüdür; ardından virgül gelir.",
+    "Art arda gelen işler ayrılıyor (yonttu, zımparaladı, sildi); virgül gelir.",
+    null
+   ],
+   "ipucu": [
+    "Noktalı virgülün iki yanında da virgüllü bir sıralama olmalı.",
+    "“Bir yanına … öbür yanına …” diye kurulan cümleye bak."
+   ],
+   "cozum": [
+    "1: “gelir, kurar” sıralı cümledir, virgül gelir.",
+    "3: seslenme sözünden sonra virgül gelir.",
+    "4: “zımparaladı, sildi” arasında virgül gelir.",
+    "2: “kaşık, kepçe, tahta tabak” ile “kekik, nane, ıhlamur” grupları ayrılıyor; noktalı virgül gelir."
+   ],
+   "sure": 130
+  },
+  {
+   "id": "yazim-23",
+   "rol": "kanit21",
+   "basamak": 2,
+   "kok": "Aşağıdaki cümlelerin hangisinde yazım yanlışı yoktur?",
+   "sik": [
+    "Kimse gelmedi, belkide saati unuttular.",
+    "Söz verdiğin gibi bizi bekledin mi?",
+    "Akşama yağmur yağacakmış, öylemi?",
+    "Annem bizi bir kaç kez aradı."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "“De” burada bağlaçtır, ayrı yazılır: “belki de”.",
+    null,
+    "Soru eki ayrı yazılır: “öyle mi”.",
+    "“Birkaç” bitişik yazılır."
+   ],
+   "ipucu": [
+    "Her cümlede de, mi ve “bir” ile başlayan sözlere bak.",
+    "Üç cümlede ayrılması ya da bitişmesi gereken bir yer yanlış. Tek tek ele."
+   ],
+   "cozum": [
+    "“Belkide” → “belki de”.",
+    "“Öylemi” → “öyle mi”.",
+    "“Bir kaç” → “birkaç”.",
+    "“Bekledin mi” doğru yazılmıştır."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "yazim-24",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Yaz kampının sorumlusu telefonda hızlı hızlı konuşuyordu. Lina da söylenenleri küçük bir kâğıda not edecekti. Sorumlu iki bilgi verdi: Birincisi, öteki çocuklarla birlikte Can dahi çadırda uyuyacaktı. İkincisi, gece kullanılacak feneri Can taşıyacaktı, yani fener onun yanında duracaktı. Lina bu iki bilgiyi tek cümleye sığdırdı. Notu okuyan herkes kimin nerede uyuyacağını ve fenerin kimde olduğunu doğru anladı.",
+   "kok": "Lina'nın kâğıda yazdığı, yazımı doğru cümle hangisidir?",
+   "sik": [
+    "Can da çadırda uyuyacak, fener Can'da duracak.",
+    "Can'da çadırda uyuyacak, fener Can'da duracak.",
+    "Can da çadırda uyuyacak, fener Can da duracak.",
+    "Can'da çadırda uyuyacak, fener Can da duracak."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Birinci “da” “dahi” anlamında; kesmeyle değil, ayrı yazılmalı.",
+    "Fenerin bulunduğu yer Can'dır; bu -da ektir, ayrı yazılmaz.",
+    "İkisi yer değiştirmiş: bağlaç ek gibi, ek bağlaç gibi yazılmış."
+   ],
+   "ipucu": [
+    "İki “da”ya ayrı ayrı bak: Hangisi “dahi” demek, hangisi “yanında” demek?",
+    "“Dahi” anlamındaki ayrı durur. “Yanında” anlamındaki ektir, özel adda kesmeyle ayrılır."
+   ],
+   "cozum": [
+    "“Can dahi uyuyacak”: bağlaç, “Can da”.",
+    "“Fener Can'ın yanında”: bulunma eki, “Can'da”.",
+    "Doğru cümle bu iki yazımı birlikte taşır."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "yazim-25",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Tiyatro kulübünde Eylül, sesli okunacak bir öyküyü hazırlıyordu. Sesini nerede yükselteceğini görmek için cümle sonlarındaki işaretlere bakacaktı. Ama yazıcı dört cümlenin son işaretini basmamıştı:\n(I) Cem o sabah kaçta kalktığını kimseye söylemedi\n(II) Yoldayken aklına takıldı: Acaba kapıyı kilitlemiş miydi\n(III) Neden geciktiğini annesine bir bir anlattı\n(IV) Eve varınca kimi göreceğini zaten biliyordu\nEylül bu cümlelerden yalnız birinin soru işaretiyle bitmesi gerektiğini fark etti.",
+   "kok": "Soru işaretiyle bitmesi gereken cümle hangisidir?",
+   "sik": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "“Kaçta” sözü var ama cümle bir şey sormuyor, haber veriyor: söylemedi.",
+    null,
+    "“Neden” sözü cümlenin içinde kalmış; yargı “anlattı”, soru değil.",
+    "“Kimi” sözü var ama yargı “biliyordu”; cevap beklenmiyor."
+   ],
+   "ipucu": [
+    "İçinde soru sözü olması yetmez. Cümle bir cevap bekliyor mu?",
+    "Yüklemlere bak: söylemedi, kilitlemiş miydi, anlattı, biliyordu."
+   ],
+   "cozum": [
+    "I, III ve IV bir durumu haber veriyor; sonlarına nokta gelir.",
+    "II'de “kilitlemiş miydi” gerçek bir soru soruyor.",
+    "Soru bildiren cümlenin sonuna soru işareti konur."
+   ],
+   "sure": 75
+  },
+  {
+   "id": "yazim-26",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Bir bilgisayar oyununda oyuncu, dört kapıdan geçerek yaylaya ulaşmaya çalışıyor. Her kapıda bir cümle yazılı. Oyunun kuralı şu: Cümlede yazım yanlışı yoksa sağa, yazım yanlışı varsa sola dönülür. Yanlış yöne sapan oyuncu ormanda kaybolur ve başa döner.\n\nKapılardaki cümleler sırasıyla şöyledir:\n1. kapı: Yaylaya çıkan yol bu yıl da erken kapanmıştı.\n2. kapı: Bizi karşılayan çocuk, Ayşe'lerin komşusuydu.\n3. kapı: Manzara öyle güzeldi ki sözcükler yetmedi.\n4. kapı: Dönüşte herkez birbirine yardım etti.\n\nToprak bu oyunu üç kez oynadı. İlk denemesinde ikinci kapıda, sonraki denemesinde üçüncü kapıda yanıldı. Üçüncü oyunda acele etmedi. Her cümleyi önce bir kez baştan sona okudu, sonra ekleri ve bağlaçları tek tek yokladı. En sonunda da sözcüklerin harflerine baktı. Bu kez dört kapıyı da geçti ve oyunu tamamladı.",
+   "kok": "Toprak üçüncü oyunda kapılardan sırasıyla hangi yönlere dönmüştür?",
+   "sik": [
+    "sağ – sağ – sağ – sol",
+    "sol – sol – sağ – sol",
+    "sağ – sol – sağ – sol",
+    "sağ – sol – sol – sol"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "İkinci kapıda “Ayşe'lerin” doğru sayılmış. Özel ada gelen çokluk eki kesmeyle ayrılmaz: “Ayşelerin”.",
+    "Birinci kapıda “bu yıl da” yanlış sanılmış. “Bu yıl dahi” anlamı var, ayrı yazım doğru.",
+    null,
+    "Üçüncü kapıda “ki” yanlış sanılmış. İki yargıyı bağlıyor, ayrı yazım doğru."
+   ],
+   "ipucu": [
+    "Her kapının yanına “doğru” ya da “yanlış” yaz, yönleri en sona bırak.",
+    "İkinci kapıda özel ada gelen ek çokluk eki. Dördüncü kapıda ise bir harfe dikkat et."
+   ],
+   "cozum": [
+    "1: “bu yıl da” bağlaç, doğru; sağ.",
+    "2: “Ayşe'lerin” yanlış, doğrusu “Ayşelerin”; sol.",
+    "3: “güzeldi ki” bağlaç, doğru; sağ.",
+    "4: “herkez” yanlış, doğrusu “herkes”; sol."
+   ],
+   "sure": 140
+  },
+  {
+   "id": "yazim-27",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Göl kıyısındaki ilçemizde 3. Kitap Şenliği dün başladı. Sahil yolu sabahın erken saatlerinde araçlara kapatıldı, yolun iki yanına yirmi stant kuruldu. Stantlarda her yaşa uygun kitaplar vardı: çizgi romanlar, masallar, gezi yazıları, şiirler. İlçeler arasında çalışan Van-Erciş otobüsü bile durağını şenlik alanına taşımıştı. Açılış konuşmasını, ilk kitabını bu ilçede yazan bir şair yaptı. Şair söze şöyle başladı: “Yazmak, beklemeyi öğrenmektir.” Alanda bir an sessizlik oldu, ardından alkış koptu. Öğleden sonra çocuklar kendi yazdıkları öyküleri okudu. En küçük yazar yedi yaşındaki Poyraz'dı. Poyraz, elinde buruşuk bir kâğıtla, sandalyenin üstüne çıkarak bir balığın hikâyesini anlattı. Akşam rüzgâr çıkınca stantlar toplandı ama kimse eve dönmek istemedi. Şenlik iki gün daha sürecek, son gün en çok beğenilen öykü seçilecek. Seçilen öykü gelecek yılın afişinde yer alacak.",
+   "kok": "Bu metinde aşağıdaki noktalama kullanımlarından hangisinin örneği yoktur?",
+   "sik": [
+    "Noktanın sıra bildirmesi",
+    "Kısa çizginin ara sözü ayırması",
+    "İki noktanın ardından örneklerin sıralanması",
+    "Tırnağın bir kişinin sözünü aynen göstermesi"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Metinde örneği var: “3. Kitap Şenliği”, yani üçüncü.",
+    null,
+    "Metinde örneği var: “kitaplar vardı: çizgi romanlar, masallar…”",
+    "Metinde örneği var: “Yazmak, beklemeyi öğrenmektir.”"
+   ],
+   "ipucu": [
+    "Her seçeneği metinde parmağınla ara, bulduğunu ele.",
+    "Metinde bir kısa çizgi var. Neyi ayırıyor, yoksa neyi birbirine mi bağlıyor?"
+   ],
+   "cozum": [
+    "“3.” sıra bildiriyor: örnek var.",
+    "“vardı:” sonrasında kitap türleri sıralanıyor: örnek var.",
+    "Şairin sözü tırnak içinde: örnek var.",
+    "“Van-Erciş”te kısa çizgi iki yer adını bağlıyor, ara söz ayırmıyor. Bu görevin örneği yok."
+   ],
+   "sure": 140
+  }
+ ]
+}

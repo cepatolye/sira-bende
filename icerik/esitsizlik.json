@@ -1,0 +1,1182 @@
+{
+ "id": "esitsizlik",
+ "ders": "matematik",
+ "ad": "Eşitsizlikler",
+ "soz": "\"En az\", \"en çok\" geçen bir durumu eşitsizlikle yazabilecek, çözebilecek ve çözümü sayı doğrusunda gösterebileceksin.",
+ "nerede": "Asansörün taşıma sınırı, cebindeki para, geçmek için gereken puan... Tek bir sayının değil, bir sınırın önemli olduğu her karar bir eşitsizliktir.",
+ "onkosul": [
+  "denklem"
+ ],
+ "temel": [
+  {
+   "baslik": "Sayı doğrusunda sıralama",
+   "metin": "Sayı doğrusunda sağdaki sayı her zaman daha büyüktür. Eksi sayılarda sıfıra yakın olan büyüktür.",
+   "ornek": "−2 > −7, çünkü −2 daha sağdadır"
+  },
+  {
+   "baslik": "Dört işaret",
+   "metin": "İşaretin geniş ağzı büyük tarafa bakar. Altında çizgi varsa (≤, ≥) eşitlik de kabul edilir, yoksa edilmez.",
+   "ornek": "5 ≤ 5 doğrudur, 5 < 5 yanlıştır"
+  },
+  {
+   "baslik": "Denklem çözme adımları",
+   "metin": "Bilinmeyenleri bir tarafa, sayıları öbür tarafa toplar, katsayıya bölersin. Eşitsizlikte de aynı yolu yürüyeceksin; tek fark eksiyle çarpıp bölerken çıkar.",
+   "ornek": "3x − 4 = 11 → 3x = 15 → x = 5"
+  }
+ ],
+ "hap": [
+  {
+   "baslik": "Sözü işarete çevir",
+   "metin": "\"En az\" ≥ demektir, \"en çok\" ya da \"en fazla\" ≤ demektir. \"Daha fazla\" için >, \"daha az\" için < kullanılır; bu ikisinde sınır dışarıda kalır.",
+   "ornek": "Boyu en az 120 cm olan binebilir → b ≥ 120",
+   "tuzak": "\"Az\" sözünü görünce < yazmak; oysa en az 120, 120 ve üstü demektir."
+  },
+  {
+   "baslik": "Dolu nokta, boş nokta",
+   "metin": "Sınır sayı çözüme dahilse (≤, ≥) içi dolu, dahil değilse (<, >) içi boş nokta koy. Sonra büyük sayılar için sağa, küçükler için sola çiz.",
+   "ornek": "x > 4 → 4'te boş nokta, ok sağa",
+   "tuzak": "x ≥ 4 için boş nokta koymak; o zaman 4 dışarıda kalmış olur."
+  },
+  {
+   "baslik": "Ekle, çıkar: yön aynı",
+   "metin": "İki tarafa aynı sayıyı eklemek, çıkarmak ya da iki tarafı ==artı== bir sayıyla çarpıp bölmek yönü değiştirmez.",
+   "ornek": "x + 5 > 2 → x > −3",
+   "tuzak": "Sonuç eksi çıktı diye yönü çevirmek; yönü sonucun işareti değil, yaptığın çarpma ya da bölme belirler."
+  },
+  {
+   "baslik": "Eksiyle çarp, böl: yön döner",
+   "metin": "İki tarafı ==eksi== bir sayıyla çarpar ya da bölersen işaret ters döner. Çünkü sayılar sıfırın öbür yanına geçer, sağdaki sola düşer.",
+   "ornek": "2 < 5 ama −2 > −5",
+   "tuzak": "−2x < 6 için x < −3 yazmak; −2'ye bölününce x > −3 olur."
+  },
+  {
+   "baslik": "Bir sayı dene",
+   "metin": "Bulduğun çözümden bir sayı seç, ilk eşitsizlikte yerine yaz. Doğru çıkıyorsa yönün tamam. Çözümde 0 varsa en hızlı deneme odur.",
+   "ornek": "−2x < 6 için x > −3 buldun; 0 dene: 0 < 6 doğru",
+   "tuzak": "Yalnız sınır sayıyı denemek yönü göstermez; sınırın bir yanından sayı seç."
+  },
+  {
+   "baslik": "Tam sayıya dikkat",
+   "metin": "Kişi, koli, sefer tam sayıdır. \"En çok kaç\" için sınırın altındaki, \"en az kaç\" için üstündeki ilk uygun tam sayıyı al.",
+   "ornek": "x ≤ 7,6 → en çok 7 · x ≥ 7,2 → en az 8",
+   "tuzak": "7,6'yı 8'e yuvarlamak; 8 sınırı aşar."
+  }
+ ],
+ "gorsel": [
+  {
+   "baslik": "Dolu nokta, boş nokta",
+   "svg": "<svg viewBox='0 0 320 160'><line x1='8' y1='45' x2='312' y2='45' class='c-cizgi'/><polyline points='306,41 312,45 306,49' class='c-cizgi'/><polyline points='14,41 8,45 14,49' class='c-cizgi'/><line x1='25' y1='41' x2='25' y2='49' class='c-ince'/><text x='25' y='65' class='c-yazi' font-size='12' text-anchor='middle'>−5</text><line x1='52' y1='41' x2='52' y2='49' class='c-ince'/><text x='52' y='65' class='c-yazi' font-size='12' text-anchor='middle'>−4</text><line x1='79' y1='41' x2='79' y2='49' class='c-ince'/><text x='79' y='65' class='c-yazi' font-size='12' text-anchor='middle'>−3</text><text x='106' y='65' class='c-yazi' font-size='12' text-anchor='middle'>−2</text><line x1='133' y1='41' x2='133' y2='49' class='c-ince'/><text x='133' y='65' class='c-yazi' font-size='12' text-anchor='middle'>−1</text><line x1='160' y1='41' x2='160' y2='49' class='c-ince'/><text x='160' y='65' class='c-yazi' font-size='12' text-anchor='middle'>0</text><line x1='187' y1='41' x2='187' y2='49' class='c-ince'/><text x='187' y='65' class='c-yazi' font-size='12' text-anchor='middle'>1</text><line x1='214' y1='41' x2='214' y2='49' class='c-ince'/><text x='214' y='65' class='c-yazi' font-size='12' text-anchor='middle'>2</text><line x1='241' y1='41' x2='241' y2='49' class='c-ince'/><text x='241' y='65' class='c-yazi' font-size='12' text-anchor='middle'>3</text><line x1='268' y1='41' x2='268' y2='49' class='c-ince'/><text x='268' y='65' class='c-yazi' font-size='12' text-anchor='middle'>4</text><line x1='295' y1='41' x2='295' y2='49' class='c-ince'/><text x='295' y='65' class='c-yazi' font-size='12' text-anchor='middle'>5</text><line x1='111' y1='45' x2='306' y2='45' class='c-vurgu'/><polyline points='298,39 306,45 298,51' class='c-vurgu'/><circle cx='106' cy='45' r='5' class='c-dolu'/><circle cx='106' cy='45' r='2' class='c-vurgu'/><line x1='8' y1='125' x2='236' y2='125' class='c-cizgi'/><line x1='246' y1='125' x2='312' y2='125' class='c-cizgi'/><polyline points='306,121 312,125 306,129' class='c-cizgi'/><polyline points='14,121 8,125 14,129' class='c-cizgi'/><line x1='25' y1='121' x2='25' y2='129' class='c-ince'/><text x='25' y='145' class='c-yazi' font-size='12' text-anchor='middle'>−5</text><line x1='52' y1='121' x2='52' y2='129' class='c-ince'/><text x='52' y='145' class='c-yazi' font-size='12' text-anchor='middle'>−4</text><line x1='79' y1='121' x2='79' y2='129' class='c-ince'/><text x='79' y='145' class='c-yazi' font-size='12' text-anchor='middle'>−3</text><line x1='106' y1='121' x2='106' y2='129' class='c-ince'/><text x='106' y='145' class='c-yazi' font-size='12' text-anchor='middle'>−2</text><line x1='133' y1='121' x2='133' y2='129' class='c-ince'/><text x='133' y='145' class='c-yazi' font-size='12' text-anchor='middle'>−1</text><line x1='160' y1='121' x2='160' y2='129' class='c-ince'/><text x='160' y='145' class='c-yazi' font-size='12' text-anchor='middle'>0</text><line x1='187' y1='121' x2='187' y2='129' class='c-ince'/><text x='187' y='145' class='c-yazi' font-size='12' text-anchor='middle'>1</text><line x1='214' y1='121' x2='214' y2='129' class='c-ince'/><text x='214' y='145' class='c-yazi' font-size='12' text-anchor='middle'>2</text><text x='241' y='145' class='c-yazi' font-size='12' text-anchor='middle'>3</text><line x1='268' y1='121' x2='268' y2='129' class='c-ince'/><text x='268' y='145' class='c-yazi' font-size='12' text-anchor='middle'>4</text><line x1='295' y1='121' x2='295' y2='129' class='c-ince'/><text x='295' y='145' class='c-yazi' font-size='12' text-anchor='middle'>5</text><line x1='236' y1='125' x2='14' y2='125' class='c-vurgu'/><polyline points='22,119 14,125 22,131' class='c-vurgu'/><circle cx='241' cy='125' r='5' class='c-cizgi'/><text x='25' y='22' class='c-yazi' font-size='14' text-anchor='start'>x ≥ −2</text><text x='25' y='102' class='c-yazi' font-size='14' text-anchor='start'>x &lt; 3</text></svg>",
+   "balon": [
+    {
+     "x": 33.1,
+     "y": 28,
+     "metin": "İçi dolu: −2 de çözümün içinde."
+    },
+    {
+     "x": 75,
+     "y": 28,
+     "metin": "Sağa giden ok: −2'den büyük bütün sayılar."
+    },
+    {
+     "x": 75.3,
+     "y": 78,
+     "metin": "İçi boş: 3 çözüme girmez, 2,9 girer."
+    },
+    {
+     "x": 30,
+     "y": 78,
+     "metin": "Sola giden ok: 3'ten küçük bütün sayılar."
+    }
+   ]
+  },
+  {
+   "baslik": "Eksiyle çarpınca sıra tersine döner",
+   "svg": "<svg viewBox='0 0 320 145'><line x1='8' y1='110' x2='312' y2='110' class='c-cizgi'/><polyline points='306,106 312,110 306,114' class='c-cizgi'/><polyline points='14,106 8,110 14,114' class='c-cizgi'/><line x1='25' y1='106' x2='25' y2='114' class='c-ince'/><text x='25' y='130' class='c-yazi' font-size='12' text-anchor='middle'>−6</text><line x1='47.5' y1='106' x2='47.5' y2='114' class='c-ince'/><text x='47.5' y='130' class='c-yazi' font-size='12' text-anchor='middle'>−5</text><line x1='70' y1='106' x2='70' y2='114' class='c-ince'/><text x='70' y='130' class='c-yazi' font-size='12' text-anchor='middle'>−4</text><line x1='92.5' y1='106' x2='92.5' y2='114' class='c-ince'/><text x='92.5' y='130' class='c-yazi' font-size='12' text-anchor='middle'>−3</text><line x1='115' y1='106' x2='115' y2='114' class='c-ince'/><text x='115' y='130' class='c-yazi' font-size='12' text-anchor='middle'>−2</text><line x1='137.5' y1='106' x2='137.5' y2='114' class='c-ince'/><text x='137.5' y='130' class='c-yazi' font-size='12' text-anchor='middle'>−1</text><line x1='160' y1='106' x2='160' y2='114' class='c-ince'/><text x='160' y='130' class='c-yazi' font-size='12' text-anchor='middle'>0</text><line x1='182.5' y1='106' x2='182.5' y2='114' class='c-ince'/><text x='182.5' y='130' class='c-yazi' font-size='12' text-anchor='middle'>1</text><line x1='205' y1='106' x2='205' y2='114' class='c-ince'/><text x='205' y='130' class='c-yazi' font-size='12' text-anchor='middle'>2</text><line x1='227.5' y1='106' x2='227.5' y2='114' class='c-ince'/><text x='227.5' y='130' class='c-yazi' font-size='12' text-anchor='middle'>3</text><line x1='250' y1='106' x2='250' y2='114' class='c-ince'/><text x='250' y='130' class='c-yazi' font-size='12' text-anchor='middle'>4</text><line x1='272.5' y1='106' x2='272.5' y2='114' class='c-ince'/><text x='272.5' y='130' class='c-yazi' font-size='12' text-anchor='middle'>5</text><line x1='295' y1='106' x2='295' y2='114' class='c-ince'/><text x='295' y='130' class='c-yazi' font-size='12' text-anchor='middle'>6</text><path d='M 205 104 Q 160 50 115 104' class='c-cizgi'/><path d='M 272.5 104 Q 160 -40 47.5 104' class='c-ince'/><circle cx='205' cy='110' r='5' class='c-dolu'/><circle cx='205' cy='110' r='2' class='c-vurgu'/><circle cx='272.5' cy='110' r='5' class='c-dolu'/><circle cx='272.5' cy='110' r='2' class='c-vurgu'/><circle cx='115' cy='110' r='5' class='c-dolu'/><circle cx='115' cy='110' r='2' class='c-vurgu'/><circle cx='47.5' cy='110' r='5' class='c-dolu'/><circle cx='47.5' cy='110' r='2' class='c-vurgu'/><text x='160' y='18' class='c-yazi' font-size='13' text-anchor='middle'>−1 ile çarp</text></svg>",
+   "balon": [
+    {
+     "x": 74.6,
+     "y": 76,
+     "metin": "2 solda, 5 sağda: 2 < 5."
+    },
+    {
+     "x": 25.4,
+     "y": 76,
+     "metin": "Şimdi −5 solda, −2 sağda: −2 > −5."
+    },
+    {
+     "x": 50,
+     "y": 42,
+     "metin": "Sıfır ayna gibi: uzaktaki yine uzağa düşer."
+    }
+   ]
+  }
+ ],
+ "kagit": [
+  {
+   "soru": "5 − 2x ≥ 13 eşitsizliğini çöz, sayı doğrusunda göster.",
+   "satir": [
+    {
+     "yaz": "−2x ≥ 13 − 5",
+     "balon": "İki taraftan 5 çıkardım, yön aynı kaldı."
+    },
+    {
+     "yaz": "−2x ≥ 8",
+     "balon": "Şimdi x'in önündeki −2'ye böleceğim."
+    },
+    {
+     "yaz": "x ≤ −4",
+     "balon": "Eksiye böldüm, işaret ters döndü."
+    },
+    {
+     "yaz": "−4'te dolu nokta, ok sola",
+     "balon": "Eşitlik var: −4 dahil."
+    },
+    {
+     "yaz": "−5 dene: 5 + 10 = 15 ≥ 13",
+     "balon": "Çözümden bir sayı tutuyor, yön doğru."
+    }
+   ],
+   "sonuc": "x ≤ −4"
+  },
+  {
+   "soru": "{{x − 1|2}} < {{x + 4|3}} eşitsizliğini sağlayan en büyük tam sayı kaçtır?",
+   "satir": [
+    {
+     "yaz": "İki tarafı 6 ile çarp",
+     "balon": "2 ile 3'ün ekok'u; 6 artı, yön değişmez."
+    },
+    {
+     "yaz": "3(x − 1) < 2(x + 4)",
+     "balon": "Payları paranteze aldım."
+    },
+    {
+     "yaz": "3x − 3 < 2x + 8",
+     "balon": "Parantezleri açtım."
+    },
+    {
+     "yaz": "x < 11",
+     "balon": "2x sola, −3 sağa geçti."
+    },
+    {
+     "yaz": "En büyük tam sayı: 10",
+     "balon": "11 dahil değil, bir önceki tam sayıyı aldım."
+    }
+   ],
+   "sonuc": "10"
+  },
+  {
+   "soru": "En çok 480 kg taşıyan bir yük asansörüne 75 kg'lık görevli ile 28 kg'lık koliler binecek. En çok kaç koli konabilir?",
+   "satir": [
+    {
+     "yaz": "Koli sayısı k",
+     "balon": "Bilinmeyene ad verdim."
+    },
+    {
+     "yaz": "75 + 28k ≤ 480",
+     "balon": "\"En çok\" ≤ demek; görevli de yük sayılır."
+    },
+    {
+     "yaz": "28k ≤ 405",
+     "balon": "İki taraftan 75 çıkardım."
+    },
+    {
+     "yaz": "405 ÷ 28 ≈ 14,5",
+     "balon": "Artı sayıya bölmek yönü bozmaz."
+    },
+    {
+     "yaz": "k = 14",
+     "balon": "15 koli sınırı aşar, aşağıdaki tam sayıyı aldım."
+    },
+    {
+     "yaz": "Kontrol: 75 + 392 = 467 ≤ 480",
+     "balon": "Bir koli daha konsa 495 olurdu."
+    }
+   ],
+   "sonuc": "14 koli"
+  }
+ ],
+ "hata": [
+  {
+   "soru": "7 − 3x > 19 eşitsizliğini çöz.",
+   "satir": [
+    "7 − 3x > 19",
+    "−3x > 12",
+    "x > −4"
+   ],
+   "yanlis": 2,
+   "neden": "İki taraf −3'e bölündü ama işaret ters çevrilmedi.",
+   "dogrusu": "x < −4. Deneme: x = −5 için 7 + 15 = 22 > 19 doğru."
+  },
+  {
+   "soru": "Bir sayının 2 katının 5 eksiği en az 9'dur. Bu sayı hangi değerleri alabilir?",
+   "satir": [
+    "Sayı x olsun",
+    "2x − 5 ≤ 9",
+    "2x ≤ 14",
+    "x ≤ 7"
+   ],
+   "yanlis": 1,
+   "neden": "\"En az 9\", 9 ve daha büyükler demektir; işaret ≥ olmalıydı.",
+   "dogrusu": "2x − 5 ≥ 9 → 2x ≥ 14 → x ≥ 7"
+  },
+  {
+   "soru": "4x + 6 < 2x − 8 eşitsizliğini çöz.",
+   "satir": [
+    "4x + 6 < 2x − 8",
+    "4x − 2x < −8 − 6",
+    "2x < −14",
+    "x > −7"
+   ],
+   "yanlis": 3,
+   "neden": "Yön, sağdaki sayı eksi diye çevrildi. Oysa bölünen sayı 2, yani artı; yön aynı kalır.",
+   "dogrusu": "x < −7. Deneme: x = −8 için −26 < −24 doğru."
+  }
+ ],
+ "soy": [
+  {
+   "cumle": [
+    {
+     "t": "Derya cumartesi günü lunaparka gidecektir.",
+     "g": false
+    },
+    {
+     "t": "Lunapark deniz kenarındadır.",
+     "g": false
+    },
+    {
+     "t": "Girişte bir kez 150 TL ödenir.",
+     "g": true
+    },
+    {
+     "t": "Her oyuncağa binmek 60 TL'dir.",
+     "g": true
+    },
+    {
+     "t": "En uzun kuyruk dönme dolaptadır.",
+     "g": false
+    },
+    {
+     "t": "Derya'nın yanında 500 TL vardır.",
+     "g": true
+    },
+    {
+     "t": "Derya oyuncaklara en çok kaç kez binebilir?",
+     "g": true
+    }
+   ],
+   "asil": "150 + 60x ≤ 500 eşitsizliğini sağlayan en büyük tam sayı kaçtır?"
+  },
+  {
+   "cumle": [
+    {
+     "t": "Kooperatif üyeleri sabah erkenden bahçede buluşur.",
+     "g": false
+    },
+    {
+     "t": "Kasalarda dünden kalan 340 kg elma vardır.",
+     "g": true
+    },
+    {
+     "t": "Elmaların bir kısmı kırmızı, bir kısmı sarıdır.",
+     "g": false
+    },
+    {
+     "t": "Üyeler her saat 90 kg elma toplar.",
+     "g": true
+    },
+    {
+     "t": "Öğle yemeğini Sevda hazırlar.",
+     "g": false
+    },
+    {
+     "t": "Kamyonun yola çıkması için en az 900 kg elma gerekir.",
+     "g": true
+    },
+    {
+     "t": "Kamyon en erken kaç tam saat sonra yola çıkabilir?",
+     "g": true
+    }
+   ],
+   "asil": "340 + 90x ≥ 900 eşitsizliğini sağlayan en küçük tam sayı kaçtır?"
+  }
+ ],
+ "sorular": [
+  {
+   "id": "esitsizlik-01",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "Bir köprünün girişindeki levhada \"En fazla 15 ton\" yazıyor. Kütlesi k ton olan bir araç hangi durumda bu köprüden geçebilir?",
+   "sik": [
+    "k < 15",
+    "k ≥ 15",
+    [
+     "k ≤ 15"
+    ],
+    "k > 15"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "15 tonu dışarıda bıraktın; \"en fazla 15\" dendiğinde tam 15 de olur.",
+    "\"Fazla\" sözüne bakıp ters yön seçtin; bu, ağır araçları geçirir.",
+    null,
+    "Bunlar tam da geçemeyecek araçlar."
+   ],
+   "ipucu": [
+    "Tam 15 tonluk araç geçebilir mi?",
+    "14 ton ve 16 tonluk araçları dene."
+   ],
+   "cozum": [
+    "14 ton geçer, 15 ton geçer, 16 ton geçemez.",
+    "k, 15 ya da daha küçük olmalı: k ≤ 15"
+   ],
+   "sure": 35,
+   "kontrol": {
+    "ifade": "aralik(13,17).filter(k => !(k > 15)).join()",
+    "sonuc": "13,14,15"
+   }
+  },
+  {
+   "id": "esitsizlik-02",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "Sayı doğrusunda gösterilen sayıların içindeki en küçük tam sayı kaçtır?",
+   "sekil": "<svg viewBox='0 0 320 70'><line x1='8' y1='28' x2='101' y2='28' class='c-cizgi'/><line x1='111' y1='28' x2='312' y2='28' class='c-cizgi'/><polyline points='306,24 312,28 306,32' class='c-cizgi'/><polyline points='14,24 8,28 14,32' class='c-cizgi'/><line x1='25' y1='24' x2='25' y2='32' class='c-ince'/><text x='25' y='48' class='c-yazi' font-size='12' text-anchor='middle'>−6</text><line x1='52' y1='24' x2='52' y2='32' class='c-ince'/><text x='52' y='48' class='c-yazi' font-size='12' text-anchor='middle'>−5</text><line x1='79' y1='24' x2='79' y2='32' class='c-ince'/><text x='79' y='48' class='c-yazi' font-size='12' text-anchor='middle'>−4</text><text x='106' y='48' class='c-yazi' font-size='12' text-anchor='middle'>−3</text><line x1='133' y1='24' x2='133' y2='32' class='c-ince'/><text x='133' y='48' class='c-yazi' font-size='12' text-anchor='middle'>−2</text><line x1='160' y1='24' x2='160' y2='32' class='c-ince'/><text x='160' y='48' class='c-yazi' font-size='12' text-anchor='middle'>−1</text><line x1='187' y1='24' x2='187' y2='32' class='c-ince'/><text x='187' y='48' class='c-yazi' font-size='12' text-anchor='middle'>0</text><line x1='214' y1='24' x2='214' y2='32' class='c-ince'/><text x='214' y='48' class='c-yazi' font-size='12' text-anchor='middle'>1</text><line x1='241' y1='24' x2='241' y2='32' class='c-ince'/><text x='241' y='48' class='c-yazi' font-size='12' text-anchor='middle'>2</text><line x1='268' y1='24' x2='268' y2='32' class='c-ince'/><text x='268' y='48' class='c-yazi' font-size='12' text-anchor='middle'>3</text><line x1='295' y1='24' x2='295' y2='32' class='c-ince'/><text x='295' y='48' class='c-yazi' font-size='12' text-anchor='middle'>4</text><line x1='111' y1='28' x2='306' y2='28' class='c-vurgu'/><polyline points='298,22 306,28 298,34' class='c-vurgu'/><circle cx='106' cy='28' r='5' class='c-cizgi'/></svg>",
+   "cevap": "-2",
+   "ipucu": [
+    "Noktanın içi boş. Bu, −3 için ne söylüyor?",
+    "−3'ün hemen sağındaki tam sayıya bak."
+   ],
+   "cozum": [
+    "Boş nokta: −3 dahil değil. Ok sağa: x > −3",
+    "−3'ten büyük ilk tam sayı −2"
+   ],
+   "sure": 35,
+   "kontrol": {
+    "ifade": "aralik(-20,20).find(x => x > -3)",
+    "sonuc": -2
+   }
+  },
+  {
+   "id": "esitsizlik-03",
+   "rol": "yoklama",
+   "basamak": 2,
+   "kok": "3x − 5 < 13 eşitsizliğini sağlayan en büyük tam sayı kaçtır?",
+   "cevap": "5",
+   "ipucu": [
+    "Denklem çözer gibi önce −5'i karşıya geçir.",
+    "x'in sınırını bulunca o sayının dahil olup olmadığına bak."
+   ],
+   "cozum": [
+    "3x < 18",
+    "x < 6",
+    "6 dahil değil, en büyük tam sayı 5"
+   ],
+   "sure": 45,
+   "kontrol": {
+    "ifade": "Math.max(...aralik(-50,50).filter(x => 3*x-5 < 13))",
+    "sonuc": 5
+   }
+  },
+  {
+   "id": "esitsizlik-04",
+   "rol": "yoklama",
+   "basamak": 3,
+   "metin": "Umut, 400 TL ile ilçedeki kitap fuarına gidiyor. Gidiş dönüş yol parası toplam 55 TL. Fuarda bütün romanlar 65 TL'den satılıyor.",
+   "kok": "Umut yol parasını da ayırırsa en çok kaç roman alabilir?",
+   "sik": [
+    [
+     "5"
+    ],
+    "6",
+    "4",
+    "3"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Yol parasını ayırmadın; 400 ÷ 65 işlemine baktın.",
+    "55 TL'yi gidiş ve dönüş için iki kez düştün; bu tutar ikisinin toplamı.",
+    "Her roman için yeniden yol parası ödedin: 400 ÷ 120."
+   ],
+   "ipucu": [
+    "Roman sayısına bağlı olmayan harcama hangisi?",
+    "55 + 65r toplamı 400'ü geçmemeli."
+   ],
+   "cozum": [
+    "55 + 65r ≤ 400",
+    "65r ≤ 345",
+    "r ≤ 5,3...",
+    "En çok 5 roman"
+   ],
+   "sure": 70,
+   "kontrol": {
+    "ifade": "Math.max(...aralik(0,50).filter(r => 55+65*r <= 400))",
+    "sonuc": 5
+   }
+  },
+  {
+   "id": "esitsizlik-05",
+   "rol": "yoklama",
+   "basamak": 4,
+   "metin": "Bir okulun gazete kulübü, her biri 8 sayfa olan gazeteler bastıracaktır. İki matbaadan fiyat alınmıştır. Birinci matbaa bir kez 450 TL hazırlık ücreti, ayrıca basılan her sayfa için 2 TL istiyor. İkinci matbaa hazırlık ücreti almıyor, sayfa başına 3,5 TL istiyor; toplam tutardan da bir kez 90 TL indirim yapıyor. Kulüp, birinci matbaanın daha az para tutmasını istiyor.",
+   "kok": "Kulüp bunun için en az kaç gazete bastırmalıdır?",
+   "sik": [
+    "45",
+    "38",
+    "31",
+    [
+     "46"
+    ]
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "45 gazetede iki matbaanın tutarı eşit; daha az olması için bir fazlası gerekir.",
+    "İkinci matbaanın 90 TL indirimini atladın: 450 ÷ 12 = 37,5.",
+    "90 TL'yi birinci matbaanın tutarından düştün; indirimi yapan ikincisi.",
+    null
+   ],
+   "ipucu": [
+    "Bir gazetenin iki matbaadaki sayfa maliyetini ayrı ayrı bul.",
+    "Birinci: 450 + 16g, ikinci: 28g − 90. Birinci küçük olmalı."
+   ],
+   "cozum": [
+    "Bir gazete: birincide 8 × 2 = 16 TL, ikincide 8 × 3,5 = 28 TL",
+    "450 + 16g < 28g − 90",
+    "540 < 12g",
+    "g > 45",
+    "En az 46 gazete"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "aralik(1,500).find(g => 450+8*2*g < 8*3.5*g-90)",
+    "sonuc": 46
+   }
+  },
+  {
+   "id": "esitsizlik-06",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "x ≤ 4 eşitsizliğini sağlayan kaç tane doğal sayı vardır?",
+   "cevap": "5",
+   "ipucu": [
+    "Doğal sayılar hangi sayıyla başlar?",
+    "4 de dahil; hepsini tek tek yaz ve say."
+   ],
+   "cozum": [
+    "Doğal sayılar 0'dan başlar.",
+    "0, 1, 2, 3, 4",
+    "5 tane"
+   ],
+   "sure": 35,
+   "kontrol": {
+    "ifade": "aralik(0,50).filter(x => x <= 4).length",
+    "sonuc": 5
+   }
+  },
+  {
+   "id": "esitsizlik-07",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Sayı doğrusunda gösterilen eşitsizlik hangisidir?",
+   "sekil": "<svg viewBox='0 0 320 70'><line x1='8' y1='28' x2='312' y2='28' class='c-cizgi'/><polyline points='306,24 312,28 306,32' class='c-cizgi'/><polyline points='14,24 8,28 14,32' class='c-cizgi'/><line x1='25' y1='24' x2='25' y2='32' class='c-ince'/><text x='25' y='48' class='c-yazi' font-size='12' text-anchor='middle'>−6</text><line x1='52' y1='24' x2='52' y2='32' class='c-ince'/><text x='52' y='48' class='c-yazi' font-size='12' text-anchor='middle'>−5</text><line x1='79' y1='24' x2='79' y2='32' class='c-ince'/><text x='79' y='48' class='c-yazi' font-size='12' text-anchor='middle'>−4</text><line x1='106' y1='24' x2='106' y2='32' class='c-ince'/><text x='106' y='48' class='c-yazi' font-size='12' text-anchor='middle'>−3</text><text x='133' y='48' class='c-yazi' font-size='12' text-anchor='middle'>−2</text><line x1='160' y1='24' x2='160' y2='32' class='c-ince'/><text x='160' y='48' class='c-yazi' font-size='12' text-anchor='middle'>−1</text><line x1='187' y1='24' x2='187' y2='32' class='c-ince'/><text x='187' y='48' class='c-yazi' font-size='12' text-anchor='middle'>0</text><line x1='214' y1='24' x2='214' y2='32' class='c-ince'/><text x='214' y='48' class='c-yazi' font-size='12' text-anchor='middle'>1</text><line x1='241' y1='24' x2='241' y2='32' class='c-ince'/><text x='241' y='48' class='c-yazi' font-size='12' text-anchor='middle'>2</text><line x1='268' y1='24' x2='268' y2='32' class='c-ince'/><text x='268' y='48' class='c-yazi' font-size='12' text-anchor='middle'>3</text><line x1='295' y1='24' x2='295' y2='32' class='c-ince'/><text x='295' y='48' class='c-yazi' font-size='12' text-anchor='middle'>4</text><line x1='128' y1='28' x2='14' y2='28' class='c-vurgu'/><polyline points='22,22 14,28 22,34' class='c-vurgu'/><circle cx='133' cy='28' r='5' class='c-dolu'/><circle cx='133' cy='28' r='2' class='c-vurgu'/></svg>",
+   "sik": [
+    "x < −2",
+    [
+     "x ≤ −2"
+    ],
+    "x ≥ −2",
+    "x > −2"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Yön doğru; ama noktanın içi dolu, −2 de dahil.",
+    null,
+    "Noktayı doğru okudun; ok sola, yani küçük sayılara gidiyor.",
+    "Hem yön ters hem de dolu nokta −2'nin dahil olduğunu söylüyor."
+   ],
+   "ipucu": [
+    "Noktanın içi dolu mu, boş mu?",
+    "Ok, −2'den küçük sayılara mı, büyük sayılara mı gidiyor?"
+   ],
+   "cozum": [
+    "Dolu nokta: −2 dahil",
+    "Ok sola: −2'den küçük sayılar",
+    "x ≤ −2"
+   ],
+   "sure": 35,
+   "kontrol": {
+    "ifade": "aralik(-5,1).filter(x => x === -2 || -2-x > 0).join()",
+    "sonuc": "-5,-4,-3,-2"
+   }
+  },
+  {
+   "id": "esitsizlik-08",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Bir tam sayının 3 fazlası 10'dan büyüktür. Bu sayı en az kaç olabilir?",
+   "cevap": "8",
+   "ipucu": [
+    "Cümleyi eşitsizlik olarak yaz: sayı x olsun.",
+    "7'nin 3 fazlası 10 eder. 10, 10'dan büyük mü?"
+   ],
+   "cozum": [
+    "x + 3 > 10",
+    "x > 7",
+    "En küçük tam sayı 8"
+   ],
+   "sure": 35,
+   "kontrol": {
+    "ifade": "aralik(-50,50).find(x => x+3 > 10)",
+    "sonuc": 8
+   }
+  },
+  {
+   "id": "esitsizlik-09",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "−4x + 3 ≤ 23 eşitsizliğini sağlayan en küçük tam sayı kaçtır?",
+   "cevap": "-5",
+   "ipucu": [
+    "Önce 3'ü karşıya geçir.",
+    "−4'e bölerken işaretin yönüne ne olur?"
+   ],
+   "cozum": [
+    "−4x ≤ 20",
+    "−4'e böl, yön döner: x ≥ −5",
+    "−5 dahil: en küçük tam sayı −5"
+   ],
+   "sure": 55,
+   "kontrol": {
+    "ifade": "aralik(-50,50).find(x => -4*x+3 <= 23)",
+    "sonuc": -5
+   }
+  },
+  {
+   "id": "esitsizlik-10",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "2(x − 3) > 5x − 21 eşitsizliğini sağlayan en büyük tam sayı kaçtır?",
+   "cevap": "4",
+   "ipucu": [
+    "Parantezi aç, x'leri katsayısı artı kalacak tarafa topla.",
+    "2x sağa, −21 sola geçerse eksiye bölmene gerek kalmaz."
+   ],
+   "cozum": [
+    "2x − 6 > 5x − 21",
+    "21 − 6 > 5x − 2x",
+    "15 > 3x, yani x < 5",
+    "En büyük tam sayı 4"
+   ],
+   "sure": 60,
+   "kontrol": {
+    "ifade": "Math.max(...aralik(-50,50).filter(x => 2*(x-3) > 5*x-21))",
+    "sonuc": 4
+   }
+  },
+  {
+   "id": "esitsizlik-11",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "−{{x|3}} < 2 eşitsizliğinin çözümü hangisidir?",
+   "sik": [
+    "x < −6",
+    [
+     "x > −6"
+    ],
+    "x > −{{2|3}}",
+    "x < 6"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "−3 ile çarptın ama işareti ters çevirmedin.",
+    null,
+    "−3 ile çarpmak yerine böldün; 3'e bölünmüş x'i kurtarmak için çarpılır.",
+    "3 ile çarpınca x'in önündeki eksi duruyor; onu yok saydın."
+   ],
+   "ipucu": [
+    "x'i yalnız bırakmak için iki tarafı hangi sayıyla çarparsın?",
+    "−3 ile çarpınca hem sayı hem yön değişir. 0 deneyerek kontrol et."
+   ],
+   "cozum": [
+    "İki tarafı −3 ile çarp, yön döner.",
+    "x > −6",
+    "Deneme: x = 0 için 0 < 2 doğru"
+   ],
+   "sure": 50,
+   "kontrol": {
+    "ifade": "(()=>{const c=aralik(-60,60).filter(x => -x/3 < 2);return c[0]-1})()",
+    "sonuc": -6
+   }
+  },
+  {
+   "id": "esitsizlik-12",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Arıcı Hatice, bal kavanozlarını en fazla 30 kg taşıyabilen bir kasaya diziyor. Boş kasa 2 kg, dolu bir kavanoz 1,4 kg geliyor. Taşıma sınırına kasanın kendi kütlesi de dahildir.",
+   "kok": "Hatice kasaya en çok kaç kavanoz koyabilir?",
+   "sik": [
+    "21",
+    "19",
+    "8",
+    [
+     "20"
+    ]
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Boş kasanın 2 kg'sini saymadın: 30 ÷ 1,4 yaklaşık 21,4.",
+    "20 kavanozda toplam tam 30 kg; \"en fazla 30\" 30'u da kabul eder.",
+    "Her kavanoza 2 kg daha ekledin: 30 ÷ 3,4. Kasa bir tane.",
+    null
+   ],
+   "ipucu": [
+    "Kavanozlara kaç kilogram kalıyor?",
+    "2 + 1,4k toplamı 30'u geçmemeli; 30'a eşit olabilir."
+   ],
+   "cozum": [
+    "2 + 1,4k ≤ 30",
+    "1,4k ≤ 28",
+    "k ≤ 20",
+    "En çok 20 kavanoz"
+   ],
+   "sure": 70,
+   "kontrol": {
+    "ifade": "Math.max(...aralik(0,100).filter(k => 20+14*k <= 300))",
+    "sonuc": 20
+   }
+  },
+  {
+   "id": "esitsizlik-13",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Bir halk oyunları kursunda belge almak için üç sınavın ortalaması en az 80 olmalıdır. Cem ilk iki sınavdan 74 ve 78 almıştır. Sınavlar 100 üzerinden tam sayıyla puanlanır.",
+   "kok": "Cem'in belge alabilmesi için üçüncü sınavdan en az kaç alması gerekir?",
+   "sik": [
+    [
+     "88"
+    ],
+    "82",
+    "86",
+    "89"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Yalnız 78'in 2 puanlık eksiğini kapattın; 74'ün 6 puanlık eksiği de var.",
+    "Yalnız 74'ün 6 puanlık eksiğini kapattın; 78'in 2 puanlık eksiği de var.",
+    "88 ile ortalama tam 80 olur; \"en az 80\" bunu kabul eder."
+   ],
+   "ipucu": [
+    "Ortalama 80 ise üç sınavın toplamı en az kaçtır?",
+    "74 + 78 + p toplamı 240'tan küçük olmamalı."
+   ],
+   "cozum": [
+    "{{74 + 78 + p|3}} ≥ 80",
+    "152 + p ≥ 240",
+    "p ≥ 88",
+    "En az 88"
+   ],
+   "sure": 75,
+   "kontrol": {
+    "ifade": "aralik(0,100).find(p => (74+78+p)/3 >= 80)",
+    "sonuc": 88
+   }
+  },
+  {
+   "id": "esitsizlik-14",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Bir köyün su tankerinde 950 litre su var. Tankerden bahçelere saatte 70 litre su veriliyor. Yangın ihtimaline karşı tankerde her zaman en az 200 litre su kalması gerekiyor.",
+   "kok": "Bahçeler en çok kaç tam saat sulanabilir?",
+   "sik": [
+    "11",
+    "13",
+    [
+     "10"
+    ],
+    "16"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "10,7'yi yukarı yuvarladın; 11. saat dolmadan su 200 litrenin altına iner.",
+    "Kalması gereken 200 litreyi ayırmadın: 950 ÷ 70 yaklaşık 13,6.",
+    null,
+    "200 litreyi çıkarmak yerine ekledin: 1150 ÷ 70 yaklaşık 16,4."
+   ],
+   "ipucu": [
+    "t saat sonra tankerde kaç litre kalır?",
+    "950 − 70t en az 200 olmalı."
+   ],
+   "cozum": [
+    "950 − 70t ≥ 200",
+    "750 ≥ 70t",
+    "t ≤ 10,7...",
+    "En çok 10 tam saat"
+   ],
+   "sure": 75,
+   "kontrol": {
+    "ifade": "Math.max(...aralik(0,50).filter(t => 950-70*t >= 200))",
+    "sonuc": 10
+   }
+  },
+  {
+   "id": "esitsizlik-15",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Selma, evinin düz duvarına bitişik dikdörtgen bir kümes yapacaktır. Duvar tarafına tel çekmeyecek, öbür üç kenarı telle çevirecektir. Duvara dik kenarların her biri x metre, duvara paralel kenar 2x + 4 metredir. Duvara paralel kenarda 2 metrelik bir kapı olacak, kapının yerine de tel çekilmeyecektir. Selma'nın elinde 50 metre tel vardır ve x bir tam sayıdır.",
+   "kok": "Kümesin alanı en çok kaç metrekare olabilir?",
+   "sekil": "<svg viewBox='0 0 320 165'><line x1='20' y1='30' x2='300' y2='30' class='c-vurgu'/><text x='160' y='20' class='c-yazi' font-size='13' text-anchor='middle'>duvar</text><rect x='60' y='30' width='200' height='82' class='c-dolu3'/><line x1='60' y1='30' x2='60' y2='112' class='c-vurgu'/><line x1='260' y1='30' x2='260' y2='112' class='c-vurgu'/><line x1='60' y1='112' x2='145' y2='112' class='c-vurgu'/><line x1='173' y1='112' x2='260' y2='112' class='c-vurgu'/><text x='159' y='108' class='c-yazi' font-size='12' text-anchor='middle'>kapı</text><text x='159' y='130' class='c-yazi' font-size='12' text-anchor='middle'>2 m</text><text x='52' y='75' class='c-yazi' font-size='13' text-anchor='end'>x</text><text x='268' y='75' class='c-yazi' font-size='13' text-anchor='start'>x</text><text x='159' y='152' class='c-yazi' font-size='13' text-anchor='middle'>2x + 4</text></svg>",
+   "sik": [
+    "286",
+    "126",
+    [
+     "336"
+    ],
+    "288"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Kapının 2 metresini telden düşmedin; o zaman x en çok 11 çıkar.",
+    "Duvar tarafına da tel çektin; o zaman x en çok 7 çıkar.",
+    null,
+    "x = 12'yi buldun ama uzun kenarı 2x aldın; 2x + 4 olmalı."
+   ],
+   "ipucu": [
+    "Hangi parçalara tel çekiliyor? Üç kenarı topla, kapıyı düş.",
+    "2x + (2x + 4) − 2 en çok 50 olabilir. x büyüdükçe alan da büyür."
+   ],
+   "cozum": [
+    "Tel: 2x + (2x + 4) − 2 = 4x + 2",
+    "4x + 2 ≤ 50",
+    "x ≤ 12",
+    "x = 12 için kenarlar 12 m ve 28 m",
+    "Alan: 12 × 28 = 336 m²"
+   ],
+   "sure": 140,
+   "kontrol": {
+    "ifade": "Math.max(...aralik(1,60).filter(x => x+x+(2*x+4)-2 <= 50).map(x => x*(2*x+4)))",
+    "sonuc": 336
+   }
+  },
+  {
+   "id": "esitsizlik-16",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Bir okul, bilim merkezine gezi düzenliyor. Geziye 118 öğrenci ve 6 öğretmen katılacaktır; herkes oturarak gidecektir. Taşıma firmasında 27 yolcu alan midibüsler 4200 TL, 16 yolcu alan minibüsler 2700 TL'dir. Firmanın yalnız 3 midibüsü boştur ve okul üçünü de tutmuştur. Kalan yolcular için yeterli olan en az sayıda minibüs tutulacaktır. Toplam ücret yalnız öğrencilerden, her birinden eşit ve tam sayı TL olarak toplanacaktır. Toplanan para ücreti karşılamalıdır.",
+   "kok": "Bir öğrenciden en az kaç TL toplanmalıdır?",
+   "sik": [
+    [
+     "176"
+    ],
+    "175",
+    "167",
+    "153"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "175 TL ile 20 650 TL toplanır; 20 700 TL'yi karşılamaz.",
+    "Tutarı öğretmenlerle birlikte 124 kişiye böldün; parayı yalnız öğrenciler ödüyor.",
+    "2 minibüs tuttun; 32 koltuk kalan 43 kişiye yetmez."
+   ],
+   "ipucu": [
+    "3 midibüsten sonra kaç kişi açıkta kalıyor? Öğretmenleri de say.",
+    "Toplam ücreti bul; 118 × ücret bu tutardan küçük olmamalı."
+   ],
+   "cozum": [
+    "Toplam yolcu: 118 + 6 = 124, midibüsler: 3 × 27 = 81",
+    "Kalan 43 kişi: 16m ≥ 43, en az 3 minibüs",
+    "Ücret: 3 × 4200 + 3 × 2700 = 20 700 TL",
+    "118p ≥ 20 700",
+    "p ≥ 175,4..., en az 176 TL"
+   ],
+   "sure": 150,
+   "kontrol": {
+    "ifade": "(()=>{const m=aralik(0,20).find(m => 3*27+16*m >= 118+6);const u=3*4200+m*2700;return aralik(1,1000).find(p => 118*p >= u)})()",
+    "sonuc": 176
+   }
+  },
+  {
+   "id": "esitsizlik-17",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Bir sahne ışığı şeridinde −10'dan 10'a kadar numaralanmış 21 lamba yan yana dizilidir. Işıkçı şeridi iki komutla yönetiyor. Birinci komut, numarası x olan lambalardan 2x + 7 > 1 eşitsizliğini sağlayanlara yeşil ışık veriyor. İkinci komut, 9 − 3x ≥ −6 eşitsizliğini sağlayanlara mavi ışık veriyor. Hem yeşil hem mavi ışık alan lamba turkuaz görünüyor; tek ışık alan lamba o ışığın renginde yanıyor.",
+   "kok": "Turkuaz görünen lambaların numaralarının toplamı kaçtır?",
+   "sekil": "<svg viewBox='0 0 320 70'><rect x='8' y='18' width='304' height='24' class='c-ince'/><circle cx='20' cy='30' r='5' class='c-dolu2'/><text x='20' y='55' class='c-yazi' font-size='12' text-anchor='middle'>−10</text><circle cx='34' cy='30' r='5' class='c-dolu2'/><circle cx='48' cy='30' r='5' class='c-dolu2'/><circle cx='62' cy='30' r='5' class='c-dolu2'/><circle cx='76' cy='30' r='5' class='c-dolu2'/><circle cx='90' cy='30' r='5' class='c-dolu2'/><text x='90' y='55' class='c-yazi' font-size='12' text-anchor='middle'>−5</text><circle cx='104' cy='30' r='5' class='c-dolu2'/><circle cx='118' cy='30' r='5' class='c-dolu2'/><circle cx='132' cy='30' r='5' class='c-dolu2'/><circle cx='146' cy='30' r='5' class='c-dolu2'/><circle cx='160' cy='30' r='5' class='c-dolu2'/><text x='160' y='55' class='c-yazi' font-size='12' text-anchor='middle'>0</text><circle cx='174' cy='30' r='5' class='c-dolu2'/><circle cx='188' cy='30' r='5' class='c-dolu2'/><circle cx='202' cy='30' r='5' class='c-dolu2'/><circle cx='216' cy='30' r='5' class='c-dolu2'/><circle cx='230' cy='30' r='5' class='c-dolu2'/><text x='230' y='55' class='c-yazi' font-size='12' text-anchor='middle'>5</text><circle cx='244' cy='30' r='5' class='c-dolu2'/><circle cx='258' cy='30' r='5' class='c-dolu2'/><circle cx='272' cy='30' r='5' class='c-dolu2'/><circle cx='286' cy='30' r='5' class='c-dolu2'/><circle cx='300' cy='30' r='5' class='c-dolu2'/><text x='300' y='55' class='c-yazi' font-size='12' text-anchor='middle'>10</text></svg>",
+   "sik": [
+    "9",
+    "7",
+    "45",
+    [
+     "12"
+    ]
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "−3 numaralı lambayı da kattın; 2 · (−3) + 7 = 1, 1'den büyük değil.",
+    "5 numaralı lambayı dışarıda bıraktın; 9 − 15 = −6 eşitliği sağlar, ≥ bunu kabul eder.",
+    "İkinci eşitsizlikte −3'e bölerken yönü çevirmedin; 5'ten 10'a kadar topladın.",
+    null
+   ],
+   "ipucu": [
+    "İki eşitsizliği ayrı ayrı çöz, sınırların dahil olup olmadığını not et.",
+    "İki çözümü alt alta sayı doğrusuna çiz; ikisinin de boyadığı numaraları topla."
+   ],
+   "cozum": [
+    "2x > −6 → x > −3 (−3 dahil değil)",
+    "−3x ≥ −15 → x ≤ 5 (yön döndü, 5 dahil)",
+    "İki rengi alanlar: −2, −1, 0, 1, 2, 3, 4, 5",
+    "−2 ile 2, −1 ile 1 birbirini götürür.",
+    "3 + 4 + 5 = 12"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "aralik(-10,10).filter(x => 2*x+7 > 1 && 9-3*x >= -6).reduce((a,b) => a+b,0)",
+    "sonuc": 12
+   }
+  },
+  {
+   "id": "esitsizlik-18",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "{{x|4}} + 3 ≥ 1 eşitsizliğini sağlayan en küçük tam sayı kaçtır?",
+   "cevap": "-8",
+   "ipucu": [
+    "Önce 3'ü karşıya geçir; sağ tarafın işaretine dikkat et.",
+    "4 ile çarpıyorsun. 4 artı bir sayı, yön için ne dersin?"
+   ],
+   "cozum": [
+    "{{x|4}} ≥ −2",
+    "4 ile çarp, yön aynı: x ≥ −8",
+    "En küçük tam sayı −8"
+   ],
+   "sure": 50,
+   "kontrol": {
+    "ifade": "aralik(-50,50).find(x => x/4+3 >= 1)",
+    "sonuc": -8
+   }
+  },
+  {
+   "id": "esitsizlik-19",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "\"Bir sayının yarısının 4 eksiği en çok 6'dır.\" cümlesinin eşitsizliği hangisidir?",
+   "sik": [
+    "{{x − 4|2}} ≤ 6",
+    [
+     "{{x|2}} − 4 ≤ 6"
+    ],
+    "{{x|2}} − 4 ≥ 6",
+    "4 − {{x|2}} ≤ 6"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Önce 4 çıkarıp sonra yarıya böldün; cümlede önce yarısı alınıyor.",
+    null,
+    "İşlemler doğru; \"en çok 6\", 6 ve altı demektir.",
+    "4'ten yarıyı çıkardın; \"yarısının 4 eksiği\" yarıdan 4 çıkarmaktır."
+   ],
+   "ipucu": [
+    "İşlem sırasını cümleden oku: önce ne yapılıyor?",
+    "\"En çok 6\" için 5 mi uygun, 7 mi?"
+   ],
+   "cozum": [
+    "Sayının yarısı: {{x|2}}",
+    "4 eksiği: {{x|2}} − 4",
+    "En çok 6: {{x|2}} − 4 ≤ 6"
+   ],
+   "sure": 45,
+   "kontrol": {
+    "ifade": "Math.max(...aralik(-100,100).filter(x => x/2-4 <= 6))",
+    "sonuc": 20
+   }
+  },
+  {
+   "id": "esitsizlik-20",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Bir dondurma fabrikasında soğutucu çalıştırıldığında içerisi 14 °C'dir. Sıcaklık her saat 3 °C düşüyor. Dondurmalar ancak sıcaklık −10 °C'nin altına indikten sonra içeri konabiliyor. Görevli sıcaklığı yalnız saat başlarında kontrol ediyor.",
+   "kok": "Dondurmalar soğutucu çalıştırıldıktan en erken kaç saat sonra içeri konabilir?",
+   "sik": [
+    "8",
+    [
+     "9"
+    ],
+    "4",
+    "2"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "8 saat sonra sıcaklık tam −10 °C olur; \"altına inmek\" için bu yetmez.",
+    null,
+    "14 °C'yi hesaba katmadın; 0'dan −10'a inişi saydın.",
+    "10 °C'ye inişi hesapladın; sınır sıfırın altında 10 derece."
+   ],
+   "ipucu": [
+    "t saat sonra sıcaklık 14 − 3t olur.",
+    "Bu değer −10'dan küçük olmalı, eşit olması yetmez."
+   ],
+   "cozum": [
+    "14 − 3t < −10",
+    "−3t < −24",
+    "−3'e böl, yön döner: t > 8",
+    "En erken 9 saat"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "aralik(0,50).find(t => 14-3*t < -10)",
+    "sonuc": 9
+   }
+  },
+  {
+   "id": "esitsizlik-21",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Bir bilgi yarışmasında 20 soru vardır. Her doğru cevap 5 puan kazandırır, her yanlış cevap 2 puan kaybettirir. Yarışmacılar bütün soruları cevaplamak zorundadır. Finale kalmak için en az 65 puan gerekir.",
+   "kok": "Finale kalmak isteyen bir yarışmacı en az kaç soruyu doğru cevaplamalıdır?",
+   "sik": [
+    "13",
+    "14",
+    "16",
+    [
+     "15"
+    ]
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "65'i 5'e böldün; yanlış cevapların götürdüğü puan hesapta yok.",
+    "14 doğru 70 puan eder ama 6 yanlış 12 puan götürür, 58 kalır.",
+    "15 doğruyla tam 65 puan olur; \"en az 65\" bunu kabul eder.",
+    null
+   ],
+   "ipucu": [
+    "d doğru varsa kaç yanlış vardır?",
+    "5d − 2(20 − d) en az 65 olmalı."
+   ],
+   "cozum": [
+    "5d − 2(20 − d) ≥ 65",
+    "5d − 40 + 2d ≥ 65",
+    "7d ≥ 105",
+    "d ≥ 15"
+   ],
+   "sure": 90,
+   "kontrol": {
+    "ifade": "aralik(0,20).find(d => 5*d-2*(20-d) >= 65)",
+    "sonuc": 15
+   }
+  },
+  {
+   "id": "esitsizlik-22",
+   "rol": "kanit7",
+   "basamak": 4,
+   "metin": "Sevim, köy pazarında satmak için 50 kavanoz çilek reçeli yapmıştır. Bir kavanozun malzemesi 70 TL tutmuş, pazar yeri için de 240 TL ödemiştir. İlk 20 kavanozu 110 TL'den satacak, sonrakilerin fiyatını 90 TL'ye indirecektir. Satılmayan kavanozlar elinde kalsa da onların malzeme parasını harcamış durumdadır. Sevim, bütün giderleri çıktıktan sonra elinde en az 500 TL kazanç kalmasını istiyor.",
+   "kok": "Sevim en az kaç kavanoz reçel satmalıdır?",
+   "sik": [
+    [
+     "43"
+    ],
+    "42",
+    "39",
+    "23"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "42 kavanozda gelir 4180 TL, gereken 4240 TL; aşağı yuvarlama yetmez.",
+    "Bütün kavanozları 110 TL'den sattın; 20'den sonra fiyat 90 TL.",
+    "90 TL'den satılması gerekenleri buldun; ilk 20 kavanozu eklemedin."
+   ],
+   "ipucu": [
+    "Toplam gideri bul; satılmayan kavanozların malzemesi de gider.",
+    "İlk 20 kavanozun gelirini ayır, kalan tutarı 90 TL'lik satışlarla karşıla."
+   ],
+   "cozum": [
+    "Gider: 50 × 70 + 240 = 3740 TL",
+    "Gelir en az 3740 + 500 = 4240 TL olmalı",
+    "İlk 20 kavanoz: 20 × 110 = 2200 TL",
+    "2200 + 90k ≥ 4240 → 90k ≥ 2040 → k ≥ 22,6...",
+    "k en az 23, toplam 20 + 23 = 43 kavanoz"
+   ],
+   "sure": 150,
+   "kontrol": {
+    "ifade": "aralik(0,50).find(s => Math.min(s,20)*110+Math.max(s-20,0)*90-50*70-240 >= 500)",
+    "sonuc": 43
+   }
+  },
+  {
+   "id": "esitsizlik-23",
+   "rol": "kanit21",
+   "basamak": 2,
+   "kok": "10 − 3x ≥ −5 eşitsizliğini sağlayan pozitif tam sayıların toplamı kaçtır?",
+   "cevap": "15",
+   "ipucu": [
+    "−3'e bölerken yönü çevirmeyi düşün.",
+    "Sınır sayı dahil mi? Sonra 1'den başlayarak topla."
+   ],
+   "cozum": [
+    "−3x ≥ −15",
+    "x ≤ 5",
+    "1 + 2 + 3 + 4 + 5 = 15"
+   ],
+   "sure": 60,
+   "kontrol": {
+    "ifade": "aralik(1,50).filter(x => 10-3*x >= -5).reduce((a,b) => a+b,0)",
+    "sonuc": 15
+   }
+  },
+  {
+   "id": "esitsizlik-24",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Kaan bir koşu programına başlıyor. İlk hafta 5 km koşuyor, sonraki her hafta bir öncekinden 1,5 km fazla koşuyor.",
+   "kok": "Kaan bir haftada 16 km'den fazla koşmaya ilk kez kaçıncı haftada ulaşır?",
+   "sik": [
+    "8",
+    "11",
+    [
+     "9"
+    ],
+    "7"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "8, artış sayısıdır; ilk hafta artış olmadığından bir hafta kayar.",
+    "İlk haftadaki 5 km'yi hesaba katmadın: 16 ÷ 1,5 yaklaşık 10,7.",
+    null,
+    "7,3 artış gerekirken aşağı yuvarladın; 7. haftada 14 km koşuyor."
+   ],
+   "ipucu": [
+    "2. haftada bir, 3. haftada iki artış olmuştur. n. haftada kaç artış olur?",
+    "5 + 1,5(n − 1) ifadesi 16'dan büyük olmalı."
+   ],
+   "cozum": [
+    "5 + 1,5(n − 1) > 16",
+    "1,5(n − 1) > 11",
+    "n − 1 > 7,3...",
+    "n − 1 en az 8, yani 9. hafta",
+    "Kontrol: 8. hafta 15,5 km, 9. hafta 17 km"
+   ],
+   "sure": 85,
+   "kontrol": {
+    "ifade": "aralik(1,50).find(n => 5+1.5*(n-1) > 16)",
+    "sonuc": 9
+   }
+  },
+  {
+   "id": "esitsizlik-25",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Bir müzenin giriş ücreti 90 TL'dir. Yıllık kart alanlar karta bir kez 480 TL, sonra her girişte 20 TL ödüyor.",
+   "kok": "Kartın bir yılda toplamda daha ucuza gelmesi için müzeye en az kaç kez gidilmelidir?",
+   "sik": [
+    "6",
+    "5",
+    [
+     "7"
+    ],
+    "8"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Kartla girişte ödenen 20 TL'yi atladın: 480 ÷ 90 yaklaşık 5,3.",
+    "İki giriş ücretini topladın: 480 ÷ 110. Kartın her girişte sağladığı kazanç farktır.",
+    null,
+    "7 girişte kart 620 TL, kartsız 630 TL; kart zaten ucuzlamış oluyor."
+   ],
+   "ipucu": [
+    "z girişte iki seçeneğin toplamını ayrı ayrı yaz.",
+    "480 + 20z, 90z'den küçük olmalı."
+   ],
+   "cozum": [
+    "480 + 20z < 90z",
+    "480 < 70z",
+    "z > 6,8...",
+    "En az 7 giriş"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "aralik(0,100).find(z => 480+20*z < 90*z)",
+    "sonuc": 7
+   }
+  },
+  {
+   "id": "esitsizlik-26",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Düz bir cadde sayı doğrusu gibi düşünülmüş ve 0 noktası belediye binasına konmuştur; her birim 100 metredir. Caddede soldan sağa doğru sırasıyla fırın, okul ve park vardır. Fırın 3 − x, okul 5, park 2x − 1 noktasındadır. Üçü de farklı noktalardadır ve x bir tam sayıdır. Fırın ile park arasındaki uzaklık 2 kilometreden azdır.",
+   "kok": "x kaç farklı değer alabilir? (Şekil ölçekli değildir.)",
+   "sekil": "<svg viewBox='0 0 320 90'><line x1='10' y1='45' x2='310' y2='45' class='c-cizgi'/><polyline points='304,41 310,45 304,49' class='c-cizgi'/><circle cx='50' cy='45' r='5' class='c-dolu'/><circle cx='50' cy='45' r='2' class='c-vurgu'/><circle cx='150' cy='45' r='5' class='c-dolu'/><circle cx='150' cy='45' r='2' class='c-vurgu'/><circle cx='265' cy='45' r='5' class='c-dolu'/><circle cx='265' cy='45' r='2' class='c-vurgu'/><text x='50' y='30' class='c-yazi' font-size='13' text-anchor='middle'>Fırın</text><text x='150' y='30' class='c-yazi' font-size='13' text-anchor='middle'>Okul</text><text x='265' y='30' class='c-yazi' font-size='13' text-anchor='middle'>Park</text><text x='50' y='68' class='c-yazi' font-size='13' text-anchor='middle'>3 − x</text><text x='150' y='68' class='c-yazi' font-size='13' text-anchor='middle'>5</text><text x='265' y='68' class='c-yazi' font-size='13' text-anchor='middle'>2x − 1</text></svg>",
+   "sik": [
+    [
+     "4"
+    ],
+    "5",
+    "6",
+    "9"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Sınırlardan birini kattın; x = 3 iken park okulla aynı noktada, x = 8 iken uzaklık tam 2 km.",
+    "x = 3 ve x = 8 sınırlarını da saydın; metinde ikisi de dışarıda kalıyor.",
+    "Parkın okulun sağında olması şartını kullanmadın; x'i −1'den başlattın."
+   ],
+   "ipucu": [
+    "\"Soldan sağa\" sözünden iki eşitsizlik çıkar: 3 − x < 5 ve 5 < 2x − 1.",
+    "Fırın ile park arası (2x − 1) − (3 − x) birimdir; 2 km kaç birim eder?"
+   ],
+   "cozum": [
+    "Fırın okulun solunda: 3 − x < 5 → x > −2",
+    "Park okulun sağında: 5 < 2x − 1 → x > 3",
+    "Uzaklık: (2x − 1) − (3 − x) = 3x − 4 birim",
+    "2 km = 20 birim: 3x − 4 < 20 → x < 8",
+    "Üç şart birlikte: x = 4, 5, 6, 7",
+    "4 farklı değer"
+   ],
+   "sure": 150,
+   "kontrol": {
+    "ifade": "aralik(-50,50).filter(x => 3-x < 5 && 5 < 2*x-1 && (2*x-1)-(3-x) < 2000/100).length",
+    "sonuc": 4
+   }
+  },
+  {
+   "id": "esitsizlik-27",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Elektrikli bir aracın bataryası tam doluyken 60 birim enerji alıyor. Araç her 100 km'de 15 birim enerji harcıyor. Yola çıkarken batarya %90 doludur. Gidilecek yol 420 km'dir ve yolun tam ortasında bir şarj istasyonu vardır. İstasyondaki cihaz, bataryaya dakikada 1,5 birim enerji yüklüyor. Sürücü, yolun sonunda bataryada kapasitesinin en az %20'si kadar enerji kalmasını istiyor ve yalnız bu istasyonda bir kez şarj ediyor.",
+   "kok": "Araç istasyonda en az kaç dakika şarj edilmelidir?",
+   "sik": [
+    "6",
+    "10",
+    "8",
+    [
+     "14"
+    ]
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Yolu bitirmeye yetecek enerjiyi buldun; sonda kalması istenen %20'yi eklemedin.",
+    "Batarya tam dolu yola çıktı sandın; başlangıçta %90, yani 54 birim var.",
+    "Yalnız sonda kalacak 12 birimi yükledin; yol için eksik kalan 9 birim de gerekiyor.",
+    null
+   ],
+   "ipucu": [
+    "Başlangıçtaki enerjiyi, yolun harcadığı enerjiyi ve sonda kalması gerekeni birim olarak yaz.",
+    "Başlangıç − harcanan + yüklenen, en az 12 birim olmalı."
+   ],
+   "cozum": [
+    "Başlangıç: 60 × 0,90 = 54 birim",
+    "Yolun harcadığı: 4,2 × 15 = 63 birim",
+    "Sonda kalacak: 60 × 0,20 = 12 birim",
+    "54 − 63 + 1,5t ≥ 12",
+    "1,5t ≥ 21",
+    "t ≥ 14: en az 14 dakika"
+   ],
+   "sure": 150,
+   "kontrol": {
+    "ifade": "aralik(0,200).find(t => 540-42*15+15*t >= 120)",
+    "sonuc": 14
+   }
+  }
+ ]
+}

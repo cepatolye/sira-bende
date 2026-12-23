@@ -1,0 +1,1109 @@
+{
+ "id": "olasilik",
+ "ders": "matematik",
+ "ad": "Basit olayların olma olasılığı",
+ "soz": "Bu konu bitince olası durumları sayabilecek, bir olayın olma olasılığını kesirle yazabilecek ve hangi olayın daha olası olduğunu gösterebileceksin.",
+ "nerede": "Hava tahmininde, sigorta hesabında, kalite kontrolünde ve sağlık taramalarında olasılık kullanılır. Belirsiz bir durumda tahminini sayıya dökmeni sağlar.",
+ "onkosul": [],
+ "temel": [
+  {
+   "baslik": "Kesri sadeleştirme",
+   "metin": "Pay ile paydayı aynı sayıya bölersen kesrin değeri değişmez. İkisini de bölen en büyük sayıya bölersen kesir en sade hale gelir.",
+   "ornek": "{{12|30}} = {{2|5}} (ikisini de 6'ya böldük)"
+  },
+  {
+   "baslik": "Kesirleri karşılaştırma",
+   "metin": "Paydaları eşitle, sonra paylara bak. Paydalar aynıyken payı büyük olan kesir daha büyüktür.",
+   "ornek": "{{1|2}} = {{5|10}}, {{3|5}} = {{6|10}}; demek ki {{3|5}} daha büyük"
+  },
+  {
+   "baslik": "Kat, bölen, asal sayı",
+   "metin": "Sayı kartı sorularında uygun sayıları listelersin. Asal sayının yalnız iki pozitif böleni vardır: 1 ve kendisi. 1 asal değildir, 2 ise tek çift asaldır.",
+   "ornek": "20'ye kadar asallar: 2, 3, 5, 7, 11, 13, 17, 19"
+  }
+ ],
+ "hap": [
+  {
+   "baslik": "Olası durum",
+   "metin": "Bir deneyde çıkabilecek sonuçların her birine **olası durum** denir. Torbadan bilye çekerken her bilye ayrı bir olası durumdur; çünkü her birinin eline gelme şansı vardır.",
+   "ornek": "3 kırmızı, 2 mavi bilye → 5 olası durum",
+   "tuzak": "Renkleri sayıp \"2 durum var\" demek; oysa renk değil, bilye çekiyorsun."
+  },
+  {
+   "baslik": "Daha fazla, eşit, daha az",
+   "metin": "Aynı torbada hangi çeşitten çok varsa onun çekilme olasılığı **daha fazladır**. Sayıları aynıysa olasılıkları **eşittir**. Az olanın olasılığı **daha azdır**.",
+   "ornek": "6 elma, 4 armut, 4 ayva: elma en olası, armut ile ayva eşit",
+   "tuzak": "Farklı torbaları yalnız adede bakarak karşılaştırmak; toplam değişince oran da değişir."
+  },
+  {
+   "baslik": "Eşit şans: {{1|n}}",
+   "metin": "n tane olası durumun hepsi eşit şanslıysa her birinin olasılığı {{1|n}} olur. Tek bir belirli kart ya da kişi sorulduğunda bunu kullanırsın.",
+   "ornek": "25 kişilik sınıfta belirli bir öğrencinin seçilme olasılığı {{1|25}}",
+   "tuzak": "\"Ya seçilir ya seçilmez, {{1|2}}\" demek; bu iki sonuç eşit şanslı değildir."
+  },
+  {
+   "baslik": "Olasılık hesabı",
+   "metin": "Olasılık = ==istenen durum sayısı== bölü ==tüm durum sayısı==. Önce payda için hepsini say, sonra pay için yalnız sorulanı say, en son sadeleştir.",
+   "ornek": "4 sarı, 6 mor top: sarı olasılığı {{4|10}} = {{2|5}}",
+   "tuzak": "Paydaya tüm durumlar yerine istenmeyenleri yazmak: {{4|6}} yanlış, {{4|10}} doğru."
+  },
+  {
+   "baslik": "0 ile 1 arası",
+   "metin": "Olasılık en az 0, en çok 1 olabilir. Hiç gerçekleşemeyen olay **imkânsız** olaydır, olasılığı 0. Mutlaka gerçekleşen olay **kesin** olaydır, olasılığı 1.",
+   "ornek": "Yalnız mavi kalem olan kutudan mavi çekmek: 1, kırmızı çekmek: 0",
+   "tuzak": "{{5|4}} gibi 1'den büyük bir sonucu kabul etmek; pay ile payda yer değiştirmiş olabilir."
+  },
+  {
+   "baslik": "Olma ve olmama",
+   "metin": "Bir olay ya olur ya olmaz; bu yüzden iki olasılığın toplamı 1'dir. Olmama olasılığını bulmak için olma olasılığını 1'den çıkar.",
+   "ornek": "Olma {{3|8}} ise olmama 1 − {{3|8}} = {{5|8}}",
+   "tuzak": "Olmama olasılığını bulmak için kesri ters çevirmek."
+  }
+ ],
+ "gorsel": [
+  {
+   "baslik": "Olasılık cetveli",
+   "svg": "<svg viewBox='0 0 320 200'><line x1='30' y1='110' x2='290' y2='110' class='c-vurgu'/><line x1='30' y1='100' x2='30' y2='120' class='c-cizgi'/><line x1='95' y1='100' x2='95' y2='120' class='c-cizgi'/><line x1='160' y1='100' x2='160' y2='120' class='c-cizgi'/><line x1='225' y1='100' x2='225' y2='120' class='c-cizgi'/><line x1='290' y1='100' x2='290' y2='120' class='c-cizgi'/><text x='30' y='142' font-size='14' text-anchor='middle' class='c-yazi'>0</text><text x='95' y='142' font-size='14' text-anchor='middle' class='c-yazi'>1/4</text><text x='160' y='142' font-size='14' text-anchor='middle' class='c-yazi'>1/2</text><text x='225' y='142' font-size='14' text-anchor='middle' class='c-yazi'>3/4</text><text x='290' y='142' font-size='14' text-anchor='middle' class='c-yazi'>1</text><text x='12' y='85' font-size='13' text-anchor='start' class='c-yazi'>imkânsız</text><text x='160' y='85' font-size='13' text-anchor='middle' class='c-yazi'>eşit şans</text><text x='308' y='85' font-size='13' text-anchor='end' class='c-yazi'>kesin</text><text x='95' y='170' font-size='13' text-anchor='middle' class='c-yazi'>az olası</text><text x='225' y='170' font-size='13' text-anchor='middle' class='c-yazi'>çok olası</text></svg>",
+   "balon": [
+    {
+     "x": 9,
+     "y": 55,
+     "metin": "0: Bu olay hiçbir zaman gerçekleşmez."
+    },
+    {
+     "x": 50,
+     "y": 55,
+     "metin": "Ortada: Olması ile olmaması eşit olasılıklı."
+    },
+    {
+     "x": 91,
+     "y": 55,
+     "metin": "1: Bu olay mutlaka gerçekleşir."
+    },
+    {
+     "x": 80,
+     "y": 55,
+     "metin": "Sağa gittikçe olayın olma olasılığı artar."
+    }
+   ]
+  },
+  {
+   "baslik": "Torbayı kesre çevir",
+   "svg": "<svg viewBox='0 0 320 200'><rect x='50' y='20' width='220' height='95' class='c-cizgi'/><circle cx='78' cy='45' r='15' class='c-dolu'/><circle cx='119' cy='45' r='15' class='c-dolu'/><circle cx='160' cy='45' r='15' class='c-dolu'/><circle cx='201' cy='45' r='15' class='c-dolu'/><circle cx='242' cy='45' r='15' class='c-dolu'/><circle cx='78' cy='89' r='15' class='c-dolu2'/><circle cx='119' cy='89' r='15' class='c-dolu2'/><circle cx='160' cy='89' r='15' class='c-dolu2'/><circle cx='201' cy='89' r='15' class='c-dolu3'/><circle cx='242' cy='89' r='15' class='c-dolu3'/><text x='160' y='142' font-size='14' text-anchor='middle' class='c-yazi'>5 mavi · 3 sarı · 2 yeşil = 10 top</text><text x='160' y='172' font-size='13' text-anchor='middle' class='c-yazi'>mavi 5/10 · sarı 3/10 · yeşil 2/10</text></svg>",
+   "balon": [
+    {
+     "x": 50,
+     "y": 12,
+     "metin": "Payda: kutudaki topların hepsi, yani 10."
+    },
+    {
+     "x": 25,
+     "y": 22,
+     "metin": "5 mavi top: en olası renk mavi."
+    },
+    {
+     "x": 25,
+     "y": 45,
+     "metin": "3 sarı top: pay 3, payda yine 10."
+    },
+    {
+     "x": 76,
+     "y": 45,
+     "metin": "2 yeşil top: çekilme olasılığı en az."
+    },
+    {
+     "x": 50,
+     "y": 78,
+     "metin": "Üç olasılığı topla: 10/10, yani 1."
+    }
+   ]
+  }
+ ],
+ "kagit": [
+  {
+   "soru": "Bir kutuda 4 kırmızı, 6 mavi ve 5 yeşil kalem var. Kutudan rastgele alınan bir kalemin mavi olma olasılığı kaçtır?",
+   "satir": [
+    {
+     "yaz": "K: 4   M: 6   Y: 5",
+     "balon": "Verileri kısaltıp yan yana yaz."
+    },
+    {
+     "yaz": "Tümü: 4 + 6 + 5 = 15",
+     "balon": "Önce payda: her kalem bir olası durum."
+    },
+    {
+     "yaz": "İstenen: mavi → 6",
+     "balon": "Pay için yalnız sorulan rengi say."
+    },
+    {
+     "yaz": "{{6|15}}",
+     "balon": "İsteneni üste, tümünü alta yaz."
+    },
+    {
+     "yaz": "{{6|15}} = {{2|5}}",
+     "balon": "İkisini de 3'e böl, şıklarda sade hali olur."
+    }
+   ],
+   "sonuc": "{{2|5}}"
+  },
+  {
+   "soru": "1'den 20'ye kadar (1 ve 20 dahil) numaralanmış eş kartlardan biri rastgele çekiliyor. Kartın numarasının asal olma olasılığı kaçtır?",
+   "satir": [
+    {
+     "yaz": "Tüm kartlar: 20",
+     "balon": "1'den 20'ye, uçlar dahil 20 kart."
+    },
+    {
+     "yaz": "Asallar: 2, 3, 5, 7, 11, 13, 17, 19",
+     "balon": "Akıldan sayma, listele. 1 yok, 2 var."
+    },
+    {
+     "yaz": "İstenen: 8 kart",
+     "balon": "Listedekileri tek tek işaretleyerek say."
+    },
+    {
+     "yaz": "{{8|20}} = {{2|5}}",
+     "balon": "İkisini de 4'e böldük."
+    }
+   ],
+   "sonuc": "{{2|5}}"
+  },
+  {
+   "soru": "Bir torbada 6 sarı ve bir miktar mor bilye var. Rastgele çekilen bir bilyenin sarı olma olasılığı {{3|8}} olduğuna göre torbada kaç mor bilye vardır?",
+   "satir": [
+    {
+     "yaz": "{{6|T}} = {{3|8}}",
+     "balon": "Toplamı bilmiyoruz, ona T dedik."
+    },
+    {
+     "yaz": "3 → 6 : 2 ile çarpılmış",
+     "balon": "Payın nasıl değiştiğine bak."
+    },
+    {
+     "yaz": "T = 8 × 2 = 16",
+     "balon": "Payda da aynı sayıyla genişler."
+    },
+    {
+     "yaz": "Mor = 16 − 6 = 10",
+     "balon": "T bütün bilyeler; sarıları çıkar."
+    },
+    {
+     "yaz": "Kontrol: {{6|16}} = {{3|8}}",
+     "balon": "Bulduğunu yerine koyup doğrula."
+    }
+   ],
+   "sonuc": "10"
+  }
+ ],
+ "hata": [
+  {
+   "soru": "Bir kutuda 3 sarı ve 5 lacivert düğme var. Rastgele alınan düğmenin sarı olma olasılığı kaçtır?",
+   "satir": [
+    "Sarı düğme sayısı: 3",
+    "Lacivert düğme sayısı: 5",
+    "Olasılık = {{3|5}}"
+   ],
+   "yanlis": 2,
+   "neden": "Paydaya tüm düğmeler yazılmalıydı; burada yalnız lacivertler yazılmış.",
+   "dogrusu": "Tüm düğmeler 3 + 5 = 8 tane, olasılık {{3|8}}."
+  },
+  {
+   "soru": "1'den 12'ye kadar (1 ve 12 dahil) numaralı kartlardan biri rastgele çekiliyor. Numaranın 3'ün katı olma olasılığı kaçtır?",
+   "satir": [
+    "Tüm kartlar: 12",
+    "3'ün katları: 3, 6, 9",
+    "İstenen durum sayısı: 3",
+    "Olasılık = {{3|12}} = {{1|4}}"
+   ],
+   "yanlis": 1,
+   "neden": "12 sayısı da 3'ün katıdır ve kartların arasındadır; listenin son ucu unutulmuş.",
+   "dogrusu": "3'ün katları 3, 6, 9, 12 olur. 4 durum var, olasılık {{4|12}} = {{1|3}}."
+  },
+  {
+   "soru": "12 kız ve 18 erkek öğrencinin olduğu sınıftan rastgele bir öğrenci seçiliyor. Seçilen öğrencinin kız olmama olasılığı kaçtır?",
+   "satir": [
+    "Toplam: 12 + 18 = 30",
+    "Kız olma olasılığı: {{12|30}} = {{2|5}}",
+    "Kız olmama olasılığı: kesri ters çeviririm, {{5|2}}",
+    "{{5|2}} = 2,5"
+   ],
+   "yanlis": 2,
+   "neden": "Olmama olasılığı ters çevirerek değil, 1'den çıkararak bulunur. Üstelik olasılık 1'den büyük olamaz.",
+   "dogrusu": "1 − {{2|5}} = {{3|5}}. Sayarak da aynı: {{18|30}} = {{3|5}}."
+  }
+ ],
+ "soy": [
+  {
+   "cumle": [
+    {
+     "t": "Elif, yayla evinde ablasıyla reçel kavanozlarını rafa dizdi.",
+     "g": false
+    },
+    {
+     "t": "Rafta 8 vişne, 7 kayısı ve 5 incir reçeli var.",
+     "g": true
+    },
+    {
+     "t": "Kavanozların hepsi aynı boyda ve kâğıda sarılı, dıştan ayırt edilemiyor.",
+     "g": true
+    },
+    {
+     "t": "İncir reçelini geçen hafta anneannesi yapmıştı.",
+     "g": false
+    },
+    {
+     "t": "Elif raftan rastgele bir kavanoz alıyor.",
+     "g": true
+    },
+    {
+     "t": "Aldığı kavanozun kayısı reçeli olma olasılığı kaçtır?",
+     "g": true
+    }
+   ],
+   "asil": "20 kavanozun 7'si kayısıysa rastgele alınanın kayısı olma olasılığı kaçtır? ({{7|20}})"
+  },
+  {
+   "cumle": [
+    {
+     "t": "İlçe kütüphanesi cumartesi günleri de açık.",
+     "g": false
+    },
+    {
+     "t": "Yeni gelen kolide 40 kitap var; 16'sı öykü, kalanı roman.",
+     "g": true
+    },
+    {
+     "t": "Koli 14 kilogram geliyor.",
+     "g": false
+    },
+    {
+     "t": "Görevli koliden rastgele bir kitap seçip vitrine koyacak.",
+     "g": true
+    },
+    {
+     "t": "Vitrin girişin hemen solunda duruyor.",
+     "g": false
+    },
+    {
+     "t": "Seçilen kitabın roman olma olasılığı kaçtır?",
+     "g": true
+    }
+   ],
+   "asil": "40 kitabın 24'ü romansa rastgele seçilenin roman olma olasılığı kaçtır? ({{24|40}} = {{3|5}})"
+  }
+ ],
+ "sorular": [
+  {
+   "id": "olasilik-01",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "Bir kutuda 4 mavi, 3 sarı ve 2 yeşil toka var. Kutudan rastgele bir toka alınacak ve her tokanın alınma şansı eşit. Bu deneyde kaç olası durum vardır?",
+   "cevap": "9",
+   "ipucu": [
+    "Kutuda eline gelebilecek kaç ayrı toka var?",
+    "Renkleri değil, tokaları tek tek say."
+   ],
+   "cozum": [
+    "Her toka ayrı bir olası durumdur.",
+    "4 + 3 + 2 = 9"
+   ],
+   "sure": 35,
+   "kontrol": {
+    "ifade": "4+3+2",
+    "sonuc": 9
+   }
+  },
+  {
+   "id": "olasilik-02",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "Yüzleri 1'den 6'ya kadar numaralı bir küp yere atılıyor. Üst yüze gelen sayıyla ilgili hangi olay **kesin** olaydır?",
+   "sik": [
+    "7'den küçük bir sayı gelmesi",
+    "Tek sayı gelmesi",
+    "6 gelmesi",
+    "6'dan büyük bir sayı gelmesi"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "1, 3, 5 gelirse olur ama 2, 4, 6 gelirse olmaz; kesin değil.",
+    "Yalnız altı durumdan birinde olur; olası ama kesin değil.",
+    "Küpte böyle bir sayı yok; bu olay imkânsızdır."
+   ],
+   "ipucu": [
+    "Kesin olay, hangi yüz gelirse gelsin gerçekleşir.",
+    "Her olayı 1, 2, 3, 4, 5 ve 6 için tek tek dene."
+   ],
+   "cozum": [
+    "Gelebilecek sayılar: 1, 2, 3, 4, 5, 6",
+    "Hepsi 7'den küçüktür; olasılık {{6|6}} = 1, yani kesin olay."
+   ],
+   "sure": 35,
+   "kontrol": {
+    "ifade": "aralik(1,6).filter(x=>x<7).length/6",
+    "sonuc": 1
+   }
+  },
+  {
+   "id": "olasilik-03",
+   "rol": "yoklama",
+   "basamak": 2,
+   "kok": "1'den 30'a kadar (1 ve 30 dahil) numaralanmış eş kartlardan biri rastgele çekiliyor. Kartın numarasının 4'ün katı olma olasılığı {{a|30}} olduğuna göre a kaçtır?",
+   "cevap": "7",
+   "ipucu": [
+    "Payda verilmiş; senden yalnız istenen durumları saymanı istiyor.",
+    "4'ten başla, dörder dörder ilerle ve 30'u geçmeden dur."
+   ],
+   "cozum": [
+    "4'ün katları: 4, 8, 12, 16, 20, 24, 28",
+    "7 tane sayı var, a = 7."
+   ],
+   "sure": 50,
+   "kontrol": {
+    "ifade": "aralik(1,30).filter(x=>x%4===0).length",
+    "sonuc": 7
+   }
+  },
+  {
+   "id": "olasilik-04",
+   "rol": "yoklama",
+   "basamak": 3,
+   "metin": "Bir köy okulunun serasında 24 saksı fide var. Fidelerin 10'u domates, 8'i biber, kalanı patlıcan. Etiketler yağmurda silindiği için fideler birbirinden ayırt edilemiyor.",
+   "kok": "Yusuf rastgele bir saksı aldığında bunun patlıcan fidesi olma olasılığı kaçtır?",
+   "sik": [
+    "{{1|3}}",
+    "{{1|4}}",
+    "{{3|4}}",
+    "{{5|12}}"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Biber sayısını kullandı ({{8|24}}) ya da patlıcanı paydadan çıkardı ({{6|18}}).",
+    null,
+    "Patlıcan olmama olasılığını buldu: {{18|24}}.",
+    "Domates olma olasılığını buldu: {{10|24}}."
+   ],
+   "ipucu": [
+    "Önce patlıcan fidesi sayısını bul.",
+    "Payda seradaki bütün saksılardır."
+   ],
+   "cozum": [
+    "Patlıcan: 24 − 10 − 8 = 6",
+    "{{6|24}} = {{1|4}}"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "(24-10-8)/24",
+    "sonuc": 0.25
+   }
+  },
+  {
+   "id": "olasilik-05",
+   "rol": "yoklama",
+   "basamak": 4,
+   "metin": "Bir spor kulübünde 40 çocuk var ve her çocuk yalnız bir branşa kayıtlı: 14'ü basketbol, 10'u voleybol, 16'sı yüzme. Kayıt yenileme haftasında yüzmedeki bazı çocuklar voleybola geçiyor, başka değişiklik olmuyor. Bu geçişten sonra kulüpten rastgele seçilen bir çocuğun voleybolcu olma olasılığı ile basketbolcu olma olasılığı eşit oluyor.",
+   "kok": "Buna göre son durumda rastgele seçilen bir çocuğun yüzücü olma olasılığı kaçtır?",
+   "sik": [
+    "{{2|5}}",
+    "{{7|20}}",
+    "{{3|10}}",
+    "{{1|4}}"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Geçişten önceki yüzücü sayısını kullandı: {{16|40}}.",
+    "Son durumdaki voleybolcuların olasılığını buldu: {{14|40}}.",
+    null,
+    "Başlangıçtaki voleybolcuların olasılığını buldu: {{10|40}}."
+   ],
+   "ipucu": [
+    "Aynı grupta olasılıklar eşitse kişi sayıları da eşittir.",
+    "Voleybolun 14 olması için kaç çocuk geçmiş, yüzmede kaç kalmış?"
+   ],
+   "cozum": [
+    "Olasılıklar eşitse voleybolcu sayısı da 14 olmuştur.",
+    "Geçen çocuk: 14 − 10 = 4",
+    "Yüzmede kalan: 16 − 4 = 12, toplam yine 40",
+    "{{12|40}} = {{3|10}}"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "(16-(14-10))/40",
+    "sonuc": 0.3
+   }
+  },
+  {
+   "id": "olasilik-06",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "MERDİVEN kelimesinin her harfi ayrı bir karta yazılıyor ve eş kartlar kapalı olarak karıştırılıyor. Rastgele bir kart çekilirken her kartın şansı eşit. Bu deneyde kaç olası durum vardır?",
+   "cevap": "8",
+   "ipucu": [
+    "Harf çeşidini değil, kart sayısını düşün.",
+    "İki kartta E yazıyor; bunlar iki ayrı karttır."
+   ],
+   "cozum": [
+    "Kartlar: M, E, R, D, İ, V, E, N",
+    "8 kart, 8 olası durum."
+   ],
+   "sure": 35,
+   "kontrol": {
+    "ifade": "[...\"MERDİVEN\"].length",
+    "sonuc": 8
+   }
+  },
+  {
+   "id": "olasilik-07",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Aşağıdaki sayılardan hangisi bir olayın olma olasılığı **olamaz**?",
+   "sik": [
+    "0",
+    "1",
+    "{{3|7}}",
+    "{{5|4}}"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "İmkânsız olayın olasılığı 0'dır, yani olabilir.",
+    "Kesin olayın olasılığı 1'dir, yani olabilir.",
+    "Bu sayı 0 ile 1 arasındadır, olasılık olabilir.",
+    null
+   ],
+   "ipucu": [
+    "Olasılık hangi iki sayı arasında kalır?",
+    "İstenen durum sayısı, tüm durum sayısını geçebilir mi?"
+   ],
+   "cozum": [
+    "Olasılık en az 0, en çok 1 olur.",
+    "{{5|4}} sayısı 1'den büyüktür; istenen durum tümünden fazla olamaz."
+   ],
+   "sure": 35,
+   "kontrol": {
+    "ifade": "[0,1,3/7,5/4].filter(p=>p<0||p>1).join()",
+    "sonuc": "1.25"
+   }
+  },
+  {
+   "id": "olasilik-08",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Bir torbada 6 mor ve 9 turuncu bilye var. Rastgele çekilen bilyenin mor olma olasılığı ile turuncu olma olasılığının eşit olması için torbaya kaç mor bilye eklenmelidir?",
+   "cevap": "3",
+   "ipucu": [
+    "Aynı torbada iki rengin olasılığı ne zaman eşit olur?",
+    "Mor bilye sayısı turuncuya yetişmeli."
+   ],
+   "cozum": [
+    "Olasılıkların eşit olması için sayılar eşit olmalı.",
+    "9 − 6 = 3"
+   ],
+   "sure": 35,
+   "kontrol": {
+    "ifade": "aralik(0,20).find(e=>6+e===9)",
+    "sonuc": 3
+   }
+  },
+  {
+   "id": "olasilik-09",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "Bir sınıfta günlük görevleri dağıtmak için 8 eş bölmeli bir çark hazırlanıyor. Çark çevrildiğinde ok bir bölmenin içinde duruyor.",
+   "kok": "Şekildeki çark bir kez çevrildiğinde okun **sarı** bölmede durma olasılığı yüzde kaçtır?",
+   "sekil": "<svg viewBox='0 0 320 200'><path d='M160 100 L245.0 100.0 A85 85 0 0 1 220.1 160.1 Z' class='c-dolu2'/><text x='213.6' y='126.2' font-size='12' text-anchor='middle' class='c-yazi'>sarı</text><path d='M160 100 L220.1 160.1 A85 85 0 0 1 160.0 185.0 Z' class='c-dolu'/><text x='182.2' y='157.6' font-size='12' text-anchor='middle' class='c-yazi'>mavi</text><path d='M160 100 L160.0 185.0 A85 85 0 0 1 99.9 160.1 Z' class='c-dolu2'/><text x='137.8' y='157.6' font-size='12' text-anchor='middle' class='c-yazi'>sarı</text><path d='M160 100 L99.9 160.1 A85 85 0 0 1 75.0 100.0 Z' class='c-dolu3'/><text x='106.4' y='126.2' font-size='12' text-anchor='middle' class='c-yazi'>yeşil</text><path d='M160 100 L75.0 100.0 A85 85 0 0 1 99.9 39.9 Z' class='c-dolu2'/><text x='106.4' y='81.8' font-size='12' text-anchor='middle' class='c-yazi'>sarı</text><path d='M160 100 L99.9 39.9 A85 85 0 0 1 160.0 15.0 Z' class='c-dolu'/><text x='137.8' y='50.4' font-size='12' text-anchor='middle' class='c-yazi'>mavi</text><path d='M160 100 L160.0 15.0 A85 85 0 0 1 220.1 39.9 Z' class='c-dolu2'/><text x='182.2' y='50.4' font-size='12' text-anchor='middle' class='c-yazi'>sarı</text><path d='M160 100 L220.1 39.9 A85 85 0 0 1 245.0 100.0 Z' class='c-dolu'/><text x='213.6' y='81.8' font-size='12' text-anchor='middle' class='c-yazi'>mavi</text><line x1='160' y1='100' x2='176.8' y2='59.4' class='c-vurgu'/><circle cx='160' cy='100' r='5' class='c-dolu'/></svg>",
+   "cevap": "50",
+   "ipucu": [
+    "Bölmeler eş olduğuna göre her bölmenin şansı eşit.",
+    "Sarı bölmeleri say, 8'e böl, sonra paydayı 100 yap."
+   ],
+   "cozum": [
+    "Sarı bölme sayısı 4, tüm bölmeler 8.",
+    "{{4|8}} = {{1|2}} = {{50|100}}, yani yüzde 50."
+   ],
+   "sure": 50,
+   "kontrol": {
+    "ifade": "[\"s\",\"m\",\"s\",\"y\",\"s\",\"m\",\"s\",\"m\"].filter(r=>r===\"s\").length/8*100",
+    "sonuc": 50
+   }
+  },
+  {
+   "id": "olasilik-10",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "1'den 25'e kadar (1 ve 25 dahil) numaralanmış eş toplardan biri rastgele seçiliyor. Topun numarasının tam kare sayı olma olasılığı kaçtır?",
+   "sik": [
+    "{{4|25}}",
+    "{{1|5}}",
+    "{{12|25}}",
+    "{{2|25}}"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Uçlardaki tam karelerden birini unuttu; 1 = 1^{2} ve 25 = 5^{2} de sayılır.",
+    null,
+    "Tam kare sayıları çift sayılarla karıştırdı; 12 tane çift sayı var.",
+    "Yalnız çift olan tam kareleri, 4 ile 16'yı saydı."
+   ],
+   "ipucu": [
+    "Tam kare: bir doğal sayının kendisiyle çarpımı.",
+    "1 × 1, 2 × 2, 3 × 3 diye 25'e kadar listele."
+   ],
+   "cozum": [
+    "Tam kareler: 1, 4, 9, 16, 25",
+    "{{5|25}} = {{1|5}}"
+   ],
+   "sure": 50,
+   "kontrol": {
+    "ifade": "aralik(1,25).filter(x=>Number.isInteger(Math.sqrt(x))).length/25",
+    "sonuc": 0.2
+   }
+  },
+  {
+   "id": "olasilik-11",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "Bir kutuda 28 kalem var. Rastgele alınan bir kalemin kurşun kalem olma olasılığı {{2|7}} olduğuna göre kutuda kurşun kalem **olmayan** kaç kalem vardır?",
+   "cevap": "20",
+   "ipucu": [
+    "{{2|7}} kesrini paydası 28 olacak şekilde genişlet.",
+    "Bulduğun pay kurşun kalemlerin sayısı; soru kalanları istiyor."
+   ],
+   "cozum": [
+    "{{2|7}} = {{8|28}}, kurşun kalem 8 tane.",
+    "28 − 8 = 20"
+   ],
+   "sure": 50,
+   "kontrol": {
+    "ifade": "28-28*2/7",
+    "sonuc": 20
+   }
+  },
+  {
+   "id": "olasilik-12",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Hasan Dede kümesten 18 beyaz ve 12 kahverengi yumurta topladı. Taşırken 3 beyaz yumurta çatladı; onları ayırıp kalanları bir sepete koydu.",
+   "kok": "Sepetten rastgele alınan bir yumurtanın kahverengi olma olasılığı kaçtır?",
+   "sik": [
+    "{{4|9}}",
+    "{{2|5}}",
+    "{{5|9}}",
+    "{{4|5}}"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Çatlayan yumurtaları toplamdan çıkarmadı: {{12|30}}.",
+    "Beyaz yumurtanın olasılığını buldu: {{15|27}}.",
+    "Kahverengiyi tümüne değil, beyazlara böldü: {{12|15}}."
+   ],
+   "ipucu": [
+    "Sepete giren yumurtaları yeniden say.",
+    "Kahverengi sayısı değişmedi ama toplam değişti."
+   ],
+   "cozum": [
+    "Beyaz: 18 − 3 = 15",
+    "Sepetteki toplam: 15 + 12 = 27",
+    "{{12|27}} = {{4|9}}"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "12/(18-3+12)",
+    "sonuc": 0.4444444444444444
+   }
+  },
+  {
+   "id": "olasilik-13",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Bir ortaokulda kulüplere kayıtlı öğrenci sayıları şöyle: satranç 12, tiyatro 9, robotik 15, bahçe 9. Her öğrenci yalnız bir kulüpte. Belediyenin düzenlediği geziye götürülmek üzere bu öğrencilerden biri rastgele seçilecek.",
+   "kok": "Buna göre hangi ifade doğrudur?",
+   "sik": [
+    "Seçilen öğrencinin robotik kulübünden olma olasılığı {{1|2}}'dir.",
+    "Seçilen öğrencinin satranç kulübünden olma olasılığı, robotik kulübünden olma olasılığından fazladır.",
+    "Seçilen öğrencinin tiyatro kulübünden olma olasılığı ile bahçe kulübünden olma olasılığı eşittir.",
+    "Dört kulüp olduğu için her kulübün olasılığı {{1|4}}'tür."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "15 öğrenci en kalabalık kulüp ama toplam 45; olasılık {{15|45}} = {{1|3}}.",
+    "Satrançta 12, robotikte 15 öğrenci var; robotik daha olası.",
+    null,
+    "Kulüp değil öğrenci seçiliyor; kulüplerin öğrenci sayıları farklı."
+   ],
+   "ipucu": [
+    "Seçilen şey kulüp mü, öğrenci mi?",
+    "Toplam öğrenci sayısını bulup dört olasılığı aynı paydayla yaz."
+   ],
+   "cozum": [
+    "Toplam: 12 + 9 + 15 + 9 = 45",
+    "Olasılıklar: satranç {{12|45}}, tiyatro {{9|45}}, robotik {{15|45}}, bahçe {{9|45}}",
+    "Tiyatro ile bahçe eşittir."
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "(t=>9/t===9/t&&15/t!==1/2&&12/t<15/t&&12/t!==1/4)(12+9+15+9)",
+    "sonuc": true
+   }
+  },
+  {
+   "id": "olasilik-14",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Nehir, 30 gün süren bir ayın her gününü eş kâğıtlara yazıp bir kavanoza atıyor. Bu ayın 1'i cumartesi günü. Kavanozdan rastgele bir kâğıt çekip o gün dedesini ziyaret edecek.",
+   "kok": "Çekilen günün hafta sonuna (cumartesi ya da pazar) denk gelme olasılığı kaçtır?",
+   "sik": [
+    "{{2|7}}",
+    "{{4|15}}",
+    "{{3|10}}",
+    "{{1|3}}"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Haftadaki oranı kullandı; 30 gün tam hafta olmadığı için bu ayda oran farklı.",
+    "Ayda dört hafta sonu var diye düşündü: {{8|30}}. Bu ayda beş tane var.",
+    "Son pazarı, ayın 30'unu saymadı: {{9|30}}.",
+    null
+   ],
+   "ipucu": [
+    "Cumartesiler 1'den başlayıp yedişer yedişer artar.",
+    "Pazarları da ayrı listele ve ayın 30'una kadar git."
+   ],
+   "cozum": [
+    "Cumartesiler: 1, 8, 15, 22, 29 → 5 gün",
+    "Pazarlar: 2, 9, 16, 23, 30 → 5 gün",
+    "{{10|30}} = {{1|3}}"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "aralik(1,30).filter(g=>g%7===1||g%7===2).length/30",
+    "sonuc": 0.3333333333333333
+   }
+  },
+  {
+   "id": "olasilik-15",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Boyutları 48 cm ve 60 cm olan dikdörtgen biçimindeki kartonun dört kenarı boyunca, yalnız ön yüzüne ince bir renkli şerit yapıştırılıyor. Karton daha sonra hiç parça artmayacak biçimde, kenar uzunluğu santimetre cinsinden tam sayı olan **en büyük** eş karelere kesiliyor. Kareler bir torbaya konup karıştırılıyor.",
+   "kok": "Torbadan rastgele alınan bir karenin hiçbir kenarında şerit **olmama** olasılığı kaçtır?",
+   "sekil": "<svg viewBox='0 0 320 200'><rect x='65' y='28' width='190' height='152' class='c-dolu'/><rect x='65' y='28' width='190' height='152' class='c-vurgu'/><text x='160' y='20' font-size='14' text-anchor='middle' class='c-yazi'>60 cm</text><text x='58' y='109' font-size='14' text-anchor='end' class='c-yazi'>48 cm</text></svg>",
+   "sik": [
+    "{{7|10}}",
+    "{{3|10}}",
+    "{{1|5}}",
+    "{{1|2}}"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Şerit olan karelerin olasılığını buldu: {{14|20}}.",
+    null,
+    "Yalnız köşedeki 4 kareyi, yani iki kenarı şeritli olanları saydı.",
+    "Tam bir kenarı şeritli olan 10 kareyi saydı."
+   ],
+   "ipucu": [
+    "En büyük kare için 48 ile 60'ın en büyük ortak bölenini bul.",
+    "Kareleri satır ve sütun olarak çiz; şeride değmeyenler iç bölgede kalır."
+   ],
+   "cozum": [
+    "EBOB(48, 60) = 12, karelerin kenarı 12 cm.",
+    "48 ÷ 12 = 4 sıra, 60 ÷ 12 = 5 sütun: 20 kare",
+    "İç bölgede (4 − 2) × (5 − 2) = 6 kare kalır.",
+    "{{6|20}} = {{3|10}}"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "(e=>(48/e-2)*(60/e-2)/((48/e)*(60/e)))(ebob(48,60))",
+    "sonuc": 0.3
+   }
+  },
+  {
+   "id": "olasilik-16",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Bir okulun bahçesine çam, meşe ve ceviz olmak üzere toplam 60 fidan dikildi. O gün fidanlardan rastgele biri seçilseydi çam olma olasılığı {{1|4}}, meşe olma olasılığı {{2|5}} olacaktı. Kışın 3 çam ve 5 meşe fidanı kurudu. Kuruyan her fidan söküldü ve yerine birer ceviz fidanı dikildi.",
+   "kok": "Son durumda bahçeden rastgele seçilen bir fidanın ceviz olma olasılığı kaçtır?",
+   "sik": [
+    "{{29|60}}",
+    "{{7|20}}",
+    "{{29|52}}",
+    "{{21|52}}"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Baştaki ceviz sayısını kullandı, yeni dikilenleri eklemedi: {{21|60}}.",
+    "Kuruyanları toplamdan çıkardı ama yerlerine dikilenleri toplama katmadı.",
+    "Kuruyanları çıkardı, yeni dikilen 8 cevizi hiç hesaba katmadı."
+   ],
+   "ipucu": [
+    "Önce ilk günkü çam, meşe ve ceviz sayılarını bul.",
+    "Sökülen her fidanın yerine yenisi dikildi; toplam değişti mi?"
+   ],
+   "cozum": [
+    "Çam: 60 × {{1|4}} = 15, meşe: 60 × {{2|5}} = 24",
+    "Ceviz: 60 − 15 − 24 = 21",
+    "Yeni dikilen ceviz: 3 + 5 = 8, ceviz toplamı 29",
+    "Toplam fidan yine 60: {{29|60}}"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "(60-60/4-60*2/5+3+5)/60",
+    "sonuc": 0.48333333333333334
+   }
+  },
+  {
+   "id": "olasilik-17",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Birinci kutuda 8 kırmızı ve 12 mavi bilye, ikinci kutuda 5 kırmızı ve 6 mavi bilye var. Birinci kutudan bir miktar **mavi** bilye alınıp ikinci kutuya konuyor. Bu işlemden sonra birinci kutudan rastgele çekilecek bir bilyenin kırmızı olma olasılığı {{1|2}} oluyor.",
+   "kok": "Buna göre son durumda ikinci kutudan rastgele çekilen bir bilyenin mavi olma olasılığı kaçtır?",
+   "sik": [
+    "{{6|11}}",
+    "{{10|11}}",
+    "{{1|3}}",
+    "{{2|3}}"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "İkinci kutunun ilk halini kullandı; gelen bilyeleri eklemedi.",
+    "Gelen bilyeleri mavilere ekledi ama kutunun toplamına eklemedi.",
+    "Son durumda kırmızı olma olasılığını buldu: {{5|15}}.",
+    null
+   ],
+   "ipucu": [
+    "Birinci kutuda olasılık {{1|2}} ise mavi sayısı kırmızıya eşittir.",
+    "Kaç mavi taşındığını bul; ikinci kutunun hem mavisi hem toplamı artar."
+   ],
+   "cozum": [
+    "Birinci kutuda kırmızı 8, demek ki mavi de 8 kaldı.",
+    "Taşınan mavi: 12 − 8 = 4",
+    "İkinci kutu: 6 + 4 = 10 mavi, 5 kırmızı, toplam 15",
+    "{{10|15}} = {{2|3}}"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "(t=>(6+t)/(5+6+t))(12-8)",
+    "sonuc": 0.6666666666666666
+   }
+  },
+  {
+   "id": "olasilik-18",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "Bir sınıftan rastgele seçilen öğrencinin gözlüklü olma olasılığı 0,25'tir. Seçilen öğrencinin gözlüklü **olmama** olasılığı yüzde kaçtır?",
+   "cevap": "75",
+   "ipucu": [
+    "Olma ve olmama olasılıklarının toplamı kaçtır?",
+    "1'den 0,25 çıkar, sonra yüzdeye çevir."
+   ],
+   "cozum": [
+    "1 − 0,25 = 0,75",
+    "0,75 = {{75|100}}, yani yüzde 75."
+   ],
+   "sure": 50,
+   "kontrol": {
+    "ifade": "(1-0.25)*100",
+    "sonuc": 75
+   }
+  },
+  {
+   "id": "olasilik-19",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "Bir yüzme havuzunun soyunma odasında 10'dan 19'a kadar (10 ve 19 dahil) numaralı dolaplar var. Görevli rastgele bir dolabın anahtarını veriyor. Dolap numarasının asal sayı olma olasılığı kaçtır?",
+   "sik": [
+    "{{1|2}}",
+    "{{4|9}}",
+    "{{2|5}}",
+    "{{3|10}}"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Bütün tek sayıları asal saydı; 15 = 3 × 5 asal değildir.",
+    "Dolapları 19 − 10 = 9 diye saydı; uçlar dahil 10 dolap var.",
+    null,
+    "Asallardan birini listeye almadı; 11, 13, 17 ve 19 asaldır."
+   ],
+   "ipucu": [
+    "Dolapları tek tek yaz: 10, 11, 12, …, 19.",
+    "Yalnız 1'e ve kendisine bölünenleri işaretle."
+   ],
+   "cozum": [
+    "Tüm dolaplar: 10 tane",
+    "Asallar: 11, 13, 17, 19 → 4 tane",
+    "{{4|10}} = {{2|5}}"
+   ],
+   "sure": 50,
+   "kontrol": {
+    "ifade": "(d=>d.filter(asalMi).length/d.length)(aralik(10,19))",
+    "sonuc": 0.4
+   }
+  },
+  {
+   "id": "olasilik-20",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Sabah seferindeki bir belediye otobüsünde 20'si öğrenci, 30'u yetişkin 50 yolcu var. Öğrencilerin 8'i, yetişkinlerin 6'sı ayakta; diğer yolcular oturuyor. Otobüs firması anket için yolculardan birini rastgele seçiyor.",
+   "kok": "Seçilen yolcunun **oturan bir yetişkin** olma olasılığı kaçtır?",
+   "sik": [
+    "{{12|25}}",
+    "{{3|5}}",
+    "{{4|5}}",
+    "{{18|25}}"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Ayakta olanları ayırmadan bütün yetişkinleri saydı: {{30|50}}.",
+    "Seçim 50 yolcu arasından yapılıyor; paydaya yalnız yetişkinleri yazdı.",
+    "Oturan herkesi saydı: {{36|50}}. Öğrenciler istenmiyor."
+   ],
+   "ipucu": [
+    "Kaç yetişkin oturuyor?",
+    "Seçim bütün yolcular arasından yapılıyor, payda 50."
+   ],
+   "cozum": [
+    "Oturan yetişkin: 30 − 6 = 24",
+    "{{24|50}} = {{12|25}}"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "(30-6)/50",
+    "sonuc": 0.48
+   }
+  },
+  {
+   "id": "olasilik-21",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Defne, sınava girerken masadaki dört kalem kutusundan birine bakmadan elini uzatıp tek bir kalem alacak. Kutularda mavi ve siyah kalemler var. Defne mavi kalem istiyor.",
+   "kok": "Hangi kutuyu seçerse mavi kalem alma olasılığı en fazla olur?",
+   "sik": [
+    "8 mavi, 6 siyah kalem olan kutu",
+    "7 mavi, 5 siyah kalem olan kutu",
+    "5 mavi, 5 siyah kalem olan kutu",
+    "3 mavi, 2 siyah kalem olan kutu"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "En çok mavi burada ama toplam da çok: {{8|14}} = {{4|7}}, yaklaşık 0,57.",
+    "Mavi siyahtan 2 fazla diye seçti; fark değil oran önemli: {{7|12}}, yaklaşık 0,58.",
+    "Mavi sayısı 3'ten fazla ama olasılık {{5|10}} = {{1|2}}.",
+    null
+   ],
+   "ipucu": [
+    "Yalnız mavi sayısına bakmak yetmez, toplam da önemli.",
+    "Her kutu için mavi bölü toplam kesrini yazıp karşılaştır."
+   ],
+   "cozum": [
+    "3 mavi 2 siyah: {{3|5}} = 0,6",
+    "8 mavi 6 siyah: {{8|14}} ≈ 0,57",
+    "7 mavi 5 siyah: {{7|12}} ≈ 0,58",
+    "5 mavi 5 siyah: {{5|10}} = 0,5",
+    "En büyüğü {{3|5}}."
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "[[3,2],[8,6],[7,5],[5,5]].sort((a,b)=>b[0]/(b[0]+b[1])-a[0]/(a[0]+a[1]))[0].join(\"-\")",
+    "sonuc": "3-2"
+   }
+  },
+  {
+   "id": "olasilik-22",
+   "rol": "kanit7",
+   "basamak": 4,
+   "metin": "6 katlı bir apartmanın her katında 4 daire var. Daireler 1. kattan başlanarak sırayla numaralanmış: 1. katta 1, 2, 3, 4; 2. katta 5, 6, 7, 8; diğer katlarda da aynı düzen sürüyor. Her katta numarası en büyük olan daire kuzeye bakıyor, diğerleri bakmıyor. 3. kat ve üzerindeki dairelerin balkonu var, alttakilerin yok. Yönetici, su sayacı kontrolü için bir daireyi rastgele seçiyor.",
+   "kok": "Seçilen dairenin **çift numaralı**, **balkonlu** ve **kuzeye bakmayan** bir daire olma olasılığı kaçtır?",
+   "sik": [
+    "{{1|3}}",
+    "{{1|6}}",
+    "{{1|4}}",
+    "{{1|8}}"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Kuzeye bakan daireleri elemedi: 9 ile 24 arasında 8 çift sayı var.",
+    null,
+    "Balkon şartını atladı ya da paydaya yalnız balkonlu daireleri yazdı.",
+    "3. katı balkonsuz saydı; \"3. kat ve üzeri\" 3. katı da içerir."
+   ],
+   "ipucu": [
+    "Balkonlu daireler hangi numaradan başlıyor?",
+    "Kuzeye bakanlar 4'ün katları; çift olup 4'ün katı olmayanları listele."
+   ],
+   "cozum": [
+    "Toplam: 6 × 4 = 24 daire",
+    "Balkonlular 3. kattan başlar: 9, 10, …, 24",
+    "Çift olanlar: 10, 12, 14, 16, 18, 20, 22, 24",
+    "Kuzeye bakanlar (12, 16, 20, 24) elenir: 10, 14, 18, 22 kalır",
+    "{{4|24}} = {{1|6}}"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "aralik(1,24).filter(d=>d%2===0&&Math.ceil(d/4)>=3&&d%4!==0).length/24",
+    "sonuc": 0.16666666666666666
+   }
+  },
+  {
+   "id": "olasilik-23",
+   "rol": "kanit21",
+   "basamak": 2,
+   "kok": "Bir spor malzemesi sepetinde 5 turuncu top ile başka renklerde toplar var. Rastgele alınan bir topun turuncu olma olasılığı {{1|6}} olduğuna göre sepette turuncu **olmayan** kaç top vardır?",
+   "cevap": "25",
+   "ipucu": [
+    "{{1|6}} kesrini payı 5 olacak şekilde genişlet.",
+    "Payda bütün toplar; turuncuları çıkarmayı unutma."
+   ],
+   "cozum": [
+    "{{1|6}} = {{5|30}}, sepette 30 top var.",
+    "30 − 5 = 25"
+   ],
+   "sure": 50,
+   "kontrol": {
+    "ifade": "5*6-5",
+    "sonuc": 25
+   }
+  },
+  {
+   "id": "olasilik-24",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Bir coğrafya panosu için KARADENİZ kelimesinin her harfi ayrı bir mıknatısa yazılıyor. Aynı boydaki mıknatısların hepsi bir torbaya konuyor ve torbadan biri rastgele alınıyor.",
+   "kok": "Alınan mıknatısın üzerinde **ünlü** harf olma olasılığı kaçtır?",
+   "sik": [
+    "{{1|3}}",
+    "{{5|9}}",
+    "{{4|9}}",
+    "{{4|5}}"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "İki tane A mıknatısını bir kez saydı: {{3|9}}.",
+    "Ünsüz harfleri saydı: K, R, D, N, Z.",
+    null,
+    "Ünlüleri tüm mıknatıslara değil, ünsüzlere böldü."
+   ],
+   "ipucu": [
+    "Harf çeşidini değil, mıknatısları say.",
+    "A harfi iki mıknatısta var; ikisi de sayılır."
+   ],
+   "cozum": [
+    "Mıknatıslar: K, A, R, A, D, E, N, İ, Z → 9 tane",
+    "Ünlüler: A, A, E, İ → 4 tane",
+    "Olasılık {{4|9}}"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "(h=>h.filter(x=>\"AEIİOÖUÜ\".includes(x)).length/h.length)([...\"KARADENİZ\"])",
+    "sonuc": 0.4444444444444444
+   }
+  },
+  {
+   "id": "olasilik-25",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Bir okulun koridorunda 48 dolap var. Yıl başında dolapların {{1|3}}'ü kullanılıyor, diğerleri boştu. Dönem ortasında gelen 8 yeni öğrencinin her birine boş dolaplardan biri verildi. Görevli, bakım için 48 dolaptan birini rastgele seçecek.",
+   "kok": "Seçilen dolabın **boş** olma olasılığı kaçtır?",
+   "sik": [
+    "{{1|2}}",
+    "{{2|3}}",
+    "{{1|3}}",
+    "{{1|6}}"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Yeni öğrencilerden önceki boş dolapları kullandı: {{32|48}}.",
+    "Yıl başında dolu olan dolapların olasılığını yazdı.",
+    "Yalnız yeni verilen dolapları saydı: {{8|48}}."
+   ],
+   "ipucu": [
+    "Yıl başında kaç dolap doluydu, kaçı boştu?",
+    "Yeni verilen 8 dolap artık boş değil."
+   ],
+   "cozum": [
+    "Yıl başında dolu: 48 ÷ 3 = 16, boş: 32",
+    "Yeni öğrencilerden sonra boş: 32 − 8 = 24",
+    "{{24|48}} = {{1|2}}"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "(48-48/3-8)/48",
+    "sonuc": 0.5
+   }
+  },
+  {
+   "id": "olasilik-26",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Bir okul takımının deposunda S, M ve L beden formalar var. M beden formaların sayısı S bedenlerin 2 katı, L beden formaların sayısı ise M bedenlerden 6 eksik. Depodan rastgele alınan bir formanın S beden olma olasılığı {{2|9}}. Turnuva öncesinde L beden formaların yarısı başka bir okula veriliyor.",
+   "kok": "Son durumda depodan rastgele alınan bir formanın M beden olma olasılığı kaçtır?",
+   "sik": [
+    "{{4|9}}",
+    "{{8|15}}",
+    "{{1|5}}",
+    "{{4|15}}"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Verilen formaları toplamdan çıkarmadı: {{24|54}}.",
+    null,
+    "Depoda kalan L bedenlerin olasılığını buldu: {{9|45}}.",
+    "Son durumda S beden olma olasılığını buldu: {{12|45}}."
+   ],
+   "ipucu": [
+    "S beden sayısına x de; M ve L'yi x ile yaz, toplamı bul.",
+    "{{x|5x − 6}} = {{2|9}} denkleminden x'i bul, sonra L'nin yarısını çıkar."
+   ],
+   "cozum": [
+    "S = x, M = 2x, L = 2x − 6; toplam 5x − 6",
+    "{{x|5x − 6}} = {{2|9}} → 9x = 10x − 12 → x = 12",
+    "S = 12, M = 24, L = 18; toplam 54",
+    "L'nin yarısı verildi: L = 9, toplam 45",
+    "{{24|45}} = {{8|15}}"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "(x=>2*x/(x+2*x+(2*x-6)/2))(aralik(4,200).find(x=>9*x===2*(5*x-6)))",
+    "sonuc": 0.5333333333333333
+   }
+  },
+  {
+   "id": "olasilik-27",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Resim öğretmeni, 36 eş kareden oluşan bir panonun karelerini şekildeki gibi 1'den 36'ya kadar numaralıyor. Öğrenciler önce numarası 3'ün katı olan bütün kareleri maviye boyuyor. Boya kuruyunca numarası 4'ün katı olan bütün kareleri sarıya boyuyorlar; sarı boya, altındaki maviyi tamamen kapatıyor.",
+   "kok": "Boyama bittikten sonra panodan rastgele seçilen bir karenin **mavi** görünme olasılığı kaçtır?",
+   "sekil": "<svg viewBox='0 0 320 190'><rect x='73' y='8' width='29' height='29' class='c-cizgi'/><text x='87.5' y='27' font-size='12' text-anchor='middle' class='c-yazi'>1</text><rect x='102' y='8' width='29' height='29' class='c-cizgi'/><text x='116.5' y='27' font-size='12' text-anchor='middle' class='c-yazi'>2</text><rect x='131' y='8' width='29' height='29' class='c-cizgi'/><text x='145.5' y='27' font-size='12' text-anchor='middle' class='c-yazi'>3</text><rect x='160' y='8' width='29' height='29' class='c-cizgi'/><text x='174.5' y='27' font-size='12' text-anchor='middle' class='c-yazi'>4</text><rect x='189' y='8' width='29' height='29' class='c-cizgi'/><text x='203.5' y='27' font-size='12' text-anchor='middle' class='c-yazi'>5</text><rect x='218' y='8' width='29' height='29' class='c-cizgi'/><text x='232.5' y='27' font-size='12' text-anchor='middle' class='c-yazi'>6</text><rect x='73' y='37' width='29' height='29' class='c-cizgi'/><text x='87.5' y='56' font-size='12' text-anchor='middle' class='c-yazi'>7</text><rect x='102' y='37' width='29' height='29' class='c-cizgi'/><text x='116.5' y='56' font-size='12' text-anchor='middle' class='c-yazi'>8</text><rect x='131' y='37' width='29' height='29' class='c-cizgi'/><text x='145.5' y='56' font-size='12' text-anchor='middle' class='c-yazi'>9</text><rect x='160' y='37' width='29' height='29' class='c-cizgi'/><text x='174.5' y='56' font-size='12' text-anchor='middle' class='c-yazi'>10</text><rect x='189' y='37' width='29' height='29' class='c-cizgi'/><text x='203.5' y='56' font-size='12' text-anchor='middle' class='c-yazi'>11</text><rect x='218' y='37' width='29' height='29' class='c-cizgi'/><text x='232.5' y='56' font-size='12' text-anchor='middle' class='c-yazi'>12</text><rect x='73' y='66' width='29' height='29' class='c-cizgi'/><text x='87.5' y='85' font-size='12' text-anchor='middle' class='c-yazi'>13</text><rect x='102' y='66' width='29' height='29' class='c-cizgi'/><text x='116.5' y='85' font-size='12' text-anchor='middle' class='c-yazi'>14</text><rect x='131' y='66' width='29' height='29' class='c-cizgi'/><text x='145.5' y='85' font-size='12' text-anchor='middle' class='c-yazi'>15</text><rect x='160' y='66' width='29' height='29' class='c-cizgi'/><text x='174.5' y='85' font-size='12' text-anchor='middle' class='c-yazi'>16</text><rect x='189' y='66' width='29' height='29' class='c-cizgi'/><text x='203.5' y='85' font-size='12' text-anchor='middle' class='c-yazi'>17</text><rect x='218' y='66' width='29' height='29' class='c-cizgi'/><text x='232.5' y='85' font-size='12' text-anchor='middle' class='c-yazi'>18</text><rect x='73' y='95' width='29' height='29' class='c-cizgi'/><text x='87.5' y='114' font-size='12' text-anchor='middle' class='c-yazi'>19</text><rect x='102' y='95' width='29' height='29' class='c-cizgi'/><text x='116.5' y='114' font-size='12' text-anchor='middle' class='c-yazi'>20</text><rect x='131' y='95' width='29' height='29' class='c-cizgi'/><text x='145.5' y='114' font-size='12' text-anchor='middle' class='c-yazi'>21</text><rect x='160' y='95' width='29' height='29' class='c-cizgi'/><text x='174.5' y='114' font-size='12' text-anchor='middle' class='c-yazi'>22</text><rect x='189' y='95' width='29' height='29' class='c-cizgi'/><text x='203.5' y='114' font-size='12' text-anchor='middle' class='c-yazi'>23</text><rect x='218' y='95' width='29' height='29' class='c-cizgi'/><text x='232.5' y='114' font-size='12' text-anchor='middle' class='c-yazi'>24</text><rect x='73' y='124' width='29' height='29' class='c-cizgi'/><text x='87.5' y='143' font-size='12' text-anchor='middle' class='c-yazi'>25</text><rect x='102' y='124' width='29' height='29' class='c-cizgi'/><text x='116.5' y='143' font-size='12' text-anchor='middle' class='c-yazi'>26</text><rect x='131' y='124' width='29' height='29' class='c-cizgi'/><text x='145.5' y='143' font-size='12' text-anchor='middle' class='c-yazi'>27</text><rect x='160' y='124' width='29' height='29' class='c-cizgi'/><text x='174.5' y='143' font-size='12' text-anchor='middle' class='c-yazi'>28</text><rect x='189' y='124' width='29' height='29' class='c-cizgi'/><text x='203.5' y='143' font-size='12' text-anchor='middle' class='c-yazi'>29</text><rect x='218' y='124' width='29' height='29' class='c-cizgi'/><text x='232.5' y='143' font-size='12' text-anchor='middle' class='c-yazi'>30</text><rect x='73' y='153' width='29' height='29' class='c-cizgi'/><text x='87.5' y='172' font-size='12' text-anchor='middle' class='c-yazi'>31</text><rect x='102' y='153' width='29' height='29' class='c-cizgi'/><text x='116.5' y='172' font-size='12' text-anchor='middle' class='c-yazi'>32</text><rect x='131' y='153' width='29' height='29' class='c-cizgi'/><text x='145.5' y='172' font-size='12' text-anchor='middle' class='c-yazi'>33</text><rect x='160' y='153' width='29' height='29' class='c-cizgi'/><text x='174.5' y='172' font-size='12' text-anchor='middle' class='c-yazi'>34</text><rect x='189' y='153' width='29' height='29' class='c-cizgi'/><text x='203.5' y='172' font-size='12' text-anchor='middle' class='c-yazi'>35</text><rect x='218' y='153' width='29' height='29' class='c-cizgi'/><text x='232.5' y='172' font-size='12' text-anchor='middle' class='c-yazi'>36</text></svg>",
+   "sik": [
+    "{{1|3}}",
+    "{{1|2}}",
+    "{{1|4}}",
+    "{{1|12}}"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Maviye boyanan 12 karenin hepsini saydı; üstü sarıyla kapananları çıkarmadı.",
+    "Hiç boyanmayan 18 karenin olasılığını buldu.",
+    null,
+    "İki kez boyanan 3 kareyi saydı; onlar sarı görünür."
+   ],
+   "ipucu": [
+    "Hem 3'ün hem 4'ün katı olan kareler en son hangi renkte kalır?",
+    "3'ün katlarını listele, içinden 12'nin katlarını çıkar."
+   ],
+   "cozum": [
+    "3'ün katları: 36 ÷ 3 = 12 kare mavi oldu.",
+    "Hem 3'ün hem 4'ün katı: 12, 24, 36 → 3 kare sarıya döndü.",
+    "Mavi görünen: 12 − 3 = 9",
+    "{{9|36}} = {{1|4}}"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "aralik(1,36).filter(x=>x%3===0&&x%4!==0).length/36",
+    "sonuc": 0.25
+   }
+  }
+ ]
+}

@@ -1,0 +1,1124 @@
+{
+ "id": "cebirsel",
+ "ders": "matematik",
+ "ad": "Cebirsel ifadeler ve özdeşlikler",
+ "soz": "Bu konu bitince cebirsel ifadeleri çarpabilecek, tam kare ve iki kare farkı özdeşliklerini şekille açıklayabilecek ve ifadeleri çarpanlarına ayırabileceksin.",
+ "nerede": "Bir bahçenin, kartonun ya da odanın ölçüsü değişince alanın nasıl değişeceğini tek ifadeyle görürsün. 52 × 48 gibi çarpımları da kâğıtsız yaparsın.",
+ "onkosul": [
+  "uslu"
+ ],
+ "temel": [
+  {
+   "baslik": "Benzer terimleri toplama",
+   "metin": "Harfi ve harfin üssü aynı olan terimler benzerdir. Yalnız benzer terimler toplanır ya da çıkarılır; katsayılar işlenir, harf aynı kalır.",
+   "ornek": "3x + 5x − 2 = 8x − 2"
+  },
+  {
+   "baslik": "Dağılma özelliği",
+   "metin": "Parantezin önündeki çarpan, içerideki her terimle ayrı ayrı çarpılır. İşaretleri de birlikte taşı.",
+   "ornek": "4·(x − 3) = 4x − 12"
+  },
+  {
+   "baslik": "Kare ve dikdörtgenin alanı",
+   "metin": "Dikdörtgenin alanı iki kenarın çarpımıdır. Kenarı x olan karenin alanı x·x = x^{2} olur. x^{2} ile 2x aynı şey değildir.",
+   "ornek": "x = 5 için x^{2} = 25, 2x = 10"
+  }
+ ],
+ "hap": [
+  {
+   "baslik": "Terim, katsayı, sabit terim",
+   "metin": "Artı ve eksiyle ayrılan parçalar **terim**, terimin sayı çarpanı **katsayıdır**. Harfsiz terime **sabit terim** denir. İşaret, önünde durduğu terime aittir.",
+   "ornek": "4x^{2} − 7x + 2: katsayılar 4, −7, 2; sabit terim 2",
+   "tuzak": "−7x teriminin katsayısını 7 yazmak; eksi de katsayının parçasıdır."
+  },
+  {
+   "baslik": "Her terim her terimle",
+   "metin": "İki parantezi çarparken birincinin her terimini ikincinin **her** terimiyle çarp. Sonra benzer terimleri topla. İki terimli iki parantezden dört çarpım çıkar.",
+   "ornek": "(x + 2)·(x + 5) = x^{2} + 5x + 2x + 10 = x^{2} + 7x + 10",
+   "tuzak": "Yalnız ilkleri ve sonları çarpıp x^{2} + 10 yazmak."
+  },
+  {
+   "baslik": "Tam kare: toplam",
+   "metin": "(a + b)^{2} = a^{2} + 2ab + b^{2}. Birincinin karesi, ikisinin çarpımının ==iki katı==, ikincinin karesi. Alan modelinde iki tane ab dikdörtgeni vardır.",
+   "ornek": "(x + 3)^{2} = x^{2} + 6x + 9",
+   "tuzak": "Ortadaki 2ab terimini unutup x^{2} + 9 yazmak."
+  },
+  {
+   "baslik": "Tam kare: fark",
+   "metin": "(a − b)^{2} = a^{2} − 2ab + b^{2}. Yalnız ortadaki terim eksidir. Sondaki b^{2} artıdır; çünkü iki eksinin çarpımı artı eder.",
+   "ornek": "(x − 5)^{2} = x^{2} − 10x + 25",
+   "tuzak": "Son terimi de eksi yapıp x^{2} − 10x − 25 yazmak."
+  },
+  {
+   "baslik": "İki kare farkı",
+   "metin": "a^{2} − b^{2} = (a − b)·(a + b). Aralarında eksi olan iki kare gördüğünde kareköklerini bul, bir farkını bir toplamını yaz.",
+   "ornek": "x^{2} − 49 = (x − 7)·(x + 7)",
+   "tuzak": "x^{2} − 49 ile (x − 7)^{2} ifadesini aynı sanmak."
+  },
+  {
+   "baslik": "Çarpanlara ayırma",
+   "metin": "Çarpmanın tersidir. Önce **ortak çarpanı** paranteze al. Sonra içeride tam kare ya da iki kare farkı var mı diye bak.",
+   "ornek": "3x^{2} − 12 = 3·(x^{2} − 4) = 3·(x − 2)·(x + 2)",
+   "tuzak": "Ortak çarpanı alıp durmak; parantezin içi hâlâ ayrılabiliyor olabilir."
+  }
+ ],
+ "gorsel": [
+  {
+   "baslik": "(a + b)^{2} neden üç terimli?",
+   "svg": "<svg viewBox='0 0 320 200'><rect x='80' y='30' width='105' height='105' class='c-dolu'/><rect x='185' y='30' width='55' height='105' class='c-dolu2'/><rect x='80' y='135' width='105' height='55' class='c-dolu2'/><rect x='185' y='135' width='55' height='55' class='c-dolu3'/><text x='132.5' y='22' font-size='14' text-anchor='middle' class='c-yazi'>a</text><text x='212.5' y='22' font-size='14' text-anchor='middle' class='c-yazi'>b</text><text x='68' y='87.5' font-size='14' text-anchor='middle' class='c-yazi'>a</text><text x='68' y='167.5' font-size='14' text-anchor='middle' class='c-yazi'>b</text><text x='132.5' y='87.5' font-size='14' text-anchor='middle' class='c-yazi'>a²</text><text x='212.5' y='87.5' font-size='14' text-anchor='middle' class='c-yazi'>ab</text><text x='132.5' y='167.5' font-size='14' text-anchor='middle' class='c-yazi'>ab</text><text x='212.5' y='167.5' font-size='14' text-anchor='middle' class='c-yazi'>b²</text></svg>",
+   "balon": [
+    {
+     "x": 41,
+     "y": 30,
+     "metin": "Büyük mavi kare: kenarı a, alanı a^{2}."
+    },
+    {
+     "x": 67,
+     "y": 30,
+     "metin": "Sarı dikdörtgen: kenarları a ve b, alanı ab."
+    },
+    {
+     "x": 30,
+     "y": 71,
+     "metin": "Aynı dikdörtgenden bir tane daha: toplam 2ab."
+    },
+    {
+     "x": 61,
+     "y": 71,
+     "metin": "Küçük yeşil kare: kenarı b, alanı b^{2}."
+    }
+   ]
+  },
+  {
+   "baslik": "a^{2} − b^{2} nasıl dikdörtgen olur?",
+   "svg": "<svg viewBox='0 0 320 200'><polygon points='24,50 88,50 88,86 24,86' class='c-dolu2'/><rect x='24' y='86' width='100' height='64' class='c-dolu'/><rect x='88' y='50' width='36' height='36' class='c-ince'/><text x='106' y='73' font-size='13' text-anchor='middle' class='c-yazi'>b²</text><text x='74' y='169' font-size='14' text-anchor='middle' class='c-yazi'>a</text><text x='13' y='105' font-size='14' text-anchor='middle' class='c-yazi'>a</text><text x='56' y='43' font-size='12' text-anchor='middle' class='c-yazi'>a − b</text><text x='136' y='73' font-size='13' text-anchor='middle' class='c-yazi'>b</text><rect x='168' y='86' width='100' height='64' class='c-dolu'/><rect x='268' y='86' width='36' height='64' class='c-dolu2'/><text x='218' y='169' font-size='14' text-anchor='middle' class='c-yazi'>a</text><text x='286' y='169' font-size='14' text-anchor='middle' class='c-yazi'>b</text><text x='163' y='122' font-size='12' text-anchor='end' class='c-yazi'>a − b</text><text x='236' y='76' font-size='13' text-anchor='middle' class='c-yazi'>a + b</text></svg>",
+   "balon": [
+    {
+     "x": 29.5,
+     "y": 28,
+     "metin": "Kenarı a olan kareden kenarı b olan kare kesildi."
+    },
+    {
+     "x": 17,
+     "y": 34,
+     "metin": "Sarı parçayı kesip çeviriyoruz: a − b'ye b."
+    },
+    {
+     "x": 90,
+     "y": 59,
+     "metin": "Sarı parça mavinin yanına tam oturur."
+    },
+    {
+     "x": 68,
+     "y": 59,
+     "metin": "Yeni dikdörtgenin alanı: (a + b)·(a − b)."
+    }
+   ]
+  }
+ ],
+ "kagit": [
+  {
+   "soru": "(2x + 3)^{2} ifadesinin açılımını bul.",
+   "satir": [
+    {
+     "yaz": "(2x + 3)^{2} = (2x + 3)·(2x + 3)",
+     "balon": "Kare, ifadenin kendisiyle çarpımı demek."
+    },
+    {
+     "yaz": "a = 2x,  b = 3",
+     "balon": "Hangisi a, hangisi b, önce onu yaz."
+    },
+    {
+     "yaz": "a^{2} = (2x)^{2} = 4x^{2}",
+     "balon": "2'nin de karesi alınır, 2x^{2} değil."
+    },
+    {
+     "yaz": "2ab = 2·2x·3 = 12x",
+     "balon": "Alan modelindeki iki eş dikdörtgen."
+    },
+    {
+     "yaz": "b^{2} = 3^{2} = 9",
+     "balon": "Köşedeki küçük karenin alanı."
+    },
+    {
+     "yaz": "4x^{2} + 12x + 9",
+     "balon": "Üç parçayı topla."
+    },
+    {
+     "yaz": "x = 1: 5^{2} = 25 ve 4 + 12 + 9 = 25",
+     "balon": "Bir sayı deneyip açılımını doğrula."
+    }
+   ],
+   "sonuc": "4x^{2} + 12x + 9"
+  },
+  {
+   "soru": "2x^{2} − 18 ifadesini çarpanlarına ayır.",
+   "satir": [
+    {
+     "yaz": "2x^{2} − 18 = 2·x^{2} − 2·9",
+     "balon": "İki terimde de 2 var mı, bak."
+    },
+    {
+     "yaz": "= 2·(x^{2} − 9)",
+     "balon": "Ortak çarpanı parantezin önüne al."
+    },
+    {
+     "yaz": "x^{2} − 9 = x^{2} − 3^{2}",
+     "balon": "İçeride iki kare farkı kaldı."
+    },
+    {
+     "yaz": "= 2·(x − 3)·(x + 3)",
+     "balon": "Bir fark, bir toplam; 2'yi unutma."
+    }
+   ],
+   "sonuc": "2·(x − 3)·(x + 3)"
+  },
+  {
+   "soru": "Kenarı (x + 5) metre olan kare bahçenin bir köşesinden kenarı 3 metre olan kare bir bölüm ayrılıyor. Kalan alanı çarpanlarına ayrılmış biçimde yaz.",
+   "satir": [
+    {
+     "yaz": "[çiz] büyük kare: x + 5, köşede küçük kare: 3",
+     "balon": "Önce şekli çiz, uzunlukları üstüne yaz."
+    },
+    {
+     "yaz": "Kalan = (x + 5)^{2} − 3^{2}",
+     "balon": "Büyük alandan küçük alanı çıkar."
+    },
+    {
+     "yaz": "a = x + 5,  b = 3",
+     "balon": "İki kare farkı; a bir parantez de olabilir."
+    },
+    {
+     "yaz": "(a − b) = x + 5 − 3 = x + 2",
+     "balon": "Birinci çarpan: fark."
+    },
+    {
+     "yaz": "(a + b) = x + 5 + 3 = x + 8",
+     "balon": "İkinci çarpan: toplam."
+    },
+    {
+     "yaz": "Kalan = (x + 2)·(x + 8)",
+     "balon": "Bu alan, kenarları bunlar olan dikdörtgene eşit."
+    }
+   ],
+   "sonuc": "(x + 2)·(x + 8)"
+  }
+ ],
+ "hata": [
+  {
+   "soru": "(x − 4)^{2} ifadesini açarak x = 6 için değerini bul.",
+   "satir": [
+    "(x − 4)^{2} = (x − 4)·(x − 4)",
+    "= x^{2} − 16",
+    "x = 6 için: 36 − 16",
+    "= 20"
+   ],
+   "yanlis": 1,
+   "neden": "Parantezler çarpılırken ortadaki −4x ve −4x terimleri unutulmuş, son terimin işareti de yanlış.",
+   "dogrusu": "x^{2} − 8x + 16 olmalı. x = 6 için 36 − 48 + 16 = 4. Kontrol: (6 − 4)^{2} = 2^{2} = 4."
+  },
+  {
+   "soru": "3x·(2x − 5) − 4x işleminin sonucunu bul.",
+   "satir": [
+    "3x·2x = 6x^{2}",
+    "3x·(−5) = −15x",
+    "−15x − 4x = −11x",
+    "Sonuç: 6x^{2} − 11x"
+   ],
+   "yanlis": 2,
+   "neden": "İkisi de eksi olan terimler birleşirken eksi büyür; burada 15'ten 4 çıkarılmış.",
+   "dogrusu": "−15x − 4x = −19x, sonuç 6x^{2} − 19x."
+  },
+  {
+   "soru": "16x^{2} − 9 ifadesini çarpanlarına ayır.",
+   "satir": [
+    "16x^{2} = (4x)^{2}",
+    "9 = 3^{2}",
+    "16x^{2} − 9 = (4x − 3)·(4x − 3)",
+    "= (4x − 3)^{2}"
+   ],
+   "yanlis": 2,
+   "neden": "İki kare farkında çarpanlardan biri fark, öteki toplamdır; burada ikisi de fark yazılmış.",
+   "dogrusu": "16x^{2} − 9 = (4x − 3)·(4x + 3)."
+  }
+ ],
+ "soy": [
+  {
+   "cumle": [
+    {
+     "t": "Muhtarlık, köy meydanına yeni bir oyun alanı yaptırıyor.",
+     "g": false
+    },
+    {
+     "t": "Oyun alanı, kenarı (x + 6) metre olan bir kare.",
+     "g": true
+    },
+    {
+     "t": "Karşısındaki çınar ağacı yaklaşık 80 yaşında.",
+     "g": false
+    },
+    {
+     "t": "Alanın bir köşesine kenarı 2 metre olan kare bir kum havuzu yapılacak.",
+     "g": true
+    },
+    {
+     "t": "İşlerin hafta sonuna kadar bitmesi bekleniyor.",
+     "g": false
+    },
+    {
+     "t": "Kum havuzu dışında kalan alanın çarpanlarına ayrılmış biçimi nedir?",
+     "g": true
+    }
+   ],
+   "asil": "(x + 6)^{2} − 2^{2} ifadesini çarpanlarına ayır: (x + 4)·(x + 8)"
+  },
+  {
+   "cumle": [
+    {
+     "t": "Selin ile kuzeni maket yarışması için karton kesiyor.",
+     "g": false
+    },
+    {
+     "t": "Kartonun kenarları 3x ve (x + 4) santimetre.",
+     "g": true
+    },
+    {
+     "t": "Kartonu kırtasiyeden 35 TL'ye almışlar.",
+     "g": false
+    },
+    {
+     "t": "Kartondan kenarı x santimetre olan bir kare kesip çıkarıyorlar.",
+     "g": true
+    },
+    {
+     "t": "Yarışmaya 14 grup katılıyor.",
+     "g": false
+    },
+    {
+     "t": "Geriye kalan kartonun alanı kaç santimetrekaredir?",
+     "g": true
+    }
+   ],
+   "asil": "3x·(x + 4) − x^{2} işleminin en sade hali nedir? (2x^{2} + 12x)"
+  }
+ ],
+ "sorular": [
+  {
+   "id": "cebirsel-01",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "3a − 8b + 5 ifadesinde b harfinin bulunduğu terimin katsayısı kaçtır?",
+   "cevap": "-8",
+   "ipucu": [
+    "Katsayı, harfin önündeki sayı çarpanıdır.",
+    "Terimin önündeki işareti de al."
+   ],
+   "cozum": [
+    "b'li terim: −8b",
+    "Katsayısı −8'dir."
+   ],
+   "sure": 35,
+   "kontrol": {
+    "ifade": "(f=>f(0,1)-f(0,0))((a,b)=>3*a-8*b+5)",
+    "sonuc": -8
+   }
+  },
+  {
+   "id": "cebirsel-02",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "Kısa kenarı x cm, uzun kenarı (x + 5) cm olan dikdörtgenin alanı kaç santimetrekaredir?",
+   "sik": [
+    "x^{2} + 5x",
+    "2x + 5",
+    "x^{2} + 5",
+    "4x + 10"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "İki kenarı çarpmak yerine topladı.",
+    "x'i yalnız ilk terimle çarptı, 5 ile çarpmadı.",
+    "Alan yerine çevreyi buldu."
+   ],
+   "ipucu": [
+    "Dikdörtgenin alanı nasıl bulunur?",
+    "x'i parantezin içindeki iki terimle de çarp."
+   ],
+   "cozum": [
+    "Alan = x·(x + 5)",
+    "= x^{2} + 5x"
+   ],
+   "sure": 35,
+   "kontrol": {
+    "ifade": "[2,3,7,11].every(x=>x*(x+5)===x*x+5*x)",
+    "sonuc": true
+   }
+  },
+  {
+   "id": "cebirsel-03",
+   "rol": "yoklama",
+   "basamak": 2,
+   "kok": "(x + 7)^{2} = x^{2} + kx + 49 özdeşliğinde k kaçtır?",
+   "cevap": "14",
+   "ipucu": [
+    "Tam kare açılımında ortadaki terim nasıl bulunur?",
+    "x ile 7'nin çarpımının iki katını al."
+   ],
+   "cozum": [
+    "2·x·7 = 14x",
+    "k = 14"
+   ],
+   "sure": 50,
+   "kontrol": {
+    "ifade": "(1+7)**2-1-49",
+    "sonuc": 14
+   }
+  },
+  {
+   "id": "cebirsel-04",
+   "rol": "yoklama",
+   "basamak": 3,
+   "metin": "Halil'in kenarı x metre olan kare biçiminde bir bostanı var. Komşusuyla sınırı düzeltirken bostanın bir kenarını 3 metre uzatıyor, ona komşu olan kenarı 3 metre kısaltıyor. Bostan artık dikdörtgen biçiminde (x > 3).",
+   "kok": "Bostanın alanı nasıl değişmiştir?",
+   "sik": [
+    "Değişmemiştir.",
+    "9 m^{2} azalmıştır.",
+    "9 m^{2} artmıştır.",
+    "6x m^{2} azalmıştır."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "3 eklenip 3 çıkınca alan aynı kalır sandı; aynı kalan alan değil, çevredir.",
+    null,
+    "Farkın büyüklüğünü buldu ama x^{2} − 9 ifadesinin x^{2}'den küçük olduğunu kaçırdı.",
+    "−3x ile +3x'in birbirini götürdüğünü görmedi."
+   ],
+   "ipucu": [
+    "Yeni alanı iki parantezin çarpımı olarak yaz.",
+    "(x + 3)·(x − 3) çarpımını x^{2} ile karşılaştır."
+   ],
+   "cozum": [
+    "İlk alan: x^{2}",
+    "Yeni alan: (x + 3)·(x − 3) = x^{2} − 9",
+    "Alan 9 m^{2} azalmıştır."
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "[4,5,10,25].every(x=>(x+3)*(x-3)-x*x===-9)",
+    "sonuc": true
+   }
+  },
+  {
+   "id": "cebirsel-05",
+   "rol": "yoklama",
+   "basamak": 4,
+   "metin": "Alanı (9x^{2} + 30x + 25) cm^{2} olan kare biçimindeki bir kartonun köşesinden, alanı 16 cm^{2} olan bir kare kesilip atılıyor. Kalan parça şekildeki kesikli çizgi boyunca kesiliyor ve iki parça, aralarında boşluk kalmadan ve üst üste gelmeden birleştirilerek bir **dikdörtgen** yapılıyor. (x pozitif bir sayıdır.)",
+   "kok": "Oluşan dikdörtgenin çevresi kaç santimetredir?",
+   "sekil": "<svg viewBox='0 0 320 180'><polygon points='85,15 185,15 185,65 235,65 235,165 85,165' class='c-dolu'/><rect x='185' y='15' width='50' height='50' class='c-ince'/><line x1='85' y1='65' x2='97' y2='65' class='c-vurgu'/><line x1='105' y1='65' x2='117' y2='65' class='c-vurgu'/><line x1='125' y1='65' x2='137' y2='65' class='c-vurgu'/><line x1='145' y1='65' x2='157' y2='65' class='c-vurgu'/><line x1='165' y1='65' x2='177' y2='65' class='c-vurgu'/><text x='210' y='45' font-size='12' text-anchor='middle' class='c-yazi'>16 cm²</text></svg>",
+   "sik": [
+    "6x + 10",
+    "12x + 4",
+    "12x + 20",
+    "12x + 36"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "İki kenarı topladı ama çevre için 2 ile çarpmadı.",
+    "Karenin çevresi olan 12x + 20'den, kesilen parçanın alanı 16'yı çıkardı.",
+    null,
+    "Kesilen karenin çevresi olan 16'yı karenin çevresine ekledi."
+   ],
+   "ipucu": [
+    "9x^{2} + 30x + 25 hangi ifadenin karesi? Büyük karenin kenarını bul.",
+    "Kalan alan iki kare farkıdır; dikdörtgenin kenarları bu farkın çarpanlarıdır."
+   ],
+   "cozum": [
+    "9x^{2} + 30x + 25 = (3x + 5)^{2}, büyük karenin kenarı 3x + 5",
+    "16 = 4^{2}, kesilen karenin kenarı 4",
+    "Kalan alan: (3x + 5)^{2} − 4^{2} = (3x + 1)·(3x + 9)",
+    "Kesip birleştirince kenarlar 3x + 1 ve 3x + 9 olur.",
+    "Çevre: 2·(3x + 1 + 3x + 9) = 12x + 20"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "[1,2,5,9].every(x=>{const k=Math.sqrt(9*x*x+30*x+25),c=Math.sqrt(16);return (k-c)*(k+c)===k*k-16&&2*((k-c)+(k+c))===12*x+20})",
+    "sonuc": true
+   }
+  },
+  {
+   "id": "cebirsel-06",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "4x^{2} − 6x + 1 + 2x^{2} ifadesi en sade biçimde yazıldığında kaç terimli olur?",
+   "cevap": "3",
+   "ipucu": [
+    "Benzer terimleri birleştir.",
+    "4x^{2} ile 2x^{2} tek terim olur."
+   ],
+   "cozum": [
+    "4x^{2} + 2x^{2} = 6x^{2}",
+    "6x^{2} − 6x + 1 ifadesi 3 terimlidir."
+   ],
+   "sure": 35,
+   "kontrol": {
+    "ifade": "Object.values([[\"xx\",4],[\"x\",-6],[\"1\",1],[\"xx\",2]].reduce((t,[h,k])=>({...t,[h]:(t[h]||0)+k}),{})).filter(k=>k!==0).length",
+    "sonuc": 3
+   }
+  },
+  {
+   "id": "cebirsel-07",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Şekildeki büyük kare, iki kare ve iki eş dikdörtgene ayrılmıştır. Büyük karenin alanı aşağıdakilerden hangisine eşittir?",
+   "sekil": "<svg viewBox='0 0 320 195'><rect x='85' y='30' width='110' height='110' class='c-dolu'/><rect x='195' y='30' width='40' height='110' class='c-dolu2'/><rect x='85' y='140' width='110' height='40' class='c-dolu2'/><rect x='195' y='140' width='40' height='40' class='c-dolu3'/><text x='140' y='22' font-size='14' text-anchor='middle' class='c-yazi'>x</text><text x='215' y='22' font-size='14' text-anchor='middle' class='c-yazi'>3</text><text x='73' y='90' font-size='14' text-anchor='middle' class='c-yazi'>x</text><text x='73' y='165' font-size='14' text-anchor='middle' class='c-yazi'>3</text></svg>",
+   "sik": [
+    "x^{2} + 9",
+    "x^{2} + 3x + 9",
+    "x^{2} + 6x + 6",
+    "x^{2} + 6x + 9"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Yalnız iki karenin alanını topladı, dikdörtgenleri saymadı.",
+    "İki dikdörtgenden yalnız birini saydı.",
+    "Küçük karenin alanını 3·3 yerine 3 + 3 aldı.",
+    null
+   ],
+   "ipucu": [
+    "Dört parçanın alanını tek tek yaz.",
+    "Dikdörtgenlerin her birinin alanı 3x; kaç tane var?"
+   ],
+   "cozum": [
+    "Parçalar: x^{2}, 3x, 3x ve 9",
+    "Toplam: x^{2} + 6x + 9"
+   ],
+   "sure": 35,
+   "kontrol": {
+    "ifade": "[2,3,7,11].every(x=>(x+3)**2===x*x+6*x+9)",
+    "sonuc": true
+   }
+  },
+  {
+   "id": "cebirsel-08",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "x^{2} − 25 = (x − 5)·(x + k) eşitliği her x sayısı için doğru olduğuna göre k kaçtır?",
+   "cevap": "5",
+   "ipucu": [
+    "25 hangi sayının karesidir?",
+    "İki kare farkında çarpanların biri fark, öteki toplamdır."
+   ],
+   "cozum": [
+    "x^{2} − 25 = x^{2} − 5^{2}",
+    "= (x − 5)·(x + 5), k = 5"
+   ],
+   "sure": 35,
+   "kontrol": {
+    "ifade": "(6*6-25)/(6-5)-6",
+    "sonuc": 5
+   }
+  },
+  {
+   "id": "cebirsel-09",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "(3x − 2)·(x + 4) işleminin sonucu aşağıdakilerden hangisidir?",
+   "sik": [
+    "3x^{2} − 8",
+    "3x^{2} + 10x − 8",
+    "3x^{2} + 14x − 8",
+    "3x^{2} + 10x + 2"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Yalnız ilk terimleri ve son terimleri çarptı, ortadakileri unuttu.",
+    null,
+    "−2·x çarpımının işaretini artı aldı: 12x + 2x.",
+    "Son terimde −2 ile 4'ü çarpmak yerine topladı."
+   ],
+   "ipucu": [
+    "Dört çarpım yapman gerekiyor.",
+    "3x'i iki terimle, sonra −2'yi iki terimle çarp; işaretlere bak."
+   ],
+   "cozum": [
+    "3x·x = 3x^{2}, 3x·4 = 12x",
+    "−2·x = −2x, −2·4 = −8",
+    "3x^{2} + 12x − 2x − 8 = 3x^{2} + 10x − 8"
+   ],
+   "sure": 50,
+   "kontrol": {
+    "ifade": "[2,3,7,11].every(x=>(3*x-2)*(x+4)===3*x*x+10*x-8)",
+    "sonuc": true
+   }
+  },
+  {
+   "id": "cebirsel-10",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "a + b = 12 ve a − b = 5 olduğuna göre a^{2} − b^{2} kaçtır?",
+   "cevap": "60",
+   "ipucu": [
+    "a ile b'yi tek tek bulman gerekmiyor.",
+    "a^{2} − b^{2} ifadesini çarpanlarına ayır."
+   ],
+   "cozum": [
+    "a^{2} − b^{2} = (a − b)·(a + b)",
+    "= 5·12 = 60"
+   ],
+   "sure": 50,
+   "kontrol": {
+    "ifade": "((12+5)/2)**2-((12-5)/2)**2",
+    "sonuc": 60
+   }
+  },
+  {
+   "id": "cebirsel-11",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "6x^{2} + 9x ifadesinin çarpanlarına ayrılmış biçimi aşağıdakilerden hangisidir?",
+   "sik": [
+    "3x·(2x + 3)",
+    "3x·(2x + 9)",
+    "6x·(x + 3)",
+    "3x·(2x^{2} + 3)"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "9x'i 3x'e bölmeyip katsayıyı olduğu gibi bıraktı.",
+    "9x terimi 6x'e tam bölünmez; açınca 6x^{2} + 18x çıkar.",
+    "6x^{2}'yi 3x'e bölerken x'in üssünü azaltmadı."
+   ],
+   "ipucu": [
+    "6 ile 9'un ortak böleni kaç, iki terimde ortak harf var mı?",
+    "İki terimi de 3x'e böl, bulduklarını paranteze yaz."
+   ],
+   "cozum": [
+    "Ortak çarpan: 3x",
+    "6x^{2} ÷ 3x = 2x, 9x ÷ 3x = 3",
+    "3x·(2x + 3)"
+   ],
+   "sure": 50,
+   "kontrol": {
+    "ifade": "[2,3,7,11].every(x=>6*x*x+9*x===3*x*(2*x+3))",
+    "sonuc": true
+   }
+  },
+  {
+   "id": "cebirsel-12",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Zeynep, kenarı x cm olan kare biçimindeki bir fotoğrafı çerçeveletiyor. Çerçevenin genişliği fotoğrafın dört yanında da 2 cm. Çerçeveci yalnız çerçeve bölümünün alanına göre fiyat veriyor.",
+   "kok": "Çerçeve bölümünün alanı kaç santimetrekaredir?",
+   "sekil": "<svg viewBox='0 0 320 190'><rect x='85' y='15' width='150' height='150' class='c-dolu2'/><rect x='105' y='35' width='110' height='110' class='c-dolu'/><text x='160' y='95' font-size='14' text-anchor='middle' class='c-yazi'>x</text><text x='95' y='95' font-size='12' text-anchor='middle' class='c-yazi'>2</text><text x='225' y='95' font-size='12' text-anchor='middle' class='c-yazi'>2</text><text x='160' y='30' font-size='12' text-anchor='middle' class='c-yazi'>2</text><text x='160' y='160' font-size='12' text-anchor='middle' class='c-yazi'>2</text></svg>",
+   "sik": [
+    "4x + 4",
+    "8x",
+    "8x + 16",
+    "16"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Dış karenin kenarına 2 cm'yi bir kez ekledi; iki yandan 2'şer cm eklenir.",
+    "Dört kenardaki şeritleri saydı, köşelerdeki dört küçük kareyi unuttu.",
+    null,
+    "(x + 4)^{2} ifadesini x^{2} + 16 diye açtı, ortadaki 8x'i unuttu."
+   ],
+   "ipucu": [
+    "Dıştaki büyük karenin bir kenarı kaç santimetre?",
+    "Büyük karenin alanından fotoğrafın alanını çıkar."
+   ],
+   "cozum": [
+    "Dış kenar: x + 2 + 2 = x + 4",
+    "(x + 4)^{2} − x^{2} = x^{2} + 8x + 16 − x^{2}",
+    "= 8x + 16"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "[2,3,7,11].every(x=>(x+2+2)**2-x*x===8*x+16)",
+    "sonuc": true
+   }
+  },
+  {
+   "id": "cebirsel-13",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Dikdörtgen biçimindeki bir tarlanın alanı (x^{2} − 36) m^{2}. Tarlanın bir kenarı (x − 6) metre (x > 6). Tarlanın sahibi, tarlanın çevresini bir sıra telle çevirecek.",
+   "kok": "Gereken telin uzunluğu kaç metredir?",
+   "sik": [
+    "2x",
+    "4x − 24",
+    "4x + 24",
+    "4x"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "İki kenarı topladı ama çevrede her kenardan iki tane olduğunu atladı.",
+    "Tarlayı kenarı x − 6 olan kare gibi düşündü.",
+    "İki kenarı da x + 6 aldı.",
+    null
+   ],
+   "ipucu": [
+    "Alanı çarpanlarına ayırırsan diğer kenar ortaya çıkar.",
+    "Diğer kenar x + 6; şimdi çevreyi yaz."
+   ],
+   "cozum": [
+    "x^{2} − 36 = (x − 6)·(x + 6), diğer kenar x + 6",
+    "Çevre: 2·(x − 6 + x + 6) = 2·2x",
+    "= 4x"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "[7,8,10,20].every(x=>2*((x-6)+(x*x-36)/(x-6))===4*x)",
+    "sonuc": true
+   }
+  },
+  {
+   "id": "cebirsel-14",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Bir köy kooperatifi domates salçasını kavanozlayıp kolilere yerleştiriyor. Hazırlanan (2x − 5) kolinin her birinde (2x + 5) kavanoz var. Depoda ayrıca koliye girmemiş 25 kavanoz bulunuyor (x > 2).",
+   "kok": "Kooperatifte toplam kaç kavanoz salça vardır?",
+   "sik": [
+    "4x^{2}",
+    "4x^{2} − 25",
+    "4x^{2} − 50",
+    "4x^{2} + 25"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Kolilerdeki kavanozları buldu, dışarıdaki 25 kavanozu eklemedi.",
+    "Dışarıdaki 25 kavanozu ekleyeceğine çıkardı.",
+    "Kolilerdeki kavanoz sayısını 4x^{2} sandı, −25'i unuttu."
+   ],
+   "ipucu": [
+    "Kolilerdeki kavanoz sayısı iki parantezin çarpımıdır.",
+    "(2x − 5)·(2x + 5) bir iki kare farkıdır."
+   ],
+   "cozum": [
+    "Kolilerde: (2x − 5)·(2x + 5) = 4x^{2} − 25",
+    "Toplam: 4x^{2} − 25 + 25 = 4x^{2}"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "[3,4,8,15].every(x=>(2*x-5)*(2*x+5)+25===4*x*x)",
+    "sonuc": true
+   }
+  },
+  {
+   "id": "cebirsel-15",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Bir kenarı x cm olan kare biçimindeki kartonun üst kenarı boyunca 4 cm genişliğinde, sağ kenarı boyunca da 4 cm genişliğinde birer şerit şekildeki gibi boyanıyor. Boyalı bölgenin toplam alanı 104 cm^{2} oluyor.",
+   "kok": "Kartonun **boyanmayan** bölümünün alanı kaç santimetrekaredir?",
+   "sekil": "<svg viewBox='0 0 320 190'><rect x='85' y='25' width='110' height='40' class='c-dolu2'/><rect x='195' y='25' width='40' height='40' class='c-dolu2'/><rect x='195' y='65' width='40' height='110' class='c-dolu2'/><rect x='85' y='65' width='110' height='110' class='c-cizgi'/><text x='160' y='17' font-size='14' text-anchor='middle' class='c-yazi'>x cm</text><text x='78' y='50' font-size='14' text-anchor='end' class='c-yazi'>4 cm</text><text x='215' y='188' font-size='12' text-anchor='middle' class='c-yazi'>4 cm</text></svg>",
+   "sik": [
+    "81",
+    "121",
+    "225",
+    "105"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Köşedeki ortak kareyi iki kez saydı: 8x = 104 deyip x = 13 buldu.",
+    null,
+    "Boyasız bölümü değil, kartonun tamamını buldu.",
+    "İki şeridi 60'ar cm^{2} alıp çıkardı; ortak köşeyi iki kez çıkarmış oldu."
+   ],
+   "ipucu": [
+    "İki şerit sağ üst köşede üst üste geliyor; o kareyi bir kez say.",
+    "Boyasız bölüm kenarı (x − 4) olan karedir; boyalı alan x^{2} − (x − 4)^{2} olur."
+   ],
+   "cozum": [
+    "Boyalı alan: x^{2} − (x − 4)^{2} = x^{2} − (x^{2} − 8x + 16) = 8x − 16",
+    "8x − 16 = 104 → 8x = 120 → x = 15",
+    "Boyasız bölümün kenarı: 15 − 4 = 11 cm",
+    "Alanı: 11^{2} = 121 cm^{2}"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "(x=>(x-4)**2)(aralik(5,100).find(x=>x*x-(x-4)**2===104))",
+    "sonuc": 121
+   }
+  },
+  {
+   "id": "cebirsel-16",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Bir belediye parkında, dört eş dikdörtgen ahşap platform şekildeki gibi yerleştirilerek ortada kare biçiminde bir süs havuzu için yer bırakılıyor. Platformların dış kenarları da büyük bir kare oluşturuyor. Büyük karenin alanı 196 m^{2}, ortadaki kare havuzun alanı 36 m^{2}. Platformların üstü, metrekaresi 300 TL olan bir koruyucuyla kaplanacak.",
+   "kok": "**Bir** platformu kaplamanın maliyeti kaç TL'dir?",
+   "sekil": "<svg viewBox='0 0 320 185'><rect x='90' y='20' width='100' height='40' class='c-dolu2'/><rect x='190' y='20' width='40' height='100' class='c-dolu2'/><rect x='130' y='120' width='100' height='40' class='c-dolu2'/><rect x='90' y='60' width='40' height='100' class='c-dolu2'/><rect x='130' y='60' width='60' height='60' class='c-dolu'/><text x='160' y='95' font-size='13' text-anchor='middle' class='c-yazi'>havuz</text></svg>",
+   "sik": [
+    "48 000",
+    "17 400",
+    "12 000",
+    "25 200"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Bir platformun değil, dört platformun maliyetini buldu.",
+    "Alanları çıkaracağına topladı: (196 + 36) ÷ 4 = 58 m^{2}.",
+    null,
+    "İki karenin kenarlarını, 14 ile 6'yı çarptı; bu, platformun alanı değil."
+   ],
+   "ipucu": [
+    "Platformların kenarlarına a ve b de: büyük karenin kenarı a + b, havuzunki a − b.",
+    "(a + b)^{2} − (a − b)^{2} farkı kaç tane a·b eder?"
+   ],
+   "cozum": [
+    "Büyük alan − havuz = dört platform: 196 − 36 = 160 m^{2}",
+    "Bir platform: a·b = 160 ÷ 4 = 40 m^{2}",
+    "Kontrol: a + b = 14, a − b = 6 → a = 10, b = 4, a·b = 40",
+    "40 × 300 = 12 000 TL"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "((t,f)=>((t+f)/2)*((t-f)/2)*300)(Math.sqrt(196),Math.sqrt(36))",
+    "sonuc": 12000
+   }
+  },
+  {
+   "id": "cebirsel-17",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Ece'nin elinde üç çeşit karo var: kenarı x cm olan 1 kare karo, kenarları x cm ve 1 cm olan 14 dikdörtgen karo, kenarı 1 cm olan 40 kare karo. Ece bütün karoları kullanarak, boşluk bırakmadan ve üst üste getirmeden tek bir büyük kare yapmak istiyor; ama 1 cm kenarlı karoların yetmediğini görüyor. Eksik karoları tamamlayınca büyük kareyi yapıyor.",
+   "kok": "Ece'ye en az kaç tane daha 1 cm kenarlı karo gerekmiştir ve oluşan büyük karenin bir kenarı kaç santimetredir? (x, 14'ten büyüktür ve tam sayı değildir.)",
+   "sik": [
+    "9 karo, kenar x + 14",
+    "49 karo, kenar x + 7",
+    "156 karo, kenar x + 14",
+    "9 karo, kenar x + 7"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Karo sayısı doğru ama 14 dikdörtgen iki kenara 7'şer paylaşılır.",
+    "Gereken toplam karoyu yazdı; elindeki 40 karoyu düşmedi.",
+    "14'ü ikiye bölmeden karesini aldı: 196 − 40.",
+    null
+   ],
+   "ipucu": [
+    "Karoların toplam alanı x^{2} + 14x + 40; tam kare olması için sabit terim kaç olmalı?",
+    "14x = 2·x·7 olduğuna göre köşede kenarı 7 olan bir kare oluşur."
+   ],
+   "cozum": [
+    "Elindeki alan: x^{2} + 14x + 40",
+    "14x = 2·x·7, tam kare: (x + 7)^{2} = x^{2} + 14x + 49",
+    "Gereken 1 cm'lik karo: 49, eksik olan: 49 − 40 = 9",
+    "Büyük karenin kenarı x + 7"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "(14/2)**2-40+\" \"+(14/2)",
+    "sonuc": "9 7"
+   }
+  },
+  {
+   "id": "cebirsel-18",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "(x − 9)·(x + 9) = x^{2} − k özdeşliğinde k kaçtır?",
+   "cevap": "81",
+   "ipucu": [
+    "Dört çarpımı yaparsan ortadaki terimler ne olur?",
+    "9'un karesini düşün."
+   ],
+   "cozum": [
+    "x^{2} + 9x − 9x − 81 = x^{2} − 81",
+    "k = 81"
+   ],
+   "sure": 50,
+   "kontrol": {
+    "ifade": "10*10-(10-9)*(10+9)",
+    "sonuc": 81
+   }
+  },
+  {
+   "id": "cebirsel-19",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "(5x − 2)^{2} ifadesi açılıp sadeleştirildiğinde ax^{2} + bx + c biçiminde yazılıyor. b kaçtır?",
+   "cevap": "-20",
+   "ipucu": [
+    "b, ortadaki terimin katsayısıdır.",
+    "5x ile 2'nin çarpımının iki katını al, işarete bak."
+   ],
+   "cozum": [
+    "−2·5x·2 = −20x",
+    "b = −20"
+   ],
+   "sure": 50,
+   "kontrol": {
+    "ifade": "((5-2)**2-(-5-2)**2)/2",
+    "sonuc": -20
+   }
+  },
+  {
+   "id": "cebirsel-20",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Bir düğme atölyesinde 52 kutu, her kutuda 48 düğme var. Usta toplam düğme sayısını kâğıt kullanmadan bulmak için iki sayının da 50'ye eşit uzaklıkta olduğunu fark ediyor.",
+   "kok": "Toplam düğme sayısı aşağıdaki ifadelerden hangisine eşittir?",
+   "sik": [
+    "50^{2} − 2^{2}",
+    "50^{2} − 4^{2}",
+    "50^{2} + 2^{2}",
+    "(50 − 2)^{2}"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "50 ile sayılar arasındaki uzaklık yerine 52 − 48 = 4 farkını kullandı.",
+    "İki kare farkındaki eksi yerine artı yazdı.",
+    "Bu 48 × 48 eder; 52 kutu hesaba girmemiş olur."
+   ],
+   "ipucu": [
+    "52'yi 50 + …, 48'i 50 − … biçiminde yaz.",
+    "(a + b)·(a − b) çarpımı hangi özdeşliği verir?"
+   ],
+   "cozum": [
+    "52·48 = (50 + 2)·(50 − 2)",
+    "= 50^{2} − 2^{2}",
+    "= 2500 − 4 = 2496"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "52*48===50**2-2**2",
+    "sonuc": true
+   }
+  },
+  {
+   "id": "cebirsel-21",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Kenarları (3x + 4) metre ve 2x metre olan dikdörtgen biçimindeki bir bahçenin içine, tabanı kenarı x metre olan kare biçiminde bir kümes yapılıyor. Bahçenin kalan bölümüne yonca ekilecek.",
+   "kok": "Yonca ekilecek alanın çarpanlarına ayrılmış biçimi aşağıdakilerden hangisidir?",
+   "sik": [
+    "x·(6x + 7)",
+    "x·(5x + 4)",
+    "x·(5x + 8)",
+    "5x·(x + 8)"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Kümesin alanı olan x^{2}'yi x^{2} terimi yerine x'li terimden çıkardı.",
+    "2x'i 3x ile çarptı ama 4 ile çarparken 2'yi unuttu.",
+    null,
+    "5'i ortak çarpan sandı; 8x'in katsayısı 5'e bölünmez."
+   ],
+   "ipucu": [
+    "Bahçenin alanından kümesin alanını çıkar.",
+    "Önce 2x·(3x + 4) çarpımını yap, sadeleştir, sonra ortak çarpanı al."
+   ],
+   "cozum": [
+    "Bahçe: 2x·(3x + 4) = 6x^{2} + 8x",
+    "Kalan: 6x^{2} + 8x − x^{2} = 5x^{2} + 8x",
+    "Ortak çarpan x: x·(5x + 8)"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "[2,3,7,11].every(x=>2*x*(3*x+4)-x*x===x*(5*x+8))",
+    "sonuc": true
+   }
+  },
+  {
+   "id": "cebirsel-22",
+   "rol": "kanit7",
+   "basamak": 4,
+   "metin": "Bir dikiş kursunda kare biçiminde, farklı büyüklükte iki kumaş parçası kesiliyor. Parçaların kenarlarına ayrı ayrı, hiç boşluk kalmayacak biçimde şerit dikiliyor ve iki parça için toplam 60 dm şerit kullanılıyor. Büyük parçanın alanı küçük parçanın alanından 45 dm^{2} fazla.",
+   "kok": "**Küçük** parçanın alanı kaç desimetrekaredir?",
+   "sik": [
+    "9",
+    "36",
+    "81",
+    "54"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Kenarların farkı olan 3'ün karesini aldı.",
+    null,
+    "Küçük parçayı değil, büyük parçayı buldu.",
+    "İki parçanın kenarlarını, 9 ile 6'yı birbiriyle çarptı."
+   ],
+   "ipucu": [
+    "Kenarlara a ve b de; şerit iki karenin çevreleri toplamıdır.",
+    "a + b'yi bul, sonra a^{2} − b^{2} = 45 eşitliğini çarpanlarına ayır."
+   ],
+   "cozum": [
+    "4a + 4b = 60 → a + b = 15",
+    "a^{2} − b^{2} = (a − b)·(a + b) = 45 → a − b = 3",
+    "Toplamı 15, farkı 3 olan sayılar: a = 9, b = 6",
+    "Küçük parça: 6^{2} = 36 dm^{2}"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "((t,f)=>((t-f)/2)**2)(60/4,45/(60/4))",
+    "sonuc": 36
+   }
+  },
+  {
+   "id": "cebirsel-23",
+   "rol": "kanit21",
+   "basamak": 2,
+   "kok": "2x·(3x − 4) − x·(6x − 5) işleminin sonucu kx olduğuna göre k kaçtır?",
+   "cevap": "-3",
+   "ipucu": [
+    "İki çarpımı ayrı ayrı yap, sonra çıkar.",
+    "Öndeki eksi, ikinci parantezden gelen iki terimin de işaretini değiştirir."
+   ],
+   "cozum": [
+    "2x·(3x − 4) = 6x^{2} − 8x",
+    "−x·(6x − 5) = −6x^{2} + 5x",
+    "Toplam: −8x + 5x = −3x, k = −3"
+   ],
+   "sure": 50,
+   "kontrol": {
+    "ifade": "(x=>(2*x*(3*x-4)-x*(6*x-5))/x)(7)",
+    "sonuc": -3
+   }
+  },
+  {
+   "id": "cebirsel-24",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Bora arkadaşına şunları söylüyor: \"Aklından sıfırdan farklı bir sayı tut. Sayına 5 ekle, sonucun karesini al. Bundan tuttuğun sayının karesini çıkar. Sonra 25 çıkar. Son olarak tuttuğun sayıya böl. Sonucunu biliyorum!\"",
+   "kok": "Arkadaşının bulduğu sonuç kaçtır?",
+   "sik": [
+    "5",
+    "25",
+    "Tutulan sayıya göre değişir.",
+    "10"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "(x + 5)^{2} açılımında ortadaki terimi 2·5x yerine 5x aldı.",
+    "Sabit terimi sonuç sandı; o, çıkarma adımında yok oldu.",
+    "Sadeleştirince x'in tamamen gittiğini görmedi.",
+    null
+   ],
+   "ipucu": [
+    "Tutulan sayıya x de, adımları sırayla yaz.",
+    "(x + 5)^{2} ifadesini aç; hangi terimler gidiyor?"
+   ],
+   "cozum": [
+    "(x + 5)^{2} = x^{2} + 10x + 25",
+    "x^{2} çıkınca 10x + 25, 25 çıkınca 10x",
+    "10x ÷ x = 10"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "[1,2,-4,9].every(x=>((x+5)**2-x*x-25)/x===10)&&2*5",
+    "sonuc": 10
+   }
+  },
+  {
+   "id": "cebirsel-25",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Bir kütüphanenin okuma köşesine alanı (4x^{2} − 12x + 9) dm^{2} olan kare biçiminde bir halı seriliyor (x > 2). Halının dört kenarı boyunca, uçları birleşecek biçimde bir sıra saçak dikilecek.",
+   "kok": "Gereken saçağın uzunluğu kaç desimetredir?",
+   "sik": [
+    "8x − 12",
+    "8x + 12",
+    "2x − 3",
+    "16x − 36"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Kökü alırken ortadaki terimin eksi olduğunu gözden kaçırdı.",
+    "Yalnız bir kenarın uzunluğunu buldu.",
+    "Kareköklerini almadan 4x ile 9'u kullandı: 4·(4x − 9)."
+   ],
+   "ipucu": [
+    "Alan bir tam kare; hangi ifadenin karesi?",
+    "4x^{2} = (2x)^{2}, 9 = 3^{2}; ortadaki terim eksi. Bulduğun kenarı 4 ile çarp."
+   ],
+   "cozum": [
+    "4x^{2} − 12x + 9 = (2x − 3)^{2}",
+    "Halının bir kenarı 2x − 3 dm",
+    "Çevre: 4·(2x − 3) = 8x − 12"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "[3,4,6,10].every(x=>4*Math.sqrt(4*x*x-12*x+9)===8*x-12)",
+    "sonuc": true
+   }
+  },
+  {
+   "id": "cebirsel-26",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Bir takvimde günler, her satırda 7 gün olacak biçimde sıralanmıştır. Arda, takvimden 3 satır ve 3 sütundan oluşan kare biçiminde bir bölüm seçiyor; şekilde böyle bir bölüm örnek olarak verilmiştir. Arda, sağ üst köşedeki sayı ile sol alt köşedeki sayıyı çarpıyor, bundan sol üst köşedeki sayı ile sağ alt köşedeki sayının çarpımını çıkarıyor. Duru ise aynı işlemi 4 satır ve 4 sütundan oluşan kare bir bölümün köşeleriyle yapıyor.",
+   "kok": "Duru'nun bulduğu sonuç, Arda'nın bulduğu sonuçtan kaç fazladır?",
+   "sekil": "<svg viewBox='0 0 320 160'><rect x='85' y='8' width='50' height='48' class='c-dolu2'/><text x='110' y='38' font-size='16' text-anchor='middle' class='c-yazi'>5</text><rect x='135' y='8' width='50' height='48' class='c-cizgi'/><text x='160' y='38' font-size='16' text-anchor='middle' class='c-yazi'>6</text><rect x='185' y='8' width='50' height='48' class='c-dolu2'/><text x='210' y='38' font-size='16' text-anchor='middle' class='c-yazi'>7</text><rect x='85' y='56' width='50' height='48' class='c-cizgi'/><text x='110' y='86' font-size='16' text-anchor='middle' class='c-yazi'>12</text><rect x='135' y='56' width='50' height='48' class='c-cizgi'/><text x='160' y='86' font-size='16' text-anchor='middle' class='c-yazi'>13</text><rect x='185' y='56' width='50' height='48' class='c-cizgi'/><text x='210' y='86' font-size='16' text-anchor='middle' class='c-yazi'>14</text><rect x='85' y='104' width='50' height='48' class='c-dolu2'/><text x='110' y='134' font-size='16' text-anchor='middle' class='c-yazi'>19</text><rect x='135' y='104' width='50' height='48' class='c-cizgi'/><text x='160' y='134' font-size='16' text-anchor='middle' class='c-yazi'>20</text><rect x='185' y='104' width='50' height='48' class='c-dolu2'/><text x='210' y='134' font-size='16' text-anchor='middle' class='c-yazi'>21</text></svg>",
+   "sure": 150,
+   "sik": [
+    "28",
+    "35",
+    "63",
+    "7"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Yalnız Arda'nın sonucunu buldu.",
+    null,
+    "Yalnız Duru'nun sonucunu buldu.",
+    "Bir satır ve bir sütun büyüyünce sonuç 7 artar sandı."
+   ],
+   "ipucu": [
+    "Sol üst köşeye n de. Bir sağa gidince 1, bir aşağı inince 7 artar.",
+    "3'lük karede köşeler n, n + 2, n + 14, n + 16; 4'lük kare için de aynısını yaz."
+   ],
+   "cozum": [
+    "Arda'nın köşeleri: n, n + 2, n + 14, n + 16",
+    "(n + 2)·(n + 14) − n·(n + 16) = n^{2} + 16n + 28 − n^{2} − 16n = 28",
+    "Duru'nun köşeleri: n, n + 3, n + 21, n + 24",
+    "(n + 3)·(n + 21) − n·(n + 24) = n^{2} + 24n + 63 − n^{2} − 24n = 63",
+    "63 − 28 = 35"
+   ],
+   "kontrol": {
+    "ifade": "((f)=>f(4,2)-f(3,5))((k,n)=>(n+k-1)*(n+7*(k-1))-n*(n+8*(k-1)))",
+    "sonuc": 35
+   }
+  },
+  {
+   "id": "cebirsel-27",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Kenarı (2x + 6) cm olan kare biçimindeki bir kartonun dört köşesinden, kenarı 3 cm olan birer kare kesilip atılıyor. Kalan parça şekildeki kesikli çizgilerden yukarı katlanarak **üstü açık** bir kutu yapılıyor. Kutunun yalnız dış yüzeyi (tabanı ve dört yan yüzü) kaplama kâğıdıyla kaplanacak.",
+   "kok": "Kaplanacak yüzeyin alanı kaç santimetrekaredir?",
+   "sekil": "<svg viewBox='0 0 320 190'><polygon points='115,15 205,15 205,45 235,45 235,135 205,135 205,165 115,165 115,135 85,135 85,45 115,45' class='c-dolu'/><rect x='85' y='15' width='30' height='30' class='c-ince'/><rect x='205' y='15' width='30' height='30' class='c-ince'/><rect x='85' y='135' width='30' height='30' class='c-ince'/><rect x='205' y='135' width='30' height='30' class='c-ince'/><line x1='117' y1='45' x2='127' y2='45' class='c-cizgi'/><line x1='133' y1='45' x2='143' y2='45' class='c-cizgi'/><line x1='149' y1='45' x2='159' y2='45' class='c-cizgi'/><line x1='165' y1='45' x2='175' y2='45' class='c-cizgi'/><line x1='181' y1='45' x2='191' y2='45' class='c-cizgi'/><line x1='117' y1='135' x2='127' y2='135' class='c-cizgi'/><line x1='133' y1='135' x2='143' y2='135' class='c-cizgi'/><line x1='149' y1='135' x2='159' y2='135' class='c-cizgi'/><line x1='165' y1='135' x2='175' y2='135' class='c-cizgi'/><line x1='181' y1='135' x2='191' y2='135' class='c-cizgi'/><line x1='115' y1='47' x2='115' y2='57' class='c-cizgi'/><line x1='115' y1='63' x2='115' y2='73' class='c-cizgi'/><line x1='115' y1='79' x2='115' y2='89' class='c-cizgi'/><line x1='115' y1='95' x2='115' y2='105' class='c-cizgi'/><line x1='115' y1='111' x2='115' y2='121' class='c-cizgi'/><line x1='205' y1='47' x2='205' y2='57' class='c-cizgi'/><line x1='205' y1='63' x2='205' y2='73' class='c-cizgi'/><line x1='205' y1='79' x2='205' y2='89' class='c-cizgi'/><line x1='205' y1='95' x2='205' y2='105' class='c-cizgi'/><line x1='205' y1='111' x2='205' y2='121' class='c-cizgi'/><text x='77' y='35' font-size='12' text-anchor='end' class='c-yazi'>3 cm</text><text x='160' y='184' font-size='13' text-anchor='middle' class='c-yazi'>2x + 6 cm</text></svg>",
+   "sik": [
+    "4x^{2}",
+    "4·(x + 3)^{2}",
+    "4x·(x + 6)",
+    "24x"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Yalnız kutunun tabanını hesapladı, yan yüzleri katmadı.",
+    "Kesilip atılan dört köşeyi çıkarmadan kartonun tamamını aldı.",
+    null,
+    "Yalnız dört yan yüzü hesapladı, tabanı katmadı."
+   ],
+   "ipucu": [
+    "Kaplanacak yüzey, köşeleri kesilmiş kartonun kendisidir.",
+    "(2x + 6)^{2} − 4·9 ifadesini aç ya da iki kare farkı olarak ayır."
+   ],
+   "cozum": [
+    "Kartonun alanı: (2x + 6)^{2}",
+    "Kesilen dört kare: 4·3^{2} = 36 = 6^{2}",
+    "Kalan: (2x + 6)^{2} − 6^{2} = (2x + 6 − 6)·(2x + 6 + 6) = 2x·(2x + 12)",
+    "= 4x^{2} + 24x = 4x·(x + 6)",
+    "Kontrol: taban (2x)^{2} = 4x^{2}, yan yüzler 4·3·2x = 24x"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "[1,2,5,8].every(x=>{const t=2*x+6-2*3;return t*t+4*3*t===4*x*(x+6)&&(2*x+6)**2-4*9===4*x*(x+6)})",
+    "sonuc": true
+   }
+  }
+ ]
+}

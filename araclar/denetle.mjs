@@ -1,0 +1,55 @@
+// Kullanım: node araclar/denetle.mjs [konu-id ...]
+import fs from 'node:fs'; import path from 'node:path'; import vm from 'node:vm'; import {fileURLToPath} from 'node:url';
+const kok=path.join(path.dirname(fileURLToPath(import.meta.url)),'..','icerik');
+const liste=JSON.parse(fs.readFileSync(path.join(kok,'konular.json'),'utf8'));
+const tum=Object.entries(liste).flatMap(([d,a])=>a.map(k=>({ders:d,id:k[0]})));
+const ist=process.argv.slice(2); const secili=ist.length?tum.filter(k=>ist.includes(k.id)):tum;
+let hata=0,soru=0; const gorulen=new Set();
+const kelime=s=>String(s||'').trim().split(/\s+/).filter(Boolean).length;
+const ROL={yoklama:[1,1,2,3,4],calis:[1,1,1,2,2,2,3,3,3,4,4,4],kanit7:[2,2,3,3,4],kanit21:[2,3,3,4,4]};
+const ETIKET=new Set(['svg','g','path','line','polyline','polygon','rect','circle','ellipse','text','tspan']);
+const SINIF=new Set(['c-cizgi','c-ince','c-dolu','c-dolu2','c-dolu3','c-yazi','c-vurgu']);
+for(const {ders,id} of secili){
+ const E=m=>{hata++;console.log(`${id}: ${m}`)}; const yol=path.join(kok,id+'.json');
+ if(!fs.existsSync(yol)){E('dosya yok');continue}
+ let k;try{k=JSON.parse(fs.readFileSync(yol,'utf8'))}catch(e){E('JSON bozuk: '+e.message);continue}
+ if(k.id!==id||k.ders!==ders)E('id/ders uyuşmuyor');
+ for(const a of['ad','soz','nerede'])if(!k[a])E(a+' yok');
+ const adet=(a,x,y)=>{const n=(k[a]||[]).length;if(n<x||n>y)E(`${a} sayısı ${n}, ${x}-${y} olmalı`)};
+ adet('temel',1,3);adet('hap',4,6);adet('gorsel',1,2);adet('kagit',2,3);adet('hata',3,3);adet('soy',2,2);
+ const svg=(s,y)=>{if(!/^<svg viewBox='0 0 320 \d+'>/.test(s))E(y+": svg \"<svg viewBox='0 0 320 N'>\" ile başlamalı");
+  for(const m of s.matchAll(/<\/?([a-zA-Z]+)/g))if(!ETIKET.has(m[1]))E(y+': yasak etiket '+m[1]);
+  if(/\b(style|fill|stroke|href|on\w+)\s*=/.test(s))E(y+': yasak öznitelik');
+  for(const m of s.matchAll(/class='([^']*)'/g))for(const c of m[1].split(' '))if(!SINIF.has(c))E(y+': yasak sınıf '+c);
+  for(const t of ['g','text','svg'])if((s.match(new RegExp('<'+t+'[ >]','g'))||[]).length!==(s.match(new RegExp('</'+t+'>','g'))||[]).length)E(y+': kapanmayan '+t)};
+ (function gez(o,y){if(typeof o==='string'){if(/svg|sekil/.test(y))return;
+   if(!/ifade/.test(y)&&/<[a-zA-Z\/]|\\frac|\\sqrt|\$/.test(o))E(y+': HTML/LaTeX var');
+   if(/\b[ABCD] şıkkı|yukarıdaki şık|[\u{1F300}-\u{1FAFF}]/u.test(o))E(y+': şık harfi ya da emoji');
+   let d=0;for(const c of o){if(c==='{')d++;if(c==='}')d--;if(d<0)break}if(d&&!/ifade/.test(y))E(y+': süslü parantez dengesiz');
+   if((o.match(/__/g)||[]).length%2||(o.match(/\*\*/g)||[]).length%2&&!/ifade/.test(y)||(o.match(/==/g)||[]).length%2&&!/ifade/.test(y))E(y+': işaret çifti kapanmamış')}
+  else if(o&&typeof o==='object')for(const[a,b]of Object.entries(o))gez(b,y+'.'+a)})(k,'');
+ (k.hap||[]).forEach((h,i)=>{for(const a of['baslik','metin','ornek','tuzak'])if(!h[a])E(`hap[${i}].${a} yok`);if(kelime(h.metin)>42)E(`hap[${i}] uzun`)});
+ (k.gorsel||[]).forEach((g,i)=>{svg(g.svg||'',`gorsel[${i}]`);if(!(g.balon?.length>=2&&g.balon.length<=5))E(`gorsel[${i}] balon 2-5`);(g.balon||[]).forEach(b=>{if(!(b.x>=0&&b.x<=100&&b.y>=0&&b.y<=100)||kelime(b.metin)>15)E(`gorsel[${i}] balon`)})});
+ (k.kagit||[]).forEach((g,i)=>{if(!g.soru||!g.sonuc||!(g.satir?.length>=3&&g.satir.length<=7))E(`kagit[${i}]`);(g.satir||[]).forEach(s=>{if(!s.yaz||!s.balon||kelime(s.balon)>16)E(`kagit[${i}] satır/balon`)})});
+ (k.hata||[]).forEach((h,i)=>{if(!(h.satir?.length>=3)||!(h.yanlis>=0&&h.yanlis<h.satir.length)||!h.neden||!h.dogrusu)E(`hata[${i}]`)});
+ (k.soy||[]).forEach((s,i)=>{const n=s.cumle?.length;if(!(n>=4&&n<=8)||!s.asil||!s.cumle.some(c=>c.g)||!s.cumle.some(c=>!c.g))E(`soy[${i}]`)});
+ const S=k.sorular||[];soru+=S.length;if(S.length!==27)E('soru sayısı '+S.length);
+ for(const[r,b]of Object.entries(ROL)){const v=S.filter(s=>s.rol===r).map(s=>s.basamak).sort().join();if(v!==b.join())E(`${r} basamakları ${v}`)}
+ const yer=[0,0,0,0];let sikli=0,kisa=0,kisaYaz=0;
+ for(const s of S){const Q=m=>E(`${s.id}: ${m}`);
+  if(!s.id||gorulen.has(s.id))Q('id tekrar');gorulen.add(s.id);if(!s.id?.startsWith(id+'-'))Q('id öneki');
+  if(!s.kok)Q('kok yok');if(!(s.ipucu?.length===2))Q('2 ipucu');if(!(s.cozum?.length>=1&&s.cozum.length<=6))Q('cozum');if(!(s.sure>=20&&s.sure<=180))Q('sure');
+  if(s.sekil)svg(s.sekil,s.id+' sekil');
+  if(s.sik){sikli++;if(s.sik.length!==4||new Set(s.sik.map(x=>String(x).trim())).size!==4)Q('4 farklı şık');if(!(s.dogru>=0&&s.dogru<4))Q('dogru');else yer[s.dogru]++;
+   if(s.tuzak?.length!==4||s.tuzak[s.dogru]!==null||s.tuzak.some((t,i)=>i!==s.dogru&&!t))Q('tuzak');if(s.sik.some(x=>/^(hepsi|hiçbiri)/i.test(x)))Q('hepsi/hiçbiri')}
+  else if(!/^-?\d+$/.test(s.cevap||''))Q('sik ya da tam sayı cevap');
+  if(s.basamak<3){kisa++;if(!s.sik)kisaYaz++}
+  if(ders==='matematik'){if(!s.kontrol)Q('kontrol yok');else{if(/^[\s\d.\-'"]+$/.test(s.kontrol.ifade))Q('kontrol düz sayı');
+    try{const eb=(a,b)=>b?eb(b,a%b):Math.abs(a);const v=vm.runInNewContext('('+s.kontrol.ifade+')',{Math,ebob:eb,ekok:(a,b)=>a*b/eb(a,b),asalMi:n=>{if(n<2)return false;for(let i=2;i*i<=n;i++)if(n%i===0)return false;return true},aralik:(a,b)=>Array.from({length:b-a+1},(_, i)=>a+i)},{timeout:500});
+     const b=s.kontrol.sonuc;const es=typeof b==='number'?Math.abs(v-b)<1e-9*Math.max(1,Math.abs(b)):typeof b==='object'?JSON.stringify(v)===JSON.stringify(b):v===b;if(!es)Q(`kontrol ${JSON.stringify(v)} ≠ ${JSON.stringify(b)}`);
+     if(!s.sik&&Number(s.cevap)!==Number(b))Q('cevap ≠ kontrol')}catch(e){Q('kontrol çalışmadı: '+e.message)}}}
+  else if(!s.sik)Q('Türkçe sorusu şıklı olmalı')}
+ if(sikli&&Math.max(...yer)>sikli*.42)E('doğru şık yeri dengesiz '+yer);
+ if(ders==='matematik'&&kisaYaz<kisa/2)E(`basamak 1-2: ${kisa} sorudan ${kisaYaz} şıksız`);
+}
+console.log(`${secili.length} konu, ${soru} soru, ${hata} hata`);process.exit(hata?1:0);

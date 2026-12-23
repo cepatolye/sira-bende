@@ -1,0 +1,108 @@
+# Uçtan uca deneme: python3 araclar/uctan.py [ekran-klasörü]
+import sys,json,re,time,threading,http.server,functools,os
+from playwright.sync_api import sync_playwright
+kok=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));cik=sys.argv[1] if len(sys.argv)>1 else '/tmp/ekran';os.makedirs(cik,exist_ok=True)
+class S(http.server.SimpleHTTPRequestHandler):
+    def log_message(s,*a):pass
+    def end_headers(s):s.send_header('Cache-Control','no-store');super().end_headers()
+srv=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(S,directory=kok));threading.Thread(target=srv.serve_forever,daemon=True).start()
+URL=f'http://localhost:{srv.server_port}/';hatalar=[]
+ic={};soru={}
+for f in os.listdir(kok+'/icerik'):
+    j=json.load(open(f'{kok}/icerik/{f}'))
+    if 'sorular' in j and 'id' in j:
+        ic[j['id']]=j
+        for q in j['sorular']:soru[q['id']]=q
+def tasma(p,ad):
+    n=p.evaluate("()=>{const w=document.documentElement.clientWidth;return [document.documentElement.scrollWidth-w,[...document.querySelectorAll('#ana *,#ust *')].filter(e=>{const r=e.getBoundingClientRect();return r.width&&r.right>w+1&&!e.closest('svg')&&!e.closest('.gizli')&&!e.classList.contains('gizli')}).slice(0,3).map(e=>e.className+':'+e.textContent.slice(0,40))]}")
+    if n[0]>0 or n[1]:hatalar.append(f'taşma {ad}: {n}')
+def cek(p,ad,tam=False):tasma(p,ad);p.screenshot(path=f'{cik}/{ad}.png',full_page=tam)
+def bul(p):
+    # ekrandaki soruyu metninden bul
+    t=p.evaluate("()=>document.querySelector('.kokcumle')?.innerHTML");m=p.evaluate("()=>[...document.querySelectorAll('.sik>button:first-child')].map(e=>e.innerHTML).sort().join('|')")
+    return p.evaluate("""async([t,m])=>{const {bicim}=await import('./js/bicim.js');const l=await(await fetch('icerik/konular.json')).json();for(const [d,a] of Object.entries(l))for(const [id] of a){const r=await fetch('icerik/'+id+'.json');if(!r.ok)continue;const k=await r.json();const T=document.createElement('div');const n=x=>{T.innerHTML=bicim(x);return T.innerHTML};for(const q of k.sorular)if(n(q.kok)===t&&(!q.sik?m==='':q.sik.map(n).sort().join('|')===m))return q}return null}""",[t,m])
+def cevapla(p,dogru=True):
+    q=bul(p)
+    if not q:hatalar.append('soru bulunamadı');return None
+    if 'sik' in q:
+        i=q['dogru'] if dogru else (q['dogru']+1)%4;p.click(f'.sik[data-i="{i}"]>button:first-child')
+    else:p.fill('#cevap',q['cevap'] if dogru else '999')
+    p.click('#ver');return q
+def metin(p):return p.inner_text('#ana')
+with sync_playwright() as pw:
+    b=pw.chromium.launch(executable_path='/usr/bin/google-chrome')
+    c=b.new_context(viewport={'width':390,'height':844},device_scale_factor=2,is_mobile=True,has_touch=True,locale='tr-TR',timezone_id='Europe/Istanbul',color_scheme='light');p=c.new_page()
+    p.on('pageerror',lambda e:hatalar.append('js: '+str(e)));p.on('console',lambda m:m.type=='error' and 'Failed to load' not in m.text and hatalar.append('konsol: '+m.text));p.on('request',lambda r:not r.url.startswith((URL,'data:','blob:')) and hatalar.append('dış istek '+r.url))
+    p.goto(URL);p.wait_for_selector('#hi');cek(p,'01-hos',True);p.fill('#ad','Elif');p.click('#hi');cek(p,'02-hayat',True)
+    if p.locator('.cip').count()>1:p.locator('.cip').first.click()
+    p.click('#hi');p.fill('#nd','Kendi atölyemi kurmak istiyorum.');cek(p,'03-neden');p.click('#hi');cek(p,'04-sure');p.locator('.cip').nth(2).click();p.click('#hi');cek(p,'05-islenen',True);p.click('#hi');p.wait_for_selector('.isler');cek(p,'06-bugun',True)
+    bas=sys.argv[2] if len(sys.argv)>2 else ('uslu' if 'uslu' in ic else sorted(ic)[0])
+    p.goto(URL+'#/konu/'+bas);p.wait_for_selector('.adimlar');cek(p,'07-konu',True)
+    p.click('.adimlar button');p.wait_for_selector('.kutu');p.locator('#ana .dg').click()
+    for i in range(5):
+        if i==0:cek(p,'08-yoklama',True)
+        q=cevapla(p,i==0) if i<4 else p.click('#bilme')
+    p.wait_for_selector('details');cek(p,'09-yer',True);p.locator('#ana .dg').last.click();p.wait_for_selector('h1');cek(p,'10-sirada',True)
+    def adim(n):p.goto(URL+'#/konular');p.goto(URL+'#/konu/'+bas);p.wait_for_selector('.adimlar');p.locator('.adimlar button').nth(n).click()
+    adim(1);k=ic[bas];n=len(k['temel'])+len(k['hap'])+len(k['gorsel'])
+    for i in range(n):
+        p.wait_for_selector('#s')
+        if p.locator('.igne').count():
+            p.locator('.igne').first.click();p.wait_for_selector('.gb .balon');cek(p,f'11-gorsel{i}',True)
+        elif i in(0,len(k['temel'])):cek(p,f'11-hap{i}',True)
+        p.click('#s')
+    adim(2)
+    for g in range(len(k['kagit'])):
+        for s in range(len(k['kagit'][g]['satir'])-1):p.locator('.sira .dg').first.click()
+        p.wait_for_timeout(2600)
+        if g==0:cek(p,'12-kagit',True)
+        p.locator('.sira .dg').last.click()
+    adim(3);cevapla(p,False);p.wait_for_selector('#dev');p.wait_for_timeout(1500);p.locator('#geri .cip').first.click();cek(p,'13-yanlis',True);p.click('#dev');cevapla(p,False);p.click('#dev');p.wait_for_selector('#t');cek(p,'14-in',True);p.click('#t')
+    for i in range(2):
+        cevapla(p);
+        if i==0:p.wait_for_timeout(300);cek(p,'15-dogru',True)
+        p.click('#dev')
+    for a in(4,5):
+        adim(a)
+        for i in range(2):
+            if i==0 and a==5:
+                p.click('#kr');p.wait_for_selector('canvas');bx=p.locator('canvas').bounding_box();p.mouse.move(bx['x']+30,bx['y']+30);p.mouse.down();p.mouse.move(bx['x']+150,bx['y']+90,steps=8);p.mouse.up();p.click('#ip');cek(p,'16-karalama',True)
+                p.click('[data-e=zorAc]');p.locator('[data-z=kaygi]').click();cek(p,'17-zor',True);p.locator('[data-z=konus]').click();cek(p,'18-konus',True);p.locator('#ana [data-e=dersDon]').click()
+                if not p.locator('.kokcumle').count():hatalar.append('zorlanıyorumdan derse dönülmedi')
+            cevapla(p);p.click('#dev')
+    adim(6)
+    for h in k['hata']:p.click(f".hatasatir[data-j='{h['yanlis']}']");h is k['hata'][0] and cek(p,'19-hata',True);p.click('#dev')
+    adim(7)
+    for i,s in enumerate(k['soy']):
+        for j,x in enumerate(s['cumle']):
+            if not x['g']:p.click(f".soycumle[data-j='{j}']")
+        p.click('#ver');i==0 and cek(p,'20-soy',True);'Tertemiz' in metin(p) or hatalar.append('soy sonucu yanlış');p.click('#ver')
+    adim(8)
+    for i in range(2):
+        if i==0:cek(p,'21-sinav',True)
+        cevapla(p);p.click('#dev')
+    'şimdilik tamam' in metin(p) or hatalar.append('konu beklemeye geçmedi');cek(p,'22-tamam',True)
+    # zamanı ileri al: 7. gün, 21. gün
+    for gun,bek,ad in((8,'Aklında kalmış','23-yedi'),(15,'kapandı','24-kapandi')):
+        p.evaluate("g=>{const a='sira-bende-1',d=JSON.parse(localStorage.getItem(a));for(const k of Object.values(d.konu)){k.sonra-=g*864e5}d.gunler={};d.tuzak.forEach(x=>x.sonra+=99*864e5);localStorage.setItem(a,JSON.stringify(d))}",gun);p.goto(URL+'#/bugun');p.reload();p.wait_for_selector('.isler');'kalmış mı' in metin(p) or hatalar.append('kanıt planda yok');p.click('[data-e=basla]');p.wait_for_selector('.dersde #ana .dg');p.locator('#ana .dg').click()
+        for i in range(5):cevapla(p)
+        p.wait_for_selector('details');p.wait_for_timeout(1700);bek in metin(p) or hatalar.append(ad+': '+metin(p)[:80]);cek(p,ad,True)
+    # deneme
+    p.goto(URL+'#/deneme');p.wait_for_selector('.dn')
+    p.locator('.dn input').nth(0).fill('25');p.click('#kay');'geçemez' in p.inner_text('#uyari') or hatalar.append('deneme doğrulaması yok');p.locator('.dn input').nth(0).fill('10');p.locator('.dn input').nth(1).fill('6');p.locator('.dn input').nth(2).fill('5');p.locator('.dn input').nth(3).fill('9');p.locator('.cip').nth(3).click();cek(p,'25-deneme',True);p.click('#kay');p.wait_for_selector('h1');cek(p,'26-denemeson')
+    p.goto(URL+'#/prova');p.wait_for_selector('.cip');cek(p,'27-prova');p.locator('#ana .dg').click();p.wait_for_selector('.numara');cek(p,'28-provasoru',True);p.click('#ile');p.click('#bit');p.click('#bit');p.wait_for_selector('details');cek(p,'29-provason',True)
+    for r in('bugun','konular','defter','hap','yol','veli','ayar','zor'):
+        p.goto(URL+'#/'+r);p.wait_for_timeout(350);cek(p,'30-'+r,True)
+    yed=p.evaluate("localStorage.getItem('sira-bende-1')");open('/tmp/yedek.json','w').write(yed)
+    p.goto(URL+'#/ayar');p.set_input_files('#yuk','/tmp/yedek.json');p.wait_for_function("document.querySelector('#yd').textContent.includes('yüklendi')");open('/tmp/kotu.json','w').write('{"v":1,"ad":"<img src=x onerror=alert(1)>"}');p.set_input_files('#yuk','/tmp/kotu.json');p.wait_for_function("document.querySelector('#yd').textContent.includes('değişmedi')")
+    # koyu + küçük ekran + büyük yazı
+    p.evaluate("()=>{const a='sira-bende-1',d=JSON.parse(localStorage.getItem(a));d.ayar.tema='koyu';d.ayar.yazi=1.25;localStorage.setItem(a,JSON.stringify(d))}");p.set_viewport_size({'width':320,'height':640});p.reload()
+    for r in('bugun','konu/'+bas,'defter','yol','ayar','deneme'):p.goto(URL+'#/'+r);p.wait_for_timeout(350);cek(p,'40-koyu-'+r.replace('/','-'),True)
+    adim(8);p.wait_for_selector('.kokcumle');cek(p,'41-koyu-soru',True)
+    # çevrimdışı
+    if os.path.exists(kok+'/sw.js'):
+        p.goto(URL);p.wait_for_function("navigator.serviceWorker.controller!==null",timeout=15000);c.set_offline(True);p.goto(URL+'#/konular');p.reload();p.wait_for_selector('.konu');c.set_offline(False)
+    # silme
+    p.goto(URL+'#/ayar');p.click('[data-e=sil1]');p.click('[data-e=sil2]');p.wait_for_selector('#hi');p.evaluate("localStorage.getItem('sira-bende-1')") and hatalar.append('silinmedi')
+    b.close()
+print('\n'.join(dict.fromkeys(hatalar)) or 'Uçtan uca deneme temiz');sys.exit(bool(hatalar))

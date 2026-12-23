@@ -1,0 +1,1060 @@
+{
+ "id": "cati",
+ "ders": "turkce",
+ "ad": "Fiilde çatı ve cümle türleri",
+ "soz": "Bu konu bitince bir cümlenin çatısını ve türünü yüklemine bakarak adım adım söyleyebileceksin.",
+ "nerede": "Haberde “karar alındı” yazınca kararı kimin aldığının söylenmediğini fark edersin. Kendi yazılarında da cümlelerini amacına göre kurarsın.",
+ "onkosul": [
+  "ogeler"
+ ],
+ "temel": [
+  {
+   "baslik": "Yüklemi bul",
+   "metin": "Çatı da cümle türü de yükleme bakılarak bulunur. Yargıyı taşıyan sözü bulup altını çizmeden sonraki adıma geçme.",
+   "ornek": "Kuşlar erkenden __uyandı__."
+  },
+  {
+   "baslik": "Özne ve nesne",
+   "metin": "Yükleme sorulan “kim, ne” sorusu özneyi buldurur. Özneden sonra sorulan “neyi, kimi, ne” sorusu ise işten etkilenen nesneyi buldurur.",
+   "ornek": "Ece (özne) mektubu (nesne) okudu."
+  },
+  {
+   "baslik": "Fiilimsi",
+   "metin": "Fiilden türeyen ama çekimli fiil olmayan sözcüklerdir: gelmek, gelen, gelince. Tek başlarına cümleyi bitirmezler ama cümlenin içinde ikinci bir yargı taşırlar.",
+   "ornek": "Zil __çalınca__ çıktık."
+  }
+ ],
+ "hap": [
+  {
+   "baslik": "Etken mi, edilgen mi?",
+   "metin": "İşi yapan belliyse fiil etkendir. İşi yapan belli değilse fiil edilgendir ve -l ya da -n eki alır. Edilgen fiilin öznesi sözde öznedir.",
+   "ornek": "Kaan camı sildi. (etken) · Cam silindi. (edilgen)",
+   "tuzak": "“Öğrendi, kullandı, beğendi” fiillerindeki -n sesini edilgenlik eki sanmak; bu işleri yapan bellidir."
+  },
+  {
+   "baslik": "Geçişli mi, geçişsiz mi?",
+   "metin": "Fiilin başına “onu” getir. Anlamlı oluyorsa fiil nesne alabilir, geçişlidir. Olmuyorsa geçişsizdir. Cümlede nesnenin yazılması şart değildir.",
+   "ornek": "onu bekledi → geçişli · onu uyudu → olmaz, geçişsiz",
+   "tuzak": "Cümlede nesne görmeyince fiile hemen geçişsiz demek; “Sabaha kadar bekledi.” cümlesinin fiili geçişlidir."
+  },
+  {
+   "baslik": "Yüklemin türü: isim, fiil",
+   "metin": "Yüklemi çekimli fiil olan cümle fiil cümlesidir. Yüklemi isim soylu bir söz olan cümle isim cümlesidir. “Var, yok, değil” ile biten cümleler de isim cümlesidir.",
+   "ornek": "Hava ısındı. (fiil) · Hava sıcaktı. (isim)",
+   "tuzak": "“Sıcaktı” sözündeki -dı ekine bakıp fiil sanmak; ekin geldiği sözcük isim soyludur."
+  },
+  {
+   "baslik": "Yüklemin yeri: kurallı, devrik",
+   "metin": "Yüklem sondaysa cümle kurallı, başta ya da ortadaysa devriktir. Devrik cümle yanlış cümle değildir; şiirde ve konuşmada sık kullanılır.",
+   "ornek": "Kar yağdı bütün gece. → devrik",
+   "tuzak": "Uzun cümleyi devrik sanmak; uzunluğa değil, yüklemin yerine bak."
+  },
+  {
+   "baslik": "Yapı: dört tür",
+   "metin": "Tek yargı varsa basit, fiilimsi ya da -sa şart ekiyle yan yargı kurulmuşsa birleşiktir. Birden çok yüklem virgülle ayrılmışsa sıralı, bağlaçla bağlanmışsa bağlı cümledir.",
+   "ornek": "Zil çaldı, çıktık. (sıralı) · Zil çaldı ve çıktık. (bağlı)",
+   "tuzak": "Her virgülü ya da her “ve”yi sayma; “Elma ve armut aldı.” cümlesinde tek yüklem vardır, basittir."
+  },
+  {
+   "baslik": "Anlam: olumlu, olumsuz, soru, ünlem",
+   "metin": "İş yapılıyorsa ya da varlık varsa olumlu; “-me, -ma, yok, değil” ile bunlar yok sayılıyorsa olumsuzdur. Cevap bekleyen cümle soru, coşku bildiren cümle ünlem cümlesidir.",
+   "ornek": "Otobüs kaçtı. (olumlu) · Otobüs gelmedi. (olumsuz)",
+   "tuzak": "Kötü bir olay anlatan cümleyi olumsuz sanmak; duyguya değil, yükleme bak."
+  }
+ ],
+ "gorsel": [
+  {
+   "baslik": "Etkenden edilgene",
+   "svg": "<svg viewBox='0 0 320 200'><text class='c-yazi' x='38' y='47' font-size='14' text-anchor='middle'>Etken</text><rect class='c-dolu3' x='76' y='26' width='62' height='34' rx='6'/><text class='c-yazi' x='107' y='48' font-size='14' text-anchor='middle'>Kaan</text><rect class='c-dolu2' x='150' y='26' width='62' height='34' rx='6'/><text class='c-yazi' x='181' y='48' font-size='14' text-anchor='middle'>camı</text><rect class='c-dolu' x='224' y='26' width='72' height='34' rx='6'/><text class='c-yazi' x='260' y='48' font-size='14' text-anchor='middle'>sildi</text><line class='c-vurgu' x1='181' y1='64' x2='181' y2='132'/><polyline class='c-vurgu' points='174,124 181,134 188,124'/><text class='c-yazi' x='38' y='159' font-size='14' text-anchor='middle'>Edilgen</text><rect class='c-ince' x='76' y='138' width='62' height='34' rx='6'/><text class='c-yazi' x='107' y='160' font-size='16' text-anchor='middle'>?</text><rect class='c-dolu2' x='150' y='138' width='62' height='34' rx='6'/><text class='c-yazi' x='181' y='160' font-size='14' text-anchor='middle'>cam</text><rect class='c-dolu' x='224' y='138' width='72' height='34' rx='6'/><text class='c-yazi' x='260' y='160' font-size='14' text-anchor='middle'>silindi</text></svg>",
+   "balon": [
+    {
+     "x": 33,
+     "y": 8,
+     "metin": "İşi yapan belli: fiil etken."
+    },
+    {
+     "x": 33,
+     "y": 92,
+     "metin": "Yapan yazılmamış, kim olduğu bilinmiyor."
+    },
+    {
+     "x": 57,
+     "y": 50,
+     "metin": "Nesne olan “camı”, sözde özne “cam” oluyor."
+    },
+    {
+     "x": 81,
+     "y": 92,
+     "metin": "-n eki fiili edilgen yaptı."
+    }
+   ]
+  },
+  {
+   "baslik": "Yapıyı bulma yolu",
+   "svg": "<svg viewBox='0 0 320 220'><line class='c-ince' x1='130' y1='42' x2='80' y2='72'/><line class='c-ince' x1='190' y1='42' x2='240' y2='72'/><line class='c-ince' x1='62' y1='104' x2='42' y2='164'/><line class='c-ince' x1='98' y1='104' x2='118' y2='164'/><line class='c-ince' x1='222' y1='104' x2='202' y2='164'/><line class='c-ince' x1='258' y1='104' x2='278' y2='164'/><rect class='c-dolu' x='85' y='10' width='150' height='32' rx='6'/><text class='c-yazi' x='160' y='31' font-size='14' text-anchor='middle'>Kaç yüklem var?</text><rect class='c-cizgi' x='12' y='72' width='136' height='32' rx='6'/><text class='c-yazi' x='80' y='92' font-size='12' text-anchor='middle'>Bir: fiilimsi, şart?</text><rect class='c-cizgi' x='172' y='72' width='136' height='32' rx='6'/><text class='c-yazi' x='240' y='92' font-size='12' text-anchor='middle'>İki: arada ne var?</text><rect class='c-dolu3' x='8' y='164' width='68' height='32' rx='6'/><text class='c-yazi' x='42' y='184' font-size='13' text-anchor='middle'>basit</text><text class='c-yazi' x='28' y='138' font-size='12' text-anchor='middle'>yok</text><rect class='c-dolu3' x='84' y='164' width='68' height='32' rx='6'/><text class='c-yazi' x='118' y='184' font-size='13' text-anchor='middle'>birleşik</text><text class='c-yazi' x='132' y='138' font-size='12' text-anchor='middle'>var</text><rect class='c-dolu3' x='168' y='164' width='68' height='32' rx='6'/><text class='c-yazi' x='202' y='184' font-size='13' text-anchor='middle'>sıralı</text><text class='c-yazi' x='184' y='138' font-size='12' text-anchor='middle'>virgül</text><rect class='c-dolu3' x='244' y='164' width='68' height='32' rx='6'/><text class='c-yazi' x='278' y='184' font-size='13' text-anchor='middle'>bağlı</text><text class='c-yazi' x='298' y='138' font-size='12' text-anchor='middle'>bağlaç</text></svg>",
+   "balon": [
+    {
+     "x": 50,
+     "y": 4,
+     "metin": "İlk iş yüklemleri saymak."
+    },
+    {
+     "x": 24,
+     "y": 94,
+     "metin": "Tek yargı; yan yargı yok ya da var."
+    },
+    {
+     "x": 76,
+     "y": 94,
+     "metin": "İki yargı; virgül ya da bağlaç ayırıyor."
+    }
+   ]
+  }
+ ],
+ "kagit": [
+  {
+   "soru": "“Kitaplar raflara dizildi.” cümlesinin yüklemi etken mi, edilgen mi?",
+   "satir": [
+    {
+     "yaz": "Yüklem: __dizildi__",
+     "balon": "Çatıyı yüklemde arıyorum."
+    },
+    {
+     "yaz": "Dizilen ne? → kitaplar",
+     "balon": "Özne yerinde duran sözü buluyorum."
+    },
+    {
+     "yaz": "Kitaplar kendini mi dizdi? → hayır",
+     "balon": "İşi yapan mı, etkilenen mi, sınıyorum."
+    },
+    {
+     "yaz": "diz-il-di → dizen kim, belli değil",
+     "balon": "-l eki var ve yapan bilinmiyor."
+    }
+   ],
+   "sonuc": "Edilgen; “kitaplar” sözde özne"
+  },
+  {
+   "soru": "“Ablam bütün akşam okudu.” cümlesinin yüklemi geçişli mi, geçişsiz mi?",
+   "satir": [
+    {
+     "yaz": "Yüklem: __okudu__",
+     "balon": "Önce yüklemi ayırıyorum."
+    },
+    {
+     "yaz": "Neyi okudu? → cümlede yazmıyor",
+     "balon": "Nesne yok; hemen karar vermiyorum."
+    },
+    {
+     "yaz": "“Onu okudu.” → anlamlı",
+     "balon": "Fiil nesne alabiliyor mu, deniyorum."
+    }
+   ],
+   "sonuc": "Geçişli (nesnesi yazılmamış)"
+  },
+  {
+   "soru": "“Sınavı bitiren öğrenciler bahçeye çıktı.” cümlesini türlerine göre incele.",
+   "satir": [
+    {
+     "yaz": "Yüklem: __çıktı__ → fiil cümlesi",
+     "balon": "Çekimli bir fiil."
+    },
+    {
+     "yaz": "Yüklem sonda → kurallı",
+     "balon": "Yerine bakıyorum."
+    },
+    {
+     "yaz": "bitiren = fiilimsi → birleşik",
+     "balon": "Tek yüklem var ama yan yargı da var."
+    },
+    {
+     "yaz": "-me, yok, değil yok → olumlu",
+     "balon": "Çıkma işi gerçekleşmiş."
+    }
+   ],
+   "sonuc": "Fiil cümlesi, kurallı, birleşik, olumlu"
+  }
+ ],
+ "hata": [
+  {
+   "soru": "“Annem bütün akşam bekledi.” cümlesinin yüklemi geçişli mi, geçişsiz mi?",
+   "satir": [
+    "Yüklem: bekledi",
+    "Kimi bekledi? → Cümlede yazmıyor.",
+    "Cümlede nesne olmadığı için fiil geçişsizdir."
+   ],
+   "yanlis": 2,
+   "neden": "Geçişliliği nesnenin yazılması değil, fiilin nesne alabilmesi belirler.",
+   "dogrusu": "“Onu bekledi.” anlamlıdır. Fiil geçişlidir, yalnızca nesnesi yazılmamıştır."
+  },
+  {
+   "soru": "“Kış gelince kuşlar göç eder.” cümlesinin yapısını bul.",
+   "satir": [
+    "Yüklem: göç eder",
+    "“Gelince” çekimli fiil değil, fiilimsidir.",
+    "Tek yüklem olduğu için cümle basittir."
+   ],
+   "yanlis": 2,
+   "neden": "Tek yüklem bulmak yetmez. Fiilimsi, cümleye bir yan yargı ekler.",
+   "dogrusu": "Tek yüklem ve bir fiilimsi olduğu için cümle birleşiktir."
+  },
+  {
+   "soru": "“Bu sokakta hiç park yok.” cümlesini türlerine göre incele.",
+   "satir": [
+    "Yüklem: yok",
+    "“Yok” isim soyludur: isim cümlesi",
+    "Yüklem sondadır: kurallı",
+    "Yüklemde -me, -ma eki olmadığı için: olumlu"
+   ],
+   "yanlis": 3,
+   "neden": "Olumsuzluğu yalnız -me, -ma eki kurmaz. “Yok” ve “değil” de cümleyi olumsuz yapar.",
+   "dogrusu": "Yüklemi “yok” olduğu için cümle olumsuzdur. Sonuç: isim cümlesi, kurallı, olumsuz"
+  }
+ ],
+ "soy": [
+  {
+   "cumle": [
+    {
+     "t": "Muhtarlık, köy konağı için bir duyuru hazırladı.",
+     "g": false
+    },
+    {
+     "t": "Duyuru kahvenin kapısına ve okulun panosuna asıldı.",
+     "g": false
+    },
+    {
+     "t": "Duyuruda şu cümle vardı: “Konağın çatısı hafta sonu onarıldı.”",
+     "g": true
+    },
+    {
+     "t": "Konakta her ay kitap söyleşisi yapılıyor.",
+     "g": false
+    },
+    {
+     "t": "Duyurudaki cümlenin yüklemi, işi yapanın belli olup olmaması bakımından nasıldır?",
+     "g": true
+    }
+   ],
+   "asil": "“Konağın çatısı hafta sonu onarıldı.” cümlesinin yüklemi etken mi, edilgen mi?"
+  },
+  {
+   "cumle": [
+    {
+     "t": "Umut, dedesinin eski mektuplarını sandıktan çıkardı.",
+     "g": false
+    },
+    {
+     "t": "Mektupların kâğıdı sararmıştı.",
+     "g": false
+    },
+    {
+     "t": "Birinde şu cümleyi okudu: “Tren geç geldi ama biz hiç üzülmedik.”",
+     "g": true
+    },
+    {
+     "t": "Umut bu cümleyi defterine yazdı.",
+     "g": false
+    },
+    {
+     "t": "Mektuptaki bu cümle yapısına göre hangi türdedir?",
+     "g": true
+    }
+   ],
+   "asil": "İki yüklemi “ama” ile birleştiren cümle yapısına göre nasıldır?"
+  }
+ ],
+ "sorular": [
+  {
+   "id": "cati-01",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "Hangi cümlede işi yapanın kim olduğu belli değildir?",
+   "sik": [
+    "Babam bahçe kapısını boyadı.",
+    "Bahçe kapısı dün akşam boyandı.",
+    "Kardeşim boya kutusunu taşıdı.",
+    "Komşumuz fırçaları temizledi."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Boyayan belli: babam.",
+    null,
+    "Taşıyan belli: kardeşim.",
+    "Temizleyen belli: komşumuz."
+   ],
+   "ipucu": [
+    "Her yükleme “kim yaptı” diye sor.",
+    "Hangi cümle bu soruyu cevapsız bırakıyor?"
+   ],
+   "cozum": [
+    "Kapıyı kim boyadı? → Belli değil.",
+    "“Boyandı” edilgendir; “bahçe kapısı” sözde öznedir."
+   ],
+   "sure": 35
+  },
+  {
+   "id": "cati-02",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "Hangi cümle devriktir?",
+   "sik": [
+    "Ninem bizi köyün girişinde bekliyordu.",
+    "Köyün girişinde ninemin evi vardı.",
+    "Ninemin evi köyün girişindeydi.",
+    "Bekliyordu bizi köyün girişinde ninem."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Yüklem “bekliyordu” sonda; cümle kurallı.",
+    "Yüklem “vardı” sonda; cümle kurallı.",
+    "Yüklem “köyün girişindeydi” sonda; cümle kurallı.",
+    null
+   ],
+   "ipucu": [
+    "Devrik cümlede yüklem sonda değildir.",
+    "Her cümlenin yükleminin altını çiz ve yerine bak."
+   ],
+   "cozum": [
+    "Yüklem “bekliyordu” cümlenin başındadır.",
+    "Yüklemi sonda olmayan cümle devriktir."
+   ],
+   "sure": 35
+  },
+  {
+   "id": "cati-03",
+   "rol": "yoklama",
+   "basamak": 2,
+   "kok": "Hangi cümlenin yüklemi geçişli bir fiildir?",
+   "sik": [
+    "Kardeşim akşama kadar çizdi.",
+    "Kardeşim akşama kadar uyudu.",
+    "Kardeşim akşama kadar yürüdü.",
+    "Kardeşim akşama kadar güldü."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "“Onu uyudu” denmez; geçişsiz.",
+    "“Onu yürüdü” denmez; geçişsiz.",
+    "“Onu güldü” denmez; geçişsiz."
+   ],
+   "ipucu": [
+    "Cümlede nesne araman gerekmiyor; fiilin nesne alabilmesi yeter.",
+    "Her fiilin başına “onu” getirip kulağınla dene."
+   ],
+   "cozum": [
+    "“Onu çizdi.” anlamlıdır, fiil nesne alabilir: geçişli.",
+    "Uyumak, yürümek, gülmek nesne almaz: geçişsiz."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "cati-04",
+   "rol": "yoklama",
+   "basamak": 3,
+   "metin": "Hilal ile babası hafta sonu yakınlardaki bir kanyona gitmeye karar verdi. Girişte onlara küçük bir broşür uzattılar. Hilal broşürün arkasındaki tanıtım yazısını yüksek sesle okudu:\n“Yürüyüş yolu ormanın içinden geçer. Rehber her gruba kask verir. Gezginler tahta köprünün yanında dinlenir. Kanyonun en serin yeri küçük şelalenin önüdür.”\nBabası şapkasını düzeltip gülümsedi. Hava sıcaktı, nereye doğru yürüyeceklerini artık ikisi de biliyordu. Çantalarını sırtlayıp yola koyuldular.",
+   "kok": "Broşürdeki cümlelerden hangisi isim cümlesidir?",
+   "sik": [
+    "Yürüyüş yolu ormanın içinden geçer.",
+    "Gezginler tahta köprünün yanında dinlenir.",
+    "Kanyonun en serin yeri küçük şelalenin önüdür.",
+    "Rehber her gruba kask verir."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Yüklem “geçer” çekimli bir fiil.",
+    "Yüklem “dinlenir” çekimli bir fiil.",
+    null,
+    "Yüklem “verir” çekimli bir fiil."
+   ],
+   "ipucu": [
+    "Yüklemleri tek tek bul.",
+    "Yüklemin sonundaki eki at; kalan sözcük bir iş mi, yoksa bir yer ya da varlık mı bildiriyor?"
+   ],
+   "cozum": [
+    "Yüklem: küçük şelalenin önüdür",
+    "“Ön” isimdir; “-dür” ekiyle yüklem olmuştur: isim cümlesi",
+    "Geçer, dinlenir, verir fiildir."
+   ],
+   "sure": 70
+  },
+  {
+   "id": "cati-05",
+   "rol": "yoklama",
+   "basamak": 4,
+   "metin": "Köyümüzün kütüphanesi yok ama kütüphanemizin tekerlekleri var. (I) Mavi bir kitap otobüsü her salı köyümüze uğrar. Otobüs saat tam ikide, çınarın altındaki geniş yerde durur. (II) Korna sesini duyunca bütün çocuklar meydana koşar. Kapıda önce geçen haftanın kitapları geri verilir, sonra herkes rafların arasına dağılır. (III) Kimi bir macera romanı seçer, kimi eski bir atlasa dalar. Ben genellikle en alt rafa bakarım, çünkü unutulmuş kitaplar hep orada olur. (IV) Görevli çok konuşmaz ama her çocuğa sıcacık gülümser. Geçen kış yollar karla kapandı ve otobüs üç hafta gelemedi. O günlerde elimizdeki kitapları birbirimizle değiştirdik. Karlar kalktığında otobüsü yolun başında karşıladık. Görevli kapıyı açtı, bize baktı ve “Raflar sizi özledi.” dedi. O gün en alt raftan iki kitap birden aldım.",
+   "kok": "Bu metinde numaralanmış cümlelerden hangisinin yapısına göre türü yanlış verilmiştir?",
+   "sik": [
+    "I – basit cümle",
+    "III – bağlı cümle",
+    "II – birleşik cümle",
+    "IV – bağlı cümle"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Tek yüklem var (uğrar), fiilimsi yok; tür doğru verilmiş.",
+    null,
+    "Tek yüklem var ama “duyunca” fiilimsisi yan yargı kuruyor; tür doğru verilmiş.",
+    "İki yüklem “ama” bağlacıyla bağlanmış; tür doğru verilmiş."
+   ],
+   "ipucu": [
+    "Her cümlede önce çekimli yüklemleri say.",
+    "İki yüklemli cümlelerde yüklemlerin arasında ne olduğuna bak: virgül mü, bağlaç mı?"
+   ],
+   "cozum": [
+    "I: uğrar → tek yargı, fiilimsi yok: basit",
+    "II: duyunca (fiilimsi) + koşar → birleşik",
+    "III: seçer, dalar → iki yüklem virgülle ayrılmış: sıralı",
+    "IV: konuşmaz, gülümser → iki yüklem “ama” ile bağlanmış: bağlı"
+   ],
+   "sure": 120
+  },
+  {
+   "id": "cati-06",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "“Pazarda taze üzüm var.” cümlesi neden isim cümlesidir?",
+   "sik": [
+    "İçinde “üzüm” gibi bir isim bulunduğu için",
+    "İşi yapan kişi yazılmadığı için",
+    "Yüklemi olan “var” sözcüğü isim soylu olduğu için",
+    "Yüklemi cümlenin sonunda olduğu için"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Fiil cümlelerinde de isim bulunur; belirleyici olan yüklemdir.",
+    "Bu bilgi cümlenin yüklem türünü belirlemez.",
+    null,
+    "Bu, cümlenin kurallı olduğunu gösterir; türünü değil."
+   ],
+   "ipucu": [
+    "İsim ya da fiil cümlesi olmayı tek bir öge belirler.",
+    "Yüklemi bul ve o sözcüğün türünü sor."
+   ],
+   "cozum": [
+    "Yüklem: var",
+    "“Var” isim soylu bir sözcüktür; bu yüzden cümle isim cümlesidir."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "cati-07",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Hangi cümle olumsuzdur?",
+   "sik": [
+    "Bu bahçede artık ceviz ağacı yok.",
+    "Hava bugün çok kötüydü.",
+    "Eski köprü geçen yıl yıkıldı.",
+    "Kardeşim oyunu kaybetti."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Anlatılan durum hoş değil ama yargı olumlu: hava kötü.",
+    "Üzücü bir olay ama iş gerçekleşmiş: olumlu.",
+    "Kaybetme işi gerçekleşmiş: olumlu."
+   ],
+   "ipucu": [
+    "Cümlenin sevindirip üzmesine değil, yükleme bak.",
+    "“-me, -ma, yok, değil” hangi yüklemde var?"
+   ],
+   "cozum": [
+    "Yüklem “yok”tur; ağacın bulunmadığını bildirir.",
+    "Ötekilerde iş ya da durum gerçekleşmiştir: olumlu."
+   ],
+   "sure": 35
+  },
+  {
+   "id": "cati-08",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "“Öğrenciler sınıfı süsledi.” cümlesinin, işi yapanı belirtmeyen edilgen biçimi hangisidir?",
+   "sik": [
+    "Öğrenciler süslendi.",
+    "Sınıfı öğrenciler süsledi.",
+    "Öğrenciler sınıfı süslüyor.",
+    "Sınıf süslendi."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Anlam değişmiş; süslenen artık sınıf değil, öğrenciler.",
+    "Yalnızca sözcüklerin yeri değişmiş; işi yapan hâlâ yazılı.",
+    "Yalnızca fiilin zamanı değişmiş; işi yapan hâlâ yazılı.",
+    null
+   ],
+   "ipucu": [
+    "Edilgen cümlede işi yapan söylenmez.",
+    "Süslenen şey özne yerine geçmeli, fiil “-n” eki almalı."
+   ],
+   "cozum": [
+    "İşi yapan “öğrenciler” çıkar.",
+    "Etkilenen “sınıfı” sözü “sınıf” olur, yani sözde özne.",
+    "Süsle-n-di: Sınıf süslendi."
+   ],
+   "sure": 45
+  },
+  {
+   "id": "cati-09",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "Hangi cümlenin yüklemi etken çatılıdır?",
+   "sik": [
+    "Yarışmanın sonucu dün öğrenildi.",
+    "Kuzenim yüzmeyi geçen yaz öğrendi.",
+    "Salondaki sandalyeler düzenlendi.",
+    "Misafirlere çay ikram edildi."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Öğrenen belli değil; fiil edilgen.",
+    null,
+    "Düzenleyen belli değil; fiil edilgen.",
+    "İkram eden belli değil; fiil edilgen."
+   ],
+   "ipucu": [
+    "Yüklemin sonundaki sese değil, işi yapanın belli olup olmadığına bak.",
+    "“Kim yaptı” sorusuna hangi cümle cevap veriyor?"
+   ],
+   "cozum": [
+    "Kim öğrendi? → Kuzenim: işi yapan belli.",
+    "“Öğren-” fiilinde “-n” kökün parçasıdır, edilgenlik eki değildir: etken."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "cati-10",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "Hangi cümle yapısı bakımından ötekilerden farklıdır?",
+   "sik": [
+    "Yolcular kısa bir moladan sonra otobüse döndü.",
+    "Şoför otobüsün camlarını özenle sildi.",
+    "Otobüs akşama doğru şehre vardı.",
+    "Çayını içen yolcular otobüse döndü."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Tek yüklem var, fiilimsi yok; basit cümle.",
+    "Tek yüklem var, fiilimsi yok; basit cümle.",
+    "Tek yüklem var, fiilimsi yok; basit cümle.",
+    null
+   ],
+   "ipucu": [
+    "Dört cümlede de tek yüklem var; fark başka yerde.",
+    "Hangi cümlede fiilden türemiş ama çekimli olmayan bir sözcük var?"
+   ],
+   "cozum": [
+    "“İçen” sıfat-fiildir ve bir yan yargı kurar: birleşik cümle.",
+    "Ötekilerde fiilimsi yoktur: basit cümle."
+   ],
+   "sure": 55
+  },
+  {
+   "id": "cati-11",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "“Sustu birden ormandaki bütün kuşlar.” cümlesi yükleminin türüne ve yerine göre nasıl bir cümledir?",
+   "sik": [
+    "Fiil cümlesi – devrik",
+    "Fiil cümlesi – kurallı",
+    "İsim cümlesi – devrik",
+    "İsim cümlesi – kurallı"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Yüklemin türü doğru ama yüklem sonda değil.",
+    "Yüklemin yeri doğru ama “sustu” bir fiil.",
+    "Cümle bir isimle bitiyor diye yüklem “kuşlar” sanılmış."
+   ],
+   "ipucu": [
+    "Kuşların ne yaptığını söyleyen sözcüğü bul.",
+    "O sözcük fiil mi, isim mi? Cümlenin neresinde?"
+   ],
+   "cozum": [
+    "Yüklem: sustu → çekimli fiil: fiil cümlesi",
+    "Yüklem başta, sonda değil: devrik"
+   ],
+   "sure": 45
+  },
+  {
+   "id": "cati-12",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Sınıf kitaplığından Kerem sorumluydu. O sabah dolabı açınca defterlerin karıştığını gördü ve öğretmenine koştu: “Öğretmenim, defterler dün yanlış dolaba konuldu.” Öğretmeni dolaba baktı, sonra Kerem'e döndü ve yalnızca bir soru sordu: “Kim?” Kerem duraksadı. Cümlesinde olayı anlatmıştı ama öğretmeninin merak ettiği bilgiyi vermemişti. Aslında dolabı kendisinin doldurduğunu hatırlayınca güldü. “Ben koydum öğretmenim.” dedi, sesi biraz mahcup çıkmıştı. İkisi defterleri birlikte yerleştirdi.",
+   "kok": "Öğretmenin “Kim?” diye sormasının nedeni hangisidir?",
+   "sik": [
+    "Kerem'in cümlesi devrik olduğu için özne sona kalmıştır.",
+    "Kerem'in cümlesinin yüklemi isim soylu olduğu için iş bildirmemiştir.",
+    "Kerem'in cümlesindeki fiil edilgen olduğu için işi yapan belirtilmemiştir.",
+    "Kerem'in cümlesi olumsuz olduğu için iş yapılmamıştır."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Cümlenin yüklemi sonda; cümle kurallı.",
+    "“Konuldu” isim soylu değil, bir işi bildiren fiil.",
+    null,
+    "“Yanlış” sözcüğü cümleyi olumsuz yapmaz; koyma işi gerçekleşmiş."
+   ],
+   "ipucu": [
+    "Kerem'in cümlesinin yüklemini bul.",
+    "Bu yükleme “kim yaptı” diye sorunca cümlede cevap var mı?"
+   ],
+   "cozum": [
+    "Yüklem: konuldu",
+    "Defterleri koyan belli değildir; fiil edilgendir.",
+    "“Defterler” sözde özne olduğu için öğretmen işi yapanı sorar."
+   ],
+   "sure": 75
+  },
+  {
+   "id": "cati-13",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Yazarlık atölyesinde o gün cümleleri birleştirme çalışması yapılıyordu. Öğretmen tahtaya iki kısa cümle yazdı: “Rüzgâr çıktı. Balıkçılar limana döndü.” Sonra öğrencilere farklı görevler dağıttı. Kimi virgül kullanacaktı, kimi bağlaç. Nazlı'nın kartında ise şunlar yazıyordu: “İki yargıyı tek cümlede anlat. Cümlende yalnızca bir çekimli yüklem kalsın, öteki yargıyı fiilimsiyle kur.” Nazlı deniz kıyısında büyümüştü, o sahneyi gözünün önüne getirmesi hiç uzun sürmedi. Kalemini eline aldı ve yazmaya başladı.",
+   "kok": "Nazlı'nın yazması gereken cümle hangisidir?",
+   "sik": [
+    "Rüzgâr çıktı, balıkçılar limana döndü.",
+    "Rüzgâr çıkınca balıkçılar limana döndü.",
+    "Rüzgâr çıktı ve balıkçılar limana döndü.",
+    "Rüzgâr çıktı, bu yüzden balıkçılar limana döndü."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "İki çekimli yüklem virgülle ayrılmış; sıralı cümle.",
+    null,
+    "İki çekimli yüklem “ve” ile bağlanmış; bağlı cümle.",
+    "Neden-sonuç var ama yine iki çekimli yüklem kullanılmış."
+   ],
+   "ipucu": [
+    "Görevde iki koşul var: tek yüklem ve yan yargı.",
+    "“Çıktı” sözcüğü çekimli kalırsa yüklem sayısı ikide kalır."
+   ],
+   "cozum": [
+    "Tek yüklem kalmalı: döndü",
+    "Öteki yargı fiilimsiye dönmeli: çıktı → çıkınca",
+    "“Rüzgâr çıkınca balıkçılar limana döndü.” birleşik cümledir."
+   ],
+   "sure": 75
+  },
+  {
+   "id": "cati-14",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Berfin yaz tatilinde halasının lokantasında birkaç gün geçirdi. Mutfaktaki hareketliliği çok sevdi ve gördüklerini kısa cümlelerle defterine yazdı. Akşam defterini açınca aklına Türkçe dersinde yaptıkları bir oyun geldi. Oyunda öğretmenleri şöyle demişti: “Bazı fiiller nesne alabilir ama yazar o nesneyi söylemez, okurun merak etmesini ister. Böyle bir cümle bulun.” Berfin defterindeki dört cümleyi yeniden okudu. İçlerinden biri tam da öğretmeninin anlattığı gibiydi.",
+   "kok": "Berfin'in aradığı cümle hangisidir?",
+   "sik": [
+    "Aşçı büyük tencereyi karıştırıyor.",
+    "Çorba ocakta ağır ağır kaynıyor.",
+    "Garson telaşla mutfağa koşuyor.",
+    "Aşçı sabahtan beri karıştırıyor."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Fiil geçişli ama nesnesi yazılmış: büyük tencereyi.",
+    "“Onu kaynıyor” denmez; fiil geçişsiz.",
+    "“Onu koşuyor” denmez; fiil geçişsiz.",
+    null
+   ],
+   "ipucu": [
+    "Aranan cümlede iki özellik birlikte olmalı: fiil nesne alabilmeli, nesne yazılmamış olmalı.",
+    "Önce “onu” sözüyle geçişli fiilleri ayır, sonra bu cümlelerde nesne ara."
+   ],
+   "cozum": [
+    "Karıştırmak: “onu karıştırıyor” → geçişli",
+    "“Aşçı sabahtan beri karıştırıyor.” cümlesinde “neyi” sorusunun cevabı yok.",
+    "Fiil geçişli, nesne yazılmamış."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "cati-15",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Bizim köyde kış uzun sürer. Aralık ayında yağan kar, mart sonuna kadar damlardan inmez. Çocuklar için bu, uzun bir oyun mevsimidir; büyükler içinse sabırla bekleme zamanı. Ninem baharın gelişini takvimden değil, dereden anlar. Bu yıl da öyle oldu. Bir sabah pencereyi açtı, başını hafifçe yana eğdi ve dinledi. Gece boyunca ılık bir rüzgâr esmişti. __Yamaçtaki karlar eriyince derenin suyu eski köprüye kadar yükseldi.__ Ninem bu sesi duyar duymaz sandıktan tohum keselerini çıkardı. Fasulye, mısır, kabak… Her kesenin üstünde kendi el yazısı vardı. O gün bahçede toprağı yokladık ama ekim için erken olduğuna karar verdik. Yine de ninemin yüzü gülüyordu. Ona göre derenin sesi, bahardan gelen ilk mektuptu ve o mektup bu yıl da yolunu şaşırmamıştı.",
+   "kok": "Metindeki altı çizili cümlenin özellikleri hangi seçenekte doğru verilmiştir?",
+   "sik": [
+    "Fiil cümlesi – kurallı – birleşik – olumlu",
+    "Fiil cümlesi – kurallı – sıralı – olumlu",
+    "Fiil cümlesi – devrik – birleşik – olumlu",
+    "Fiil cümlesi – kurallı – basit – olumlu"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "“Eriyince” çekimli yüklem değil, fiilimsi; iki yüklem yok.",
+    "Yüklem “yükseldi” sonda; cümle kurallı.",
+    "Tek yüklem var ama “eriyince” fiilimsisi yan yargı kuruyor."
+   ],
+   "ipucu": [
+    "Dört özelliği tek tek, yükleme bakarak incele.",
+    "Yapı için “eriyince” sözcüğünün çekimli fiil olup olmadığına karar ver."
+   ],
+   "cozum": [
+    "Yüklem: yükseldi → fiil cümlesi",
+    "Yüklem sonda → kurallı",
+    "“Eriyince” fiilimsi, tek yüklem var → birleşik",
+    "Yükselme işi gerçekleşmiş → olumlu"
+   ],
+   "sure": 110
+  },
+  {
+   "id": "cati-16",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Kütüphane kulübü, roman ve öykülerden etkilendiği cümleleri küçük zarflara koyup okul koridoruna astı. Her zarfın üzerinde üç harfli bir kod var. Kodu çözen öğrenci, zarfı açmadan içindeki cümlenin özelliklerini biliyor.\n• Birinci harf yüklemin türünü gösteriyor: isim cümlesi İ, fiil cümlesi F.\n• İkinci harf yüklemin yerini gösteriyor: kurallı K, devrik D.\n• Üçüncü harf anlamı gösteriyor: olumlu L, olumsuz O.\nÖrneğin “Güneş dağın ardından doğdu.” cümlesinin zarfında “F-K-L” yazıyor.",
+   "kok": "Buna göre üzerinde “İ-D-O” yazan zarftan hangi cümle çıkmış olabilir?",
+   "sik": [
+    "Çıkmadı o gün denize hiçbir balıkçı.",
+    "O kış köyde kuru odun yoktu.",
+    "Hiç kolay değildi o kış köyde hayat.",
+    "Masmaviydi o sabah körfezin suyu."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Devrik ve olumsuz ama yüklemi fiil; kodu F-D-O.",
+    "İsim cümlesi ve olumsuz ama yüklem sonda; kodu İ-K-O.",
+    null,
+    "İsim cümlesi ve devrik ama olumlu; kodu İ-D-L."
+   ],
+   "ipucu": [
+    "Kodu açık yaz: isim cümlesi, devrik, olumsuz.",
+    "Her harfte uymayan cümleyi ele; “değil” ve “yok” sözcüklerinin görevini hatırla."
+   ],
+   "cozum": [
+    "İ: yüklem isim soylu → “çıkmadı” fiil olduğu için o cümle elenir.",
+    "D: yüklem sonda olmamalı → “yoktu” ile biten cümle elenir.",
+    "O: olumsuz olmalı → “masmaviydi” olumludur, o cümle elenir.",
+    "“Kolay değildi” isim soylu, başta ve olumsuzdur."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "cati-17",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Bir çiftçi, tarlasını sürerken toprağın altında renkli taşlara rastladı. Hemen işi bıraktı ve müzeye haber verdi. Birkaç hafta sonra tarlada küçük bir kazı alanı oluştu. (I) Mozaiğin üzerindeki toprak ince fırçalarla temizlendi. Her fırça darbesinde yeni bir renk göründü: önce lacivert, sonra kırmızı, en son altın sarısı. (II) Ekip, eksik taşların yerini kâğıda işaretledi. Çevredeki okullar da kazıyı izlemek için sırayla alana geldi. (III) Öğrenciler kazı alanında sabırlı olmanın önemini öğrendi. Çünkü burada bir günde yalnızca bir avuç toprak kalkıyordu. Haftalar sonra bütün resim ortaya çıktı: dalların arasında iki tavus kuşu. (IV) Mozaiğin ilk fotoğrafı yerel gazetede yayımlandı. Çiftçi gazeteyi evinin duvarına astı. Kendisine sorulduğunda hep aynı cevabı veriyor: “Ben buğday ekecektim, meğer toprak bana resim saklamış.”",
+   "kok": "Bu metinde numaralanmış cümlelerin hangilerinde yüklem edilgen çatılıdır?",
+   "sik": [
+    "I ve III",
+    "II ve III",
+    "II ve IV",
+    "I ve IV"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "III. cümlede öğrenenler belli: öğrenciler. “Öğren-” fiilinde “-n” kökün parçası.",
+    "İki cümlede de işi yapan belli: ekip ve öğrenciler.",
+    "II. cümlede işaretleyen belli: ekip.",
+    null
+   ],
+   "ipucu": [
+    "Her cümlede “Bu işi kim yaptı?” diye sor ve cevabı cümlenin içinde ara.",
+    "Sonunda “-ndi” duyduğun her fiil edilgen değildir; kökü bul."
+   ],
+   "cozum": [
+    "I: Toprağı temizleyen belli değil → edilgen",
+    "II: İşaretleyen ekip → etken",
+    "III: Öğrenen öğrenciler → etken",
+    "IV: Fotoğrafı yayımlayan belli değil → edilgen"
+   ],
+   "sure": 120
+  },
+  {
+   "id": "cati-18",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "Hangi cümle yapısına göre sıralı cümledir?",
+   "sik": [
+    "Ninem elma, armut ve ayva kuruttu.",
+    "Hava kararırken sokak lambaları yandı.",
+    "Hava karardı, sokak lambaları yandı.",
+    "Hava karardı ama sokak lambaları yanmadı."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Virgül yalnızca nesneleri ayırıyor; tek yüklem var.",
+    "“Kararırken” fiilimsi; tek yüklemli birleşik cümle.",
+    null,
+    "İki yüklem “ama” bağlacıyla bağlanmış; bağlı cümle."
+   ],
+   "ipucu": [
+    "Sıralı cümlede en az iki yüklem bulunur.",
+    "İki yüklemli cümlelerde arada yalnızca virgül olanı ara."
+   ],
+   "cozum": [
+    "Yüklemler: karardı, yandı",
+    "Aralarında bağlaç yok, virgül var: sıralı cümle"
+   ],
+   "sure": 50
+  },
+  {
+   "id": "cati-19",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "Hangi cümlenin yüklemi geçişsiz bir fiildir?",
+   "sik": [
+    "Küçük taylar çayırda zıpladı.",
+    "Çoban bütün gece bekledi.",
+    "Seyis taylara su verdi.",
+    "Ressam sabahtan beri çiziyor."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Nesne yazılmamış ama “onu bekledi” denebilir; geçişli.",
+    "“Su” nesne; fiil geçişli.",
+    "Nesne yazılmamış ama “onu çiziyor” denebilir; geçişli."
+   ],
+   "ipucu": [
+    "Nesnenin yazılıp yazılmadığına değil, fiilin nesne alıp alamadığına bak.",
+    "Fiillerin başına “onu” getir; hangisi anlamsız kalıyor?"
+   ],
+   "cozum": [
+    "“Onu zıpladı” denmez: geçişsiz.",
+    "Beklemek, vermek, çizmek nesne alabilir: geçişli."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "cati-20",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Kasabanın gazetesi, gençlerin yazılarına bir sayfa ayırıyor. Emre bu sayfa için yıllar sonra yeniden çalışmaya başlayan sinemayı anlattı. Yazısının başlığı şöyleydi: “Açtı Kapılarını Yeniden Eski Sinema”. Editör başlığı beğendi ama gazetenin bir kuralı olduğunu hatırlattı: “Haber başlıklarında kurallı cümle kullanıyoruz. Senden yalnızca sözcüklerin yerini değiştirmeni istiyorum. Hiçbir sözcüğü ya da eki değiştirme, yeni sözcük de ekleme.” Emre kalemi aldı, başlığın sözcüklerini küçük kâğıtlara yazıp masanın üstünde yeniden dizdi.",
+   "kok": "Editörün isteğine uygun cümle hangisidir?",
+   "sik": [
+    "Kapılarını yeniden açtı eski sinema.",
+    "Eski sinema kapılarını yeniden açtı.",
+    "Eski sinema açtı kapılarını yeniden.",
+    "Eski sinemanın kapıları yeniden açıldı."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Yüklem “açtı” sonda değil; cümle hâlâ devrik.",
+    null,
+    "Yüklem “açtı” ortada; cümle hâlâ devrik.",
+    "Cümle kurallı ama yalnızca yerler değil, sözcükler ve çatı da değişmiş."
+   ],
+   "ipucu": [
+    "Editörün iki koşulu var: kurallı cümle ve aynı sözcükler.",
+    "Yüklem en sonda mı, sözcüklerin ekleri aynı mı, ikisini de denetle."
+   ],
+   "cozum": [
+    "Yüklem: açtı → en sona gelmeli.",
+    "Sözcükler değişmeden dizilir: Eski sinema / kapılarını / yeniden / açtı."
+   ],
+   "sure": 75
+  },
+  {
+   "id": "cati-21",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Mahalle takımının yazışma grubunda cumartesi günkü maç konuşuluyor. Kaleci Onur'un telefonu eski olduğu için mesajlardaki noktalama işaretlerini göstermiyor. Onur işten yeni çıkan ablasına ekranı uzatıyor ve hangi mesajlara cevap vermesi gerektiğini anlamaya çalışıyor. Ablası, “Soru sözcüğü görünce hemen soru sanma.” diyor. “Mesaj senden bir bilgi mi istiyor, yoksa sana bir bilgi mi veriyor, önce ona bak.” Onur mesajları bir kez daha, bu kez yavaş yavaş okuyor.",
+   "kok": "Noktalama işaretleri yerinde olsaydı hangi mesajın sonunda soru işareti bulunmazdı?",
+   "sik": [
+    "Maç cumartesi günü kaçta başlayacak",
+    "Formaları salona kim getirecek",
+    "Sahaya hep birlikte yürüyerek mi gideceğiz",
+    "Maçın kaçta başlayacağını antrenör söyledi"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "“Kaçta” sözüyle cevap bekleniyor; soru cümlesi.",
+    "“Kim” sözüyle cevap bekleniyor; soru cümlesi.",
+    "“Mi” ekiyle cevap bekleniyor; soru cümlesi.",
+    null
+   ],
+   "ipucu": [
+    "İçinde soru sözü geçen her cümle soru cümlesi değildir.",
+    "Mesajı okuyunca birinin cevap vermesi gerekiyor mu, buna bak."
+   ],
+   "cozum": [
+    "“Maçın kaçta başlayacağını antrenör söyledi” cümlesi bilgi veriyor, cevap beklemiyor.",
+    "“Kaçta” burada soru sormuyor; cümle noktayla biter."
+   ],
+   "sure": 70
+  },
+  {
+   "id": "cati-22",
+   "rol": "kanit7",
+   "basamak": 4,
+   "metin": "Köyün altındaki su değirmeni, annemin çocukluğunda gece gündüz çalışırmış. Sonra kasabaya büyük bir un fabrikası kurulmuş, köylüler buğdayını oraya götürmeye başlamış. Değirmenin kapısına kilit vurulmuş, oluğunu yosun kaplamış. Biz çocuklar orayı yalnızca saklambaç oynarken hatırlardık. Geçen yıl değirmencinin torunu şehirden döndü ve bir hayali olduğunu söyledi. Kimse çok umutlanmadı ama yardım isteyen birini geri çevirmek de istemedi. __Değirmenin ağır taşı ilkbaharda onarıldı ve büyük çark yeniden döndü.__ O gün oluktan akan suyun sesi bütün vadiye yayıldı. Yaşlılar gözlerini kapatıp dinledi, küçükler unun parmaklarının arasından akışını izledi. Şimdi hafta sonları çevre ilçelerden insanlar geliyor. Kimi un alıyor, kimi fotoğraf çekiyor. Annem ise her seferinde aynı yere oturuyor: çocukken oturduğu o büyük taşın üstüne.",
+   "kok": "Metindeki altı çizili cümleyle ilgili,\nI. Yapısına göre bağlı cümledir.\nII. İkinci yüklemi geçişli bir fiildir.\nIII. İlk yüklemi edilgen çatılıdır.\nyargılarından hangileri doğrudur?",
+   "sik": [
+    "Yalnız I",
+    "I ve II",
+    "I ve III",
+    "II ve III"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "III de doğru; taşı onaran belli değil.",
+    "“Onu döndü” denmez; ikinci yüklem geçişsizdir.",
+    null,
+    "II yanlış; ayrıca iki yüklem “ve” ile bağlandığı için I doğrudur."
+   ],
+   "ipucu": [
+    "Cümlede iki yüklem var; ikisini de bulup ayrı ayrı incele.",
+    "İkinci yüklemin başına “onu” getir, ilk yükleme “kim yaptı” diye sor."
+   ],
+   "cozum": [
+    "Yüklemler: onarıldı, döndü",
+    "I doğru: iki yüklem “ve” bağlacıyla bağlanmış.",
+    "II yanlış: “dönmek” burada nesne almaz, geçişsizdir.",
+    "III doğru: onaran belli değildir, “onarıldı” edilgendir."
+   ],
+   "sure": 130
+  },
+  {
+   "id": "cati-23",
+   "rol": "kanit21",
+   "basamak": 2,
+   "kok": "Hangi cümle yapısına göre bağlı cümledir?",
+   "sik": [
+    "Kapıyı çaldım, içeriden ses geldi.",
+    "Kapıyı çaldım fakat kimse açmadı.",
+    "Kapıyı ve pencereyi sıkıca kapattım.",
+    "Kapıyı çalınca içeriden ses geldi."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "İki yüklem yalnızca virgülle ayrılmış; sıralı cümle.",
+    null,
+    "“Ve” iki yüklemi değil, iki nesneyi bağlıyor; tek yüklem var.",
+    "“Çalınca” fiilimsi; birleşik cümle."
+   ],
+   "ipucu": [
+    "Bağlaç görmek yetmez; bağlacın neyi bağladığına bak.",
+    "Bağlacın iki yanında da çekimli bir yüklem olmalı."
+   ],
+   "cozum": [
+    "Yüklemler: çaldım, açmadı",
+    "“Fakat” bağlacı iki yargıyı bağlıyor: bağlı cümle"
+   ],
+   "sure": 50
+  },
+  {
+   "id": "cati-24",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Meral ile dedesi, evin önündeki boş toprağa birkaç fidan dikmek istiyordu. Pazar günü ilçedeki fidanlığa gittiler. Fidanlıkta her saksının üstünde el yazısıyla hazırlanmış bir etiket vardı ve etiketlerde bakım bilgileri tek cümleyle anlatılıyordu. Dedesi gözlüğünü evde unuttuğu için etiketleri Meral okudu. Bir yandan da cümlelerin kuruluşundaki farkları gözden geçirdi. Etiketlerden biri, iyi sonuç almayı bir koşula bağlıyordu. Dedesi, “İşte bu, işimize yarar.” diyerek o fidanı seçti.",
+   "kok": "Fidanlıktaki etiketlerden hangisinde birleşik cümle kullanılmıştır?",
+   "sik": [
+    "Fidanı gölgeye dikersen yaprakları sararmaz.",
+    "Fidanı haftada iki kez bol suyla sula.",
+    "Fidan güneşi sever, rüzgârdan hoşlanmaz.",
+    "Toprağı havalandır ve kuru yaprakları ayır."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Tek yargı var; basit cümle.",
+    "İki yüklem virgülle ayrılmış; sıralı cümle.",
+    "İki yüklem “ve” ile bağlanmış; bağlı cümle."
+   ],
+   "ipucu": [
+    "Birleşik cümleyi yalnızca fiilimsi kurmaz.",
+    "Bir yargının gerçekleşmesini başka bir koşula bağlayan eki ara."
+   ],
+   "cozum": [
+    "“Dikersen” sözündeki -se eki koşul bildirir ve yan yargı kurar.",
+    "Temel yargı: yaprakları sararmaz",
+    "Yan yargı + temel yargı: birleşik cümle"
+   ],
+   "sure": 75
+  },
+  {
+   "id": "cati-25",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Fen bilimleri dersinde öğrenciler yaptıkları deneyi raporlaştırıyor. Öğretmenleri rapor yazarken dikkat edilecek noktayı şöyle açıklıyor: “Bir deney raporunda deneyi kimin yaptığı önemli değildir. Aynı işlemi başka biri de yapabilmelidir. Bu yüzden cümlelerinizde yapılan işlemi anlatın, işlemi yapan kişiyi belirtmeyin.” Defne ilk denemesinde günlük yazar gibi yazdığını fark ediyor. Raporun ikinci bölümünü silip en baştan kuruyor. Bu kez her cümleyi öğretmeninin söylediği özelliğe göre denetliyor.",
+   "kok": "Defne'nin raporuna yazması gereken cümle hangisidir?",
+   "sik": [
+    "Karışımı cam kapta beş dakika karıştırdık.",
+    "Deney arkadaşım cam kabın ağırlığını ölçtü.",
+    "Karışımın rengi beş dakikada maviye döndü.",
+    "Karışım cam kapta beş dakika karıştırıldı."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Cümlede işi yapan belli: biz. Fiil etken.",
+    "Cümlede işi yapan yazılmış; fiil etken.",
+    "Dönme işini gerçekleştiren renk; fiil etken, yapılan bir işlem de anlatılmıyor.",
+    null
+   ],
+   "ipucu": [
+    "Öğretmenin istediği cümlede işlem anlatılmalı ama işlemi yapan söylenmemeli.",
+    "Bu özellik hangi çatıda bulunur? Yüklemlerde o çatının ekini ara."
+   ],
+   "cozum": [
+    "İstenen: yapılan işlem öne çıksın, yapan belirtilmesin → edilgen çatı",
+    "Karıştır-ıl-dı: karıştıran belli değil",
+    "“Karışım” sözde özne olmuştur."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "cati-26",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Körfezin ucunda, kayalıkların üstünde beyaz bir fener durur. (I) Bu eski fener tam yüz yaşındadır. Yanındaki küçük evde İsmet Dede ile torunu yaşar. (II) Yıllardır fenere bakan İsmet Dede, ışığı her akşam aynı saatte yakar. Bugün gemilerin çoğu yolunu ekranlardan buluyor ama küçük balıkçı tekneleri hâlâ onun ışığını arıyor. Dede bu yüzden işini hiç aksatmaz. Merdivenleri ağır ağır çıkar, camları siler, denize uzun uzun bakar. (III) Onun en sevdiği an, güneşin denize değdiği andır. O sırada kimse konuşmaz. Sonra ışık döner, karanlık suyun üstünde uzun bir yol açılır. (IV) Akşamları torunu kitap okur, dede eski fırtınaları anlatır. Çocuk bu hikâyelerin hangisinin gerçek, hangisinin süslü olduğunu hiç sormaz. Bildiği tek şey şudur: Dedesi oradayken hiçbir tekne karanlıkta tek başına değildir.",
+   "kok": "Bu metinde numaralanmış cümlelerden hangisi hem isim cümlesi hem birleşik cümledir?",
+   "sik": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Yüklemi isim soylu ama fiilimsi ya da şart yok; basit cümle.",
+    "“Bakan” fiilimsisi var, birleşik; ama yüklemi “yakar”, fiil cümlesi.",
+    null,
+    "İki çekimli fiil virgülle ayrılmış; sıralı bir fiil cümlesi."
+   ],
+   "ipucu": [
+    "Önce yüklemi isim soylu olan cümleleri ayır.",
+    "Kalan cümlelerde -an, -en, -dığı, -diği gibi ek almış fiilimsi ara."
+   ],
+   "cozum": [
+    "I: yüz yaşındadır → isim cümlesi, fiilimsi yok → basit",
+    "II: bakan (fiilimsi) + yakar → birleşik fiil cümlesi",
+    "III: sevdiği, değdiği (fiilimsi) + andır → birleşik isim cümlesi",
+    "IV: okur, anlatır → sıralı fiil cümlesi"
+   ],
+   "sure": 130
+  },
+  {
+   "id": "cati-27",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Radyo kulübü öğrencileri, “Cümle Atölyesi” adlı programlarında dinleyicilere her hafta bir dönüştürme oyunu hazırlıyor. Oyunda bir başlangıç cümlesi veriliyor. Dinleyici, söylenen adımları sırayla uyguluyor ve son cümleyi programa gönderiyor. Her adım, bir önceki adımda elde edilen cümleye uygulanıyor. Önceki adımların kazandırdığı özellikler de korunuyor. Bir adımı atlayan ya da yanlış uygulayan dinleyici doğru cümleye ulaşamıyor.\nBu haftanın başlangıç cümlesi şu: “Belediye bu yaz eski parkı yeniledi.”\n1. adım: Cümleyi, işi yapanı belirtmeden edilgen çatıyla yeniden kur.\n2. adım: Elde ettiğin cümleyi olumsuz yap.\n3. adım: Sözcükleri değiştirmeden cümleyi devrik hâle getir.\nYayın daha bitmeden kulübe farklı ilçelerden onlarca mesaj geliyor. Sunucular gelen cümleleri okurken hangi adımın atlandığını da tek tek açıklıyor.",
+   "kok": "Üç adım da doğru uygulandığında hangi cümle elde edilir?",
+   "sik": [
+    "Yenilenmedi bu yaz eski park.",
+    "Eski park bu yaz yenilenmedi.",
+    "Yenilemedi bu yaz eski parkı belediye.",
+    "Yenilendi bu yaz eski park."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Edilgen ve olumsuz ama yüklem sonda; üçüncü adım uygulanmamış.",
+    "Olumsuz ve devrik ama işi yapan belli; birinci adım uygulanmamış.",
+    "Edilgen ve devrik ama olumlu; ikinci adım uygulanmamış."
+   ],
+   "ipucu": [
+    "Adımları atlamadan sırayla uygula ve her adımda cümleyi yeniden yaz.",
+    "İlk adımda “belediye” çıkar, “parkı” sözü de ek değiştirir."
+   ],
+   "cozum": [
+    "Başlangıç: Belediye bu yaz eski parkı yeniledi.",
+    "1. adım (edilgen): Eski park bu yaz yenilendi.",
+    "2. adım (olumsuz): Eski park bu yaz yenilenmedi.",
+    "3. adım (devrik): Yenilenmedi bu yaz eski park."
+   ],
+   "sure": 120
+  }
+ ]
+}

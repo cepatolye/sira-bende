@@ -1,0 +1,1126 @@
+{
+ "id": "ucgen",
+ "ders": "matematik",
+ "ad": "Üçgenler",
+ "soz": "Bu konu bitince bir üçgenin kenarlarını, açılarını ve yüksekliğini birbirinden çıkarabilir, ölçmeden uzunluk bulabilirsin.",
+ "nerede": "Çatı makası, rampa, merdiven, köprü ayağı ve harita üzerindeki en kısa yol hesabı üçgenle yapılır.",
+ "onkosul": [
+  "karekoklu"
+ ],
+ "temel": [
+  {
+   "baslik": "Üçgende iç açılar",
+   "metin": "Bir üçgenin üç iç açısının toplamı 180°'dir. İki açıyı biliyorsan üçüncüyü çıkarma ile bulursun.",
+   "ornek": "50° ve 70° varsa üçüncü açı 180° − 120° = 60°"
+  },
+  {
+   "baslik": "Üçgenin alanı",
+   "metin": "Taban ile o tabana ait yüksekliği çarp, 2'ye böl. Yükseklik tabana dik olan uzunluktur; eğik kenar yükseklik yerine geçmez.",
+   "ornek": "Taban 10 cm, yükseklik 6 cm: {{10 × 6|2}} = 30 cm²"
+  },
+  {
+   "baslik": "Kare ve karekök",
+   "metin": "Bir sayının karesi kendisiyle çarpımıdır. Karekök bunu geri alır: hangi pozitif sayının karesi bu, diye sorar.",
+   "ornek": "13² = 169, √{169} = 13"
+  }
+ ],
+ "hap": [
+  {
+   "baslik": "Üç yardımcı çizgi",
+   "metin": "**Kenarortay** karşı kenarın ortasına gider. **Açıortay** köşedeki açıyı ikiye böler. **Yükseklik** karşı kenara dik iner. Adı, neyi yaptığını söyler.",
+   "ornek": "Kenarortayda |BD| = |DC|, yükseklikte [AH] ⊥ [BC]",
+   "tuzak": "Açıortayın karşı kenarı da ortaladığını sanmak; bu her üçgende olmaz."
+  },
+  {
+   "baslik": "Yükseklik nereye düşer?",
+   "metin": "Dar açılı üçgende üç yükseklik de içeridedir. Dik üçgende ikisi dik kenarların kendisidir. Geniş açılı üçgende ikisi dışarı düşer.",
+   "ornek": "120°, 35°, 25°: iki yükseklik dışarıda",
+   "tuzak": "Yüksekliği hep üçgenin içinde aramak."
+  },
+  {
+   "baslik": "Üçgen eşitsizliği",
+   "metin": "Bir kenar, diğer iki kenarın toplamından ==kısa==, farkından ==uzun== olmalı. Yoksa uçlar buluşmaz ve üçgen kapanmaz.",
+   "ornek": "5 ve 8 için: 8 − 5 < x < 8 + 5, yani 3 < x < 13",
+   "tuzak": "Sınır değerleri de saymak; x = 3 ya da x = 13 olunca üçgen düz çizgiye iner."
+  },
+  {
+   "baslik": "Büyük açı, uzun kenar",
+   "metin": "Bir üçgende en büyük açının ==karşısında== en uzun kenar, en küçük açının karşısında en kısa kenar vardır. Açı açıldıkça karşısı uzar.",
+   "ornek": "A = 80°, B = 60°, C = 40° ise |BC| > |AC| > |AB|",
+   "tuzak": "Açının karşısındaki kenar yerine kolundaki kenarı seçmek."
+  },
+  {
+   "baslik": "Pisagor bağıntısı",
+   "metin": "Dik üçgende dik kenarların karelerinin toplamı, hipotenüsün karesine eşittir. Hipotenüs dik açının karşısındadır ve en uzun kenardır.",
+   "ornek": "6² + 8² = 36 + 64 = 100, hipotenüs √{100} = 10",
+   "tuzak": "Bir dik kenar sorulduğunda da toplamak; o zaman hipotenüsün karesinden çıkarılır."
+  },
+  {
+   "baslik": "Üçgen dik mi?",
+   "metin": "Üç kenarı biliyorsan en uzunun karesini, diğer ikisinin kareleri toplamıyla karşılaştır. Eşitse en uzun kenarın karşısındaki açı 90°'dir.",
+   "ornek": "5, 12, 13: 25 + 144 = 169 = 13², dik üçgen",
+   "tuzak": "Kenarları karelerini almadan toplamak: 5 + 12, 13 etmez ama üçgen diktir."
+  }
+ ],
+ "gorsel": [
+  {
+   "baslik": "Aynı köşeden üç farklı çizgi",
+   "svg": "<svg viewBox='0 0 320 211'><polygon class='c-dolu' points='74.6,26 38,184.6 282,184.6'/><line class='c-cizgi' x1='74.6' y1='26' x2='74.6' y2='184.6'/><line class='c-vurgu' x1='74.6' y1='26' x2='131.7' y2='184.6'/><line class='c-ince' x1='74.6' y1='26' x2='160' y2='184.6'/><polyline class='c-ince' points='74.6,175.6 83.6,175.6 83.6,184.6'/><text class='c-yazi' x='68.4' y='19.5' font-size='14' text-anchor='middle'>A</text><text class='c-yazi' x='26.7' y='195.9' font-size='14' text-anchor='middle'>B</text><text class='c-yazi' x='294.3' y='193.8' font-size='14' text-anchor='middle'>C</text><text class='c-yazi' x='74.6' y='202.5' font-size='14' text-anchor='middle'>H</text><text class='c-yazi' x='131.7' y='202.5' font-size='14' text-anchor='middle'>E</text><text class='c-yazi' x='160' y='202.5' font-size='14' text-anchor='middle'>D</text></svg>",
+   "balon": [
+    {
+     "x": 23,
+     "y": 74,
+     "metin": "[AH] yükseklik: [BC]'ye dik iner"
+    },
+    {
+     "x": 32,
+     "y": 47,
+     "metin": "[AE] açıortay: A açısını ikiye böler"
+    },
+    {
+     "x": 46,
+     "y": 78,
+     "metin": "[AD] kenarortay: D tam ortada, |BD| = |DC|"
+    }
+   ]
+  },
+  {
+   "baslik": "Pisagor'u karelerle gör",
+   "svg": "<svg viewBox='0 0 320 264'><polygon class='c-dolu' points='116.4,164.7 203.6,164.7 203.6,252 116.4,252'/><polygon class='c-dolu2' points='116.4,164.7 116.4,99.3 50.9,99.3 50.9,164.7'/><polygon class='c-dolu3' points='203.6,164.7 116.4,99.3 181.8,12 269.1,77.5'/><polygon class='c-cizgi' points='116.4,164.7 203.6,164.7 116.4,99.3'/><polyline class='c-ince' points='125.4,164.7 125.4,155.7 116.4,155.7'/><text class='c-yazi' x='160' y='213.3' font-size='14' text-anchor='middle'>4² = 16</text><text class='c-yazi' x='83.6' y='136.9' font-size='14' text-anchor='middle'>3² = 9</text><text class='c-yazi' x='192.7' y='93.3' font-size='14' text-anchor='middle'>5² = 25</text><text class='c-yazi' x='160' y='160.5' font-size='13' text-anchor='middle'>4</text><text class='c-yazi' x='125.1' y='138.7' font-size='13' text-anchor='middle'>3</text><text class='c-yazi' x='154.5' y='140.9' font-size='13' text-anchor='middle'>5</text></svg>",
+   "balon": [
+    {
+     "x": 43,
+     "y": 95,
+     "metin": "4'lük dik kenarın üstündeki kare: 16"
+    },
+    {
+     "x": 20,
+     "y": 64,
+     "metin": "3'lük dik kenarın üstündeki kare: 9"
+    },
+    {
+     "x": 64,
+     "y": 24,
+     "metin": "Hipotenüsün karesi: 16 + 9 = 25"
+    }
+   ]
+  }
+ ],
+ "kagit": [
+  {
+   "soru": "Dik kenarları 5 cm ve 12 cm olan dik üçgenin hipotenüsü kaç santimetredir?",
+   "satir": [
+    {
+     "yaz": "Üçgeni çiz, dik açıyı işaretle, karşısına x yaz",
+     "balon": "Hipotenüs her zaman dik açının karşısındadır."
+    },
+    {
+     "yaz": "x² = 5² + 12²",
+     "balon": "Hipotenüs arandığı için kareler toplanır."
+    },
+    {
+     "yaz": "x² = 25 + 144 = 169",
+     "balon": "Önce kareler, sonra toplama."
+    },
+    {
+     "yaz": "x = √{169} = 13",
+     "balon": "Karesi 169 olan pozitif sayı 13."
+    },
+    {
+     "yaz": "Denetim: 12 < 13 < 17",
+     "balon": "Hipotenüs en uzun kenar, ama toplamdan kısa olmalı."
+    }
+   ],
+   "sonuc": "13 cm"
+  },
+  {
+   "soru": "İki kenarı 7 cm ve 11 cm olan üçgenin üçüncü kenarı kaç farklı tam sayı değeri alır?",
+   "satir": [
+    {
+     "yaz": "11 − 7 = 4",
+     "balon": "Üçüncü kenar farktan uzun olmalı."
+    },
+    {
+     "yaz": "11 + 7 = 18",
+     "balon": "Üçüncü kenar toplamdan kısa olmalı."
+    },
+    {
+     "yaz": "4 < x < 18",
+     "balon": "Uçlar dâhil değil; eşitlikte üçgen kapanmaz."
+    },
+    {
+     "yaz": "x = 5, 6, 7, ..., 17",
+     "balon": "Aralığın içindeki tam sayılar."
+    },
+    {
+     "yaz": "17 − 5 + 1 = 13",
+     "balon": "Son eksi ilk, artı bir: iki uç da sayılır."
+    }
+   ],
+   "sonuc": "13"
+  },
+  {
+   "soru": "Dik kenarları 9 cm ve 12 cm olan dik üçgende hipotenüse ait yükseklik kaç santimetredir?",
+   "satir": [
+    {
+     "yaz": "9² + 12² = 81 + 144 = 225",
+     "balon": "Yükseklik hipotenüse inecek, önce onu bul."
+    },
+    {
+     "yaz": "Hipotenüs = √{225} = 15",
+     "balon": "Yeni tabanımız 15 cm."
+    },
+    {
+     "yaz": "Alan = {{9 × 12|2}} = 54",
+     "balon": "Dik kenarlar birbirinin taban ve yüksekliğidir."
+    },
+    {
+     "yaz": "{{15 × h|2}} = 54",
+     "balon": "Alan aynı, bu kez taban hipotenüs."
+    },
+    {
+     "yaz": "h = 108 ÷ 15 = 7,2",
+     "balon": "Yükseklik iki dik kenardan da kısa çıktı, tutarlı."
+    }
+   ],
+   "sonuc": "7,2 cm"
+  }
+ ],
+ "sorular": [
+  {
+   "id": "ucgen-01",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "ABC üçgeninde [AD], BC kenarına ait kenarortaydır. |BC| = 14 cm olduğuna göre |BD| kaç santimetredir?",
+   "sekil": "<svg viewBox='0 0 320 190'><polygon class='c-dolu' points='108.3,26 39.3,164 280.8,164'/><line class='c-vurgu' x1='108.3' y1='26' x2='160' y2='164'/><line class='c-cizgi' x1='99.6' y1='169' x2='99.6' y2='159'/><line class='c-cizgi' x1='220.4' y1='169' x2='220.4' y2='159'/><text class='c-yazi' x='103.7' y='18.7' font-size='14' text-anchor='middle'>A</text><text class='c-yazi' x='27.4' y='174.2' font-size='14' text-anchor='middle'>B</text><text class='c-yazi' x='293.1' y='173' font-size='14' text-anchor='middle'>C</text><text class='c-yazi' x='160' y='181.9' font-size='14' text-anchor='middle'>D</text></svg>",
+   "cevap": "7",
+   "ipucu": [
+    "Kenarortay, köşeyi karşı kenarın hangi noktasına bağlar?",
+    "D noktası [BC] kenarının tam ortasıdır."
+   ],
+   "cozum": [
+    "[AD] kenarortay olduğu için D, [BC]'nin orta noktasıdır.",
+    "|BD| = 14 ÷ 2 = 7 cm"
+   ],
+   "sure": 30,
+   "kontrol": {
+    "ifade": "14/2",
+    "sonuc": 7
+   }
+  },
+  {
+   "id": "ucgen-02",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "Şekildeki ABC üçgeninin iç açıları verilmiştir. Bu üçgenin en uzun kenarı hangisidir?",
+   "sekil": "<svg viewBox='0 0 320 200'><polygon class='c-dolu' points='144.2,26 90.3,174 229.7,174'/><path class='c-cizgi' d='M138.7 41 A16 16 0 0 0 152.2 39.9'/><text class='c-yazi' x='146.8' y='60.4' font-size='13' text-anchor='middle'>50°</text><path class='c-cizgi' d='M95.8 159 A16 16 0 0 1 106.3 174'/><text class='c-yazi' x='114.9' y='161.3' font-size='13' text-anchor='middle'>70°</text><path class='c-cizgi' d='M221.7 160.1 A16 16 0 0 0 213.7 174'/><text class='c-yazi' x='203.7' y='163.6' font-size='13' text-anchor='middle'>60°</text><text class='c-yazi' x='142.8' y='18' font-size='14' text-anchor='middle'>A</text><text class='c-yazi' x='80' y='186.8' font-size='14' text-anchor='middle'>B</text><text class='c-yazi' x='240.5' y='186' font-size='14' text-anchor='middle'>C</text></svg>",
+   "sik": [
+    "[BC]",
+    "[AB]",
+    "[AC]",
+    "Üç kenar da eşit uzunlukta"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "50°'nin karşısındaki kenarı seçti; bu en küçük açı, karşısındaki kenar da en kısadır.",
+    "60°'nin karşısını seçti; 60° ortanca açıdır.",
+    null,
+    "Açılar birbirine yakın diye kenarları eşit saydı; eşitlik için üç açı da 60° olmalıydı."
+   ],
+   "ipucu": [
+    "Önce en büyük açıyı bul.",
+    "En büyük açının kollarına değil, karşısına bak."
+   ],
+   "cozum": [
+    "En büyük açı 70° ile B açısıdır.",
+    "B açısının karşısındaki kenar [AC]'dir; en uzun kenar odur."
+   ],
+   "sure": 40,
+   "kontrol": {
+    "ifade": "Object.entries({'[BC]':50,'[AC]':70,'[AB]':60}).sort((a,b)=>b[1]-a[1])[0][0]",
+    "sonuc": "[AC]"
+   }
+  },
+  {
+   "id": "ucgen-03",
+   "rol": "yoklama",
+   "basamak": 2,
+   "kok": "Dik kenarlarının uzunlukları 9 cm ve 12 cm olan dik üçgenin hipotenüsü kaç santimetredir?",
+   "sekil": "<svg viewBox='0 0 320 190'><polygon class='c-dolu' points='68,26 68,164 252,164'/><polyline class='c-ince' points='68,155 77,155 77,164'/><text class='c-yazi' x='48.8' y='99.5' font-size='13' text-anchor='middle'>9 cm</text><text class='c-yazi' x='160' y='181.6' font-size='13' text-anchor='middle'>12 cm</text><text class='c-yazi' x='168.1' y='88.7' font-size='13' text-anchor='middle'>?</text><text class='c-yazi' x='60.8' y='20.1' font-size='14' text-anchor='middle'>A</text><text class='c-yazi' x='57.6' y='176.7' font-size='14' text-anchor='middle'>B</text><text class='c-yazi' x='264.2' y='173.5' font-size='14' text-anchor='middle'>C</text></svg>",
+   "cevap": "15",
+   "ipucu": [
+    "Pisagor bağıntısı: dik kenarların kareleri toplamı hipotenüsün karesidir.",
+    "81 ile 144'ü topla, sonra karekök al."
+   ],
+   "cozum": [
+    "x² = 9² + 12² = 81 + 144 = 225",
+    "x = √{225} = 15 cm"
+   ],
+   "sure": 45,
+   "kontrol": {
+    "ifade": "Math.sqrt(9**2+12**2)",
+    "sonuc": 15
+   }
+  },
+  {
+   "id": "ucgen-04",
+   "rol": "yoklama",
+   "basamak": 3,
+   "metin": "Köy meydanına 8 metre yüksekliğinde dik bir bayrak direği dikiliyor. Direk sallanmasın diye tepesinden, direğin dibine 6'şar metre uzaklıktaki iki kazığa gergin birer çelik halat bağlanıyor.",
+   "kok": "Bağlantı payları önemsenmezse toplam kaç metre halat gerekir?",
+   "sekil": "<svg viewBox='0 0 320 200'><line class='c-ince' x1='49' y1='174' x2='160' y2='174'/><line class='c-ince' x1='160' y1='174' x2='271' y2='174'/><line class='c-vurgu' x1='160' y1='26' x2='160' y2='174'/><line class='c-cizgi' x1='160' y1='26' x2='49' y2='174'/><line class='c-cizgi' x1='160' y1='26' x2='271' y2='174'/><polyline class='c-ince' points='160,165 169,165 169,174'/><text class='c-yazi' x='160' y='17.9' font-size='14' text-anchor='middle'>A</text><text class='c-yazi' x='36.7' y='183' font-size='14' text-anchor='middle'>B</text><text class='c-yazi' x='283.3' y='183' font-size='14' text-anchor='middle'>C</text><text class='c-yazi' x='104.5' y='197.1' font-size='13' text-anchor='middle'>6 m</text><text class='c-yazi' x='215.5' y='197.1' font-size='13' text-anchor='middle'>6 m</text><text class='c-yazi' x='180.3' y='123' font-size='13' text-anchor='middle'>8 m</text></svg>",
+   "sik": [
+    "10",
+    "20",
+    "28",
+    "14"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Tek halatın boyunu buldu; direğe iki halat bağlanıyor.",
+    null,
+    "Halatın boyunu 8 + 6 = 14 sandı; eğik uzunluk dik kenarların toplamı değildir.",
+    "Direğin boyu ile kazık uzaklığını topladı, Pisagor bağıntısını kullanmadı."
+   ],
+   "ipucu": [
+    "Direk, yer ve halat nasıl bir üçgen oluşturur?",
+    "Bir halat, dik kenarları 6 m ve 8 m olan üçgenin hipotenüsüdür."
+   ],
+   "cozum": [
+    "Bir halat: x² = 6² + 8² = 36 + 64 = 100",
+    "x = 10 m",
+    "İki halat: 2 × 10 = 20 m"
+   ],
+   "sure": 75,
+   "kontrol": {
+    "ifade": "2*Math.sqrt(6**2+8**2)",
+    "sonuc": 20
+   }
+  },
+  {
+   "id": "ucgen-05",
+   "rol": "yoklama",
+   "basamak": 4,
+   "metin": "Kaynak atölyesinde çalışan Zeliha'nın uzunlukları 3 dm, 5 dm, 9 dm, 11 dm ve 13 dm olan beş metal çubuğu vardır. Zeliha bu çubuklardan üçünü seçip kesmeden, uç uca kaynatarak üçgen biçiminde çerçeveler tasarlıyor.",
+   "kok": "Tasarlanabilecek çerçevelerden çevresi en uzun olan ile çevresi en kısa olanın çevreleri arasındaki fark kaç desimetredir?",
+   "sik": [
+    "10",
+    "16",
+    "12",
+    "8"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "3, 5 ve 9 dm'lik çubukları seçti; 3 + 5 = 8, 9'dan kısa olduğu için bu üçlü kapanmaz.",
+    "3, 5 ve 13 dm'lik çubukları en kısa çevre için uygun saydı; 3 + 5, 13'e ulaşmaz.",
+    "3, 9 ve 11 dm'lik üçlüyü atladı; 3 + 9 = 12, 11'den büyük olduğu için üçgen oluşur."
+   ],
+   "ipucu": [
+    "Her üçlüyü değil, yalnız üçgen oluşturan üçlüleri dikkate al.",
+    "Bir üçlüde iki kısa çubuğun toplamı en uzun çubuktan büyük olmalı. En kısa çevre için 3'lü üçlüleri tek tek dene."
+   ],
+   "cozum": [
+    "En uzun çevre: 9 + 11 = 20 > 13 olduğundan 9 + 11 + 13 = 33 dm",
+    "3-5-9, 3-5-11 ve 3-5-13 olmaz: 3 + 5 = 8 üçüncü çubuktan kısadır.",
+    "3-9-11 olur: 3 + 9 = 12 > 11. Çevresi 23 dm",
+    "5-9-11'in çevresi 25 dm; geçerli diğer üçlülerin çevresi de 23'ten büyüktür.",
+    "Fark: 33 − 23 = 10 dm"
+   ],
+   "sure": 120,
+   "kontrol": {
+    "ifade": "(()=>{const c=[3,5,9,11,13],t=[];for(let i=0;i<5;i++)for(let j=i+1;j<5;j++)for(let m=j+1;m<5;m++)if(c[i]+c[j]>c[m])t.push(c[i]+c[j]+c[m]);return Math.max(...t)-Math.min(...t)})()",
+    "sonuc": 10
+   }
+  },
+  {
+   "id": "ucgen-06",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "ABC üçgeninde [AD] açıortaydır. BAC açısının ölçüsü 70° olduğuna göre BAD açısının ölçüsü kaç derecedir?",
+   "sekil": "<svg viewBox='0 0 320 210'><polygon class='c-dolu' points='117.8,26 44.2,184 275.8,184'/><line class='c-vurgu' x1='117.8' y1='26' x2='145.7' y2='184'/><path class='c-cizgi' d='M109.4 44.1 A20 20 0 0 0 121.3 45.7'/><text class='c-yazi' x='113.4' y='64.3' font-size='13' text-anchor='middle'>?</text><path class='c-cizgi' d='M122 49.6 A24 24 0 0 0 134.8 43'/><text class='c-yazi' x='114.5' y='18.3' font-size='14' text-anchor='middle'>A</text><text class='c-yazi' x='32.6' y='194.9' font-size='14' text-anchor='middle'>B</text><text class='c-yazi' x='287.9' y='193.8' font-size='14' text-anchor='middle'>C</text><text class='c-yazi' x='145.7' y='201.9' font-size='14' text-anchor='middle'>D</text></svg>",
+   "cevap": "35",
+   "ipucu": [
+    "Açıortay neyi ikiye böler: kenarı mı, açıyı mı?",
+    "70°'yi iki eş parçaya ayır."
+   ],
+   "cozum": [
+    "Açıortay, köşedeki açıyı iki eş açıya ayırır.",
+    "70° ÷ 2 = 35°"
+   ],
+   "sure": 30,
+   "kontrol": {
+    "ifade": "70/2",
+    "sonuc": 35
+   }
+  },
+  {
+   "id": "ucgen-07",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Aşağıdaki uzunluk üçlülerinden hangisi bir üçgenin kenar uzunlukları olabilir?",
+   "sik": [
+    "3 cm, 4 cm, 8 cm",
+    "5 cm, 5 cm, 10 cm",
+    "6 cm, 7 cm, 12 cm",
+    "2 cm, 9 cm, 12 cm"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "3 + 4 = 7, 8'den kısa; iki kısa kenar birbirine yetişemez.",
+    "5 + 5 = 10'un yeterli olduğunu düşündü; toplam eşit olunca kenarlar düz bir çizgi olur.",
+    null,
+    "9 ile 12 yakın diye uygun sandı; 2 + 9 = 11, 12'ye yetmez."
+   ],
+   "ipucu": [
+    "Uzun kenarı masaya yatır, diğer ikisinin uçlarını buluşturmayı hayal et.",
+    "İki kısa kenarın toplamı en uzun kenardan büyük olmalı; eşit olması yetmez."
+   ],
+   "cozum": [
+    "Her üçlüde iki kısa kenarı toplayıp en uzunla karşılaştırırız.",
+    "6 + 7 = 13 > 12 olduğundan üçgen oluşur.",
+    "Diğerleri: 7 < 8, 10 = 10, 11 < 12; oluşmaz."
+   ],
+   "sure": 45,
+   "kontrol": {
+    "ifade": "[[3,4,8],[5,5,10],[6,7,12],[2,9,12]].filter(u=>u[0]+u[1]>u[2]).map(u=>u.join('-')).join()",
+    "sonuc": "6-7-12"
+   }
+  },
+  {
+   "id": "ucgen-08",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "İç açıları 120°, 35° ve 25° olan ABC üçgeninde her köşeden karşı kenara (gerekirse kenarın uzantısına) yükseklik çiziliyor. Bu yüksekliklerden kaç tanesi üçgenin dış bölgesinde kalır?",
+   "sekil": "<svg viewBox='0 0 320 121'><polygon class='c-dolu' points='135.5,26 38,94.3 282,94.3'/><path class='c-cizgi' d='M122.4 35.2 A16 16 0 0 0 150 32.8'/><text class='c-yazi' x='137.8' y='56.5' font-size='13' text-anchor='middle'>120°</text><path class='c-cizgi' d='M56 81.7 A22 22 0 0 1 60 94.3'/><text class='c-yazi' x='78.1' y='86.2' font-size='13' text-anchor='middle'>35°</text><path class='c-cizgi' d='M258.4 83.3 A26 26 0 0 0 256 94.3'/><text class='c-yazi' x='235.1' y='88.5' font-size='13' text-anchor='middle'>25°</text><text class='c-yazi' x='131.2' y='18.7' font-size='14' text-anchor='middle'>A</text><text class='c-yazi' x='25.3' y='101.7' font-size='14' text-anchor='middle'>B</text><text class='c-yazi' x='294.8' y='101.4' font-size='14' text-anchor='middle'>C</text></svg>",
+   "cevap": "2",
+   "ipucu": [
+    "Dar açılı köşelerden, geniş açının kollarına dik inmeyi dene.",
+    "B'den [AC]'ye dik inmek istersen kenarı A'dan öteye uzatman gerekir. C için de bak."
+   ],
+   "cozum": [
+    "A'dan [BC]'ye inen yükseklik üçgenin içindedir.",
+    "B'den inen dikme [CA]'nın uzantısına, C'den inen dikme [BA]'nın uzantısına düşer.",
+    "Dışarıda kalan yükseklik sayısı 2'dir."
+   ],
+   "sure": 50,
+   "kontrol": {
+    "ifade": "[120,35,25].some(a=>a>90)?[120,35,25].filter(a=>a<90).length:0",
+    "sonuc": 2
+   }
+  },
+  {
+   "id": "ucgen-09",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "Hipotenüsü 17 cm, dik kenarlarından biri 8 cm olan dik üçgenin diğer dik kenarı kaç santimetredir?",
+   "sekil": "<svg viewBox='0 0 320 160'><polygon class='c-dolu' points='58.8,26 58.8,134 261.3,134'/><polyline class='c-ince' points='58.8,125 67.8,125 67.8,134'/><text class='c-yazi' x='39.5' y='84.5' font-size='13' text-anchor='middle'>8 cm</text><text class='c-yazi' x='160' y='151.6' font-size='13' text-anchor='middle'>?</text><text class='c-yazi' x='169.4' y='67' font-size='13' text-anchor='middle'>17 cm</text><text class='c-yazi' x='49.9' y='21.4' font-size='14' text-anchor='middle'>A</text><text class='c-yazi' x='47.3' y='145' font-size='14' text-anchor='middle'>B</text><text class='c-yazi' x='273.8' y='142.2' font-size='14' text-anchor='middle'>C</text></svg>",
+   "cevap": "15",
+   "ipucu": [
+    "17 cm dik açının karşısında; o, en uzun kenar.",
+    "Hipotenüsün karesinden bilinen dik kenarın karesini çıkar."
+   ],
+   "cozum": [
+    "8² + x² = 17²",
+    "x² = 289 − 64 = 225",
+    "x = √{225} = 15 cm"
+   ],
+   "sure": 50,
+   "kontrol": {
+    "ifade": "Math.sqrt(17**2-8**2)",
+    "sonuc": 15
+   }
+  },
+  {
+   "id": "ucgen-10",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "İki kenarının uzunluğu 6 cm ve 10 cm olan bir üçgenin üçüncü kenarı santimetre cinsinden kaç farklı tam sayı değeri alabilir?",
+   "cevap": "11",
+   "ipucu": [
+    "Üçüncü kenar, diğer ikisinin farkı ile toplamı arasında kalır.",
+    "4 ile 16 arasındaki tam sayıları say; 4 ve 16 dâhil değil."
+   ],
+   "cozum": [
+    "10 − 6 < x < 10 + 6",
+    "4 < x < 16",
+    "x = 5, 6, ..., 15",
+    "15 − 5 + 1 = 11 değer"
+   ],
+   "sure": 55,
+   "kontrol": {
+    "ifade": "aralik(1,40).filter(x=>x>10-6&&x<10+6).length",
+    "sonuc": 11
+   }
+  },
+  {
+   "id": "ucgen-11",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "ABC üçgeninde A açısı 48°, B açısı 67°'dir. Buna göre üçgenin kenar uzunluklarının doğru sıralanışı hangisidir?",
+   "sekil": "<svg viewBox='0 0 320 220'><polygon class='c-dolu' points='156.5,26 85.2,194 234.8,194'/><path class='c-cizgi' d='M150.2 40.7 A16 16 0 0 0 163.2 40.5'/><text class='c-yazi' x='157' y='60.5' font-size='13' text-anchor='middle'>48°</text><path class='c-cizgi' d='M91.4 179.3 A16 16 0 0 1 101.2 194'/><text class='c-yazi' x='110.2' y='182' font-size='13' text-anchor='middle'>67°</text><text class='c-yazi' x='156.2' y='17.9' font-size='14' text-anchor='middle'>A</text><text class='c-yazi' x='74.8' y='206.8' font-size='14' text-anchor='middle'>B</text><text class='c-yazi' x='245.3' y='206.6' font-size='14' text-anchor='middle'>C</text></svg>",
+   "sik": [
+    "|BC| < |AC| < |AB|",
+    "|AC| < |AB| < |BC|",
+    "|AB| < |BC| < |AC|",
+    "|BC| < |AB| < |AC|"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "C açısını hesaplamadan en büyük sandı; C = 65°, B'den küçüktür.",
+    "Büyük açının karşısına küçük kenarı yazdı; sıralamayı ters çevirdi.",
+    "Açının karşısındaki kenar yerine kolundaki kenarı eşleştirdi.",
+    null
+   ],
+   "ipucu": [
+    "Önce üçüncü açıyı bul.",
+    "C = 65°. Şimdi açıları sırala, her birinin karşısındaki kenarı altına yaz."
+   ],
+   "cozum": [
+    "C açısı = 180° − 48° − 67° = 65°",
+    "Açılar: 48° < 65° < 67°, yani A < C < B",
+    "Karşı kenarlar aynı sırada: |BC| < |AB| < |AC|"
+   ],
+   "sure": 60,
+   "kontrol": {
+    "ifade": "Object.entries({'|BC|':48,'|AC|':67,'|AB|':180-48-67}).sort((a,b)=>a[1]-b[1]).map(e=>e[0]).join(' < ')",
+    "sonuc": "|BC| < |AB| < |AC|"
+   }
+  },
+  {
+   "id": "ucgen-12",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Yusuf, kenarları 60 m ve 80 m olan dikdörtgen biçimindeki tarlanın bir köşesinden karşı köşesine gidecek. Tarla ekiliyken kenarlardan dolaşıyordu. Hasattan sonra köşegen boyunca dümdüz yürüyor.",
+   "kok": "Yusuf bu yeni yolda, eskisine göre kaç metre daha az yürür?",
+   "sekil": "<svg viewBox='0 0 320 210'><polygon class='c-dolu3' points='54.7,184 265.3,184 265.3,26 54.7,26'/><line class='c-vurgu' x1='54.7' y1='184' x2='265.3' y2='26'/><text class='c-yazi' x='160' y='201.6' font-size='13' text-anchor='middle'>80 m</text><text class='c-yazi' x='284.5' y='109.5' font-size='13' text-anchor='middle'>60 m</text></svg>",
+   "sik": [
+    "40",
+    "100",
+    "140",
+    "20"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Köşegenin uzunluğunu buldu ama soruyu bitirmedi; aradaki fark soruluyor.",
+    "Eski yolun uzunluğunu buldu; bundan yeni yolu çıkarmadı.",
+    "Kenarların farkını aldı; 80 − 60 yolun kısalmasını vermez."
+   ],
+   "ipucu": [
+    "İki yolu ayrı ayrı hesapla.",
+    "Eski yol 60 + 80, yeni yol ise kenarları 60 ve 80 olan dik üçgenin hipotenüsü."
+   ],
+   "cozum": [
+    "Eski yol: 60 + 80 = 140 m",
+    "Yeni yol: x² = 60² + 80² = 3600 + 6400 = 10 000, x = 100 m",
+    "Fark: 140 − 100 = 40 m"
+   ],
+   "sure": 75,
+   "kontrol": {
+    "ifade": "60+80-Math.sqrt(60**2+80**2)",
+    "sonuc": 40
+   }
+  },
+  {
+   "id": "ucgen-13",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Hatice, bahçesinde üçgen biçiminde bir tavuk kümesi alanı çevirecek. Alanın iki kenarı 7 m ve 12 m olacak. Üçüncü kenarın da metre cinsinden tam sayı olmasını ve en az tel harcamayı istiyor. Tel, alanın çevresini bir kez dolaşacak.",
+   "kok": "Hatice'nin alması gereken tel en az kaç metredir?",
+   "sik": [
+    "24",
+    "25",
+    "37",
+    "26"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Üçüncü kenarı 5 m aldı; 7 + 5 = 12 olur ve üçgen düz çizgiye dönüşür.",
+    null,
+    "Üçüncü kenarın en büyük değerini (18 m) kullandı; en az tel isteniyor.",
+    "Üçüncü kenarı 7 m aldı; 6 m de üçgen oluşturur ve daha kısadır."
+   ],
+   "ipucu": [
+    "Üçüncü kenar hangi iki sayının arasında olmalı?",
+    "Üçüncü kenar 12 − 7 = 5'ten büyük olmalı. En küçük tam sayı kaç?"
+   ],
+   "cozum": [
+    "12 − 7 < x < 12 + 7, yani 5 < x < 19",
+    "En küçük tam sayı değeri x = 6",
+    "Tel: 7 + 12 + 6 = 25 m"
+   ],
+   "sure": 75,
+   "kontrol": {
+    "ifade": "7+12+Math.min(...aralik(1,40).filter(x=>x+7>12&&x<12+7))",
+    "sonuc": 25
+   }
+  },
+  {
+   "id": "ucgen-14",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Aras ile kardeşi, üçgen biçimindeki bostanı paylaşacak. Bostanın BC kenarı 30 m, A köşesinin bu kenara uzaklığı 16 m'dir. Çit, A köşesinden [BC]'nin orta noktası D'ye çekiliyor.",
+   "kok": "Aras'a düşen ABD bölgesinin alanı kaç metrekaredir?",
+   "sekil": "<svg viewBox='0 0 320 183'><polygon class='c-dolu' points='103.1,26 38,156.1 282,156.1'/><polygon class='c-dolu3' points='103.1,26 38,156.1 160,156.1'/><line class='c-vurgu' x1='103.1' y1='26' x2='160' y2='156.1'/><line class='c-ince' x1='103.1' y1='26' x2='103.1' y2='156.1'/><polyline class='c-ince' points='103.1,147.1 112.1,147.1 112.1,156.1'/><text class='c-yazi' x='97.9' y='19' font-size='14' text-anchor='middle'>A</text><text class='c-yazi' x='26' y='166.1' font-size='14' text-anchor='middle'>B</text><text class='c-yazi' x='294.4' y='164.9' font-size='14' text-anchor='middle'>C</text><text class='c-yazi' x='160' y='174' font-size='14' text-anchor='middle'>D</text><text class='c-yazi' x='103.1' y='174' font-size='14' text-anchor='middle'>H</text><text class='c-yazi' x='124.2' y='123.7' font-size='12' text-anchor='middle'>16 m</text></svg>",
+   "sik": [
+    "240",
+    "480",
+    "60",
+    "120"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Bütün bostanın alanını buldu; Aras'a yarısı düşüyor.",
+    "30 × 16 çarpımını 2'ye bölmedi ve bütün bostanı aldı.",
+    "Alanı bir kez fazla ikiye böldü; bostanın dörtte birini buldu.",
+    null
+   ],
+   "ipucu": [
+    "ABD üçgeninin tabanı kaç metre?",
+    "Taban |BD| = 15 m. Bu tabana ait yükseklik yine A'dan inen 16 m'lik dikmedir."
+   ],
+   "cozum": [
+    "[AD] kenarortay: |BD| = 30 ÷ 2 = 15 m",
+    "ABD'nin [BD] tabanına ait yüksekliği |AH| = 16 m",
+    "Alan = {{15 × 16|2}} = 120 m²"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "(30/2)*16/2",
+    "sonuc": 120
+   }
+  },
+  {
+   "id": "ucgen-15",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Dikdörtgen biçimindeki ABCD kâğıdında |AD| = 15 cm ve |AB| = 9 cm'dir. Eylül, D köşesini tutup kâğıdı A köşesinden geçen bir doğru boyunca katlıyor. D köşesi, [BC] kenarı üzerindeki E noktasına tam oturuyor. Kat çizgisi [DC] kenarını F noktasında kesiyor.",
+   "kok": "Buna göre ECF üçgeninin çevresi kaç santimetredir?",
+   "sekil": "<svg viewBox='0 0 320 182'><polygon class='c-ince' points='52,26 52,155.6 268,155.6 268,26'/><polygon class='c-dolu2' points='52,26 224.8,155.6 268,98'/><line class='c-vurgu' x1='52' y1='26' x2='268' y2='98'/><line class='c-cizgi' x1='52' y1='26' x2='52' y2='155.6'/><line class='c-cizgi' x1='52' y1='155.6' x2='268' y2='155.6'/><line class='c-cizgi' x1='268' y1='155.6' x2='268' y2='98'/><text class='c-yazi' x='40.9' y='24.2' font-size='14' text-anchor='middle'>A</text><text class='c-yazi' x='40.9' y='167.2' font-size='14' text-anchor='middle'>B</text><text class='c-yazi' x='279.1' y='167.2' font-size='14' text-anchor='middle'>C</text><text class='c-yazi' x='279.1' y='24.2' font-size='14' text-anchor='middle'>D</text><text class='c-yazi' x='224.8' y='173.5' font-size='14' text-anchor='middle'>E</text><text class='c-yazi' x='281' y='102.9' font-size='14' text-anchor='middle'>F</text><text class='c-yazi' x='160' y='19' font-size='13' text-anchor='middle'>15 cm</text><text class='c-yazi' x='29' y='95.3' font-size='13' text-anchor='middle'>9 cm</text></svg>",
+   "sik": [
+    "12",
+    "6",
+    "24",
+    "36"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Üçgenin alanını hesapladı; çevre soruluyor.",
+    "Kâğıdın 15 ve 9 cm'lik kenarlarını topladı; katlanınca oluşan küçük üçgene bakmadı.",
+    "ABE üçgeninin çevresini (9 + 12 + 15) buldu; sorulan üçgen köşedeki küçük olan."
+   ],
+   "ipucu": [
+    "Katlanan parça boyunu değiştirmez: |AE| = |AD| ve |EF| = |DF|.",
+    "ABE dik üçgeninden |BE|'yi, oradan |EC|'yi bul. |EF| + |FC| toplamı hangi kenara eşit?"
+   ],
+   "cozum": [
+    "Katlamada uzunluk korunur: |AE| = |AD| = 15 cm",
+    "ABE dik üçgeni: |BE|² = 15² − 9² = 144, |BE| = 12 cm",
+    "|EC| = 15 − 12 = 3 cm",
+    "|EF| = |DF| olduğundan |EF| + |FC| = |DF| + |FC| = |DC| = 9 cm",
+    "Çevre = 3 + 9 = 12 cm"
+   ],
+   "sure": 140,
+   "kontrol": {
+    "ifade": "(()=>{const ec=15-Math.sqrt(15**2-9**2);const f=(9*9+ec*ec)/(2*9);return ec+f+(9-f)})()",
+    "sonuc": 12
+   }
+  },
+  {
+   "id": "ucgen-16",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Kenarları 10 m'lik eş karelere ayrılmış bir plan üzerinde depo A, çeşme B, sera C noktasındadır. Depo ile sera arasında düz bir yol vardır. Çeşmeden bu yola, mümkün olan en kısa düz su borusu döşenecektir.",
+   "kok": "Döşenecek borunun uzunluğu kaç metredir?",
+   "sekil": "<svg viewBox='0 0 320 226'><line class='c-ince' x1='70' y1='194' x2='70' y2='14'/><line class='c-ince' x1='70' y1='194' x2='250' y2='194'/><line class='c-ince' x1='100' y1='194' x2='100' y2='14'/><line class='c-ince' x1='70' y1='164' x2='250' y2='164'/><line class='c-ince' x1='130' y1='194' x2='130' y2='14'/><line class='c-ince' x1='70' y1='134' x2='250' y2='134'/><line class='c-ince' x1='160' y1='194' x2='160' y2='14'/><line class='c-ince' x1='70' y1='104' x2='250' y2='104'/><line class='c-ince' x1='190' y1='194' x2='190' y2='14'/><line class='c-ince' x1='70' y1='74' x2='250' y2='74'/><line class='c-ince' x1='220' y1='194' x2='220' y2='14'/><line class='c-ince' x1='70' y1='44' x2='250' y2='44'/><line class='c-ince' x1='250' y1='194' x2='250' y2='14'/><line class='c-ince' x1='70' y1='14' x2='250' y2='14'/><polygon class='c-dolu' points='100,164 220,104 190,44'/><line class='c-vurgu' x1='100' y1='164' x2='190' y2='44'/><text class='c-yazi' x='90' y='180' font-size='14' text-anchor='middle'>A</text><text class='c-yazi' x='231' y='118' font-size='14' text-anchor='middle'>B</text><text class='c-yazi' x='200' y='37' font-size='14' text-anchor='middle'>C</text><text class='c-yazi' x='160' y='214' font-size='13' text-anchor='middle'>Bir karenin kenarı 10 m</text></svg>",
+   "sik": [
+    "10√{5}",
+    "25",
+    "20",
+    "50"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Çeşme ile sera arasını (|BC|) hesapladı; yola en kısa uzaklık C noktasına değil, dik inilen noktayadır.",
+    "Yolun yarısını aldı; en kısa boru yolun ortasına gitmek zorunda değil, yola dik olmalı.",
+    null,
+    "Yolun uzunluğunu (|AC|) buldu; boru B'den bu yola çekiliyor."
+   ],
+   "ipucu": [
+    "En kısa uzaklık dikmedir: B'den [AC]'ye ait yükseklik aranıyor.",
+    "Üç kenarın karesini karelerden bul: 20, 5, 25. Bu üçgen hangi köşede dik? Alanı iki yoldan yaz."
+   ],
+   "cozum": [
+    "Birim kareyle: |AB|² = 4² + 2² = 20, |BC|² = 1² + 2² = 5, |AC|² = 3² + 4² = 25",
+    "20 + 5 = 25 olduğundan üçgen B köşesinde diktir.",
+    "Alan = {{√{20} × √{5}|2}} = {{√{100}|2}} = 5 birimkare",
+    "|AC| = 5 birim: {{5 × h|2}} = 5, h = 2 birim",
+    "Bir birim 10 m: boru 2 × 10 = 20 m"
+   ],
+   "sure": 150,
+   "kontrol": {
+    "ifade": "10*Math.abs((5-1)*(5-1)-(3-1)*(4-1))/Math.hypot(4-1,5-1)",
+    "sonuc": 20
+   }
+  },
+  {
+   "id": "ucgen-17",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Bir uçurtma, ortak çıtası [BD] olan ABD ve BCD üçgenlerinden oluşuyor. Kenar çıtaları |AB| = 6 dm, |AD| = 9 dm, |BC| = 4 dm ve |CD| = 8 dm'dir. [BD] çıtasının uzunluğu desimetre cinsinden tam sayıdır. Ayrıca BCD üçgeninin en büyük açısı C köşesindeki açıdır.",
+   "kok": "[BD] çıtasının uzunluğu kaç farklı değer alabilir?",
+   "sekil": "<svg viewBox='0 0 320 230'><polygon class='c-dolu' points='112.2,26 53.7,139.4 266.3,139.4'/><polygon class='c-dolu2' points='53.7,139.4 109,204 266.3,139.4'/><line class='c-vurgu' x1='53.7' y1='139.4' x2='266.3' y2='139.4'/><text class='c-yazi' x='64.3' y='77.6' font-size='13' text-anchor='middle'>6 dm</text><text class='c-yazi' x='200.8' y='71.6' font-size='13' text-anchor='middle'>9 dm</text><text class='c-yazi' x='65.7' y='189.6' font-size='13' text-anchor='middle'>4 dm</text><text class='c-yazi' x='194.3' y='192.4' font-size='13' text-anchor='middle'>8 dm</text><text class='c-yazi' x='107.1' y='18.9' font-size='14' text-anchor='middle'>A</text><text class='c-yazi' x='41.7' y='149.3' font-size='14' text-anchor='middle'>B</text><text class='c-yazi' x='100.9' y='219.1' font-size='14' text-anchor='middle'>C</text><text class='c-yazi' x='278.7' y='148.1' font-size='14' text-anchor='middle'>D</text></svg>",
+   "sik": [
+    "7",
+    "3",
+    "4",
+    "6"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Yalnız üçgen eşitsizliklerini kullandı; C açısının en büyük olması koşulunu atladı.",
+    null,
+    "Sınır değerlerden birini de saydı; |BD| = 8 ve |BD| = 12 koşulları sağlamaz.",
+    "ABD üçgeninin sınırı olan 15'e kadar saydı; BCD üçgeninde |BD| 12'den küçük olmalı."
+   ],
+   "ipucu": [
+    "[BD] iki üçgenin de kenarı; iki üçgenin eşitsizliğini birlikte sağlamalı.",
+    "En büyük açı C'de ise karşısındaki [BD], BCD üçgeninin en uzun kenarıdır."
+   ],
+   "cozum": [
+    "ABD: 9 − 6 < |BD| < 9 + 6, yani 3 < |BD| < 15",
+    "BCD: 8 − 4 < |BD| < 8 + 4, yani 4 < |BD| < 12",
+    "C en büyük açı: karşısındaki kenar en uzun, |BD| > 8",
+    "Ortak aralık: 8 < |BD| < 12",
+    "|BD| = 9, 10, 11: 3 farklı değer"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "aralik(1,40).filter(x=>x>9-6&&x<9+6&&x>8-4&&x<8+4&&x>Math.max(4,8)).length",
+    "sonuc": 3
+   }
+  },
+  {
+   "id": "ucgen-18",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "ABC üçgeninde [AD] açıortay, B açısı 64° ve C açısı 46°'dir. Buna göre ADC açısının ölçüsü kaç derecedir?",
+   "sekil": "<svg viewBox='0 0 320 210'><polygon class='c-dolu' points='122.2,26 45.2,184 274.8,184'/><line class='c-vurgu' x1='122.2' y1='26' x2='147.3' y2='184'/><path class='c-cizgi' d='M52.2 169.6 A16 16 0 0 1 61.2 184'/><text class='c-yazi' x='70.6' y='172.7' font-size='13' text-anchor='middle'>64°</text><path class='c-cizgi' d='M263.7 172.5 A16 16 0 0 0 258.8 184'/><text class='c-yazi' x='243.5' y='175.3' font-size='13' text-anchor='middle'>46°</text><path class='c-cizgi' d='M145.1 170.2 A14 14 0 0 1 161.3 184'/><text class='c-yazi' x='162.9' y='170.3' font-size='13' text-anchor='middle'>?</text><text class='c-yazi' x='119.2' y='18.3' font-size='14' text-anchor='middle'>A</text><text class='c-yazi' x='33.6' y='194.9' font-size='14' text-anchor='middle'>B</text><text class='c-yazi' x='286.8' y='193.9' font-size='14' text-anchor='middle'>C</text><text class='c-yazi' x='147.3' y='201.9' font-size='14' text-anchor='middle'>D</text></svg>",
+   "cevap": "99",
+   "ipucu": [
+    "Önce A açısının tamamını bul, sonra ikiye böl.",
+    "ADC üçgeninde iki açı belli: C açısı 46°, DAC açısı 35°."
+   ],
+   "cozum": [
+    "A açısı = 180° − 64° − 46° = 70°",
+    "Açıortay: DAC açısı = 35°",
+    "ADC açısı = 180° − 46° − 35° = 99°"
+   ],
+   "sure": 60,
+   "kontrol": {
+    "ifade": "180-46-(180-64-46)/2",
+    "sonuc": 99
+   }
+  },
+  {
+   "id": "ucgen-19",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "İkizkenar bir üçgenin iki kenarının uzunluğu 4 cm ve 9 cm'dir. Bu üçgenin çevresi kaç santimetredir?",
+   "cevap": "22",
+   "ipucu": [
+    "Üçüncü kenar ya 4 ya 9. İki durumu da dene.",
+    "4, 4, 9 üçlüsü üçgen oluşturur mu? 4 + 4 ile 9'u karşılaştır."
+   ],
+   "cozum": [
+    "4, 4, 9: 4 + 4 = 8 < 9 olduğundan üçgen oluşmaz.",
+    "4, 9, 9: 4 + 9 = 13 > 9, oluşur.",
+    "Çevre = 4 + 9 + 9 = 22 cm"
+   ],
+   "sure": 55,
+   "kontrol": {
+    "ifade": "[4,9].filter(x=>[4,9,x].every((k,i,u)=>2*k<4+9+x)).map(x=>4+9+x)[0]",
+    "sonuc": 22
+   }
+  },
+  {
+   "id": "ucgen-20",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Bir ilçe kütüphanesinin giriş kapısı yerden 70 cm yüksektedir. Kapıya, yatayda 240 cm yer kaplayan düz bir rampa yapılacaktır.",
+   "kok": "Rampanın eğik yüzeyinin uzunluğu kaç santimetre olur?",
+   "sekil": "<svg viewBox='0 0 320 115'><polygon class='c-dolu2' points='52,89 268,89 268,26'/><polyline class='c-ince' points='259,89 259,80 268,80'/><text class='c-yazi' x='160' y='106.5' font-size='13' text-anchor='middle'>240 cm</text><text class='c-yazi' x='290.5' y='62' font-size='13' text-anchor='middle'>70 cm</text><text class='c-yazi' x='156.2' y='49' font-size='13' text-anchor='middle'>?</text></svg>",
+   "sik": [
+    "310",
+    "260",
+    "170",
+    "250"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Yükseklik ile yatay uzunluğu topladı; eğik uzunluk bu toplamdan kısadır.",
+    "5-12-13 üçgeninin katı sandı; o üçgende kısa kenar 100 cm olurdu.",
+    "İki uzunluğun farkını aldı; hipotenüs dik kenarlardan kısa olamaz.",
+    null
+   ],
+   "ipucu": [
+    "Rampa, yer ve kapı eşiği bir dik üçgen oluşturur.",
+    "Sayıları 10'a bölüp çalış: dik kenarlar 7 ve 24."
+   ],
+   "cozum": [
+    "Dik kenarlar 70 = 7 × 10 ve 240 = 24 × 10",
+    "7² + 24² = 49 + 576 = 625, √{625} = 25",
+    "Rampa: 25 × 10 = 250 cm"
+   ],
+   "sure": 75,
+   "kontrol": {
+    "ifade": "Math.sqrt(70**2+240**2)",
+    "sonuc": 250
+   }
+  },
+  {
+   "id": "ucgen-21",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Doğa yürüyüşü haritasında A, B, C, D kamp yerleri ve aralarındaki beş düz patika gösterilmiştir. Rehber Rüzgâr, uzunlukları bilmiyor; yalnız haritadaki açıları ölçebilmiş.",
+   "kok": "Buna göre beş patikadan en uzunu hangisidir?",
+   "sekil": "<svg viewBox='0 0 320 196'><polygon class='c-dolu' points='104.9,26 38,169.5 187.8,169.5'/><polygon class='c-dolu3' points='104.9,26 187.8,169.5 282,57.2'/><path class='c-cizgi' d='M98.2 40.5 A16 16 0 0 0 112.9 39.9'/><text class='c-yazi' x='106.3' y='62.5' font-size='13' text-anchor='middle'>55°</text><path class='c-cizgi' d='M44.8 155 A16 16 0 0 1 54 169.5'/><text class='c-yazi' x='63.3' y='157.9' font-size='13' text-anchor='middle'>65°</text><path class='c-cizgi' d='M113.9 41.6 A18 18 0 0 0 122.6 29.1'/><text class='c-yazi' x='132.8' y='50.1' font-size='13' text-anchor='middle'>50°</text><path class='c-cizgi' d='M179.8 155.7 A16 16 0 0 1 198.1 157.3'/><text class='c-yazi' x='190.6' y='142.2' font-size='13' text-anchor='middle'>70°</text><text class='c-yazi' x='104.2' y='17.9' font-size='14' text-anchor='middle'>A</text><text class='c-yazi' x='27.2' y='181.6' font-size='14' text-anchor='middle'>B</text><text class='c-yazi' x='198.8' y='181.2' font-size='14' text-anchor='middle'>C</text><text class='c-yazi' x='294.5' y='58.4' font-size='14' text-anchor='middle'>D</text></svg>",
+   "sik": [
+    "[AC]",
+    "[AD]",
+    "[CD]",
+    "[AB]"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "ABC üçgeninin en uzun kenarını bulup durdu; ACD üçgeninde [AC]'den uzun bir kenar daha var.",
+    null,
+    "70°'lik açının kolundaki kenarı seçti; büyük açının karşısına bakmak gerekir.",
+    "60°'lik ACB açısının karşısını seçti; 65°'nin karşısındaki [AC] bile bundan uzundur."
+   ],
+   "ipucu": [
+    "Her üçgenin eksik açısını bul, en uzun kenarını belirle.",
+    "[AC] iki üçgende de var. Onu köprü gibi kullanıp iki üçgeni karşılaştır."
+   ],
+   "cozum": [
+    "ABC'de C açısı = 180° − 55° − 65° = 60°; en büyük açı 65°, en uzun kenar [AC]",
+    "ACD'de D açısı = 180° − 50° − 70° = 60°; en büyük açı 70°, en uzun kenar [AD]",
+    "|AD| > |AC| ve |AC| > |AB|, |BC|",
+    "En uzun patika [AD]"
+   ],
+   "sure": 90,
+   "kontrol": {
+    "ifade": "(()=>{const s=x=>Math.sin(x*Math.PI/180),ac=1,c=180-55-65,d=180-50-70;const u={'[AC]':ac,'[AB]':ac*s(c)/s(65),'[BC]':ac*s(55)/s(65),'[AD]':ac*s(70)/s(d),'[CD]':ac*s(50)/s(d)};return Object.entries(u).sort((a,b)=>b[1]-a[1])[0][0]})()",
+    "sonuc": "[AD]"
+   }
+  },
+  {
+   "id": "ucgen-22",
+   "rol": "kanit7",
+   "basamak": 4,
+   "metin": "Bir şenlik alanında aralarında 24 m bulunan, 9 m ve 16 m boylarında iki dik direk vardır. Işık kablosu önce kısa direğin tepesinden, direklerin diplerinin tam ortasındaki kancaya, oradan da uzun direğin tepesine gergin biçimde bağlanıyor. Sonra kablo kancadan çıkarılıp iki direğin tepesi arasına dümdüz ve gergin çekiliyor.",
+   "kok": "İkinci durumda kablonun kaç metresi artar?",
+   "sekil": "<svg viewBox='0 0 320 207'><line class='c-ince' x1='38' y1='184.7' x2='282' y2='184.7'/><line class='c-vurgu' x1='38' y1='184.7' x2='38' y2='93.2'/><line class='c-vurgu' x1='282' y1='184.7' x2='282' y2='22'/><line class='c-cizgi' x1='38' y1='93.2' x2='160' y2='184.7'/><line class='c-cizgi' x1='160' y1='184.7' x2='282' y2='22'/><polyline class='c-ince' points='38,175.7 47,175.7 47,184.7'/><polyline class='c-ince' points='282,175.7 273,175.7 273,184.7'/><text class='c-yazi' x='17.7' y='143.5' font-size='13' text-anchor='middle'>9 m</text><text class='c-yazi' x='304.4' y='107.9' font-size='13' text-anchor='middle'>16 m</text><text class='c-yazi' x='99' y='200.4' font-size='13' text-anchor='middle'>12 m</text><text class='c-yazi' x='221' y='200.4' font-size='13' text-anchor='middle'>12 m</text></svg>",
+   "sik": [
+    "10",
+    "11",
+    "25",
+    "35"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Düz kabloyu direkler arası yatay uzaklık (24 m) kadar sandı; direklerin boyları farklı olduğu için kablo eğiktir.",
+    "Düz çekilen kablonun boyunu buldu; artan kısmı hesaplamadı.",
+    "Kancaya bağlıyken kullanılan kablonun boyunu buldu; ikinci durumu hesaba katmadı."
+   ],
+   "ipucu": [
+    "Kanca her direğin dibinden 12 m uzakta. İki dik üçgen gör.",
+    "Düz kablo için: yatay 24 m, düşey ise direklerin boy farkı. Yeni bir dik üçgen çiz."
+   ],
+   "cozum": [
+    "Kısa direk tarafı: 9² + 12² = 225, √{225} = 15 m",
+    "Uzun direk tarafı: 16² + 12² = 400, √{400} = 20 m",
+    "İlk durumda kablo: 15 + 20 = 35 m",
+    "Düz çekilince: boy farkı 16 − 9 = 7 m, yatay 24 m; 7² + 24² = 625, √{625} = 25 m",
+    "Artan: 35 − 25 = 10 m"
+   ],
+   "sure": 140,
+   "kontrol": {
+    "ifade": "Math.hypot(9,12)+Math.hypot(16,12)-Math.hypot(16-9,24)",
+    "sonuc": 10
+   }
+  },
+  {
+   "id": "ucgen-23",
+   "rol": "kanit21",
+   "basamak": 2,
+   "kok": "A köşesi dik olan ABC üçgeninde |AB| = 15 cm ve |AC| = 20 cm'dir. A köşesinden [BC]'ye inen [AH] yüksekliği kaç santimetredir?",
+   "sekil": "<svg viewBox='0 0 320 170'><polygon class='c-dolu' points='125.8,26 38,143.1 282,143.1'/><line class='c-vurgu' x1='125.8' y1='26' x2='125.8' y2='143.1'/><polyline class='c-ince' points='120.4,33.2 127.6,38.6 133,31.4'/><polyline class='c-ince' points='125.8,134.1 134.8,134.1 134.8,143.1'/><text class='c-yazi' x='63.2' y='75.1' font-size='13' text-anchor='middle'>15 cm</text><text class='c-yazi' x='216.8' y='71.9' font-size='13' text-anchor='middle'>20 cm</text><text class='c-yazi' x='122.2' y='18.4' font-size='14' text-anchor='middle'>A</text><text class='c-yazi' x='25.7' y='152.3' font-size='14' text-anchor='middle'>B</text><text class='c-yazi' x='294.5' y='151.7' font-size='14' text-anchor='middle'>C</text><text class='c-yazi' x='125.8' y='161' font-size='14' text-anchor='middle'>H</text></svg>",
+   "cevap": "12",
+   "ipucu": [
+    "Önce |BC|'yi bul.",
+    "Üçgenin alanını iki yoldan yaz: dik kenarlarla ve [BC] ile [AH]'yi kullanarak."
+   ],
+   "cozum": [
+    "|BC|² = 15² + 20² = 625, |BC| = 25 cm",
+    "Alan = {{15 × 20|2}} = 150 cm²",
+    "Aynı alan: 25 × h ÷ 2 = 150, h = 300 ÷ 25 = 12 cm"
+   ],
+   "sure": 60,
+   "kontrol": {
+    "ifade": "15*20/Math.hypot(15,20)",
+    "sonuc": 12
+   }
+  },
+  {
+   "id": "ucgen-24",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Çoban Baran ağıldan çıkıp önce 5 km doğuya, sonra 9 km kuzeye, ardından 7 km daha doğuya yürüyerek yaylaya varıyor.",
+   "kok": "Yaylanın ağıla kuş uçuşu uzaklığı kaç kilometredir?",
+   "sekil": "<svg viewBox='0 0 320 210'><line class='c-vurgu' x1='54.7' y1='184' x2='142.4' y2='184'/><line class='c-vurgu' x1='142.4' y1='184' x2='142.4' y2='26'/><line class='c-vurgu' x1='142.4' y1='26' x2='265.3' y2='26'/><line class='c-ince' x1='54.7' y1='184' x2='265.3' y2='26'/><text class='c-yazi' x='33.6' y='204.4' font-size='13' text-anchor='middle'>Ağıl</text><text class='c-yazi' x='102.1' y='204.4' font-size='13' text-anchor='middle'>5 km</text><text class='c-yazi' x='170.5' y='135.9' font-size='13' text-anchor='middle'>9 km</text><text class='c-yazi' x='203.9' y='14.7' font-size='13' text-anchor='middle'>7 km</text><text class='c-yazi' x='293.4' y='30.6' font-size='13' text-anchor='middle'>Yayla</text></svg>",
+   "sik": [
+    "21",
+    "15",
+    "√{130}",
+    "√{85}"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Yürüdüğü yolların toplamını aldı; kuş uçuşu, iki nokta arasındaki düz çizgidir.",
+    null,
+    "Kuzeye 9 km ile doğuya son 7 km'yi kullandı; doğuya ilk 5 km'yi atladı.",
+    "Doğuya yapılan iki yürüyüşü birbirinden çıkardı; ikisi aynı yönde olduğu için toplanmalı."
+   ],
+   "ipucu": [
+    "Doğuya toplam kaç km, kuzeye toplam kaç km gitti?",
+    "Dik kenarları 12 km ve 9 km olan bir dik üçgen çiz."
+   ],
+   "cozum": [
+    "Doğuya toplam: 5 + 7 = 12 km",
+    "Kuzeye toplam: 9 km",
+    "x² = 12² + 9² = 144 + 81 = 225",
+    "x = 15 km"
+   ],
+   "sure": 75,
+   "kontrol": {
+    "ifade": "Math.sqrt((5+7)**2+9**2)",
+    "sonuc": 15
+   }
+  },
+  {
+   "id": "ucgen-25",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Asya, ABC üçgeni biçimindeki kâğıdı önce [AB] kenarı [AC] kenarının üzerine gelecek şekilde katlayıp açıyor; kat izi [BC]'yi E noktasında kesiyor. Sonra A köşesinden geçen ve [BC]'yi kendi üzerine getiren ikinci bir katlama yapıp açıyor; bu kat izi [BC]'yi H noktasında kesiyor. B açısı 72°, C açısı 38°'dir.",
+   "kok": "İki kat izi arasındaki HAE açısı kaç derecedir?",
+   "sekil": "<svg viewBox='0 0 320 205'><polygon class='c-dolu' points='87.4,26 38,178 282,178'/><line class='c-ince' x1='87.4' y1='26' x2='87.4' y2='178'/><line class='c-vurgu' x1='87.4' y1='26' x2='133.9' y2='178'/><path class='c-cizgi' d='M42.3 164.7 A14 14 0 0 1 52 178'/><text class='c-yazi' x='59' y='167.3' font-size='13' text-anchor='middle'>72°</text><path class='c-cizgi' d='M269.4 168.2 A16 16 0 0 0 266 178'/><text class='c-yazi' x='246.1' y='170.2' font-size='13' text-anchor='middle'>38°</text><text class='c-yazi' x='81.8' y='19.2' font-size='14' text-anchor='middle'>A</text><text class='c-yazi' x='26.5' y='188.9' font-size='14' text-anchor='middle'>B</text><text class='c-yazi' x='294.3' y='187.2' font-size='14' text-anchor='middle'>C</text><text class='c-yazi' x='87.4' y='195.9' font-size='14' text-anchor='middle'>H</text><text class='c-yazi' x='133.9' y='195.9' font-size='14' text-anchor='middle'>E</text></svg>",
+   "sik": [
+    "17",
+    "35",
+    "18",
+    "52"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "A açısının yarısını buldu; bu BAE açısıdır, içinden BAH açısını çıkarmak gerekir.",
+    "BAH açısını buldu; sorulan açı H ile E arasında kalan parça.",
+    "HAC açısını buldu; bunun yalnız E'ye kadar olan kısmı soruluyor."
+   ],
+   "ipucu": [
+    "İlk kat izi açıortaydır. [BC]'yi kendi üzerine getiren iz ise [BC]'ye diktir.",
+    "BAE açısını ve ABH dik üçgeninden BAH açısını bul, farkını al."
+   ],
+   "cozum": [
+    "A açısı = 180° − 72° − 38° = 70°",
+    "İlk iz açıortay: BAE açısı = 35°",
+    "İkinci iz yükseklik: BAH açısı = 90° − 72° = 18°",
+    "HAE açısı = 35° − 18° = 17°"
+   ],
+   "sure": 90,
+   "kontrol": {
+    "ifade": "(180-72-38)/2-(90-72)",
+    "sonuc": 17
+   }
+  },
+  {
+   "id": "ucgen-26",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Bir tiyatro ekibi, 30 dm uzunluğundaki ışıklı şeridi hiç artmayacak ve üst üste gelmeyecek biçimde üçgen bir dekorun çevresine bir kez sarıyor. ABC üçgeni olan dekorun kenar uzunlukları desimetre cinsinden tam sayıdır, |AB| = 8 dm'dir ve üçgenin en büyük açısı tek başına B açısıdır.",
+   "kok": "|AC|'nin alabileceği en büyük ve en küçük değerlerin toplamı kaçtır?",
+   "sik": [
+    "27",
+    "25",
+    "26",
+    "23"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "|AC| = 15'i de aldı; o zaman diğer iki kenarın toplamı da 15 olur ve üçgen kapanmaz.",
+    "|AC| = 11'i de aldı; o zaman |BC| de 11 olur ve en büyük açı tek başına B olmaz.",
+    null,
+    "|AC|'nin yalnız |AB|'den büyük olmasına baktı; |BC|'den de büyük olması gerektiğini atladı."
+   ],
+   "ipucu": [
+    "B en büyük açıysa [AC] en uzun kenardır. |AC| + |BC| kaç eder?",
+    "|AC| + |BC| = 22. |AC|, hem |BC|'den büyük hem de 8 + |BC|'den küçük olmalı."
+   ],
+   "cozum": [
+    "|AC| + |BC| = 30 − 8 = 22",
+    "B en büyük açı: |AC| > |BC| olduğundan |AC| > 11, en az 12",
+    "Üçgen eşitsizliği: |AC| < |AB| + |BC|, yani |AC| çevrenin yarısı 15'ten küçük, en çok 14",
+    "Denetim: 8, 10, 12 ve 8, 8, 14 üçlüleri üçgen oluşturur.",
+    "Toplam: 12 + 14 = 26"
+   ],
+   "sure": 140,
+   "kontrol": {
+    "ifade": "(()=>{const u=aralik(1,29).filter(b=>{const a=30-8-b;return a>0&&b>a&&b>8&&a+8>b});return Math.max(...u)+Math.min(...u)})()",
+    "sonuc": 26
+   }
+  },
+  {
+   "id": "ucgen-27",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Bir odanın birbirine dik iki duvarından birinde, köşeden 4 m uzakta ve yerden 40 cm yüksekte bir priz vardır. Diğer duvarda, köşeden 2 m uzakta ve yerden 290 cm yüksekte bir lamba asılıdır. Elektrikçi Nermin, kabloyu yalnız duvar yüzeylerinden geçirerek prizden lambaya en kısa yoldan götürecektir. Kablonun metresi 40 TL'dir.",
+   "kok": "Kablo için en az kaç TL ödenir?",
+   "sekil": "<svg viewBox='0 0 320 226'><polygon class='c-dolu' points='170,40 170,150 15,188.8 15,12.1'/><polygon class='c-dolu3' points='170,40 170,150 300,182 300,17'/><line class='c-ince' x1='60' y1='157' x2='60' y2='177.3'/><line class='c-ince' x1='225' y1='43' x2='225' y2='163.5'/><circle class='c-vurgu' cx='60' cy='157' r='3'/><circle class='c-vurgu' cx='225' cy='43' r='3'/><text class='c-yazi' x='60' y='146' font-size='13' text-anchor='middle'>Priz</text><text class='c-yazi' x='234' y='48' font-size='13' text-anchor='start'>Lamba</text><text class='c-yazi' x='56' y='171' font-size='13' text-anchor='end'>40 cm</text><text class='c-yazi' x='231' y='112' font-size='13' text-anchor='start'>290 cm</text><text class='c-yazi' x='118' y='186' font-size='13' text-anchor='middle'>4 m</text><text class='c-yazi' x='196' y='178' font-size='13' text-anchor='middle'>2 m</text><text class='c-yazi' x='160' y='216' font-size='13' text-anchor='middle'>Köşeye uzaklıklar yatay ölçülmüştür</text></svg>",
+   "sik": [
+    "240",
+    "340",
+    "372",
+    "260"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Yalnız yatay uzaklığı (6 m) hesapladı; priz ile lamba farklı yüksekliklerde.",
+    "Kabloyu önce yatay, sonra düşey götürdü (6 + 2,5 = 8,5 m); düz eğik yol daha kısadır.",
+    "Yükseklikleri çıkarmak yerine topladı ve yatayla da topladı (6 + 3,3 = 9,3 m).",
+    null
+   ],
+   "ipucu": [
+    "İki duvarı köşeden açıp yan yana tek bir düz yüzey gibi düşün.",
+    "Açılınca yatay fark 4 + 2 = 6 m, düşey fark 290 − 40 = 250 cm. En kısa yol düz çizgidir."
+   ],
+   "cozum": [
+    "Duvarları açınca yatay uzaklık: 4 + 2 = 6 m",
+    "Düşey uzaklık: 290 − 40 = 250 cm = 2,5 m",
+    "x² = 6² + 2,5² = 36 + 6,25 = 42,25",
+    "x = √{42,25} = 6,5 m",
+    "Ücret: 6,5 × 40 = 260 TL"
+   ],
+   "sure": 150,
+   "kontrol": {
+    "ifade": "Math.sqrt((4+2)**2+((290-40)/100)**2)*40",
+    "sonuc": 260
+   }
+  }
+ ],
+ "hata": [
+  {
+   "soru": "Hipotenüsü 10 cm, bir dik kenarı 6 cm olan dik üçgenin diğer dik kenarını bul.",
+   "satir": [
+    "Diğer dik kenar x olsun.",
+    "x² = 10² + 6²",
+    "x² = 136",
+    "x = √{136} cm"
+   ],
+   "yanlis": 1,
+   "neden": "10 cm hipotenüstür. Dik kenar aranırken hipotenüsün karesinden çıkarma yapılır; toplama yalnız hipotenüs aranırken olur. Ayrıca √{136}, 10'dan büyüktür; dik kenar hipotenüsü geçemez.",
+   "dogrusu": "x² = 10² − 6² = 64, x = 8 cm"
+  },
+  {
+   "soru": "Kenarları 5 cm ve 9 cm olan üçgenin üçüncü kenarı kaç farklı tam sayı değeri alır?",
+   "satir": [
+    "9 − 5 = 4 ve 9 + 5 = 14",
+    "4 < x < 14",
+    "x = 4, 5, 6, ..., 14",
+    "14 − 4 + 1 = 11 değer"
+   ],
+   "yanlis": 2,
+   "neden": "Eşitsizlikte 4 ve 14 dâhil değildir. x = 4 ya da x = 14 olursa kenarlar aynı doğru üzerine yatar, üçgen oluşmaz.",
+   "dogrusu": "x = 5, 6, ..., 13; 13 − 5 + 1 = 9 değer"
+  },
+  {
+   "soru": "ABC üçgeninde A açısı 80°, B açısı 40°'dir. En uzun kenarı bul.",
+   "satir": [
+    "C açısı = 180° − 80° − 40° = 60°",
+    "En büyük açı 80° ile A açısıdır.",
+    "A açısının karşısındaki kenar [AB]'dir.",
+    "En uzun kenar [AB]'dir."
+   ],
+   "yanlis": 2,
+   "neden": "[AB], A açısının koludur. Bir açının karşısındaki kenarın adında o köşenin harfi bulunmaz.",
+   "dogrusu": "A açısının karşısındaki kenar [BC]'dir; en uzun kenar [BC]"
+  }
+ ],
+ "soy": [
+  {
+   "cumle": [
+    {
+     "t": "Mert'in dedesi emekli olunca bahçesine küçük bir sera kurmaya karar verdi.",
+     "g": false
+    },
+    {
+     "t": "Seranın yan duvarı yerden 3 m yüksekliktedir.",
+     "g": true
+    },
+    {
+     "t": "Malzemeler kasabadaki pazardan salı günü alındı.",
+     "g": false
+    },
+    {
+     "t": "Duvarın tepesinden yere, duvarın dibinden 4 m uzağa gergin bir naylon örtü inecek.",
+     "g": true
+    },
+    {
+     "t": "Mert bu iş için okuldan sonra dedesine yardım ediyor.",
+     "g": false
+    },
+    {
+     "t": "Örtünün eğik kısmının uzunluğu kaç metredir?",
+     "g": true
+    }
+   ],
+   "asil": "Dik kenarları 3 m ve 4 m olan dik üçgenin hipotenüsü kaç metredir? (5 m)"
+  },
+  {
+   "cumle": [
+    {
+     "t": "Belediye, sahildeki eski otoparkı parka çeviriyor.",
+     "g": false
+    },
+    {
+     "t": "Parkın içinde üçgen biçiminde bir çiçek tarhı yapılacak.",
+     "g": true
+    },
+    {
+     "t": "Tarhın iki kenarı 8 m ve 13 m olacak.",
+     "g": true
+    },
+    {
+     "t": "Tarhta lavanta ve kadife çiçeği yetiştirilecek.",
+     "g": false
+    },
+    {
+     "t": "Üçüncü kenarın uzunluğu metre cinsinden tam sayı olacak.",
+     "g": true
+    },
+    {
+     "t": "Açılış mayıs ayında yapılacak.",
+     "g": false
+    },
+    {
+     "t": "Üçüncü kenar en çok kaç metre olabilir?",
+     "g": true
+    }
+   ],
+   "asil": "İki kenarı 8 m ve 13 m olan üçgende üçüncü kenarın en büyük tam sayı değeri kaçtır? (20 m)"
+  }
+ ]
+}

@@ -1,0 +1,1111 @@
+{
+ "id": "karekoklu",
+ "ders": "matematik",
+ "ad": "Kareköklü ifadeler",
+ "soz": "Bu konu bitince kökü tahmin edebilecek, sadeleştirebilecek ve köklü sayılarla dört işlemi güvenle yapabileceksin.",
+ "nerede": "Alanı bilinen bir odanın, bahçenin ya da kartonun kenarını bulurken işe yarar. Çit, fayans, çerçeve hesaplarının içinde hep karekök vardır.",
+ "onkosul": [
+  "uslu",
+  "carpanlar"
+ ],
+ "temel": [
+  {
+   "baslik": "Karesini almak",
+   "metin": "Bir sayının karesi, kendisiyle çarpımıdır. Kenarı 7 cm olan karenin alanı da bu yüzden 7² = 49 cm² olur. Karekök bu yolu tersten yürür: alandan kenara döner.",
+   "ornek": "7² = 7 × 7 = 49"
+  },
+  {
+   "baslik": "Çarpanlara ayırmak",
+   "metin": "Kökü sadeleştirmek için sayıyı çarpanlarına ayırırız. Çarpanlardan biri 4, 9, 16, 25, 36 gibi bir tam kareyse kökün dışına çıkabilir.",
+   "ornek": "48 = 16 × 3"
+  },
+  {
+   "baslik": "Ondalığı kesre çevirmek",
+   "metin": "Virgülden sonra iki basamak varsa payda 100 olur. 100, 10’un karesi olduğu için bu kesirlerin karekökünü almak rahattır.",
+   "ornek": "0,36 = {{36|100}}"
+  }
+ ],
+ "hap": [
+  {
+   "baslik": "Karekök, karenin kenarıdır",
+   "metin": "√{a}, alanı a olan karenin kenar uzunluğudur. 1, 4, 9, 16, 25 gibi sayılara tam kare denir; bunların karekökü doğal sayıdır.",
+   "ornek": "√{81} = 9, çünkü 9 × 9 = 81",
+   "tuzak": "Karekök almak ikiye bölmek değildir: √{16} = 8 değil, 4’tür."
+  },
+  {
+   "baslik": "İki tam kare arasına yerleştir",
+   "metin": "Sayı tam kare değilse iki yanındaki tam kareleri bul. Kök, onların köklerinin arasındadır. Hangisine yakınsa kök de o tarafa yakındır.",
+   "ornek": "25 < 30 < 36, yani 5 < √{30} < 6",
+   "tuzak": "√{30}’u 15 gibi düşünme; 15’in karesi 225’tir."
+  },
+  {
+   "baslik": "a√b biçimi",
+   "metin": "Kök içini, en büyük tam kare çarpanını görecek şekilde ayır. Tam karenin kökü dışarı çıkar. Dıştaki sayı içeri girerken karesi alınır.",
+   "ornek": "√{75} = √{25 · 3} = 5√{3}",
+   "tuzak": "Dışarı 25 değil 5 çıkar; tam karenin kendisi değil kökü çıkar."
+  },
+  {
+   "baslik": "Çarpma ve bölme",
+   "metin": "Katsayılar kendi arasında, kök içleri kendi arasında çarpılır ya da bölünür. Kök içlerinin aynı olması gerekmez.",
+   "ornek": "2√{3} · 5√{2} = 10√{6}",
+   "tuzak": "√{3} · √{3} çarpımı 9 değil 3’tür."
+  },
+  {
+   "baslik": "Toplama ve çıkarma",
+   "metin": "Yalnız kök içleri aynı olan terimler toplanır. Katsayılar toplanır, kök aynen kalır. Kök içleri farklıysa önce a√{b} biçimine getirmeyi dene.",
+   "ornek": "√{8} + √{2} = 2√{2} + √{2} = 3√{2}",
+   "tuzak": "√{9} + √{16} = √{25} olmaz: 3 + 4 = 7, oysa √{25} = 5."
+  },
+  {
+   "baslik": "Ondalıklar ve gerçek sayılar",
+   "metin": "Ondalığın kökü için kesre çevir. Kesir olarak yazılabilen sayılar rasyonel, yazılamayanlar irrasyoneldir. İkisi birlikte gerçek sayıları oluşturur.",
+   "ornek": "√{0,25} = {{5|10}} = 0,5 rasyonel; √{5} irrasyonel",
+   "tuzak": "√{0,4} = 0,2 değildir; 0,2 × 0,2 = 0,04 eder."
+  }
+ ],
+ "gorsel": [
+  {
+   "baslik": "√20 neden 4 ile 5 arasında?",
+   "svg": "<svg viewBox='0 0 320 200'><rect x='60' y='20' width='160' height='160' class='c-dolu3'/><rect x='60' y='36.9' width='143.1' height='143.1' class='c-dolu2'/><rect x='60' y='52' width='128' height='128' class='c-dolu'/><text x='124' y='120' class='c-yazi' font-size='14' text-anchor='middle'>alan 16</text><text x='232' y='42' class='c-yazi' font-size='12' text-anchor='start'>alan 25</text><text x='232' y='84' class='c-yazi' font-size='12' text-anchor='start'>alan 20</text><line x1='203' y1='80' x2='229' y2='80' class='c-ince'/><line x1='220' y1='38' x2='229' y2='38' class='c-ince'/></svg>",
+   "balon": [
+    {
+     "x": 39,
+     "y": 70,
+     "metin": "Alanı 16 olan karenin kenarı 4."
+    },
+    {
+     "x": 80,
+     "y": 49,
+     "metin": "Sarı karenin alanı 20, kenarı √{20}."
+    },
+    {
+     "x": 80,
+     "y": 12,
+     "metin": "Alanı 25 olan karenin kenarı 5."
+    },
+    {
+     "x": 80,
+     "y": 85,
+     "metin": "Sarı kenar, 4’ten uzun 5’ten kısa."
+    }
+   ]
+  },
+  {
+   "baslik": "√12 nasıl 2√3 oldu?",
+   "svg": "<svg viewBox='0 0 320 200'><rect x='90' y='20' width='70' height='70' class='c-dolu'/><text x='125' y='60' class='c-yazi' font-size='14' text-anchor='middle'>3</text><rect x='160' y='20' width='70' height='70' class='c-dolu2'/><text x='195' y='60' class='c-yazi' font-size='14' text-anchor='middle'>3</text><rect x='90' y='90' width='70' height='70' class='c-dolu2'/><text x='125' y='130' class='c-yazi' font-size='14' text-anchor='middle'>3</text><rect x='160' y='90' width='70' height='70' class='c-dolu'/><text x='195' y='130' class='c-yazi' font-size='14' text-anchor='middle'>3</text><line x1='90' y1='166' x2='230' y2='166' class='c-vurgu'/><text x='125' y='184' class='c-yazi' font-size='14' text-anchor='middle'>√3</text><text x='195' y='184' class='c-yazi' font-size='14' text-anchor='middle'>√3</text><text x='240' y='95' class='c-yazi' font-size='14' text-anchor='start'>alan 12</text></svg>",
+   "balon": [
+    {
+     "x": 84,
+     "y": 30,
+     "metin": "Büyük karenin alanı 12, kenarı √{12}."
+    },
+    {
+     "x": 39,
+     "y": 28,
+     "metin": "Dört eş kareye ayır: her birinin alanı 3."
+    },
+    {
+     "x": 50,
+     "y": 94,
+     "metin": "Büyük kenar iki tane √{3}: √{12} = 2√{3}."
+    }
+   ]
+  }
+ ],
+ "kagit": [
+  {
+   "soru": "√{48} sayısını a√{b} biçiminde yaz (b en küçük doğal sayı).",
+   "satir": [
+    {
+     "yaz": "48 = 16 × 3",
+     "balon": "48’i bölen en büyük tam kareyi aradım: 16."
+    },
+    {
+     "yaz": "√{48} = √{16 · 3}",
+     "balon": "Sayıyı çarpanlarıyla yazdım, değer değişmedi."
+    },
+    {
+     "yaz": "= √{16} · √{3}",
+     "balon": "Çarpım iki ayrı köke bölünebilir."
+    },
+    {
+     "yaz": "= 4√{3}",
+     "balon": "√{16} = 4 dışarı çıktı, 3 içeride kaldı."
+    },
+    {
+     "yaz": "Kontrol: 4 · 4 · 3 = 48",
+     "balon": "4’ü karesini alarak içeri soktum, tuttu."
+    }
+   ],
+   "sonuc": "4√{3}"
+  },
+  {
+   "soru": "√{98} − √{18} + √{2} işleminin sonucu kaçtır?",
+   "satir": [
+    {
+     "yaz": "√{98} = √{49 · 2} = 7√{2}",
+     "balon": "Kök içleri farklı; önce hepsini benzetmem lazım."
+    },
+    {
+     "yaz": "√{18} = √{9 · 2} = 3√{2}",
+     "balon": "Bunun içinden de √{2} çıktı."
+    },
+    {
+     "yaz": "7√{2} − 3√{2} + 1√{2}",
+     "balon": "√{2}’nin önünde görünmeyen 1 var."
+    },
+    {
+     "yaz": "(7 − 3 + 1)√{2}",
+     "balon": "Kökler aynı, yalnız katsayılarla işlem yaptım."
+    },
+    {
+     "yaz": "= 5√{2}",
+     "balon": "Kök içi 2 olarak kaldı, toplanmadı."
+    }
+   ],
+   "sonuc": "5√{2}"
+  },
+  {
+   "soru": "√{70} hangi doğal sayıya en yakındır?",
+   "satir": [
+    {
+     "yaz": "64 < 70 < 81",
+     "balon": "70’in iki yanındaki tam kareleri yazdım."
+    },
+    {
+     "yaz": "8 < √{70} < 9",
+     "balon": "Hepsinin karekökünü aldım, sıra bozulmaz."
+    },
+    {
+     "yaz": "8,5 × 8,5 = 72,25",
+     "balon": "Tam ortayı denedim: 8 ile 9’un ortası 8,5."
+    },
+    {
+     "yaz": "70 < 72,25, yani √{70} < 8,5",
+     "balon": "Ortanın solunda kaldı, 8 tarafında."
+    }
+   ],
+   "sonuc": "8"
+  }
+ ],
+ "sorular": [
+  {
+   "id": "karekoklu-01",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "Alanı 196 cm² olan kare biçimli bir kartonun bir kenarı kaç santimetredir?",
+   "sekil": "<svg viewBox='0 0 320 150'><rect x='105' y='20' width='110' height='110' class='c-dolu'/><text x='160' y='80' class='c-yazi' font-size='14' text-anchor='middle'>196 cm²</text><text x='160' y='146' class='c-yazi' font-size='14' text-anchor='middle'>?</text></svg>",
+   "cevap": "14",
+   "ipucu": [
+    "Karenin alanı, bir kenarın kendisiyle çarpımıdır.",
+    "10 × 10 = 100 küçük, 15 × 15 = 225 büyük kalıyor. Aradaki sayıları dene."
+   ],
+   "cozum": [
+    "Kenar × kenar = 196 olmalı.",
+    "14 × 14 = 196, yani √{196} = 14 cm."
+   ],
+   "sure": 40,
+   "kontrol": {
+    "ifade": "Math.sqrt(196)",
+    "sonuc": 14
+   }
+  },
+  {
+   "id": "karekoklu-02",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "Aşağıdaki sayılardan hangisi 7 ile 8 arasındadır?",
+   "sik": [
+    "√{45}",
+    "√{47}",
+    "√{58}",
+    "√{65}"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "45, 49’dan küçük; bu sayı 6 ile 7 arasında kalır.",
+    "47 sayısı 7’yi çağrıştırıyor ama 49’a ulaşmadığı için kökü 7’den küçük.",
+    null,
+    "65, 64’ü biraz aşıyor; kökü de 8’i biraz aşar."
+   ],
+   "ipucu": [
+    "7 ve 8 sayılarını da karekök içinde yazmayı dene.",
+    "7 = √{49} ve 8 = √{64}. Kök içi bu ikisinin arasında olmalı."
+   ],
+   "cozum": [
+    "7 = √{49}, 8 = √{64}.",
+    "49 ile 64 arasında olan sayı 58’dir.",
+    "O hâlde √{58}, 7 ile 8 arasındadır."
+   ],
+   "sure": 45,
+   "kontrol": {
+    "ifade": "[45,47,58,65].filter(n=>n>7*7&&n<8*8).join()",
+    "sonuc": "58"
+   }
+  },
+  {
+   "id": "karekoklu-03",
+   "rol": "yoklama",
+   "basamak": 2,
+   "kok": "√{72} sayısı, b olabilecek en küçük doğal sayı olmak üzere a√{b} biçiminde yazılıyor. a + b kaçtır?",
+   "cevap": "8",
+   "ipucu": [
+    "72’yi, biri tam kare olan iki sayının çarpımı olarak yaz.",
+    "72’yi bölen en büyük tam kareyi ara: 4, 9, 36…"
+   ],
+   "cozum": [
+    "72 = 36 × 2",
+    "√{72} = √{36} · √{2} = 6√{2}",
+    "a = 6, b = 2, toplam 8."
+   ],
+   "sure": 55,
+   "kontrol": {
+    "ifade": "(()=>{for(let a=72;a>0;a--)if(72%(a*a)===0)return a+72/(a*a)})()",
+    "sonuc": 8
+   }
+  },
+  {
+   "id": "karekoklu-04",
+   "rol": "yoklama",
+   "basamak": 3,
+   "metin": "Zehra’nın ailesi, köy yolunun kenarında yan yana duran kare biçimli iki bahçeyi ekiyor. Bahçelerin alanları 48 m² ve 27 m². Yola bakan kenarlar aynı doğru üzerinde ve bahçeler arasında boşluk yok.",
+   "kok": "Bahçelerin yola bakan kenarlarının toplam uzunluğu kaç metredir?",
+   "sekil": "<svg viewBox='0 0 320 170'><rect x='55' y='20' width='120' height='120' class='c-dolu3'/><text x='115' y='85' class='c-yazi' font-size='14' text-anchor='middle'>48 m²</text><rect x='175' y='50' width='90' height='90' class='c-dolu2'/><text x='220' y='100' class='c-yazi' font-size='14' text-anchor='middle'>27 m²</text><line x1='30' y1='140' x2='290' y2='140' class='c-vurgu'/><text x='160' y='160' class='c-yazi' font-size='12' text-anchor='middle'>köy yolu</text></svg>",
+   "sik": [
+    "√{75}",
+    "7√{3}",
+    "12√{3}",
+    "7√{6}"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Alanları toplayıp kökünü aldı. Bu, 75 m²’lik tek bir karenin kenarı olurdu.",
+    null,
+    "4√{3} ile 3√{3}’ün katsayılarını toplamak yerine çarptı.",
+    "Katsayıları doğru topladı ama kök içlerini de topladı."
+   ],
+   "ipucu": [
+    "Önce her bahçenin kenarını ayrı ayrı bul.",
+    "√{48} ve √{27} sayılarını a√{3} biçiminde yaz."
+   ],
+   "cozum": [
+    "√{48} = √{16·3} = 4√{3}",
+    "√{27} = √{9·3} = 3√{3}",
+    "4√{3} + 3√{3} = 7√{3} m"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "Math.round((Math.sqrt(48)+Math.sqrt(27))/Math.sqrt(3)*1e6)/1e6",
+    "sonuc": 7
+   }
+  },
+  {
+   "id": "karekoklu-05",
+   "rol": "yoklama",
+   "basamak": 4,
+   "metin": "Teknoloji ve tasarım dersinde Bora, alanı 162 cm² olan kare biçimli bir kartonun dört köşesinden, her birinin alanı 8 cm² olan birer kare kesip atıyor. Kalan kenarları yukarı katlayarak üstü açık bir kutu yapıyor. Kutunun hacmi, taban alanı ile yüksekliğin çarpımıdır.",
+   "kok": "Bora’nın kutusunun hacmi kaç santimetreküptür?",
+   "sekil": "<svg viewBox='0 0 320 190'><rect x='79' y='14' width='162' height='162' class='c-dolu'/><rect x='79' y='14' width='36' height='36' class='c-dolu2'/><rect x='205' y='14' width='36' height='36' class='c-dolu2'/><rect x='79' y='140' width='36' height='36' class='c-dolu2'/><rect x='205' y='140' width='36' height='36' class='c-dolu2'/><rect x='115' y='50' width='90' height='90' class='c-ince'/><text x='160' y='99' class='c-yazi' font-size='12' text-anchor='middle'>taban</text><text x='97' y='37' class='c-yazi' font-size='12' text-anchor='middle'>8 cm²</text></svg>",
+   "sik": [
+    "324√{2}",
+    "196√{2}",
+    "100",
+    "100√{2}"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Taban alanını kartonun tamamı (162 cm²) sandı; köşeler kesilince taban küçülür.",
+    "Taban kenarını bulurken kesilen parçayı iki uçtan değil bir uçtan çıkardı.",
+    "50 · 2√{2} çarpımında √{2} çarpanını düşürdü.",
+    null
+   ],
+   "ipucu": [
+    "Kartonun ve kesilen küçük karenin kenarlarını a√{2} biçiminde yaz.",
+    "Tabanın bir kenarı, kartonun kenarından iki küçük kenar eksiktir. Yükseklik ise küçük karenin kenarıdır."
+   ],
+   "cozum": [
+    "Kartonun kenarı: √{162} = 9√{2} cm",
+    "Kesilen karenin kenarı: √{8} = 2√{2} cm; kutunun yüksekliği de budur.",
+    "Tabanın kenarı: 9√{2} − 2 · 2√{2} = 5√{2} cm",
+    "Taban alanı: 5√{2} · 5√{2} = 25 · 2 = 50 cm²",
+    "Hacim: 50 · 2√{2} = 100√{2} cm³"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "Math.round((Math.sqrt(162)-2*Math.sqrt(8))**2*Math.sqrt(8)/Math.sqrt(2)*1e6)/1e6",
+    "sonuc": 100
+   }
+  },
+  {
+   "id": "karekoklu-06",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Eda, hesap makinesinde pozitif bir sayıyı kendisiyle çarptı ve ekranda 289 gördü. Eda’nın sayısı kaçtır?",
+   "cevap": "17",
+   "ipucu": [
+    "Soru, 289’un karekökünü soruyor.",
+    "Son basamağı 9 olan kareler, sonu 3 ya da 7 olan sayılardan gelir."
+   ],
+   "cozum": [
+    "Kendisiyle çarpımı 289 olan pozitif sayı √{289}’dur.",
+    "17 × 17 = 289, sayı 17’dir."
+   ],
+   "sure": 40,
+   "kontrol": {
+    "ifade": "Math.sqrt(289)",
+    "sonuc": 17
+   }
+  },
+  {
+   "id": "karekoklu-07",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Sayı doğrusunda işaretlenen noktalardan hangisi √{40} sayısını gösterebilir?",
+   "sekil": "<svg viewBox='0 0 320 80'><line x1='15' y1='45' x2='305' y2='45' class='c-cizgi'/><line x1='30' y1='38' x2='30' y2='52' class='c-cizgi'/><text x='30' y='70' class='c-yazi' font-size='14' text-anchor='middle'>5</text><line x1='115' y1='38' x2='115' y2='52' class='c-cizgi'/><text x='115' y='70' class='c-yazi' font-size='14' text-anchor='middle'>6</text><line x1='200' y1='38' x2='200' y2='52' class='c-cizgi'/><text x='200' y='70' class='c-yazi' font-size='14' text-anchor='middle'>7</text><line x1='285' y1='38' x2='285' y2='52' class='c-cizgi'/><text x='285' y='70' class='c-yazi' font-size='14' text-anchor='middle'>8</text><circle cx='89.5' cy='45' r='4' class='c-dolu2'/><text x='89.5' y='30' class='c-yazi' font-size='14' text-anchor='middle'>K</text><circle cx='140.5' cy='45' r='4' class='c-dolu2'/><text x='140.5' y='30' class='c-yazi' font-size='14' text-anchor='middle'>L</text><circle cx='183' cy='45' r='4' class='c-dolu2'/><text x='183' y='30' class='c-yazi' font-size='14' text-anchor='middle'>M</text><circle cx='217' cy='45' r='4' class='c-dolu2'/><text x='217' y='30' class='c-yazi' font-size='14' text-anchor='middle'>N</text></svg>",
+   "sik": [
+    "K",
+    "L",
+    "M",
+    "N"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "K, 6’dan küçük. Oysa 40, 36’dan büyük olduğu için kökü 6’yı geçer.",
+    null,
+    "M, 7’ye yakın. Oysa 40, 49’a değil 36’ya daha yakın.",
+    "N, 7’den büyük. Kökün 7’yi geçmesi için kök içi 49’u geçmeliydi."
+   ],
+   "ipucu": [
+    "40 hangi iki tam kare sayının arasında?",
+    "36 ile 49 arasında; peki hangisine daha yakın?"
+   ],
+   "cozum": [
+    "36 < 40 < 49 olduğundan 6 < √{40} < 7.",
+    "40, 36’ya daha yakın olduğundan √{40} da 6’ya yakındır.",
+    "6 ile 7 arasında 6’ya yakın olan nokta L’dir."
+   ],
+   "sure": 45,
+   "kontrol": {
+    "ifade": "Object.entries({K:5.7,L:6.3,M:6.8,N:7.2}).sort((a,b)=>Math.abs(a[1]-Math.sqrt(40))-Math.abs(b[1]-Math.sqrt(40)))[0][0]",
+    "sonuc": "L"
+   }
+  },
+  {
+   "id": "karekoklu-08",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Aşağıdakilerden hangisi irrasyonel sayıdır?",
+   "sik": [
+    "√{0,16}",
+    "√{49}",
+    "√{10}",
+    "0,333… (3 devrediyor)"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Ondalık görünce irrasyonel sandı; √{0,16} = 0,4 = {{4|10}} rasyoneldir.",
+    "Kök işareti görünce irrasyonel sandı; √{49} = 7’dir.",
+    null,
+    "Bitmeyen her ondalığı irrasyonel sandı; devirli olan kesre çevrilir: {{1|3}}."
+   ],
+   "ipucu": [
+    "İrrasyonel sayı, iki tam sayının oranı olarak yazılamaz.",
+    "Her kökü hesaplamayı dene. Hangisi kökten tam çıkmıyor?"
+   ],
+   "cozum": [
+    "√{0,16} = 0,4 ve √{49} = 7 rasyoneldir.",
+    "0,333… = {{1|3}} rasyoneldir.",
+    "10 tam kare değildir; √{10} kesir olarak yazılamaz, irrasyoneldir."
+   ],
+   "sure": 45,
+   "kontrol": {
+    "ifade": "[0.16,49,10,1/9].filter(n=>Math.abs(Math.sqrt(n)*30-Math.round(Math.sqrt(n)*30))>1e-9).join()",
+    "sonuc": "10"
+   }
+  },
+  {
+   "id": "karekoklu-09",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "√{6} · √{24} işleminin sonucu kaçtır?",
+   "cevap": "12",
+   "ipucu": [
+    "Çarpmada kök içleri aynı kök altında çarpılabilir.",
+    "6 × 24 = 144. Bu bir tam kare mi?"
+   ],
+   "cozum": [
+    "√{6} · √{24} = √{6 · 24} = √{144}",
+    "√{144} = 12"
+   ],
+   "sure": 40,
+   "kontrol": {
+    "ifade": "Math.round(Math.sqrt(6)*Math.sqrt(24)*1e6)/1e6",
+    "sonuc": 12
+   }
+  },
+  {
+   "id": "karekoklu-10",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "5√{3} + √{48} − √{12} = a√{3} eşitliğinde a kaçtır?",
+   "cevap": "7",
+   "ipucu": [
+    "Toplama ve çıkarma için kök içleri aynı olmalı.",
+    "√{48} ve √{12} sayılarını √{3} cinsinden yaz."
+   ],
+   "cozum": [
+    "√{48} = 4√{3}, √{12} = 2√{3}",
+    "5√{3} + 4√{3} − 2√{3} = (5 + 4 − 2)√{3} = 7√{3}",
+    "a = 7"
+   ],
+   "sure": 55,
+   "kontrol": {
+    "ifade": "Math.round((5*Math.sqrt(3)+Math.sqrt(48)-Math.sqrt(12))/Math.sqrt(3)*1e6)/1e6",
+    "sonuc": 7
+   }
+  },
+  {
+   "id": "karekoklu-11",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "√{1,44} + √{0,09} işleminin sonucu kaçtır?",
+   "sik": [
+    "1,5",
+    "1,23",
+    "√{1,53}",
+    "0,15"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "√{0,09} yerine 0,03 aldı; oysa 0,03 × 0,03 = 0,0009 eder.",
+    "Kök içlerini topladı; toplama işleminde kökler birleşmez.",
+    "Virgülü bir basamak fazla kaydırdı; √{1,44} tek başına bile 1’den büyüktür."
+   ],
+   "ipucu": [
+    "Ondalık sayıları paydası 100 olan kesir gibi düşün.",
+    "√{1,44} = {{√{144}|√{100}}}. Diğerini de böyle yaz."
+   ],
+   "cozum": [
+    "√{1,44} = {{12|10}} = 1,2",
+    "√{0,09} = {{3|10}} = 0,3",
+    "1,2 + 0,3 = 1,5"
+   ],
+   "sure": 50,
+   "kontrol": {
+    "ifade": "Math.round((Math.sqrt(1.44)+Math.sqrt(0.09))*1e6)/1e6",
+    "sonuc": 1.5
+   }
+  },
+  {
+   "id": "karekoklu-12",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Murat, alanı 130 m² olan kare biçimli sebze bahçesinin dört kenarını çevirecek. Kullanacağı çit panellerinin her biri 1 metre uzunluğunda ve paneller kesilmiyor. Her kenar ayrı ayrı baştan sona kapatılacak, son panel köşeden biraz taşabilir.",
+   "kok": "Murat’a en az kaç panel gerekir?",
+   "sik": [
+    "33",
+    "44",
+    "46",
+    "48"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Alanı 4’e böldü. Kenar, alanın dörtte biri değil kareköküdür.",
+    "√{130}’u aşağı yuvarladı; 11 panel bir kenarı kapatmaya yetmez.",
+    "Çevreyi tek parça gibi yuvarladı; paneller her kenar için ayrı diziliyor.",
+    null
+   ],
+   "ipucu": [
+    "Bir kenarın uzunluğu √{130} metre. Bu sayı hangi iki doğal sayının arasında?",
+    "Kenar 11 metreyi biraz geçiyor; bir kenar için kaç panel yeter?"
+   ],
+   "cozum": [
+    "11² = 121 ve 12² = 144, yani 11 < √{130} < 12.",
+    "11 panel yetmez, bir kenara 12 panel gerekir.",
+    "4 kenar: 4 × 12 = 48 panel"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "4*Math.ceil(Math.sqrt(130))",
+    "sonuc": 48
+   }
+  },
+  {
+   "id": "karekoklu-13",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Bir bilim merkezinde, h metre yükseklikten bırakılan bir topun yere yaklaşık √{{{h|5}}} saniyede ulaştığı anlatılıyor. Görevli, bir topu 125 metre yükseklikten, ötekini 20 metre yükseklikten aynı anda bırakıyor.",
+   "kok": "Bu bağıntıya göre iki topun yere ulaşma anları arasında kaç saniye vardır?",
+   "cevap": "3",
+   "ipucu": [
+    "Her yükseklik için süreyi ayrı hesapla.",
+    "Önce 125’i ve 20’yi 5’e böl, sonra karekökünü al."
+   ],
+   "cozum": [
+    "125 metre: √{{{125|5}}} = √{25} = 5 saniye",
+    "20 metre: √{{{20|5}}} = √{4} = 2 saniye",
+    "Fark: 5 − 2 = 3 saniye"
+   ],
+   "sure": 75,
+   "kontrol": {
+    "ifade": "Math.sqrt(125/5)-Math.sqrt(20/5)",
+    "sonuc": 3
+   }
+  },
+  {
+   "id": "karekoklu-14",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Hatice, kenarları √{98} m ve √{32} m olan dikdörtgen biçimli tarlasına nohut ekiyor. Her metrekareye 25 gram tohum atıyor.",
+   "kok": "Hatice’ye toplam kaç gram tohum gerekir?",
+   "sekil": "<svg viewBox='0 0 320 140'><rect x='61' y='15' width='198' height='113' class='c-dolu3'/><text x='160' y='33' class='c-yazi' font-size='14' text-anchor='middle'>√98 m</text><text x='68' y='76' class='c-yazi' font-size='14' text-anchor='start'>√32 m</text></svg>",
+   "sik": [
+    "1400",
+    "700",
+    "275",
+    "2800"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "7 · 4 = 28 deyip bıraktı; √{2} · √{2} = 2 çarpanını unuttu.",
+    "7√{2} ile 4√{2}’nin katsayılarını topladı; alan için kenarlar çarpılır.",
+    "√{2} · √{2} çarpımını 2 yerine 4 aldı."
+   ],
+   "ipucu": [
+    "Önce tarlanın alanını bul: iki kenarı çarp.",
+    "√{98} = 7√{2} ve √{32} = 4√{2}. Katsayıları kendi arasında, kökleri kendi arasında çarp."
+   ],
+   "cozum": [
+    "√{98} · √{32} = 7√{2} · 4√{2}",
+    "= 28 · 2 = 56 m²",
+    "56 × 25 = 1400 gram"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "Math.round(Math.sqrt(98)*Math.sqrt(32)*25*1e4)/1e4",
+    "sonuc": 1400
+   }
+  },
+  {
+   "id": "karekoklu-15",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Matematik kulübünde altı kart var. Kartların üzerinde √{8}, √{12}, √{18}, √{27}, √{50} ve √{75} yazıyor. Oyuncu iki farklı kart çekip üzerlerindeki sayıları çarpıyor. Çarpım bir doğal sayıysa oyuncu o çarpım kadar puan alıyor, değilse hiç puan alamıyor.",
+   "kok": "Puan kazandıran iki kartla alınabilecek en yüksek puan ile en düşük puan arasındaki fark kaçtır?",
+   "sik": [
+    "15",
+    "18",
+    "33",
+    "27"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Puanların farkını değil, altı karttan seçilebilecek bütün ikililerin sayısını buldu.",
+    "Yalnız √{2}’li kartlara baktı: 30 − 12.",
+    null,
+    "Yalnız √{3}’lü kartlara baktı: 45 − 18."
+   ],
+   "ipucu": [
+    "Her kartı a√{b} biçiminde yaz ve kök içi aynı olanları grupla.",
+    "Bir grup √{2}’li, öteki grup √{3}’lü. Doğal sayı çarpımlar yalnız aynı grubun içinden çıkar."
+   ],
+   "cozum": [
+    "√{2}’li kartlar: 2√{2}, 3√{2}, 5√{2}. √{3}’lü kartlar: 2√{3}, 3√{3}, 5√{3}.",
+    "Farklı gruptan iki kart çarpılırsa √{6} kalır; puan gelmez.",
+    "√{2}’lilerin çarpımları: 12, 20, 30",
+    "√{3}’lülerin çarpımları: 18, 30, 45",
+    "En yüksek 45, en düşük 12; fark 33."
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "(()=>{const k=[8,12,18,27,50,75],p=[];for(let i=0;i<6;i++)for(let j=i+1;j<6;j++){const s=Math.sqrt(k[i]*k[j]);if(Number.isInteger(s))p.push(s)}return Math.max(...p)-Math.min(...p)})()",
+    "sonuc": 33
+   }
+  },
+  {
+   "id": "karekoklu-16",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Selin, dolabının şifresini unutmamak için bir bilmece yazmış: “n bir doğal sayı. √{n}, 6 ile 7 arasında. √{3n} ise bir doğal sayı. Şifrem, √{n} ile √{75}’in toplamı.”",
+   "kok": "Selin’in şifresi aşağıdakilerden hangisidir?",
+   "sik": [
+    "√{123}",
+    "9√{3}",
+    "8√{3}",
+    "9√{6}"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "n = 48’i doğru buldu ama √{48} + √{75} toplamında kök içlerini topladı.",
+    null,
+    "n = 27 aldı. √{81} doğal sayıdır ama √{27}, 6 ile 7 arasında değildir.",
+    "Katsayıları toplarken kök içlerini de topladı."
+   ],
+   "ipucu": [
+    "√{n}, 6 ile 7 arasındaysa n hangi iki sayının arasındadır?",
+    "n, 36 ile 49 arasında. 3n’nin tam kare olması için n’yi 3 × (tam kare) biçiminde ara."
+   ],
+   "cozum": [
+    "6 < √{n} < 7 ise 36 < n < 49.",
+    "3n tam kare olmalı; n = 3 · k² biçimindedir: 3, 12, 27, 48, 75…",
+    "36 ile 49 arasındaki tek sayı 48’dir; √{144} = 12 sağlar.",
+    "√{48} + √{75} = 4√{3} + 5√{3} = 9√{3}"
+   ],
+   "sure": 120,
+   "kontrol": {
+    "ifade": "(()=>{const n=aralik(37,48).filter(n=>Number.isInteger(Math.sqrt(3*n)));return n.length===1?Math.round((Math.sqrt(n[0])+Math.sqrt(75))/Math.sqrt(3)*1e6)/1e6:-1})()",
+    "sonuc": 9
+   }
+  },
+  {
+   "id": "karekoklu-17",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Kare biçimli bir avlunun alanı 23,04 m². Zemin, her birinin alanı 0,16 m² olan kare taşlarla, boşluk kalmadan ve taş kesilmeden kaplanacak. Avlunun dört kenarı boyunca en dıştaki tek sıra renkli taşla, içerisi gri taşla döşenecek. Renkli taşın tanesi 35 TL, gri taşın tanesi 20 TL.",
+   "kok": "Taşların tamamı için kaç TL ödenir?",
+   "sekil": "<svg viewBox='0 0 320 165'><rect x='40' y='25' width='120' height='120' class='c-dolu2'/><rect x='50' y='35' width='100' height='100' class='c-dolu'/><text x='100' y='89' class='c-yazi' font-size='12' text-anchor='middle'>gri taş</text><text x='100' y='17' class='c-yazi' font-size='12' text-anchor='middle'>renkli taş</text><rect x='215' y='60' width='10' height='10' class='c-dolu2'/><text x='220' y='90' class='c-yazi' font-size='12' text-anchor='middle'>bir taş</text><text x='220' y='107' class='c-yazi' font-size='12' text-anchor='middle'>0,16 m²</text></svg>",
+   "sik": [
+    "3540",
+    "3600",
+    "3680",
+    "5040"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Kenar taşlarını 4 × 12 = 48 saydı; köşedeki dört taş iki kez sayılmış olur.",
+    "Köşeleri iki kez sayıp 48 renkli taş, üstüne 100 gri taş aldı; toplam 144’ü aşıyor.",
+    "Bütün taşları renkli taş fiyatıyla hesapladı."
+   ],
+   "ipucu": [
+    "Avlunun ve taşın kenar uzunluklarını bul; bir sıraya kaç taş sığar?",
+    "Bir sırada 12 taş var. Kenardaki sırayı çıkarınca içeride her yönde kaç taş kalır?"
+   ],
+   "cozum": [
+    "Avlunun kenarı √{23,04} = 4,8 m, taşın kenarı √{0,16} = 0,4 m.",
+    "Bir sırada 4,8 : 0,4 = 12 taş, toplam 12 × 12 = 144 taş var.",
+    "İçerideki gri taş: 10 × 10 = 100",
+    "Renkli taş: 144 − 100 = 44",
+    "44 × 35 + 100 × 20 = 1540 + 2000 = 3540 TL"
+   ],
+   "sure": 140,
+   "kontrol": {
+    "ifade": "(()=>{const n=Math.round(Math.sqrt(23.04)/Math.sqrt(0.16)),g=(n-2)**2;return (n*n-g)*35+g*20})()",
+    "sonuc": 3540
+   }
+  },
+  {
+   "id": "karekoklu-18",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "√{96} : √{6} işleminin sonucu kaçtır?",
+   "cevap": "4",
+   "ipucu": [
+    "Bölmede de iki sayı tek kök altında toplanabilir.",
+    "96’yı 6’ya böl, sonra karekökünü al."
+   ],
+   "cozum": [
+    "√{96} : √{6} = √{96 : 6} = √{16}",
+    "√{16} = 4"
+   ],
+   "sure": 40,
+   "kontrol": {
+    "ifade": "Math.round(Math.sqrt(96)/Math.sqrt(6)*1e6)/1e6",
+    "sonuc": 4
+   }
+  },
+  {
+   "id": "karekoklu-19",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "50 ile 200 arasında kaç tane tam kare sayı vardır?",
+   "cevap": "7",
+   "ipucu": [
+    "Hangi sayının karesi 50’yi ilk kez geçer?",
+    "8² = 64 ile başla, 200’ü geçmeden dur."
+   ],
+   "cozum": [
+    "7² = 49 küçük kalır, 8² = 64 ilk sayıdır.",
+    "14² = 196 son sayıdır, 15² = 225 büyüktür.",
+    "8’den 14’e kadar 7 sayı var; 7 tam kare."
+   ],
+   "sure": 55,
+   "kontrol": {
+    "ifade": "aralik(51,199).filter(n=>Number.isInteger(Math.sqrt(n))).length",
+    "sonuc": 7
+   }
+  },
+  {
+   "id": "karekoklu-20",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Deniz kıyısındaki bir gözlem kulesinde, gözü deniz yüzeyinden h metre yukarıda olan bir kişi en fazla √{13 · h} kilometre uzağı görebiliyor. Görevli Aslı’nın gözü deniz yüzeyinden 8 metre yukarıda. Açıkta dört tekne var: K teknesi 9 km, L teknesi 10 km, M teknesi 11 km, N teknesi 12 km uzakta.",
+   "kok": "Bu bilgilere göre Aslı hangi tekneleri görebilir?",
+   "sik": [
+    "Yalnız K",
+    "K ve L",
+    "K, L ve M",
+    "K, L, M ve N"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "√{104}’ün 10’u geçtiğini kaçırdı; 10² = 100, 104’ten küçüktür.",
+    null,
+    "√{104}’ü yukarı yuvarlayıp 11 aldı; 11² = 121 olduğundan görüş 11 km’ye ulaşmaz.",
+    "13 · 8 çarpımının kökünü almadan karşılaştırdı."
+   ],
+   "ipucu": [
+    "h yerine 8 yaz. Kök içi kaç oldu?",
+    "√{104} hangi iki doğal sayının arasında? Teknelerin uzaklıklarıyla karşılaştır."
+   ],
+   "cozum": [
+    "Görüş uzaklığı: √{13 · 8} = √{104} km",
+    "10² = 100 ve 11² = 121, yani 10 < √{104} < 11.",
+    "9 km ve 10 km görüş içinde; 11 km ve 12 km dışında.",
+    "Aslı K ve L teknelerini görür."
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "[9,10,11,12].filter(d=>d*d<=13*8).join()",
+    "sonuc": "9,10"
+   }
+  },
+  {
+   "id": "karekoklu-21",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Marangoz Yusuf, alanı 128 dm² olan kare biçimli bir tahta levhanın tam ortasını oyup alanı 50 dm² olan kare biçimli bir ayna yerleştiriyor. Aynanın kenarları levhanın kenarlarına paralel, çerçevenin kalınlığı her yanda aynı.",
+   "kok": "Çerçevenin kalınlığı kaç desimetredir?",
+   "sekil": "<svg viewBox='0 0 320 165'><rect x='96' y='16' width='128' height='128' class='c-dolu2'/><rect x='120' y='40' width='80' height='80' class='c-dolu'/><text x='160' y='85' class='c-yazi' font-size='12' text-anchor='middle'>50 dm²</text><line x1='200' y1='80' x2='224' y2='80' class='c-vurgu'/><text x='230' y='84' class='c-yazi' font-size='14' text-anchor='start'>?</text></svg>",
+   "sik": [
+    "√{78}",
+    "{{√{78}|2}}",
+    "3√{2}",
+    "{{3√{2}|2}}"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Alanların farkının kökünü aldı; kenarların farkı, alan farkının kökü değildir.",
+    "Alan farkının kökünü alıp ikiye böldü; önce kenarlar bulunmalıydı.",
+    "Kenarların farkını buldu ama bu fark iki yandaki çerçeveye paylaşılır.",
+    null
+   ],
+   "ipucu": [
+    "Levhanın ve aynanın kenarlarını ayrı ayrı bul.",
+    "8√{2} ile 5√{2} arasındaki fark, sağdaki ve soldaki kalınlığın toplamıdır."
+   ],
+   "cozum": [
+    "Levhanın kenarı: √{128} = 8√{2} dm",
+    "Aynanın kenarı: √{50} = 5√{2} dm",
+    "Fark: 8√{2} − 5√{2} = 3√{2} dm",
+    "İki yana eşit paylaşılır: {{3√{2}|2}} dm"
+   ],
+   "sure": 90,
+   "kontrol": {
+    "ifade": "Math.round((Math.sqrt(128)-Math.sqrt(50))/2/Math.sqrt(2)*1e6)/1e6",
+    "sonuc": 1.5
+   }
+  },
+  {
+   "id": "karekoklu-22",
+   "rol": "kanit7",
+   "basamak": 4,
+   "metin": "Deniz, el işi dersi için √{450} metre uzunluğunda bir ipi parçalara ayırıyor. İlk parçanın uzunluğu √{8} metre. Sonraki her parçayı bir öncekinden √{2} metre daha uzun kesiyor. Elinde kalan ip sıradaki parçaya yetmeyince kesmeyi bırakıyor.",
+   "kok": "Son kestiği parçanın uzunluğu ile elinde kalan ipin uzunluğunun çarpımı kaçtır?",
+   "sik": [
+    "10",
+    "5",
+    "6√{2}",
+    "48"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "5√{2} · √{2} çarpımında √{2} · √{2} = 2 çarpanını unuttu.",
+    "İki uzunluğu çarpmak yerine topladı.",
+    "Bir parça erken durdu; 6√{2} metre ip, 5√{2} metrelik parçaya yeter."
+   ],
+   "ipucu": [
+    "Bütün uzunlukları √{2} cinsinden yaz: √{450} = 15√{2}, √{8} = 2√{2}.",
+    "Parçalar 2√{2}, 3√{2}, 4√{2}… diye gidiyor. Toplam 15√{2}’yi geçmeden nerede durur?"
+   ],
+   "cozum": [
+    "İp: √{450} = 15√{2} m, ilk parça: √{8} = 2√{2} m",
+    "Parçalar: 2√{2}, 3√{2}, 4√{2}, 5√{2}; toplamları 14√{2} m.",
+    "Kalan: 15√{2} − 14√{2} = √{2} m; sıradaki 6√{2} m’ye yetmez.",
+    "Çarpım: 5√{2} · √{2} = 5 · 2 = 10"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "(()=>{const r=Math.sqrt(2);let kalan=Math.sqrt(450),p=Math.sqrt(8),son=0;while(kalan>=p-1e-9){kalan-=p;son=p;p+=r}return Math.round(kalan*son*1e6)/1e6})()",
+    "sonuc": 10
+   }
+  },
+  {
+   "id": "karekoklu-23",
+   "rol": "kanit21",
+   "basamak": 2,
+   "kok": "4√{5} = √{n} eşitliğinde n kaçtır?",
+   "cevap": "80",
+   "ipucu": [
+    "Kökün dışındaki sayı içeri girerken karesi alınır.",
+    "4 yerine √{16} yaz, sonra çarp."
+   ],
+   "cozum": [
+    "4√{5} = √{16} · √{5}",
+    "= √{16 · 5} = √{80}, yani n = 80."
+   ],
+   "sure": 40,
+   "kontrol": {
+    "ifade": "Math.round((4*Math.sqrt(5))**2)",
+    "sonuc": 80
+   }
+  },
+  {
+   "id": "karekoklu-24",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Okulun mezuniyet panosuna, her birinin alanı 1,69 dm² olan kare biçimli 3 fotoğraf asılacak. Her fotoğrafın dört kenarına ayrı ayrı renkli şerit yapıştırılacak. (1 dm = 10 cm)",
+   "kok": "Toplam kaç santimetre şerit gerekir?",
+   "sik": [
+    "52",
+    "117",
+    "156",
+    "1560"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Yalnız bir fotoğrafın çevresini buldu.",
+    "Her fotoğraf için dört yerine üç kenar aldı.",
+    null,
+    "Kenarı 13 cm yerine 130 cm aldı; 1,3 dm = 13 cm’dir."
+   ],
+   "ipucu": [
+    "Bir fotoğrafın kenarı √{1,69} dm. 169 hangi sayının karesi?",
+    "Kenarı santimetreye çevir, çevreyi bul, sonra üç fotoğrafı düşün."
+   ],
+   "cozum": [
+    "√{1,69} = {{13|10}} = 1,3 dm = 13 cm",
+    "Bir fotoğrafın çevresi: 4 × 13 = 52 cm",
+    "3 fotoğraf: 3 × 52 = 156 cm"
+   ],
+   "sure": 75,
+   "kontrol": {
+    "ifade": "Math.round(Math.sqrt(1.69)*10*4*3*1e6)/1e6",
+    "sonuc": 156
+   }
+  },
+  {
+   "id": "karekoklu-25",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Rüstem’in dikdörtgen biçimli ağılının alanı 24√{6} m², kısa kenarı 4√{2} m. Rüstem uzun kenarlardan birine tel çekecek. Tel dükkânda yalnız tam metre olarak satılıyor.",
+   "kok": "Rüstem en az kaç metre tel almalıdır?",
+   "sekil": "<svg viewBox='0 0 320 150'><rect x='56' y='15' width='208' height='113' class='c-dolu3'/><text x='160' y='76' class='c-yazi' font-size='14' text-anchor='middle'>24√6 m²</text><text x='50' y='76' class='c-yazi' font-size='12' text-anchor='end'>4√2 m</text><line x1='56' y1='128' x2='264' y2='128' class='c-vurgu'/><text x='160' y='146' class='c-yazi' font-size='14' text-anchor='middle'>? m</text></svg>",
+   "sik": [
+    "6",
+    "10",
+    "18",
+    "11"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "24 : 4 = 6 deyip bıraktı; √{6} : √{2} = √{3} çarpanını unuttu.",
+    "6√{3}’ü aşağı yuvarladı; 10 metre tel kenara yetmez.",
+    "6√{3}’te 6 ile 3’ü doğrudan çarptı; 3 kök içinde.",
+    null
+   ],
+   "ipucu": [
+    "Uzun kenar = alan : kısa kenar. Katsayıları ve kökleri ayrı ayrı böl.",
+    "6√{3} sayısını tek kök içinde yazarsan hangi iki tam kare arasında olduğunu görürsün."
+   ],
+   "cozum": [
+    "Uzun kenar: 24√{6} : 4√{2} = 6√{3} m",
+    "6√{3} = √{36 · 3} = √{108}",
+    "100 < 108 < 121 olduğundan 10 < √{108} < 11.",
+    "10 metre yetmez, en az 11 metre almalıdır."
+   ],
+   "sure": 90,
+   "kontrol": {
+    "ifade": "Math.ceil(24*Math.sqrt(6)/(4*Math.sqrt(2)))",
+    "sonuc": 11
+   }
+  },
+  {
+   "id": "karekoklu-26",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Ela’nın elinde alanı 108 cm² olan bir büyük kare ile alanları 27’şer cm² olan iki küçük kare karton var. Önce iki küçük kareyi üst üste koyup büyük karenin sağına yapıştırıyor ve 1. şekli elde ediyor. Sonra kartonları söküp üçünü de alt kenarları aynı doğru üzerinde olacak biçimde yan yana diziyor ve 2. şekli elde ediyor. İki şekilde de kartonlar arasında boşluk yok, kartonlar birbirinin üstüne binmiyor.",
+   "kok": "2. şeklin çevresi, 1. şeklin çevresinden kaç santimetre fazladır?",
+   "sekil": "<svg viewBox='0 0 320 120'><rect x='20' y='20' width='60' height='60' class='c-dolu'/><text x='50' y='55' class='c-yazi' font-size='14' text-anchor='middle'>108</text><rect x='80' y='20' width='30' height='30' class='c-dolu2'/><text x='95' y='40' class='c-yazi' font-size='14' text-anchor='middle'>27</text><rect x='80' y='50' width='30' height='30' class='c-dolu2'/><text x='95' y='70' class='c-yazi' font-size='14' text-anchor='middle'>27</text><text x='65' y='103' class='c-yazi' font-size='12' text-anchor='middle'>1. şekil</text><rect x='170' y='20' width='60' height='60' class='c-dolu'/><text x='200' y='55' class='c-yazi' font-size='14' text-anchor='middle'>108</text><rect x='230' y='50' width='30' height='30' class='c-dolu2'/><text x='245' y='70' class='c-yazi' font-size='14' text-anchor='middle'>27</text><rect x='260' y='50' width='30' height='30' class='c-dolu2'/><text x='275' y='70' class='c-yazi' font-size='14' text-anchor='middle'>27</text><text x='230' y='103' class='c-yazi' font-size='12' text-anchor='middle'>2. şekil</text></svg>",
+   "sik": [
+    "6√{3}",
+    "3√{3}",
+    "12√{3}",
+    "Çevreler eşittir, fark yoktur."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Yalnız alt kenarın uzamasını saydı; üstteki yatay kenarlar da aynı kadar uzadı.",
+    "Çevre farkını değil, 2. şeklin alt kenar uzunluğunu buldu.",
+    "Alan aynı kalınca çevrenin de aynı kalacağını düşündü."
+   ],
+   "ipucu": [
+    "Karelerin kenarlarını √{3} cinsinden yaz: √{108} ve √{27}.",
+    "2. şekilde yatay kenarların toplamı alt kenarın iki katıdır; dikey kenarların toplamı da büyük karenin kenarının iki katıdır."
+   ],
+   "cozum": [
+    "Kenarlar: √{108} = 6√{3} cm, √{27} = 3√{3} cm",
+    "1. şekil bir dikdörtgendir: kenarları 9√{3} ve 6√{3}, çevresi 30√{3} cm.",
+    "2. şekilde alt kenar 6√{3} + 3√{3} + 3√{3} = 12√{3} cm, yükseklik 6√{3} cm.",
+    "Çevresi: 2 · 12√{3} + 2 · 6√{3} = 36√{3} cm",
+    "Fark: 36√{3} − 30√{3} = 6√{3} cm"
+   ],
+   "sure": 140,
+   "kontrol": {
+    "ifade": "(()=>{const b=Math.sqrt(108),k=Math.sqrt(27);return Math.round((2*(b+2*k+b)-2*(b+k+b))/Math.sqrt(3)*1e6)/1e6})()",
+    "sonuc": 6
+   }
+  },
+  {
+   "id": "karekoklu-27",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Bir robot, sayı doğrusunda −√{45} noktasından harekete başlıyor. Her sıçrayışta sağa doğru √{20} birim ilerliyor. Robot, 10 noktasını ilk kez geçtiği sıçrayıştan sonra duruyor.",
+   "kok": "Robotun durduğu nokta hangi iki ardışık tam sayının arasındadır?",
+   "sekil": "<svg viewBox='0 0 320 100'><line x1='8' y1='60' x2='312' y2='60' class='c-cizgi'/><circle cx='21.1' cy='60' r='4' class='c-dolu2'/><text x='23.1' y='84' class='c-yazi' font-size='12' text-anchor='middle'>−√45</text><line x1='115' y1='53' x2='115' y2='67' class='c-cizgi'/><text x='115' y='84' class='c-yazi' font-size='12' text-anchor='middle'>0</text><line x1='255' y1='53' x2='255' y2='67' class='c-cizgi'/><text x='255' y='84' class='c-yazi' font-size='12' text-anchor='middle'>10</text><path d='M21.1 54 Q52.4 14 83.7 54' class='c-vurgu'/><text x='52.4' y='24' class='c-yazi' font-size='12' text-anchor='middle'>√20</text></svg>",
+   "sik": [
+    "10 ile 11",
+    "11 ile 12",
+    "13 ile 14",
+    "15 ile 16"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "10’u geçince hemen yanında duracağını düşündü; oysa robot sabit adımlarla ilerliyor.",
+    null,
+    "Robotu 0’dan başlattı; 3 sıçrayışla 6√{5} noktasına götürdü.",
+    "Bir sıçrayış fazla saydı; robot 10’u daha önce geçmişti."
+   ],
+   "ipucu": [
+    "Başlangıç noktasını ve adımı √{5} cinsinden yaz.",
+    "Noktalar −3√{5}, −√{5}, √{5}, 3√{5}… diye gider. Her birini kök içine alıp √{100} ile karşılaştır."
+   ],
+   "cozum": [
+    "√{45} = 3√{5}, √{20} = 2√{5}",
+    "Duraklar: −√{5}, √{5}, 3√{5}, 5√{5}…",
+    "3√{5} = √{45} < √{100}, 10’u geçmedi. 5√{5} = √{125} > √{100}, geçti.",
+    "121 < 125 < 144 olduğundan √{125}, 11 ile 12 arasındadır."
+   ],
+   "sure": 140,
+   "kontrol": {
+    "ifade": "(()=>{let x=-Math.sqrt(45);while(x<=10)x+=Math.sqrt(20);return [Math.floor(x),Math.ceil(x)].join()})()",
+    "sonuc": "11,12"
+   }
+  }
+ ],
+ "hata": [
+  {
+   "soru": "√{50} + √{18} işleminin sonucu kaçtır?",
+   "satir": [
+    "√{50} = 5√{2}",
+    "√{18} = 3√{2}",
+    "5√{2} + 3√{2} = 8√{4}",
+    "8√{4} = 8 · 2 = 16"
+   ],
+   "yanlis": 2,
+   "neden": "Toplarken kök içleri de toplanmış. Kök içi, ne topladığımızı söyleyen isim gibidir: 5 tane √{2} ile 3 tane √{2}, 8 tane √{2} eder.",
+   "dogrusu": "5√{2} + 3√{2} = 8√{2}; sonuç 8√{2}’dir."
+  },
+  {
+   "soru": "√{0,36} + √{0,25} işleminin sonucu kaçtır?",
+   "satir": [
+    "√{0,36} = {{6|10}} = 0,6",
+    "√{0,25} = {{5|100}} = 0,05",
+    "0,6 + 0,05 = 0,65"
+   ],
+   "yanlis": 1,
+   "neden": "0,25 = {{25|100}} yazılırken payın kökü alınmış, paydanın kökü alınmamış. 100’ün karekökü 10’dur. Denetle: 0,05 × 0,05 = 0,0025.",
+   "dogrusu": "√{0,25} = {{5|10}} = 0,5; toplam 0,6 + 0,5 = 1,1."
+  },
+  {
+   "soru": "3√{5} mi daha büyüktür, √{40} mı?",
+   "satir": [
+    "3√{5} = √{3 · 5} = √{15}",
+    "15 < 40",
+    "√{15} < √{40}",
+    "√{40} daha büyüktür."
+   ],
+   "yanlis": 0,
+   "neden": "3 kök içine olduğu gibi girmiş. Dışarıdaki sayı içeri girerken karesi alınır, çünkü 3 = √{9}’dur.",
+   "dogrusu": "3√{5} = √{9 · 5} = √{45}; 45 > 40 olduğundan 3√{5} daha büyüktür."
+  }
+ ],
+ "soy": [
+  {
+   "cumle": [
+    {
+     "t": "Emine teyze, ilçedeki evinin bahçesini yeniden düzenlemeye karar verdi.",
+     "g": false
+    },
+    {
+     "t": "Kare biçimli gül bahçesinin alanı 32 m².",
+     "g": true
+    },
+    {
+     "t": "Bahçede kırmızı ve beyaz güller var.",
+     "g": false
+    },
+    {
+     "t": "Hemen yanına, alanı 8 m² olan kare biçimli bir nane bahçesi yapacak.",
+     "g": true
+    },
+    {
+     "t": "Naneleri komşusu verecek.",
+     "g": false
+    },
+    {
+     "t": "Gül bahçesinin bir kenarı, nane bahçesinin bir kenarından kaç metre uzundur?",
+     "g": true
+    }
+   ],
+   "asil": "√{32} − √{8} farkı kaçtır? (4√{2} − 2√{2} = 2√{2} m)"
+  },
+  {
+   "cumle": [
+    {
+     "t": "Emir, hafta sonu dedesine yardım etmek için köye gitti.",
+     "g": false
+    },
+    {
+     "t": "Dedesi, dikdörtgen biçimli kümesin tabanına talaş serecek.",
+     "g": true
+    },
+    {
+     "t": "Kümeste 14 tavuk yaşıyor.",
+     "g": false
+    },
+    {
+     "t": "Tabanın kenarları √{27} m ve √{12} m.",
+     "g": true
+    },
+    {
+     "t": "Bir torba talaş 6 m² yere yetiyor.",
+     "g": true
+    },
+    {
+     "t": "Talaş torbaları ahırda duruyor.",
+     "g": false
+    },
+    {
+     "t": "Kaç torba talaş gerekir?",
+     "g": true
+    }
+   ],
+   "asil": "√{27} · √{12} alanının içinde kaç tane 6 m² vardır? (18 : 6 = 3)"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+# İçerik kuralları (konu dosyası yazan herkes okur)
+
+Her konu tek dosyadır: `icerik/<id>.json` (UTF-8, geçerli JSON). Hedef: 8. sınıf, 2026-2027'de okutulan (2018) program, LGS.
+Okur 13-14 yaşında. Dil: sıcak, kısa, saygılı. Bebek dili yok, nutuk yok, emoji yok, "kolay" deme ("bunu herkes yapar" utandırır).
+"Dikkatsizsin" deme; tuzağı anlat. Sorular ÖZGÜN: MEB ya da yayınevi sorusunu kopyalama, sayısını değiştirip kullanma.
+Gerçek kişi, marka, siyaset, din, şiddet yok. İsimler çeşitli, köy/ilçe/şehir hayatı dengeli olsun. Tutarlar inandırıcı olsun.
+
+## Metin işaretleri (yalnız bunlar; HTML ve LaTeX yasak)
+- Üs: `2^{10}`, `10^{-3}`  ·  Kök: `√{12}`, `3√{2}`  ·  Kesir: `{{a|b}}` (iç içe olabilir)
+- Kalın: `**metin**`  ·  Fosforlu: `==metin==`  ·  Altı çizili: `__metin__` (Türkçe sorularında)
+- Satır sonu: `\n`. Çarpma `×` ya da `·`, eksi `−` (metinde), ondalık virgül (`0,25`).
+
+## Alanlar
+```json
+{
+ "id": "uslu", "ders": "matematik", "ad": "Üslü ifadeler",
+ "soz": "Bu konu bitince ne yapabileceğini anlatan tek cümle.",
+ "nerede": "Gerçek hayatta nerede işe yarar, 1-2 cümle.",
+ "onkosul": ["baska-konu-id"],
+ "temel": [ {"baslik":"6-7. sınıftan lazım olan şey", "metin":"en fazla 40 kelime", "ornek":"..."} ],
+ "hap": [ {"baslik":"en fazla 5 kelime", "metin":"en fazla 35 kelime", "ornek":"tek satır", "tuzak":"en sık hata, 1 cümle"} ],
+ "gorsel": [ {"baslik":"...", "svg":"<svg viewBox='0 0 320 200'>...</svg>",
+              "balon":[ {"x":50,"y":30,"metin":"en fazla 12 kelime"} ] } ],
+ "kagit": [ {"soru":"...", "satir":[ {"yaz":"kâğıda yazılan satır", "balon":"neden, en fazla 12 kelime"} ], "sonuc":"48"} ],
+ "sorular": [ ... ],
+ "hata": [ {"soru":"...", "satir":["1. satır","2. satır","..."], "yanlis":1, "neden":"o satır neden yanlış", "dogrusu":"satırın doğrusu ve sonuç"} ],
+ "soy": [ {"cumle":[ {"t":"Cümle.", "g":true} ], "asil":"Sorunun bir cümlelik özü"} ]
+}
+```
+Adetler: temel 1-3, hap 4-6, gorsel 1-2 (balon 2-5, x/y yüzde 0-100), kagit 2-3 (satır 3-7), hata 3, soy 2 (cümle 4-8; g=true: çözmek için gerekli).
+`yanlis` 0'dan başlar. Hata sorusunda yalnız BİR satır yanlıştır (sonraki satırlar o yanlışı taşıyabilir; ilk yanlış satırı işaretle).
+
+### sorular (konu başına tam 27)
+```json
+{"id":"uslu-01", "rol":"yoklama", "basamak":2,
+ "metin":"(isteğe bağlı) okuma parçası ya da hikâye", "kok":"Asıl soru cümlesi?", "sekil":"(isteğe bağlı) <svg ...>",
+ "sik":["A","B","C","D"], "dogru":2, "tuzak":["bu şıkkı seçen ne düşündü","...",null,"..."],
+ "ipucu":["ilk küçük ipucu","daha açık ipucu, cevabı söylemez"],
+ "cozum":["adım 1","adım 2"], "sure":60,
+ "kontrol":{"ifade":"2**8", "sonuc":256}}
+```
+- `rol` dağılımı: yoklama 5 (basamak 1,1,2,3,4) · calis 12 (her basamaktan 3) · kanit7 5 (basamak 2,2,3,3,4) · kanit21 5 (2,3,3,4,4).
+- Basamak: 1 anla (anlamı kavra) · 2 kuralı kullan · 3 hayata bağla (kısa hikâye) · 4 sınav seviyesi (yeni nesil, çok adımlı, gerekirse uzun metin).
+- Şıklı soruda `dogru` 0'dan başlar, 4 şık, hepsi farklı; doğru şıkların yeri dengeli dağılsın; `tuzak` 4 elemanlı, doğru şıkta null.
+- Matematikte basamak 1-2'nin en az yarısı şıksız olsun: `sik/dogru/tuzak` yerine `"cevap":"7"` (yalnız tam sayı; eksi için `-7`) yaz.
+- `kontrol` matematikte ZORUNLU: JavaScript ifadesi soruyu verilerden hesaplar (cevabı düz sayı yazmak yasak). Ortak yardımcılar: `Math`, `ebob(a,b)`, `ekok(a,b)`, `asalMi(n)`, `aralik(a,b)` (iki uç dahil dizi). `sonuc` sayı, metin ya da true olabilir. Şıksız soruda sonuc = cevap.
+- Şıklar uygulamada karıştırılır: hiçbir yerde "A şıkkı", "yukarıdaki şık", "hepsi", "hiçbiri" yazma. Türkçede "I ve II" tipi şık olabilir.
+- `sure` saniye: basamak 1-2 için 30-60, 3 için 60-90, 4 için 90-150.
+- `cozum` 1-6 satır; her satır bir işlem ya da tek gerekçe. Soru `metin` alanı gereksizse yazma.
+- Kanıt soruları çalışma sorularının sayısı değişmiş hali OLMASIN, başka bağlamda sorsun.
+
+## Şekil (svg) kuralları
+Yalnız: svg, g, path, line, polyline, polygon, rect, circle, ellipse, text, tspan. Boyut vermeden `viewBox` yaz, genişlik 320 olsun.
+Renk için yalnız sınıf: `c-cizgi` (ana çizgi, dolgusuz), `c-ince` (ince yardımcı çizgi), `c-dolu` (açık mavi dolgu+çizgi), `c-dolu2` (sarı dolgu), `c-dolu3` (yeşil dolgu), `c-yazi` (yazı), `c-vurgu` (kalın vurgu çizgisi). `style`, `fill`, `stroke`, `on*`, `href` yasak. Yazı boyu `font-size` 12-16.
+Şekil sorudaki sayılarla ve oranlarla tutarlı olsun, yazılar çizgilere binmesin, kenardan taşmasın. Öznitelikleri tek tırnakla yaz.
+
+## Türkçe konuları için ek
+Okuma parçaları senin yazdığın özgün metinler olsun: basamak 1-2'de 20-60 kelime, 3'te 60-110, 4'te 110-190. Tek ve tartışmasız doğru cevap olsun; çeldiriciler metinde geçen ama soruya cevap olmayan ya da metni aşan yargılar olsun.
+`tuzak` şunu söylesin: "metinde var ama ana düşünce değil", "metinde hiç yok" gibi. `kagit` bölümünde satırlar bir okurun kâğıtta yaptıklarıdır: altını çiz, tablo çiz, ele. `kontrol` yazılmaz. Dil bilgisi kuralları MEB 8. sınıf kabulüyle, yazım TDK ile uyumlu olsun; tartışmalı örnek kullanma. Bütün Türkçe soruları şıklıdır.

@@ -1,0 +1,68 @@
+// Öğrenme motoru. Ekrandan bağımsızdır; araclar/test.mjs bunu dener.
+export const GUN=864e5;
+export const gunNo=t=>{const d=new Date(t);return Math.floor((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()))/GUN)};
+export const gunAd=t=>{const d=new Date(t);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
+export const bos=()=>({v:1,ad:'',ilgi:'',neden:'',dakika:10,yazili:false,basla:0,islenen:{},konu:{},aktif:'',gunler:{},tuzak:[],deneme:[],ayar:{tema:'',ses:false,yazi:1}});
+// Bir konunun yolu. Süreler dakika.
+export const ADIMLAR=[
+ {id:'yoklama',ad:'Yoklama',alt:'Nerede olduğunu görelim',dk:5},
+ {id:'hap',ad:'Hap bilgi',alt:'Kısa kısa, balonlarla',dk:4},
+ {id:'kagit',ad:'Kâğıtta izle',alt:'Çözüm satır satır yazılır',dk:4},
+ {id:'b1',ad:'1. basamak: Anla',alt:'Neyin nesi olduğunu kavra',dk:4},
+ {id:'b2',ad:'2. basamak: Kuralı kullan',alt:'Elin alışsın',dk:4},
+ {id:'b3',ad:'3. basamak: Hayata bağla',alt:'Hikâyenin içinden bul',dk:5},
+ {id:'hata',ad:'Hatayı bul',alt:'Yanlış satırı sen yakala',dk:3},
+ {id:'soy',ad:'Soruyu soy',alt:'Gereksizi at, özü kalsın',dk:3},
+ {id:'b4',ad:'4. basamak: Sınav seviyesi',alt:'Artık hazırsın',dk:7}];
+export const adimNo=id=>ADIMLAR.findIndex(a=>a.id===id);
+const yeniKonu=()=>({asama:'calis',adim:0,sorular:{},ilk:null,yedi:null,yirmibir:null,tarih:0,sonra:0});
+export const konuDurum=(d,id)=>d.konu[id]||null;
+export function konuBasla(d,id,t){if(!d.konu[id]){d.konu[id]=yeniKonu();d.konu[id].tarih=t}d.aktif=id;return d.konu[id]}
+// Yoklama bitti: 4+ doğru ise konu bekletilip 7. gün yoklanır; değilse ilk kırılan basamağa göre yol açılır.
+export function yoklamaBitti(d,id,sonuc,t){const k=konuBasla(d,id,t);k.ilk={d:sonuc.filter(x=>x.dogru).length,n:sonuc.length,t};
+  if(k.ilk.d>=4){k.asama='bekle7';k.sonra=t+7*GUN;k.adim=ADIMLAR.length;if(d.aktif===id)d.aktif='';return 'biliyor'}
+  k.adim=1;return sonuc.some(x=>x.basamak===1&&!x.dogru)?'temel':'orta'}
+export function adimBitti(d,id,adimId,t){const k=d.konu[id];const n=adimNo(adimId);if(n>=k.adim)k.adim=n+1;
+  if(k.adim>=ADIMLAR.length&&k.asama==='calis'){k.asama='bekle7';k.sonra=t+7*GUN;if(d.aktif===id)d.aktif=''}return k}
+// 7. ve 21. gün kanıtı. 5'te 4 geçer.
+export function kanitBitti(d,id,sonuc,t){const k=d.konu[id];const p={d:sonuc.filter(x=>x.dogru).length,n:sonuc.length,t};
+  if(k.asama==='bekle7'){k.yedi=p;if(p.d>=4){k.asama='bekle21';k.sonra=t+14*GUN;return 'gecti7'}}
+  else{k.yirmibir=p;if(p.d>=4){k.asama='kapandi';k.kapanis=t;k.sonra=0;return 'kapandi'}}
+  const kirik=Math.min(...sonuc.filter(x=>!x.dogru).map(x=>x.basamak));k.asama='calis';k.adim=adimNo('b'+Math.max(1,kirik));k.sonra=0;return 'acildi'}
+export const vakti=(d,t)=>Object.entries(d.konu).filter(([,k])=>(k.asama==='bekle7'||k.asama==='bekle21')&&gunNo(k.sonra)<=gunNo(t)).sort((a,b)=>a[1].sonra-b[1].sonra).map(([id])=>id);
+// Basamak: 3 sorudan 2 doğru geçer. Dönüş: devam | gecti | in
+export function basamakDurum(sonuc,toplam=3){const d=sonuc.filter(x=>x.dogru).length,y=sonuc.length-d;if(d>=2)return 'gecti';if(sonuc.length>=toplam||y>=2)return 'in';return 'devam'}
+// Tuzak defteri: yanlış soru 1, 3, 7 gün sonra geri gelir; üst üste iki kez çözülünce çıkar.
+export function tuzakEkle(d,q,konu,secilen,t,sebep){let x=d.tuzak.find(z=>z.q===q);if(!x){x={q,konu,t,kez:0};d.tuzak.push(x)}Object.assign(x,{secilen,sebep:sebep||x.sebep||'',ok:0,sonra:t+GUN,kez:x.kez+1,bitti:0});return x}
+export function tuzakTekrar(d,q,dogru,t){const x=d.tuzak.find(z=>z.q===q);if(!x)return null;if(dogru){x.ok++;x.sonra=t+(x.ok===1?3:7)*GUN;if(x.ok>=2)x.bitti=t}else{x.ok=0;x.kez++;x.sonra=t+GUN}return x}
+export const tuzakVakti=(d,t)=>d.tuzak.filter(x=>!x.bitti&&gunNo(x.sonra)<=gunNo(t)).sort((a,b)=>a.sonra-b.sonra);
+// Sıradaki konu: denemede takılınan konular öne geçer, eksik ön koşul varsa önce o gelir, dersler dönüşümlü gider.
+export function oner(d,konular){
+  const aday=konular.filter(k=>d.islenen[k.id]!==false&&!d.konu[k.id]);if(!aday.length)return null;
+  const puan={};d.deneme.slice(-4).forEach((x,i,a)=>(x.konular||[]).forEach(k=>puan[k]=(puan[k]||0)+1+(i===a.length-1?1:0)));
+  const son=Object.entries(d.konu).sort((a,b)=>b[1].tarih-a[1].tarih)[0]?.[0];const sonDers=konular.find(k=>k.id===son)?.ders;
+  const sira=[...aday].sort((a,b)=>(puan[b.id]||0)-(puan[a.id]||0)||((a.ders===sonDers)-(b.ders===sonDers))||konular.indexOf(a)-konular.indexOf(b));
+  const ilk=sira[0];for(const o of ilk.onkosul||[]){const y=aday.find(k=>k.id===o);if(y)return {...y,neden:`${ilk.ad} için önce bu lazım.`}}
+  return {...ilk,neden:puan[ilk.id]?'Denemede burada takılmıştın.':''};
+}
+export const sureDk=d=>d.yazili?5:d.dakika;
+// Bugünün planı: önce kanıtı gelenler, sonra birkaç tuzak, sonra aktif konunun sıradaki adımları.
+export function plan(d,konular,t){
+  const hedef=sureDk(d),is=[];let dk=0;const v=vakti(d,t);
+  if(v.length){is.push({tur:'kanit',konu:v[0],dk:5});dk+=5}
+  const tz=tuzakVakti(d,t);if(tz.length&&(dk<hedef)){is.push({tur:'tuzak',adet:Math.min(3,tz.length),dk:2});dk+=2}
+  let id=d.aktif&&d.konu[d.aktif]?.asama==='calis'?d.aktif:Object.keys(d.konu).find(k=>d.konu[k].asama==='calis');let neden='';
+  if(!id){const o=oner(d,konular);if(o){id=o.id;neden=o.neden}}
+  if(id){let n=d.konu[id]?.adim||0;while(n<ADIMLAR.length&&(dk<hedef||!is.some(x=>x.tur==='adim'))){if(is.some(x=>x.tur==='adim')&&dk+ADIMLAR[n].dk>hedef+2)break;if(dk>=hedef&&is.length)break;is.push({tur:'adim',konu:id,adim:ADIMLAR[n].id,dk:ADIMLAR[n].dk,neden});neden='';dk+=ADIMLAR[n].dk;n++;if(n===1)break}}
+  return is}
+export function islendi(d,t,dk,soru=0){const g=d.gunler[gunAd(t)]??={dk:0,soru:0};g.dk+=dk;g.soru+=soru;return g}
+export const haftaBasi=t=>{const x=new Date(t);x.setHours(12,0,0,0);x.setDate(x.getDate()-((x.getDay()+6)%7));return +x};
+export const haftaGunleri=(d,t)=>Array.from({length:7},(_,i)=>{const x=haftaBasi(t)+i*GUN;return {t:x,ad:gunAd(x),is:!!d.gunler[gunAd(x)]?.dk}});
+export const net=(d,y)=>Math.round((d-y/3)*100)/100;
+// Veliye giden özet. Net, yanlış sayısı ve kaçan gün YAZILMAZ.
+const AILE=['Bu akşam 20 dakika televizyonun sesini kısın, çalışma saatini birlikte seçin.','“Bugün en çok neye takıldın?” diye sorun, cevabı düzeltmeden dinleyin.','Bir akşam çayını onun masasına götürün; soru sormadan bırakın.','Sizin vazgeçmeyip başardığınız bir işi anlatın. Ders çıkarmadan.','Uyku saatini birlikte konuşun. Dinlenen kafa daha iyi öğrenir.','Hafta sonu bir saat dışarı çıkın. O saat ders konuşmayın.','“Bana şu konuyu anlatsana” deyin. Anlatan daha iyi öğrenir.','Bu hafta kimseyle kıyaslamayın; yalnız geçen haftaki haliyle konuşun.'];
+export function veliOzet(d,konular,t){const ad=d.ad||'Çocuğunuz',bas=haftaBasi(t);const h=haftaGunleri(d,t).filter(x=>x.is).length;const adi=id=>konular.find(k=>k.id===id)?.ad;const s=[];
+  s.push(h?`${ad} bu hafta ${h} gün çalıştı.`:`${ad} bu haftaya yeni başlıyor.`);
+  for(const [id,k] of Object.entries(d.konu)){if(k.kapanis>=bas)s.push(`“${adi(id)}” konusunu kapattı: üç hafta sonra yeni sorularla da çözdü.`);else if(k.yedi?.t>=bas&&k.asama==='bekle21')s.push(`“${adi(id)}” iyiye gidiyor: bir hafta sonra yeni sorularla yeniden çözdü.`)}
+  const c=Object.keys(d.konu).find(k=>d.konu[k].asama==='calis');if(c)s.push(`Şu an “${adi(c)}” üzerinde çalışıyor.`);
+  const no=Math.floor(gunNo(t)/7);return {metin:s.join(' '),aile:AILE[no%AILE.length],soyleme:'“Netin kaç oldu?”',soyle:h?'“Emek verdiğini görüyorum.”':'“Ne zaman başlamak istersen yanındayım.”'}}
