@@ -91,7 +91,11 @@ with sync_playwright() as pw:
     # deneme
     p.goto(URL+'#/deneme');p.wait_for_selector('.dn')
     p.locator('.dn input').nth(0).fill('25');p.click('#kay');'geçemez' in p.inner_text('#uyari') or hatalar.append('deneme doğrulaması yok');p.locator('.dn input').nth(0).fill('10');p.locator('.dn input').nth(1).fill('6');p.locator('.dn input').nth(2).fill('5');p.locator('.dn input').nth(3).fill('9');p.locator('.cip').nth(3).click();cek(p,'25-deneme',True);p.click('#kay');p.wait_for_selector('h1');cek(p,'26-denemeson')
-    p.goto(URL+'#/prova');p.wait_for_selector('.cip');cek(p,'27-prova');p.locator('#ana .dg').click();p.wait_for_selector('.numara');cek(p,'28-provasoru',True);p.click('#ile');p.click('#bit');p.click('#bit');p.wait_for_selector('details');cek(p,'29-provason',True)
+    p.goto(URL+'#/prova');p.wait_for_selector('.cip');cek(p,'27-prova');p.locator('#ana .dg').first.click();p.wait_for_selector('.numara');cek(p,'28-provasoru',True);p.click('#ile');p.click('#bit');p.click('#bit');p.wait_for_selector('details');cek(p,'29-provason',True)
+    for d in('matematik','turkce'):
+        p.goto(URL+'#/prova');p.wait_for_selector('[data-s]');p.click(f'[data-s={d}]');p.wait_for_selector('.numara');n=p.locator('.numara button').count();print('sınav gibi',d,n,p.inner_text('#saat'));cek(p,'30-sinav-'+d,True)
+        if not 9<=n<=20:hatalar.append(f'sınav gibi {d}: {n} soru')
+        p.click('#bit');p.click('#bit');p.wait_for_selector('details')
     for r in('bugun','konular','defter','hap','yol','veli','ayar','zor','dusunce'):
         p.goto(URL+'#/'+r);p.wait_for_timeout(350);cek(p,'30-'+r,True)
     yed=p.evaluate("localStorage.getItem('sira-bende-1')");open('/tmp/yedek.json','w').write(yed)

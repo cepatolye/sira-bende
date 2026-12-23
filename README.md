@@ -1,6 +1,6 @@
 # Sıra Bende
 
-LGS yolunda Matematik ve Türkçe: basamak basamak, kâğıt üzerinde, kendi hızında. **Sürüm 0.2, deneme.**
+LGS yolunda Matematik ve Türkçe: basamak basamak, kâğıt üzerinde, kendi hızında. **Sürüm 0.3, deneme.**
 
 Uygulama: https://cepatolye.github.io/sira-bende/
 
