@@ -1,0 +1,2211 @@
+{
+ "konu": "benzerlik",
+ "parca": [
+  {
+   "bolum": "Eş şekiller",
+   "baslik": "Kenar, açı ve 180°",
+   "adim": [
+    {
+     "yaz": "Bu konuda hep üçgenlerin kenarları ve açılarıyla uğraşacağız. Önce adlarını hatırlayalım."
+    },
+    {
+     "yaz": "Köşelere büyük harf verilir. A ile B arasındaki kenar **[AB]** diye, onun uzunluğu **|AB|** diye yazılır.",
+     "sekil": "<svg viewBox='0 0 320 150'><polygon class='c-dolu' points='141.7,26.0 78.3,124.0 241.7,124.0'/><text class='c-yazi' x='99.9331' y='73.3995' font-size='14' text-anchor='middle'>5</text><text class='c-yazi' x='200.523' y='70.8675' font-size='14' text-anchor='middle'>6</text><text class='c-yazi' x='160' y='140.9' font-size='14' text-anchor='middle'>7</text><text class='c-yazi' x='139.272' y='18.2218' font-size='15' text-anchor='middle'>A</text><text class='c-yazi' x='66.3834' y='134.158' font-size='15' text-anchor='middle'>B</text><text class='c-yazi' x='253.868' y='133.533' font-size='15' text-anchor='middle'>C</text></svg>"
+    },
+    {
+     "yaz": "**Açı**, bir köşede iki kenarın arasındaki açıklıktır. Derece ile ölçülür: 60°. Kapı gibi dimdik duran açı 90°’dir, adı **dik açıdır**."
+    },
+    {
+     "yaz": "Bir üçgenin üç açısının toplamı **180°**’dir. Üçgen büyük de olsa küçük de olsa böyledir."
+    },
+    {
+     "yaz": "İki açı belliyse üçüncüsü bulunur. A = 50°, B = 60° ise C kaç?",
+     "satir": [
+      "50 + 60 = 110",
+      "180 − 110 = 70",
+      "C = 70°"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "A = 45°, B = 75° ise C açısı kaç derecedir?",
+    "sik": [
+     "120°",
+     "30°",
+     "60°"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Bu, iki açının toplamı. 180’den çıkar.",
+     "İki açı birbirinden çıkarılmış. Topla, sonra 180’den çıkar.",
+     null
+    ],
+    "evet": "Evet: 180 − 120 = 60."
+   },
+   "yine": [
+    {
+     "yaz": "Kâğıttan üçgen kes, üç köşesini kopar, uçlarını yan yana koy. Hep düz bir çizgi çıkar. Düz çizgi 180°’dir."
+    }
+   ],
+   "soru2": {
+    "kok": "Bir üçgenin açılarından biri 90°, biri 40° ise üçüncüsü kaç derecedir?",
+    "sik": [
+     "50°",
+     "130°",
+     "40°"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Bu, iki açının toplamı. 180’den çıkar.",
+     "Eşit diye varsayılmış. 180 − 90 − 40 yap."
+    ],
+    "evet": "Evet: 180 − 130 = 50."
+   }
+  },
+  {
+   "bolum": "Eş şekiller",
+   "baslik": "Eş ne demek?",
+   "adim": [
+    {
+     "yaz": "Aynı kalıptan iki kurabiye kestin. Birini ötekinin üstüne koydun. Kenarları tam çakıştı, hiçbir yer taşmadı."
+    },
+    {
+     "yaz": "Üst üste konunca **tam çakışan** şekillere **eş** denir. Biçimleri de boyları da aynıdır.",
+     "sekil": "<svg viewBox='0 0 320 150'><polygon class='c-dolu' points='72.6,46.7 30.0,103.3 140.6,103.3'/><polygon class='c-dolu2' points='221.9,46.7 179.4,103.3 290.0,103.3'/></svg>"
+    },
+    {
+     "yaz": "Birini çevirsen ya da ters döndürsen yine eştir. Kurabiyeyi çevirince büyümez, küçülmez.",
+     "sekil": "<svg viewBox='0 0 320 150'><polygon class='c-dolu' points='72.6,46.7 30.0,103.3 140.6,103.3'/><polygon class='c-dolu2' points='247.4,46.7 290.0,103.3 179.4,103.3'/></svg>"
+    },
+    {
+     "yaz": "Eş üçgenlerde üst üste gelen kenarlar **eşit**, üst üste gelen açılar da **eşittir**. Üst üste gelenlere **karşılıklı** denir."
+    },
+    {
+     "yaz": "Birlikte: iki üçgenin kenarları 3, 4, 5 ve 5, 3, 4. Eş mi?",
+     "satir": [
+      "ikisini de küçükten büyüğe diz",
+      "3, 4, 5 ve 3, 4, 5",
+      "kenarlar bire bir aynı: eş"
+     ]
+    },
+    {
+     "yaz": "Biçimin aynı olması yetmez. Küçük ve büyük iki kare aynı biçimdedir ama çakışmaz, eş değildir."
+    }
+   ],
+   "soru": {
+    "kok": "Hangi iki şekil kesinlikle eştir?",
+    "sik": [
+     "Biri büyük, biri küçük iki kare",
+     "Üst üste konunca tam çakışan iki üçgen",
+     "Alanları eşit iki dikdörtgen"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Biçim aynı ama boy farklı. Üst üste konunca büyük olan taşar.",
+     null,
+     "2’ye 6 ile 3’e 4’ün alanı aynı, 12. Ama çakışmazlar."
+    ],
+    "evet": "Evet: tam çakışma eşliktir."
+   },
+   "yine": [
+    {
+     "yaz": "İki elini avuç içleri birbirine bakacak biçimde birleştir. Parmaklar üst üste gelir. Biri ötekinin tersidir ama boyları aynıdır."
+    }
+   ],
+   "soru2": {
+    "kok": "Bir üçgeni kâğıttan kesip ters çevirdin. Yeni duruşu eski hâline eş midir?",
+    "sik": [
+     "Eş değildir, çünkü yönü değişti",
+     "Eştir, boyu ve açısı değişmedi",
+     "Eş değildir, çünkü açıları küçüldü"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Yön, uzunlukları değiştirmez. Geri çevirsen tam çakışır.",
+     null,
+     "Çevirmek açıları değiştirmez. Köşeler aynı kalır."
+    ],
+    "evet": "Evet: çevirmek eşliği bozmaz."
+   }
+  },
+  {
+   "bolum": "Eş şekiller",
+   "baslik": "Harf sırası eşleri söyler",
+   "adim": [
+    {
+     "yaz": "Eşlik işareti ≅ biçimindedir. ABC ≅ DEF, “ABC üçgeni DEF üçgenine eştir” diye okunur."
+    },
+    {
+     "yaz": "Harflerin **sırası** önemlidir. Birinci harf birinciyle, ikinci ikinciyle, üçüncü üçüncüyle eşleşir.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-cizgi' x='40' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='90' y='26.5' font-size='14' text-anchor='middle'>1. harf</text><rect class='c-cizgi' x='140' y='6' width='70' height='30' rx='0'/><text class='c-yazi' x='175' y='26.5' font-size='14' text-anchor='middle'>A</text><rect class='c-cizgi' x='210' y='6' width='70' height='30' rx='0'/><text class='c-yazi' x='245' y='26.5' font-size='14' text-anchor='middle'>D</text><rect class='c-cizgi' x='40' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='90' y='56.5' font-size='14' text-anchor='middle'>2. harf</text><rect class='c-cizgi' x='140' y='36' width='70' height='30' rx='0'/><text class='c-yazi' x='175' y='56.5' font-size='14' text-anchor='middle'>B</text><rect class='c-cizgi' x='210' y='36' width='70' height='30' rx='0'/><text class='c-yazi' x='245' y='56.5' font-size='14' text-anchor='middle'>E</text><rect class='c-cizgi' x='40' y='66' width='100' height='30' rx='0'/><text class='c-yazi' x='90' y='86.5' font-size='14' text-anchor='middle'>3. harf</text><rect class='c-cizgi' x='140' y='66' width='70' height='30' rx='0'/><text class='c-yazi' x='175' y='86.5' font-size='14' text-anchor='middle'>C</text><rect class='c-cizgi' x='210' y='66' width='70' height='30' rx='0'/><text class='c-yazi' x='245' y='86.5' font-size='14' text-anchor='middle'>F</text></svg>"
+    },
+    {
+     "yaz": "Kenarları da bu sıradan buluruz. [AB] ilk iki harf. Öteki üçgenin ilk iki harfi [DE]. Demek ki |AB| = |DE|."
+    },
+    {
+     "yaz": "ABC ≅ DEF ve |AC| = 7 ise 7 cm olan öteki kenar hangisi?",
+     "satir": [
+      "A 1. harf, C 3. harf",
+      "öteki üçgende 1. ve 3.: D ve F",
+      "|DF| = 7 cm"
+     ]
+    },
+    {
+     "yaz": "Şekil dönmüş ya da ters çizilmiş olabilir. Göze değil, **harf sırasına** güven.",
+     "sekil": "<svg viewBox='0 0 320 150'><polygon class='c-dolu' points='71.5,44.5 30.0,105.5 140.6,105.5'/><polygon class='c-dolu2' points='248.5,44.5 290.0,105.5 179.4,105.5'/><text class='c-yazi' x='68.6142' y='36.8301' font-size='15' text-anchor='middle'>A</text><text class='c-yazi' x='17.9334' y='115.329' font-size='15' text-anchor='middle'>B</text><text class='c-yazi' x='152.949' y='114.668' font-size='15' text-anchor='middle'>C</text><text class='c-yazi' x='251.386' y='36.8301' font-size='15' text-anchor='middle'>D</text><text class='c-yazi' x='302.067' y='115.329' font-size='15' text-anchor='middle'>E</text><text class='c-yazi' x='167.051' y='114.668' font-size='15' text-anchor='middle'>F</text><text class='c-yazi' x='114.497' y='70.3373' font-size='14' text-anchor='middle'>7</text><text class='c-yazi' x='205.503' y='70.3373' font-size='14' text-anchor='middle'>7</text></svg>"
+    },
+    {
+     "yaz": "Açılar da öyle: ABC ≅ KLM ve B = 80° ise?",
+     "satir": [
+      "B ikinci harf",
+      "ikinci harf L",
+      "L açısı 80°"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "ABC ≅ PRS ise [BC] kenarının karşılığı hangisidir?",
+    "sik": [
+     "[PR]",
+     "[PS]",
+     "[RS]"
+    ],
+    "dogru": 2,
+    "neden": [
+     "P ve R ilk iki harf. B ve C ise ikinci ve üçüncü.",
+     "P ve S birinci ve üçüncü harf. B ve C ikinci ve üçüncü.",
+     null
+    ],
+    "evet": "Evet: ikinci ve üçüncü harfler."
+   },
+   "yine": [
+    {
+     "yaz": "Sinemada sıra gibi. İki sıra koltuk var. Birinci sıranın 2 numarası, ikinci sıranın 2 numarasının tam arkasındadır. Harfleri alt alta yaz, eşler görünür.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-cizgi' x='70' y='6' width='60' height='30' rx='0'/><text class='c-yazi' x='100' y='26.5' font-size='14' text-anchor='middle'>K</text><rect class='c-cizgi' x='130' y='6' width='60' height='30' rx='0'/><text class='c-yazi' x='160' y='26.5' font-size='14' text-anchor='middle'>L</text><rect class='c-cizgi' x='190' y='6' width='60' height='30' rx='0'/><text class='c-yazi' x='220' y='26.5' font-size='14' text-anchor='middle'>M</text><rect class='c-cizgi' x='70' y='36' width='60' height='30' rx='0'/><text class='c-yazi' x='100' y='56.5' font-size='14' text-anchor='middle'>X</text><rect class='c-cizgi' x='130' y='36' width='60' height='30' rx='0'/><text class='c-yazi' x='160' y='56.5' font-size='14' text-anchor='middle'>Y</text><rect class='c-cizgi' x='190' y='36' width='60' height='30' rx='0'/><text class='c-yazi' x='220' y='56.5' font-size='14' text-anchor='middle'>Z</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "KLM ≅ XYZ ve K açısı 35° ise hangi açı 35°’dir?",
+    "sik": [
+     "X",
+     "Y",
+     "Z"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Y ikinci harf, L ile eşleşir. K birinci harf.",
+     "Z üçüncü harf, M ile eşleşir. K birinci harf."
+    ],
+    "evet": "Evet: birinci harf birinciyle."
+   }
+  },
+  {
+   "bolum": "Eş şekiller",
+   "baslik": "Eş üçgenlerle hesap",
+   "adim": [
+    {
+     "yaz": "Eş üçgenlerin bütün kenarları eşit. Öyleyse **çevreleri** de eşittir. Çevre, kenarların toplamıdır."
+    },
+    {
+     "yaz": "ABC ≅ DEF. ABC’nin çevresi 24, |AB| = 7, |EF| = 9. |DF| kaç?",
+     "satir": [
+      "|DE| = |AB| = 7",
+      "DEF’nin çevresi de 24",
+      "24 − 7 − 9 = 8",
+      "|DF| = 8"
+     ]
+    },
+    {
+     "yaz": "ABC ≅ DEF, A = 70°, E = 50°. C açısı kaç?",
+     "satir": [
+      "E ile B eşleşir: B = 50°",
+      "180 − 70 − 50 = 60",
+      "C = 60°"
+     ]
+    },
+    {
+     "yaz": "Bilgiler iki üçgene dağıtılmış olabilir. Hepsini **tek üçgenin üstüne** taşı, sonra hesapla."
+    },
+    {
+     "yaz": "Eş iki dik üçgeni uzun kenarlarından birleştirirsen **dikdörtgen** olur. Duvar kaplama soruları buradan çıkar.",
+     "sekil": "<svg viewBox='0 0 320 130'><polygon class='c-dolu' points='95.5,22.0 95.5,108.0 224.5,108.0'/><polygon class='c-dolu2' points='95.5,22.0 224.5,108.0 224.5,22.0'/><path class='c-cizgi' d='M95.5 98.0 L105.5 98.0 L105.5 108.0'/><path class='c-cizgi' d='M214.5 22.0 L214.5 32.0 L224.5 32.0'/><text class='c-yazi' x='82.94' y='69.9' font-size='14' text-anchor='middle'>20</text><text class='c-yazi' x='160' y='124.9' font-size='14' text-anchor='middle'>30</text></svg>"
+    },
+    {
+     "yaz": "Bu üçgenlerle 90’a 60’lık yüzey kaplanırsa?",
+     "satir": [
+      "yan yana 90 ÷ 30 = 3 dikdörtgen",
+      "üst üste 60 ÷ 20 = 3",
+      "3 × 3 = 9 dikdörtgen",
+      "her birinde 2 üçgen: 18"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "ABC ≅ KLM. ABC’nin çevresi 30, |AB| = 12, |LM| = 10. |KM| kaçtır?",
+    "sik": [
+     "8",
+     "18",
+     "10"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Yalnız 12 çıkarılmış. |KL| = 12 ve |LM| = 10, ikisini de çıkar.",
+     "10, |LM|’dir. Çevreden bilinen iki kenarı çıkar."
+    ],
+    "evet": "Evet: 30 − 12 − 10 = 8."
+   },
+   "yine": [
+    {
+     "yaz": "İkiz kardeşlerden birinin boyunu ölçtün, ötekinin kilosunu. Tıpatıp aynılarsa ikisinin de hem boyunu hem kilosunu biliyorsun demektir."
+    }
+   ],
+   "soru2": {
+    "kok": "ABC ≅ DEF, B = 65°, D = 45° ise C açısı kaç derecedir?",
+    "sik": [
+     "110°",
+     "70°",
+     "45°"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Bu, iki açının toplamı. 180’den çıkar.",
+     null,
+     "D, A ile eşleşir; C ile değil. Önce A’yı yaz."
+    ],
+    "evet": "Evet: A = 45, 180 − 45 − 65 = 70."
+   }
+  },
+  {
+   "bolum": "Benzer şekiller",
+   "baslik": "Benzer ne demek?",
+   "adim": [
+    {
+     "yaz": "Telefonda bir fotoğrafı iki parmağınla büyüttün. Yüz büyüdü ama **biçimi bozulmadı**. İşte benzerlik budur."
+    },
+    {
+     "yaz": "Biçimi aynı, boyu farklı olabilen şekillere **benzer** denir. İşareti ~.",
+     "sekil": "<svg viewBox='0 0 320 170'><polygon class='c-dolu' points='30.0,85.0 30.0,137.7 100.3,137.7'/><polygon class='c-dolu2' points='149.5,32.3 149.5,137.7 290.0,137.7'/><text class='c-yazi' x='21.22' y='116.251' font-size='14' text-anchor='middle'>3</text><text class='c-yazi' x='65.1351' y='154.603' font-size='14' text-anchor='middle'>4</text><text class='c-yazi' x='72.8559' y='105.957' font-size='14' text-anchor='middle'>5</text><text class='c-yazi' x='140.679' y='89.9' font-size='14' text-anchor='middle'>6</text><text class='c-yazi' x='219.73' y='154.603' font-size='14' text-anchor='middle'>8</text><text class='c-yazi' x='228.811' y='77.7912' font-size='14' text-anchor='middle'>10</text></svg>"
+    },
+    {
+     "yaz": "Kenarlara bak: 3, 6 oldu. 4, 8 oldu. 5, 10 oldu. **Hepsi 2 ile çarpıldı**."
+    },
+    {
+     "yaz": "Açılara bak: köşelerin açıklığı değişmedi. Benzer şekillerde **karşılıklı açılar eşittir**."
+    },
+    {
+     "yaz": "Birlikte: 40°’lik açısı olan üçgeni 3 katına büyüttük.",
+     "satir": [
+      "kenarlar 3 ile çarpılır",
+      "açılar çarpılmaz",
+      "o açı yine 40°"
+     ]
+    },
+    {
+     "yaz": "Eş şekiller de benzerdir. Onlarda çarpılan sayı 1’dir."
+    }
+   ],
+   "soru": {
+    "kok": "Kenarları 2 katına çıkarılan bir üçgenin 55°’lik açısı kaç derece olur?",
+    "sik": [
+     "110°",
+     "27,5°",
+     "55°"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Açı da çarpılmış. Büyüyen kenarlardır, açı aynı kalır.",
+     "Açı ikiye bölünmüş. Büyütmek açıyı değiştirmez.",
+     null
+    ],
+    "evet": "Evet: benzerlikte açılar değişmez."
+   },
+   "yine": [
+    {
+     "yaz": "Pizza dilimini düşün. Büyük pizzanın sekizde biri ile küçük pizzanın sekizde biri farklı boydadır. Ama uçlarındaki açı aynıdır."
+    }
+   ],
+   "soru2": {
+    "kok": "Kenarları 2, 3, 4 olan üçgen 5 katına büyütülürse kenarları ne olur?",
+    "sik": [
+     "7, 8, 9",
+     "10, 3, 4",
+     "10, 15, 20"
+    ],
+    "dogru": 2,
+    "neden": [
+     "5 eklenmiş. Büyütürken her kenar 5 ile çarpılır.",
+     "Yalnız bir kenar büyümüş. Hepsi aynı sayıyla çarpılır.",
+     null
+    ],
+    "evet": "Evet: üç kenar da 5 ile çarpıldı."
+   }
+  },
+  {
+   "bolum": "Benzer şekiller",
+   "baslik": "Çarp, ekleme",
+   "adim": [
+    {
+     "yaz": "Bu konunun en sık yanlışı: “Bir kenar 2 arttı, öteki de 2 artar.” Olmaz. Bakalım neden."
+    },
+    {
+     "yaz": "4’e 2’lik bir dikdörtgen. Boyu eninin 2 katı.",
+     "sekil": "<svg viewBox='0 0 320 80'><rect class='c-dolu' x='25' y='32' width='44' height='22' rx='0'/><text class='c-yazi' x='47' y='71' font-size='14' text-anchor='middle'>4</text><text class='c-yazi' x='15' y='48' font-size='14' text-anchor='middle'>2</text><rect class='c-dolu2' x='113' y='10' width='88' height='44' rx='0'/><text class='c-yazi' x='157' y='71' font-size='14' text-anchor='middle'>8</text><text class='c-yazi' x='103' y='37' font-size='14' text-anchor='middle'>4</text><rect class='c-dolu3' x='245' y='10' width='66' height='44' rx='0'/><text class='c-yazi' x='278' y='71' font-size='14' text-anchor='middle'>6</text><text class='c-yazi' x='235' y='37' font-size='14' text-anchor='middle'>4</text></svg>"
+    },
+    {
+     "yaz": "Ortadaki, her kenarı 2 ile **çarpılmış** hâli: 8’e 4. Boy yine enin 2 katı. Biçim aynı."
+    },
+    {
+     "yaz": "Sağdaki, her kenara 2 **eklenmiş** hâli: 6’ya 4. Boy artık enin 2 katı değil. Daha tombul, biçim **bozuldu**."
+    },
+    {
+     "yaz": "6’ya 10’luk fotoğrafın kısa kenarı 18 oluyor. Uzun kenar?",
+     "satir": [
+      "18 ÷ 6 = 3: üç katı olmuş",
+      "uzun kenar da 3 katı",
+      "10 × 3 = 30"
+     ]
+    },
+    {
+     "yaz": "Kendine “kaç **arttı**?” diye değil, “kaç **katı** oldu?” diye sor."
+    }
+   ],
+   "soru": {
+    "kok": "5’e 8’lik fotoğraf kırpılmadan büyütülüyor. Kısa kenar 10 oldu. Uzun kenar kaç olur?",
+    "sik": [
+     "16",
+     "13",
+     "8"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "5 eklenmiş. 5’ten 10’a 2 katı oldu, 8’i de 2 ile çarp.",
+     "Uzun kenar değişmemiş. Büyütmede bütün kenarlar büyür."
+    ],
+    "evet": "Evet: 2 katı, 8 × 2 = 16."
+   },
+   "yine": [
+    {
+     "yaz": "Limonata yapıyorsun: 1 bardak limona 3 bardak su. İki kat yapmak için 2 limon, 6 su koyarsın. İkisine de 1 eklesen 2 limon, 4 su olur, tadı değişir."
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisi 3’e 5’lik dikdörtgene benzerdir?",
+    "sik": [
+     "6’ya 8",
+     "9’a 15",
+     "3’e 10"
+    ],
+    "dogru": 1,
+    "neden": [
+     "İki kenara da 3 eklenmiş. Aynı sayıyla **çarpılmış** olanı ara.",
+     null,
+     "Yalnız bir kenar çarpılmış. İkisi de çarpılmalı."
+    ],
+    "evet": "Evet: ikisi de 3 ile çarpıldı."
+   }
+  },
+  {
+   "bolum": "Benzer şekiller",
+   "baslik": "Oran: iki sayının bölümü",
+   "adim": [
+    {
+     "yaz": "“Kaç katı?” sorusunun cevabını bölmeyle buluruz. 12, 4’ün kaç katı? 12 ÷ 4 = 3 katı."
+    },
+    {
+     "yaz": "Bölmeyi kesir çizgisiyle de yazarız: {{12|4}}. İki sayının bölümüne **oran** denir."
+    },
+    {
+     "yaz": "Bazen kat tam sayı çıkmaz. 6, 4’ün kaç katı?",
+     "satir": [
+      "6 ÷ 4 = 1,5",
+      "bir buçuk katı",
+      "kontrol: 4 × 1,5 = 6"
+     ]
+    },
+    {
+     "yaz": "Kesrin üstünü ve altını **aynı sayıya bölersen** değeri değişmez. Buna **sadeleştirme** denir. {{6|9}} = {{2|3}}, ikisini de 3’e böldük.",
+     "sekil": "<svg viewBox='0 0 320 92'><rect class='c-dolu2' x='35' y='6' width='27.7778' height='26' rx='0'/><rect class='c-dolu2' x='62.7778' y='6' width='27.7778' height='26' rx='0'/><rect class='c-dolu2' x='90.5556' y='6' width='27.7778' height='26' rx='0'/><rect class='c-dolu2' x='118.333' y='6' width='27.7778' height='26' rx='0'/><rect class='c-dolu2' x='146.111' y='6' width='27.7778' height='26' rx='0'/><rect class='c-dolu2' x='173.889' y='6' width='27.7778' height='26' rx='0'/><rect class='c-cizgi' x='201.667' y='6' width='27.7778' height='26' rx='0'/><rect class='c-cizgi' x='229.444' y='6' width='27.7778' height='26' rx='0'/><rect class='c-cizgi' x='257.222' y='6' width='27.7778' height='26' rx='0'/><rect class='c-dolu2' x='35' y='40' width='83.3333' height='26' rx='0'/><rect class='c-dolu2' x='118.333' y='40' width='83.3333' height='26' rx='0'/><rect class='c-cizgi' x='201.667' y='40' width='83.3333' height='26' rx='0'/><text class='c-yazi' x='160' y='86' font-size='14' text-anchor='middle'>9’da 6 ile 3’te 2 aynı yer</text></svg>"
+    },
+    {
+     "yaz": "Birlikte: {{15|25}}",
+     "satir": [
+      "ikisi de 5’e bölünür",
+      "15 ÷ 5 = 3 ve 25 ÷ 5 = 5",
+      "{{3|5}}"
+     ]
+    },
+    {
+     "yaz": "İki oranın eşit olup olmadığını böyle anlarız: ikisini de en sade hâle getir, bak."
+    }
+   ],
+   "soru": {
+    "kok": "{{8|12}} oranının en sade hâli hangisidir?",
+    "sik": [
+     "{{4|8}}",
+     "{{2|3}}",
+     "{{3|2}}"
+    ],
+    "dogru": 1,
+    "neden": [
+     "İkisinden de 4 çıkarılmış. Sadeleştirirken aynı sayıya **bölünür**.",
+     null,
+     "Üst ile alt yer değiştirmiş. 8 üstteydi, üstte kalmalı."
+    ],
+    "evet": "Evet: ikisini de 4’e böldün."
+   },
+   "yine": [
+    {
+     "yaz": "12 dilimlik pastanın 8’ini almak ile 6 dilimliğin 4’ünü almak aynıdır. Dilimler büyüdü, sayıları azaldı, aldığın pay değişmedi."
+    }
+   ],
+   "soru2": {
+    "kok": "10, 4’ün kaç katıdır?",
+    "sik": [
+     "6",
+     "0,4",
+     "2,5"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Çıkarma yapılmış. Kat için 10’u 4’e böl.",
+     "Ters bölünmüş: 4 ÷ 10. 10’u 4’e böl.",
+     null
+    ],
+    "evet": "Evet: 10 ÷ 4 = 2,5."
+   }
+  },
+  {
+   "bolum": "Benzer şekiller",
+   "baslik": "Benzer mi, değil mi?",
+   "adim": [
+    {
+     "yaz": "Elinde iki üçgenin kenarları var. Benzer olup olmadıklarını üç adımda anlarsın: **sırala, eşle, böl**."
+    },
+    {
+     "yaz": "Kenarlar 10, 6, 8 ve 9, 15, 12.",
+     "satir": [
+      "sırala: 6, 8, 10 ve 9, 12, 15",
+      "eşle: 6 ile 9, 8 ile 12, 10 ile 15"
+     ]
+    },
+    {
+     "yaz": "Şimdi böl.",
+     "satir": [
+      "9 ÷ 6 = 1,5",
+      "12 ÷ 8 = 1,5",
+      "15 ÷ 10 = 1,5",
+      "üçü de aynı: **benzer**"
+     ]
+    },
+    {
+     "yaz": "Bir de şu: 4, 5, 6 ve 8, 10, 13",
+     "satir": [
+      "8 ÷ 4 = 2",
+      "10 ÷ 5 = 2",
+      "13 ÷ 6 = 2,16…",
+      "biri farklı: benzer değil"
+     ]
+    },
+    {
+     "yaz": "Sıralamadan eşleme. Kısa kenar kısayla, ortanca ortancayla, uzun uzunla eşleşir.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='25' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='70' y='26.5' font-size='14' text-anchor='middle'></text><rect class='c-dolu' x='115' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='160' y='26.5' font-size='14' text-anchor='middle'>1. üçgen</text><rect class='c-dolu' x='205' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='250' y='26.5' font-size='14' text-anchor='middle'>2. üçgen</text><rect class='c-cizgi' x='25' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='70' y='56.5' font-size='14' text-anchor='middle'>en kısa</text><rect class='c-cizgi' x='115' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='160' y='56.5' font-size='14' text-anchor='middle'>6</text><rect class='c-cizgi' x='205' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='250' y='56.5' font-size='14' text-anchor='middle'>9</text><rect class='c-cizgi' x='25' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='70' y='86.5' font-size='14' text-anchor='middle'>ortanca</text><rect class='c-cizgi' x='115' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='160' y='86.5' font-size='14' text-anchor='middle'>8</text><rect class='c-cizgi' x='205' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='250' y='86.5' font-size='14' text-anchor='middle'>12</text><rect class='c-cizgi' x='25' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='70' y='116.5' font-size='14' text-anchor='middle'>en uzun</text><rect class='c-cizgi' x='115' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='160' y='116.5' font-size='14' text-anchor='middle'>10</text><rect class='c-cizgi' x='205' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='250' y='116.5' font-size='14' text-anchor='middle'>15</text></svg>"
+    }
+   ],
+   "soru": {
+    "kok": "Hangisi kenarları 3, 5, 6 olan üçgene benzer bir üçgenin kenarlarıdır?",
+    "sik": [
+     "12, 6, 10",
+     "5, 7, 8",
+     "6, 10, 18"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Her kenara 2 eklenmiş. Aynı sayıyla çarpılmış olanı ara.",
+     "6 ÷ 3 = 2, 10 ÷ 5 = 2 ama 18 ÷ 6 = 3. Biri farklı."
+    ],
+    "evet": "Evet: sıralayınca 6, 10, 12; hepsi 2 katı."
+   },
+   "yine": [
+    {
+     "yaz": "Bir aileyi boy sırasına diz: çocuk, anne, baba. Öteki aileyi de diz. Sonra çocukla çocuğu, babayla babayı karşılaştır."
+    }
+   ],
+   "soru2": {
+    "kok": "8, 12, 16 ile 2, 3, 4 kenarlı üçgenler için hangisi doğrudur?",
+    "sik": [
+     "Benzerdir, büyük olan küçüğün 4 katı",
+     "Benzer değildir, farklar eşit değil",
+     "Benzerdir, büyük olan küçüğün 6 katı"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Farka değil kata bakılır. 8 ÷ 2, 12 ÷ 3, 16 ÷ 4 kaç?",
+     "8 − 2 = 6 fark. Kat için böl: 8 ÷ 2."
+    ],
+    "evet": "Evet: üç bölme de 4 verdi."
+   }
+  },
+  {
+   "bolum": "Benzer şekiller",
+   "baslik": "Benzerlikte harf sırası",
+   "adim": [
+    {
+     "yaz": "ABC ~ KLM, “ABC üçgeni KLM üçgenine benzerdir” diye okunur. Harf sırası burada da eşleri söyler."
+    },
+    {
+     "yaz": "Yan yana diz: A ile K, B ile L, C ile M.",
+     "sekil": "<svg viewBox='0 0 320 160'><polygon class='c-dolu' points='62.2,68.2 30.0,115.5 116.0,115.5'/><polygon class='c-dolu2' points='209.4,44.5 161.1,115.5 290.0,115.5'/><text class='c-yazi' x='59.3563' y='60.478' font-size='15' text-anchor='middle'>A</text><text class='c-yazi' x='17.9334' y='125.369' font-size='15' text-anchor='middle'>B</text><text class='c-yazi' x='128.261' y='124.708' font-size='15' text-anchor='middle'>C</text><text class='c-yazi' x='206.546' y='36.7901' font-size='15' text-anchor='middle'>K</text><text class='c-yazi' x='149.008' y='125.369' font-size='15' text-anchor='middle'>L</text><text class='c-yazi' x='302.311' y='124.708' font-size='15' text-anchor='middle'>M</text></svg>"
+    },
+    {
+     "yaz": "Kenarları da sıradan yaz. Hepsinin oranı aynıdır: {{AB|KL}} = {{BC|LM}} = {{AC|KM}}"
+    },
+    {
+     "yaz": "ABC ~ KLM. A = 30°, B = 80°. M açısı kaç?",
+     "satir": [
+      "M üçüncü harf, C ile eşleşir",
+      "C = 180 − 30 − 80 = 70",
+      "M = 70°"
+     ]
+    },
+    {
+     "yaz": "ABC ~ KLM. [AC]’nin karşılığı?",
+     "satir": [
+      "A birinci, C üçüncü",
+      "birinci K, üçüncü M",
+      "[KM]"
+     ]
+    },
+    {
+     "yaz": "Kenarın hangisinin hangisine bölüneceğini buradan bilirsin. Yanlış eşlersen hesap doğru olsa da sonuç yanlış çıkar."
+    }
+   ],
+   "soru": {
+    "kok": "ABC ~ PRS ise {{AB|PR}} oranı hangisine eşittir?",
+    "sik": [
+     "{{BC|PS}}",
+     "{{BC|RS}}",
+     "{{AC|RS}}"
+    ],
+    "dogru": 1,
+    "neden": [
+     "[PS] birinci ve üçüncü harf. [BC] ikinci ve üçüncü.",
+     null,
+     "[RS] ikinci ve üçüncü harf. [AC] birinci ve üçüncü."
+    ],
+    "evet": "Evet: ikinci ve üçüncü harfler eşleşti."
+   },
+   "yine": [
+    {
+     "yaz": "Harfleri alt alta yaz, parmağınla sütunları izle. Aynı sütunlardakiler eştir.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-cizgi' x='70' y='6' width='60' height='30' rx='0'/><text class='c-yazi' x='100' y='26.5' font-size='14' text-anchor='middle'>A</text><rect class='c-cizgi' x='130' y='6' width='60' height='30' rx='0'/><text class='c-yazi' x='160' y='26.5' font-size='14' text-anchor='middle'>B</text><rect class='c-cizgi' x='190' y='6' width='60' height='30' rx='0'/><text class='c-yazi' x='220' y='26.5' font-size='14' text-anchor='middle'>C</text><rect class='c-cizgi' x='70' y='36' width='60' height='30' rx='0'/><text class='c-yazi' x='100' y='56.5' font-size='14' text-anchor='middle'>P</text><rect class='c-cizgi' x='130' y='36' width='60' height='30' rx='0'/><text class='c-yazi' x='160' y='56.5' font-size='14' text-anchor='middle'>R</text><rect class='c-cizgi' x='190' y='36' width='60' height='30' rx='0'/><text class='c-yazi' x='220' y='56.5' font-size='14' text-anchor='middle'>S</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "DEF ~ XYZ, D = 50°, E = 60° ise Z açısı kaç derecedir?",
+    "sik": [
+     "60°",
+     "50°",
+     "70°"
+    ],
+    "dogru": 2,
+    "neden": [
+     "60°, E’nin açısı ve Y ile eşleşir. Z, F ile eşleşir.",
+     "50°, D’nin açısı ve X ile eşleşir. Z, F ile eşleşir.",
+     null
+    ],
+    "evet": "Evet: F = 180 − 110 = 70, Z = F."
+   }
+  },
+  {
+   "bolum": "Benzer şekiller",
+   "baslik": "Benzerlik oranı",
+   "adim": [
+    {
+     "yaz": "Karşılıklı iki kenarın bölümüne **benzerlik oranı** denir. Bütün kenar çiftlerinde aynı çıkar."
+    },
+    {
+     "yaz": "Küçük üçgenin kenarı 4, büyüğünki 10. Oran hangisi? {{4|10}} mu, {{10|4}} mü? İkisi de olabilir. **Söyleniş sırasına** bak."
+    },
+    {
+     "yaz": "Önce söylenen **üste** yazılır.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-dolu' x='20' y='6' width='140' height='30' rx='0'/><text class='c-yazi' x='90' y='26.5' font-size='14' text-anchor='middle'>istenen</text><rect class='c-dolu' x='160' y='6' width='140' height='30' rx='0'/><text class='c-yazi' x='230' y='26.5' font-size='14' text-anchor='middle'>oran</text><rect class='c-cizgi' x='20' y='36' width='140' height='30' rx='0'/><text class='c-yazi' x='90' y='56.5' font-size='14' text-anchor='middle'>küçüğün büyüğe</text><rect class='c-cizgi' x='160' y='36' width='140' height='30' rx='0'/><text class='c-yazi' x='230' y='56.5' font-size='14' text-anchor='middle'>4 / 10 = 2 / 5</text><rect class='c-cizgi' x='20' y='66' width='140' height='30' rx='0'/><text class='c-yazi' x='90' y='86.5' font-size='14' text-anchor='middle'>büyüğün küçüğe</text><rect class='c-cizgi' x='160' y='66' width='140' height='30' rx='0'/><text class='c-yazi' x='230' y='86.5' font-size='14' text-anchor='middle'>10 / 4 = 5 / 2</text></svg>"
+    },
+    {
+     "yaz": "Kenarlar 9, 6, 12 ve 8, 16, 12. Küçüğün büyüğe oranı?",
+     "satir": [
+      "sırala: 6, 9, 12 ve 8, 12, 16",
+      "en kısalar: {{6|8}} = {{3|4}}",
+      "kontrol: {{12|16}} = {{3|4}}"
+     ]
+    },
+    {
+     "yaz": "Kolay kontrol: küçüğün büyüğe oranı 1’den **küçük**, büyüğün küçüğe oranı 1’den **büyük** çıkar."
+    }
+   ],
+   "soru": {
+    "kok": "Karşılıklı kenarlar 6 ve 15. Büyük üçgenin küçüğe benzerlik oranı kaçtır?",
+    "sik": [
+     "{{2|5}}",
+     "9",
+     "{{5|2}}"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Küçük üste yazılmış. Önce “büyük” dendi, o üste gelir.",
+     "Fark alınmış. Oran bölmedir: 15 ÷ 6.",
+     null
+    ],
+    "evet": "Evet: {{15|6}} = {{5|2}}."
+   },
+   "yine": [
+    {
+     "yaz": "“Ali’nin parasının Can’ın parasına oranı” dersek Ali üstte olur. İlk duyduğun ad üste, ikinci ad alta."
+    }
+   ],
+   "soru2": {
+    "kok": "Kenarları 5, 7, 9 ve 27, 15, 21 olan üçgenler benzerdir. Küçüğün büyüğe oranı kaçtır?",
+    "sik": [
+     "{{1|3}}",
+     "{{5|27}}",
+     "3"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "En kısa ile en uzun eşlenmiş. Önce sırala: 15, 21, 27.",
+     "Büyük üste yazılmış. Küçük önce söylendi, o üste gelir."
+    ],
+    "evet": "Evet: {{5|15}} = {{1|3}}."
+   }
+  },
+  {
+   "bolum": "Oranla hesap",
+   "baslik": "Bilinmeyen kenar: kaç katı?",
+   "adim": [
+    {
+     "yaz": "ABC ~ DEF. |AB| = 4, |BC| = 6, |DE| = 12. |EF| kaç? Önce şekle yazalım.",
+     "sekil": "<svg viewBox='0 0 320 170'><polygon class='c-dolu' points='57.3,83.0 30.0,123.2 102.9,123.2'/><polygon class='c-dolu2' points='203.4,46.8 151.4,123.2 290.0,123.2'/><text class='c-yazi' x='54.4741' y='75.3119' font-size='15' text-anchor='middle'>A</text><text class='c-yazi' x='17.9334' y='133.027' font-size='15' text-anchor='middle'>B</text><text class='c-yazi' x='115.242' y='132.366' font-size='15' text-anchor='middle'>C</text><text class='c-yazi' x='200.519' y='39.1323' font-size='15' text-anchor='middle'>D</text><text class='c-yazi' x='139.364' y='133.027' font-size='15' text-anchor='middle'>E</text><text class='c-yazi' x='302.311' y='132.366' font-size='15' text-anchor='middle'>F</text><text class='c-yazi' x='33.7011' y='101.204' font-size='14' text-anchor='middle'>4</text><text class='c-yazi' x='66.4656' y='140.09' font-size='14' text-anchor='middle'>6</text><text class='c-yazi' x='164.855' y='81.3567' font-size='14' text-anchor='middle'>12</text><text class='c-yazi' x='220.715' y='140.09' font-size='14' text-anchor='middle'>?</text></svg>"
+    },
+    {
+     "yaz": "İki ucu da belli olan çifti bul: |AB| = 4 ve |DE| = 12. **Anahtar çift** budur."
+    },
+    {
+     "yaz": "Katı bul, ötekine uygula.",
+     "satir": [
+      "12 ÷ 4 = 3 katı",
+      "|EF| = 6 × 3",
+      "|EF| = 18"
+     ]
+    },
+    {
+     "yaz": "Kat virgüllü çıkabilir: 4’ün karşılığı 10, 6’nın karşılığı?",
+     "satir": [
+      "10 ÷ 4 = 2,5 katı",
+      "6 × 2,5 = 15"
+     ]
+    },
+    {
+     "yaz": "Büyükten küçüğe gidiyorsan **bölersin**. Kat 3, büyükteki kenar 21 ise küçükteki?",
+     "satir": [
+      "büyükten küçüğe: böl",
+      "21 ÷ 3 = 7"
+     ]
+    },
+    {
+     "yaz": "Sonuca bak: büyük üçgende aradıysan sayı büyümüş, küçükte aradıysan küçülmüş olmalı."
+    }
+   ],
+   "soru": {
+    "kok": "ABC ~ DEF, |AB| = 5, |DE| = 20, |AC| = 7. |DF| kaçtır?",
+    "sik": [
+     "22",
+     "28",
+     "11"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Fark eklenmiş: 15. Kat bul: 20 ÷ 5.",
+     null,
+     "7’ye 4 eklenmiş. 4 katı demek, 4 ile çarpmak demek."
+    ],
+    "evet": "Evet: 4 katı, 7 × 4 = 28."
+   },
+   "yine": [
+    {
+     "yaz": "Tarif 2 kişilik, sen 6 kişiye yapıyorsun: 3 katı. Un 5 bardaksa 15 bardak olur. Kişi sayısı anahtar çift, un aradığın kenardır."
+    }
+   ],
+   "soru2": {
+    "kok": "Benzer iki üçgende 6’nın karşılığı 9, 8’in karşılığı kaçtır?",
+    "sik": [
+     "11",
+     "12",
+     "16"
+    ],
+    "dogru": 1,
+    "neden": [
+     "3 eklenmiş. Kat bul: 9 ÷ 6 = 1,5.",
+     null,
+     "2 katı alınmış. 9, 6’nın 1,5 katıdır."
+    ],
+    "evet": "Evet: 8 × 1,5 = 12."
+   }
+  },
+  {
+   "bolum": "Oranla hesap",
+   "baslik": "Çapraz çarpma",
+   "adim": [
+    {
+     "yaz": "Kat her zaman güzel çıkmaz. 6’nın karşılığı 8 ise 8 ÷ 6 = 1,33… Yorucu. Bunun için başka bir yol var."
+    },
+    {
+     "yaz": "İki oranı eşit yazarız: {{6|8}} = {{9|x}}. Buna **orantı** denir. x, bilmediğimiz kenar."
+    },
+    {
+     "yaz": "Eşit iki kesirde **çapraz** çarpımlar eşittir. Bildiğin kesirle dene: {{1|2}} = {{3|6}}. 1 × 6 = 6 ve 2 × 3 = 6.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-dolu' x='70' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='120' y='26.5' font-size='14' text-anchor='middle'>çapraz</text><rect class='c-dolu' x='170' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='210' y='26.5' font-size='14' text-anchor='middle'>sonuç</text><rect class='c-cizgi' x='70' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='120' y='56.5' font-size='14' text-anchor='middle'>1 × 6</text><rect class='c-cizgi' x='170' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='210' y='56.5' font-size='14' text-anchor='middle'>6</text><rect class='c-cizgi' x='70' y='66' width='100' height='30' rx='0'/><text class='c-yazi' x='120' y='86.5' font-size='14' text-anchor='middle'>2 × 3</text><rect class='c-cizgi' x='170' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='210' y='86.5' font-size='14' text-anchor='middle'>6</text></svg>"
+    },
+    {
+     "yaz": "Şimdi {{6|8}} = {{9|x}} için:",
+     "satir": [
+      "6 × x = 8 × 9",
+      "6x = 72",
+      "72 ÷ 6 = 12",
+      "x = 12"
+     ]
+    },
+    {
+     "yaz": "6x, “6 tane x” demektir. Bir tanesini bulmak için 6’ya böldük."
+    },
+    {
+     "yaz": "Yazarken düzen önemli: iki kesirde de **üstte aynı üçgen**, altta öteki üçgen olsun. Karışırsa sonuç bozulur."
+    },
+    {
+     "yaz": "Kontrol et.",
+     "satir": [
+      "{{6|8}} = {{3|4}}",
+      "{{9|12}} = {{3|4}}",
+      "eşit, doğru"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "{{4|6}} = {{10|x}} ise x kaçtır?",
+    "sik": [
+     "12",
+     "60",
+     "15"
+    ],
+    "dogru": 2,
+    "neden": [
+     "4’ten 10’a 6 arttı diye 6 eklenmiş. Farka değil orana bak, çapraz çarp.",
+     "Çapraz çarpım bulunmuş. Bir de 4’e böl.",
+     null
+    ],
+    "evet": "Evet: 4x = 60, x = 15."
+   },
+   "yine": [
+    {
+     "yaz": "Üç simit 24 lira ise beş simit kaç lira? {{3|24}} = {{5|x}}. Üstte simitler, altta liralar."
+    },
+    {
+     "yaz": "Çapraz çarp.",
+     "satir": [
+      "3x = 24 × 5 = 120",
+      "x = 40 lira"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "{{x|12}} = {{5|15}} ise x kaçtır?",
+    "sik": [
+     "4",
+     "60",
+     "36"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Yalnız çarpım bulunmuş. 15x = 60, 15’e de böl.",
+     "Yanlış çift çarpılmış: 12 × 15. Çaprazdakiler x ile 15 ve 12 ile 5."
+    ],
+    "evet": "Evet: 15x = 60, x = 4."
+   }
+  },
+  {
+   "bolum": "Oranla hesap",
+   "baslik": "Çevre de aynı katla büyür",
+   "adim": [
+    {
+     "yaz": "Kenarları 3, 4, 5 olan üçgenin çevresi 12. Her kenarı 2 katına çıkaralım: 6, 8, 10. Çevre 24."
+    },
+    {
+     "yaz": "Her kenar 2 katı olunca toplamları da **2 katı** oldu. Çevre, kenarlarla aynı oranda büyür.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='50' y='6' width='130' height='30' rx='0'/><text class='c-yazi' x='115' y='26.5' font-size='14' text-anchor='middle'>kenarlar</text><rect class='c-dolu' x='180' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='225' y='26.5' font-size='14' text-anchor='middle'>çevre</text><rect class='c-cizgi' x='50' y='36' width='130' height='30' rx='0'/><text class='c-yazi' x='115' y='56.5' font-size='14' text-anchor='middle'>3, 4, 5</text><rect class='c-cizgi' x='180' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='225' y='56.5' font-size='14' text-anchor='middle'>12</text><rect class='c-cizgi' x='50' y='66' width='130' height='30' rx='0'/><text class='c-yazi' x='115' y='86.5' font-size='14' text-anchor='middle'>6, 8, 10</text><rect class='c-cizgi' x='180' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='225' y='86.5' font-size='14' text-anchor='middle'>24</text><rect class='c-cizgi' x='50' y='96' width='130' height='30' rx='0'/><text class='c-yazi' x='115' y='116.5' font-size='14' text-anchor='middle'>9, 12, 15</text><rect class='c-cizgi' x='180' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='225' y='116.5' font-size='14' text-anchor='middle'>36</text></svg>"
+    },
+    {
+     "yaz": "Kenarları 4, 6, 9 olan üçgene benzer üçgenin en kısa kenarı 20. Çevresi?",
+     "satir": [
+      "20 ÷ 4 = 5 katı",
+      "küçük çevre: 4 + 6 + 9 = 19",
+      "19 × 5 = 95"
+     ]
+    },
+    {
+     "yaz": "Dörtgende de böyle: ABCD ~ KLMN, |AB| = 9, |KL| = 6, ABCD’nin çevresi 60.",
+     "satir": [
+      "oran {{6|9}} = {{2|3}}",
+      "60’ın üçte biri 20",
+      "üçte ikisi 40: çevre 40"
+     ]
+    },
+    {
+     "yaz": "Bütün kenarları tek tek bulmana gerek kalmadı. Çevreyi doğrudan katla çarptın."
+    }
+   ],
+   "soru": {
+    "kok": "Kenarları 2, 5, 6 olan üçgene benzer üçgenin en kısa kenarı 8. Çevresi kaçtır?",
+    "sik": [
+     "52",
+     "13",
+     "31"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Bu küçük üçgenin çevresi. 8 ÷ 2 = 4 katını al.",
+     "Her kenara 6 eklenmiş. Kat bul ve çarp."
+    ],
+    "evet": "Evet: 4 katı, 13 × 4 = 52."
+   },
+   "yine": [
+    {
+     "yaz": "Bir oda küçük, bir oda aynı biçimde 3 kat büyük. Duvar dibinden yürüyüşün de 3 kat uzun sürer."
+    }
+   ],
+   "soru2": {
+    "kok": "Benzer iki dörtgende karşılıklı kenarlar 4 ve 12. Büyüğün çevresi 90 ise küçüğün çevresi kaçtır?",
+    "sik": [
+     "82",
+     "30",
+     "270"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Fark çıkarılmış: 90 − 8. Çevre 3’e bölünür.",
+     null,
+     "3 ile çarpılmış. Küçüğe gidiyorsun, böl."
+    ],
+    "evet": "Evet: 90 ÷ 3 = 30."
+   }
+  },
+  {
+   "bolum": "Oranla hesap",
+   "baslik": "Alan aynı katla büyümez",
+   "adim": [
+    {
+     "yaz": "Bir tuzak: kenarlar 2 katı olunca **alan** da 2 katı olur mu? Sayalım."
+    },
+    {
+     "yaz": "3’e 2’lik dikdörtgende 6 kare var. Kenarları 2 katı: 6’ya 4. İçinde 24 kare var.",
+     "sekil": "<svg viewBox='0 0 320 120'><rect class='c-dolu' x='24' y='48' width='20' height='20' rx='0'/><rect class='c-dolu' x='24' y='68' width='20' height='20' rx='0'/><rect class='c-dolu' x='44' y='48' width='20' height='20' rx='0'/><rect class='c-dolu' x='44' y='68' width='20' height='20' rx='0'/><rect class='c-dolu' x='64' y='48' width='20' height='20' rx='0'/><rect class='c-dolu' x='64' y='68' width='20' height='20' rx='0'/><rect class='c-dolu2' x='130' y='8' width='20' height='20' rx='0'/><rect class='c-dolu2' x='130' y='28' width='20' height='20' rx='0'/><rect class='c-dolu2' x='130' y='48' width='20' height='20' rx='0'/><rect class='c-dolu2' x='130' y='68' width='20' height='20' rx='0'/><rect class='c-dolu2' x='150' y='8' width='20' height='20' rx='0'/><rect class='c-dolu2' x='150' y='28' width='20' height='20' rx='0'/><rect class='c-dolu2' x='150' y='48' width='20' height='20' rx='0'/><rect class='c-dolu2' x='150' y='68' width='20' height='20' rx='0'/><rect class='c-dolu2' x='170' y='8' width='20' height='20' rx='0'/><rect class='c-dolu2' x='170' y='28' width='20' height='20' rx='0'/><rect class='c-dolu2' x='170' y='48' width='20' height='20' rx='0'/><rect class='c-dolu2' x='170' y='68' width='20' height='20' rx='0'/><rect class='c-dolu2' x='190' y='8' width='20' height='20' rx='0'/><rect class='c-dolu2' x='190' y='28' width='20' height='20' rx='0'/><rect class='c-dolu2' x='190' y='48' width='20' height='20' rx='0'/><rect class='c-dolu2' x='190' y='68' width='20' height='20' rx='0'/><rect class='c-dolu2' x='210' y='8' width='20' height='20' rx='0'/><rect class='c-dolu2' x='210' y='28' width='20' height='20' rx='0'/><rect class='c-dolu2' x='210' y='48' width='20' height='20' rx='0'/><rect class='c-dolu2' x='210' y='68' width='20' height='20' rx='0'/><rect class='c-dolu2' x='230' y='8' width='20' height='20' rx='0'/><rect class='c-dolu2' x='230' y='28' width='20' height='20' rx='0'/><rect class='c-dolu2' x='230' y='48' width='20' height='20' rx='0'/><rect class='c-dolu2' x='230' y='68' width='20' height='20' rx='0'/><text class='c-yazi' x='54' y='110' font-size='14' text-anchor='middle'>6 kare</text><text class='c-yazi' x='190' y='110' font-size='14' text-anchor='middle'>24 kare</text></svg>"
+    },
+    {
+     "yaz": "24, 6’nın **4 katı**. Çünkü hem en 2 katına, hem boy 2 katına çıktı: 2 × 2 = 4."
+    },
+    {
+     "yaz": "Demek ki kenar oranı alana doğrudan uygulanmaz."
+    },
+    {
+     "yaz": "Şaşırmamanın yolu: önce **yeni kenarları bul**, sonra alanı baştan hesapla."
+    },
+    {
+     "yaz": "Dik kenarları 3 ve 4 olan dik üçgen 3 katına büyüdü. Yeni alan?",
+     "satir": [
+      "yeni kenarlar: 9 ve 12",
+      "üçgenin alanı: taban × yükseklik ÷ 2",
+      "9 × 12 ÷ 2 = 54"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Kenarı 5 cm olan kare 2 katına büyütülüyor. Yeni alanı kaç santimetrekaredir?",
+    "sik": [
+     "50",
+     "40",
+     "100"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Eski alan 25, 2 ile çarpılmış. Önce yeni kenarı bul: 10.",
+     "Bu yeni karenin çevresi. Alan için kenarı kendisiyle çarp.",
+     null
+    ],
+    "evet": "Evet: yeni kenar 10, 10 × 10 = 100."
+   },
+   "yine": [
+    {
+     "yaz": "Bir karonun yanına bir karo koyunca eni 2 katı olur. Boyu da 2 katı olsun diye üstüne bir sıra daha koyarsın. Toplam 4 karo.",
+     "sekil": "<svg viewBox='0 0 320 76'><rect class='c-dolu' x='60' y='34' width='34' height='34' rx='0'/><rect class='c-dolu2' x='180' y='0' width='34' height='34' rx='0'/><rect class='c-dolu2' x='180' y='34' width='34' height='34' rx='0'/><rect class='c-dolu2' x='214' y='0' width='34' height='34' rx='0'/><rect class='c-dolu2' x='214' y='34' width='34' height='34' rx='0'/></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "2’ye 3’lük dikdörtgenin kenarları 3 katına çıkıyor. Yeni alan kaçtır?",
+    "sik": [
+     "18",
+     "30",
+     "54"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Eski alan 6, 3 ile çarpılmış. Yeni kenarlar 6 ve 9.",
+     "Bu yeni dikdörtgenin çevresi. Alan için 6 × 9 yap.",
+     null
+    ],
+    "evet": "Evet: 6 × 9 = 54."
+   }
+  },
+  {
+   "bolum": "Oranla hesap",
+   "baslik": "Art arda büyütme ve küçültme",
+   "adim": [
+    {
+     "yaz": "Fotokopi makinesinde yüzde seçilir. **Yüzde**, 100 parçadan kaçı demektir. %100 aynı boy, %200 iki katı, %50 yarısı."
+    },
+    {
+     "yaz": "Yüzdeyi 100’e bölersen katı bulursun.",
+     "sekil": "<svg viewBox='0 0 320 162'><rect class='c-dolu' x='70' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='115' y='26.5' font-size='14' text-anchor='middle'>ayar</text><rect class='c-dolu' x='160' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='205' y='26.5' font-size='14' text-anchor='middle'>kat</text><rect class='c-cizgi' x='70' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='115' y='56.5' font-size='14' text-anchor='middle'>%150</text><rect class='c-cizgi' x='160' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='205' y='56.5' font-size='14' text-anchor='middle'>1,5</text><rect class='c-cizgi' x='70' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='115' y='86.5' font-size='14' text-anchor='middle'>%120</text><rect class='c-cizgi' x='160' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='205' y='86.5' font-size='14' text-anchor='middle'>1,2</text><rect class='c-cizgi' x='70' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='115' y='116.5' font-size='14' text-anchor='middle'>%80</text><rect class='c-cizgi' x='160' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='205' y='116.5' font-size='14' text-anchor='middle'>0,8</text><rect class='c-cizgi' x='70' y='126' width='90' height='30' rx='0'/><text class='c-yazi' x='115' y='146.5' font-size='14' text-anchor='middle'>%50</text><rect class='c-cizgi' x='160' y='126' width='90' height='30' rx='0'/><text class='c-yazi' x='205' y='146.5' font-size='14' text-anchor='middle'>0,5</text></svg>"
+    },
+    {
+     "yaz": "10 cm’lik kenar önce %150, sonra %80 basılıyor.",
+     "satir": [
+      "10 × 1,5 = 15",
+      "ikinci baskı 15’ten başlar",
+      "15 × 0,8 = 12 cm"
+     ]
+    },
+    {
+     "yaz": "%50 büyüttüm, %20 küçülttüm, demek ki %30 büyüdü deme. İkinci iş, **yeni boya** uygulanır. 10, 13 değil 12 oldu."
+    },
+    {
+     "yaz": "Katları tek seferde birleştirebilirsin.",
+     "satir": [
+      "1,5 × 0,8 = 1,2",
+      "10 × 1,2 = 12",
+      "çevre de 1,2 katı olur"
+     ]
+    },
+    {
+     "yaz": "Aynı oran tekrarlanabilir: 27 → 18 → ?",
+     "satir": [
+      "18 ÷ 27 = {{2|3}}",
+      "18’in üçte ikisi: 12"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "20 cm’lik kenar önce %50, sonra %200 ayarıyla basılıyor. Son boyu kaç santimetredir?",
+    "sik": [
+     "20",
+     "50",
+     "40"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Yüzdeler ayrı ayrı 20’ye uygulanıp toplanmış. İkinci iş yeni boydan başlar.",
+     "İlk baskı atlanmış. Önce 20 × 0,5 = 10."
+    ],
+    "evet": "Evet: 20, 10, 20."
+   },
+   "yine": [
+    {
+     "yaz": "100 liralık mont önce 150 lira oldu, sonra %20 indi. İndirim 150’den yapılır: 30 lira. Son fiyat 120, 130 değil."
+    }
+   ],
+   "soru2": {
+    "kok": "40 cm’lik kenar %120, sonra yine %50 ile basılıyor. Son boyu kaç santimetredir?",
+    "sik": [
+     "28",
+     "24",
+     "48"
+    ],
+    "dogru": 1,
+    "neden": [
+     "%20 artıp %50 azaldı, %30 azaldı sanılmış. Sırayla çarp.",
+     null,
+     "Yalnız ilk baskı yapılmış. 48’in yarısını al."
+    ],
+    "evet": "Evet: 48, sonra 24."
+   }
+  },
+  {
+   "bolum": "Benzer üçgeni bulmak",
+   "baslik": "Eşit açıları tanımak",
+   "adim": [
+    {
+     "yaz": "Soruda “benzerdir” denmeyebilir. Benzerliği **açılardan** sen görürsün. Hangi açılar eşit olur, bakalım."
+    },
+    {
+     "yaz": "**Paralel** çizgiler tren rayı gibidir, uzasalar da kesişmezler. İşareti //. Üçüncü bir çizgi ikisini de aynı eğimle keser.",
+     "sekil": "<svg viewBox='0 0 320 156'><line class='c-cizgi' x1='40' y1='40' x2='280' y2='40'/><line class='c-cizgi' x1='40' y1='110' x2='280' y2='110'/><line class='c-cizgi' x1='214' y1='8' x2='104' y2='146'/><path class='c-vurgu' d='M204.5 40.0 A16 16 0 0 0 198.5 27.5'/><text class='c-yazi' x='217.599' y='30.529' font-size='13' text-anchor='middle'>50°</text><path class='c-vurgu' d='M148.7 110.0 A16 16 0 0 0 142.7 97.5'/><text class='c-yazi' x='161.802' y='100.529' font-size='13' text-anchor='middle'>50°</text><text class='c-yazi' x='56' y='32' font-size='13' text-anchor='middle'>paralel</text><text class='c-yazi' x='56' y='102' font-size='13' text-anchor='middle'>paralel</text></svg>"
+    },
+    {
+     "yaz": "Aynı yöne bakan bu iki açı eşittir. Adları **yöndeş açılar**."
+    },
+    {
+     "yaz": "İki çizgi çarpı gibi kesişirse **karşı karşıya** duran açılar eşittir. Adları **ters açılar**.",
+     "sekil": "<svg viewBox='0 0 320 120'><line class='c-cizgi' x1='60' y1='20' x2='260' y2='100'/><line class='c-cizgi' x1='60' y1='100' x2='260' y2='20'/><path class='c-vurgu' d='M141.4 52.6 A20 20 0 0 0 141.4 67.4'/><text class='c-yazi' x='125.47' y='64.55' font-size='13' text-anchor='middle'>44°</text><path class='c-vurgu' d='M178.6 52.6 A20 20 0 0 1 178.6 67.4'/><text class='c-yazi' x='194.53' y='64.55' font-size='13' text-anchor='middle'>44°</text></svg>"
+    },
+    {
+     "yaz": "Birlikte: iki doğru kesişiyor, açılardan biri 65°. Karşısındaki kaç?",
+     "satir": [
+      "karşı karşıya: ters açılar",
+      "ters açılar eşit",
+      "65°"
+     ]
+    },
+    {
+     "yaz": "Bir de **ortak açı** var. İki üçgen aynı köşeyi paylaşıyorsa o açı ikisinde de aynıdır."
+    }
+   ],
+   "soru": {
+    "kok": "Kesişen iki doğruda bir açı 35°. Tam karşısındaki açı kaç derecedir?",
+    "sik": [
+     "145°",
+     "35°",
+     "55°"
+    ],
+    "dogru": 1,
+    "neden": [
+     "145° yanındaki açıdır. Tam karşıdaki, ters açıdır.",
+     null,
+     "90’a tamamlanmış. Ters açılar birbirine eşittir."
+    ],
+    "evet": "Evet: ters açılar eşittir."
+   },
+   "yine": [
+    {
+     "yaz": "Makası aç. Kolların arasındaki açı ile uçların arasındaki açı aynı anda açılır, aynı anda kapanır. Bunlar ters açılardır."
+    }
+   ],
+   "soru2": {
+    "kok": "Paralel iki doğruyu bir doğru kesiyor. Üsttekinde sağ üst açı 70° ise alttakinde sağ üst açı kaçtır?",
+    "sik": [
+     "110°",
+     "20°",
+     "70°"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Bu yandaki açıdır. Aynı yöne bakanlar yöndeştir.",
+     "90’a tamamlanmış. Yöndeş açılar eşittir.",
+     null
+    ],
+    "evet": "Evet: yöndeş açılar eşit."
+   }
+  },
+  {
+   "bolum": "Benzer üçgeni bulmak",
+   "baslik": "İki açı yeter",
+   "adim": [
+    {
+     "yaz": "Bir üçgende 50° ve 60° var. Başka bir üçgende de 50° ve 60° var. Üçüncü açılar?"
+    },
+    {
+     "yaz": "Hesaplayalım.",
+     "satir": [
+      "180 − 50 − 60 = 70",
+      "ikisinde de 70°",
+      "üç açı da aynı"
+     ]
+    },
+    {
+     "yaz": "Üç açısı aynı olan üçgenlerin **biçimi aynıdır**. Yani benzerdirler.",
+     "sekil": "<svg viewBox='0 0 320 160'><polygon class='c-dolu' points='64.2,72.0 30.0,125.1 108.9,125.1'/><polygon class='c-dolu2' points='213.9,34.9 155.9,125.1 290.0,125.1'/><path class='c-vurgu' d='M36.5 115.0 A12 12 0 0 1 42.0 125.1'/><path class='c-vurgu' d='M162.3 115.0 A12 12 0 0 1 167.9 125.1'/><path class='c-vurgu' d='M99.9 114.4 A14 14 0 0 0 94.9 125.1'/><path class='c-vurgu' d='M281.0 114.4 A14 14 0 0 0 276.0 125.1'/></svg>"
+    },
+    {
+     "yaz": "Kural: iki üçgenin **ikişer açısı** eşitse üçgenler benzerdir. Kenarlara bakmadan söyleyebilirsin."
+    },
+    {
+     "yaz": "Dik üçgenlerde daha rahat: 90° zaten ortak bilgi. **Bir açı daha** eşitse yeter."
+    },
+    {
+     "yaz": "Birlikte: biri 90° ve 35°, öteki 90° ve 55°. Benzer mi?",
+     "satir": [
+      "ilkinin üçüncüsü: 180 − 90 − 35 = 55",
+      "ikisi de 90, 55, 35",
+      "benzer"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Açıları 40° ve 80° olan üçgen hangisine benzerdir?",
+    "sik": [
+     "Açıları 60° ve 80° olan",
+     "Açıları 40° ve 70° olan",
+     "Açıları 80° ve 50° olan"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Bunun üçüncüsü 70°. İlkinin açıları 40, 80, 60.",
+     "Bunun üçüncüsü 50°. İlkinin açıları 40, 80, 60."
+    ],
+    "evet": "Evet: ikisinde de 40, 60, 80 var."
+   },
+   "yine": [
+    {
+     "yaz": "Parmak izi gibi düşün. Üç açı, üçgenin biçiminin izidir. İki açı eşleşirse üçüncüsü kendiliğinden eşleşir, çünkü toplam hep 180."
+    }
+   ],
+   "soru2": {
+    "kok": "İki dik üçgenin birer açısı da 25°. Bu üçgenler için hangisi doğrudur?",
+    "sik": [
+     "Benzerdir",
+     "Kesinlikle eştir",
+     "Benzer değildir"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Açılar biçimi söyler, boyu söylemez. Biri büyük olabilir.",
+     "90 ve 25 ikisinde de var. İki açı eşit."
+    ],
+    "evet": "Evet: 90° ve 25° ortak, iki açı yeter."
+   }
+  },
+  {
+   "bolum": "Benzer üçgeni bulmak",
+   "baslik": "Üçgenin içinde paralel çizgi",
+   "adim": [
+    {
+     "yaz": "ABC üçgeninde [BC]’ye paralel [DE] çizgisi var. Tepede küçük bir üçgen ayrıldı: ADE.",
+     "sekil": "<svg viewBox='0 0 320 190'><polygon class='c-dolu' points='134.4,26.0 71.3,164.0 248.7,164.0'/><polygon class='c-dolu2' points='134.4,26.0 102.8,95.0 191.5,95.0'/><text class='c-yazi' x='108.279' y='60.6819' font-size='14' text-anchor='middle'>3</text><text class='c-yazi' x='76.7363' y='129.682' font-size='14' text-anchor='middle'>3</text><text class='c-yazi' x='147.186' y='111.9' font-size='14' text-anchor='middle'>4</text><text class='c-yazi' x='160' y='180.9' font-size='14' text-anchor='middle'>?</text><text class='c-yazi' x='134.371' y='18' font-size='15' text-anchor='middle'>A</text><text class='c-yazi' x='59.2857' y='173' font-size='15' text-anchor='middle'>B</text><text class='c-yazi' x='260.714' y='173' font-size='15' text-anchor='middle'>C</text><text class='c-yazi' x='89.8286' y='100' font-size='15' text-anchor='middle'>D</text><text class='c-yazi' x='204.543' y='100' font-size='15' text-anchor='middle'>E</text></svg>"
+    },
+    {
+     "yaz": "A açısı iki üçgende de **ortak**. D açısı ile B açısı **yöndeş**, eşit. İki açı yetti: ADE ~ ABC."
+    },
+    {
+     "yaz": "Şimdi iki üçgeni ayır, yan yana düşün. Küçüğün sol kenarı |AD| = 3. Büyüğün sol kenarı **tamamı**: 3 + 3 = 6."
+    },
+    {
+     "yaz": "Kat bul, uygula.",
+     "satir": [
+      "|AB| ÷ |AD| = 6 ÷ 3 = 2 katı",
+      "|BC| = 4 × 2",
+      "|BC| = 8"
+     ]
+    },
+    {
+     "yaz": "Eşleşmeler hep aynı.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='70' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='115' y='26.5' font-size='14' text-anchor='middle'>küçük</text><rect class='c-dolu' x='160' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='205' y='26.5' font-size='14' text-anchor='middle'>büyük</text><rect class='c-cizgi' x='70' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='115' y='56.5' font-size='14' text-anchor='middle'>AD</text><rect class='c-cizgi' x='160' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='205' y='56.5' font-size='14' text-anchor='middle'>AB</text><rect class='c-cizgi' x='70' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='115' y='86.5' font-size='14' text-anchor='middle'>AE</text><rect class='c-cizgi' x='160' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='205' y='86.5' font-size='14' text-anchor='middle'>AC</text><rect class='c-cizgi' x='70' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='115' y='116.5' font-size='14' text-anchor='middle'>DE</text><rect class='c-cizgi' x='160' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='205' y='116.5' font-size='14' text-anchor='middle'>BC</text></svg>"
+    },
+    {
+     "yaz": "Paralellik yoksa bu yol çalışmaz. Soruda // işaretini ya da “paralel” sözünü ara."
+    }
+   ],
+   "soru": {
+    "kok": "[DE] // [BC], |AD| = 5, |AB| = 15, |DE| = 6. |BC| kaçtır?",
+    "sik": [
+     "16",
+     "18",
+     "12"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Fark eklenmiş: 10. Kat bul: 15 ÷ 5.",
+     null,
+     "2 katı alınmış. |AB| zaten bütün: 15 ÷ 5 = 3 katı."
+    ],
+    "evet": "Evet: 3 katı, 6 × 3 = 18."
+   },
+   "yine": [
+    {
+     "yaz": "Açık bir merdiveni yandan düşün. Ayakların arasındaki kısa çıta tepeye yakın, uzun çıta aşağıda. Tepeden 2 kat uzaktaki çıta 2 kat uzundur."
+    }
+   ],
+   "soru2": {
+    "kok": "[DE] // [BC], |AE| = 4, |AC| = 16, |AD| = 3. |AB| kaçtır?",
+    "sik": [
+     "15",
+     "7",
+     "12"
+    ],
+    "dogru": 2,
+    "neden": [
+     "12 eklenmiş. Kat bul: 16 ÷ 4 = 4.",
+     "4 eklenmiş. 4 katı, 4 ile çarpmaktır.",
+     null
+    ],
+    "evet": "Evet: 4 katı, 3 × 4 = 12."
+   }
+  },
+  {
+   "bolum": "Benzer üçgeni bulmak",
+   "baslik": "Tuzak: alttaki parça, kenarın tamamı değil",
+   "adim": [
+    {
+     "yaz": "En çok yanlış burada yapılır. |AD| = 4, |DB| = 6, |DE| = 6 verilmiş.",
+     "sekil": "<svg viewBox='0 0 320 190'><polygon class='c-dolu' points='134.4,26.0 71.3,164.0 248.7,164.0'/><polygon class='c-dolu2' points='134.4,26.0 109.1,81.2 180.1,81.2'/><text class='c-yazi' x='111.433' y='53.7819' font-size='14' text-anchor='middle'>4</text><text class='c-yazi' x='79.8906' y='122.782' font-size='14' text-anchor='middle'>6</text><text class='c-yazi' x='144.623' y='98.1' font-size='14' text-anchor='middle'>6</text><text class='c-yazi' x='160' y='180.9' font-size='14' text-anchor='middle'>?</text><text class='c-yazi' x='134.371' y='18' font-size='15' text-anchor='middle'>A</text><text class='c-yazi' x='59.2857' y='173' font-size='15' text-anchor='middle'>B</text><text class='c-yazi' x='260.714' y='173' font-size='15' text-anchor='middle'>C</text><text class='c-yazi' x='96.1371' y='86.2' font-size='15' text-anchor='middle'>D</text><text class='c-yazi' x='193.109' y='86.2' font-size='15' text-anchor='middle'>E</text></svg>"
+    },
+    {
+     "yaz": "6, büyük üçgenin kenarı **değildir**. Yalnız alttaki parçadır. Büyük üçgenin kenarı tepeden tabana kadar gider."
+    },
+    {
+     "yaz": "Önce **bütünü** bul.",
+     "satir": [
+      "|AB| = 4 + 6 = 10",
+      "{{4|10}} = {{6|x}}",
+      "4x = 60",
+      "x = 15"
+     ]
+    },
+    {
+     "yaz": "Tersi de sorulur: |AD| = 9, |AB| = 12, |AC| = 20. |EC| kaç?",
+     "satir": [
+      "{{9|12}} = {{3|4}}",
+      "|AE| = 20’nin dörtte üçü = 15",
+      "|EC| = 20 − 15 = 5"
+     ]
+    },
+    {
+     "yaz": "Rampada da öyle: yüksekliği, rampanın **yere değen ucundan** ölçülen uzunlukla karşılaştır."
+    },
+    {
+     "yaz": "Kendine sor: “Ölçtüğüm iki uzunluk da **aynı köşeden** mi başlıyor?”"
+    }
+   ],
+   "soru": {
+    "kok": "[DE] // [BC], |AD| = 2, |DB| = 6, |DE| = 3. |BC| kaçtır?",
+    "sik": [
+     "9",
+     "7",
+     "12"
+    ],
+    "dogru": 2,
+    "neden": [
+     "{{2|6}} kullanılmış. 6 alt parça; bütün 2 + 6 = 8.",
+     "4 eklenmiş gibi. Bütün 8, 8 ÷ 2 = 4 **katı**.",
+     null
+    ],
+    "evet": "Evet: 4 katı, 3 × 4 = 12."
+   },
+   "yine": [
+    {
+     "yaz": "Küçük üçgeni ve büyük üçgeni ayrı ayrı çiz. Büyüğün üstüne kendi kenarını yaz: 4 + 6 = 10. Alt parça diye bir kenar artık yok.",
+     "sekil": "<svg viewBox='0 0 320 170'><polygon class='c-dolu' points='46.2,82.7 30.0,128.5 102.9,128.5'/><polygon class='c-dolu2' points='182.2,41.5 151.4,128.5 290.0,128.5'/><text class='c-yazi' x='27.8295' y='106.896' font-size='14' text-anchor='middle'>4</text><text class='c-yazi' x='66.4656' y='145.448' font-size='14' text-anchor='middle'>6</text><text class='c-yazi' x='153.193' y='85.0797' font-size='14' text-anchor='middle'>10</text><text class='c-yazi' x='220.715' y='145.448' font-size='14' text-anchor='middle'>x</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Yere değen ucundan 2 m ileride rampanın yüksekliği 40 cm. Rampa 10 m uzunlukta. En yüksek yeri kaç santimetredir?",
+    "sik": [
+     "200",
+     "160",
+     "400"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Kalan 8 metre kullanılmış. Uçtan ölçülen bütün uzunluk 10.",
+     "10 ile çarpılmış. 40 cm, 1 metrede değil 2 metrede oluştu."
+    ],
+    "evet": "Evet: 10 ÷ 2 = 5 katı, 40 × 5 = 200."
+   }
+  },
+  {
+   "bolum": "Benzer üçgeni bulmak",
+   "baslik": "Bütün de bilinmiyorsa",
+   "adim": [
+    {
+     "yaz": "Lamba 6 m, çocuk 1,5 m, aralarında 9 m var. Çocuğun gölgesi g metre. g kaç?",
+     "sekil": "<svg viewBox='0 0 320 170'><line class='c-cizgi' x1='42' y1='26' x2='42' y2='144'/><line class='c-cizgi' x1='42' y1='144' x2='278' y2='144'/><line class='c-ince' x1='42' y1='26' x2='278' y2='144'/><line class='c-vurgu' x1='219' y1='114.5' x2='219' y2='144'/><path class='c-cizgi' d='M42.0 136.0 L50.0 136.0 L50.0 144.0'/><text class='c-yazi' x='25.66' y='89.9' font-size='14' text-anchor='middle'>6 m</text><text class='c-yazi' x='130.5' y='160.9' font-size='14' text-anchor='middle'>9 m</text><text class='c-yazi' x='248.5' y='160.9' font-size='14' text-anchor='middle'>g</text><text class='c-yazi' x='195' y='132.5' font-size='13' text-anchor='middle'>1,5 m</text><text class='c-yazi' x='70' y='27' font-size='13' text-anchor='middle'>lamba</text></svg>"
+    },
+    {
+     "yaz": "Lamba ve çocuk yere dik, yani paralel. Gölgenin ucundaki açı ortak. Küçük üçgen: çocuk ve gölgesi. Büyük üçgen: lamba ve yerin **tamamı**."
+    },
+    {
+     "yaz": "Büyüğün yerdeki kenarı, uçtan lambaya kadardır: **g + 9**. 9 değil."
+    },
+    {
+     "yaz": "Oranı boylardan bul.",
+     "satir": [
+      "6 ÷ 1,5 = 4 katı",
+      "yani g + 9, g’nin 4 katı",
+      "g + 9 = 4g"
+     ]
+    },
+    {
+     "yaz": "Çöz. 4g’nin içinde bir g zaten var.",
+     "satir": [
+      "9 = 4g − g",
+      "9 = 3g",
+      "g = 3 metre"
+     ]
+    },
+    {
+     "yaz": "Kontrol: gölge 3, bütün 3 + 9 = 12. 12 ÷ 3 = 4 katı. Tuttu."
+    }
+   ],
+   "soru": {
+    "kok": "Lamba 6 m, çocuk 2 m, aralarında 8 m var. Gölge g ise hangi eşitlik doğrudur?",
+    "sik": [
+     "8 = 3g",
+     "g + 8 = 3g",
+     "g + 8 = 4g"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Büyük üçgenin kenarı 8 değil, gölgeyle birlikte g + 8.",
+     null,
+     "4 fark: 6 − 2. Kat bul: 6 ÷ 2."
+    ],
+    "evet": "Evet: 3 katı ve bütün g + 8."
+   },
+   "yine": [
+    {
+     "yaz": "Şerit çiz. Büyük kenar 4 eş parça, küçüğü bunun 1 parçası. Kalan 3 parça 9 metre. Bir parça 3 metre.",
+     "sekil": "<svg viewBox='0 0 320 76'><rect class='c-dolu2' x='40' y='8' width='60' height='30' rx='0'/><rect class='c-dolu' x='100' y='8' width='60' height='30' rx='0'/><rect class='c-dolu' x='160' y='8' width='60' height='30' rx='0'/><rect class='c-dolu' x='220' y='8' width='60' height='30' rx='0'/><text class='c-yazi' x='70' y='28' font-size='15' text-anchor='middle'>g</text><text class='c-yazi' x='190' y='60' font-size='14' text-anchor='middle'>3 parça = 9 m</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "g + 10 = 6g ise g kaçtır?",
+    "sik": [
+     "10",
+     "2",
+     "5"
+    ],
+    "dogru": 1,
+    "neden": [
+     "g’ler toplanmamış. 6g’den bir g çıkar: 5g = 10.",
+     null,
+     "5, kalan g sayısıdır. 10’u ona böl."
+    ],
+    "evet": "Evet: 5g = 10, g = 2."
+   }
+  },
+  {
+   "bolum": "Benzer üçgeni bulmak",
+   "baslik": "Çarpı biçimi",
+   "adim": [
+    {
+     "yaz": "[AB] // [CD] ve uçlar çaprazlama bağlanmış. Ortada O noktasında kesişiyorlar. Kelebeğe benziyor.",
+     "sekil": "<svg viewBox='0 0 320 190'><polygon class='c-dolu' points='79.6,28.0 240.4,28.0 160.0,108.4'/><polygon class='c-dolu2' points='106.4,162.0 213.6,162.0 160.0,108.4'/><text class='c-yazi' x='160' y='20.9' font-size='14' text-anchor='middle'>6</text><text class='c-yazi' x='160' y='178.9' font-size='14' text-anchor='middle'>4</text><text class='c-yazi' x='67.6' y='29' font-size='15' text-anchor='middle'>A</text><text class='c-yazi' x='252.4' y='29' font-size='15' text-anchor='middle'>B</text><text class='c-yazi' x='94.4' y='171' font-size='15' text-anchor='middle'>C</text><text class='c-yazi' x='225.6' y='171' font-size='15' text-anchor='middle'>D</text><text class='c-yazi' x='175' y='113.4' font-size='15' text-anchor='middle'>O</text></svg>"
+    },
+    {
+     "yaz": "O’daki açılar **ters açı**, eşit. Paralellik yüzünden A açısı ile D açısı da eşittir. Üstteki ve alttaki üçgen benzerdir."
+    },
+    {
+     "yaz": "Eşler **çaprazdır**. A’nın eşi, [AD] çizgisinin öbür ucundaki D’dir. B’nin eşi de C. Yani OAB ~ ODC."
+    },
+    {
+     "yaz": "Kenarlar: [AB] ile [DC], [OA] ile [OD], [OB] ile [OC] eşleşir.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='70' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='115' y='26.5' font-size='14' text-anchor='middle'>üst</text><rect class='c-dolu' x='160' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='205' y='26.5' font-size='14' text-anchor='middle'>alt</text><rect class='c-cizgi' x='70' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='115' y='56.5' font-size='14' text-anchor='middle'>[AB]</text><rect class='c-cizgi' x='160' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='205' y='56.5' font-size='14' text-anchor='middle'>[DC]</text><rect class='c-cizgi' x='70' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='115' y='86.5' font-size='14' text-anchor='middle'>[OA]</text><rect class='c-cizgi' x='160' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='205' y='86.5' font-size='14' text-anchor='middle'>[OD]</text><rect class='c-cizgi' x='70' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='115' y='116.5' font-size='14' text-anchor='middle'>[OB]</text><rect class='c-cizgi' x='160' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='205' y='116.5' font-size='14' text-anchor='middle'>[OC]</text></svg>"
+    },
+    {
+     "yaz": "|AB| = 6, |CD| = 4, |OD| = 8. |OA| kaç?",
+     "satir": [
+      "6 ÷ 4 = 1,5 katı",
+      "|OA| = 8 × 1,5",
+      "|OA| = 12"
+     ]
+    },
+    {
+     "yaz": "Dere genişliği sorusunda da bu biçim çıkar. B ve D dik köşeler. C’deki açılar ters açı. İki üçgen benzer.",
+     "sekil": "<svg viewBox='0 0 320 220'><polygon class='c-dolu' points='100.7,27.0 100.7,159.8 195.6,159.8'/><polygon class='c-dolu2' points='195.6,159.8 219.3,159.8 219.3,193.0'/><path class='c-cizgi' d='M100.7 149.8 L110.7 149.8 L110.7 159.8'/><path class='c-cizgi' d='M213.3 159.8 L213.3 165.8 L219.3 165.8'/><text class='c-yazi' x='100.714' y='21' font-size='15' text-anchor='middle'>A</text><text class='c-yazi' x='89.7143' y='172.8' font-size='15' text-anchor='middle'>B</text><text class='c-yazi' x='191.571' y='177.8' font-size='15' text-anchor='middle'>C</text><text class='c-yazi' x='227.286' y='155.8' font-size='15' text-anchor='middle'>D</text><text class='c-yazi' x='230.286' y='202' font-size='15' text-anchor='middle'>E</text><text class='c-yazi' x='91.9343' y='98.3' font-size='14' text-anchor='middle'>?</text><text class='c-yazi' x='143.4' y='176.7' font-size='14' text-anchor='middle'>20</text><text class='c-yazi' x='207.429' y='152.7' font-size='14' text-anchor='middle'>5</text><text class='c-yazi' x='228.066' y='181.3' font-size='14' text-anchor='middle'>7</text></svg>"
+    },
+    {
+     "yaz": "|BC| = 20, |CD| = 5, |DE| = 7. |AB| kaç?",
+     "satir": [
+      "[BC] ile [CD] eşleşir: 20 ÷ 5 = 4 katı",
+      "[AB] ile [DE] eşleşir",
+      "|AB| = 7 × 4 = 28"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "[AB] // [CD], çizgiler O’da kesişiyor. |AB| = 10, |CD| = 5, |OC| = 4. |OB| kaçtır?",
+    "sik": [
+     "9",
+     "2",
+     "8"
+    ],
+    "dogru": 2,
+    "neden": [
+     "5 eklenmiş. Kat bul: 10 ÷ 5 = 2.",
+     "Bölünmüş. [OB] büyük üçgende, 2 ile çarp.",
+     null
+    ],
+    "evet": "Evet: 2 katı, 4 × 2 = 8."
+   },
+   "yine": [
+    {
+     "yaz": "Kâğıdı O noktasından yarım tur döndür. Küçük üçgen, büyüğün içine oturur ve bildiğin “içte paralel” şekline döner. O tepe olur."
+    }
+   ],
+   "soru2": {
+    "kok": "Bu şekilde [OA] kenarının karşılığı hangisidir?",
+    "sik": [
+     "[OD]",
+     "[OC]",
+     "[OB]"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "[OC], B’den gelen çizginin devamıdır ve [OB] ile eşleşir.",
+     "[OB] aynı üçgenin kenarı. Eş, öteki üçgende olur."
+    ],
+    "evet": "Evet: aynı çizginin iki yanı."
+   }
+  },
+  {
+   "bolum": "Benzer üçgeni bulmak",
+   "baslik": "Toplamı paylara bölmek",
+   "adim": [
+    {
+     "yaz": "Bazen yalnız **toplam** verilir. 100 cm’lik ayak, vidada iki parçaya ayrılıyor. Parçaların oranı {{3|2}}. Büyük parça kaç?"
+    },
+    {
+     "yaz": "Oranı eş **paylar** gibi düşün: biri 3 pay, öteki 2 pay. Toplam 5 pay.",
+     "sekil": "<svg viewBox='0 0 320 78'><rect class='c-dolu' x='40' y='8' width='48' height='34' rx='0'/><rect class='c-dolu' x='88' y='8' width='48' height='34' rx='0'/><rect class='c-dolu' x='136' y='8' width='48' height='34' rx='0'/><rect class='c-dolu2' x='184' y='8' width='48' height='34' rx='0'/><rect class='c-dolu2' x='232' y='8' width='48' height='34' rx='0'/><text class='c-yazi' x='112' y='64' font-size='14' text-anchor='middle'>3 pay</text><text class='c-yazi' x='232' y='64' font-size='14' text-anchor='middle'>2 pay</text></svg>"
+    },
+    {
+     "yaz": "Bir payı bul.",
+     "satir": [
+      "3 + 2 = 5 pay",
+      "100 ÷ 5 = 20: bir pay",
+      "büyük: 3 × 20 = 60",
+      "küçük: 2 × 20 = 40"
+     ]
+    },
+    {
+     "yaz": "Kontrol: 60 + 40 = 100. Toplam tuttu."
+    },
+    {
+     "yaz": "**Ayna** sorusunda da böyledir. Işığın gelişi ve gidişi yerle eşit açı yapar. İki dik üçgen benzerdir."
+    },
+    {
+     "yaz": "Göz 1,5 m, direk 6 m, aralarında 10 m. Ayna direkten ne kadar uzakta?",
+     "satir": [
+      "6 ÷ 1,5 = 4 katı",
+      "bir yanda 1 pay, öbür yanda 4 pay",
+      "10 ÷ 5 = 2 metre bir pay",
+      "direğe: 4 × 2 = 8 metre"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "84 cm’lik çubuk, oranı {{4|3}} olan iki parçaya ayrılıyor. Büyük parça kaç santimetredir?",
+    "sik": [
+     "48",
+     "36",
+     "42"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Bu küçük parça. Büyük olan 4 pay.",
+     "İkiye bölünmüş. Paylar eşit değil: 4 ve 3."
+    ],
+    "evet": "Evet: 84 ÷ 7 = 12, 4 × 12 = 48."
+   },
+   "yine": [
+    {
+     "yaz": "5 kişilik masaya 100 lira hesap geldi. Bir aile 3 kişi, öteki 2 kişi. Kişi başı 20 lira. Aileler 60 ve 40 lira öder."
+    }
+   ],
+   "soru2": {
+    "kok": "İki parçadan biri ötekinin 3 katı, toplamları 24. Büyük parça kaçtır?",
+    "sik": [
+     "8",
+     "18",
+     "6"
+    ],
+    "dogru": 1,
+    "neden": [
+     "24, 3’e bölünmüş. Toplam pay 3 + 1 = 4.",
+     null,
+     "Bu küçük parça, yani 1 pay. Büyük olan 3 pay."
+    ],
+    "evet": "Evet: 24 ÷ 4 = 6, 3 × 6 = 18."
+   }
+  },
+  {
+   "bolum": "Benzer üçgeni bulmak",
+   "baslik": "Gölgeyle boy ölçmek",
+   "adim": [
+    {
+     "yaz": "Ağacın tepesine çıkmadan boyunu bulabilirsin. Güneş ışınları birbirine **paralel** gelir. Aynı anda herkesin gölgesi aynı eğimle düşer."
+    },
+    {
+     "yaz": "Boy, gölge ve ışın bir dik üçgen yapar. İki üçgende 90° var, ışının yerle açısı da aynı. Benzerler.",
+     "sekil": "<svg viewBox='0 0 320 160'><polygon class='c-dolu' points='36.0,105.8 36.0,123.1 70.4,123.1'/><polygon class='c-dolu2' points='111.8,36.9 111.8,123.1 284.0,123.1'/><path class='c-cizgi' d='M36.0 116.1 L43.0 116.1 L43.0 123.1'/><path class='c-cizgi' d='M111.8 113.1 L121.8 113.1 L121.8 123.1'/><text class='c-yazi' x='19.66' y='119.344' font-size='14' text-anchor='middle'>1 m</text><text class='c-yazi' x='53.2222' y='139.956' font-size='14' text-anchor='middle'>2 m</text><text class='c-yazi' x='102.998' y='84.9' font-size='14' text-anchor='middle'>?</text><text class='c-yazi' x='197.889' y='139.956' font-size='14' text-anchor='middle'>10 m</text><text class='c-yazi' x='141.778' y='38.9444' font-size='13' text-anchor='middle'>ağaç</text><text class='c-yazi' x='54' y='95.8333' font-size='13' text-anchor='middle'>çubuk</text></svg>"
+    },
+    {
+     "yaz": "Gölgeyi gölgeyle, boyu boyla eşle.",
+     "satir": [
+      "gölgeler: 10 ÷ 2 = 5 katı",
+      "boy da 5 katı",
+      "1 × 5 = 5 metre"
+     ]
+    },
+    {
+     "yaz": "Virgüllü örnek: 1,2 m çocuk, gölgesi 1,5 m. Binanın gölgesi 30 m.",
+     "satir": [
+      "30 ÷ 1,5 = 20 katı",
+      "1,2 × 20 = 24 metre"
+     ]
+    },
+    {
+     "yaz": "Bölerken **aynı tür** iki şeyi böl. Ölçüler farklı birimdeyse önce aynı yap: 1 metre = 100 santimetre."
+    },
+    {
+     "yaz": "Kontrol: çubuğun boyu gölgesinden kısaysa ağacın boyu da gölgesinden kısa çıkmalı."
+    }
+   ],
+   "soru": {
+    "kok": "2 m’lik direğin gölgesi 3 m iken kulenin gölgesi 21 m. Kule kaç metredir?",
+    "sik": [
+     "20",
+     "31,5",
+     "14"
+    ],
+    "dogru": 2,
+    "neden": [
+     "1 eksiltilmiş: 3 − 2 = 1. Farka değil kata bak: 21 ÷ 3.",
+     "Ters eşlenmiş. Direğin boyu gölgesinden kısa, kuleninki de öyle olmalı.",
+     null
+    ],
+    "evet": "Evet: 7 katı, 2 × 7 = 14."
+   },
+   "yine": [
+    {
+     "yaz": "Tablo yap, eksik kutuyu doldur. Sütundan sütuna aynı kat uygulanır.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-dolu' x='40' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='80' y='26.5' font-size='14' text-anchor='middle'></text><rect class='c-dolu' x='120' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='160' y='26.5' font-size='14' text-anchor='middle'>çubuk</text><rect class='c-dolu' x='200' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='240' y='26.5' font-size='14' text-anchor='middle'>ağaç</text><rect class='c-cizgi' x='40' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='80' y='56.5' font-size='14' text-anchor='middle'>boy</text><rect class='c-cizgi' x='120' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='160' y='56.5' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='200' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='240' y='56.5' font-size='14' text-anchor='middle'>?</text><rect class='c-cizgi' x='40' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='80' y='86.5' font-size='14' text-anchor='middle'>gölge</text><rect class='c-cizgi' x='120' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='160' y='86.5' font-size='14' text-anchor='middle'>2</text><rect class='c-cizgi' x='200' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='240' y='86.5' font-size='14' text-anchor='middle'>10</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "1,5 m’lik çocuğun gölgesi 1 m iken ağacın gölgesi 6 m. Ağaç kaç metredir?",
+    "sik": [
+     "6,5",
+     "4",
+     "9"
+    ],
+    "dogru": 2,
+    "neden": [
+     "0,5 eklenmiş. Gölge 6 katı, boy da 6 katı olur.",
+     "Bölünmüş. 6 ÷ 1 = 6 katı, 1,5 ile çarp.",
+     null
+    ],
+    "evet": "Evet: 1,5 × 6 = 9."
+   }
+  },
+  {
+   "bolum": "Benzer üçgeni bulmak",
+   "baslik": "Üçgen yerden başlamıyorsa",
+   "adim": [
+    {
+     "yaz": "Bir izci ağaca bakıyor. Gözü yerden 1,5 m yukarıda. 2 m önünde 2,5 m’lik bir sırık, 10 m daha ileride ağaç var.",
+     "sekil": "<svg viewBox='0 0 320 190'><line class='c-cizgi' x1='46.4' y1='166' x2='273.6' y2='166'/><line class='c-vurgu' x1='46.4' y1='137.6' x2='46.4' y2='166'/><line class='c-vurgu' x1='84.3' y1='118.7' x2='84.3' y2='166'/><line class='c-vurgu' x1='273.6' y1='24' x2='273.6' y2='166'/><line class='c-cizgi' x1='46.4' y1='137.6' x2='273.6' y2='24'/><line class='c-ince' x1='46.4' y1='137.6' x2='273.6' y2='137.6'/><text class='c-yazi' x='188.4' y='153.65' font-size='13' text-anchor='middle'>göz hizası</text><text class='c-yazi' x='65.3333' y='182.05' font-size='13' text-anchor='middle'>2 m</text><text class='c-yazi' x='178.933' y='182.05' font-size='13' text-anchor='middle'>10 m</text><text class='c-yazi' x='289.6' y='85.8' font-size='15' text-anchor='middle'>?</text><text class='c-yazi' x='29.4' y='151.6' font-size='13' text-anchor='middle'>1,5</text><text class='c-yazi' x='86.2667' y='109.667' font-size='13' text-anchor='middle'>2,5</text></svg>"
+    },
+    {
+     "yaz": "Bakış çizgisi **gözden** başlıyor. Üçgenler de oradan başlar. Göz hizasından yere paralel bir çizgi çek."
+    },
+    {
+     "yaz": "Çizginin **altındaki** 1,5 m’yi şimdilik kenara koy. Üstünde iki benzer dik üçgen kaldı."
+    },
+    {
+     "yaz": "Üst parçalarla hesapla.",
+     "satir": [
+      "sırığın üstte kalanı: 2,5 − 1,5 = 1",
+      "yataylar: 2 ve 2 + 10 = 12",
+      "12 ÷ 2 = 6 katı",
+      "ağacın üst parçası: 1 × 6 = 6"
+     ]
+    },
+    {
+     "yaz": "Kenara koyduğunu geri ekle.",
+     "satir": [
+      "üst parça 6, alt parça 1,5",
+      "6 + 1,5 = 7,5 metre"
+     ]
+    },
+    {
+     "yaz": "İki sık unutma: yatayı 10 almak (gözden ağaca 12) ve sonda 1,5’i eklememek."
+    },
+    {
+     "yaz": "Gölgenin bir kısmı duvara düşerse de böyle yap. Duvardaki parçayı ayır, kalanı yerdeki gölgeyle bul, sonra ekle."
+    }
+   ],
+   "soru": {
+    "kok": "Göz 1,6 m yüksekte. Göz hizasının üstünde ağacın 7 m’si kalıyor. Ağaç kaç metredir?",
+    "sik": [
+     "8,6",
+     "5,4",
+     "7"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Çıkarılmış. Göz hizasının altındaki parça da ağacın, eklenir.",
+     "Alttaki 1,6 m unutulmuş. Ağaç yerden başlar."
+    ],
+    "evet": "Evet: 7 + 1,6 = 8,6."
+   },
+   "yine": [
+    {
+     "yaz": "Masanın üstünde duran bir kutunun yerden yüksekliğini düşün. Önce kutuyu ölçersin, sonra masanın boyunu eklersin. Göz hizası bizim masamızdır."
+    }
+   ],
+   "soru2": {
+    "kok": "Gözü 1,5 m’de olan kişi, 3 m öndeki 2 m’lik sırığa bakıyor. Ağaç gözden 30 m uzakta. Boyu kaç metredir?",
+    "sik": [
+     "5",
+     "6,5",
+     "20"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Üst parça bulunmuş. Göz yüksekliğini de ekle.",
+     null,
+     "Sırığın tamamı 10 ile çarpılmış. Üst parçası 0,5 m."
+    ],
+    "evet": "Evet: 0,5 × 10 = 5, 5 + 1,5 = 6,5."
+   }
+  },
+  {
+   "bolum": "Benzer üçgeni bulmak",
+   "baslik": "Dönmüş üçgen: açıya göre eşle",
+   "adim": [
+    {
+     "yaz": "ABC’de B dik. [AC] üstündeki D’den, [AC]’ye dik bir çizgi çekilmiş. [AB]’yi E’de kesiyor. |AB| = 8, |BC| = 6, |AD| = 4.",
+     "sekil": "<svg viewBox='0 0 320 210'><polygon class='c-dolu' points='99.2,24.0 99.2,186.0 220.8,186.0'/><polygon class='c-dolu2' points='99.2,24.0 147.8,88.8 99.2,125.2'/><path class='c-cizgi' d='M99.2 177.0 L108.2 177.0 L108.2 186.0'/><path class='c-cizgi' d='M142.4 81.6 L135.2 87.0 L140.7 94.2'/><text class='c-yazi' x='99.25' y='17' font-size='15' text-anchor='middle'>A</text><text class='c-yazi' x='88.25' y='197' font-size='15' text-anchor='middle'>B</text><text class='c-yazi' x='232.75' y='195' font-size='15' text-anchor='middle'>C</text><text class='c-yazi' x='87.25' y='130.25' font-size='15' text-anchor='middle'>E</text><text class='c-yazi' x='158.85' y='88.8' font-size='15' text-anchor='middle'>D</text><text class='c-yazi' x='160' y='202.9' font-size='14' text-anchor='middle'>6</text><text class='c-yazi' x='133.329' y='53.9656' font-size='14' text-anchor='middle'>4</text><text class='c-yazi' x='69.25' y='91' font-size='13' text-anchor='end'>|AB| = 8</text></svg>"
+    },
+    {
+     "yaz": "[DE], [BC]’ye paralel **değil**. Ama A açısı ortak. ADE’de D dik, ABC’de B dik. İki açı yetti, benzerler."
+    },
+    {
+     "yaz": "Eşleme gözle değil **açıyla** yapılır: A ile A, dik D ile dik B, kalan E ile kalan C. Yani ADE ~ ABC."
+    },
+    {
+     "yaz": "Önce |AC| gerek. **Pisagor**: iki dik kenarı kendileriyle çarp, topla. Sonra “hangi sayının kendisiyle çarpımı bu?” diye sor.",
+     "satir": [
+      "8 × 8 = 64 ve 6 × 6 = 36",
+      "64 + 36 = 100",
+      "10 × 10 = 100: |AC| = 10"
+     ]
+    },
+    {
+     "yaz": "Şimdi eşle.",
+     "satir": [
+      "[AD] ile [AB]: {{4|8}} = {{1|2}}",
+      "|DE| = 6’nın yarısı = 3",
+      "|AE| = 10’un yarısı = 5"
+     ]
+    },
+    {
+     "yaz": "Kalan parçalar bütünden çıkarılır.",
+     "satir": [
+      "|EB| = 8 − 5 = 3",
+      "|DC| = 10 − 4 = 6"
+     ]
+    },
+    {
+     "yaz": "Kareli kâğıtta eğik kenarları da Pisagor’la bul. Biri √{5}, öteki √{20} çıkarsa kaç kat?",
+     "satir": [
+      "√: “hangi sayının kendisiyle çarpımı?”",
+      "20 = 4 × 5, √{4} = 2 dışarı çıkar",
+      "√{20} = 2√{5}: 2 katı"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "ADE ve ABC’de A ortak, D ve B dik. [AD] hangi kenarla eşleşir?",
+    "sik": [
+     "[AC]",
+     "[AB]",
+     "[BC]"
+    ],
+    "dogru": 1,
+    "neden": [
+     "[AC] dik köşe B’den geçmiyor. [AD], A ile dik köşe arasındadır.",
+     null,
+     "[BC]’de A yok. [AD], A’dan başlıyor."
+    ],
+    "evet": "Evet: ikisi de A’dan dik köşeye gider."
+   },
+   "yine": [
+    {
+     "yaz": "Küçük üçgeni kâğıttan kes, çevir, dik köşesini büyüğün dik köşesine oturt. O zaman kenarlar üst üste düzgün gelir.",
+     "sekil": "<svg viewBox='0 0 320 180'><polygon class='c-dolu' points='71.2,90.0 71.2,154.0 119.2,154.0'/><polygon class='c-dolu2' points='152.8,26.0 152.8,154.0 248.8,154.0'/><text class='c-yazi' x='95.2' y='170.9' font-size='14' text-anchor='middle'>3</text><text class='c-yazi' x='62.42' y='126.9' font-size='14' text-anchor='middle'>4</text><text class='c-yazi' x='104.979' y='119.566' font-size='14' text-anchor='middle'>5</text><text class='c-yazi' x='200.8' y='170.9' font-size='14' text-anchor='middle'>6</text><text class='c-yazi' x='144.02' y='94.9' font-size='14' text-anchor='middle'>8</text><text class='c-yazi' x='212.998' y='85.7512' font-size='14' text-anchor='middle'>10</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "ADE ~ ABC, D ve B dik. |AD| = 6, |AB| = 18, |BC| = 24. |DE| kaçtır?",
+    "sik": [
+     "12",
+     "72",
+     "8"
+    ],
+    "dogru": 2,
+    "neden": [
+     "12 çıkarılmış. Kat bul: 18 ÷ 6 = 3, sonra böl.",
+     "3 ile çarpılmış. [DE] küçük üçgende, bölünür.",
+     null
+    ],
+    "evet": "Evet: 24 ÷ 3 = 8."
+   }
+  },
+  {
+   "bolum": "Benzer üçgeni bulmak",
+   "baslik": "Yükseklikler de aynı oranda",
+   "adim": [
+    {
+     "yaz": "Üçgen büyürse yüksekliği de aynı katla büyür. **Yükseklik**, tepeden tabana dik inen uzunluktur."
+    },
+    {
+     "yaz": "Çatı üçgeninin içine 4 m genişliğinde pencere yapılıyor. Pencerenin üst kenarı tabana paralel.",
+     "sekil": "<svg viewBox='0 0 320 170'><polygon class='c-dolu' points='160.0,26.0 42.0,144.0 278.0,144.0'/><polygon class='c-dolu2' points='160.0,26.0 120.7,65.3 199.3,65.3'/><polygon class='c-dolu3' points='120.7,144.0 199.3,144.0 199.3,65.3 120.7,65.3'/><text class='c-yazi' x='160' y='82.2333' font-size='14' text-anchor='middle'>4</text><text class='c-yazi' x='160' y='124' font-size='13' text-anchor='middle'>pencere</text><text class='c-yazi' x='160' y='162' font-size='13' text-anchor='middle'>taban 12, yükseklik 6</text></svg>"
+    },
+    {
+     "yaz": "Üst kenarın üstünde küçük bir üçgen kaldı. Tabanı 4. Büyük üçgenin tabanı 12. İkisi benzer."
+    },
+    {
+     "yaz": "Pencerenin boyu kaç?",
+     "satir": [
+      "oran {{4|12}} = {{1|3}}",
+      "küçük üçgenin yüksekliği: 6 ÷ 3 = 2",
+      "pencere: 6 − 2 = 4 metre"
+     ]
+    },
+    {
+     "yaz": "İçteki şekil **kare** ise kenarına x de. Dik kenarlar 6 ve 12. Sarı üçgen, büyük üçgene benzer.",
+     "sekil": "<svg viewBox='0 0 320 160'><polygon class='c-dolu' points='52.0,26.0 52.0,134.0 268.0,134.0'/><polygon class='c-dolu2' points='52.0,26.0 52.0,62.0 124.0,62.0'/><polygon class='c-dolu3' points='52.0,134.0 124.0,134.0 124.0,62.0 52.0,62.0'/><text class='c-yazi' x='42.8076' y='21.8076' font-size='15' text-anchor='middle'>A</text><text class='c-yazi' x='40.3724' y='144.814' font-size='15' text-anchor='middle'>B</text><text class='c-yazi' x='280.612' y='142.153' font-size='15' text-anchor='middle'>C</text><text class='c-yazi' x='133' y='59' font-size='15' text-anchor='middle'>E</text><text class='c-yazi' x='40' y='67' font-size='15' text-anchor='middle'>F</text><text class='c-yazi' x='28.1' y='48.9' font-size='14' text-anchor='middle'>6 − x</text><text class='c-yazi' x='88' y='78.9' font-size='14' text-anchor='middle'>x</text><text class='c-yazi' x='203.2' y='150.9' font-size='14' text-anchor='middle'>12</text><text class='c-yazi' x='124' y='153' font-size='15' text-anchor='middle'>D</text></svg>"
+    },
+    {
+     "yaz": "Sarı üçgenin dik kenarları 6 − x ve x.",
+     "satir": [
+      "{{6 − x|6}} = {{x|12}}",
+      "çapraz çarp: 12 × (6 − x) = 6 × x",
+      "72 − 12x = 6x",
+      "72 = 18x",
+      "x = 4"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Tabanı 20, yüksekliği 10 olan üçgende, tabana paralel çizgi 4 uzunluğunda. Üstteki küçük üçgenin yüksekliği kaçtır?",
+    "sik": [
+     "2",
+     "4",
+     "8"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Taban uzunluğu yazılmış. Oran {{4|20}}, yüksekliğe uygula.",
+     "Bu altta kalan parça: 10 − 2. Üstteki soruluyor."
+    ],
+    "evet": "Evet: 10 ÷ 5 = 2."
+   },
+   "yine": [
+    {
+     "yaz": "Külah biçimindeki kum yığınını tepeden kes. Kopan küçük külah, büyüğün biçimindedir. Eni üçte biriyse boyu da üçte biridir."
+    }
+   ],
+   "soru2": {
+    "kok": "Tabanı 15, yüksekliği 9 olan üçgende, tabana paralel çizgi 5 uzunluğunda. Çizginin tabana uzaklığı kaçtır?",
+    "sik": [
+     "6",
+     "3",
+     "4"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Bu üstteki üçgenin yüksekliği. Bütünden çıkar.",
+     "9’dan 5 çıkarılmış. Önce oranı bul: {{5|15}}."
+    ],
+    "evet": "Evet: 9 − 3 = 6."
+   }
+  },
+  {
+   "bolum": "Benzer üçgeni bulmak",
+   "baslik": "Yere değen dik köşe",
+   "adim": [
+    {
+     "yaz": "Dik köşesi yere değen bir levha iki duvar arasında duruyor. İki yanda birer dik üçgen oluştu.",
+     "sekil": "<svg viewBox='0 0 320 190'><polygon class='c-dolu' points='50.0,32.1 144.3,157.9 270.0,63.6'/><polygon class='c-dolu2' points='50.0,32.1 50.0,157.9 144.3,157.9'/><polygon class='c-dolu3' points='144.3,157.9 270.0,157.9 270.0,63.6'/><path class='c-cizgi' d='M50.0 149.9 L58.0 149.9 L58.0 157.9'/><path class='c-cizgi' d='M262.0 157.9 L262.0 149.9 L270.0 149.9'/><path class='c-cizgi' d='M138.9 150.7 L146.1 145.3 L151.5 152.5'/><text class='c-yazi' x='50' y='25.1429' font-size='15' text-anchor='middle'>A</text><text class='c-yazi' x='144.286' y='176.857' font-size='15' text-anchor='middle'>B</text><text class='c-yazi' x='270' y='56.5714' font-size='15' text-anchor='middle'>C</text><text class='c-yazi' x='40' y='172.857' font-size='15' text-anchor='middle'>P</text><text class='c-yazi' x='280' y='172.857' font-size='15' text-anchor='middle'>R</text><text class='c-yazi' x='41.22' y='99.9' font-size='14' text-anchor='middle'>8</text><text class='c-yazi' x='278.78' y='115.614' font-size='14' text-anchor='middle'>6</text></svg>"
+    },
+    {
+     "yaz": "B’deki üç açı yan yana, düz bir çizgi yapar: toplam 180°. Ortadaki 90°. Demek ki yandaki ikisinin toplamı **90°**."
+    },
+    {
+     "yaz": "Soldaki üçgende de P dik. Öteki iki açının toplamı yine 90°. Bu yüzden A’daki açı, B’nin **sağındaki** açıya eşittir."
+    },
+    {
+     "yaz": "Sayıyla gör: B’nin solundaki açı 50° olsun.",
+     "satir": [
+      "B’nin sağındaki: 90 − 50 = 40",
+      "A’daki: 90 − 50 = 40",
+      "iki üçgen: 90, 50, 40, **benzer**"
+     ]
+    },
+    {
+     "yaz": "Bir de |AB| = |BC| verilirse hipotenüsler aynı boyda olur. Kat 1’dir: üçgenler **eş**."
+    },
+    {
+     "yaz": "Duvardaki yükseklikler 8 ve 6 ise?",
+     "satir": [
+      "eşlikten |PB| = |CR| = 6",
+      "|AB|: 64 + 36 = 100, |AB| = 10",
+      "levhanın alanı: 10 × 10 ÷ 2 = 50"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "B noktasında yan yana üç açı düz çizgi yapıyor. Ortadaki 90°, soldaki 35°. Sağdaki kaç derecedir?",
+    "sik": [
+     "145°",
+     "55°",
+     "35°"
+    ],
+    "dogru": 1,
+    "neden": [
+     "90° hesaba katılmamış. Üçünün toplamı 180.",
+     null,
+     "Eşit sanılmış. 180 − 90 − 35 yap."
+    ],
+    "evet": "Evet: 180 − 125 = 55."
+   },
+   "yine": [
+    {
+     "yaz": "Kartvizitin köşesini masanın kenarına dik köşesiyle değdir. Bir yanı yatırdıkça öteki yan kalkar. İki açının toplamı hep 90 kalır."
+    }
+   ],
+   "soru2": {
+    "kok": "Yukarıdaki gibi eş iki üçgende duvar yükseklikleri 12 ve 5. |AB| kaçtır?",
+    "sik": [
+     "17",
+     "7",
+     "13"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Toplanmış. |PB| = 5; Pisagor’la bul: 144 + 25.",
+     "Çıkarılmış. |AB| hipotenüs, en uzun kenardır.",
+     null
+    ],
+    "evet": "Evet: 144 + 25 = 169, 13 × 13."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi",
+   "baslik": "İki benzerlik art arda",
+   "adim": [
+    {
+     "yaz": "12 m ve 4 m’lik iki direk arasında 8 m var. Her tepeden ötekinin dibine ip gerili. İpler K’de kesişiyor. K ne kadar yüksekte?",
+     "sekil": "<svg viewBox='0 0 320 220'><line class='c-cizgi' x1='102.7' y1='196' x2='217.3' y2='196'/><line class='c-vurgu' x1='102.7' y1='24' x2='102.7' y2='196'/><line class='c-vurgu' x1='217.3' y1='196' x2='217.3' y2='138.7'/><line class='c-cizgi' x1='102.7' y1='24' x2='217.3' y2='196'/><line class='c-cizgi' x1='102.7' y1='196' x2='217.3' y2='138.7'/><line class='c-ince' x1='188.7' y1='153' x2='188.7' y2='196'/><path class='c-cizgi' d='M188.7 188.0 L180.7 188.0 L180.7 196.0'/><text class='c-yazi' x='188.667' y='143' font-size='15' text-anchor='middle'>K</text><text class='c-yazi' x='102.667' y='17' font-size='15' text-anchor='middle'>A</text><text class='c-yazi' x='90.6667' y='205' font-size='15' text-anchor='middle'>B</text><text class='c-yazi' x='229.333' y='205' font-size='15' text-anchor='middle'>C</text><text class='c-yazi' x='229.333' y='139.667' font-size='15' text-anchor='middle'>D</text><text class='c-yazi' x='188.667' y='215' font-size='15' text-anchor='middle'>H</text><text class='c-yazi' x='90.1067' y='114.9' font-size='14' text-anchor='middle'>12</text><text class='c-yazi' x='226.113' y='172.233' font-size='14' text-anchor='middle'>4</text></svg>"
+    },
+    {
+     "yaz": "Direkler paralel. **Çarpı biçimi** var: oran 12 ÷ 4 = 3. K, uzun direğe 3 pay, kısa direğe 1 pay uzaktadır."
+    },
+    {
+     "yaz": "8 metreyi paylaştır.",
+     "satir": [
+      "3 + 1 = 4 pay",
+      "8 ÷ 4 = 2 metre bir pay",
+      "kısa direğe uzaklık: |HC| = 2"
+     ]
+    },
+    {
+     "yaz": "Şimdi C köşesine bak. K’den inen dikme, uzun direğe paralel. **İçte paralel**: CHK ile CBA benzer."
+    },
+    {
+     "yaz": "İkinci benzerlik.",
+     "satir": [
+      "yatay: {{2|8}} = {{1|4}}",
+      "yükseklik: 12’nin dörtte biri",
+      "K, 3 metre yüksekte"
+     ]
+    },
+    {
+     "yaz": "Bir şekilde iki benzerlik olabilir. Birinden çıkan sayı, ötekine girer."
+    }
+   ],
+   "soru": {
+    "kok": "9 m ve 3 m’lik direklerin arası 12 m, ipler aynı biçimde gerili. K, kısa direğe yatayda kaç metre uzaktadır?",
+    "sik": [
+     "9",
+     "4",
+     "3"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Bu uzun direğe olan uzaklık, 3 pay. Kısa olana 1 pay.",
+     "12, 3’e bölünmüş. Toplam pay 3 + 1 = 4.",
+     null
+    ],
+    "evet": "Evet: 12 ÷ 4 = 3 metre."
+   },
+   "yine": [
+    {
+     "yaz": "İki aşamalı yolculuk gibi. Önce şehre varırsın (yatay yeri bulursun), sonra oradan köye geçersin (yüksekliği bulursun). Tek adımda bitirmeye çalışma."
+    }
+   ],
+   "soru2": {
+    "kok": "Yatayda C’den 3 m ileride, 12 m’lik tabanın dörtte birindeyiz. Uzun direk 8 m. İpin oradaki yüksekliği kaçtır?",
+    "sik": [
+     "2",
+     "4",
+     "3"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Yarısı alınmış. Oran {{3|12}} = {{1|4}}.",
+     "Yatay uzaklık yazılmış. 8’in dörtte birini al."
+    ],
+    "evet": "Evet: 8 ÷ 4 = 2."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi",
+   "baslik": "Kâğıdı benzer parçalara ayırmak",
+   "adim": [
+    {
+     "yaz": "10’a 20’lik kartondan, **kendisine benzer** küçük kartlar kesilecek. Kartın uzun kenarı 10 olacak. Kısa kenarı kaç?"
+    },
+    {
+     "yaz": "Uzunu uzunla eşle.",
+     "satir": [
+      "20’den 10’a: yarısı",
+      "kısa kenar da yarısı: 10 ÷ 2 = 5",
+      "20 ÷ 5 = 4 kart çıkar"
+     ]
+    },
+    {
+     "yaz": "Kartlar yan döndü. Kartonun kısa kenarı, kartın **uzun** kenarı oldu.",
+     "sekil": "<svg viewBox='0 0 320 134'><rect class='c-dolu' x='60' y='8' width='50' height='100' rx='0'/><text class='c-yazi' x='85' y='62' font-size='14' text-anchor='middle'>5</text><rect class='c-dolu2' x='110' y='8' width='50' height='100' rx='0'/><text class='c-yazi' x='135' y='62' font-size='14' text-anchor='middle'>5</text><rect class='c-dolu' x='160' y='8' width='50' height='100' rx='0'/><text class='c-yazi' x='185' y='62' font-size='14' text-anchor='middle'>5</text><rect class='c-dolu2' x='210' y='8' width='50' height='100' rx='0'/><text class='c-yazi' x='235' y='62' font-size='14' text-anchor='middle'>5</text><text class='c-yazi' x='160' y='128' font-size='14' text-anchor='middle'>20</text><text class='c-yazi' x='44' y='62' font-size='14' text-anchor='middle'>10</text></svg>"
+    },
+    {
+     "yaz": "Daha zoru: kısa kenarı 10 olan kâğıdı ortadan ikiye bölüyoruz. Her yarı, bütün kâğıda benzer. Uzun kenar x kaç?",
+     "sekil": "<svg viewBox='0 0 320 148'><rect class='c-dolu' x='90' y='16' width='141' height='100' rx='0'/><line class='c-cizgi' x1='160.5' y1='16' x2='160.5' y2='116'/><text class='c-yazi' x='72' y='70' font-size='14' text-anchor='middle'>10</text><text class='c-yazi' x='125.25' y='70' font-size='13' text-anchor='middle'>yarı</text><text class='c-yazi' x='195.75' y='70' font-size='13' text-anchor='middle'>yarı</text><text class='c-yazi' x='160.5' y='136' font-size='14' text-anchor='middle'>uzun kenar x</text></svg>"
+    },
+    {
+     "yaz": "Bütünde uzun x, kısa 10. Yarıda uzun 10, kısa {{x|2}}.",
+     "satir": [
+      "{{x|10}} = 10 ÷ {{x|2}}",
+      "çapraz çarp: x × {{x|2}} = 100",
+      "iki tarafı 2 ile çarp: x × x = 200",
+      "x = √{200}"
+     ]
+    },
+    {
+     "yaz": "x × x, kısaca x^{2} yazılır. **√** işareti “hangi sayının kendisiyle çarpımı bu?” diye sorar."
+    },
+    {
+     "yaz": "√{200} sadeleşir.",
+     "satir": [
+      "200 = 100 × 2",
+      "100’ün karekökü 10 dışarı çıkar",
+      "x = 10√{2}"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "8’e 16’lık karton, uzun kenarı 8 olan benzer kartlara ayrılıyor. Kartın kısa kenarı kaçtır?",
+    "sik": [
+     "8",
+     "4",
+     "2"
+    ],
+    "dogru": 1,
+    "neden": [
+     "8 kartın uzun kenarı. Kısa kenar da yarıya iner.",
+     null,
+     "Dörtte bir alınmış. 16’dan 8’e yarısı oldu."
+    ],
+    "evet": "Evet: 16’dan 8’e yarı, 8’den 4’e yarı."
+   },
+   "yine": [
+    {
+     "yaz": "Defterini ikiye katla. Yarısı dik durunca bütün deftere benziyor mu, bak. Benzesin diye uzun kenarın özel bir boyda olması gerekir. Biz o boyu bulduk."
+    }
+   ],
+   "soru2": {
+    "kok": "x × x = 48 ise x hangisidir?",
+    "sik": [
+     "24",
+     "4√{3}",
+     "16√{3}"
+    ],
+    "dogru": 1,
+    "neden": [
+     "48 ikiye bölünmüş. Kendisiyle çarpılınca 48 eden sayı aranıyor.",
+     null,
+     "48 = 16 × 3. Dışarı 16 değil, karekökü çıkar."
+    ],
+    "evet": "Evet: 16’nın karekökü 4, 4√{3}."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi",
+   "baslik": "Soruya nereden başlarım?",
+   "adim": [
+    {
+     "yaz": "Benzerlik sorusunda hep aynı sırayı izle.",
+     "sekil": "<svg viewBox='0 0 320 188'><rect class='c-dolu2' x='10' y='6' width='30' height='28' rx='5'/><text class='c-yazi' x='25' y='26' font-size='15' text-anchor='middle'>1</text><text class='c-yazi' x='52' y='26' font-size='14' text-anchor='start'>Ne soruluyor? Altını çiz.</text><rect class='c-dolu2' x='10' y='42' width='30' height='28' rx='5'/><text class='c-yazi' x='25' y='62' font-size='15' text-anchor='middle'>2</text><text class='c-yazi' x='52' y='62' font-size='14' text-anchor='start'>İki üçgeni bul, ayrı çiz.</text><rect class='c-dolu2' x='10' y='78' width='30' height='28' rx='5'/><text class='c-yazi' x='25' y='98' font-size='15' text-anchor='middle'>3</text><text class='c-yazi' x='52' y='98' font-size='14' text-anchor='start'>Eşit açılarla köşeleri eşle.</text><rect class='c-dolu2' x='10' y='114' width='30' height='28' rx='5'/><text class='c-yazi' x='25' y='134' font-size='15' text-anchor='middle'>4</text><text class='c-yazi' x='52' y='134' font-size='14' text-anchor='start'>Anahtar çiftten katı bul.</text><rect class='c-dolu2' x='10' y='150' width='30' height='28' rx='5'/><text class='c-yazi' x='25' y='170' font-size='15' text-anchor='middle'>5</text><text class='c-yazi' x='52' y='170' font-size='14' text-anchor='start'>Katı uygula, soruya dön.</text></svg>"
+    },
+    {
+     "yaz": "Soru: “Planda kenarları 5, 12, 13 cm olan tarlanın en kısa kenarı gerçekte 40 m. Çevresine 3 sıra tel çekilecek. Kaç metre tel?”"
+    },
+    {
+     "yaz": "Plan ile tarla **benzerdir**. Plan, tarlanın küçültülmüş hâlidir."
+    },
+    {
+     "yaz": "Anahtar çift: 5 cm ile 40 m.",
+     "satir": [
+      "40 ÷ 5 = 8",
+      "planda 1 cm, gerçekte 8 metre"
+     ]
+    },
+    {
+     "yaz": "Çevre de aynı katla büyür.",
+     "satir": [
+      "planda: 5 + 12 + 13 = 30",
+      "gerçekte: 30 × 8 = 240 metre"
+     ]
+    },
+    {
+     "yaz": "Soruya dön: 3 sıra.",
+     "satir": [
+      "bir sıra 240 metre",
+      "240 × 3 = 720 metre"
+     ]
+    },
+    {
+     "yaz": "240 bulunca durmak kolay bir yanlıştır. Altını çizdiğin yere her seferinde geri bak."
+    }
+   ],
+   "soru": {
+    "kok": "Planda 3 cm olan kenar gerçekte 60 m. Planda 7 cm olan kenar gerçekte kaç metredir?",
+    "sik": [
+     "64",
+     "420",
+     "140"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Fark eklenmiş. 1 cm kaç metre, onu bul: 60 ÷ 3.",
+     "60 ile 7 çarpılmış ama 3’e bölünmemiş.",
+     null
+    ],
+    "evet": "Evet: 1 cm 20 metre, 7 × 20 = 140."
+   },
+   "yine": [
+    {
+     "yaz": "Şekle göre hangi yolu seçeceğini buradan bul.",
+     "sekil": "<svg viewBox='0 0 320 162'><rect class='c-dolu' x='20' y='6' width='140' height='30' rx='0'/><text class='c-yazi' x='90' y='26.5' font-size='14' text-anchor='middle'>ne görüyorsun?</text><rect class='c-dolu' x='160' y='6' width='140' height='30' rx='0'/><text class='c-yazi' x='230' y='26.5' font-size='14' text-anchor='middle'>ne yap?</text><rect class='c-cizgi' x='20' y='36' width='140' height='30' rx='0'/><text class='c-yazi' x='90' y='56.5' font-size='14' text-anchor='middle'>iç içe, paralel</text><rect class='c-cizgi' x='160' y='36' width='140' height='30' rx='0'/><text class='c-yazi' x='230' y='56.5' font-size='14' text-anchor='middle'>kenarın tamamı</text><rect class='c-cizgi' x='20' y='66' width='140' height='30' rx='0'/><text class='c-yazi' x='90' y='86.5' font-size='14' text-anchor='middle'>çarpı biçimi</text><rect class='c-cizgi' x='160' y='66' width='140' height='30' rx='0'/><text class='c-yazi' x='230' y='86.5' font-size='14' text-anchor='middle'>çapraz eşle</text><rect class='c-cizgi' x='20' y='96' width='140' height='30' rx='0'/><text class='c-yazi' x='90' y='116.5' font-size='14' text-anchor='middle'>gölge</text><rect class='c-cizgi' x='160' y='96' width='140' height='30' rx='0'/><text class='c-yazi' x='230' y='116.5' font-size='14' text-anchor='middle'>boy boyla</text><rect class='c-cizgi' x='20' y='126' width='140' height='30' rx='0'/><text class='c-yazi' x='90' y='146.5' font-size='14' text-anchor='middle'>göz, sırık</text><rect class='c-cizgi' x='160' y='126' width='140' height='30' rx='0'/><text class='c-yazi' x='230' y='146.5' font-size='14' text-anchor='middle'>göz hizası çizgisi</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Tarlanın planda çevresi 20 cm. 1 cm gerçekte 5 m. Çevresine 2 sıra tel için kaç metre gerekir?",
+    "sik": [
+     "200",
+     "100",
+     "40"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Bu bir sıra. Soru iki sıra istiyor.",
+     "Planın çevresi 2 ile çarpılmış. Önce gerçek uzunluğa çevir."
+    ],
+    "evet": "Evet: 100 metre, iki sıra 200."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi",
+   "baslik": "Birlikte: ışık ve gölge",
+   "adim": [
+    {
+     "yaz": "Soru: “Lamba duvardan 90 cm uzakta. Kenarı 10 cm olan kare karton lambadan 30 cm uzakta. Karton 15 cm duvara yaklaşırsa gölgenin **alanı** kaç cm^{2} azalır?”"
+    },
+    {
+     "yaz": "Yandan bakalım. Işıklar lambadan çıkıyor. Karton ile gölge paralel: **içte paralel** biçimi, tepe lamba.",
+     "sekil": "<svg viewBox='0 0 320 130'><line class='c-ince' x1='44' y1='65' x2='276' y2='26.3'/><line class='c-ince' x1='44' y1='65' x2='276' y2='103.7'/><line class='c-ince' x1='44' y1='65' x2='276' y2='65'/><line class='c-vurgu' x1='121.3' y1='52.1' x2='121.3' y2='77.9'/><line class='c-cizgi' x1='276' y1='26.3' x2='276' y2='103.7'/><circle class='c-dolu2' cx='44.0' cy='65.0' r='6'/><text class='c-yazi' x='44' y='89' font-size='13' text-anchor='middle'>lamba</text><text class='c-yazi' x='121.333' y='44.1111' font-size='13' text-anchor='middle'>karton</text><text class='c-yazi' x='298' y='70' font-size='13' text-anchor='middle'>gölge</text></svg>"
+    },
+    {
+     "yaz": "İlk durum. Uzaklıkları lambadan ölç.",
+     "satir": [
+      "duvar 90, karton 30: 3 katı",
+      "gölgenin kenarı: 10 × 3 = 30",
+      "alan: 30 × 30 = 900"
+     ]
+    },
+    {
+     "yaz": "İkinci durum. Karton lambadan uzaklaştı.",
+     "satir": [
+      "30 + 15 = 45",
+      "90 ÷ 45 = 2 katı",
+      "kenar: 10 × 2 = 20",
+      "alan: 20 × 20 = 400"
+     ]
+    },
+    {
+     "yaz": "Soruya dön: ne kadar azaldı?",
+     "satir": [
+      "önce 900, sonra 400",
+      "900 − 400 = 500 cm^{2}"
+     ]
+    },
+    {
+     "yaz": "Üç bilgiyi birlikte kullandık: uzaklığı tepeden ölçtük, kenarı katla çarptık, alanı **yeni kenarla** baştan hesapladık."
+    }
+   ],
+   "soru": {
+    "kok": "Lamba perdeden 2 m uzaktayken görüntü 80 cm. Görüntünün 200 cm olması için lamba perdeden kaç metre uzakta olmalıdır?",
+    "sik": [
+     "5",
+     "2,5",
+     "3"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Bu kat. 2 metreye uygula.",
+     "Bu geri çekilme miktarı. Perdeye olan uzaklık soruluyor."
+    ],
+    "evet": "Evet: 2,5 katı, 2 × 2,5 = 5."
+   },
+   "yine": [
+    {
+     "yaz": "El feneriyle dene. Elini fenere yaklaştırınca duvardaki gölge büyür, uzaklaştırınca küçülür. Çünkü duvarın uzaklığı, elinin uzaklığının kaç katı, o değişir."
+    }
+   ],
+   "soru2": {
+    "kok": "Lamba duvardan 100 cm, kenarı 6 cm olan kare karton lambadan 20 cm uzakta. Gölgenin alanı kaç santimetrekaredir?",
+    "sik": [
+     "180",
+     "900",
+     "30"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Eski alan 36, 5 ile çarpılmış. Önce yeni kenarı bul: 30.",
+     null,
+     "Bu gölgenin kenarı. Alan için kendisiyle çarp."
+    ],
+    "evet": "Evet: 5 katı, kenar 30, alan 900."
+   }
+  }
+ ]
+}

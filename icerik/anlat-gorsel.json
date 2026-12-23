@@ -1,0 +1,2056 @@
+{
+ "konu": "gorsel",
+ "parca": [
+  {
+   "bolum": "Tablo okumak",
+   "baslik": "Neden tablo ve grafik var?",
+   "adim": [
+    {
+     "yaz": "Bakkal sana şöyle dedi: “Pazartesi 20 ekmek, 35 yumurta sattım. Salı 25 ekmek, 30 yumurta…” Bir süre sonra karışır."
+    },
+    {
+     "yaz": "Aynı bilgi **tabloya** konunca karışmaz.",
+     "sekil": "<svg viewBox='0 0 320 106'><rect class='c-dolu' x='20' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='70' y='26.5' font-size='14' text-anchor='middle'>Gün</text><rect class='c-dolu' x='120' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='165' y='26.5' font-size='14' text-anchor='middle'>Ekmek</text><rect class='c-dolu' x='210' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='255' y='26.5' font-size='14' text-anchor='middle'>Yumurta</text><rect class='c-cizgi' x='20' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='70' y='56.5' font-size='14' text-anchor='middle'>Pazartesi</text><rect class='c-cizgi' x='120' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='165' y='56.5' font-size='14' text-anchor='middle'>20</text><rect class='c-cizgi' x='210' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='255' y='56.5' font-size='14' text-anchor='middle'>35</text><rect class='c-cizgi' x='20' y='66' width='100' height='30' rx='0'/><text class='c-yazi' x='70' y='86.5' font-size='14' text-anchor='middle'>Salı</text><rect class='c-cizgi' x='120' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='165' y='86.5' font-size='14' text-anchor='middle'>25</text><rect class='c-cizgi' x='210' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='255' y='86.5' font-size='14' text-anchor='middle'>30</text></svg>"
+    },
+    {
+     "yaz": "Tablo, grafik, afiş, takvim, kroki… Hepsi bilgiyi **görerek** anlaman için çizilir. Bu konuda hepsini okumayı öğreneceğiz."
+    },
+    {
+     "yaz": "İyi haber: Cevap ezberinde değil, **şeklin içinde**. Senin işin doğru yere bakmak."
+    },
+    {
+     "yaz": "Birlikte bakalım: Salı kaç ekmek satılmış?",
+     "satir": [
+      "“Salı” yazan yeri bul",
+      "“Ekmek” yazan yeri bul",
+      "ikisinin buluştuğu kutu: 25"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Tabloya göre pazartesi kaç yumurta satılmış?",
+    "sik": [
+     "20",
+     "30",
+     "35"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Bu, pazartesinin ekmeği. Yumurta sütununa geç.",
+     "Bu, salının yumurtası. Pazartesi satırına geç.",
+     null
+    ],
+    "evet": "Evet: pazartesi ile yumurtanın buluştuğu kutu.",
+    "sekil": "<svg viewBox='0 0 320 106'><rect class='c-dolu' x='20' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='70' y='26.5' font-size='14' text-anchor='middle'>Gün</text><rect class='c-dolu' x='120' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='165' y='26.5' font-size='14' text-anchor='middle'>Ekmek</text><rect class='c-dolu' x='210' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='255' y='26.5' font-size='14' text-anchor='middle'>Yumurta</text><rect class='c-cizgi' x='20' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='70' y='56.5' font-size='14' text-anchor='middle'>Pazartesi</text><rect class='c-cizgi' x='120' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='165' y='56.5' font-size='14' text-anchor='middle'>20</text><rect class='c-cizgi' x='210' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='255' y='56.5' font-size='14' text-anchor='middle'>35</text><rect class='c-cizgi' x='20' y='66' width='100' height='30' rx='0'/><text class='c-yazi' x='70' y='86.5' font-size='14' text-anchor='middle'>Salı</text><rect class='c-cizgi' x='120' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='165' y='86.5' font-size='14' text-anchor='middle'>25</text><rect class='c-cizgi' x='210' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='255' y='86.5' font-size='14' text-anchor='middle'>30</text></svg>"
+   },
+   "yine": [
+    {
+     "yaz": "Sol elinin parmağını “Pazartesi”ye koy, sağa kaydır. Sağ elinin parmağını “Yumurta”ya koy, aşağı kaydır. Parmakların buluştuğu kutu cevaptır.",
+     "sekil": "<svg viewBox='0 0 320 106'><rect class='c-dolu' x='20' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='70' y='26.5' font-size='14' text-anchor='middle'>Gün</text><rect class='c-dolu' x='120' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='165' y='26.5' font-size='14' text-anchor='middle'>Ekmek</text><rect class='c-dolu' x='210' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='255' y='26.5' font-size='14' text-anchor='middle'>Yumurta</text><rect class='c-dolu2' x='20' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='70' y='56.5' font-size='14' text-anchor='middle'>Pazartesi</text><rect class='c-dolu2' x='120' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='165' y='56.5' font-size='14' text-anchor='middle'>20</text><rect class='c-dolu3' x='210' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='255' y='56.5' font-size='14' text-anchor='middle'>35</text><rect class='c-cizgi' x='20' y='66' width='100' height='30' rx='0'/><text class='c-yazi' x='70' y='86.5' font-size='14' text-anchor='middle'>Salı</text><rect class='c-cizgi' x='120' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='165' y='86.5' font-size='14' text-anchor='middle'>25</text><rect class='c-cizgi' x='210' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='255' y='86.5' font-size='14' text-anchor='middle'>30</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Tabloya göre çarşamba kaç litre süt satılmış?",
+    "sik": [
+     "12",
+     "18",
+     "10"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Bu, çarşambanın ayranı. Süt sütununa geç.",
+     "Bu, perşembenin sütü. Çarşamba satırına geç."
+    ],
+    "evet": "Evet: çarşamba ile sütün buluştuğu kutu.",
+    "sekil": "<svg viewBox='0 0 320 130'><text class='c-yazi' x='160' y='21' font-size='14' text-anchor='middle'>Satış (litre)</text><rect class='c-dolu' x='20' y='30' width='100' height='30' rx='0'/><text class='c-yazi' x='70' y='50.5' font-size='14' text-anchor='middle'>Gün</text><rect class='c-dolu' x='120' y='30' width='90' height='30' rx='0'/><text class='c-yazi' x='165' y='50.5' font-size='14' text-anchor='middle'>Süt</text><rect class='c-dolu' x='210' y='30' width='90' height='30' rx='0'/><text class='c-yazi' x='255' y='50.5' font-size='14' text-anchor='middle'>Ayran</text><rect class='c-cizgi' x='20' y='60' width='100' height='30' rx='0'/><text class='c-yazi' x='70' y='80.5' font-size='14' text-anchor='middle'>Çarşamba</text><rect class='c-cizgi' x='120' y='60' width='90' height='30' rx='0'/><text class='c-yazi' x='165' y='80.5' font-size='14' text-anchor='middle'>12</text><rect class='c-cizgi' x='210' y='60' width='90' height='30' rx='0'/><text class='c-yazi' x='255' y='80.5' font-size='14' text-anchor='middle'>18</text><rect class='c-cizgi' x='20' y='90' width='100' height='30' rx='0'/><text class='c-yazi' x='70' y='110.5' font-size='14' text-anchor='middle'>Perşembe</text><rect class='c-cizgi' x='120' y='90' width='90' height='30' rx='0'/><text class='c-yazi' x='165' y='110.5' font-size='14' text-anchor='middle'>10</text><rect class='c-cizgi' x='210' y='90' width='90' height='30' rx='0'/><text class='c-yazi' x='255' y='110.5' font-size='14' text-anchor='middle'>15</text></svg>"
+   }
+  },
+  {
+   "bolum": "Tablo okumak",
+   "baslik": "Satır, sütun ve kutunun anlamı",
+   "adim": [
+    {
+     "yaz": "Tabloda yana giden diziye **satır**, aşağı inen diziye **sütun** denir.",
+     "sekil": "<svg viewBox='0 0 320 148'><text class='c-yazi' x='160' y='21' font-size='14' text-anchor='middle'>Pazarda satış (kg)</text><rect class='c-dolu' x='20' y='30' width='100' height='30' rx='0'/><text class='c-yazi' x='70' y='50.5' font-size='14' text-anchor='middle'>Gün</text><rect class='c-dolu' x='120' y='30' width='90' height='30' rx='0'/><text class='c-yazi' x='165' y='50.5' font-size='14' text-anchor='middle'>Domates</text><rect class='c-dolu' x='210' y='30' width='90' height='30' rx='0'/><text class='c-yazi' x='255' y='50.5' font-size='14' text-anchor='middle'>Biber</text><rect class='c-dolu2' x='20' y='60' width='100' height='30' rx='0'/><text class='c-yazi' x='70' y='80.5' font-size='14' text-anchor='middle'>Pazartesi</text><rect class='c-dolu2' x='120' y='60' width='90' height='30' rx='0'/><text class='c-yazi' x='165' y='80.5' font-size='14' text-anchor='middle'>40</text><rect class='c-dolu2' x='210' y='60' width='90' height='30' rx='0'/><text class='c-yazi' x='255' y='80.5' font-size='14' text-anchor='middle'>25</text><rect class='c-cizgi' x='20' y='90' width='100' height='30' rx='0'/><text class='c-yazi' x='70' y='110.5' font-size='14' text-anchor='middle'>Salı</text><rect class='c-cizgi' x='120' y='90' width='90' height='30' rx='0'/><text class='c-yazi' x='165' y='110.5' font-size='14' text-anchor='middle'>35</text><rect class='c-cizgi' x='210' y='90' width='90' height='30' rx='0'/><text class='c-yazi' x='255' y='110.5' font-size='14' text-anchor='middle'>30</text><text class='c-yazi' x='20' y='138' font-size='13' text-anchor='start'>Sarı olan: pazartesi satırı</text></svg>"
+    },
+    {
+     "yaz": "Bir sayı tek başına bir şey anlatmaz. “30” dersem “30 ne?” diye sorarsın."
+    },
+    {
+     "yaz": "30’un anlamını bulalım.",
+     "satir": [
+      "Solunda ne yazıyor? Salı",
+      "Üstünde ne yazıyor? Biber",
+      "Başlıkta ne yazıyor? Satış, kilogram",
+      "Salı günü 30 kilogram biber satılmış"
+     ]
+    },
+    {
+     "yaz": "Demek ki bir kutunun anlamı üç yerden toplanır: **soldaki ad**, **üstteki ad**, **başlık**."
+    },
+    {
+     "yaz": "Dikkat: “kg” sayının neyle ölçüldüğünü söyler. 30 biber değil, 30 **kilogram** biber."
+    }
+   ],
+   "soru": {
+    "kok": "Pazar tablosunda 40 sayısı neyi gösterir?",
+    "sik": [
+     "Pazartesi satılan domates sayısını",
+     "Pazartesi satılan domatesin kilogramını",
+     "Salı satılan domatesin kilogramını"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Başlıkta kg yazıyor. Tane değil, ağırlık verilmiş.",
+     null,
+     "40’ın soluna bak. Hangi gün yazıyor?"
+    ],
+    "evet": "Evet: gün pazartesi, ürün domates, ölçü kilogram.",
+    "sekil": "<svg viewBox='0 0 320 130'><text class='c-yazi' x='160' y='21' font-size='14' text-anchor='middle'>Pazarda satış (kg)</text><rect class='c-dolu' x='20' y='30' width='100' height='30' rx='0'/><text class='c-yazi' x='70' y='50.5' font-size='14' text-anchor='middle'>Gün</text><rect class='c-dolu' x='120' y='30' width='90' height='30' rx='0'/><text class='c-yazi' x='165' y='50.5' font-size='14' text-anchor='middle'>Domates</text><rect class='c-dolu' x='210' y='30' width='90' height='30' rx='0'/><text class='c-yazi' x='255' y='50.5' font-size='14' text-anchor='middle'>Biber</text><rect class='c-cizgi' x='20' y='60' width='100' height='30' rx='0'/><text class='c-yazi' x='70' y='80.5' font-size='14' text-anchor='middle'>Pazartesi</text><rect class='c-cizgi' x='120' y='60' width='90' height='30' rx='0'/><text class='c-yazi' x='165' y='80.5' font-size='14' text-anchor='middle'>40</text><rect class='c-cizgi' x='210' y='60' width='90' height='30' rx='0'/><text class='c-yazi' x='255' y='80.5' font-size='14' text-anchor='middle'>25</text><rect class='c-cizgi' x='20' y='90' width='100' height='30' rx='0'/><text class='c-yazi' x='70' y='110.5' font-size='14' text-anchor='middle'>Salı</text><rect class='c-cizgi' x='120' y='90' width='90' height='30' rx='0'/><text class='c-yazi' x='165' y='110.5' font-size='14' text-anchor='middle'>35</text><rect class='c-cizgi' x='210' y='90' width='90' height='30' rx='0'/><text class='c-yazi' x='255' y='110.5' font-size='14' text-anchor='middle'>30</text></svg>"
+   },
+   "yine": [
+    {
+     "yaz": "Sayıya bir etiket yaz: “… günü … kilogram …”. Boşlukları soldan, başlıktan ve üstten doldur."
+    },
+    {
+     "yaz": "Örnek 35 için:",
+     "satir": [
+      "sol: salı",
+      "başlık: kilogram",
+      "üst: domates",
+      "Salı günü 35 kilogram domates"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Bu tabloda 15 sayısı neyi gösterir?",
+    "sik": [
+     "Ovada mayısta yağan yağmuru",
+     "Yaylada nisanda yağan yağmuru",
+     "Yaylada mayısta yağan yağmuru"
+    ],
+    "dogru": 2,
+    "neden": [
+     "15’in soluna bak. Ova mı yazıyor?",
+     "15’in üstüne bak. Hangi ay yazıyor?",
+     null
+    ],
+    "evet": "Evet: solunda yayla, üstünde mayıs var.",
+    "sekil": "<svg viewBox='0 0 320 130'><text class='c-yazi' x='160' y='21' font-size='14' text-anchor='middle'>Yağmur (santimetre)</text><rect class='c-dolu' x='20' y='30' width='100' height='30' rx='0'/><text class='c-yazi' x='70' y='50.5' font-size='14' text-anchor='middle'>Yer</text><rect class='c-dolu' x='120' y='30' width='90' height='30' rx='0'/><text class='c-yazi' x='165' y='50.5' font-size='14' text-anchor='middle'>Nisan</text><rect class='c-dolu' x='210' y='30' width='90' height='30' rx='0'/><text class='c-yazi' x='255' y='50.5' font-size='14' text-anchor='middle'>Mayıs</text><rect class='c-cizgi' x='20' y='60' width='100' height='30' rx='0'/><text class='c-yazi' x='70' y='80.5' font-size='14' text-anchor='middle'>Ova</text><rect class='c-cizgi' x='120' y='60' width='90' height='30' rx='0'/><text class='c-yazi' x='165' y='80.5' font-size='14' text-anchor='middle'>8</text><rect class='c-cizgi' x='210' y='60' width='90' height='30' rx='0'/><text class='c-yazi' x='255' y='80.5' font-size='14' text-anchor='middle'>6</text><rect class='c-cizgi' x='20' y='90' width='100' height='30' rx='0'/><text class='c-yazi' x='70' y='110.5' font-size='14' text-anchor='middle'>Yayla</text><rect class='c-cizgi' x='120' y='90' width='90' height='30' rx='0'/><text class='c-yazi' x='165' y='110.5' font-size='14' text-anchor='middle'>12</text><rect class='c-cizgi' x='210' y='90' width='90' height='30' rx='0'/><text class='c-yazi' x='255' y='110.5' font-size='14' text-anchor='middle'>15</text></svg>"
+   }
+  },
+  {
+   "bolum": "Tablo okumak",
+   "baslik": "Önce başlığı oku",
+   "adim": [
+    {
+     "yaz": "Çoğu kişi önce sayılara atlar. Sen önce **başlığa** bak. Başlık üç şey söyler: **ne** sayılmış, **nerede ya da ne zaman**, **hangi birimle**."
+    },
+    {
+     "yaz": "Bak.",
+     "sekil": "<svg viewBox='0 0 320 130'><text class='c-yazi' x='160' y='21' font-size='14' text-anchor='middle'>Okul kantini, mart ayı</text><rect class='c-dolu' x='35' y='30' width='120' height='30' rx='0'/><text class='c-yazi' x='95' y='50.5' font-size='14' text-anchor='middle'>Ürün</text><rect class='c-dolu' x='155' y='30' width='130' height='30' rx='0'/><text class='c-yazi' x='220' y='50.5' font-size='14' text-anchor='middle'>Satış (adet)</text><rect class='c-cizgi' x='35' y='60' width='120' height='30' rx='0'/><text class='c-yazi' x='95' y='80.5' font-size='14' text-anchor='middle'>Tost</text><rect class='c-cizgi' x='155' y='60' width='130' height='30' rx='0'/><text class='c-yazi' x='220' y='80.5' font-size='14' text-anchor='middle'>120</text><rect class='c-cizgi' x='35' y='90' width='120' height='30' rx='0'/><text class='c-yazi' x='95' y='110.5' font-size='14' text-anchor='middle'>Ayran</text><rect class='c-cizgi' x='155' y='90' width='130' height='30' rx='0'/><text class='c-yazi' x='220' y='110.5' font-size='14' text-anchor='middle'>90</text></svg>"
+    },
+    {
+     "yaz": "Üçünü yaz.",
+     "satir": [
+      "Ne? Satılan ürünler",
+      "Ne zaman? Yalnız mart",
+      "Birim? Adet, yani tane"
+     ]
+    },
+    {
+     "yaz": "**Birim**, sayının neyle ölçüldüğüdür: adet, kilogram, litre, lira, dakika… 90 adet ile 90 kilogram aynı şey değildir."
+    },
+    {
+     "yaz": "Tablo yalnız **martı** anlatıyor. Nisanı, bütün yılı ya da başka bir okulu söylemiyor. Bunlar hakkında bu tabloyla konuşamazsın."
+    }
+   ],
+   "soru": {
+    "kok": "Kantin tablosuna göre hangisi söylenebilir?",
+    "sik": [
+     "Bir yılda 120 tost satılmıştır.",
+     "Martta 90 ayran satılmıştır.",
+     "Nisanda ayran satışı azalmıştır."
+    ],
+    "dogru": 1,
+    "neden": [
+     "Başlığa bak. Tablo bir yılı mı, bir ayı mı anlatıyor?",
+     null,
+     "Nisan tabloda hiç yok. Başlıkta hangi ay yazıyor?"
+    ],
+    "evet": "Evet: başlık mart, satır ayran, birim adet.",
+    "sekil": "<svg viewBox='0 0 320 130'><text class='c-yazi' x='160' y='21' font-size='14' text-anchor='middle'>Okul kantini, mart ayı</text><rect class='c-dolu' x='35' y='30' width='120' height='30' rx='0'/><text class='c-yazi' x='95' y='50.5' font-size='14' text-anchor='middle'>Ürün</text><rect class='c-dolu' x='155' y='30' width='130' height='30' rx='0'/><text class='c-yazi' x='220' y='50.5' font-size='14' text-anchor='middle'>Satış (adet)</text><rect class='c-cizgi' x='35' y='60' width='120' height='30' rx='0'/><text class='c-yazi' x='95' y='80.5' font-size='14' text-anchor='middle'>Tost</text><rect class='c-cizgi' x='155' y='60' width='130' height='30' rx='0'/><text class='c-yazi' x='220' y='80.5' font-size='14' text-anchor='middle'>120</text><rect class='c-cizgi' x='35' y='90' width='120' height='30' rx='0'/><text class='c-yazi' x='95' y='110.5' font-size='14' text-anchor='middle'>Ayran</text><rect class='c-cizgi' x='155' y='90' width='130' height='30' rx='0'/><text class='c-yazi' x='220' y='110.5' font-size='14' text-anchor='middle'>90</text></svg>"
+   },
+   "yine": [
+    {
+     "yaz": "Başlık, kavanozun etiketi gibidir. Etikette “vişne reçeli, 2026” yazıyorsa içinde kayısı arama."
+    }
+   ],
+   "soru2": {
+    "kok": "Bu tabloya göre hangisi söylenebilir?",
+    "sik": [
+     "8-B, cuma günü 6 kilogram atık toplamıştır.",
+     "8-B, bir haftada 6 kilogram atık toplamıştır.",
+     "8-B’de 6 öğrenci vardır."
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Başlıkta bir hafta değil, tek bir gün yazıyor.",
+     "6, öğrenci sayısı değil. Sütunun adına ve birimine bak."
+    ],
+    "evet": "Evet: başlık cuma, birim kilogram.",
+    "sekil": "<svg viewBox='0 0 320 130'><text class='c-yazi' x='160' y='21' font-size='14' text-anchor='middle'>Cuma günü toplanan atık</text><rect class='c-dolu' x='35' y='30' width='120' height='30' rx='0'/><text class='c-yazi' x='95' y='50.5' font-size='14' text-anchor='middle'>Sınıf</text><rect class='c-dolu' x='155' y='30' width='130' height='30' rx='0'/><text class='c-yazi' x='220' y='50.5' font-size='14' text-anchor='middle'>Atık (kg)</text><rect class='c-cizgi' x='35' y='60' width='120' height='30' rx='0'/><text class='c-yazi' x='95' y='80.5' font-size='14' text-anchor='middle'>8-A</text><rect class='c-cizgi' x='155' y='60' width='130' height='30' rx='0'/><text class='c-yazi' x='220' y='80.5' font-size='14' text-anchor='middle'>9</text><rect class='c-cizgi' x='35' y='90' width='120' height='30' rx='0'/><text class='c-yazi' x='95' y='110.5' font-size='14' text-anchor='middle'>8-B</text><rect class='c-cizgi' x='155' y='90' width='130' height='30' rx='0'/><text class='c-yazi' x='220' y='110.5' font-size='14' text-anchor='middle'>6</text></svg>"
+   }
+  },
+  {
+   "bolum": "Tablo okumak",
+   "baslik": "Karşılaştırmak: en çok, kaç fazla, toplam",
+   "adim": [
+    {
+     "yaz": "Tablo sorularının çoğu üç işten birini ister: **sırala**, **çıkar**, **topla**.",
+     "sekil": "<svg viewBox='0 0 320 160'><text class='c-yazi' x='160' y='21' font-size='14' text-anchor='middle'>Köylerdeki ev sayısı</text><rect class='c-dolu' x='45' y='30' width='130' height='30' rx='0'/><text class='c-yazi' x='110' y='50.5' font-size='14' text-anchor='middle'>Köy</text><rect class='c-dolu' x='175' y='30' width='100' height='30' rx='0'/><text class='c-yazi' x='225' y='50.5' font-size='14' text-anchor='middle'>Ev</text><rect class='c-cizgi' x='45' y='60' width='130' height='30' rx='0'/><text class='c-yazi' x='110' y='80.5' font-size='14' text-anchor='middle'>Ağaçlı</text><rect class='c-cizgi' x='175' y='60' width='100' height='30' rx='0'/><text class='c-yazi' x='225' y='80.5' font-size='14' text-anchor='middle'>80</text><rect class='c-cizgi' x='45' y='90' width='130' height='30' rx='0'/><text class='c-yazi' x='110' y='110.5' font-size='14' text-anchor='middle'>Derebaşı</text><rect class='c-cizgi' x='175' y='90' width='100' height='30' rx='0'/><text class='c-yazi' x='225' y='110.5' font-size='14' text-anchor='middle'>120</text><rect class='c-cizgi' x='45' y='120' width='130' height='30' rx='0'/><text class='c-yazi' x='110' y='140.5' font-size='14' text-anchor='middle'>Kuzören</text><rect class='c-cizgi' x='175' y='120' width='100' height='30' rx='0'/><text class='c-yazi' x='225' y='140.5' font-size='14' text-anchor='middle'>95</text></svg>"
+    },
+    {
+     "yaz": "“En çok ev nerede?” Sayıları karşılaştır.",
+     "satir": [
+      "80, 120, 95",
+      "en büyüğü 120",
+      "Derebaşı"
+     ]
+    },
+    {
+     "yaz": "“Derebaşı’nda, Kuzören’den **kaç fazla** ev var?” Fazla olandan az olanı çıkar.",
+     "satir": [
+      "120 − 95",
+      "= 25"
+     ]
+    },
+    {
+     "yaz": "“**Toplam** kaç ev var?” Hepsini topla.",
+     "satir": [
+      "80 + 120 = 200",
+      "200 + 95 = 295"
+     ]
+    },
+    {
+     "yaz": "Kökteki söz ne yapacağını söyler. “**Kaç fazla, kaç az, fark**” çıkarma ister. “**Toplam, hepsi**” toplama ister."
+    }
+   ],
+   "soru": {
+    "kok": "Kuzören’de, Ağaçlı’dan kaç fazla ev vardır?",
+    "sik": [
+     "175",
+     "15",
+     "95"
+    ],
+    "dogru": 1,
+    "neden": [
+     "İkisi toplanınca 175 olur. “Kaç fazla” çıkarma ister.",
+     null,
+     "95, Kuzören’in kendi sayısı. Ağaçlı’nınkini çıkar."
+    ],
+    "evet": "Evet: 95 − 80 = 15.",
+    "sekil": "<svg viewBox='0 0 320 160'><text class='c-yazi' x='160' y='21' font-size='14' text-anchor='middle'>Köylerdeki ev sayısı</text><rect class='c-dolu' x='45' y='30' width='130' height='30' rx='0'/><text class='c-yazi' x='110' y='50.5' font-size='14' text-anchor='middle'>Köy</text><rect class='c-dolu' x='175' y='30' width='100' height='30' rx='0'/><text class='c-yazi' x='225' y='50.5' font-size='14' text-anchor='middle'>Ev</text><rect class='c-cizgi' x='45' y='60' width='130' height='30' rx='0'/><text class='c-yazi' x='110' y='80.5' font-size='14' text-anchor='middle'>Ağaçlı</text><rect class='c-cizgi' x='175' y='60' width='100' height='30' rx='0'/><text class='c-yazi' x='225' y='80.5' font-size='14' text-anchor='middle'>80</text><rect class='c-cizgi' x='45' y='90' width='130' height='30' rx='0'/><text class='c-yazi' x='110' y='110.5' font-size='14' text-anchor='middle'>Derebaşı</text><rect class='c-cizgi' x='175' y='90' width='100' height='30' rx='0'/><text class='c-yazi' x='225' y='110.5' font-size='14' text-anchor='middle'>120</text><rect class='c-cizgi' x='45' y='120' width='130' height='30' rx='0'/><text class='c-yazi' x='110' y='140.5' font-size='14' text-anchor='middle'>Kuzören</text><rect class='c-cizgi' x='175' y='120' width='100' height='30' rx='0'/><text class='c-yazi' x='225' y='140.5' font-size='14' text-anchor='middle'>95</text></svg>"
+   },
+   "yine": [
+    {
+     "yaz": "İki ipi yan yana koy. Biri 95, biri 80. Uçları bir hizadan başlasın. Uzun olanın **artan** parçası farktır.",
+     "sekil": "<svg viewBox='0 0 320 92'><rect class='c-dolu' x='20' y='14' width='285' height='22' rx='2'/><rect class='c-dolu2' x='20' y='46' width='240' height='22' rx='2'/><line class='c-ince' x1='260' y1='8' x2='260' y2='74'/><text class='c-yazi' x='60' y='30' font-size='14' text-anchor='middle'>95</text><text class='c-yazi' x='60' y='62' font-size='14' text-anchor='middle'>80</text><text class='c-yazi' x='282' y='62' font-size='13' text-anchor='middle'>fark</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Derebaşı’nda, Ağaçlı’dan kaç fazla ev vardır?",
+    "sik": [
+     "200",
+     "120",
+     "40"
+    ],
+    "dogru": 2,
+    "neden": [
+     "İkisi toplanınca 200 olur. “Kaç fazla” çıkarma ister.",
+     "120, Derebaşı’nın kendi sayısı. Ağaçlı’nınkini çıkar.",
+     null
+    ],
+    "evet": "Evet: 120 − 80 = 40.",
+    "sekil": "<svg viewBox='0 0 320 160'><text class='c-yazi' x='160' y='21' font-size='14' text-anchor='middle'>Köylerdeki ev sayısı</text><rect class='c-dolu' x='45' y='30' width='130' height='30' rx='0'/><text class='c-yazi' x='110' y='50.5' font-size='14' text-anchor='middle'>Köy</text><rect class='c-dolu' x='175' y='30' width='100' height='30' rx='0'/><text class='c-yazi' x='225' y='50.5' font-size='14' text-anchor='middle'>Ev</text><rect class='c-cizgi' x='45' y='60' width='130' height='30' rx='0'/><text class='c-yazi' x='110' y='80.5' font-size='14' text-anchor='middle'>Ağaçlı</text><rect class='c-cizgi' x='175' y='60' width='100' height='30' rx='0'/><text class='c-yazi' x='225' y='80.5' font-size='14' text-anchor='middle'>80</text><rect class='c-cizgi' x='45' y='90' width='130' height='30' rx='0'/><text class='c-yazi' x='110' y='110.5' font-size='14' text-anchor='middle'>Derebaşı</text><rect class='c-cizgi' x='175' y='90' width='100' height='30' rx='0'/><text class='c-yazi' x='225' y='110.5' font-size='14' text-anchor='middle'>120</text><rect class='c-cizgi' x='45' y='120' width='130' height='30' rx='0'/><text class='c-yazi' x='110' y='140.5' font-size='14' text-anchor='middle'>Kuzören</text><rect class='c-cizgi' x='175' y='120' width='100' height='30' rx='0'/><text class='c-yazi' x='225' y='140.5' font-size='14' text-anchor='middle'>95</text></svg>"
+   }
+  },
+  {
+   "bolum": "Tablo okumak",
+   "baslik": "En büyük fark nerede?",
+   "adim": [
+    {
+     "yaz": "Sınavda sık çıkar: “İki sütun arasındaki **farkın** en büyük olduğu gün hangisidir?”",
+     "sekil": "<svg viewBox='0 0 320 160'><text class='c-yazi' x='160' y='21' font-size='14' text-anchor='middle'>Terminaldeki yolcular</text><rect class='c-dolu' x='25' y='30' width='110' height='30' rx='0'/><text class='c-yazi' x='80' y='50.5' font-size='14' text-anchor='middle'>Gün</text><rect class='c-dolu' x='135' y='30' width='80' height='30' rx='0'/><text class='c-yazi' x='175' y='50.5' font-size='14' text-anchor='middle'>Gelen</text><rect class='c-dolu' x='215' y='30' width='80' height='30' rx='0'/><text class='c-yazi' x='255' y='50.5' font-size='14' text-anchor='middle'>Giden</text><rect class='c-cizgi' x='25' y='60' width='110' height='30' rx='0'/><text class='c-yazi' x='80' y='80.5' font-size='14' text-anchor='middle'>Pazartesi</text><rect class='c-cizgi' x='135' y='60' width='80' height='30' rx='0'/><text class='c-yazi' x='175' y='80.5' font-size='14' text-anchor='middle'>50</text><rect class='c-cizgi' x='215' y='60' width='80' height='30' rx='0'/><text class='c-yazi' x='255' y='80.5' font-size='14' text-anchor='middle'>30</text><rect class='c-cizgi' x='25' y='90' width='110' height='30' rx='0'/><text class='c-yazi' x='80' y='110.5' font-size='14' text-anchor='middle'>Salı</text><rect class='c-cizgi' x='135' y='90' width='80' height='30' rx='0'/><text class='c-yazi' x='175' y='110.5' font-size='14' text-anchor='middle'>70</text><rect class='c-cizgi' x='215' y='90' width='80' height='30' rx='0'/><text class='c-yazi' x='255' y='110.5' font-size='14' text-anchor='middle'>60</text><rect class='c-cizgi' x='25' y='120' width='110' height='30' rx='0'/><text class='c-yazi' x='80' y='140.5' font-size='14' text-anchor='middle'>Çarşamba</text><rect class='c-cizgi' x='135' y='120' width='80' height='30' rx='0'/><text class='c-yazi' x='175' y='140.5' font-size='14' text-anchor='middle'>45</text><rect class='c-cizgi' x='215' y='120' width='80' height='30' rx='0'/><text class='c-yazi' x='255' y='140.5' font-size='14' text-anchor='middle'>10</text></svg>"
+    },
+    {
+     "yaz": "Göz hemen 70’e gider, çünkü en büyük sayı o. Ama soru en büyük **sayıyı** değil, en büyük **farkı** istiyor."
+    },
+    {
+     "yaz": "Her satırın yanına farkını yaz.",
+     "satir": [
+      "pazartesi: 50 − 30 = 20",
+      "salı: 70 − 60 = 10",
+      "çarşamba: 45 − 10 = 35",
+      "en büyüğü 35: çarşamba"
+     ]
+    },
+    {
+     "yaz": "Salı en kalabalık gündü. Yine de farkı en **küçük** çıktı. Göz kararı bakma, her satırı hesapla."
+    },
+    {
+     "yaz": "Fark için yeni bir sütun çizersen hiçbir satırı atlamazsın.",
+     "sekil": "<svg viewBox='0 0 320 136'><rect class='c-dolu' x='12' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='62' y='26.5' font-size='14' text-anchor='middle'>Gün</text><rect class='c-dolu' x='112' y='6' width='68' height='30' rx='0'/><text class='c-yazi' x='146' y='26.5' font-size='14' text-anchor='middle'>Gelen</text><rect class='c-dolu' x='180' y='6' width='68' height='30' rx='0'/><text class='c-yazi' x='214' y='26.5' font-size='14' text-anchor='middle'>Giden</text><rect class='c-dolu' x='248' y='6' width='60' height='30' rx='0'/><text class='c-yazi' x='278' y='26.5' font-size='14' text-anchor='middle'>Fark</text><rect class='c-cizgi' x='12' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='62' y='56.5' font-size='14' text-anchor='middle'>Pazartesi</text><rect class='c-cizgi' x='112' y='36' width='68' height='30' rx='0'/><text class='c-yazi' x='146' y='56.5' font-size='14' text-anchor='middle'>50</text><rect class='c-cizgi' x='180' y='36' width='68' height='30' rx='0'/><text class='c-yazi' x='214' y='56.5' font-size='14' text-anchor='middle'>30</text><rect class='c-dolu2' x='248' y='36' width='60' height='30' rx='0'/><text class='c-yazi' x='278' y='56.5' font-size='14' text-anchor='middle'>20</text><rect class='c-cizgi' x='12' y='66' width='100' height='30' rx='0'/><text class='c-yazi' x='62' y='86.5' font-size='14' text-anchor='middle'>Salı</text><rect class='c-cizgi' x='112' y='66' width='68' height='30' rx='0'/><text class='c-yazi' x='146' y='86.5' font-size='14' text-anchor='middle'>70</text><rect class='c-cizgi' x='180' y='66' width='68' height='30' rx='0'/><text class='c-yazi' x='214' y='86.5' font-size='14' text-anchor='middle'>60</text><rect class='c-dolu2' x='248' y='66' width='60' height='30' rx='0'/><text class='c-yazi' x='278' y='86.5' font-size='14' text-anchor='middle'>10</text><rect class='c-cizgi' x='12' y='96' width='100' height='30' rx='0'/><text class='c-yazi' x='62' y='116.5' font-size='14' text-anchor='middle'>Çarşamba</text><rect class='c-cizgi' x='112' y='96' width='68' height='30' rx='0'/><text class='c-yazi' x='146' y='116.5' font-size='14' text-anchor='middle'>45</text><rect class='c-cizgi' x='180' y='96' width='68' height='30' rx='0'/><text class='c-yazi' x='214' y='116.5' font-size='14' text-anchor='middle'>10</text><rect class='c-dolu3' x='248' y='96' width='60' height='30' rx='0'/><text class='c-yazi' x='278' y='116.5' font-size='14' text-anchor='middle'>35</text></svg>"
+    }
+   ],
+   "soru": {
+    "kok": "Elma ile armut satışı arasındaki fark en çok hangi aydadır?",
+    "sik": [
+     "Şubat",
+     "Mart",
+     "Ocak"
+    ],
+    "dogru": 1,
+    "neden": [
+     "En büyük sayı 60 orada ama fark 15. Öbür ayların farkını da bul.",
+     null,
+     "40 ile 35 birbirine çok yakın. Farkı küçük."
+    ],
+    "evet": "Evet: 30 − 10 = 20, en büyük fark.",
+    "sekil": "<svg viewBox='0 0 320 160'><text class='c-yazi' x='160' y='21' font-size='14' text-anchor='middle'>Satış (kg)</text><rect class='c-dolu' x='30' y='30' width='100' height='30' rx='0'/><text class='c-yazi' x='80' y='50.5' font-size='14' text-anchor='middle'>Ay</text><rect class='c-dolu' x='130' y='30' width='80' height='30' rx='0'/><text class='c-yazi' x='170' y='50.5' font-size='14' text-anchor='middle'>Elma</text><rect class='c-dolu' x='210' y='30' width='80' height='30' rx='0'/><text class='c-yazi' x='250' y='50.5' font-size='14' text-anchor='middle'>Armut</text><rect class='c-cizgi' x='30' y='60' width='100' height='30' rx='0'/><text class='c-yazi' x='80' y='80.5' font-size='14' text-anchor='middle'>Ocak</text><rect class='c-cizgi' x='130' y='60' width='80' height='30' rx='0'/><text class='c-yazi' x='170' y='80.5' font-size='14' text-anchor='middle'>40</text><rect class='c-cizgi' x='210' y='60' width='80' height='30' rx='0'/><text class='c-yazi' x='250' y='80.5' font-size='14' text-anchor='middle'>35</text><rect class='c-cizgi' x='30' y='90' width='100' height='30' rx='0'/><text class='c-yazi' x='80' y='110.5' font-size='14' text-anchor='middle'>Şubat</text><rect class='c-cizgi' x='130' y='90' width='80' height='30' rx='0'/><text class='c-yazi' x='170' y='110.5' font-size='14' text-anchor='middle'>60</text><rect class='c-cizgi' x='210' y='90' width='80' height='30' rx='0'/><text class='c-yazi' x='250' y='110.5' font-size='14' text-anchor='middle'>45</text><rect class='c-cizgi' x='30' y='120' width='100' height='30' rx='0'/><text class='c-yazi' x='80' y='140.5' font-size='14' text-anchor='middle'>Mart</text><rect class='c-cizgi' x='130' y='120' width='80' height='30' rx='0'/><text class='c-yazi' x='170' y='140.5' font-size='14' text-anchor='middle'>30</text><rect class='c-cizgi' x='210' y='120' width='80' height='30' rx='0'/><text class='c-yazi' x='250' y='140.5' font-size='14' text-anchor='middle'>10</text></svg>"
+   },
+   "yine": [
+    {
+     "yaz": "Her satırda iki kişi yan yana duruyor say. En uzun kişiyi değil, boyları birbirinden en **ayrı** duran ikiliyi arıyorsun."
+    },
+    {
+     "yaz": "Hesapla.",
+     "satir": [
+      "ocak: 40 − 35 = 5",
+      "şubat: 60 − 45 = 15",
+      "mart: 30 − 10 = 20"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Yetişkin ile çocuk sayısı arasındaki fark en çok hangi köydedir?",
+    "sik": [
+     "Ova",
+     "Kıyı",
+     "Yayla"
+    ],
+    "dogru": 2,
+    "neden": [
+     "En büyük sayı 90 orada ama fark 10. Öbürlerini de hesapla.",
+     "70 − 45 = 25. Bir köyde fark daha büyük.",
+     null
+    ],
+    "evet": "Evet: 50 − 15 = 35, en büyük fark.",
+    "sekil": "<svg viewBox='0 0 320 160'><text class='c-yazi' x='160' y='21' font-size='14' text-anchor='middle'>Şenliğe gelenler</text><rect class='c-dolu' x='30' y='30' width='100' height='30' rx='0'/><text class='c-yazi' x='80' y='50.5' font-size='14' text-anchor='middle'>Köy</text><rect class='c-dolu' x='130' y='30' width='80' height='30' rx='0'/><text class='c-yazi' x='170' y='50.5' font-size='14' text-anchor='middle'>Yetişkin</text><rect class='c-dolu' x='210' y='30' width='80' height='30' rx='0'/><text class='c-yazi' x='250' y='50.5' font-size='14' text-anchor='middle'>Çocuk</text><rect class='c-cizgi' x='30' y='60' width='100' height='30' rx='0'/><text class='c-yazi' x='80' y='80.5' font-size='14' text-anchor='middle'>Ova</text><rect class='c-cizgi' x='130' y='60' width='80' height='30' rx='0'/><text class='c-yazi' x='170' y='80.5' font-size='14' text-anchor='middle'>90</text><rect class='c-cizgi' x='210' y='60' width='80' height='30' rx='0'/><text class='c-yazi' x='250' y='80.5' font-size='14' text-anchor='middle'>80</text><rect class='c-cizgi' x='30' y='90' width='100' height='30' rx='0'/><text class='c-yazi' x='80' y='110.5' font-size='14' text-anchor='middle'>Yayla</text><rect class='c-cizgi' x='130' y='90' width='80' height='30' rx='0'/><text class='c-yazi' x='170' y='110.5' font-size='14' text-anchor='middle'>50</text><rect class='c-cizgi' x='210' y='90' width='80' height='30' rx='0'/><text class='c-yazi' x='250' y='110.5' font-size='14' text-anchor='middle'>15</text><rect class='c-cizgi' x='30' y='120' width='100' height='30' rx='0'/><text class='c-yazi' x='80' y='140.5' font-size='14' text-anchor='middle'>Kıyı</text><rect class='c-cizgi' x='130' y='120' width='80' height='30' rx='0'/><text class='c-yazi' x='170' y='140.5' font-size='14' text-anchor='middle'>70</text><rect class='c-cizgi' x='210' y='120' width='80' height='30' rx='0'/><text class='c-yazi' x='250' y='140.5' font-size='14' text-anchor='middle'>45</text></svg>"
+   }
+  },
+  {
+   "bolum": "Tablo okumak",
+   "baslik": "Kaç dakika sürdü?",
+   "adim": [
+    {
+     "yaz": "Tabloda kalkış ve varış saati verilir, yolun **ne kadar sürdüğü** sorulur. Önce bir hatırlatma: 1 saat **60** dakikadır."
+    },
+    {
+     "yaz": "08.40’ta kalkan minibüs 09.15’te vardı. Ne kadar sürdü?",
+     "sekil": "<svg viewBox='0 0 320 76'><rect class='c-dolu' x='50' y='6' width='110' height='30' rx='0'/><text class='c-yazi' x='105' y='26.5' font-size='14' text-anchor='middle'>Kalkış</text><rect class='c-dolu' x='160' y='6' width='110' height='30' rx='0'/><text class='c-yazi' x='215' y='26.5' font-size='14' text-anchor='middle'>Varış</text><rect class='c-cizgi' x='50' y='36' width='110' height='30' rx='0'/><text class='c-yazi' x='105' y='56.5' font-size='14' text-anchor='middle'>08.40</text><rect class='c-cizgi' x='160' y='36' width='110' height='30' rx='0'/><text class='c-yazi' x='215' y='56.5' font-size='14' text-anchor='middle'>09.15</text></svg>"
+    },
+    {
+     "yaz": "Önce **tam saate** kadar git, sonra kalanı ekle.",
+     "satir": [
+      "08.40 → 09.00: 20 dakika",
+      "09.00 → 09.15: 15 dakika",
+      "20 + 15 = 35 dakika"
+     ]
+    },
+    {
+     "yaz": "915 − 840 = 75 yaparsan yanılırsın. O hesap saati 100 dakika sayar. Oysa 08.59’dan sonra 09.00 gelir."
+    },
+    {
+     "yaz": "Yolu çizerek de görebilirsin.",
+     "sekil": "<svg viewBox='0 0 320 74'><line class='c-cizgi' x1='30' y1='30' x2='290' y2='30'/><line class='c-cizgi' x1='30' y1='24' x2='30' y2='36'/><line class='c-cizgi' x1='178' y1='24' x2='178' y2='36'/><line class='c-cizgi' x1='290' y1='24' x2='290' y2='36'/><text class='c-yazi' x='30' y='54' font-size='13' text-anchor='middle'>08.40</text><text class='c-yazi' x='178' y='54' font-size='13' text-anchor='middle'>09.00</text><text class='c-yazi' x='290' y='54' font-size='13' text-anchor='middle'>09.15</text><text class='c-yazi' x='104' y='18' font-size='13' text-anchor='middle'>20 dk</text><text class='c-yazi' x='234' y='18' font-size='13' text-anchor='middle'>15 dk</text></svg>"
+    },
+    {
+     "yaz": "Birden çok sefer varsa hepsinin süresini yanına yaz, sonra karşılaştır. En erken **kalkan**, en kısa **süren** demek değildir."
+    }
+   ],
+   "soru": {
+    "kok": "10.50’de başlayan film 11.20’de bitti. Kaç dakika sürdü?",
+    "sik": [
+     "70",
+     "20",
+     "30"
+    ],
+    "dogru": 2,
+    "neden": [
+     "1120 − 1050 yapılınca 70 çıkar. Oysa bir saat 60 dakikadır.",
+     "20, yalnız 11.00’den sonrası. 10.50’den 11.00’e kadar olanı da ekle.",
+     null
+    ],
+    "evet": "Evet: 10 + 20 = 30 dakika."
+   },
+   "yine": [
+    {
+     "yaz": "Saat kadranını düşün. Yelkovan önce 12’ye varır, sonra devam eder.",
+     "sekil": "<svg viewBox='0 0 320 74'><line class='c-cizgi' x1='30' y1='30' x2='290' y2='30'/><line class='c-cizgi' x1='30' y1='24' x2='30' y2='36'/><line class='c-cizgi' x1='117' y1='24' x2='117' y2='36'/><line class='c-cizgi' x1='290' y1='24' x2='290' y2='36'/><text class='c-yazi' x='30' y='54' font-size='13' text-anchor='middle'>10.50</text><text class='c-yazi' x='117' y='54' font-size='13' text-anchor='middle'>11.00</text><text class='c-yazi' x='290' y='54' font-size='13' text-anchor='middle'>11.20</text><text class='c-yazi' x='73' y='18' font-size='13' text-anchor='middle'>10 dk</text><text class='c-yazi' x='204' y='18' font-size='13' text-anchor='middle'>20 dk</text></svg>"
+    },
+    {
+     "yaz": "Tam saate kadar 10, sonra 20 dakika daha."
+    }
+   ],
+   "soru2": {
+    "kok": "13.35’te kalkan otobüs 14.10’da vardı. Yol kaç dakika sürdü?",
+    "sik": [
+     "35",
+     "75",
+     "25"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "1410 − 1335 yapılınca 75 çıkar. Oysa bir saat 60 dakikadır.",
+     "25, yalnız 14.00’e kadar olanı. Sonraki 10 dakikayı da ekle."
+    ],
+    "evet": "Evet: 25 + 10 = 35 dakika."
+   }
+  },
+  {
+   "bolum": "Grafik okumak",
+   "baslik": "Sütun grafiği",
+   "adim": [
+    {
+     "yaz": "Sayıların yerine yan yana **sütunlar** çizilirse karşılaştırmak kolaylaşır. Uzun sütun çok, kısa sütun az demektir.",
+     "sekil": "<svg viewBox='0 0 320 186'><text class='c-yazi' x='178' y='18' font-size='14' text-anchor='middle'>Dikilen fidan</text><line class='c-ince' x1='44' y1='160' x2='312' y2='160'/><text class='c-yazi' x='38' y='164' font-size='12' text-anchor='end'>0</text><line class='c-ince' x1='44' y1='128.5' x2='312' y2='128.5'/><text class='c-yazi' x='38' y='132.5' font-size='12' text-anchor='end'>10</text><line class='c-ince' x1='44' y1='97' x2='312' y2='97'/><text class='c-yazi' x='38' y='101' font-size='12' text-anchor='end'>20</text><line class='c-ince' x1='44' y1='65.5' x2='312' y2='65.5'/><text class='c-yazi' x='38' y='69.5' font-size='12' text-anchor='end'>30</text><line class='c-ince' x1='44' y1='34' x2='312' y2='34'/><text class='c-yazi' x='38' y='38' font-size='12' text-anchor='end'>40</text><line class='c-cizgi' x1='44' y1='160' x2='312' y2='160'/><line class='c-cizgi' x1='44' y1='160' x2='44' y2='30'/><text class='c-yazi' x='77.5' y='178' font-size='13' text-anchor='middle'>Pt</text><text class='c-yazi' x='144.5' y='178' font-size='13' text-anchor='middle'>Sa</text><text class='c-yazi' x='211.5' y='178' font-size='13' text-anchor='middle'>Ça</text><text class='c-yazi' x='278.5' y='178' font-size='13' text-anchor='middle'>Pe</text><rect class='c-dolu' x='60.5' y='97' width='34' height='63' rx='0'/><rect class='c-dolu' x='127.5' y='49.75' width='34' height='110.25' rx='0'/><rect class='c-dolu' x='194.5' y='128.5' width='34' height='31.5' rx='0'/><rect class='c-dolu' x='261.5' y='81.25' width='34' height='78.75' rx='0'/></svg>"
+    },
+    {
+     "yaz": "Alttaki yatay çizgide **günler** yazar: Pt pazartesi, Sa salı. Soldaki dik çizgide **sayılar** yazar. Bu çizgilere **eksen** denir."
+    },
+    {
+     "yaz": "Pazartesi kaç fidan dikilmiş?",
+     "satir": [
+      "pazartesi sütununun tepesine bak",
+      "tepeden sola, düz bir çizgiyle git",
+      "vardığın sayı: 20"
+     ]
+    },
+    {
+     "yaz": "Salının tepesi 30 ile 40’ın **tam ortasında**. Ortadaki sayı 35’tir.",
+     "sekil": "<svg viewBox='0 0 320 186'><text class='c-yazi' x='178' y='18' font-size='14' text-anchor='middle'>Dikilen fidan</text><line class='c-ince' x1='44' y1='160' x2='312' y2='160'/><text class='c-yazi' x='38' y='164' font-size='12' text-anchor='end'>0</text><line class='c-ince' x1='44' y1='128.5' x2='312' y2='128.5'/><text class='c-yazi' x='38' y='132.5' font-size='12' text-anchor='end'>10</text><line class='c-ince' x1='44' y1='97' x2='312' y2='97'/><text class='c-yazi' x='38' y='101' font-size='12' text-anchor='end'>20</text><line class='c-ince' x1='44' y1='65.5' x2='312' y2='65.5'/><text class='c-yazi' x='38' y='69.5' font-size='12' text-anchor='end'>30</text><line class='c-ince' x1='44' y1='34' x2='312' y2='34'/><text class='c-yazi' x='38' y='38' font-size='12' text-anchor='end'>40</text><line class='c-cizgi' x1='44' y1='160' x2='312' y2='160'/><line class='c-cizgi' x1='44' y1='160' x2='44' y2='30'/><text class='c-yazi' x='77.5' y='178' font-size='13' text-anchor='middle'>Pt</text><text class='c-yazi' x='144.5' y='178' font-size='13' text-anchor='middle'>Sa</text><text class='c-yazi' x='211.5' y='178' font-size='13' text-anchor='middle'>Ça</text><text class='c-yazi' x='278.5' y='178' font-size='13' text-anchor='middle'>Pe</text><rect class='c-dolu' x='60.5' y='97' width='34' height='63' rx='0'/><rect class='c-dolu2' x='127.5' y='49.75' width='34' height='110.25' rx='0'/><rect class='c-dolu' x='194.5' y='128.5' width='34' height='31.5' rx='0'/><rect class='c-dolu' x='261.5' y='81.25' width='34' height='78.75' rx='0'/><line class='c-vurgu' x1='44' y1='49.75' x2='127.5' y2='49.75'/></svg>"
+    },
+    {
+     "yaz": "Soldaki sayıların **kaçar kaçar** arttığına mutlaka bak. Burada 10’ar artıyor. Başka grafikte 5’er ya da 20’şer artabilir. O zaman orta da değişir."
+    }
+   ],
+   "soru": {
+    "kok": "Grafiğe göre Nil kaç sayfa okumuş?",
+    "sik": [
+     "10",
+     "15",
+     "20"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Tepe 10’un üstünde kalıyor. İki çizgi arasında nerede?",
+     null,
+     "Tepe 20’ye varmıyor. İki çizgi arasında nerede?"
+    ],
+    "evet": "Evet: 10 ile 20’nin tam ortası.",
+    "sekil": "<svg viewBox='0 0 320 186'><text class='c-yazi' x='178' y='18' font-size='14' text-anchor='middle'>Okunan sayfa</text><line class='c-ince' x1='44' y1='160' x2='312' y2='160'/><text class='c-yazi' x='38' y='164' font-size='12' text-anchor='end'>0</text><line class='c-ince' x1='44' y1='128.5' x2='312' y2='128.5'/><text class='c-yazi' x='38' y='132.5' font-size='12' text-anchor='end'>10</text><line class='c-ince' x1='44' y1='97' x2='312' y2='97'/><text class='c-yazi' x='38' y='101' font-size='12' text-anchor='end'>20</text><line class='c-ince' x1='44' y1='65.5' x2='312' y2='65.5'/><text class='c-yazi' x='38' y='69.5' font-size='12' text-anchor='end'>30</text><line class='c-ince' x1='44' y1='34' x2='312' y2='34'/><text class='c-yazi' x='38' y='38' font-size='12' text-anchor='end'>40</text><line class='c-cizgi' x1='44' y1='160' x2='312' y2='160'/><line class='c-cizgi' x1='44' y1='160' x2='44' y2='30'/><text class='c-yazi' x='88.6667' y='178' font-size='13' text-anchor='middle'>Nil</text><text class='c-yazi' x='178' y='178' font-size='13' text-anchor='middle'>Oya</text><text class='c-yazi' x='267.333' y='178' font-size='13' text-anchor='middle'>Can</text><rect class='c-dolu' x='71.6667' y='112.75' width='34' height='47.25' rx='0'/><rect class='c-dolu' x='161' y='65.5' width='34' height='94.5' rx='0'/><rect class='c-dolu' x='250.333' y='81.25' width='34' height='78.75' rx='0'/></svg>"
+   },
+   "yine": [
+    {
+     "yaz": "Cetveli sütunun tepesine yatay koy. Cetvel sola değdiği yerde sayıyı gösterir. İki sayının ortasına değiyorsa ortadakini söyle.",
+     "sekil": "<svg viewBox='0 0 320 186'><text class='c-yazi' x='178' y='18' font-size='14' text-anchor='middle'>Okunan sayfa</text><line class='c-ince' x1='44' y1='160' x2='312' y2='160'/><text class='c-yazi' x='38' y='164' font-size='12' text-anchor='end'>0</text><line class='c-ince' x1='44' y1='128.5' x2='312' y2='128.5'/><text class='c-yazi' x='38' y='132.5' font-size='12' text-anchor='end'>10</text><line class='c-ince' x1='44' y1='97' x2='312' y2='97'/><text class='c-yazi' x='38' y='101' font-size='12' text-anchor='end'>20</text><line class='c-ince' x1='44' y1='65.5' x2='312' y2='65.5'/><text class='c-yazi' x='38' y='69.5' font-size='12' text-anchor='end'>30</text><line class='c-ince' x1='44' y1='34' x2='312' y2='34'/><text class='c-yazi' x='38' y='38' font-size='12' text-anchor='end'>40</text><line class='c-cizgi' x1='44' y1='160' x2='312' y2='160'/><line class='c-cizgi' x1='44' y1='160' x2='44' y2='30'/><text class='c-yazi' x='88.6667' y='178' font-size='13' text-anchor='middle'>Nil</text><text class='c-yazi' x='178' y='178' font-size='13' text-anchor='middle'>Oya</text><text class='c-yazi' x='267.333' y='178' font-size='13' text-anchor='middle'>Can</text><rect class='c-dolu2' x='71.6667' y='112.75' width='34' height='47.25' rx='0'/><rect class='c-dolu' x='161' y='65.5' width='34' height='94.5' rx='0'/><rect class='c-dolu' x='250.333' y='81.25' width='34' height='78.75' rx='0'/><line class='c-vurgu' x1='44' y1='112.75' x2='71.6667' y2='112.75'/></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Grafiğe göre Dağ köyünde kaç kuzu var?",
+    "sik": [
+     "30",
+     "50",
+     "40"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Sayılar 20’şer artıyor. Tepe 40’ı geçmiş.",
+     null,
+     "Tepe 40’ın üstünde. 40 ile 60’ın ortasına bak."
+    ],
+    "evet": "Evet: 40 ile 60’ın tam ortası 50.",
+    "sekil": "<svg viewBox='0 0 320 186'><text class='c-yazi' x='178' y='18' font-size='14' text-anchor='middle'>Kuzu sayısı</text><line class='c-ince' x1='44' y1='160' x2='312' y2='160'/><text class='c-yazi' x='38' y='164' font-size='12' text-anchor='end'>0</text><line class='c-ince' x1='44' y1='128.5' x2='312' y2='128.5'/><text class='c-yazi' x='38' y='132.5' font-size='12' text-anchor='end'>20</text><line class='c-ince' x1='44' y1='97' x2='312' y2='97'/><text class='c-yazi' x='38' y='101' font-size='12' text-anchor='end'>40</text><line class='c-ince' x1='44' y1='65.5' x2='312' y2='65.5'/><text class='c-yazi' x='38' y='69.5' font-size='12' text-anchor='end'>60</text><line class='c-ince' x1='44' y1='34' x2='312' y2='34'/><text class='c-yazi' x='38' y='38' font-size='12' text-anchor='end'>80</text><line class='c-cizgi' x1='44' y1='160' x2='312' y2='160'/><line class='c-cizgi' x1='44' y1='160' x2='44' y2='30'/><text class='c-yazi' x='88.6667' y='178' font-size='13' text-anchor='middle'>Ova</text><text class='c-yazi' x='178' y='178' font-size='13' text-anchor='middle'>Dağ</text><text class='c-yazi' x='267.333' y='178' font-size='13' text-anchor='middle'>Kıyı</text><rect class='c-dolu' x='71.6667' y='128.5' width='34' height='31.5' rx='0'/><rect class='c-dolu' x='161' y='81.25' width='34' height='78.75' rx='0'/><rect class='c-dolu' x='250.333' y='97' width='34' height='63' rx='0'/></svg>"
+   }
+  },
+  {
+   "bolum": "Grafik okumak",
+   "baslik": "Yan yana iki sütun",
+   "adim": [
+    {
+     "yaz": "Bazen her günün iki sütunu olur. Hangisinin ne olduğunu alttaki **açıklama kutusu** söyler.",
+     "sekil": "<svg viewBox='0 0 320 212'><text class='c-yazi' x='178' y='18' font-size='14' text-anchor='middle'>Satılan içecek</text><line class='c-ince' x1='44' y1='160' x2='312' y2='160'/><text class='c-yazi' x='38' y='164' font-size='12' text-anchor='end'>0</text><line class='c-ince' x1='44' y1='128.5' x2='312' y2='128.5'/><text class='c-yazi' x='38' y='132.5' font-size='12' text-anchor='end'>10</text><line class='c-ince' x1='44' y1='97' x2='312' y2='97'/><text class='c-yazi' x='38' y='101' font-size='12' text-anchor='end'>20</text><line class='c-ince' x1='44' y1='65.5' x2='312' y2='65.5'/><text class='c-yazi' x='38' y='69.5' font-size='12' text-anchor='end'>30</text><line class='c-ince' x1='44' y1='34' x2='312' y2='34'/><text class='c-yazi' x='38' y='38' font-size='12' text-anchor='end'>40</text><line class='c-cizgi' x1='44' y1='160' x2='312' y2='160'/><line class='c-cizgi' x1='44' y1='160' x2='44' y2='30'/><text class='c-yazi' x='88.6667' y='178' font-size='13' text-anchor='middle'>Pt</text><text class='c-yazi' x='178' y='178' font-size='13' text-anchor='middle'>Sa</text><text class='c-yazi' x='267.333' y='178' font-size='13' text-anchor='middle'>Ça</text><rect class='c-dolu' x='57.4' y='97' width='31.2667' height='63' rx='0'/><rect class='c-dolu2' x='88.6667' y='128.5' width='31.2667' height='31.5' rx='0'/><rect class='c-dolu' x='146.733' y='112.75' width='31.2667' height='47.25' rx='0'/><rect class='c-dolu2' x='178' y='65.5' width='31.2667' height='94.5' rx='0'/><rect class='c-dolu' x='236.067' y='81.25' width='31.2667' height='78.75' rx='0'/><rect class='c-dolu2' x='267.333' y='81.25' width='31.2667' height='78.75' rx='0'/><rect class='c-dolu' x='70' y='190' width='14' height='14' rx='0'/><text class='c-yazi' x='90' y='202' font-size='13' text-anchor='start'>çay</text><rect class='c-dolu2' x='160' y='190' width='14' height='14' rx='0'/><text class='c-yazi' x='180' y='202' font-size='13' text-anchor='start'>süt</text></svg>"
+    },
+    {
+     "yaz": "Mavi çay, sarı süt. Grafiğe bakmadan önce bunu öğren. Yoksa iki ürünü ters okursun."
+    },
+    {
+     "yaz": "Salı kaç süt satılmış?",
+     "satir": [
+      "salıyı bul: iki sütun var",
+      "süt sarıydı: sarının tepesine bak",
+      "30"
+     ]
+    },
+    {
+     "yaz": "Çay ile süt hangi gün eşit?",
+     "satir": [
+      "pazartesi: 20 ve 10, değil",
+      "salı: 15 ve 30, değil",
+      "çarşamba: 25 ve 25, eşit"
+     ]
+    },
+    {
+     "yaz": "İki sütunun tepesi **aynı hizadaysa** sayılar eşittir. Aradaki boşluk ne kadar çoksa fark o kadar büyüktür."
+    }
+   ],
+   "soru": {
+    "kok": "Grafiğe göre süt, çaydan hangi gün daha çok satılmış?",
+    "sik": [
+     "Pazartesi",
+     "Salı",
+     "Çarşamba"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Pazartesi uzun olan mavi. Açıklamada mavi neydi?",
+     null,
+     "Çarşamba iki tepe aynı hizada."
+    ],
+    "evet": "Evet: salı sarı sütun daha uzun.",
+    "sekil": "<svg viewBox='0 0 320 212'><text class='c-yazi' x='178' y='18' font-size='14' text-anchor='middle'>Satılan içecek</text><line class='c-ince' x1='44' y1='160' x2='312' y2='160'/><text class='c-yazi' x='38' y='164' font-size='12' text-anchor='end'>0</text><line class='c-ince' x1='44' y1='128.5' x2='312' y2='128.5'/><text class='c-yazi' x='38' y='132.5' font-size='12' text-anchor='end'>10</text><line class='c-ince' x1='44' y1='97' x2='312' y2='97'/><text class='c-yazi' x='38' y='101' font-size='12' text-anchor='end'>20</text><line class='c-ince' x1='44' y1='65.5' x2='312' y2='65.5'/><text class='c-yazi' x='38' y='69.5' font-size='12' text-anchor='end'>30</text><line class='c-ince' x1='44' y1='34' x2='312' y2='34'/><text class='c-yazi' x='38' y='38' font-size='12' text-anchor='end'>40</text><line class='c-cizgi' x1='44' y1='160' x2='312' y2='160'/><line class='c-cizgi' x1='44' y1='160' x2='44' y2='30'/><text class='c-yazi' x='88.6667' y='178' font-size='13' text-anchor='middle'>Pt</text><text class='c-yazi' x='178' y='178' font-size='13' text-anchor='middle'>Sa</text><text class='c-yazi' x='267.333' y='178' font-size='13' text-anchor='middle'>Ça</text><rect class='c-dolu' x='57.4' y='97' width='31.2667' height='63' rx='0'/><rect class='c-dolu2' x='88.6667' y='128.5' width='31.2667' height='31.5' rx='0'/><rect class='c-dolu' x='146.733' y='112.75' width='31.2667' height='47.25' rx='0'/><rect class='c-dolu2' x='178' y='65.5' width='31.2667' height='94.5' rx='0'/><rect class='c-dolu' x='236.067' y='81.25' width='31.2667' height='78.75' rx='0'/><rect class='c-dolu2' x='267.333' y='81.25' width='31.2667' height='78.75' rx='0'/><rect class='c-dolu' x='70' y='190' width='14' height='14' rx='0'/><text class='c-yazi' x='90' y='202' font-size='13' text-anchor='start'>çay</text><rect class='c-dolu2' x='160' y='190' width='14' height='14' rx='0'/><text class='c-yazi' x='180' y='202' font-size='13' text-anchor='start'>süt</text></svg>"
+   },
+   "yine": [
+    {
+     "yaz": "Soruyu renge çevir. “Süt, çaydan çok.” demek “**Sarı, maviden uzun.**” demektir. Şimdi yalnız renge bakarak o günü bul."
+    }
+   ],
+   "soru2": {
+    "kok": "Grafiğe göre hangi ay yumurta, peynirden daha çok satılmış?",
+    "sik": [
+     "Mart",
+     "Ocak",
+     "Şubat"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Ocakta iki tepe aynı hizada.",
+     "Şubatta uzun olan sarı. Açıklamada sarı neydi?"
+    ],
+    "evet": "Evet: martta mavi sütun daha uzun.",
+    "sekil": "<svg viewBox='0 0 320 212'><text class='c-yazi' x='178' y='18' font-size='14' text-anchor='middle'>Satış (koli)</text><line class='c-ince' x1='44' y1='160' x2='312' y2='160'/><text class='c-yazi' x='38' y='164' font-size='12' text-anchor='end'>0</text><line class='c-ince' x1='44' y1='128.5' x2='312' y2='128.5'/><text class='c-yazi' x='38' y='132.5' font-size='12' text-anchor='end'>10</text><line class='c-ince' x1='44' y1='97' x2='312' y2='97'/><text class='c-yazi' x='38' y='101' font-size='12' text-anchor='end'>20</text><line class='c-ince' x1='44' y1='65.5' x2='312' y2='65.5'/><text class='c-yazi' x='38' y='69.5' font-size='12' text-anchor='end'>30</text><line class='c-ince' x1='44' y1='34' x2='312' y2='34'/><text class='c-yazi' x='38' y='38' font-size='12' text-anchor='end'>40</text><line class='c-cizgi' x1='44' y1='160' x2='312' y2='160'/><line class='c-cizgi' x1='44' y1='160' x2='44' y2='30'/><text class='c-yazi' x='88.6667' y='178' font-size='13' text-anchor='middle'>Ocak</text><text class='c-yazi' x='178' y='178' font-size='13' text-anchor='middle'>Şubat</text><text class='c-yazi' x='267.333' y='178' font-size='13' text-anchor='middle'>Mart</text><rect class='c-dolu' x='57.4' y='97' width='31.2667' height='63' rx='0'/><rect class='c-dolu2' x='88.6667' y='97' width='31.2667' height='63' rx='0'/><rect class='c-dolu' x='146.733' y='128.5' width='31.2667' height='31.5' rx='0'/><rect class='c-dolu2' x='178' y='65.5' width='31.2667' height='94.5' rx='0'/><rect class='c-dolu' x='236.067' y='49.75' width='31.2667' height='110.25' rx='0'/><rect class='c-dolu2' x='267.333' y='112.75' width='31.2667' height='47.25' rx='0'/><rect class='c-dolu' x='70' y='190' width='14' height='14' rx='0'/><text class='c-yazi' x='90' y='202' font-size='13' text-anchor='start'>yumurta</text><rect class='c-dolu2' x='160' y='190' width='14' height='14' rx='0'/><text class='c-yazi' x='180' y='202' font-size='13' text-anchor='start'>peynir</text></svg>"
+   }
+  },
+  {
+   "bolum": "Grafik okumak",
+   "baslik": "Çizgi grafiği: çıkış, iniş, düz",
+   "adim": [
+    {
+     "yaz": "Zaman içinde değişen bir şey çoğu zaman **çizgi grafiğiyle** gösterilir. Her nokta bir ölçümdür, çizgi noktaları birleştirir.",
+     "sekil": "<svg viewBox='0 0 320 186'><text class='c-yazi' x='178' y='18' font-size='14' text-anchor='middle'>Sıcaklık (derece)</text><line class='c-ince' x1='44' y1='160' x2='312' y2='160'/><text class='c-yazi' x='38' y='164' font-size='12' text-anchor='end'>0</text><line class='c-ince' x1='44' y1='118' x2='312' y2='118'/><text class='c-yazi' x='38' y='122' font-size='12' text-anchor='end'>4</text><line class='c-ince' x1='44' y1='76' x2='312' y2='76'/><text class='c-yazi' x='38' y='80' font-size='12' text-anchor='end'>8</text><line class='c-ince' x1='44' y1='34' x2='312' y2='34'/><text class='c-yazi' x='38' y='38' font-size='12' text-anchor='end'>12</text><line class='c-cizgi' x1='44' y1='160' x2='312' y2='160'/><line class='c-cizgi' x1='44' y1='160' x2='44' y2='30'/><text class='c-yazi' x='77.5' y='178' font-size='13' text-anchor='middle'>08.00</text><text class='c-yazi' x='144.5' y='178' font-size='13' text-anchor='middle'>10.00</text><text class='c-yazi' x='211.5' y='178' font-size='13' text-anchor='middle'>12.00</text><text class='c-yazi' x='278.5' y='178' font-size='13' text-anchor='middle'>14.00</text><polyline class='c-vurgu' points='77.5,118.0 144.5,55.0 211.5,55.0 278.5,97.0'/><circle class='c-dolu2' cx='77.5' cy='118.0' r='4.5'/><text class='c-yazi' x='77.5' y='108' font-size='13' text-anchor='middle'>4</text><circle class='c-dolu2' cx='144.5' cy='55.0' r='4.5'/><text class='c-yazi' x='132.5' y='45' font-size='13' text-anchor='middle'>10</text><circle class='c-dolu2' cx='211.5' cy='55.0' r='4.5'/><text class='c-yazi' x='211.5' y='45' font-size='13' text-anchor='middle'>10</text><circle class='c-dolu2' cx='278.5' cy='97.0' r='4.5'/><text class='c-yazi' x='278.5' y='87' font-size='13' text-anchor='middle'>6</text></svg>"
+    },
+    {
+     "yaz": "Soldan sağa yürü. Çizgi **yukarı** gidiyorsa artıyor."
+    },
+    {
+     "yaz": "Çizgi **aşağı** gidiyorsa azalıyor."
+    },
+    {
+     "yaz": "Çizgi **düz**, yani yatay gidiyorsa **değişmiyor**. Düz çizgi “sıfır” demek değildir. 10.00 ile 12.00 arasında sıcaklık 10’da kaldı."
+    },
+    {
+     "yaz": "Grafiği sözle anlatalım.",
+     "satir": [
+      "08.00 ile 10.00: 4’ten 10’a, arttı",
+      "10.00 ile 12.00: 10’da kaldı",
+      "12.00 ile 14.00: 10’dan 6’ya, azaldı"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Hangi aylar arasında satış değişmemiştir?",
+    "sik": [
+     "Ocak ile şubat",
+     "Mart ile nisan",
+     "Şubat ile mart"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Orada çizgi yukarı gidiyor: satış artmış.",
+     "Orada çizgi aşağı gidiyor: satış azalmış.",
+     null
+    ],
+    "evet": "Evet: çizgi orada düz gidiyor.",
+    "sekil": "<svg viewBox='0 0 320 186'><text class='c-yazi' x='178' y='18' font-size='14' text-anchor='middle'>Satılan halı</text><line class='c-ince' x1='44' y1='160' x2='312' y2='160'/><text class='c-yazi' x='38' y='164' font-size='12' text-anchor='end'>0</text><line class='c-ince' x1='44' y1='128.5' x2='312' y2='128.5'/><text class='c-yazi' x='38' y='132.5' font-size='12' text-anchor='end'>10</text><line class='c-ince' x1='44' y1='97' x2='312' y2='97'/><text class='c-yazi' x='38' y='101' font-size='12' text-anchor='end'>20</text><line class='c-ince' x1='44' y1='65.5' x2='312' y2='65.5'/><text class='c-yazi' x='38' y='69.5' font-size='12' text-anchor='end'>30</text><line class='c-ince' x1='44' y1='34' x2='312' y2='34'/><text class='c-yazi' x='38' y='38' font-size='12' text-anchor='end'>40</text><line class='c-cizgi' x1='44' y1='160' x2='312' y2='160'/><line class='c-cizgi' x1='44' y1='160' x2='44' y2='30'/><text class='c-yazi' x='77.5' y='178' font-size='13' text-anchor='middle'>Oca</text><text class='c-yazi' x='144.5' y='178' font-size='13' text-anchor='middle'>Şub</text><text class='c-yazi' x='211.5' y='178' font-size='13' text-anchor='middle'>Mar</text><text class='c-yazi' x='278.5' y='178' font-size='13' text-anchor='middle'>Nis</text><polyline class='c-vurgu' points='77.5,97.0 144.5,65.5 211.5,65.5 278.5,112.8'/><circle class='c-dolu2' cx='77.5' cy='97.0' r='4.5'/><circle class='c-dolu2' cx='144.5' cy='65.5' r='4.5'/><circle class='c-dolu2' cx='211.5' cy='65.5' r='4.5'/><circle class='c-dolu2' cx='278.5' cy='112.8' r='4.5'/></svg>"
+   },
+   "yine": [
+    {
+     "yaz": "Çizgiyi bir yol say. Yokuş yukarı: artış. Yokuş aşağı: azalış. **Düz yol**: değişme yok. Hangi iki ay arasında düz yürüyorsun?"
+    }
+   ],
+   "soru2": {
+    "kok": "Hangi aylar arasında satış azalmıştır?",
+    "sik": [
+     "Mart ile nisan",
+     "Ocak ile şubat",
+     "Şubat ile mart"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Orada çizgi düz: satış değişmemiş.",
+     "Orada çizgi yukarı gidiyor: satış artmış."
+    ],
+    "evet": "Evet: çizgi orada aşağı iniyor.",
+    "sekil": "<svg viewBox='0 0 320 186'><text class='c-yazi' x='178' y='18' font-size='14' text-anchor='middle'>Satılan kilim</text><line class='c-ince' x1='44' y1='160' x2='312' y2='160'/><text class='c-yazi' x='38' y='164' font-size='12' text-anchor='end'>0</text><line class='c-ince' x1='44' y1='128.5' x2='312' y2='128.5'/><text class='c-yazi' x='38' y='132.5' font-size='12' text-anchor='end'>10</text><line class='c-ince' x1='44' y1='97' x2='312' y2='97'/><text class='c-yazi' x='38' y='101' font-size='12' text-anchor='end'>20</text><line class='c-ince' x1='44' y1='65.5' x2='312' y2='65.5'/><text class='c-yazi' x='38' y='69.5' font-size='12' text-anchor='end'>30</text><line class='c-ince' x1='44' y1='34' x2='312' y2='34'/><text class='c-yazi' x='38' y='38' font-size='12' text-anchor='end'>40</text><line class='c-cizgi' x1='44' y1='160' x2='312' y2='160'/><line class='c-cizgi' x1='44' y1='160' x2='44' y2='30'/><text class='c-yazi' x='77.5' y='178' font-size='13' text-anchor='middle'>Oca</text><text class='c-yazi' x='144.5' y='178' font-size='13' text-anchor='middle'>Şub</text><text class='c-yazi' x='211.5' y='178' font-size='13' text-anchor='middle'>Mar</text><text class='c-yazi' x='278.5' y='178' font-size='13' text-anchor='middle'>Nis</text><polyline class='c-vurgu' points='77.5,128.5 144.5,128.5 211.5,65.5 278.5,97.0'/><circle class='c-dolu2' cx='77.5' cy='128.5' r='4.5'/><circle class='c-dolu2' cx='144.5' cy='128.5' r='4.5'/><circle class='c-dolu2' cx='211.5' cy='65.5' r='4.5'/><circle class='c-dolu2' cx='278.5' cy='97.0' r='4.5'/></svg>"
+   }
+  },
+  {
+   "bolum": "Grafik okumak",
+   "baslik": "En çok ne zaman arttı?",
+   "adim": [
+    {
+     "yaz": "“En çok **satış** hangi gün?” ile “Satış en çok hangi gün **artmış**?” aynı soru değildir.",
+     "sekil": "<svg viewBox='0 0 320 186'><text class='c-yazi' x='178' y='18' font-size='14' text-anchor='middle'>Satılan ekmek</text><line class='c-ince' x1='44' y1='160' x2='312' y2='160'/><text class='c-yazi' x='38' y='164' font-size='12' text-anchor='end'>0</text><line class='c-ince' x1='44' y1='134.8' x2='312' y2='134.8'/><text class='c-yazi' x='38' y='138.8' font-size='12' text-anchor='end'>10</text><line class='c-ince' x1='44' y1='109.6' x2='312' y2='109.6'/><text class='c-yazi' x='38' y='113.6' font-size='12' text-anchor='end'>20</text><line class='c-ince' x1='44' y1='84.4' x2='312' y2='84.4'/><text class='c-yazi' x='38' y='88.4' font-size='12' text-anchor='end'>30</text><line class='c-ince' x1='44' y1='59.2' x2='312' y2='59.2'/><text class='c-yazi' x='38' y='63.2' font-size='12' text-anchor='end'>40</text><line class='c-ince' x1='44' y1='34' x2='312' y2='34'/><text class='c-yazi' x='38' y='38' font-size='12' text-anchor='end'>50</text><line class='c-cizgi' x1='44' y1='160' x2='312' y2='160'/><line class='c-cizgi' x1='44' y1='160' x2='44' y2='30'/><text class='c-yazi' x='77.5' y='178' font-size='13' text-anchor='middle'>Pt</text><text class='c-yazi' x='144.5' y='178' font-size='13' text-anchor='middle'>Sa</text><text class='c-yazi' x='211.5' y='178' font-size='13' text-anchor='middle'>Ça</text><text class='c-yazi' x='278.5' y='178' font-size='13' text-anchor='middle'>Pe</text><polyline class='c-vurgu' points='77.5,134.8 144.5,84.4 211.5,59.2 278.5,46.6'/><circle class='c-dolu2' cx='77.5' cy='134.8' r='4.5'/><text class='c-yazi' x='77.5' y='124.8' font-size='13' text-anchor='middle'>10</text><circle class='c-dolu2' cx='144.5' cy='84.4' r='4.5'/><text class='c-yazi' x='132.5' y='74.4' font-size='13' text-anchor='middle'>30</text><circle class='c-dolu2' cx='211.5' cy='59.2' r='4.5'/><text class='c-yazi' x='199.5' y='49.2' font-size='13' text-anchor='middle'>40</text><circle class='c-dolu2' cx='278.5' cy='46.6' r='4.5'/><text class='c-yazi' x='266.5' y='36.6' font-size='13' text-anchor='middle'>45</text></svg>"
+    },
+    {
+     "yaz": "İlkinde en **yüksek noktayı** ararsın: perşembe, 45."
+    },
+    {
+     "yaz": "İkincisinde bir önceki günle **farkı** ararsın.",
+     "satir": [
+      "salı: 30 − 10 = 20",
+      "çarşamba: 40 − 30 = 10",
+      "perşembe: 45 − 40 = 5",
+      "en çok artış salı günü"
+     ]
+    },
+    {
+     "yaz": "Perşembe en yüksek gün ama en az artan gün. En sık yanlış budur: en yüksek noktayı en büyük artış sanmak."
+    },
+    {
+     "yaz": "Çizgiye bakarak da görürsün. Çizgi ne kadar **dikse** değişim o kadar hızlıdır. Pazartesiden salıya giden parça en dik olandır."
+    },
+    {
+     "yaz": "İlk gün için artış söylenemez. Pazartesiden önceki gün grafikte **yok**."
+    }
+   ],
+   "soru": {
+    "kok": "Satış, bir önceki güne göre en çok hangi gün artmıştır?",
+    "sik": [
+     "Perşembe",
+     "Çarşamba",
+     "Salı"
+    ],
+    "dogru": 1,
+    "neden": [
+     "En yüksek gün o ama artış yalnız 5. Farklara bak.",
+     null,
+     "5’ten 10’a, artış 5. Daha dik bir parça var."
+    ],
+    "evet": "Evet: 10’dan 30’a, artış 20.",
+    "sekil": "<svg viewBox='0 0 320 186'><text class='c-yazi' x='178' y='18' font-size='14' text-anchor='middle'>Satılan simit</text><line class='c-ince' x1='44' y1='160' x2='312' y2='160'/><text class='c-yazi' x='38' y='164' font-size='12' text-anchor='end'>0</text><line class='c-ince' x1='44' y1='128.5' x2='312' y2='128.5'/><text class='c-yazi' x='38' y='132.5' font-size='12' text-anchor='end'>10</text><line class='c-ince' x1='44' y1='97' x2='312' y2='97'/><text class='c-yazi' x='38' y='101' font-size='12' text-anchor='end'>20</text><line class='c-ince' x1='44' y1='65.5' x2='312' y2='65.5'/><text class='c-yazi' x='38' y='69.5' font-size='12' text-anchor='end'>30</text><line class='c-ince' x1='44' y1='34' x2='312' y2='34'/><text class='c-yazi' x='38' y='38' font-size='12' text-anchor='end'>40</text><line class='c-cizgi' x1='44' y1='160' x2='312' y2='160'/><line class='c-cizgi' x1='44' y1='160' x2='44' y2='30'/><text class='c-yazi' x='77.5' y='178' font-size='13' text-anchor='middle'>Pt</text><text class='c-yazi' x='144.5' y='178' font-size='13' text-anchor='middle'>Sa</text><text class='c-yazi' x='211.5' y='178' font-size='13' text-anchor='middle'>Ça</text><text class='c-yazi' x='278.5' y='178' font-size='13' text-anchor='middle'>Pe</text><polyline class='c-vurgu' points='77.5,144.2 144.5,128.5 211.5,65.5 278.5,49.8'/><circle class='c-dolu2' cx='77.5' cy='144.2' r='4.5'/><text class='c-yazi' x='77.5' y='134.25' font-size='13' text-anchor='middle'>5</text><circle class='c-dolu2' cx='144.5' cy='128.5' r='4.5'/><text class='c-yazi' x='132.5' y='118.5' font-size='13' text-anchor='middle'>10</text><circle class='c-dolu2' cx='211.5' cy='65.5' r='4.5'/><text class='c-yazi' x='199.5' y='55.5' font-size='13' text-anchor='middle'>30</text><circle class='c-dolu2' cx='278.5' cy='49.8' r='4.5'/><text class='c-yazi' x='266.5' y='39.75' font-size='13' text-anchor='middle'>35</text></svg>"
+   },
+   "yine": [
+    {
+     "yaz": "Merdiven çıktığını düşün. En üst basamağı değil, **en yüksek adımı** attığın yeri arıyorsun."
+    },
+    {
+     "yaz": "Adımların boyu:",
+     "satir": [
+      "5’ten 10’a: 5",
+      "10’dan 30’a: 20",
+      "30’dan 35’e: 5"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Depodaki su, bir önceki güne göre en çok hangi gün azalmıştır?",
+    "sik": [
+     "Salı",
+     "Perşembe",
+     "Çarşamba"
+    ],
+    "dogru": 2,
+    "neden": [
+     "40’tan 35’e, azalma 5. Daha dik bir iniş var.",
+     "En az su o gün ama azalma yalnız 5. Farklara bak.",
+     null
+    ],
+    "evet": "Evet: 35’ten 15’e, azalma 20.",
+    "sekil": "<svg viewBox='0 0 320 186'><text class='c-yazi' x='178' y='18' font-size='14' text-anchor='middle'>Depodaki su (ton)</text><line class='c-ince' x1='44' y1='160' x2='312' y2='160'/><text class='c-yazi' x='38' y='164' font-size='12' text-anchor='end'>0</text><line class='c-ince' x1='44' y1='128.5' x2='312' y2='128.5'/><text class='c-yazi' x='38' y='132.5' font-size='12' text-anchor='end'>10</text><line class='c-ince' x1='44' y1='97' x2='312' y2='97'/><text class='c-yazi' x='38' y='101' font-size='12' text-anchor='end'>20</text><line class='c-ince' x1='44' y1='65.5' x2='312' y2='65.5'/><text class='c-yazi' x='38' y='69.5' font-size='12' text-anchor='end'>30</text><line class='c-ince' x1='44' y1='34' x2='312' y2='34'/><text class='c-yazi' x='38' y='38' font-size='12' text-anchor='end'>40</text><line class='c-cizgi' x1='44' y1='160' x2='312' y2='160'/><line class='c-cizgi' x1='44' y1='160' x2='44' y2='30'/><text class='c-yazi' x='77.5' y='178' font-size='13' text-anchor='middle'>Pt</text><text class='c-yazi' x='144.5' y='178' font-size='13' text-anchor='middle'>Sa</text><text class='c-yazi' x='211.5' y='178' font-size='13' text-anchor='middle'>Ça</text><text class='c-yazi' x='278.5' y='178' font-size='13' text-anchor='middle'>Pe</text><polyline class='c-vurgu' points='77.5,34.0 144.5,49.8 211.5,112.8 278.5,128.5'/><circle class='c-dolu2' cx='77.5' cy='34.0' r='4.5'/><text class='c-yazi' x='77.5' y='24' font-size='13' text-anchor='middle'>40</text><circle class='c-dolu2' cx='144.5' cy='49.8' r='4.5'/><text class='c-yazi' x='144.5' y='39.75' font-size='13' text-anchor='middle'>35</text><circle class='c-dolu2' cx='211.5' cy='112.8' r='4.5'/><text class='c-yazi' x='211.5' y='102.75' font-size='13' text-anchor='middle'>15</text><circle class='c-dolu2' cx='278.5' cy='128.5' r='4.5'/><text class='c-yazi' x='278.5' y='118.5' font-size='13' text-anchor='middle'>10</text></svg>"
+   }
+  },
+  {
+   "bolum": "Grafik okumak",
+   "baslik": "Çizginin hikâyesi",
+   "adim": [
+    {
+     "yaz": "Bazı grafiklerde sayı yazmaz. Yalnız çizginin **biçimi** vardır. O zaman çizgiyi bir hikâye gibi oku."
+    },
+    {
+     "yaz": "Yusuf evden çıktı. Yavaş yürüdü, çeşmede durdu, sonra koştu.",
+     "sekil": "<svg viewBox='0 0 320 186'><line class='c-cizgi' x1='50' y1='150' x2='310' y2='150'/><line class='c-cizgi' x1='50' y1='150' x2='50' y2='20'/><text class='c-yazi' x='180' y='172' font-size='13' text-anchor='middle'>zaman</text><text class='c-yazi' x='50' y='14' font-size='13' text-anchor='start'>evden uzaklık</text><polyline class='c-vurgu' points='50,150 150,114 225,114 275,42'/><text class='c-yazi' x='100' y='104' font-size='13' text-anchor='middle'>yürüdü</text><text class='c-yazi' x='188' y='104' font-size='13' text-anchor='middle'>durdu</text><text class='c-yazi' x='230' y='64' font-size='13' text-anchor='middle'>koştu</text></svg>"
+    },
+    {
+     "yaz": "Her parçayı sözle eşleştir.",
+     "satir": [
+      "yatık çıkış: uzaklık yavaş artıyor, yürüyor",
+      "düz: uzaklık değişmiyor, duruyor",
+      "dik çıkış: uzaklık hızlı artıyor, koşuyor"
+     ]
+    },
+    {
+     "yaz": "**Dik** hızlı demek, **yatık** yavaş demek. Bu hem çıkışta hem inişte geçerli."
+    },
+    {
+     "yaz": "Bir grafikte **iki çizgi** olabilir. Çizgilerin kesiştiği yerde ikisi **eşittir**. Kesiştikten sonra üstte olan öne geçmiştir.",
+     "sekil": "<svg viewBox='0 0 320 212'><text class='c-yazi' x='178' y='18' font-size='14' text-anchor='middle'>Alınan yol (km)</text><line class='c-ince' x1='44' y1='160' x2='312' y2='160'/><text class='c-yazi' x='38' y='164' font-size='12' text-anchor='end'>0</text><line class='c-ince' x1='44' y1='128.5' x2='312' y2='128.5'/><text class='c-yazi' x='38' y='132.5' font-size='12' text-anchor='end'>10</text><line class='c-ince' x1='44' y1='97' x2='312' y2='97'/><text class='c-yazi' x='38' y='101' font-size='12' text-anchor='end'>20</text><line class='c-ince' x1='44' y1='65.5' x2='312' y2='65.5'/><text class='c-yazi' x='38' y='69.5' font-size='12' text-anchor='end'>30</text><line class='c-ince' x1='44' y1='34' x2='312' y2='34'/><text class='c-yazi' x='38' y='38' font-size='12' text-anchor='end'>40</text><line class='c-cizgi' x1='44' y1='160' x2='312' y2='160'/><line class='c-cizgi' x1='44' y1='160' x2='44' y2='30'/><text class='c-yazi' x='88.6667' y='178' font-size='13' text-anchor='middle'>1. saat</text><text class='c-yazi' x='178' y='178' font-size='13' text-anchor='middle'>2. saat</text><text class='c-yazi' x='267.333' y='178' font-size='13' text-anchor='middle'>3. saat</text><polyline class='c-vurgu' points='88.7,128.5 178.0,97.0 267.3,34.0'/><circle class='c-dolu2' cx='88.7' cy='128.5' r='4.5'/><circle class='c-dolu2' cx='178.0' cy='97.0' r='4.5'/><circle class='c-dolu2' cx='267.3' cy='34.0' r='4.5'/><polyline class='c-cizgi' points='88.7,97.0 178.0,97.0 267.3,65.5'/><circle class='c-dolu' cx='88.7' cy='97.0' r='4.5'/><circle class='c-dolu' cx='178.0' cy='97.0' r='4.5'/><circle class='c-dolu' cx='267.3' cy='65.5' r='4.5'/><line class='c-vurgu' x1='70' y1='198' x2='94' y2='198'/><text class='c-yazi' x='100' y='202' font-size='13' text-anchor='start'>Ece</text><line class='c-cizgi' x1='180' y1='198' x2='204' y2='198'/><text class='c-yazi' x='210' y='202' font-size='13' text-anchor='start'>Can</text></svg>"
+    },
+    {
+     "yaz": "Burada 2. saatte ikisi de 20 kilometrede. 3. saatte Ece 40’ta, Can 30’da: Ece öne geçti."
+    }
+   ],
+   "soru": {
+    "kok": "Grafik, bir kovadaki suyu gösteriyor. Hangi hikâye uyar?",
+    "sik": [
+     "Su yavaş doldu, bekledi, hızla boşaldı.",
+     "Su hızla doldu, bekledi, yavaşça boşaldı.",
+     "Su hızla doldu, sonra hemen boşaldı."
+    ],
+    "dogru": 1,
+    "neden": [
+     "İlk parça dik mi, yatık mı? Dik olan hızlıdır.",
+     null,
+     "Ortadaki düz parçayı atlamışsın. Orada su değişmiyor."
+    ],
+    "evet": "Evet: dik çıkış, düz, yatık iniş.",
+    "sekil": "<svg viewBox='0 0 320 186'><line class='c-cizgi' x1='50' y1='150' x2='310' y2='150'/><line class='c-cizgi' x1='50' y1='150' x2='50' y2='20'/><text class='c-yazi' x='180' y='172' font-size='13' text-anchor='middle'>zaman</text><text class='c-yazi' x='50' y='14' font-size='13' text-anchor='start'>su</text><polyline class='c-vurgu' points='50,150 100,42 175,42 300,126'/></svg>"
+   },
+   "yine": [
+    {
+     "yaz": "Çizgiyi üçe böl, her parçaya bir sözcük yaz.",
+     "sekil": "<svg viewBox='0 0 320 186'><line class='c-cizgi' x1='50' y1='150' x2='310' y2='150'/><line class='c-cizgi' x1='50' y1='150' x2='50' y2='20'/><text class='c-yazi' x='180' y='172' font-size='13' text-anchor='middle'>zaman</text><text class='c-yazi' x='50' y='14' font-size='13' text-anchor='start'>su</text><polyline class='c-vurgu' points='50,150 100,42 175,42 300,126'/><text class='c-yazi' x='126' y='104' font-size='13' text-anchor='middle'>hızla doldu</text><text class='c-yazi' x='138' y='32' font-size='13' text-anchor='middle'>bekledi</text><text class='c-yazi' x='272' y='64' font-size='13' text-anchor='middle'>yavaş boşaldı</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Grafik, bir depodaki suyu gösteriyor. Hangi hikâye uyar?",
+    "sik": [
+     "Su önce değişmedi, sonra hızla azaldı.",
+     "Su önce arttı, sonra değişmedi.",
+     "Su önce değişmedi, sonra hızla arttı."
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "İlk parça düz. Düz çizgi artış değildir.",
+     "İkinci parça aşağı mı, yukarı mı gidiyor?"
+    ],
+    "evet": "Evet: düz, ardından dik iniş.",
+    "sekil": "<svg viewBox='0 0 320 186'><line class='c-cizgi' x1='50' y1='150' x2='310' y2='150'/><line class='c-cizgi' x1='50' y1='150' x2='50' y2='20'/><text class='c-yazi' x='180' y='172' font-size='13' text-anchor='middle'>zaman</text><text class='c-yazi' x='50' y='14' font-size='13' text-anchor='start'>su</text><polyline class='c-vurgu' points='50,54 200,54 250,138'/></svg>"
+   }
+  },
+  {
+   "bolum": "Grafik okumak",
+   "baslik": "Daire grafiği: bütünün parçaları",
+   "adim": [
+    {
+     "yaz": "Bir pideyi düşün. Pidenin tamamı **herkes** ya da **her şey**. Dilimler ise paylar. Büyük dilim, büyük pay.",
+     "sekil": "<svg viewBox='0 0 320 144'><path class='c-dolu' d='M160 72 L160.0 10.0 A62 62 0 0 1 160.0 134.0 Z'/><text class='c-yazi' x='194.1' y='77' font-size='13' text-anchor='middle'>çay</text><path class='c-dolu2' d='M160 72 L160.0 134.0 A62 62 0 0 1 98.0 72.0 Z'/><text class='c-yazi' x='135.888' y='101.112' font-size='13' text-anchor='middle'>süt</text><path class='c-dolu3' d='M160 72 L98.0 72.0 A62 62 0 0 1 160.0 10.0 Z'/><text class='c-yazi' x='135.888' y='52.8877' font-size='13' text-anchor='middle'>su</text></svg>"
+    },
+    {
+     "yaz": "Dairenin **yarısı** çay. Yani ankete katılanların yarısı çay seçmiş."
+    },
+    {
+     "yaz": "Yarımın yarısına **çeyrek** denir. Süt çeyrek, su çeyrek. Dört çeyrek bir bütün eder."
+    },
+    {
+     "yaz": "Ankete 40 kişi katılmış olsun. Kaçar kişi?",
+     "satir": [
+      "çay yarısı: 40 ÷ 2 = 20",
+      "süt çeyreği: 40 ÷ 4 = 10",
+      "su çeyreği: 10",
+      "denetle: 20 + 10 + 10 = 40"
+     ]
+    },
+    {
+     "yaz": "Çeyrek de ikiye bölünebilir. O zaman dilim, dairenin **sekizde biri** olur.",
+     "sekil": "<svg viewBox='0 0 320 144'><path class='c-dolu' d='M160 72 L160.0 10.0 A62 62 0 0 1 160.0 134.0 Z'/><text class='c-yazi' x='194.1' y='77' font-size='13' text-anchor='middle'>yarım</text><path class='c-dolu2' d='M160 72 L160.0 134.0 A62 62 0 0 1 98.0 72.0 Z'/><text class='c-yazi' x='135.888' y='101.112' font-size='13' text-anchor='middle'>çeyrek</text><path class='c-dolu3' d='M160 72 L98.0 72.0 A62 62 0 0 1 116.2 28.2 Z'/><text class='c-yazi' x='122.195' y='61.3406' font-size='13' text-anchor='middle'>⅛</text><path class='c-dolu3' d='M160 72 L116.2 28.2 A62 62 0 0 1 160.0 10.0 Z'/><text class='c-yazi' x='144.341' y='39.1948' font-size='13' text-anchor='middle'>⅛</text></svg>"
+    },
+    {
+     "yaz": "Daire grafiği tek başına **sayı söylemez**, pay söyler. Toplam verilmemişse kaç kişi olduğunu bilemezsin."
+    }
+   ],
+   "soru": {
+    "kok": "Ankete 60 kişi katıldı. Kaç kişi yüzmeyi seçti?",
+    "sik": [
+     "30",
+     "15",
+     "20"
+    ],
+    "dogru": 1,
+    "neden": [
+     "30, yarısı eder. Yüzme dilimi yarım mı, çeyrek mi?",
+     null,
+     "20, üçte biri eder. Dilim sayısına değil, büyüklüğüne bak."
+    ],
+    "evet": "Evet: çeyreği, 60 ÷ 4 = 15.",
+    "sekil": "<svg viewBox='0 0 320 144'><path class='c-dolu' d='M160 72 L160.0 10.0 A62 62 0 0 1 160.0 134.0 Z'/><text class='c-yazi' x='194.1' y='77' font-size='13' text-anchor='middle'>koşu</text><path class='c-dolu2' d='M160 72 L160.0 134.0 A62 62 0 0 1 98.0 72.0 Z'/><text class='c-yazi' x='135.888' y='101.112' font-size='13' text-anchor='middle'>yüzme</text><path class='c-dolu3' d='M160 72 L98.0 72.0 A62 62 0 0 1 160.0 10.0 Z'/><text class='c-yazi' x='135.888' y='52.8877' font-size='13' text-anchor='middle'>güreş</text></svg>"
+   },
+   "yine": [
+    {
+     "yaz": "Kâğıdı ikiye katla: 30 ve 30. Bir yarısını yeniden katla: 15 ve 15. Yüzme, o son katlanmış parçadır.",
+     "sekil": "<svg viewBox='0 0 320 76'><rect class='c-dolu' x='40' y='10' width='120' height='40' rx='0'/><rect class='c-dolu2' x='160' y='10' width='60' height='40' rx='0'/><rect class='c-dolu3' x='220' y='10' width='60' height='40' rx='0'/><text class='c-yazi' x='100' y='35' font-size='15' text-anchor='middle'>30</text><text class='c-yazi' x='190' y='35' font-size='15' text-anchor='middle'>15</text><text class='c-yazi' x='250' y='35' font-size='15' text-anchor='middle'>15</text><text class='c-yazi' x='190' y='68' font-size='13' text-anchor='middle'>yüzme</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Bahçenin tamamı 80 metrekare. Domatese ayrılan yer kaç metrekaredir?",
+    "sik": [
+     "20",
+     "80",
+     "40"
+    ],
+    "dogru": 2,
+    "neden": [
+     "20, çeyreği eder. Domates dilimi yarım mı, çeyrek mi?",
+     "80, bahçenin tamamı. Domates yalnız bir parçası.",
+     null
+    ],
+    "evet": "Evet: yarısı, 80 ÷ 2 = 40.",
+    "sekil": "<svg viewBox='0 0 320 144'><path class='c-dolu2' d='M160 72 L160.0 10.0 A62 62 0 0 1 222.0 72.0 Z'/><text class='c-yazi' x='184.112' y='52.8877' font-size='13' text-anchor='middle'>biber</text><path class='c-dolu' d='M160 72 L222.0 72.0 A62 62 0 0 1 98.0 72.0 Z'/><text class='c-yazi' x='160' y='111.1' font-size='13' text-anchor='middle'>domates</text><path class='c-dolu3' d='M160 72 L98.0 72.0 A62 62 0 0 1 160.0 10.0 Z'/><text class='c-yazi' x='135.888' y='52.8877' font-size='13' text-anchor='middle'>soğan</text></svg>"
+   }
+  },
+  {
+   "bolum": "Grafik okumak",
+   "baslik": "Nesne grafiği: her resim kaç?",
+   "adim": [
+    {
+     "yaz": "Bazı grafiklerde sayı yerine küçük resimler vardır. Altında mutlaka şu yazar: **bir resim kaç tanedir?**",
+     "sekil": "<svg viewBox='0 0 320 132'><text class='c-yazi' x='160' y='18' font-size='14' text-anchor='middle'>Dikilen ağaç</text><text class='c-yazi' x='76' y='51' font-size='14' text-anchor='end'>Çam</text><circle class='c-dolu2' cx='100' cy='46' r='11'/><circle class='c-dolu2' cx='130' cy='46' r='11'/><circle class='c-dolu2' cx='160' cy='46' r='11'/><circle class='c-dolu2' cx='190' cy='46' r='11'/><text class='c-yazi' x='76' y='85' font-size='14' text-anchor='end'>Meşe</text><circle class='c-dolu2' cx='100' cy='80' r='11'/><circle class='c-dolu2' cx='130' cy='80' r='11'/><circle class='c-dolu2' cx='120' cy='114' r='11'/><text class='c-yazi' x='138' y='119' font-size='14' text-anchor='start'>= 5 ağaç</text></svg>"
+    },
+    {
+     "yaz": "Kaç çam dikilmiş?",
+     "satir": [
+      "çam satırında 4 daire var",
+      "her daire 5 ağaç",
+      "4 × 5 = 20 ağaç"
+     ]
+    },
+    {
+     "yaz": "4 deyip geçersen yanılırsın. 4, **daire** sayısıdır. Ağaç sayısı değildir."
+    },
+    {
+     "yaz": "Çam, meşeden kaç fazla?",
+     "satir": [
+      "daire farkı: 4 − 2 = 2",
+      "her daire 5 ağaç",
+      "2 × 5 = 10 ağaç"
+     ]
+    },
+    {
+     "yaz": "**Yarım** resim, bir resmin yarısı kadardır. Bir daire 10 kitapsa yarım daire 5 kitaptır.",
+     "sekil": "<svg viewBox='0 0 320 98'><text class='c-yazi' x='160' y='18' font-size='14' text-anchor='middle'>Okunan kitap</text><text class='c-yazi' x='76' y='51' font-size='14' text-anchor='end'>Nur</text><circle class='c-dolu2' cx='100' cy='46' r='11'/><circle class='c-dolu2' cx='130' cy='46' r='11'/><path class='c-dolu2' d='M160 35 A11 11 0 0 0 160 57 Z'/><circle class='c-dolu2' cx='120' cy='80' r='11'/><text class='c-yazi' x='138' y='85' font-size='14' text-anchor='start'>= 10 kitap</text></svg>"
+    },
+    {
+     "yaz": "Nur kaç kitap okumuş?",
+     "satir": [
+      "2 tam daire: 2 × 10 = 20",
+      "yarım daire: 5",
+      "20 + 5 = 25"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Elif kaç yumurta toplamış?",
+    "sik": [
+     "5",
+     "20",
+     "9"
+    ],
+    "dogru": 1,
+    "neden": [
+     "5, daire sayısı. Her dairenin kaç yumurta olduğuna bak.",
+     null,
+     "5 ile 4 toplanınca 9 olur. Oysa 5 tane 4 var."
+    ],
+    "evet": "Evet: 5 × 4 = 20.",
+    "sekil": "<svg viewBox='0 0 320 132'><text class='c-yazi' x='160' y='18' font-size='14' text-anchor='middle'>Toplanan yumurta</text><text class='c-yazi' x='76' y='51' font-size='14' text-anchor='end'>Elif</text><circle class='c-dolu2' cx='100' cy='46' r='11'/><circle class='c-dolu2' cx='130' cy='46' r='11'/><circle class='c-dolu2' cx='160' cy='46' r='11'/><circle class='c-dolu2' cx='190' cy='46' r='11'/><circle class='c-dolu2' cx='220' cy='46' r='11'/><text class='c-yazi' x='76' y='85' font-size='14' text-anchor='end'>Anıl</text><circle class='c-dolu2' cx='100' cy='80' r='11'/><circle class='c-dolu2' cx='130' cy='80' r='11'/><circle class='c-dolu2' cx='160' cy='80' r='11'/><circle class='c-dolu2' cx='120' cy='114' r='11'/><text class='c-yazi' x='138' y='119' font-size='14' text-anchor='start'>= 4 yumurta</text></svg>"
+   },
+   "yine": [
+    {
+     "yaz": "Daireleri kapalı koli say. Her kolide 4 yumurta var. Beş koliyi aç, say: 4, 8, 12, 16, 20."
+    }
+   ],
+   "soru2": {
+    "kok": "Sıla, Eren’den kaç kitap fazla okumuş?",
+    "sik": [
+     "2",
+     "24",
+     "20"
+    ],
+    "dogru": 2,
+    "neden": [
+     "2, daire farkı. Her daire 10 kitap.",
+     "Daire farkını bul, sonra 10 ile çarp.",
+     null
+    ],
+    "evet": "Evet: 2 daire fark, 2 × 10 = 20.",
+    "sekil": "<svg viewBox='0 0 320 132'><text class='c-yazi' x='160' y='18' font-size='14' text-anchor='middle'>Okunan kitap</text><text class='c-yazi' x='76' y='51' font-size='14' text-anchor='end'>Sıla</text><circle class='c-dolu2' cx='100' cy='46' r='11'/><circle class='c-dolu2' cx='130' cy='46' r='11'/><circle class='c-dolu2' cx='160' cy='46' r='11'/><circle class='c-dolu2' cx='190' cy='46' r='11'/><circle class='c-dolu2' cx='220' cy='46' r='11'/><circle class='c-dolu2' cx='250' cy='46' r='11'/><text class='c-yazi' x='76' y='85' font-size='14' text-anchor='end'>Eren</text><circle class='c-dolu2' cx='100' cy='80' r='11'/><circle class='c-dolu2' cx='130' cy='80' r='11'/><circle class='c-dolu2' cx='160' cy='80' r='11'/><circle class='c-dolu2' cx='190' cy='80' r='11'/><circle class='c-dolu2' cx='120' cy='114' r='11'/><text class='c-yazi' x='138' y='119' font-size='14' text-anchor='start'>= 10 kitap</text></svg>"
+   }
+  },
+  {
+   "bolum": "Doğru sonuç çıkarmak",
+   "baslik": "Çıkarılır mı, çıkarılmaz mı?",
+   "adim": [
+    {
+     "yaz": "Bir komşun dondurma satıyor. Satışlarını yazmış.",
+     "sekil": "<svg viewBox='0 0 320 160'><text class='c-yazi' x='160' y='21' font-size='14' text-anchor='middle'>Dondurma satışı</text><rect class='c-dolu' x='50' y='30' width='120' height='30' rx='0'/><text class='c-yazi' x='110' y='50.5' font-size='14' text-anchor='middle'>Ay</text><rect class='c-dolu' x='170' y='30' width='100' height='30' rx='0'/><text class='c-yazi' x='220' y='50.5' font-size='14' text-anchor='middle'>Satış</text><rect class='c-cizgi' x='50' y='60' width='120' height='30' rx='0'/><text class='c-yazi' x='110' y='80.5' font-size='14' text-anchor='middle'>Haziran</text><rect class='c-cizgi' x='170' y='60' width='100' height='30' rx='0'/><text class='c-yazi' x='220' y='80.5' font-size='14' text-anchor='middle'>200</text><rect class='c-cizgi' x='50' y='90' width='120' height='30' rx='0'/><text class='c-yazi' x='110' y='110.5' font-size='14' text-anchor='middle'>Temmuz</text><rect class='c-cizgi' x='170' y='90' width='100' height='30' rx='0'/><text class='c-yazi' x='220' y='110.5' font-size='14' text-anchor='middle'>350</text><rect class='c-cizgi' x='50' y='120' width='120' height='30' rx='0'/><text class='c-yazi' x='110' y='140.5' font-size='14' text-anchor='middle'>Ağustos</text><rect class='c-cizgi' x='170' y='120' width='100' height='30' rx='0'/><text class='c-yazi' x='220' y='140.5' font-size='14' text-anchor='middle'>300</text></svg>"
+    },
+    {
+     "yaz": "“En çok temmuzda satılmış.” Bunu tabloda **gösterebilirsin**: 350. Verilenden kesin olarak bulunan bu sonuca **çıkarım** denir."
+    },
+    {
+     "yaz": "“Temmuz çok sıcak geçtiği için satış artmış.” Akla yatkın. Ama tabloda sıcaklık **yok**. Bu bir **tahmindir**."
+    },
+    {
+     "yaz": "Kural şu: Parmağını tabloda bir yere koyup “İşte burada yazıyor.” diyebiliyor musun? Diyemiyorsan **çıkarılamaz**."
+    },
+    {
+     "yaz": "Deneyelim.",
+     "satir": [
+      "“Ağustosta satış azaldı.” 350 → 300: çıkarılır",
+      "“Eylülde de azalacak.” Eylül yok: çıkarılamaz",
+      "“Çocuklar çok aldı.” Kimin aldığı yok: çıkarılamaz"
+     ]
+    },
+    {
+     "yaz": "Tablo çoğu zaman **ne olduğunu** gösterir, **neden** olduğunu göstermez."
+    }
+   ],
+   "soru": {
+    "kok": "Bu tablodan hangisi çıkarılabilir?",
+    "sik": [
+     "Salı günü hava güzeldi.",
+     "En çok ziyaretçi salı günü geldi.",
+     "Perşembe daha çok kişi gelecek."
+    ],
+    "dogru": 1,
+    "neden": [
+     "Tabloda hava durumu yok. Parmağını koyacak yer bulamazsın.",
+     null,
+     "Perşembe tabloda yok. Bu bir tahmin."
+    ],
+    "evet": "Evet: salının sayısı en büyük, tabloda duruyor.",
+    "sekil": "<svg viewBox='0 0 320 160'><text class='c-yazi' x='160' y='21' font-size='14' text-anchor='middle'>Müzeye gelen kişi</text><rect class='c-dolu' x='50' y='30' width='120' height='30' rx='0'/><text class='c-yazi' x='110' y='50.5' font-size='14' text-anchor='middle'>Gün</text><rect class='c-dolu' x='170' y='30' width='100' height='30' rx='0'/><text class='c-yazi' x='220' y='50.5' font-size='14' text-anchor='middle'>Kişi</text><rect class='c-cizgi' x='50' y='60' width='120' height='30' rx='0'/><text class='c-yazi' x='110' y='80.5' font-size='14' text-anchor='middle'>Pazartesi</text><rect class='c-cizgi' x='170' y='60' width='100' height='30' rx='0'/><text class='c-yazi' x='220' y='80.5' font-size='14' text-anchor='middle'>40</text><rect class='c-cizgi' x='50' y='90' width='120' height='30' rx='0'/><text class='c-yazi' x='110' y='110.5' font-size='14' text-anchor='middle'>Salı</text><rect class='c-cizgi' x='170' y='90' width='100' height='30' rx='0'/><text class='c-yazi' x='220' y='110.5' font-size='14' text-anchor='middle'>75</text><rect class='c-cizgi' x='50' y='120' width='120' height='30' rx='0'/><text class='c-yazi' x='110' y='140.5' font-size='14' text-anchor='middle'>Çarşamba</text><rect class='c-cizgi' x='170' y='120' width='100' height='30' rx='0'/><text class='c-yazi' x='220' y='140.5' font-size='14' text-anchor='middle'>60</text></svg>"
+   },
+   "yine": [
+    {
+     "yaz": "Tabloyu tek bildiğin şey say. Dışarısı hakkında hiçbir şey bilmiyorsun. Hava nasıldı? Bilmiyorsun. Salı kaç kişi geldi? Biliyorsun."
+    }
+   ],
+   "soru2": {
+    "kok": "Bu tablodan hangisi çıkarılabilir?",
+    "sik": [
+     "Kedi, mahallede en sevilen hayvandır.",
+     "Kuşlar pahalı olduğu için azdır.",
+     "Kedi besleyenler, kuş besleyenlerden fazladır."
+    ],
+    "dogru": 2,
+    "neden": [
+     "Tabloda sevgi değil, besleyen kişi sayısı var. Mahalle de geçmiyor.",
+     "Tabloda fiyat yok. Bu bir tahmin.",
+     null
+    ],
+    "evet": "Evet: 14 ile 5’i karşılaştırdın.",
+    "sekil": "<svg viewBox='0 0 320 160'><text class='c-yazi' x='160' y='21' font-size='14' text-anchor='middle'>Sınıfta hayvan besleyenler</text><rect class='c-dolu' x='50' y='30' width='120' height='30' rx='0'/><text class='c-yazi' x='110' y='50.5' font-size='14' text-anchor='middle'>Hayvan</text><rect class='c-dolu' x='170' y='30' width='100' height='30' rx='0'/><text class='c-yazi' x='220' y='50.5' font-size='14' text-anchor='middle'>Kişi</text><rect class='c-cizgi' x='50' y='60' width='120' height='30' rx='0'/><text class='c-yazi' x='110' y='80.5' font-size='14' text-anchor='middle'>Kedi</text><rect class='c-cizgi' x='170' y='60' width='100' height='30' rx='0'/><text class='c-yazi' x='220' y='80.5' font-size='14' text-anchor='middle'>14</text><rect class='c-cizgi' x='50' y='90' width='120' height='30' rx='0'/><text class='c-yazi' x='110' y='110.5' font-size='14' text-anchor='middle'>Kuş</text><rect class='c-cizgi' x='170' y='90' width='100' height='30' rx='0'/><text class='c-yazi' x='220' y='110.5' font-size='14' text-anchor='middle'>5</text><rect class='c-cizgi' x='50' y='120' width='120' height='30' rx='0'/><text class='c-yazi' x='110' y='140.5' font-size='14' text-anchor='middle'>Balık</text><rect class='c-cizgi' x='170' y='120' width='100' height='30' rx='0'/><text class='c-yazi' x='220' y='140.5' font-size='14' text-anchor='middle'>8</text></svg>"
+   }
+  },
+  {
+   "bolum": "Doğru sonuç çıkarmak",
+   "baslik": "“İki katı, yarısı, her, hiç”",
+   "adim": [
+    {
+     "yaz": "Yargılarda bazı sözler hesap ister. Onları görünce **dur ve hesapla**.",
+     "sekil": "<svg viewBox='0 0 320 162'><rect class='c-cizgi' x='30' y='6' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='26.5' font-size='14' text-anchor='middle'>iki katı</text><rect class='c-cizgi' x='160' y='6' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='26.5' font-size='14' text-anchor='middle'>2 ile çarp</text><rect class='c-cizgi' x='30' y='36' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='56.5' font-size='14' text-anchor='middle'>yarısı</text><rect class='c-cizgi' x='160' y='36' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='56.5' font-size='14' text-anchor='middle'>2’ye böl</text><rect class='c-cizgi' x='30' y='66' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='86.5' font-size='14' text-anchor='middle'>çeyreği</text><rect class='c-cizgi' x='160' y='66' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='86.5' font-size='14' text-anchor='middle'>4’e böl</text><rect class='c-cizgi' x='30' y='96' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='116.5' font-size='14' text-anchor='middle'>yüzde 50</text><rect class='c-cizgi' x='160' y='96' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='116.5' font-size='14' text-anchor='middle'>yarısı</text><rect class='c-cizgi' x='30' y='126' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='146.5' font-size='14' text-anchor='middle'>yüzde 25</text><rect class='c-cizgi' x='160' y='126' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='146.5' font-size='14' text-anchor='middle'>çeyreği</text></svg>"
+    },
+    {
+     "yaz": "**Yüzde**, 100 parçada kaç parça demektir. Yüzde 50, 100’ün 50’si, yani yarısıdır."
+    },
+    {
+     "yaz": "Köyde 20 koyun vardı, 45 oldu. “İki katını geçti.” doğru mu?",
+     "satir": [
+      "20’nin iki katı: 20 × 2 = 40",
+      "45, 40’tan büyük",
+      "doğru"
+     ]
+    },
+    {
+     "yaz": "“**Her, hep, hiç, sürekli**” sözleri çok iddialıdır. Bir tek ters örnek onları yıkar.",
+     "sekil": "<svg viewBox='0 0 320 186'><text class='c-yazi' x='178' y='18' font-size='14' text-anchor='middle'>Satılan kova</text><line class='c-ince' x1='44' y1='160' x2='312' y2='160'/><text class='c-yazi' x='38' y='164' font-size='12' text-anchor='end'>0</text><line class='c-ince' x1='44' y1='128.5' x2='312' y2='128.5'/><text class='c-yazi' x='38' y='132.5' font-size='12' text-anchor='end'>10</text><line class='c-ince' x1='44' y1='97' x2='312' y2='97'/><text class='c-yazi' x='38' y='101' font-size='12' text-anchor='end'>20</text><line class='c-ince' x1='44' y1='65.5' x2='312' y2='65.5'/><text class='c-yazi' x='38' y='69.5' font-size='12' text-anchor='end'>30</text><line class='c-ince' x1='44' y1='34' x2='312' y2='34'/><text class='c-yazi' x='38' y='38' font-size='12' text-anchor='end'>40</text><line class='c-cizgi' x1='44' y1='160' x2='312' y2='160'/><line class='c-cizgi' x1='44' y1='160' x2='44' y2='30'/><text class='c-yazi' x='77.5' y='178' font-size='13' text-anchor='middle'>Oca</text><text class='c-yazi' x='144.5' y='178' font-size='13' text-anchor='middle'>Şub</text><text class='c-yazi' x='211.5' y='178' font-size='13' text-anchor='middle'>Mar</text><text class='c-yazi' x='278.5' y='178' font-size='13' text-anchor='middle'>Nis</text><polyline class='c-vurgu' points='77.5,128.5 144.5,97.0 211.5,112.8 278.5,49.8'/><circle class='c-dolu2' cx='77.5' cy='128.5' r='4.5'/><text class='c-yazi' x='77.5' y='118.5' font-size='13' text-anchor='middle'>10</text><circle class='c-dolu2' cx='144.5' cy='97.0' r='4.5'/><text class='c-yazi' x='132.5' y='87' font-size='13' text-anchor='middle'>20</text><circle class='c-dolu2' cx='211.5' cy='112.8' r='4.5'/><text class='c-yazi' x='211.5' y='102.75' font-size='13' text-anchor='middle'>15</text><circle class='c-dolu2' cx='278.5' cy='49.8' r='4.5'/><text class='c-yazi' x='266.5' y='39.75' font-size='13' text-anchor='middle'>35</text></svg>"
+    },
+    {
+     "yaz": "“Satış **her ay** artmıştır.” doğru mu?",
+     "satir": [
+      "ocak → şubat: arttı",
+      "şubat → mart: 20’den 15’e azaldı",
+      "tek ters örnek yetti: yanlış"
+     ]
+    },
+    {
+     "yaz": "Bir yargının içinde **iki bilgi** de olabilir: “Şubatta artmış, nisanda azalmış.” İkisi de doğru değilse yargı yanlıştır."
+    }
+   ],
+   "soru": {
+    "kok": "Bahçede 15 fidan vardı, şimdi 35 fidan var. Hangisi doğrudur?",
+    "sik": [
+     "Sayı tam iki katına çıktı.",
+     "Sayı iki katından az oldu.",
+     "Sayı iki katını geçti."
+    ],
+    "dogru": 2,
+    "neden": [
+     "15’in iki katı 30. 35 ile aynı mı?",
+     "15’in iki katı 30. 35 bundan az mı?",
+     null
+    ],
+    "evet": "Evet: iki katı 30, 35 ondan fazla."
+   },
+   "yine": [
+    {
+     "yaz": "15’i iki kez yan yana koy: 15 ve 15, toplam 30. Üstüne 5 fidan daha var. Demek ki iki katını geçti.",
+     "sekil": "<svg viewBox='0 0 320 70'><rect class='c-dolu' x='30' y='12' width='105' height='30' rx='0'/><rect class='c-dolu' x='135' y='12' width='105' height='30' rx='0'/><rect class='c-dolu2' x='240' y='12' width='35' height='30' rx='0'/><text class='c-yazi' x='82' y='32' font-size='14' text-anchor='middle'>15</text><text class='c-yazi' x='187' y='32' font-size='14' text-anchor='middle'>15</text><text class='c-yazi' x='257' y='32' font-size='14' text-anchor='middle'>5</text><text class='c-yazi' x='135' y='62' font-size='13' text-anchor='middle'>iki katı: 30</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Kursa ilk ay 40, ikinci ay 20 kişi geldi. Hangisi doğrudur?",
+    "sik": [
+     "Sayı çeyreğine indi.",
+     "Sayı yarıya indi.",
+     "Sayı iki katına çıktı."
+    ],
+    "dogru": 1,
+    "neden": [
+     "40’ın çeyreği 10 eder. Gelen 20.",
+     null,
+     "20, 40’tan az. Sayı artmadı, azaldı."
+    ],
+    "evet": "Evet: 40 ÷ 2 = 20."
+   }
+  },
+  {
+   "bolum": "Doğru sonuç çıkarmak",
+   "baslik": "Koşulları tek tek ele",
+   "adim": [
+    {
+     "yaz": "Bir aile oda arıyor: En az **3 kişilik**, en çok **1000 lira** ve **göl** gören. Üç koşul var, hepsi birden sağlanacak.",
+     "sekil": "<svg viewBox='0 0 320 190'><text class='c-yazi' x='160' y='21' font-size='14' text-anchor='middle'>Pansiyon</text><rect class='c-dolu' x='17' y='30' width='56' height='30' rx='0'/><text class='c-yazi' x='45' y='50.5' font-size='14' text-anchor='middle'>Oda</text><rect class='c-dolu' x='73' y='30' width='80' height='30' rx='0'/><text class='c-yazi' x='113' y='50.5' font-size='14' text-anchor='middle'>Yer</text><rect class='c-dolu' x='153' y='30' width='70' height='30' rx='0'/><text class='c-yazi' x='188' y='50.5' font-size='14' text-anchor='middle'>Lira</text><rect class='c-dolu' x='223' y='30' width='80' height='30' rx='0'/><text class='c-yazi' x='263' y='50.5' font-size='14' text-anchor='middle'>Bakış</text><rect class='c-cizgi' x='17' y='60' width='56' height='30' rx='0'/><text class='c-yazi' x='45' y='80.5' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='73' y='60' width='80' height='30' rx='0'/><text class='c-yazi' x='113' y='80.5' font-size='14' text-anchor='middle'>2 kişi</text><rect class='c-cizgi' x='153' y='60' width='70' height='30' rx='0'/><text class='c-yazi' x='188' y='80.5' font-size='14' text-anchor='middle'>900</text><rect class='c-cizgi' x='223' y='60' width='80' height='30' rx='0'/><text class='c-yazi' x='263' y='80.5' font-size='14' text-anchor='middle'>göl</text><rect class='c-cizgi' x='17' y='90' width='56' height='30' rx='0'/><text class='c-yazi' x='45' y='110.5' font-size='14' text-anchor='middle'>2</text><rect class='c-cizgi' x='73' y='90' width='80' height='30' rx='0'/><text class='c-yazi' x='113' y='110.5' font-size='14' text-anchor='middle'>4 kişi</text><rect class='c-cizgi' x='153' y='90' width='70' height='30' rx='0'/><text class='c-yazi' x='188' y='110.5' font-size='14' text-anchor='middle'>1400</text><rect class='c-cizgi' x='223' y='90' width='80' height='30' rx='0'/><text class='c-yazi' x='263' y='110.5' font-size='14' text-anchor='middle'>göl</text><rect class='c-cizgi' x='17' y='120' width='56' height='30' rx='0'/><text class='c-yazi' x='45' y='140.5' font-size='14' text-anchor='middle'>3</text><rect class='c-cizgi' x='73' y='120' width='80' height='30' rx='0'/><text class='c-yazi' x='113' y='140.5' font-size='14' text-anchor='middle'>4 kişi</text><rect class='c-cizgi' x='153' y='120' width='70' height='30' rx='0'/><text class='c-yazi' x='188' y='140.5' font-size='14' text-anchor='middle'>1000</text><rect class='c-cizgi' x='223' y='120' width='80' height='30' rx='0'/><text class='c-yazi' x='263' y='140.5' font-size='14' text-anchor='middle'>bahçe</text><rect class='c-cizgi' x='17' y='150' width='56' height='30' rx='0'/><text class='c-yazi' x='45' y='170.5' font-size='14' text-anchor='middle'>4</text><rect class='c-cizgi' x='73' y='150' width='80' height='30' rx='0'/><text class='c-yazi' x='113' y='170.5' font-size='14' text-anchor='middle'>3 kişi</text><rect class='c-cizgi' x='153' y='150' width='70' height='30' rx='0'/><text class='c-yazi' x='188' y='170.5' font-size='14' text-anchor='middle'>950</text><rect class='c-cizgi' x='223' y='150' width='80' height='30' rx='0'/><text class='c-yazi' x='263' y='170.5' font-size='14' text-anchor='middle'>göl</text></svg>"
+    },
+    {
+     "yaz": "Bütün tabloya bir anda bakma. **Tek koşul** al, uymayan satırı çiz. Sonra ikinci koşula geç."
+    },
+    {
+     "yaz": "**1. koşul:** en az 3 kişi.",
+     "satir": [
+      "1. oda 2 kişilik ✗",
+      "kalan: 2, 3, 4"
+     ]
+    },
+    {
+     "yaz": "**2. koşul:** en çok 1000 lira.",
+     "satir": [
+      "2. oda 1400 ✗",
+      "3. oda 1000: olur, tam sınırda",
+      "kalan: 3, 4"
+     ]
+    },
+    {
+     "yaz": "**3. koşul:** göl görsün.",
+     "satir": [
+      "3. oda bahçeye bakıyor ✗",
+      "kalan: 4. oda",
+      "denetle: 3 kişi, 950 lira, göl"
+     ]
+    },
+    {
+     "yaz": "3. oda ilk iki koşula uyuyordu. Orada dursaydın yanlış odayı seçerdin. **Son koşula** kadar git."
+    }
+   ],
+   "soru": {
+    "kok": "Kurs hafta içi olacak ve 16.00’dan sonra başlayacak. Hangi kurs uyar?",
+    "sik": [
+     "Ut",
+     "Ney",
+     "Keman"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Salı hafta içi ama 14.00, 16.00’dan önce.",
+     "17.00 uyuyor ama cumartesi hafta içi değil."
+    ],
+    "evet": "Evet: perşembe hafta içi, 17.00 de uygun.",
+    "sekil": "<svg viewBox='0 0 320 136'><rect class='c-dolu' x='20' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='65' y='26.5' font-size='14' text-anchor='middle'>Kurs</text><rect class='c-dolu' x='110' y='6' width='110' height='30' rx='0'/><text class='c-yazi' x='165' y='26.5' font-size='14' text-anchor='middle'>Gün</text><rect class='c-dolu' x='220' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='260' y='26.5' font-size='14' text-anchor='middle'>Saat</text><rect class='c-cizgi' x='20' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='65' y='56.5' font-size='14' text-anchor='middle'>Ney</text><rect class='c-cizgi' x='110' y='36' width='110' height='30' rx='0'/><text class='c-yazi' x='165' y='56.5' font-size='14' text-anchor='middle'>Salı</text><rect class='c-cizgi' x='220' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='260' y='56.5' font-size='14' text-anchor='middle'>14.00</text><rect class='c-cizgi' x='20' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='65' y='86.5' font-size='14' text-anchor='middle'>Keman</text><rect class='c-cizgi' x='110' y='66' width='110' height='30' rx='0'/><text class='c-yazi' x='165' y='86.5' font-size='14' text-anchor='middle'>Cumartesi</text><rect class='c-cizgi' x='220' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='260' y='86.5' font-size='14' text-anchor='middle'>17.00</text><rect class='c-cizgi' x='20' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='65' y='116.5' font-size='14' text-anchor='middle'>Ut</text><rect class='c-cizgi' x='110' y='96' width='110' height='30' rx='0'/><text class='c-yazi' x='165' y='116.5' font-size='14' text-anchor='middle'>Perşembe</text><rect class='c-cizgi' x='220' y='96' width='80' height='30' rx='0'/><text class='c-yazi' x='260' y='116.5' font-size='14' text-anchor='middle'>17.00</text></svg>"
+   },
+   "yine": [
+    {
+     "yaz": "Koşulları alt alta yaz, tek tek çiz.",
+     "satir": [
+      "hafta içi: keman ✗",
+      "16.00’dan sonra: ney ✗",
+      "kalan: ut"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Çanta en çok 2 kilogram olacak ve en çok 500 lira tutacak. Hangi çanta uyar?",
+    "sik": [
+     "Kırmızı",
+     "Yeşil",
+     "Mavi"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Fiyatı uyuyor ama 3 kilogram, ağır.",
+     "Ağırlığı uyuyor ama 600 lira, pahalı.",
+     null
+    ],
+    "evet": "Evet: 2 kilogram ve 450 lira, ikisi de uygun.",
+    "sekil": "<svg viewBox='0 0 320 136'><rect class='c-dolu' x='25' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='70' y='26.5' font-size='14' text-anchor='middle'>Çanta</text><rect class='c-dolu' x='115' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='160' y='26.5' font-size='14' text-anchor='middle'>Ağırlık</text><rect class='c-dolu' x='205' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='250' y='26.5' font-size='14' text-anchor='middle'>Fiyat</text><rect class='c-cizgi' x='25' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='70' y='56.5' font-size='14' text-anchor='middle'>Kırmızı</text><rect class='c-cizgi' x='115' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='160' y='56.5' font-size='14' text-anchor='middle'>3 kg</text><rect class='c-cizgi' x='205' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='250' y='56.5' font-size='14' text-anchor='middle'>400</text><rect class='c-cizgi' x='25' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='70' y='86.5' font-size='14' text-anchor='middle'>Mavi</text><rect class='c-cizgi' x='115' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='160' y='86.5' font-size='14' text-anchor='middle'>2 kg</text><rect class='c-cizgi' x='205' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='250' y='86.5' font-size='14' text-anchor='middle'>450</text><rect class='c-cizgi' x='25' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='70' y='116.5' font-size='14' text-anchor='middle'>Yeşil</text><rect class='c-cizgi' x='115' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='160' y='116.5' font-size='14' text-anchor='middle'>1 kg</text><rect class='c-cizgi' x='205' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='250' y='116.5' font-size='14' text-anchor='middle'>600</text></svg>"
+   }
+  },
+  {
+   "bolum": "Doğru sonuç çıkarmak",
+   "baslik": "Sınırdaki sayı girer mi?",
+   "adim": [
+    {
+     "yaz": "“En az 15 kişi.” Peki tam 15 kişi olursa? Soruların çoğu tam bu **sınır** noktasında kurulur."
+    },
+    {
+     "yaz": "**Sınır girer:** en az 15, en çok 15, 15 ve üstü, 15 dâhil. Hepsinde 15 **olur**.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-cizgi' x='20' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='70' y='26.5' font-size='14' text-anchor='middle'>en az 15</text><rect class='c-cizgi' x='120' y='6' width='60' height='30' rx='0'/><text class='c-yazi' x='150' y='26.5' font-size='14' text-anchor='middle'>14 ✗</text><rect class='c-cizgi' x='180' y='6' width='60' height='30' rx='0'/><text class='c-yazi' x='210' y='26.5' font-size='14' text-anchor='middle'>15 ✓</text><rect class='c-cizgi' x='240' y='6' width='60' height='30' rx='0'/><text class='c-yazi' x='270' y='26.5' font-size='14' text-anchor='middle'>16 ✓</text><rect class='c-cizgi' x='20' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='70' y='56.5' font-size='14' text-anchor='middle'>en çok 15</text><rect class='c-cizgi' x='120' y='36' width='60' height='30' rx='0'/><text class='c-yazi' x='150' y='56.5' font-size='14' text-anchor='middle'>14 ✓</text><rect class='c-cizgi' x='180' y='36' width='60' height='30' rx='0'/><text class='c-yazi' x='210' y='56.5' font-size='14' text-anchor='middle'>15 ✓</text><rect class='c-cizgi' x='240' y='36' width='60' height='30' rx='0'/><text class='c-yazi' x='270' y='56.5' font-size='14' text-anchor='middle'>16 ✗</text></svg>"
+    },
+    {
+     "yaz": "**Sınır girmez:** 15’ten az, 15’in altı, 15’ten fazla, 15’i geçince. Hepsinde 15 **olmaz**.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-cizgi' x='20' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='70' y='26.5' font-size='14' text-anchor='middle'>15’in altı</text><rect class='c-cizgi' x='120' y='6' width='60' height='30' rx='0'/><text class='c-yazi' x='150' y='26.5' font-size='14' text-anchor='middle'>14 ✓</text><rect class='c-cizgi' x='180' y='6' width='60' height='30' rx='0'/><text class='c-yazi' x='210' y='26.5' font-size='14' text-anchor='middle'>15 ✗</text><rect class='c-cizgi' x='240' y='6' width='60' height='30' rx='0'/><text class='c-yazi' x='270' y='26.5' font-size='14' text-anchor='middle'>16 ✗</text><rect class='c-cizgi' x='20' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='70' y='56.5' font-size='14' text-anchor='middle'>15’i geçince</text><rect class='c-cizgi' x='120' y='36' width='60' height='30' rx='0'/><text class='c-yazi' x='150' y='56.5' font-size='14' text-anchor='middle'>14 ✗</text><rect class='c-cizgi' x='180' y='36' width='60' height='30' rx='0'/><text class='c-yazi' x='210' y='56.5' font-size='14' text-anchor='middle'>15 ✗</text><rect class='c-cizgi' x='240' y='36' width='60' height='30' rx='0'/><text class='c-yazi' x='270' y='56.5' font-size='14' text-anchor='middle'>16 ✓</text></svg>"
+    },
+    {
+     "yaz": "Saatte de aynıdır. “**En geç** 17.00’de” derse 17.00 olur, 17.05 olmaz."
+    },
+    {
+     "yaz": "Birlikte: “Sıcaklık 30’u geçince lamba yanar.” Sıcaklık tam 30.",
+     "satir": [
+      "30, 30’u geçmiş mi? Hayır",
+      "lamba yanmaz",
+      "31 olsaydı yanardı"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "“Depo 40 litrenin altına inince lamba yanar.” Depoda tam 40 litre su var. Lamba ne durumdadır?",
+    "sik": [
+     "Yanar",
+     "Sönüktür",
+     "Bilinemez"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Altına inmek, 40’tan az olmak demek. 40, 40’tan az mı?",
+     null,
+     "Kural da sayı da verilmiş. 40’ı kurala sor."
+    ],
+    "evet": "Evet: 40, 40’ın altı değildir."
+   },
+   "yine": [
+    {
+     "yaz": "Bir merdiven basamağı düşün, adı 40. “Altına in” dediler. Basamağın üstünde duruyorsan henüz inmedin."
+    }
+   ],
+   "soru2": {
+    "kok": "Afişte “En az 12 yaşında olanlar katılabilir.” yazıyor. Asım 12 yaşında. Katılabilir mi?",
+    "sik": [
+     "Evet",
+     "Hayır",
+     "Bir yıl sonra"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "“En az 12” sözünde 12’nin kendisi de vardır.",
+     "Beklemesi gerekmez. En küçük uygun yaş kaç?"
+    ],
+    "evet": "Evet: en az 12, 12’den başlar."
+   }
+  },
+  {
+   "bolum": "Afiş, yönerge, takvim, saat",
+   "baslik": "Afiş ve küçük notlar",
+   "adim": [
+    {
+     "yaz": "Afişte her satır ayrı bir soruya cevap verir. Okurken soruyu kendin sor.",
+     "sekil": "<svg viewBox='0 0 320 182'><rect class='c-cizgi' x='8' y='6' width='304' height='170' rx='10'/><rect class='c-dolu2' x='8' y='6' width='304' height='38' rx='10'/><text class='c-yazi' x='160' y='31' font-size='16' text-anchor='middle'>UÇURTMA GÜNÜ</text><text class='c-yazi' x='160' y='66' font-size='14' text-anchor='middle'>3 Mayıs Pazar, 13.00–17.00</text><text class='c-yazi' x='160' y='90' font-size='14' text-anchor='middle'>Göl kıyısı</text><text class='c-yazi' x='160' y='114' font-size='14' text-anchor='middle'>Çıta ve kâğıt bizden, ip sizden.</text><text class='c-yazi' x='160' y='138' font-size='14' text-anchor='middle'>* Rüzgâr esmezse etkinlik 10 Mayıs’a</text><text class='c-yazi' x='160' y='158' font-size='14' text-anchor='middle'>kalır.</text></svg>"
+    },
+    {
+     "yaz": "Satırları soruyla eşleştir.",
+     "satir": [
+      "Ne? Uçurtma günü",
+      "Ne zaman? 3 Mayıs pazar, 13.00’ten 17.00’ye",
+      "Nerede? Göl kıyısı",
+      "Ne getireceğim? İp"
+     ]
+    },
+    {
+     "yaz": "En alttaki **yıldızlı satıra** dikkat et. Küçük notlar kuralı değiştirir: rüzgâr esmezse gün değişiyor."
+    },
+    {
+     "yaz": "Notu okumayan biri rüzgârsız günde boşuna yola çıkar. Sınavda da tuzak çoğu zaman bu küçük satırdadır."
+    },
+    {
+     "yaz": "Bazen “Afişte hangi sorunun cevabı **yok**?” derler. Şıklardaki her soruyu afişe sor. Satır gösteremediğin cevaptır."
+    },
+    {
+     "yaz": "Deneyelim.",
+     "satir": [
+      "Kaç saat sürecek? 13.00’ten 17.00’ye: var",
+      "Nerede? Göl kıyısı: var",
+      "Kim düzenliyor? Böyle bir satır yok"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Afişe göre katılacak kişi yanında ne getirmelidir?",
+    "sik": [
+     "Çıta",
+     "Kâğıt",
+     "İp"
+    ],
+    "dogru": 2,
+    "neden": [
+     "“Bizden” diyenler çıtayı kendileri veriyor.",
+     "“Bizden” diyenler kâğıdı kendileri veriyor.",
+     null
+    ],
+    "evet": "Evet: “ip sizden” diyor.",
+    "sekil": "<svg viewBox='0 0 320 182'><rect class='c-cizgi' x='8' y='6' width='304' height='170' rx='10'/><rect class='c-dolu2' x='8' y='6' width='304' height='38' rx='10'/><text class='c-yazi' x='160' y='31' font-size='16' text-anchor='middle'>UÇURTMA GÜNÜ</text><text class='c-yazi' x='160' y='66' font-size='14' text-anchor='middle'>3 Mayıs Pazar, 13.00–17.00</text><text class='c-yazi' x='160' y='90' font-size='14' text-anchor='middle'>Göl kıyısı</text><text class='c-yazi' x='160' y='114' font-size='14' text-anchor='middle'>Çıta ve kâğıt bizden, ip sizden.</text><text class='c-yazi' x='160' y='138' font-size='14' text-anchor='middle'>* Rüzgâr esmezse etkinlik 10 Mayıs’a</text><text class='c-yazi' x='160' y='158' font-size='14' text-anchor='middle'>kalır.</text></svg>"
+   },
+   "yine": [
+    {
+     "yaz": "Afişteki “biz” düzenleyenler, “siz” sensin. “Çıta ve kâğıt **bizden**, ip **sizden**.” Demek ki çantana yalnız bir şey koyacaksın."
+    }
+   ],
+   "soru2": {
+    "kok": "3 Mayıs’ta hiç rüzgâr esmiyor. Afişe göre ne olur?",
+    "sik": [
+     "Etkinlik iptal olur.",
+     "Etkinlik 10 Mayıs’ta yapılır.",
+     "Etkinlik 17.00’de başlar."
+    ],
+    "dogru": 1,
+    "neden": [
+     "Yıldızlı satır “kalır” diyor. Yani başka güne geçiyor, iptal olmuyor.",
+     null,
+     "17.00 bitiş saatiydi. Rüzgârla ilgili satıra bak."
+    ],
+    "evet": "Evet: yıldızlı satır günü değiştiriyor.",
+    "sekil": "<svg viewBox='0 0 320 182'><rect class='c-cizgi' x='8' y='6' width='304' height='170' rx='10'/><rect class='c-dolu2' x='8' y='6' width='304' height='38' rx='10'/><text class='c-yazi' x='160' y='31' font-size='16' text-anchor='middle'>UÇURTMA GÜNÜ</text><text class='c-yazi' x='160' y='66' font-size='14' text-anchor='middle'>3 Mayıs Pazar, 13.00–17.00</text><text class='c-yazi' x='160' y='90' font-size='14' text-anchor='middle'>Göl kıyısı</text><text class='c-yazi' x='160' y='114' font-size='14' text-anchor='middle'>Çıta ve kâğıt bizden, ip sizden.</text><text class='c-yazi' x='160' y='138' font-size='14' text-anchor='middle'>* Rüzgâr esmezse etkinlik 10 Mayıs’a</text><text class='c-yazi' x='160' y='158' font-size='14' text-anchor='middle'>kalır.</text></svg>"
+   }
+  },
+  {
+   "bolum": "Afiş, yönerge, takvim, saat",
+   "baslik": "Fiyat tablosu: kuralı doğru uygula",
+   "adim": [
+    {
+     "yaz": "Fiyat sorusunda sayılar çok, kurallar küçük yazılıdır. Önce kuralları oku.",
+     "sekil": "<svg viewBox='0 0 320 138'><rect class='c-cizgi' x='8' y='6' width='304' height='126' rx='10'/><rect class='c-dolu2' x='8' y='6' width='304' height='38' rx='10'/><text class='c-yazi' x='160' y='31' font-size='16' text-anchor='middle'>BİSİKLET KİRALAMA</text><text class='c-yazi' x='160' y='66' font-size='14' text-anchor='middle'>Saati 80 lira</text><text class='c-yazi' x='160' y='90' font-size='14' text-anchor='middle'>3 saat ve üstünde saati 60 lira</text><text class='c-yazi' x='160' y='114' font-size='14' text-anchor='middle'>Kask 20 lira (bir kez ödenir)</text></svg>"
+    },
+    {
+     "yaz": "Emir 2 saat bisiklet, bir de kask kiraladı.",
+     "satir": [
+      "2 saat, 3’ten az: saati 80",
+      "2 × 80 = 160",
+      "kask bir kez: 160 + 20",
+      "= 180 lira"
+     ]
+    },
+    {
+     "yaz": "Sevim 5 saat kiraladı, kask almadı.",
+     "satir": [
+      "5 saat, 3’ten çok: saati 60",
+      "5 × 60 = 300 lira"
+     ]
+    },
+    {
+     "yaz": "Sevim için 5 × 80 = 400 deseydin, **“3 saat ve üstü”** kuralını atlamış olurdun."
+    },
+    {
+     "yaz": "Kask **bir kez** ödeniyor. 5 saat kiralasan da 20 lira. “Kişi başı, saat başı, bir kez, grup için” sözlerinin altını çiz."
+    },
+    {
+     "yaz": "Satır satır yaz. Her satıra ne için ödendiğini yaz. Tek satırda hepsini yapmaya çalışırsan bir kural kaçar."
+    }
+   ],
+   "soru": {
+    "kok": "3 saat bisiklet kiralayan, kask almayan biri kaç lira öder?",
+    "sik": [
+     "240",
+     "180",
+     "200"
+    ],
+    "dogru": 1,
+    "neden": [
+     "80’den hesaplanınca 240 olur. 3 saat, “3 saat ve üstü”ne girer mi?",
+     null,
+     "Kask eklenmiş. Bu kişi kask almadı."
+    ],
+    "evet": "Evet: 3 × 60 = 180.",
+    "sekil": "<svg viewBox='0 0 320 138'><rect class='c-cizgi' x='8' y='6' width='304' height='126' rx='10'/><rect class='c-dolu2' x='8' y='6' width='304' height='38' rx='10'/><text class='c-yazi' x='160' y='31' font-size='16' text-anchor='middle'>BİSİKLET KİRALAMA</text><text class='c-yazi' x='160' y='66' font-size='14' text-anchor='middle'>Saati 80 lira</text><text class='c-yazi' x='160' y='90' font-size='14' text-anchor='middle'>3 saat ve üstünde saati 60 lira</text><text class='c-yazi' x='160' y='114' font-size='14' text-anchor='middle'>Kask 20 lira (bir kez ödenir)</text></svg>"
+   },
+   "yine": [
+    {
+     "yaz": "Kararı iki soruda ver.",
+     "satir": [
+      "Kaç saat? 3. “3 ve üstü” 3’ü de içine alır: saati 60",
+      "Kask var mı? Yok, ekleme",
+      "3 × 60"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "4 saat bisiklet ve bir kask kiralayan biri kaç lira öder?",
+    "sik": [
+     "260",
+     "340",
+     "320"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Saati 80’den hesaplanmış. 4 saat, “3 saat ve üstü”ne girer.",
+     "Kask her saat için eklenmiş. Kask bir kez ödenir."
+    ],
+    "evet": "Evet: 4 × 60 = 240, 240 + 20 = 260.",
+    "sekil": "<svg viewBox='0 0 320 138'><rect class='c-cizgi' x='8' y='6' width='304' height='126' rx='10'/><rect class='c-dolu2' x='8' y='6' width='304' height='38' rx='10'/><text class='c-yazi' x='160' y='31' font-size='16' text-anchor='middle'>BİSİKLET KİRALAMA</text><text class='c-yazi' x='160' y='66' font-size='14' text-anchor='middle'>Saati 80 lira</text><text class='c-yazi' x='160' y='90' font-size='14' text-anchor='middle'>3 saat ve üstünde saati 60 lira</text><text class='c-yazi' x='160' y='114' font-size='14' text-anchor='middle'>Kask 20 lira (bir kez ödenir)</text></svg>"
+   }
+  },
+  {
+   "bolum": "Afiş, yönerge, takvim, saat",
+   "baslik": "Yönerge: sıra, tekrar, sayı",
+   "adim": [
+    {
+     "yaz": "**Yönerge**, bir işin nasıl yapılacağını adım adım söyler. Adımların **sırası** değişmez.",
+     "sekil": "<svg viewBox='0 0 320 156'><rect class='c-cizgi' x='6' y='6' width='308' height='31' rx='5'/><text class='c-yazi' x='24' y='26.5' font-size='14' text-anchor='middle'>1</text><text class='c-yazi' x='42' y='26' font-size='14' text-anchor='start'>Tepsiye bir yufka ser.</text><rect class='c-cizgi' x='6' y='43' width='308' height='31' rx='5'/><text class='c-yazi' x='24' y='63.5' font-size='14' text-anchor='middle'>2</text><text class='c-yazi' x='42' y='63' font-size='14' text-anchor='start'>Üstüne peynir serp.</text><rect class='c-cizgi' x='6' y='80' width='308' height='31' rx='5'/><text class='c-yazi' x='24' y='100.5' font-size='14' text-anchor='middle'>3</text><text class='c-yazi' x='42' y='100' font-size='14' text-anchor='start'>Peynirin üstüne yufka ser.</text><rect class='c-cizgi' x='6' y='117' width='308' height='31' rx='5'/><text class='c-yazi' x='24' y='137.5' font-size='14' text-anchor='middle'>4</text><text class='c-yazi' x='42' y='137' font-size='14' text-anchor='start'>2. ve 3. adımı bir kez daha yap.</text></svg>"
+    },
+    {
+     "yaz": "Son adım geri dönüş ister. Alttan üste ne oluştu?",
+     "satir": [
+      "1: yufka",
+      "2 ve 3: peynir, yufka",
+      "4 (tekrar): peynir, yufka",
+      "yufka, peynir, yufka, peynir, yufka"
+     ]
+    },
+    {
+     "yaz": "1. adımı tekrarlama. Yönerge yalnız **2 ve 3** diyor."
+    },
+    {
+     "yaz": "Yönergede “**her birine**” sözü çarpma ister. “Dört bacağın **her birine** ikişer vida tak.”"
+    },
+    {
+     "yaz": "Kaç vida gerekir?",
+     "satir": [
+      "4 bacak var",
+      "her birine 2 vida",
+      "4 × 2 = 8 vida"
+     ]
+    },
+    {
+     "yaz": "Parça listesi verilirse gerekeni hesapla, kutudakiyle karşılaştır. 8 gerek, kutuda 7 var: **1 eksik**."
+    }
+   ],
+   "soru": {
+    "kok": "“Üç rafın her birine dörder vida tak.” yönergesi için kaç vida gerekir?",
+    "sik": [
+     "7",
+     "4",
+     "12"
+    ],
+    "dogru": 2,
+    "neden": [
+     "3 ile 4 toplanmış. Her raf ayrı ayrı 4 vida istiyor.",
+     "4, yalnız tek rafa yeter.",
+     null
+    ],
+    "evet": "Evet: 3 × 4 = 12."
+   },
+   "yine": [
+    {
+     "yaz": "Rafları çiz, her birine 4 nokta koy, noktaları say.",
+     "sekil": "<svg viewBox='0 0 320 98'><rect class='c-cizgi' x='60' y='8' width='200' height='20' rx='2'/><circle class='c-dolu2' cx='90' cy='18' r='5'/><circle class='c-dolu2' cx='137' cy='18' r='5'/><circle class='c-dolu2' cx='184' cy='18' r='5'/><circle class='c-dolu2' cx='231' cy='18' r='5'/><rect class='c-cizgi' x='60' y='36' width='200' height='20' rx='2'/><circle class='c-dolu2' cx='90' cy='46' r='5'/><circle class='c-dolu2' cx='137' cy='46' r='5'/><circle class='c-dolu2' cx='184' cy='46' r='5'/><circle class='c-dolu2' cx='231' cy='46' r='5'/><rect class='c-cizgi' x='60' y='64' width='200' height='20' rx='2'/><circle class='c-dolu2' cx='90' cy='74' r='5'/><circle class='c-dolu2' cx='137' cy='74' r='5'/><circle class='c-dolu2' cx='184' cy='74' r='5'/><circle class='c-dolu2' cx='231' cy='74' r='5'/></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "“Beş askının her birini ikişer çiviyle tuttur.” yönergesi için kaç çivi gerekir?",
+    "sik": [
+     "10",
+     "7",
+     "5"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "5 ile 2 toplanmış. Her askı ayrı ayrı 2 çivi istiyor.",
+     "Her askıya bir çivi konmuş. Yönerge “ikişer” diyor."
+    ],
+    "evet": "Evet: 5 × 2 = 10."
+   }
+  },
+  {
+   "bolum": "Afiş, yönerge, takvim, saat",
+   "baslik": "Takvimde gün bulmak",
+   "adim": [
+    {
+     "yaz": "Takvimde sütunlar haftanın günleridir: Pzt pazartesi, Paz pazar. Bir günün bütün tarihleri **aynı sütunda**, alt alta durur.",
+     "sekil": "<svg viewBox='0 0 320 188'><text class='c-yazi' x='160' y='18' font-size='15' text-anchor='middle'>HAZİRAN</text><rect class='c-dolu' x='13' y='26' width='42' height='24' rx='0'/><text class='c-yazi' x='34' y='43' font-size='13' text-anchor='middle'>Pzt</text><rect class='c-dolu' x='55' y='26' width='42' height='24' rx='0'/><text class='c-yazi' x='76' y='43' font-size='13' text-anchor='middle'>Sal</text><rect class='c-dolu' x='97' y='26' width='42' height='24' rx='0'/><text class='c-yazi' x='118' y='43' font-size='13' text-anchor='middle'>Çar</text><rect class='c-dolu' x='139' y='26' width='42' height='24' rx='0'/><text class='c-yazi' x='160' y='43' font-size='13' text-anchor='middle'>Per</text><rect class='c-dolu' x='181' y='26' width='42' height='24' rx='0'/><text class='c-yazi' x='202' y='43' font-size='13' text-anchor='middle'>Cum</text><rect class='c-dolu' x='223' y='26' width='42' height='24' rx='0'/><text class='c-yazi' x='244' y='43' font-size='13' text-anchor='middle'>Cmt</text><rect class='c-dolu' x='265' y='26' width='42' height='24' rx='0'/><text class='c-yazi' x='286' y='43' font-size='13' text-anchor='middle'>Paz</text><rect class='c-cizgi' x='13' y='50' width='42' height='26' rx='0'/><rect class='c-cizgi' x='55' y='50' width='42' height='26' rx='0'/><text class='c-yazi' x='76' y='68' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='97' y='50' width='42' height='26' rx='0'/><text class='c-yazi' x='118' y='68' font-size='14' text-anchor='middle'>2</text><rect class='c-dolu2' x='139' y='50' width='42' height='26' rx='0'/><text class='c-yazi' x='160' y='68' font-size='14' text-anchor='middle'>3</text><rect class='c-cizgi' x='181' y='50' width='42' height='26' rx='0'/><text class='c-yazi' x='202' y='68' font-size='14' text-anchor='middle'>4</text><rect class='c-cizgi' x='223' y='50' width='42' height='26' rx='0'/><text class='c-yazi' x='244' y='68' font-size='14' text-anchor='middle'>5</text><rect class='c-cizgi' x='265' y='50' width='42' height='26' rx='0'/><text class='c-yazi' x='286' y='68' font-size='14' text-anchor='middle'>6</text><rect class='c-cizgi' x='13' y='76' width='42' height='26' rx='0'/><text class='c-yazi' x='34' y='94' font-size='14' text-anchor='middle'>7</text><rect class='c-cizgi' x='55' y='76' width='42' height='26' rx='0'/><text class='c-yazi' x='76' y='94' font-size='14' text-anchor='middle'>8</text><rect class='c-cizgi' x='97' y='76' width='42' height='26' rx='0'/><text class='c-yazi' x='118' y='94' font-size='14' text-anchor='middle'>9</text><rect class='c-dolu2' x='139' y='76' width='42' height='26' rx='0'/><text class='c-yazi' x='160' y='94' font-size='14' text-anchor='middle'>10</text><rect class='c-cizgi' x='181' y='76' width='42' height='26' rx='0'/><text class='c-yazi' x='202' y='94' font-size='14' text-anchor='middle'>11</text><rect class='c-cizgi' x='223' y='76' width='42' height='26' rx='0'/><text class='c-yazi' x='244' y='94' font-size='14' text-anchor='middle'>12</text><rect class='c-cizgi' x='265' y='76' width='42' height='26' rx='0'/><text class='c-yazi' x='286' y='94' font-size='14' text-anchor='middle'>13</text><rect class='c-cizgi' x='13' y='102' width='42' height='26' rx='0'/><text class='c-yazi' x='34' y='120' font-size='14' text-anchor='middle'>14</text><rect class='c-cizgi' x='55' y='102' width='42' height='26' rx='0'/><text class='c-yazi' x='76' y='120' font-size='14' text-anchor='middle'>15</text><rect class='c-cizgi' x='97' y='102' width='42' height='26' rx='0'/><text class='c-yazi' x='118' y='120' font-size='14' text-anchor='middle'>16</text><rect class='c-dolu2' x='139' y='102' width='42' height='26' rx='0'/><text class='c-yazi' x='160' y='120' font-size='14' text-anchor='middle'>17</text><rect class='c-cizgi' x='181' y='102' width='42' height='26' rx='0'/><text class='c-yazi' x='202' y='120' font-size='14' text-anchor='middle'>18</text><rect class='c-cizgi' x='223' y='102' width='42' height='26' rx='0'/><text class='c-yazi' x='244' y='120' font-size='14' text-anchor='middle'>19</text><rect class='c-cizgi' x='265' y='102' width='42' height='26' rx='0'/><text class='c-yazi' x='286' y='120' font-size='14' text-anchor='middle'>20</text><rect class='c-cizgi' x='13' y='128' width='42' height='26' rx='0'/><text class='c-yazi' x='34' y='146' font-size='14' text-anchor='middle'>21</text><rect class='c-cizgi' x='55' y='128' width='42' height='26' rx='0'/><text class='c-yazi' x='76' y='146' font-size='14' text-anchor='middle'>22</text><rect class='c-cizgi' x='97' y='128' width='42' height='26' rx='0'/><text class='c-yazi' x='118' y='146' font-size='14' text-anchor='middle'>23</text><rect class='c-dolu2' x='139' y='128' width='42' height='26' rx='0'/><text class='c-yazi' x='160' y='146' font-size='14' text-anchor='middle'>24</text><rect class='c-cizgi' x='181' y='128' width='42' height='26' rx='0'/><text class='c-yazi' x='202' y='146' font-size='14' text-anchor='middle'>25</text><rect class='c-cizgi' x='223' y='128' width='42' height='26' rx='0'/><text class='c-yazi' x='244' y='146' font-size='14' text-anchor='middle'>26</text><rect class='c-cizgi' x='265' y='128' width='42' height='26' rx='0'/><text class='c-yazi' x='286' y='146' font-size='14' text-anchor='middle'>27</text><rect class='c-cizgi' x='13' y='154' width='42' height='26' rx='0'/><text class='c-yazi' x='34' y='172' font-size='14' text-anchor='middle'>28</text><rect class='c-cizgi' x='55' y='154' width='42' height='26' rx='0'/><text class='c-yazi' x='76' y='172' font-size='14' text-anchor='middle'>29</text><rect class='c-cizgi' x='97' y='154' width='42' height='26' rx='0'/><text class='c-yazi' x='118' y='172' font-size='14' text-anchor='middle'>30</text><rect class='c-cizgi' x='139' y='154' width='42' height='26' rx='0'/><rect class='c-cizgi' x='181' y='154' width='42' height='26' rx='0'/><rect class='c-cizgi' x='223' y='154' width='42' height='26' rx='0'/><rect class='c-cizgi' x='265' y='154' width='42' height='26' rx='0'/></svg>"
+    },
+    {
+     "yaz": "Sarı kutular perşembeler: 3, 10, 17, 24. Her hafta **7 gün** eklenir."
+    },
+    {
+     "yaz": "“Ayın **ikinci** pazartesisi” hangi gün? Pazartesi sütununa in.",
+     "satir": [
+      "ilk kutu boş, sayma",
+      "ilk pazartesi: 7",
+      "ikinci pazartesi: 14"
+     ]
+    },
+    {
+     "yaz": "Tuzak burada. 7, takvimin ikinci **satırında** ama ayın **ilk** pazartesisi. Satırı değil, dolu kutuları say."
+    },
+    {
+     "yaz": "“Ayın **son** cuması” için cuma sütununun en altındaki dolu kutuya bak: 25."
+    },
+    {
+     "yaz": "“Çarşambaları toplanır. Ayın 16’sına rastlarsa ertesi güne kalır.” 15 Haziran’dan sonraki ilk toplama?",
+     "satir": [
+      "sonraki ilk çarşamba: 16",
+      "16’ya rastladı, ertesi gün",
+      "17 Haziran"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Haziranın üçüncü pazartesisi ayın kaçıdır?",
+    "sik": [
+     "14",
+     "21",
+     "28"
+    ],
+    "dogru": 1,
+    "neden": [
+     "İlk satırda pazartesi kutusu boş. Dolu kutuları say: 7, 14…",
+     null,
+     "Boş kutu değil, dolu kutular sayılır. Baştan say: 7, 14…"
+    ],
+    "evet": "Evet: 7, 14, 21.",
+    "sekil": "<svg viewBox='0 0 320 188'><text class='c-yazi' x='160' y='18' font-size='15' text-anchor='middle'>HAZİRAN</text><rect class='c-dolu' x='13' y='26' width='42' height='24' rx='0'/><text class='c-yazi' x='34' y='43' font-size='13' text-anchor='middle'>Pzt</text><rect class='c-dolu' x='55' y='26' width='42' height='24' rx='0'/><text class='c-yazi' x='76' y='43' font-size='13' text-anchor='middle'>Sal</text><rect class='c-dolu' x='97' y='26' width='42' height='24' rx='0'/><text class='c-yazi' x='118' y='43' font-size='13' text-anchor='middle'>Çar</text><rect class='c-dolu' x='139' y='26' width='42' height='24' rx='0'/><text class='c-yazi' x='160' y='43' font-size='13' text-anchor='middle'>Per</text><rect class='c-dolu' x='181' y='26' width='42' height='24' rx='0'/><text class='c-yazi' x='202' y='43' font-size='13' text-anchor='middle'>Cum</text><rect class='c-dolu' x='223' y='26' width='42' height='24' rx='0'/><text class='c-yazi' x='244' y='43' font-size='13' text-anchor='middle'>Cmt</text><rect class='c-dolu' x='265' y='26' width='42' height='24' rx='0'/><text class='c-yazi' x='286' y='43' font-size='13' text-anchor='middle'>Paz</text><rect class='c-cizgi' x='13' y='50' width='42' height='26' rx='0'/><rect class='c-cizgi' x='55' y='50' width='42' height='26' rx='0'/><text class='c-yazi' x='76' y='68' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='97' y='50' width='42' height='26' rx='0'/><text class='c-yazi' x='118' y='68' font-size='14' text-anchor='middle'>2</text><rect class='c-cizgi' x='139' y='50' width='42' height='26' rx='0'/><text class='c-yazi' x='160' y='68' font-size='14' text-anchor='middle'>3</text><rect class='c-cizgi' x='181' y='50' width='42' height='26' rx='0'/><text class='c-yazi' x='202' y='68' font-size='14' text-anchor='middle'>4</text><rect class='c-cizgi' x='223' y='50' width='42' height='26' rx='0'/><text class='c-yazi' x='244' y='68' font-size='14' text-anchor='middle'>5</text><rect class='c-cizgi' x='265' y='50' width='42' height='26' rx='0'/><text class='c-yazi' x='286' y='68' font-size='14' text-anchor='middle'>6</text><rect class='c-cizgi' x='13' y='76' width='42' height='26' rx='0'/><text class='c-yazi' x='34' y='94' font-size='14' text-anchor='middle'>7</text><rect class='c-cizgi' x='55' y='76' width='42' height='26' rx='0'/><text class='c-yazi' x='76' y='94' font-size='14' text-anchor='middle'>8</text><rect class='c-cizgi' x='97' y='76' width='42' height='26' rx='0'/><text class='c-yazi' x='118' y='94' font-size='14' text-anchor='middle'>9</text><rect class='c-cizgi' x='139' y='76' width='42' height='26' rx='0'/><text class='c-yazi' x='160' y='94' font-size='14' text-anchor='middle'>10</text><rect class='c-cizgi' x='181' y='76' width='42' height='26' rx='0'/><text class='c-yazi' x='202' y='94' font-size='14' text-anchor='middle'>11</text><rect class='c-cizgi' x='223' y='76' width='42' height='26' rx='0'/><text class='c-yazi' x='244' y='94' font-size='14' text-anchor='middle'>12</text><rect class='c-cizgi' x='265' y='76' width='42' height='26' rx='0'/><text class='c-yazi' x='286' y='94' font-size='14' text-anchor='middle'>13</text><rect class='c-cizgi' x='13' y='102' width='42' height='26' rx='0'/><text class='c-yazi' x='34' y='120' font-size='14' text-anchor='middle'>14</text><rect class='c-cizgi' x='55' y='102' width='42' height='26' rx='0'/><text class='c-yazi' x='76' y='120' font-size='14' text-anchor='middle'>15</text><rect class='c-cizgi' x='97' y='102' width='42' height='26' rx='0'/><text class='c-yazi' x='118' y='120' font-size='14' text-anchor='middle'>16</text><rect class='c-cizgi' x='139' y='102' width='42' height='26' rx='0'/><text class='c-yazi' x='160' y='120' font-size='14' text-anchor='middle'>17</text><rect class='c-cizgi' x='181' y='102' width='42' height='26' rx='0'/><text class='c-yazi' x='202' y='120' font-size='14' text-anchor='middle'>18</text><rect class='c-cizgi' x='223' y='102' width='42' height='26' rx='0'/><text class='c-yazi' x='244' y='120' font-size='14' text-anchor='middle'>19</text><rect class='c-cizgi' x='265' y='102' width='42' height='26' rx='0'/><text class='c-yazi' x='286' y='120' font-size='14' text-anchor='middle'>20</text><rect class='c-cizgi' x='13' y='128' width='42' height='26' rx='0'/><text class='c-yazi' x='34' y='146' font-size='14' text-anchor='middle'>21</text><rect class='c-cizgi' x='55' y='128' width='42' height='26' rx='0'/><text class='c-yazi' x='76' y='146' font-size='14' text-anchor='middle'>22</text><rect class='c-cizgi' x='97' y='128' width='42' height='26' rx='0'/><text class='c-yazi' x='118' y='146' font-size='14' text-anchor='middle'>23</text><rect class='c-cizgi' x='139' y='128' width='42' height='26' rx='0'/><text class='c-yazi' x='160' y='146' font-size='14' text-anchor='middle'>24</text><rect class='c-cizgi' x='181' y='128' width='42' height='26' rx='0'/><text class='c-yazi' x='202' y='146' font-size='14' text-anchor='middle'>25</text><rect class='c-cizgi' x='223' y='128' width='42' height='26' rx='0'/><text class='c-yazi' x='244' y='146' font-size='14' text-anchor='middle'>26</text><rect class='c-cizgi' x='265' y='128' width='42' height='26' rx='0'/><text class='c-yazi' x='286' y='146' font-size='14' text-anchor='middle'>27</text><rect class='c-cizgi' x='13' y='154' width='42' height='26' rx='0'/><text class='c-yazi' x='34' y='172' font-size='14' text-anchor='middle'>28</text><rect class='c-cizgi' x='55' y='154' width='42' height='26' rx='0'/><text class='c-yazi' x='76' y='172' font-size='14' text-anchor='middle'>29</text><rect class='c-cizgi' x='97' y='154' width='42' height='26' rx='0'/><text class='c-yazi' x='118' y='172' font-size='14' text-anchor='middle'>30</text><rect class='c-cizgi' x='139' y='154' width='42' height='26' rx='0'/><rect class='c-cizgi' x='181' y='154' width='42' height='26' rx='0'/><rect class='c-cizgi' x='223' y='154' width='42' height='26' rx='0'/><rect class='c-cizgi' x='265' y='154' width='42' height='26' rx='0'/></svg>"
+   },
+   "yine": [
+    {
+     "yaz": "Pazartesi sütununu tek başına çiz. Boş kutunun üstünü karala. Kalanları 1, 2, 3 diye numarala.",
+     "sekil": "<svg viewBox='0 0 320 166'><rect class='c-dolu' x='70' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='110' y='26.5' font-size='14' text-anchor='middle'>Pzt</text><rect class='c-dolu' x='150' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='200' y='26.5' font-size='14' text-anchor='middle'>kaçıncı</text><rect class='c-cizgi' x='70' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='110' y='56.5' font-size='14' text-anchor='middle'>boş</text><rect class='c-cizgi' x='150' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='200' y='56.5' font-size='14' text-anchor='middle'>sayma</text><rect class='c-cizgi' x='70' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='110' y='86.5' font-size='14' text-anchor='middle'>7</text><rect class='c-cizgi' x='150' y='66' width='100' height='30' rx='0'/><text class='c-yazi' x='200' y='86.5' font-size='14' text-anchor='middle'>1.</text><rect class='c-cizgi' x='70' y='96' width='80' height='30' rx='0'/><text class='c-yazi' x='110' y='116.5' font-size='14' text-anchor='middle'>14</text><rect class='c-cizgi' x='150' y='96' width='100' height='30' rx='0'/><text class='c-yazi' x='200' y='116.5' font-size='14' text-anchor='middle'>2.</text><rect class='c-cizgi' x='70' y='126' width='80' height='30' rx='0'/><text class='c-yazi' x='110' y='146.5' font-size='14' text-anchor='middle'>21</text><rect class='c-dolu3' x='150' y='126' width='100' height='30' rx='0'/><text class='c-yazi' x='200' y='146.5' font-size='14' text-anchor='middle'>3.</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Haziranın dördüncü salısı ayın kaçıdır?",
+    "sik": [
+     "29",
+     "15",
+     "22"
+    ],
+    "dogru": 2,
+    "neden": [
+     "29, beşinci salı. Salıları baştan say: 1, 8…",
+     "15, üçüncü salı. Salıları baştan say: 1, 8…",
+     null
+    ],
+    "evet": "Evet: 1, 8, 15, 22.",
+    "sekil": "<svg viewBox='0 0 320 188'><text class='c-yazi' x='160' y='18' font-size='15' text-anchor='middle'>HAZİRAN</text><rect class='c-dolu' x='13' y='26' width='42' height='24' rx='0'/><text class='c-yazi' x='34' y='43' font-size='13' text-anchor='middle'>Pzt</text><rect class='c-dolu' x='55' y='26' width='42' height='24' rx='0'/><text class='c-yazi' x='76' y='43' font-size='13' text-anchor='middle'>Sal</text><rect class='c-dolu' x='97' y='26' width='42' height='24' rx='0'/><text class='c-yazi' x='118' y='43' font-size='13' text-anchor='middle'>Çar</text><rect class='c-dolu' x='139' y='26' width='42' height='24' rx='0'/><text class='c-yazi' x='160' y='43' font-size='13' text-anchor='middle'>Per</text><rect class='c-dolu' x='181' y='26' width='42' height='24' rx='0'/><text class='c-yazi' x='202' y='43' font-size='13' text-anchor='middle'>Cum</text><rect class='c-dolu' x='223' y='26' width='42' height='24' rx='0'/><text class='c-yazi' x='244' y='43' font-size='13' text-anchor='middle'>Cmt</text><rect class='c-dolu' x='265' y='26' width='42' height='24' rx='0'/><text class='c-yazi' x='286' y='43' font-size='13' text-anchor='middle'>Paz</text><rect class='c-cizgi' x='13' y='50' width='42' height='26' rx='0'/><rect class='c-cizgi' x='55' y='50' width='42' height='26' rx='0'/><text class='c-yazi' x='76' y='68' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='97' y='50' width='42' height='26' rx='0'/><text class='c-yazi' x='118' y='68' font-size='14' text-anchor='middle'>2</text><rect class='c-cizgi' x='139' y='50' width='42' height='26' rx='0'/><text class='c-yazi' x='160' y='68' font-size='14' text-anchor='middle'>3</text><rect class='c-cizgi' x='181' y='50' width='42' height='26' rx='0'/><text class='c-yazi' x='202' y='68' font-size='14' text-anchor='middle'>4</text><rect class='c-cizgi' x='223' y='50' width='42' height='26' rx='0'/><text class='c-yazi' x='244' y='68' font-size='14' text-anchor='middle'>5</text><rect class='c-cizgi' x='265' y='50' width='42' height='26' rx='0'/><text class='c-yazi' x='286' y='68' font-size='14' text-anchor='middle'>6</text><rect class='c-cizgi' x='13' y='76' width='42' height='26' rx='0'/><text class='c-yazi' x='34' y='94' font-size='14' text-anchor='middle'>7</text><rect class='c-cizgi' x='55' y='76' width='42' height='26' rx='0'/><text class='c-yazi' x='76' y='94' font-size='14' text-anchor='middle'>8</text><rect class='c-cizgi' x='97' y='76' width='42' height='26' rx='0'/><text class='c-yazi' x='118' y='94' font-size='14' text-anchor='middle'>9</text><rect class='c-cizgi' x='139' y='76' width='42' height='26' rx='0'/><text class='c-yazi' x='160' y='94' font-size='14' text-anchor='middle'>10</text><rect class='c-cizgi' x='181' y='76' width='42' height='26' rx='0'/><text class='c-yazi' x='202' y='94' font-size='14' text-anchor='middle'>11</text><rect class='c-cizgi' x='223' y='76' width='42' height='26' rx='0'/><text class='c-yazi' x='244' y='94' font-size='14' text-anchor='middle'>12</text><rect class='c-cizgi' x='265' y='76' width='42' height='26' rx='0'/><text class='c-yazi' x='286' y='94' font-size='14' text-anchor='middle'>13</text><rect class='c-cizgi' x='13' y='102' width='42' height='26' rx='0'/><text class='c-yazi' x='34' y='120' font-size='14' text-anchor='middle'>14</text><rect class='c-cizgi' x='55' y='102' width='42' height='26' rx='0'/><text class='c-yazi' x='76' y='120' font-size='14' text-anchor='middle'>15</text><rect class='c-cizgi' x='97' y='102' width='42' height='26' rx='0'/><text class='c-yazi' x='118' y='120' font-size='14' text-anchor='middle'>16</text><rect class='c-cizgi' x='139' y='102' width='42' height='26' rx='0'/><text class='c-yazi' x='160' y='120' font-size='14' text-anchor='middle'>17</text><rect class='c-cizgi' x='181' y='102' width='42' height='26' rx='0'/><text class='c-yazi' x='202' y='120' font-size='14' text-anchor='middle'>18</text><rect class='c-cizgi' x='223' y='102' width='42' height='26' rx='0'/><text class='c-yazi' x='244' y='120' font-size='14' text-anchor='middle'>19</text><rect class='c-cizgi' x='265' y='102' width='42' height='26' rx='0'/><text class='c-yazi' x='286' y='120' font-size='14' text-anchor='middle'>20</text><rect class='c-cizgi' x='13' y='128' width='42' height='26' rx='0'/><text class='c-yazi' x='34' y='146' font-size='14' text-anchor='middle'>21</text><rect class='c-cizgi' x='55' y='128' width='42' height='26' rx='0'/><text class='c-yazi' x='76' y='146' font-size='14' text-anchor='middle'>22</text><rect class='c-cizgi' x='97' y='128' width='42' height='26' rx='0'/><text class='c-yazi' x='118' y='146' font-size='14' text-anchor='middle'>23</text><rect class='c-cizgi' x='139' y='128' width='42' height='26' rx='0'/><text class='c-yazi' x='160' y='146' font-size='14' text-anchor='middle'>24</text><rect class='c-cizgi' x='181' y='128' width='42' height='26' rx='0'/><text class='c-yazi' x='202' y='146' font-size='14' text-anchor='middle'>25</text><rect class='c-cizgi' x='223' y='128' width='42' height='26' rx='0'/><text class='c-yazi' x='244' y='146' font-size='14' text-anchor='middle'>26</text><rect class='c-cizgi' x='265' y='128' width='42' height='26' rx='0'/><text class='c-yazi' x='286' y='146' font-size='14' text-anchor='middle'>27</text><rect class='c-cizgi' x='13' y='154' width='42' height='26' rx='0'/><text class='c-yazi' x='34' y='172' font-size='14' text-anchor='middle'>28</text><rect class='c-cizgi' x='55' y='154' width='42' height='26' rx='0'/><text class='c-yazi' x='76' y='172' font-size='14' text-anchor='middle'>29</text><rect class='c-cizgi' x='97' y='154' width='42' height='26' rx='0'/><text class='c-yazi' x='118' y='172' font-size='14' text-anchor='middle'>30</text><rect class='c-cizgi' x='139' y='154' width='42' height='26' rx='0'/><rect class='c-cizgi' x='181' y='154' width='42' height='26' rx='0'/><rect class='c-cizgi' x='223' y='154' width='42' height='26' rx='0'/><rect class='c-cizgi' x='265' y='154' width='42' height='26' rx='0'/></svg>"
+   }
+  },
+  {
+   "bolum": "Afiş, yönerge, takvim, saat",
+   "baslik": "Zaman çubukları",
+   "adim": [
+    {
+     "yaz": "Hangi işin ne zaman başlayıp bittiği **çubuklarla** da gösterilir. Çubuğun sol ucu başlangıç, sağ ucu bitiştir.",
+     "sekil": "<svg viewBox='0 0 320 134'><line class='c-ince' x1='88' y1='26' x2='88' y2='128'/><text class='c-yazi' x='88' y='18' font-size='13' text-anchor='middle'>09.00</text><line class='c-ince' x1='122.667' y1='26' x2='122.667' y2='128'/><line class='c-ince' x1='157.333' y1='26' x2='157.333' y2='128'/><text class='c-yazi' x='157.333' y='18' font-size='13' text-anchor='middle'>10.00</text><line class='c-ince' x1='192' y1='26' x2='192' y2='128'/><line class='c-ince' x1='226.667' y1='26' x2='226.667' y2='128'/><text class='c-yazi' x='226.667' y='18' font-size='13' text-anchor='middle'>11.00</text><line class='c-ince' x1='261.333' y1='26' x2='261.333' y2='128'/><line class='c-ince' x1='296' y1='26' x2='296' y2='128'/><text class='c-yazi' x='296' y='18' font-size='13' text-anchor='middle'>12.00</text><text class='c-yazi' x='80' y='53' font-size='13' text-anchor='end'>ayıklama</text><rect class='c-dolu' x='88' y='36' width='69.3333' height='24' rx='3'/><text class='c-yazi' x='80' y='85' font-size='13' text-anchor='end'>kaynatma</text><rect class='c-dolu2' x='157.333' y='68' width='104' height='24' rx='3'/><text class='c-yazi' x='80' y='117' font-size='13' text-anchor='end'>kavanoz</text><rect class='c-dolu3' x='226.667' y='100' width='34.6667' height='24' rx='3'/></svg>"
+    },
+    {
+     "yaz": "Reçel yapılıyor. Ayıklama 09.00’da başlayıp 10.00’da bitmiş. İki dik çizginin arası **yarım saat**."
+    },
+    {
+     "yaz": "Çubuk yazıdan nasıl çizilir? “Kaynatma, ayıklama biter bitmez başlar, bir buçuk saat sürer.”",
+     "satir": [
+      "başlangıç: 10.00",
+      "bir buçuk saat: 1 saat 30 dakika",
+      "bitiş: 11.30"
+     ]
+    },
+    {
+     "yaz": "“Kavanozlar, kaynatmanın bitmesine **yarım saat kala** ısıtılır.”",
+     "satir": [
+      "kaynatma 11.30’da bitiyor",
+      "yarım saat **önce**: 11.00",
+      "çubuk 11.00’de başlar"
+     ]
+    },
+    {
+     "yaz": "“**Kala**” geriye sayar, “**sonra**” ileriye sayar. En çok bu iki söz karışır."
+    },
+    {
+     "yaz": "Çubuklar üst üste biniyorsa iki iş **aynı anda** yapılıyor demektir. 11.00 ile 11.30 arasında hem kaynatma hem kavanoz var."
+    }
+   ],
+   "soru": {
+    "kok": "Yemek 13.00’te pişmiş olacak. Sofra, pişmenin bitmesine yarım saat kala kurulmaya başlanacak. Sofra kaçta kurulmaya başlanır?",
+    "sik": [
+     "13.30",
+     "12.30",
+     "13.00"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Yarım saat ileri gidilmiş. “Kala” geriye saydırır.",
+     null,
+     "13.00 pişmenin bittiği saat. Yarım saat önceye git."
+    ],
+    "evet": "Evet: 13.00’ten yarım saat önce."
+   },
+   "yine": [
+    {
+     "yaz": "Çizgi üstünde 13.00’e dur, yarım saat **sola** git.",
+     "sekil": "<svg viewBox='0 0 320 64'><line class='c-cizgi' x1='40' y1='28' x2='280' y2='28'/><line class='c-cizgi' x1='80' y1='22' x2='80' y2='34'/><line class='c-cizgi' x1='160' y1='22' x2='160' y2='34'/><line class='c-cizgi' x1='240' y1='22' x2='240' y2='34'/><text class='c-yazi' x='80' y='52' font-size='13' text-anchor='middle'>12.00</text><text class='c-yazi' x='160' y='52' font-size='13' text-anchor='middle'>12.30</text><text class='c-yazi' x='240' y='52' font-size='13' text-anchor='middle'>13.00</text><path class='c-vurgu' d='M236 20 Q200 0 166 18'/></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Tören 15.00’te bitecek. Çay, törenin bitmesine 15 dakika kala demlenecek. Çay kaçta demlenir?",
+    "sik": [
+     "15.15",
+     "15.00",
+     "14.45"
+    ],
+    "dogru": 2,
+    "neden": [
+     "15 dakika ileri gidilmiş. “Kala” geriye saydırır.",
+     "15.00 törenin bittiği saat. 15 dakika önceye git.",
+     null
+    ],
+    "evet": "Evet: 15.00’ten 15 dakika önce."
+   }
+  },
+  {
+   "bolum": "Afiş, yönerge, takvim, saat",
+   "baslik": "Yetişir miyim?",
+   "adim": [
+    {
+     "yaz": "Araç değiştirme ve gezi sorularında saatleri **zincir** gibi eklersin. Her halkanın sonunu yaz, sonraki oradan başlar."
+    },
+    {
+     "yaz": "Otobüs 08.30’da merkeze varıyor. Öbür durağa yürümek **10 dakika**.",
+     "sekil": "<svg viewBox='0 0 320 160'><text class='c-yazi' x='160' y='21' font-size='14' text-anchor='middle'>Merkezden köye</text><rect class='c-dolu' x='30' y='30' width='80' height='30' rx='0'/><text class='c-yazi' x='70' y='50.5' font-size='14' text-anchor='middle'>Sefer</text><rect class='c-dolu' x='110' y='30' width='90' height='30' rx='0'/><text class='c-yazi' x='155' y='50.5' font-size='14' text-anchor='middle'>Kalkış</text><rect class='c-dolu' x='200' y='30' width='90' height='30' rx='0'/><text class='c-yazi' x='245' y='50.5' font-size='14' text-anchor='middle'>Varış</text><rect class='c-cizgi' x='30' y='60' width='80' height='30' rx='0'/><text class='c-yazi' x='70' y='80.5' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='110' y='60' width='90' height='30' rx='0'/><text class='c-yazi' x='155' y='80.5' font-size='14' text-anchor='middle'>08.35</text><rect class='c-cizgi' x='200' y='60' width='90' height='30' rx='0'/><text class='c-yazi' x='245' y='80.5' font-size='14' text-anchor='middle'>09.00</text><rect class='c-cizgi' x='30' y='90' width='80' height='30' rx='0'/><text class='c-yazi' x='70' y='110.5' font-size='14' text-anchor='middle'>2</text><rect class='c-cizgi' x='110' y='90' width='90' height='30' rx='0'/><text class='c-yazi' x='155' y='110.5' font-size='14' text-anchor='middle'>08.50</text><rect class='c-cizgi' x='200' y='90' width='90' height='30' rx='0'/><text class='c-yazi' x='245' y='110.5' font-size='14' text-anchor='middle'>09.20</text><rect class='c-cizgi' x='30' y='120' width='80' height='30' rx='0'/><text class='c-yazi' x='70' y='140.5' font-size='14' text-anchor='middle'>3</text><rect class='c-cizgi' x='110' y='120' width='90' height='30' rx='0'/><text class='c-yazi' x='155' y='140.5' font-size='14' text-anchor='middle'>09.10</text><rect class='c-cizgi' x='200' y='120' width='90' height='30' rx='0'/><text class='c-yazi' x='245' y='140.5' font-size='14' text-anchor='middle'>09.40</text></svg>"
+    },
+    {
+     "yaz": "Hangi sefere yetişilir?",
+     "satir": [
+      "durağa varış: 08.30 + 10 dakika = 08.40",
+      "1. sefer 08.35: kaçtı ✗",
+      "2. sefer 08.50: yetişilir"
+     ]
+    },
+    {
+     "yaz": "3. sefere de yetişilir. Köyde **en geç 09.30’da** olman gerekiyorsa? 3. sefer 09.40’ta varıyor, geç kalır. Cevap 2. sefer."
+    },
+    {
+     "yaz": "Demek ki iki ucu da denetle: Başta **yetişiyor muyum**, sonda **geç kalıyor muyum**?"
+    },
+    {
+     "yaz": "Dakikalar 60’ı geçince saat bir artar. 08.50’ye 20 dakika ekle: 08.70 olmaz, **09.10** olur."
+    }
+   ],
+   "soru": {
+    "kok": "Tren 10.40’ta geldi. Müzeye yürümek 15 dakika sürüyor. Müzenin kapısına kaçta varılır?",
+    "sik": [
+     "10.55",
+     "10.15",
+     "11.15"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "15, varış saatinin kendisi değil. 10.40’ın üstüne eklenir.",
+     "Fazla eklenmiş. 40 + 15 kaç dakika eder?"
+    ],
+    "evet": "Evet: 40 + 15 = 55, saat 10.55."
+   },
+   "yine": [
+    {
+     "yaz": "Saatin yelkovanı 40’ta duruyor. Beşer beşer ilerlet: 45, 50, 55. Üç kez beş dakika, 15 dakika eder."
+    }
+   ],
+   "soru2": {
+    "kok": "Tur 09.45’te bitti. Çarşıya yürümek 25 dakika sürüyor. Çarşıya kaçta varılır?",
+    "sik": [
+     "09.70",
+     "10.10",
+     "10.25"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Bir saatte 60 dakika var. 09.60 olunca 10.00 yazılır.",
+     null,
+     "25’in 15’i saati 10.00 yaptı. Geriye kaç dakika kaldı?"
+    ],
+    "evet": "Evet: 15 dakika 10.00’a, 10 dakika sonrası."
+   }
+  },
+  {
+   "bolum": "Kroki, resim ve sınav",
+   "baslik": "Kroki ve yönler",
+   "adim": [
+    {
+     "yaz": "**Kroki**, bir yerin üstten bakılarak çizilmiş sade resmidir. Yol bulmak için önce yönleri bilmek gerekir.",
+     "sekil": "<svg viewBox='0 0 320 136'><line class='c-cizgi' x1='160' y1='68' x2='160' y2='24'/><path class='c-cizgi' d='M155.7 31.9 L160 24 L164.3 31.9'/><line class='c-cizgi' x1='160' y1='68' x2='204' y2='68'/><path class='c-cizgi' d='M196.1 63.7 L204 68 L196.1 72.3'/><line class='c-cizgi' x1='160' y1='68' x2='160' y2='112'/><path class='c-cizgi' d='M164.3 104.1 L160 112 L155.7 104.1'/><line class='c-cizgi' x1='160' y1='68' x2='116' y2='68'/><path class='c-cizgi' d='M123.9 72.3 L116 68 L123.9 63.7'/><text class='c-yazi' x='160' y='16' font-size='14' text-anchor='middle'>Kuzey (K)</text><text class='c-yazi' x='212' y='73' font-size='14' text-anchor='start'>Doğu (D)</text><text class='c-yazi' x='160' y='130' font-size='14' text-anchor='middle'>Güney (G)</text><text class='c-yazi' x='108' y='73' font-size='14' text-anchor='end'>Batı (B)</text></svg>"
+    },
+    {
+     "yaz": "Haritada çoğu zaman yukarısı **kuzeydir**. O zaman aşağısı güney, sağ taraf doğu, sol taraf batı olur."
+    },
+    {
+     "yaz": "Krokide **K** harfli bir ok varsa ona bak. Ok hangi yana bakıyorsa kuzey orasıdır.",
+     "sekil": "<svg viewBox='0 0 320 140'><rect class='c-cizgi' x='8' y='10' width='82' height='34' rx='5'/><text class='c-yazi' x='49' y='32' font-size='14' text-anchor='middle'>Değirmen</text><rect class='c-cizgi' x='96' y='10' width='82' height='34' rx='5'/><text class='c-yazi' x='137' y='32' font-size='14' text-anchor='middle'>Okul</text><rect class='c-cizgi' x='184' y='10' width='82' height='34' rx='5'/><text class='c-yazi' x='225' y='32' font-size='14' text-anchor='middle'>Çeşme</text><rect class='c-cizgi' x='8' y='52' width='82' height='34' rx='5'/><text class='c-yazi' x='49' y='74' font-size='14' text-anchor='middle'>Fırın</text><rect class='c-dolu2' x='96' y='52' width='82' height='34' rx='5'/><text class='c-yazi' x='137' y='74' font-size='14' text-anchor='middle'>Meydan</text><rect class='c-cizgi' x='184' y='52' width='82' height='34' rx='5'/><text class='c-yazi' x='225' y='74' font-size='14' text-anchor='middle'>Köprü</text><rect class='c-cizgi' x='8' y='94' width='82' height='34' rx='5'/><text class='c-yazi' x='49' y='116' font-size='14' text-anchor='middle'>Postane</text><rect class='c-cizgi' x='96' y='94' width='82' height='34' rx='5'/><text class='c-yazi' x='137' y='116' font-size='14' text-anchor='middle'>Bakkal</text><rect class='c-cizgi' x='184' y='94' width='82' height='34' rx='5'/><text class='c-yazi' x='225' y='116' font-size='14' text-anchor='middle'>Park</text><line class='c-cizgi' x1='294' y1='96' x2='294' y2='40'/><path class='c-cizgi' d='M289.7 47.9 L294 40 L298.3 47.9'/><text class='c-yazi' x='294' y='30' font-size='15' text-anchor='middle'>K</text></svg>"
+    },
+    {
+     "yaz": "Meydanın kuzeyinde ne var?",
+     "satir": [
+      "meydana parmağını koy",
+      "K oku yukarıyı gösteriyor",
+      "bir yukarısı: okul"
+     ]
+    },
+    {
+     "yaz": "Soruda “**neyin** kuzeyi” dendiğine dikkat et. Okul, meydanın kuzeyindedir. Ama meydan, okulun **güneyindedir**. Baktığın yer değişince yön de değişir."
+    }
+   ],
+   "soru": {
+    "kok": "Krokiye göre meydanın doğusunda ne vardır?",
+    "sik": [
+     "Fırın",
+     "Köprü",
+     "Okul"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Fırın sol tarafta. Yukarısı kuzeyken sol taraf batıdır.",
+     null,
+     "Okul yukarıda, yani kuzeyde."
+    ],
+    "evet": "Evet: doğu sağ taraftır.",
+    "sekil": "<svg viewBox='0 0 320 140'><rect class='c-cizgi' x='8' y='10' width='82' height='34' rx='5'/><text class='c-yazi' x='49' y='32' font-size='14' text-anchor='middle'>Değirmen</text><rect class='c-cizgi' x='96' y='10' width='82' height='34' rx='5'/><text class='c-yazi' x='137' y='32' font-size='14' text-anchor='middle'>Okul</text><rect class='c-cizgi' x='184' y='10' width='82' height='34' rx='5'/><text class='c-yazi' x='225' y='32' font-size='14' text-anchor='middle'>Çeşme</text><rect class='c-cizgi' x='8' y='52' width='82' height='34' rx='5'/><text class='c-yazi' x='49' y='74' font-size='14' text-anchor='middle'>Fırın</text><rect class='c-dolu2' x='96' y='52' width='82' height='34' rx='5'/><text class='c-yazi' x='137' y='74' font-size='14' text-anchor='middle'>Meydan</text><rect class='c-cizgi' x='184' y='52' width='82' height='34' rx='5'/><text class='c-yazi' x='225' y='74' font-size='14' text-anchor='middle'>Köprü</text><rect class='c-cizgi' x='8' y='94' width='82' height='34' rx='5'/><text class='c-yazi' x='49' y='116' font-size='14' text-anchor='middle'>Postane</text><rect class='c-cizgi' x='96' y='94' width='82' height='34' rx='5'/><text class='c-yazi' x='137' y='116' font-size='14' text-anchor='middle'>Bakkal</text><rect class='c-cizgi' x='184' y='94' width='82' height='34' rx='5'/><text class='c-yazi' x='225' y='116' font-size='14' text-anchor='middle'>Park</text><line class='c-cizgi' x1='294' y1='96' x2='294' y2='40'/><path class='c-cizgi' d='M289.7 47.9 L294 40 L298.3 47.9'/><text class='c-yazi' x='294' y='30' font-size='15' text-anchor='middle'>K</text></svg>"
+   },
+   "yine": [
+    {
+     "yaz": "Pusulayı krokinin üstüne koy, ortası meydana gelsin. Doğu kolu sağa uzanır. Ucu hangi yere değiyor?",
+     "sekil": "<svg viewBox='0 0 320 136'><line class='c-cizgi' x1='160' y1='68' x2='160' y2='24'/><path class='c-cizgi' d='M155.7 31.9 L160 24 L164.3 31.9'/><line class='c-cizgi' x1='160' y1='68' x2='204' y2='68'/><path class='c-cizgi' d='M196.1 63.7 L204 68 L196.1 72.3'/><line class='c-cizgi' x1='160' y1='68' x2='160' y2='112'/><path class='c-cizgi' d='M164.3 104.1 L160 112 L155.7 104.1'/><line class='c-cizgi' x1='160' y1='68' x2='116' y2='68'/><path class='c-cizgi' d='M123.9 72.3 L116 68 L123.9 63.7'/><text class='c-yazi' x='160' y='16' font-size='14' text-anchor='middle'>Kuzey (K)</text><text class='c-yazi' x='212' y='73' font-size='14' text-anchor='start'>Doğu (D)</text><text class='c-yazi' x='160' y='130' font-size='14' text-anchor='middle'>Güney (G)</text><text class='c-yazi' x='108' y='73' font-size='14' text-anchor='end'>Batı (B)</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Krokiye göre bakkalın batısında ne vardır?",
+    "sik": [
+     "Postane",
+     "Park",
+     "Meydan"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Park sağ tarafta, yani doğuda.",
+     "Meydan yukarıda, yani kuzeyde."
+    ],
+    "evet": "Evet: batı sol taraftır.",
+    "sekil": "<svg viewBox='0 0 320 140'><rect class='c-cizgi' x='8' y='10' width='82' height='34' rx='5'/><text class='c-yazi' x='49' y='32' font-size='14' text-anchor='middle'>Değirmen</text><rect class='c-cizgi' x='96' y='10' width='82' height='34' rx='5'/><text class='c-yazi' x='137' y='32' font-size='14' text-anchor='middle'>Okul</text><rect class='c-cizgi' x='184' y='10' width='82' height='34' rx='5'/><text class='c-yazi' x='225' y='32' font-size='14' text-anchor='middle'>Çeşme</text><rect class='c-cizgi' x='8' y='52' width='82' height='34' rx='5'/><text class='c-yazi' x='49' y='74' font-size='14' text-anchor='middle'>Fırın</text><rect class='c-cizgi' x='96' y='52' width='82' height='34' rx='5'/><text class='c-yazi' x='137' y='74' font-size='14' text-anchor='middle'>Meydan</text><rect class='c-cizgi' x='184' y='52' width='82' height='34' rx='5'/><text class='c-yazi' x='225' y='74' font-size='14' text-anchor='middle'>Köprü</text><rect class='c-cizgi' x='8' y='94' width='82' height='34' rx='5'/><text class='c-yazi' x='49' y='116' font-size='14' text-anchor='middle'>Postane</text><rect class='c-dolu2' x='96' y='94' width='82' height='34' rx='5'/><text class='c-yazi' x='137' y='116' font-size='14' text-anchor='middle'>Bakkal</text><rect class='c-cizgi' x='184' y='94' width='82' height='34' rx='5'/><text class='c-yazi' x='225' y='116' font-size='14' text-anchor='middle'>Park</text><line class='c-cizgi' x1='294' y1='96' x2='294' y2='40'/><path class='c-cizgi' d='M289.7 47.9 L294 40 L298.3 47.9'/><text class='c-yazi' x='294' y='30' font-size='15' text-anchor='middle'>K</text></svg>"
+   }
+  },
+  {
+   "bolum": "Kroki, resim ve sınav",
+   "baslik": "Sağa dön, sola dön",
+   "adim": [
+    {
+     "yaz": "Yol tarifinde “sağa dön” derlerse **yürüyen kişinin** sağı kastedilir. Kâğıdın sağı değil. Önce hangi yöne baktığını bul."
+    },
+    {
+     "yaz": "Siyah ok baktığı yön, kırmızı ok sağı.",
+     "sekil": "<svg viewBox='0 0 320 224'><circle class='c-dolu2' cx='80' cy='46' r='9'/><line class='c-cizgi' x1='80' y1='36' x2='80' y2='10'/><path class='c-cizgi' d='M75.7 17.9 L80 10 L84.3 17.9'/><line class='c-vurgu' x1='90' y1='46' x2='110' y2='46'/><path class='c-vurgu' d='M102.1 41.7 L110 46 L102.1 50.3'/><text class='c-yazi' x='80' y='100' font-size='12' text-anchor='middle'>kuzeye bakan: sağı doğu</text><circle class='c-dolu2' cx='240' cy='46' r='9'/><line class='c-cizgi' x1='250' y1='46' x2='276' y2='46'/><path class='c-cizgi' d='M268.1 41.7 L276 46 L268.1 50.3'/><line class='c-vurgu' x1='240' y1='56' x2='240' y2='76'/><path class='c-vurgu' d='M244.3 68.1 L240 76 L235.7 68.1'/><text class='c-yazi' x='240' y='100' font-size='12' text-anchor='middle'>doğuya bakan: sağı güney</text><circle class='c-dolu2' cx='80' cy='162' r='9'/><line class='c-cizgi' x1='80' y1='172' x2='80' y2='198'/><path class='c-cizgi' d='M84.3 190.1 L80 198 L75.7 190.1'/><line class='c-vurgu' x1='70' y1='162' x2='50' y2='162'/><path class='c-vurgu' d='M57.9 166.3 L50 162 L57.9 157.7'/><text class='c-yazi' x='80' y='216' font-size='12' text-anchor='middle'>güneye bakan: sağı batı</text><circle class='c-dolu2' cx='240' cy='162' r='9'/><line class='c-cizgi' x1='230' y1='162' x2='204' y2='162'/><path class='c-cizgi' d='M211.9 166.3 L204 162 L211.9 157.7'/><line class='c-vurgu' x1='240' y1='152' x2='240' y2='132'/><path class='c-vurgu' d='M235.7 139.9 L240 132 L244.3 139.9'/><text class='c-yazi' x='240' y='216' font-size='12' text-anchor='middle'>batıya bakan: sağı kuzey</text></svg>"
+    },
+    {
+     "yaz": "Güneye yürüyenin sağı **batı** oluyor, yani kâğıdın solu. Şaşırırsan kâğıdı çevir. Yürüdüğün yön yukarı gelsin."
+    },
+    {
+     "yaz": "**Sol**, sağın tam karşısıdır. Kuzeye bakanın sağı doğu, solu batıdır."
+    },
+    {
+     "yaz": "Birlikte: Kuzeye 2 sokak yürü. Sağa dön, 1 sokak. Yeniden sağa dön, 1 sokak.",
+     "satir": [
+      "kuzeye 2",
+      "kuzeye bakanın sağı doğu: doğuya 1",
+      "doğuya bakanın sağı güney: güneye 1"
+     ]
+    },
+    {
+     "yaz": "Çizince böyle olur. Her dönüşten sonra **yeni yönünü** kenara yaz.",
+     "sekil": "<svg viewBox='0 0 320 156'><line class='c-ince' x1='106' y1='128' x2='106' y2='20'/><line class='c-ince' x1='142' y1='128' x2='142' y2='20'/><line class='c-ince' x1='178' y1='128' x2='178' y2='20'/><line class='c-ince' x1='214' y1='128' x2='214' y2='20'/><line class='c-ince' x1='106' y1='128' x2='214' y2='128'/><line class='c-ince' x1='106' y1='92' x2='214' y2='92'/><line class='c-ince' x1='106' y1='56' x2='214' y2='56'/><line class='c-ince' x1='106' y1='20' x2='214' y2='20'/><polyline class='c-vurgu' points='178,128 178,56 214,56 214,92'/><circle class='c-dolu2' cx='178' cy='128' r='7'/><text class='c-yazi' x='178' y='150' font-size='13' text-anchor='middle'>çıkış</text><circle class='c-dolu2' cx='214' cy='92' r='7'/><text class='c-yazi' x='226' y='97' font-size='13' text-anchor='start'>varış</text><line class='c-cizgi' x1='302' y1='70' x2='302' y2='30'/><path class='c-cizgi' d='M297.7 37.9 L302 30 L306.3 37.9'/><text class='c-yazi' x='302' y='22' font-size='14' text-anchor='middle'>K</text></svg>"
+    }
+   ],
+   "soru": {
+    "kok": "Doğuya doğru yürüyorsun ve sağa döndün. Artık hangi yöne gidersin?",
+    "sik": [
+     "Kuzeye",
+     "Batıya",
+     "Güneye"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Kuzey, doğuya bakanın solunda kalır.",
+     "Batı arkanda kalır. Oraya dönmek için iki kez dönmen gerekir.",
+     null
+    ],
+    "evet": "Evet: doğuya bakanın sağı güneydir."
+   },
+   "yine": [
+    {
+     "yaz": "Kalk, sağ kolunu yana aç. Kapıya bak: kapı doğu olsun. Kolunun gösterdiği yer güneydir. Kâğıtta bu, aşağıdır.",
+     "sekil": "<svg viewBox='0 0 320 100'><circle class='c-dolu2' cx='150' cy='40' r='9'/><line class='c-cizgi' x1='160' y1='40' x2='200' y2='40'/><path class='c-cizgi' d='M192.1 35.7 L200 40 L192.1 44.3'/><line class='c-vurgu' x1='150' y1='50' x2='150' y2='80'/><path class='c-vurgu' d='M154.3 72.1 L150 80 L145.7 72.1'/><text class='c-yazi' x='206' y='45' font-size='13' text-anchor='start'>doğu</text><text class='c-yazi' x='150' y='96' font-size='13' text-anchor='middle'>güney</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Güneye doğru yürüyorsun ve sola döndün. Artık hangi yöne gidersin?",
+    "sik": [
+     "Batıya",
+     "Doğuya",
+     "Kuzeye"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Batı, güneye bakanın sağında kalır.",
+     null,
+     "Kuzey arkanda kalır. Oraya dönmek için iki kez dönmen gerekir."
+    ],
+    "evet": "Evet: güneye bakanın solu doğudur."
+   }
+  },
+  {
+   "bolum": "Kroki, resim ve sınav",
+   "baslik": "Krokide yolun uzunluğu",
+   "adim": [
+    {
+     "yaz": "Kareli krokilerde her kare kenarının kaç metre olduğu yazar. Yolu bulmak için **kenar say**, sonra çarp.",
+     "sekil": "<svg viewBox='0 0 320 172'><line class='c-ince' x1='106' y1='128' x2='106' y2='20'/><line class='c-ince' x1='142' y1='128' x2='142' y2='20'/><line class='c-ince' x1='178' y1='128' x2='178' y2='20'/><line class='c-ince' x1='214' y1='128' x2='214' y2='20'/><line class='c-ince' x1='106' y1='128' x2='214' y2='128'/><line class='c-ince' x1='106' y1='92' x2='214' y2='92'/><line class='c-ince' x1='106' y1='56' x2='214' y2='56'/><line class='c-ince' x1='106' y1='20' x2='214' y2='20'/><circle class='c-dolu2' cx='106' cy='128' r='7'/><text class='c-yazi' x='94' y='133' font-size='13' text-anchor='end'>ev</text><circle class='c-dolu2' cx='214' cy='56' r='7'/><text class='c-yazi' x='226' y='61' font-size='13' text-anchor='start'>okul</text><line class='c-cizgi' x1='302' y1='70' x2='302' y2='30'/><path class='c-cizgi' d='M297.7 37.9 L302 30 L306.3 37.9'/><text class='c-yazi' x='302' y='22' font-size='14' text-anchor='middle'>K</text><text class='c-yazi' x='160' y='164' font-size='13' text-anchor='middle'>bir kare kenarı = 50 metre</text></svg>"
+    },
+    {
+     "yaz": "Yalnız çizgilerin üstünden gidebilirsin. Karenin içinden **çapraz** geçemezsin."
+    },
+    {
+     "yaz": "Evden okula en kısa yol:",
+     "satir": [
+      "sağa 3 kenar",
+      "yukarı 2 kenar",
+      "3 + 2 = 5 kenar",
+      "5 × 50 = 250 metre"
+     ]
+    },
+    {
+     "yaz": "Önce yukarı, sonra sağa gitsen de 5 kenar eder. Geri dönmedikçe yolların uzunluğu **aynıdır**.",
+     "sekil": "<svg viewBox='0 0 320 172'><line class='c-ince' x1='106' y1='128' x2='106' y2='20'/><line class='c-ince' x1='142' y1='128' x2='142' y2='20'/><line class='c-ince' x1='178' y1='128' x2='178' y2='20'/><line class='c-ince' x1='214' y1='128' x2='214' y2='20'/><line class='c-ince' x1='106' y1='128' x2='214' y2='128'/><line class='c-ince' x1='106' y1='92' x2='214' y2='92'/><line class='c-ince' x1='106' y1='56' x2='214' y2='56'/><line class='c-ince' x1='106' y1='20' x2='214' y2='20'/><polyline class='c-vurgu' points='106,128 142,128 142,56 214,56'/><circle class='c-dolu2' cx='106' cy='128' r='7'/><text class='c-yazi' x='94' y='133' font-size='13' text-anchor='end'>ev</text><circle class='c-dolu2' cx='214' cy='56' r='7'/><text class='c-yazi' x='226' y='61' font-size='13' text-anchor='start'>okul</text><line class='c-cizgi' x1='302' y1='70' x2='302' y2='30'/><path class='c-cizgi' d='M297.7 37.9 L302 30 L306.3 37.9'/><text class='c-yazi' x='302' y='22' font-size='14' text-anchor='middle'>K</text><text class='c-yazi' x='160' y='164' font-size='13' text-anchor='middle'>1 sağa, 2 yukarı, 2 sağa: yine 5 kenar</text></svg>"
+    },
+    {
+     "yaz": "Arada bir yere **uğranacaksa** yolu ikiye böl. Önce oraya, sonra oradan ötekine say. İkisini topla."
+    }
+   ],
+   "soru": {
+    "kok": "Köprüden pazara en kısa yol kaç metredir?",
+    "sik": [
+     "400",
+     "300",
+     "4"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Yalnız sağa gidilen sayılmış. Yukarı çıkılan kenarı da ekle.",
+     "4, kenar sayısı. Her kenar 100 metre."
+    ],
+    "evet": "Evet: 3 + 1 = 4 kenar, 4 × 100 = 400.",
+    "sekil": "<svg viewBox='0 0 320 136'><line class='c-ince' x1='106' y1='92' x2='106' y2='20'/><line class='c-ince' x1='142' y1='92' x2='142' y2='20'/><line class='c-ince' x1='178' y1='92' x2='178' y2='20'/><line class='c-ince' x1='214' y1='92' x2='214' y2='20'/><line class='c-ince' x1='106' y1='92' x2='214' y2='92'/><line class='c-ince' x1='106' y1='56' x2='214' y2='56'/><line class='c-ince' x1='106' y1='20' x2='214' y2='20'/><circle class='c-dolu2' cx='106' cy='92' r='7'/><text class='c-yazi' x='94' y='97' font-size='13' text-anchor='end'>köprü</text><circle class='c-dolu2' cx='214' cy='56' r='7'/><text class='c-yazi' x='226' y='61' font-size='13' text-anchor='start'>pazar</text><line class='c-cizgi' x1='302' y1='70' x2='302' y2='30'/><path class='c-cizgi' d='M297.7 37.9 L302 30 L306.3 37.9'/><text class='c-yazi' x='302' y='22' font-size='14' text-anchor='middle'>K</text><text class='c-yazi' x='160' y='128' font-size='13' text-anchor='middle'>bir kare kenarı = 100 metre</text></svg>"
+   },
+   "yine": [
+    {
+     "yaz": "Parmağını köprüye koy, çizgiden çizgiye yürü. Her kenarda bir say: bir, iki, üç, sonra yukarı dört. Her sayışta 100 metre yürüdün."
+    }
+   ],
+   "soru2": {
+    "kok": "Çeşmeden bahçeye en kısa yol kaç metredir?",
+    "sik": [
+     "100",
+     "4",
+     "200"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Yalnız sağa ya da yalnız yukarı sayılmış. İkisini de say.",
+     "4, kenar sayısı. Her kenar 50 metre.",
+     null
+    ],
+    "evet": "Evet: 2 + 2 = 4 kenar, 4 × 50 = 200.",
+    "sekil": "<svg viewBox='0 0 320 172'><line class='c-ince' x1='124' y1='128' x2='124' y2='20'/><line class='c-ince' x1='160' y1='128' x2='160' y2='20'/><line class='c-ince' x1='196' y1='128' x2='196' y2='20'/><line class='c-ince' x1='124' y1='128' x2='196' y2='128'/><line class='c-ince' x1='124' y1='92' x2='196' y2='92'/><line class='c-ince' x1='124' y1='56' x2='196' y2='56'/><line class='c-ince' x1='124' y1='20' x2='196' y2='20'/><circle class='c-dolu2' cx='124' cy='128' r='7'/><text class='c-yazi' x='112' y='133' font-size='13' text-anchor='end'>çeşme</text><circle class='c-dolu2' cx='196' cy='56' r='7'/><text class='c-yazi' x='208' y='61' font-size='13' text-anchor='start'>bahçe</text><line class='c-cizgi' x1='302' y1='70' x2='302' y2='30'/><path class='c-cizgi' d='M297.7 37.9 L302 30 L306.3 37.9'/><text class='c-yazi' x='302' y='22' font-size='14' text-anchor='middle'>K</text><text class='c-yazi' x='160' y='164' font-size='13' text-anchor='middle'>bir kare kenarı = 50 metre</text></svg>"
+   }
+  },
+  {
+   "bolum": "Kroki, resim ve sınav",
+   "baslik": "Resim ne anlatmak istiyor?",
+   "adim": [
+    {
+     "yaz": "Bazı sorularda sayı yoktur, bir **resim** vardır. “Bu resim neyi anlatıyor?” diye sorarlar.",
+     "sekil": "<svg viewBox='0 0 320 130'><path class='c-dolu' d='M160 8 q-7 10 0 14 q7 -4 0 -14'/><path class='c-dolu' d='M160 34 q-7 10 0 14 q7 -4 0 -14'/><path class='c-dolu' d='M160 60 q-7 10 0 14 q7 -4 0 -14'/><path class='c-cizgi' d='M60 122 L74 74 L138 66 L150 78 Q160 104 170 78 L182 66 L250 72 L264 122 Z'/><text class='c-yazi' x='210' y='102' font-size='13' text-anchor='middle'>kaya</text><text class='c-yazi' x='196' y='32' font-size='13' text-anchor='middle'>damla</text><text class='c-yazi' x='100' y='102' font-size='13' text-anchor='middle'>oyuk →</text></svg>"
+    },
+    {
+     "yaz": "Önce yalnız **gördüğünü** yaz.",
+     "satir": [
+      "su damla damla düşüyor",
+      "altında kaya var",
+      "damlaların düştüğü yerde kaya oyulmuş"
+     ]
+    },
+    {
+     "yaz": "Sonra aralarındaki **bağı** kur.",
+     "satir": [
+      "damla küçük ve yumuşak",
+      "kaya büyük ve sert",
+      "yine de damla kayayı oymuş, çünkü sürekli düşmüş"
+     ]
+    },
+    {
+     "yaz": "En sonunda insana çevir: Küçük ama **sürekli** bir çaba, büyük engelleri aşabilir. Resmin **iletisi**, yani vermek istediği düşünce budur."
+    },
+    {
+     "yaz": "Şıkları resme sor. Resimde **olmayan** bir şeyi anlatan şıkkı ele. “Su israf edilmemeli.” güzel bir söz ama bu resim onu göstermiyor."
+    }
+   ],
+   "soru": {
+    "kok": "Bu resim hangi düşünceyi anlatır?",
+    "sik": [
+     "Küçükler birleşince büyüğü dengeleyebilir.",
+     "Büyük olan hep ağır basar.",
+     "Taş toplamak zor bir iştir."
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Terazinin kolu düz duruyor. Büyük taş ağır basmamış.",
+     "Resimde taş toplayan kimse yok. İki kefeyi karşılaştır."
+    ],
+    "evet": "Evet: altı küçük taş, bir büyük taşa eşit gelmiş.",
+    "sekil": "<svg viewBox='0 0 320 128'><line class='c-cizgi' x1='160' y1='40' x2='160' y2='116'/><line class='c-cizgi' x1='130' y1='116' x2='190' y2='116'/><line class='c-cizgi' x1='80' y1='40' x2='240' y2='40'/><line class='c-cizgi' x1='80' y1='40' x2='56' y2='80'/><line class='c-cizgi' x1='80' y1='40' x2='104' y2='80'/><line class='c-cizgi' x1='240' y1='40' x2='216' y2='80'/><line class='c-cizgi' x1='240' y1='40' x2='264' y2='80'/><line class='c-cizgi' x1='48' y1='80' x2='112' y2='80'/><line class='c-cizgi' x1='208' y1='80' x2='272' y2='80'/><circle class='c-dolu2' cx='80' cy='61' r='17'/><circle class='c-dolu3' cx='222' cy='73' r='6'/><circle class='c-dolu3' cx='234' cy='73' r='6'/><circle class='c-dolu3' cx='246' cy='73' r='6'/><circle class='c-dolu3' cx='258' cy='73' r='6'/><circle class='c-dolu3' cx='234' cy='61' r='6'/><circle class='c-dolu3' cx='246' cy='61' r='6'/><text class='c-yazi' x='80' y='100' font-size='13' text-anchor='middle'>bir büyük taş</text><text class='c-yazi' x='240' y='100' font-size='13' text-anchor='middle'>altı küçük taş</text></svg>"
+   },
+   "yine": [
+    {
+     "yaz": "Gördüğünü yaz.",
+     "satir": [
+      "sol kefe: bir büyük taş",
+      "sağ kefe: altı küçük taş",
+      "terazi düz: iki yan eşit"
+     ]
+    },
+    {
+     "yaz": "Demek ki küçükler **birlikte** büyüğün ağırlığına ulaşmış."
+    }
+   ],
+   "soru2": {
+    "kok": "Bu resim hangi düşünceyi anlatır?",
+    "sik": [
+     "Ağaçlar kesilmemelidir.",
+     "Her tohum aynı hızla büyür.",
+     "Büyük şeyler küçük bir başlangıçla doğar."
+    ],
+    "dogru": 2,
+    "neden": [
+     "Güzel bir söz ama resimde ağaç kesen yok.",
+     "Resimde tek tohum var. Hız karşılaştırılmıyor.",
+     null
+    ],
+    "evet": "Evet: tohum, fidan, sonra koca ağaç.",
+    "sekil": "<svg viewBox='0 0 320 128'><line class='c-cizgi' x1='20' y1='104' x2='300' y2='104'/><circle class='c-dolu2' cx='50' cy='99' r='5'/><line class='c-cizgi' x1='72' y1='80' x2='98' y2='80'/><path class='c-cizgi' d='M90.1 75.7 L98 80 L90.1 84.3'/><line class='c-cizgi' x1='130' y1='104' x2='130' y2='84'/><circle class='c-dolu3' cx='130' cy='78.6' r='9'/><line class='c-cizgi' x1='160' y1='80' x2='186' y2='80'/><path class='c-cizgi' d='M178.1 75.7 L186 80 L178.1 84.3'/><line class='c-cizgi' x1='246' y1='104' x2='246' y2='60'/><circle class='c-dolu3' cx='246' cy='42' r='30'/><text class='c-yazi' x='50' y='122' font-size='13' text-anchor='middle'>tohum</text><text class='c-yazi' x='130' y='122' font-size='13' text-anchor='middle'>fidan</text><text class='c-yazi' x='246' y='122' font-size='13' text-anchor='middle'>ağaç</text></svg>"
+   }
+  },
+  {
+   "bolum": "Kroki, resim ve sınav",
+   "baslik": "Soruya nereden başlarım?",
+   "adim": [
+    {
+     "yaz": "Şekil kalabalık olabilir. Hepsini ezberlemeye çalışma. Şu sırayı izle."
+    },
+    {
+     "yaz": "Beş adım:",
+     "satir": [
+      "1. başlığı ve birimi oku",
+      "2. soru kökünü oku, ne istediğini çiz",
+      "3. yalnız ilgili satıra ya da sütuna git",
+      "4. küçük notları oku",
+      "5. hesabı yaz, şıkkı şekilde denetle"
+     ]
+    },
+    {
+     "yaz": "Kökteki söz işini belirler.",
+     "sekil": "<svg viewBox='0 0 320 162'><rect class='c-cizgi' x='15' y='6' width='140' height='30' rx='0'/><text class='c-yazi' x='85' y='26.5' font-size='14' text-anchor='middle'>kaç fazla, fark</text><rect class='c-cizgi' x='155' y='6' width='150' height='30' rx='0'/><text class='c-yazi' x='230' y='26.5' font-size='14' text-anchor='middle'>çıkar</text><rect class='c-cizgi' x='15' y='36' width='140' height='30' rx='0'/><text class='c-yazi' x='85' y='56.5' font-size='14' text-anchor='middle'>en çok artmış</text><rect class='c-cizgi' x='155' y='36' width='150' height='30' rx='0'/><text class='c-yazi' x='230' y='56.5' font-size='14' text-anchor='middle'>farkları yaz</text><rect class='c-cizgi' x='15' y='66' width='140' height='30' rx='0'/><text class='c-yazi' x='85' y='86.5' font-size='14' text-anchor='middle'>çıkarılamaz</text><rect class='c-cizgi' x='155' y='66' width='150' height='30' rx='0'/><text class='c-yazi' x='230' y='86.5' font-size='14' text-anchor='middle'>yeri olmayanı ara</text><rect class='c-cizgi' x='15' y='96' width='140' height='30' rx='0'/><text class='c-yazi' x='85' y='116.5' font-size='14' text-anchor='middle'>koşullara uyan</text><rect class='c-cizgi' x='155' y='96' width='150' height='30' rx='0'/><text class='c-yazi' x='230' y='116.5' font-size='14' text-anchor='middle'>tek tek ele</text><rect class='c-cizgi' x='15' y='126' width='140' height='30' rx='0'/><text class='c-yazi' x='85' y='146.5' font-size='14' text-anchor='middle'>en az, en geç</text><rect class='c-cizgi' x='155' y='126' width='150' height='30' rx='0'/><text class='c-yazi' x='230' y='146.5' font-size='14' text-anchor='middle'>sınıra dikkat</text></svg>"
+    },
+    {
+     "yaz": "“**Çıkarılamaz, yanlıştır, uyuşmaz**” gibi olumsuz sözlerin altını çiz. O zaman üç şık doğrudur, sen **uymayanı** ararsın."
+    },
+    {
+     "yaz": "Uzun metin varsa içinden yalnız **koşulları** ve **sayıları** al, kâğıda alt alta yaz. Kalanı çoğu zaman hikâyedir."
+    }
+   ],
+   "soru": {
+    "kok": "“Bu grafikten hangisi çıkarılamaz?” sorusunda ne ararsın?",
+    "sik": [
+     "Grafikteki en büyük sayıyı",
+     "Grafikte yeri olmayan yargıyı",
+     "Grafiğe uyan yargıyı"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Kökte sayı sorulmuyor. “Çıkarılamaz” sözüne bak.",
+     null,
+     "“Çıkarılamaz” olumsuz. Uyan yargılar çıkarılabilir."
+    ],
+    "evet": "Evet: grafikte gösteremediğin yargı cevaptır."
+   },
+   "yine": [
+    {
+     "yaz": "Her şık için parmağını grafiğe koy. “İşte burada.” diyebildiklerine artı koy. Parmağının havada kaldığı şık cevaptır."
+    }
+   ],
+   "soru2": {
+    "kok": "“Satış en çok hangi ay artmıştır?” sorusunda ilk iş nedir?",
+    "sik": [
+     "En uzun sütunu seçmek",
+     "Bütün ayları toplamak",
+     "Aylar arasındaki farkları yazmak"
+    ],
+    "dogru": 2,
+    "neden": [
+     "En uzun sütun en çok satışı gösterir, en çok artışı değil.",
+     "Kökte “toplam” sözü yok. “Artmıştır” sözüne bak.",
+     null
+    ],
+    "evet": "Evet: artış, iki ay arasındaki farktır."
+   }
+  },
+  {
+   "bolum": "Kroki, resim ve sınav",
+   "baslik": "Hepsi birlikte: tablo, not, koşul",
+   "adim": [
+    {
+     "yaz": "Şimdi sınavdaki gibi bir soru çözelim. Önce tabloyu ve altındaki notları oku.",
+     "sekil": "<svg viewBox='0 0 320 196'><text class='c-yazi' x='160' y='21' font-size='14' text-anchor='middle'>Göl turları</text><rect class='c-dolu' x='12' y='30' width='74' height='30' rx='0'/><text class='c-yazi' x='49' y='50.5' font-size='14' text-anchor='middle'>Tur</text><rect class='c-dolu' x='86' y='30' width='74' height='30' rx='0'/><text class='c-yazi' x='123' y='50.5' font-size='14' text-anchor='middle'>Kalkış</text><rect class='c-dolu' x='160' y='30' width='74' height='30' rx='0'/><text class='c-yazi' x='197' y='50.5' font-size='14' text-anchor='middle'>Süre</text><rect class='c-dolu' x='234' y='30' width='74' height='30' rx='0'/><text class='c-yazi' x='271' y='50.5' font-size='14' text-anchor='middle'>Ücret</text><rect class='c-cizgi' x='12' y='60' width='74' height='30' rx='0'/><text class='c-yazi' x='49' y='80.5' font-size='14' text-anchor='middle'>Kısa</text><rect class='c-cizgi' x='86' y='60' width='74' height='30' rx='0'/><text class='c-yazi' x='123' y='80.5' font-size='14' text-anchor='middle'>10.00</text><rect class='c-cizgi' x='160' y='60' width='74' height='30' rx='0'/><text class='c-yazi' x='197' y='80.5' font-size='14' text-anchor='middle'>45 dk</text><rect class='c-cizgi' x='234' y='60' width='74' height='30' rx='0'/><text class='c-yazi' x='271' y='80.5' font-size='14' text-anchor='middle'>60</text><rect class='c-cizgi' x='12' y='90' width='74' height='30' rx='0'/><text class='c-yazi' x='49' y='110.5' font-size='14' text-anchor='middle'>Ada</text><rect class='c-cizgi' x='86' y='90' width='74' height='30' rx='0'/><text class='c-yazi' x='123' y='110.5' font-size='14' text-anchor='middle'>11.00</text><rect class='c-cizgi' x='160' y='90' width='74' height='30' rx='0'/><text class='c-yazi' x='197' y='110.5' font-size='14' text-anchor='middle'>90 dk</text><rect class='c-cizgi' x='234' y='90' width='74' height='30' rx='0'/><text class='c-yazi' x='271' y='110.5' font-size='14' text-anchor='middle'>100</text><rect class='c-cizgi' x='12' y='120' width='74' height='30' rx='0'/><text class='c-yazi' x='49' y='140.5' font-size='14' text-anchor='middle'>Akşam</text><rect class='c-cizgi' x='86' y='120' width='74' height='30' rx='0'/><text class='c-yazi' x='123' y='140.5' font-size='14' text-anchor='middle'>17.00</text><rect class='c-cizgi' x='160' y='120' width='74' height='30' rx='0'/><text class='c-yazi' x='197' y='140.5' font-size='14' text-anchor='middle'>60 dk</text><rect class='c-cizgi' x='234' y='120' width='74' height='30' rx='0'/><text class='c-yazi' x='271' y='140.5' font-size='14' text-anchor='middle'>80</text><text class='c-yazi' x='12' y='168' font-size='13' text-anchor='start'>• 12 yaşından küçükler yarım ücret öder.</text><text class='c-yazi' x='12' y='186' font-size='13' text-anchor='start'>• Ada turu pazartesi günü yapılmaz.</text></svg>"
+    },
+    {
+     "yaz": "Cemre, 10 yaşındaki oğluyla **pazartesi** günü geliyor. **En geç 12.00’de** kıyıda olmaları gerek. Hangi tura binerler, kaç lira öderler?"
+    },
+    {
+     "yaz": "**Koşulları yaz.**",
+     "satir": [
+      "gün: pazartesi",
+      "bitiş: en geç 12.00",
+      "kişiler: bir yetişkin, bir 10 yaş"
+     ]
+    },
+    {
+     "yaz": "**Turları ele.**",
+     "satir": [
+      "Ada: pazartesi yok (not) ✗",
+      "Akşam: 17.00’de başlıyor, geç ✗",
+      "Kısa: 10.00 + 45 dakika = 10.45, uygun"
+     ]
+    },
+    {
+     "yaz": "**Ücreti bul.**",
+     "satir": [
+      "Cemre: 60",
+      "oğlu 12’den küçük: yarısı, 60 ÷ 2 = 30",
+      "60 + 30 = 90 lira"
+     ]
+    },
+    {
+     "yaz": "Notları okumasaydın Ada turunu elemek için gün bilgisini kaçırır, ücrette de 60 + 60 = 120 derdin."
+    },
+    {
+     "yaz": "Bir soruda dört iş yaptın: tablo okudun, koşul eledin, saat topladın, fiyat hesapladın. Hepsi öğrendiğin küçük adımlar."
+    }
+   ],
+   "soru": {
+    "kok": "Bir yetişkin ile 8 yaşındaki bir çocuk Akşam turuna biniyor. Toplam kaç lira öderler?",
+    "sik": [
+     "160",
+     "120",
+     "80"
+    ],
+    "dogru": 1,
+    "neden": [
+     "İkisi de tam ücret saymış. Alttaki ilk nota bak.",
+     null,
+     "80, yalnız yetişkinin ücreti. Çocuğunkini de ekle."
+    ],
+    "evet": "Evet: 80 + 40 = 120.",
+    "sekil": "<svg viewBox='0 0 320 196'><text class='c-yazi' x='160' y='21' font-size='14' text-anchor='middle'>Göl turları</text><rect class='c-dolu' x='12' y='30' width='74' height='30' rx='0'/><text class='c-yazi' x='49' y='50.5' font-size='14' text-anchor='middle'>Tur</text><rect class='c-dolu' x='86' y='30' width='74' height='30' rx='0'/><text class='c-yazi' x='123' y='50.5' font-size='14' text-anchor='middle'>Kalkış</text><rect class='c-dolu' x='160' y='30' width='74' height='30' rx='0'/><text class='c-yazi' x='197' y='50.5' font-size='14' text-anchor='middle'>Süre</text><rect class='c-dolu' x='234' y='30' width='74' height='30' rx='0'/><text class='c-yazi' x='271' y='50.5' font-size='14' text-anchor='middle'>Ücret</text><rect class='c-cizgi' x='12' y='60' width='74' height='30' rx='0'/><text class='c-yazi' x='49' y='80.5' font-size='14' text-anchor='middle'>Kısa</text><rect class='c-cizgi' x='86' y='60' width='74' height='30' rx='0'/><text class='c-yazi' x='123' y='80.5' font-size='14' text-anchor='middle'>10.00</text><rect class='c-cizgi' x='160' y='60' width='74' height='30' rx='0'/><text class='c-yazi' x='197' y='80.5' font-size='14' text-anchor='middle'>45 dk</text><rect class='c-cizgi' x='234' y='60' width='74' height='30' rx='0'/><text class='c-yazi' x='271' y='80.5' font-size='14' text-anchor='middle'>60</text><rect class='c-cizgi' x='12' y='90' width='74' height='30' rx='0'/><text class='c-yazi' x='49' y='110.5' font-size='14' text-anchor='middle'>Ada</text><rect class='c-cizgi' x='86' y='90' width='74' height='30' rx='0'/><text class='c-yazi' x='123' y='110.5' font-size='14' text-anchor='middle'>11.00</text><rect class='c-cizgi' x='160' y='90' width='74' height='30' rx='0'/><text class='c-yazi' x='197' y='110.5' font-size='14' text-anchor='middle'>90 dk</text><rect class='c-cizgi' x='234' y='90' width='74' height='30' rx='0'/><text class='c-yazi' x='271' y='110.5' font-size='14' text-anchor='middle'>100</text><rect class='c-cizgi' x='12' y='120' width='74' height='30' rx='0'/><text class='c-yazi' x='49' y='140.5' font-size='14' text-anchor='middle'>Akşam</text><rect class='c-cizgi' x='86' y='120' width='74' height='30' rx='0'/><text class='c-yazi' x='123' y='140.5' font-size='14' text-anchor='middle'>17.00</text><rect class='c-cizgi' x='160' y='120' width='74' height='30' rx='0'/><text class='c-yazi' x='197' y='140.5' font-size='14' text-anchor='middle'>60 dk</text><rect class='c-cizgi' x='234' y='120' width='74' height='30' rx='0'/><text class='c-yazi' x='271' y='140.5' font-size='14' text-anchor='middle'>80</text><text class='c-yazi' x='12' y='168' font-size='13' text-anchor='start'>• 12 yaşından küçükler yarım ücret öder.</text><text class='c-yazi' x='12' y='186' font-size='13' text-anchor='start'>• Ada turu pazartesi günü yapılmaz.</text></svg>"
+   },
+   "yine": [
+    {
+     "yaz": "Kişileri ayrı satıra yaz.",
+     "satir": [
+      "yetişkin: Akşam turu 80",
+      "çocuk 8 yaşında, 12’den küçük: 80’in yarısı 40",
+      "topla"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Bir yetişkin ile 11 yaşındaki bir çocuk salı günü Ada turuna biniyor. Toplam kaç lira öderler?",
+    "sik": [
+     "150",
+     "200",
+     "100"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "İkisi de tam ücret saymış. Alttaki ilk nota bak.",
+     "100, yalnız yetişkinin ücreti. Çocuğunkini de ekle."
+    ],
+    "evet": "Evet: 100 + 50 = 150.",
+    "sekil": "<svg viewBox='0 0 320 196'><text class='c-yazi' x='160' y='21' font-size='14' text-anchor='middle'>Göl turları</text><rect class='c-dolu' x='12' y='30' width='74' height='30' rx='0'/><text class='c-yazi' x='49' y='50.5' font-size='14' text-anchor='middle'>Tur</text><rect class='c-dolu' x='86' y='30' width='74' height='30' rx='0'/><text class='c-yazi' x='123' y='50.5' font-size='14' text-anchor='middle'>Kalkış</text><rect class='c-dolu' x='160' y='30' width='74' height='30' rx='0'/><text class='c-yazi' x='197' y='50.5' font-size='14' text-anchor='middle'>Süre</text><rect class='c-dolu' x='234' y='30' width='74' height='30' rx='0'/><text class='c-yazi' x='271' y='50.5' font-size='14' text-anchor='middle'>Ücret</text><rect class='c-cizgi' x='12' y='60' width='74' height='30' rx='0'/><text class='c-yazi' x='49' y='80.5' font-size='14' text-anchor='middle'>Kısa</text><rect class='c-cizgi' x='86' y='60' width='74' height='30' rx='0'/><text class='c-yazi' x='123' y='80.5' font-size='14' text-anchor='middle'>10.00</text><rect class='c-cizgi' x='160' y='60' width='74' height='30' rx='0'/><text class='c-yazi' x='197' y='80.5' font-size='14' text-anchor='middle'>45 dk</text><rect class='c-cizgi' x='234' y='60' width='74' height='30' rx='0'/><text class='c-yazi' x='271' y='80.5' font-size='14' text-anchor='middle'>60</text><rect class='c-cizgi' x='12' y='90' width='74' height='30' rx='0'/><text class='c-yazi' x='49' y='110.5' font-size='14' text-anchor='middle'>Ada</text><rect class='c-cizgi' x='86' y='90' width='74' height='30' rx='0'/><text class='c-yazi' x='123' y='110.5' font-size='14' text-anchor='middle'>11.00</text><rect class='c-cizgi' x='160' y='90' width='74' height='30' rx='0'/><text class='c-yazi' x='197' y='110.5' font-size='14' text-anchor='middle'>90 dk</text><rect class='c-cizgi' x='234' y='90' width='74' height='30' rx='0'/><text class='c-yazi' x='271' y='110.5' font-size='14' text-anchor='middle'>100</text><rect class='c-cizgi' x='12' y='120' width='74' height='30' rx='0'/><text class='c-yazi' x='49' y='140.5' font-size='14' text-anchor='middle'>Akşam</text><rect class='c-cizgi' x='86' y='120' width='74' height='30' rx='0'/><text class='c-yazi' x='123' y='140.5' font-size='14' text-anchor='middle'>17.00</text><rect class='c-cizgi' x='160' y='120' width='74' height='30' rx='0'/><text class='c-yazi' x='197' y='140.5' font-size='14' text-anchor='middle'>60 dk</text><rect class='c-cizgi' x='234' y='120' width='74' height='30' rx='0'/><text class='c-yazi' x='271' y='140.5' font-size='14' text-anchor='middle'>80</text><text class='c-yazi' x='12' y='168' font-size='13' text-anchor='start'>• 12 yaşından küçükler yarım ücret öder.</text><text class='c-yazi' x='12' y='186' font-size='13' text-anchor='start'>• Ada turu pazartesi günü yapılmaz.</text></svg>"
+   }
+  }
+ ]
+}

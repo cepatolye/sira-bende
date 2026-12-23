@@ -1,0 +1,1808 @@
+{
+ "konu": "mantik",
+ "parca": [
+  {
+   "bolum": "İpucunu doğru okumak",
+   "baslik": "Mantık sorusu nedir?",
+   "adim": [
+    {
+     "yaz": "Mantık sorusunda ezber bilgi gerekmez. Cevap, sana verilen cümlelerin içindedir. Bu cümlelere **ipucu** diyelim."
+    },
+    {
+     "yaz": "Üç çocuk var: Ali, Banu, Cem. Üç meyve var: elma, armut, muz. Herkes farklı bir meyve yedi."
+    },
+    {
+     "yaz": "İki ipucu var: “Ali elma yedi.” “Banu armut yemedi.” Peki Cem ne yedi?"
+    },
+    {
+     "yaz": "Adım adım bulalım.",
+     "satir": [
+      "Ali: elma",
+      "Banu: elma gitti, armut değil → muz",
+      "Cem: geriye armut kaldı"
+     ]
+    },
+    {
+     "yaz": "Kimse “Cem armut yedi.” demedi. Biz bulduk. Verilenlerden kesin bir sonuca varmaya **çıkarım** denir.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-dolu' x='49' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='84' y='30' font-size='14' text-anchor='middle'>Ali</text><text class='c-yazi' x='84' y='58' font-size='13' text-anchor='middle'>elma</text><rect class='c-dolu' x='125' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='160' y='30' font-size='14' text-anchor='middle'>Banu</text><text class='c-yazi' x='160' y='58' font-size='13' text-anchor='middle'>muz</text><rect class='c-dolu' x='201' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='236' y='30' font-size='14' text-anchor='middle'>Cem</text><text class='c-yazi' x='236' y='58' font-size='13' text-anchor='middle'>armut</text></svg>"
+    },
+    {
+     "yaz": "İki şeye dikkat et. Yazmayan bir şeyi **kendin ekleme**. Yazan her ipucunu da **kullan**."
+    }
+   ],
+   "soru": {
+    "kok": "Süt, çay ve suyu üç kişi paylaştı, herkes farklı içti. Derya çay içti. Efe su içmedi. Efe ne içti?",
+    "sik": [
+     "Çay",
+     "Süt",
+     "Su"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Çayı Derya içti. Herkes farklı bir şey içmiş.",
+     null,
+     "Efe’nin su içmediği yazıyor. Geriye ne kaldı?"
+    ],
+    "evet": "Evet: çay gitti, su değil, süt kaldı."
+   },
+   "yine": [
+    {
+     "yaz": "Üç bardağı masaya koy. Derya çayı aldı, onu kaldır. Efe suya dokunmuyor. Efe’nin önünde tek bardak kaldı.",
+     "sekil": "<svg viewBox='0 0 320 54'><rect class='c-cizgi' x='34' y='8' width='80' height='34' rx='5'/><text class='c-yazi' x='74' y='30' font-size='14' text-anchor='middle'>çay ✗</text><rect class='c-cizgi' x='120' y='8' width='80' height='34' rx='5'/><text class='c-yazi' x='160' y='30' font-size='14' text-anchor='middle'>su ✗</text><rect class='c-dolu3' x='206' y='8' width='80' height='34' rx='5'/><text class='c-yazi' x='246' y='30' font-size='14' text-anchor='middle'>süt</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Kırmızı, mavi ve sarı şapkayı üç kişi taktı. Gül sarıyı taktı. Hasan kırmızıyı takmadı. Hasan hangi şapkayı taktı?",
+    "sik": [
+     "Sarı",
+     "Kırmızı",
+     "Mavi"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Sarıyı Gül taktı. Bir şapkayı iki kişi takamaz.",
+     "Hasan’ın kırmızıyı takmadığı yazıyor. Geriye ne kaldı?",
+     null
+    ],
+    "evet": "Evet: sarı gitti, kırmızı değil, mavi kaldı."
+   }
+  },
+  {
+   "bolum": "İpucunu doğru okumak",
+   "baslik": "Önce, sonra ve “hemen”",
+   "adim": [
+    {
+     "yaz": "“Ece, Can’dan önce geldi.” Sırada Ece önde, Can arkada. Ama **aralarında biri olabilir**.",
+     "sekil": "<svg viewBox='0 0 320 210'><rect class='c-cizgi' x='49' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='84' y='30' font-size='14' text-anchor='middle'>Ece</text><text class='c-yazi' x='84' y='58' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='125' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='160' y='30' font-size='14' text-anchor='middle'>Can</text><text class='c-yazi' x='160' y='58' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='201' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='236' y='30' font-size='14' text-anchor='middle'>?</text><text class='c-yazi' x='236' y='58' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='49' y='68' width='70' height='34' rx='5'/><text class='c-yazi' x='84' y='90' font-size='14' text-anchor='middle'>Ece</text><text class='c-yazi' x='84' y='118' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='125' y='68' width='70' height='34' rx='5'/><text class='c-yazi' x='160' y='90' font-size='14' text-anchor='middle'>?</text><text class='c-yazi' x='160' y='118' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='201' y='68' width='70' height='34' rx='5'/><text class='c-yazi' x='236' y='90' font-size='14' text-anchor='middle'>Can</text><text class='c-yazi' x='236' y='118' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='49' y='128' width='70' height='34' rx='5'/><text class='c-yazi' x='84' y='150' font-size='14' text-anchor='middle'>?</text><text class='c-yazi' x='84' y='178' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='125' y='128' width='70' height='34' rx='5'/><text class='c-yazi' x='160' y='150' font-size='14' text-anchor='middle'>Ece</text><text class='c-yazi' x='160' y='178' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='201' y='128' width='70' height='34' rx='5'/><text class='c-yazi' x='236' y='150' font-size='14' text-anchor='middle'>Can</text><text class='c-yazi' x='236' y='178' font-size='13' text-anchor='middle'>3</text><text class='c-yazi' x='160' y='200' font-size='13' text-anchor='middle'>üçü de ipucuna uyar</text></svg>"
+    },
+    {
+     "yaz": "“Ece, Can’dan **hemen** önce geldi.” Şimdi arada kimse yok. “Hemen” sözü ikisini **bitiştirir**."
+    },
+    {
+     "yaz": "Aynı işi yapan başka sözler de var: **ertesi gün, peş peşe, art arda**. Hepsi “arada boşluk yok” der."
+    },
+    {
+     "yaz": "“**Yan yana**” da bitiştirir. Ama kimin önde olduğunu **söylemez**: Ece Can da olur, Can Ece de."
+    },
+    {
+     "yaz": "Dikkat: Cümlede ilk yazılan ad, sırada ilk demek değildir."
+    },
+    {
+     "yaz": "Birlikte: “Gül, Fuat’ın hemen arkasında.”",
+     "satir": [
+      "Kim arkada? Gül",
+      "Demek ki önde Fuat var",
+      "Sıra: Fuat, Gül"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "“Nur, Kaan’dan hemen sonra geldi.” İlk gelenden başlayınca sıra nasıldır?",
+    "sik": [
+     "Nur, Kaan",
+     "Kaan, başka biri, Nur",
+     "Kaan, Nur"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Cümlede Nur önce yazılmış ama “sonra geldi” deniyor.",
+     "“Hemen” sözü araya kimseyi sokmaz.",
+     null
+    ],
+    "evet": "Evet: önce Kaan, bitişiğinde Nur."
+   },
+   "yine": [
+    {
+     "yaz": "Kapıda durduğunu düşün. Kaan girdi. Kapı kapanmadan Nur girdi. Arada kimse girmedi.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-dolu' x='67' y='8' width='90' height='34' rx='5'/><text class='c-yazi' x='112' y='30' font-size='14' text-anchor='middle'>Kaan</text><text class='c-yazi' x='112' y='58' font-size='13' text-anchor='middle'>önce</text><rect class='c-dolu2' x='163' y='8' width='90' height='34' rx='5'/><text class='c-yazi' x='208' y='30' font-size='14' text-anchor='middle'>Nur</text><text class='c-yazi' x='208' y='58' font-size='13' text-anchor='middle'>hemen sonra</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "“Tolga, Sevgi’nin hemen önünde bekliyor.” Önden arkaya sıra nasıldır?",
+    "sik": [
+     "Tolga, Sevgi",
+     "Sevgi, Tolga",
+     "Tolga, başka biri, Sevgi"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Öndeki Tolga. Cümleyi bir daha oku.",
+     "“Hemen” sözü araya kimseyi sokmaz."
+    ],
+    "evet": "Evet: önde Tolga, bitişiğinde Sevgi."
+   }
+  },
+  {
+   "bolum": "İpucunu doğru okumak",
+   "baslik": "Sağında, solunda, arasında",
+   "adim": [
+    {
+     "yaz": "Kâğıtta **sol**, yazıya başladığın yandır. **Sağ**, satırın bittiği yandır.",
+     "sekil": "<svg viewBox='0 0 320 92'><text class='c-yazi' x='26' y='20' font-size='13' text-anchor='middle'>sol</text><text class='c-yazi' x='294' y='20' font-size='13' text-anchor='middle'>sağ</text><rect class='c-cizgi' x='10' y='28' width='55.2' height='34' rx='5'/><text class='c-yazi' x='37.6' y='50' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='37.6' y='78' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='71.2' y='28' width='55.2' height='34' rx='5'/><text class='c-yazi' x='98.8' y='50' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='98.8' y='78' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='132.4' y='28' width='55.2' height='34' rx='5'/><text class='c-yazi' x='160' y='50' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='160' y='78' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='193.6' y='28' width='55.2' height='34' rx='5'/><text class='c-yazi' x='221.2' y='50' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='221.2' y='78' font-size='13' text-anchor='middle'>4</text><rect class='c-cizgi' x='254.8' y='28' width='55.2' height='34' rx='5'/><text class='c-yazi' x='282.4' y='50' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='282.4' y='78' font-size='13' text-anchor='middle'>5</text></svg>"
+    },
+    {
+     "yaz": "“Ada, Berk’in solunda.” Sol yanda **herhangi** bir yerde olabilir. “**Hemen** solunda” derse bitişiktir."
+    },
+    {
+     "yaz": "**Uç**, ilk ya da son kutudur. Beş kutuda uçlar 1 ve 5’tir. **Tam orta** ise 3’tür: iki yanında ikişer kutu kalır."
+    },
+    {
+     "yaz": "“Ada ile Berk’in arasında **tam iki** kişi var.” Aradaki iki kutuyu say.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-dolu' x='10' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='37.6' y='30' font-size='14' text-anchor='middle'>Ada</text><text class='c-yazi' x='37.6' y='58' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='71.2' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='98.8' y='30' font-size='14' text-anchor='middle'>?</text><text class='c-yazi' x='98.8' y='58' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='132.4' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='160' y='30' font-size='14' text-anchor='middle'>?</text><text class='c-yazi' x='160' y='58' font-size='13' text-anchor='middle'>3</text><rect class='c-dolu' x='193.6' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='221.2' y='30' font-size='14' text-anchor='middle'>Berk</text><text class='c-yazi' x='221.2' y='58' font-size='13' text-anchor='middle'>4</text><rect class='c-cizgi' x='254.8' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='282.4' y='30' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='282.4' y='58' font-size='13' text-anchor='middle'>5</text></svg>"
+    },
+    {
+     "yaz": "Ada 1’de, Berk 4’te oldu. İki kişi varsa yer farkı **3** olur. Aradakilere Berk’in kendi yeri de eklenir."
+    },
+    {
+     "yaz": "Ada başka nerede olabilir? Beş kutu var.",
+     "satir": [
+      "Ada 1 → Berk 4",
+      "Ada 2 → Berk 5",
+      "Ada 3 → Berk 6: kutu yok"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Beş kutu yan yana. Lale 1. kutuda. Lale ile sağındaki Mert’in arasında tam bir kişi var. Mert kaçıncı kutudadır?",
+    "sik": [
+     "3",
+     "2",
+     "4"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "2. kutu hemen yanı. Araya bir kişi girmeli.",
+     "1 ile 4 arasında iki kişi olur: 2 ve 3."
+    ],
+    "evet": "Evet: arada yalnız 2 var, Mert 3’te."
+   },
+   "yine": [
+    {
+     "yaz": "Parmağını Lale’nin üstüne koy. Bir kutu **atla**, sonrakine bas. Atladığın kutu aradaki kişidir.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-dolu' x='10' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='37.6' y='30' font-size='14' text-anchor='middle'>Lale</text><text class='c-yazi' x='37.6' y='58' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='71.2' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='98.8' y='30' font-size='14' text-anchor='middle'>atla</text><text class='c-yazi' x='98.8' y='58' font-size='13' text-anchor='middle'>2</text><rect class='c-dolu' x='132.4' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='160' y='30' font-size='14' text-anchor='middle'>Mert</text><text class='c-yazi' x='160' y='58' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='193.6' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='221.2' y='30' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='221.2' y='58' font-size='13' text-anchor='middle'>4</text><rect class='c-cizgi' x='254.8' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='282.4' y='30' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='282.4' y='58' font-size='13' text-anchor='middle'>5</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Altı kutu yan yana. Okan 2. kutuda. Okan ile sağındaki Sena’nın arasında tam iki kişi var. Sena kaçıncı kutudadır?",
+    "sik": [
+     "4",
+     "5",
+     "3"
+    ],
+    "dogru": 1,
+    "neden": [
+     "2 ile 4 arasında tek kişi olur: 3.",
+     null,
+     "3. kutu hemen yanı. Araya iki kişi girmeli."
+    ],
+    "evet": "Evet: arada 3 ve 4 var, Sena 5’te."
+   }
+  },
+  {
+   "bolum": "İpucunu doğru okumak",
+   "baslik": "Olumsuz bilgi de bilgidir",
+   "adim": [
+    {
+     "yaz": "“Ali çay içmedi.” Ne içtiğini bilmiyoruz. Ama bir seçenek **elendi**. Elenen her seçenek seni cevaba yaklaştırır."
+    },
+    {
+     "yaz": "“**Ne** çay **ne** süt içti.” Bu söz **ikisini birden** eler."
+    },
+    {
+     "yaz": "Sık çıkan başka sözler:",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-cizgi' x='20' y='6' width='130' height='30' rx='0'/><text class='c-yazi' x='85' y='26.5' font-size='14' text-anchor='middle'>ya çay ya süt</text><rect class='c-cizgi' x='150' y='6' width='150' height='30' rx='0'/><text class='c-yazi' x='225' y='26.5' font-size='14' text-anchor='middle'>ikisinden biri</text><rect class='c-cizgi' x='20' y='36' width='130' height='30' rx='0'/><text class='c-yazi' x='85' y='56.5' font-size='14' text-anchor='middle'>yalnız çay</text><rect class='c-cizgi' x='150' y='36' width='150' height='30' rx='0'/><text class='c-yazi' x='225' y='56.5' font-size='14' text-anchor='middle'>çay, başka yok</text><rect class='c-cizgi' x='20' y='66' width='130' height='30' rx='0'/><text class='c-yazi' x='85' y='86.5' font-size='14' text-anchor='middle'>en az iki</text><rect class='c-cizgi' x='150' y='66' width='150' height='30' rx='0'/><text class='c-yazi' x='225' y='86.5' font-size='14' text-anchor='middle'>2 ya da daha çok</text><rect class='c-cizgi' x='20' y='96' width='130' height='30' rx='0'/><text class='c-yazi' x='85' y='116.5' font-size='14' text-anchor='middle'>en çok iki</text><rect class='c-cizgi' x='150' y='96' width='150' height='30' rx='0'/><text class='c-yazi' x='225' y='116.5' font-size='14' text-anchor='middle'>2 ya da daha az</text></svg>"
+    },
+    {
+     "yaz": "Birlikte: çay, süt, ayran, su. “Ali ne çay ne su içti. Süt de içmedi.”",
+     "satir": [
+      "çay ✗",
+      "su ✗",
+      "süt ✗",
+      "kalan: ayran"
+     ]
+    },
+    {
+     "yaz": "Maç sorularında da işe yarar. Beraberlik yoksa her maçı biri kazanır. “Ali, Can’ı yenemedi.” demek “**Can, Ali’yi yendi.**” demektir."
+    }
+   ],
+   "soru": {
+    "kok": "Kalemler kırmızı, mavi, sarı ve yeşil. “Buse’nin kalemi ne kırmızı ne yeşil. Mavi de değil.” Kalem ne renktir?",
+    "sik": [
+     "Mavi",
+     "Yeşil",
+     "Sarı"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Mavi olmadığı ikinci cümlede yazıyor.",
+     "“Ne kırmızı ne yeşil” ikisini birden eler.",
+     null
+    ],
+    "evet": "Evet: üç renk elendi, sarı kaldı."
+   },
+   "yine": [
+    {
+     "yaz": "Dört rengi yaz, elenenlerin üstüne çarpı koy.",
+     "sekil": "<svg viewBox='0 0 320 54'><rect class='c-cizgi' x='11' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='46' y='30' font-size='14' text-anchor='middle'>kırmızı ✗</text><rect class='c-cizgi' x='87' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='122' y='30' font-size='14' text-anchor='middle'>yeşil ✗</text><rect class='c-cizgi' x='163' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='198' y='30' font-size='14' text-anchor='middle'>mavi ✗</text><rect class='c-dolu3' x='239' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='274' y='30' font-size='14' text-anchor='middle'>sarı</text></svg>"
+    },
+    {
+     "yaz": "Kimse “sarı” demedi. Ama başka seçenek kalmadı."
+    }
+   ],
+   "soru2": {
+    "kok": "Günler pazartesi, salı, çarşamba, perşembe. “İlker ne salı ne perşembe geldi. Pazartesi de gelmedi.” İlker hangi gün geldi?",
+    "sik": [
+     "Salı",
+     "Çarşamba",
+     "Pazartesi"
+    ],
+    "dogru": 1,
+    "neden": [
+     "“Ne salı ne perşembe” ikisini birden eler.",
+     null,
+     "Pazartesi gelmediği ikinci cümlede yazıyor."
+    ],
+    "evet": "Evet: üç gün elendi, çarşamba kaldı."
+   }
+  },
+  {
+   "bolum": "Sıraya dizmek",
+   "baslik": "Önce kutuları çiz",
+   "adim": [
+    {
+     "yaz": "İpuçlarını aklında tutmaya çalışma. Üçüncü ipucunda ilkini unutursun. Kâğıt senin yerine tutsun."
+    },
+    {
+     "yaz": "Kaç yer varsa o kadar **kutu** çiz, altına numara yaz. Dört kişilik sıra için dört kutu yeter.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-cizgi' x='11' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='46' y='30' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='46' y='58' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='87' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='122' y='30' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='122' y='58' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='163' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='198' y='30' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='198' y='58' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='239' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='274' y='30' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='274' y='58' font-size='13' text-anchor='middle'>4</text></svg>"
+    },
+    {
+     "yaz": "İpuçları şunlar.",
+     "sekil": "<svg viewBox='0 0 320 156'><rect class='c-cizgi' x='6' y='6' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='26' font-size='14' text-anchor='start'>Sırada Emel, Fuat, Gonca, Halil var.</text><rect class='c-cizgi' x='6' y='43' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='63' font-size='14' text-anchor='start'>Emel, Fuat’tan önce.</text><rect class='c-cizgi' x='6' y='80' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='100' font-size='14' text-anchor='start'>Gonca üçüncü.</text><rect class='c-cizgi' x='6' y='117' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='137' font-size='14' text-anchor='start'>Halil birinci.</text></svg>"
+    },
+    {
+     "yaz": "İlk ipucu Emel ile Fuat’ı anlatıyor ama yerlerini vermiyor. Beklesin. Önce **tek yere yazılabilen** ipucunu al. Buna **kesin bilgi** diyelim."
+    },
+    {
+     "yaz": "Kesin bilgiler: Gonca 3, Halil 1.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-dolu' x='11' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='46' y='30' font-size='14' text-anchor='middle'>Halil</text><text class='c-yazi' x='46' y='58' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='87' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='122' y='30' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='122' y='58' font-size='13' text-anchor='middle'>2</text><rect class='c-dolu' x='163' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='198' y='30' font-size='14' text-anchor='middle'>Gonca</text><text class='c-yazi' x='198' y='58' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='239' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='274' y='30' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='274' y='58' font-size='13' text-anchor='middle'>4</text></svg>"
+    },
+    {
+     "yaz": "Şimdi bekleyen ipucuna dön.",
+     "satir": [
+      "Boş kutular: 2 ve 4",
+      "Emel, Fuat’tan önce",
+      "Emel 2, Fuat 4"
+     ]
+    },
+    {
+     "yaz": "İpuçlarını yazılış sırasıyla kullanmak zorunda değilsin. Kesin olandan başla, genel olanı sona bırak."
+    }
+   ],
+   "soru": {
+    "kok": "Kutuya **ilk** hangi ipucunu yazarsın?",
+    "sik": [
+     "Suna, Tarık’tan önce.",
+     "Veli ikinci.",
+     "Pelin sonuncu değil."
+    ],
+    "dogru": 1,
+    "neden": [
+     "Suna’nın hangi kutuda olduğu belli değil. Beklesin.",
+     null,
+     "Pelin’in nerede olmadığını söylüyor, nerede olduğunu değil. Beklesin."
+    ],
+    "evet": "Evet: Veli’nin tek yeri var, 2. kutu."
+   },
+   "yine": [
+    {
+     "yaz": "Kalemi eline al ve ipucunu yazmayı dene. Kalem hangi kutuya gideceğini **biliyorsa** ipucu kesindir."
+    },
+    {
+     "yaz": "Deneyelim.",
+     "satir": [
+      "Suna: 1 mi, 2 mi, 3 mü? Kalem duruyor",
+      "Veli: 2. kalem gidiyor"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Kutuya **ilk** hangi ipucunu yazarsın?",
+    "sik": [
+     "Deniz, Aras’ın solunda.",
+     "Bora ortalarda bir yerde.",
+     "Ceyda en sağda."
+    ],
+    "dogru": 2,
+    "neden": [
+     "Solda birden çok kutu olabilir. Deniz’in yeri belli değil.",
+     "“Ortalarda” tek bir kutuyu göstermez.",
+     null
+    ],
+    "evet": "Evet: en sağ tek kutudur."
+   }
+  },
+  {
+   "bolum": "Sıraya dizmek",
+   "baslik": "“Hemen” varsa ikisini yapıştır",
+   "adim": [
+    {
+     "yaz": "Beş gün, beş iş var. İpucu: “Cam silme, süpürmenin **hemen ertesi günü**.” Bu iki işi tek parça gibi düşün.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-dolu2' x='77' y='8' width='80' height='34' rx='5'/><text class='c-yazi' x='117' y='30' font-size='14' text-anchor='middle'>süpürme</text><rect class='c-dolu2' x='163' y='8' width='80' height='34' rx='5'/><text class='c-yazi' x='203' y='30' font-size='14' text-anchor='middle'>cam</text><text class='c-yazi' x='160' y='62' font-size='13' text-anchor='middle'>ikisi birlikte taşınır</text></svg>"
+    },
+    {
+     "yaz": "Buna **çift** diyelim. Çiftin sırasını cümleden oku: cam sonra gelir, demek ki süpürme önde."
+    },
+    {
+     "yaz": "Bir ipucu daha: “Ütü çarşamba günü.” Kutuların altında günlerin kısaltması var: Pt pazartesi, Ça çarşamba. Çift, **yan yana iki boş kutu** ister.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-cizgi' x='10' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='37.6' y='30' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='37.6' y='58' font-size='13' text-anchor='middle'>Pt</text><rect class='c-cizgi' x='71.2' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='98.8' y='30' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='98.8' y='58' font-size='13' text-anchor='middle'>Sa</text><rect class='c-dolu' x='132.4' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='160' y='30' font-size='14' text-anchor='middle'>ütü</text><text class='c-yazi' x='160' y='58' font-size='13' text-anchor='middle'>Ça</text><rect class='c-cizgi' x='193.6' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='221.2' y='30' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='221.2' y='58' font-size='13' text-anchor='middle'>Pe</text><rect class='c-cizgi' x='254.8' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='282.4' y='30' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='282.4' y='58' font-size='13' text-anchor='middle'>Cu</text></svg>"
+    },
+    {
+     "yaz": "Çifti sırayla her yere oturtmayı dene.",
+     "satir": [
+      "Pt ve Sa: ikisi de boş, olur",
+      "Sa ve Ça: çarşamba dolu, olmaz",
+      "Ça ve Pe: çarşamba dolu, olmaz",
+      "Pe ve Cu: ikisi de boş, olur"
+     ]
+    },
+    {
+     "yaz": "İki yer kaldı. Üçüncü ipucu: “Süpürme pazartesi değil.” Öyleyse çift perşembe ile cumaya gider.",
+     "sekil": "<svg viewBox='0 0 320 90'><rect class='c-cizgi' x='10' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='37.6' y='30' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='37.6' y='58' font-size='13' text-anchor='middle'>Pt</text><rect class='c-cizgi' x='71.2' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='98.8' y='30' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='98.8' y='58' font-size='13' text-anchor='middle'>Sa</text><rect class='c-dolu' x='132.4' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='160' y='30' font-size='14' text-anchor='middle'>ütü</text><text class='c-yazi' x='160' y='58' font-size='13' text-anchor='middle'>Ça</text><rect class='c-dolu2' x='193.6' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='221.2' y='30' font-size='14' text-anchor='middle'>süp.</text><text class='c-yazi' x='221.2' y='58' font-size='13' text-anchor='middle'>Pe</text><rect class='c-dolu2' x='254.8' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='282.4' y='30' font-size='14' text-anchor='middle'>cam</text><text class='c-yazi' x='282.4' y='58' font-size='13' text-anchor='middle'>Cu</text><text class='c-yazi' x='160' y='80' font-size='13' text-anchor='middle'>süp. = süpürme</text></svg>"
+    },
+    {
+     "yaz": "Çiftin her yerini denemeden karar verme. İlk sığdığı yer doğru yer olmayabilir."
+    }
+   ],
+   "soru": {
+    "kok": "Dört kutu var, ikincisi dolu. Yapışık bir çift hangi kutulara girer?",
+    "sik": [
+     "1 ve 3",
+     "3 ve 4",
+     "1 ve 2"
+    ],
+    "dogru": 1,
+    "neden": [
+     "1 ile 3 bitişik değil, aralarında dolu kutu var.",
+     null,
+     "2. kutu dolu. Çift iki boş kutu ister."
+    ],
+    "evet": "Evet: yan yana boş olan tek yer orası."
+   },
+   "yine": [
+    {
+     "yaz": "İki kişilik bir koltuk düşün. Odaya koyman için yan yana iki boş yer gerekir. Tek boş yere sığmaz.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-cizgi' x='11' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='46' y='30' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='46' y='58' font-size='13' text-anchor='middle'>1</text><rect class='c-dolu' x='87' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='122' y='30' font-size='14' text-anchor='middle'>dolu</text><text class='c-yazi' x='122' y='58' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='163' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='198' y='30' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='198' y='58' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='239' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='274' y='30' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='274' y='58' font-size='13' text-anchor='middle'>4</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Beş kutu var, birincisi ve dördüncüsü dolu. Yapışık bir çift hangi kutulara girer?",
+    "sik": [
+     "2 ve 3",
+     "4 ve 5",
+     "3 ve 5"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "4. kutu dolu. Çift iki boş kutu ister.",
+     "3 ile 5 bitişik değil, aralarında dolu kutu var."
+    ],
+    "evet": "Evet: 2 ve 3 yan yana, ikisi de boş."
+   }
+  },
+  {
+   "bolum": "Sıraya dizmek",
+   "baslik": "İlk tam sıralama sorun",
+   "adim": [
+    {
+     "yaz": "Öğrendiklerini birleştirelim. Beş kişi sırayla sunum yapacak.",
+     "sekil": "<svg viewBox='0 0 320 156'><rect class='c-cizgi' x='6' y='6' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='26' font-size='14' text-anchor='start'>Asya, Burak, Ceren, Dilek, Engin</text><rect class='c-cizgi' x='6' y='43' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='63' font-size='14' text-anchor='start'>Burak, Asya’dan hemen sonra.</text><rect class='c-cizgi' x='6' y='80' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='100' font-size='14' text-anchor='start'>Ceren üçüncü.</text><rect class='c-cizgi' x='6' y='117' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='137' font-size='14' text-anchor='start'>Dilek sonuncu.</text></svg>"
+    },
+    {
+     "yaz": "**1. iş:** Kutuları çiz, kesinleri yaz. Ceren 3, Dilek 5.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-cizgi' x='10' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='37.6' y='30' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='37.6' y='58' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='71.2' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='98.8' y='30' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='98.8' y='58' font-size='13' text-anchor='middle'>2</text><rect class='c-dolu' x='132.4' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='160' y='30' font-size='14' text-anchor='middle'>Ceren</text><text class='c-yazi' x='160' y='58' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='193.6' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='221.2' y='30' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='221.2' y='58' font-size='13' text-anchor='middle'>4</text><rect class='c-dolu' x='254.8' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='282.4' y='30' font-size='14' text-anchor='middle'>Dilek</text><text class='c-yazi' x='282.4' y='58' font-size='13' text-anchor='middle'>5</text></svg>"
+    },
+    {
+     "yaz": "**2. iş:** Çifti kur. “Burak, Asya’dan hemen sonra.”",
+     "satir": [
+      "Önde Asya, arkada Burak",
+      "Yan yana boş yer: 1 ve 2",
+      "Asya 1, Burak 2"
+     ]
+    },
+    {
+     "yaz": "**3. iş:** Kalan kişiyi kalan kutuya yaz. Engin 4.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-dolu2' x='10' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='37.6' y='30' font-size='14' text-anchor='middle'>Asya</text><text class='c-yazi' x='37.6' y='58' font-size='13' text-anchor='middle'>1</text><rect class='c-dolu2' x='71.2' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='98.8' y='30' font-size='14' text-anchor='middle'>Burak</text><text class='c-yazi' x='98.8' y='58' font-size='13' text-anchor='middle'>2</text><rect class='c-dolu' x='132.4' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='160' y='30' font-size='14' text-anchor='middle'>Ceren</text><text class='c-yazi' x='160' y='58' font-size='13' text-anchor='middle'>3</text><rect class='c-dolu3' x='193.6' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='221.2' y='30' font-size='14' text-anchor='middle'>Engin</text><text class='c-yazi' x='221.2' y='58' font-size='13' text-anchor='middle'>4</text><rect class='c-dolu' x='254.8' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='282.4' y='30' font-size='14' text-anchor='middle'>Dilek</text><text class='c-yazi' x='282.4' y='58' font-size='13' text-anchor='middle'>5</text></svg>"
+    },
+    {
+     "yaz": "**4. iş:** İpuçlarını baştan oku, denetle.",
+     "satir": [
+      "Burak, Asya’nın hemen ardında: tamam",
+      "Ceren üçüncü: tamam",
+      "Dilek sonuncu: tamam"
+     ]
+    },
+    {
+     "yaz": "Engin için hiç ipucu yoktu. O, **boş kalan yerden** bulundu. Adı ipuçlarında geçmeyeni sona bırak."
+    }
+   ],
+   "soru": {
+    "kok": "Üçüncü sırada kim var?",
+    "sik": [
+     "Hale",
+     "Gökhan",
+     "Filiz"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Hale çiftin önündeki. Çift hangi iki kutuya sığar?",
+     null,
+     "Filiz’in yeri kesin: dördüncü."
+    ],
+    "evet": "Evet: İrem, Hale, Gökhan, Filiz.",
+    "sekil": "<svg viewBox='0 0 320 156'><rect class='c-cizgi' x='6' y='6' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='26' font-size='14' text-anchor='start'>Filiz, Gökhan, Hale, İrem sırada.</text><rect class='c-cizgi' x='6' y='43' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='63' font-size='14' text-anchor='start'>Gökhan, Hale’den hemen sonra.</text><rect class='c-cizgi' x='6' y='80' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='100' font-size='14' text-anchor='start'>Filiz dördüncü.</text><rect class='c-cizgi' x='6' y='117' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='137' font-size='14' text-anchor='start'>İrem birinci.</text></svg>"
+   },
+   "yine": [
+    {
+     "yaz": "Kesinleri yazınca iki boş kutu kalıyor, yan yana. Çift tam oraya oturur.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-dolu' x='11' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='46' y='30' font-size='14' text-anchor='middle'>İrem</text><text class='c-yazi' x='46' y='58' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='87' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='122' y='30' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='122' y='58' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='163' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='198' y='30' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='198' y='58' font-size='13' text-anchor='middle'>3</text><rect class='c-dolu' x='239' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='274' y='30' font-size='14' text-anchor='middle'>Filiz</text><text class='c-yazi' x='274' y='58' font-size='13' text-anchor='middle'>4</text></svg>"
+    },
+    {
+     "yaz": "Çiftte kim önde? “Gökhan, Hale’den **sonra**.” Önde Hale var."
+    }
+   ],
+   "soru2": {
+    "kok": "İkinci sırada kim var?",
+    "sik": [
+     "Kübra",
+     "Metin",
+     "Levent"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Kübra çiftin arkasındaki. Çift 2 ve 3’e oturuyor.",
+     "Metin’in ikinci olmadığı yazıyor.",
+     null
+    ],
+    "evet": "Evet: Jale, Levent, Kübra, Metin.",
+    "sekil": "<svg viewBox='0 0 320 156'><rect class='c-cizgi' x='6' y='6' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='26' font-size='14' text-anchor='start'>Jale, Kübra, Levent, Metin sırada.</text><rect class='c-cizgi' x='6' y='43' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='63' font-size='14' text-anchor='start'>Levent, Kübra’dan hemen önce.</text><rect class='c-cizgi' x='6' y='80' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='100' font-size='14' text-anchor='start'>Jale birinci.</text><rect class='c-cizgi' x='6' y='117' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='137' font-size='14' text-anchor='start'>Metin ikinci değil.</text></svg>"
+   }
+  },
+  {
+   "bolum": "Sıraya dizmek",
+   "baslik": "Katlar, raflar, gözler",
+   "adim": [
+    {
+     "yaz": "Ev ve raf sorularında kutuları **üst üste** çiz. En alttaki 1. kattır.",
+     "sekil": "<svg viewBox='0 0 320 156'><rect class='c-cizgi' x='110' y='116' width='110' height='34' rx='2'/><text class='c-yazi' x='165' y='138' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='100' y='138' font-size='13' text-anchor='end'>1. kat</text><rect class='c-cizgi' x='110' y='80' width='110' height='34' rx='2'/><text class='c-yazi' x='165' y='102' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='100' y='102' font-size='13' text-anchor='end'>2. kat</text><rect class='c-cizgi' x='110' y='44' width='110' height='34' rx='2'/><text class='c-yazi' x='165' y='66' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='100' y='66' font-size='13' text-anchor='end'>3. kat</text><rect class='c-cizgi' x='110' y='8' width='110' height='34' rx='2'/><text class='c-yazi' x='165' y='30' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='100' y='30' font-size='13' text-anchor='end'>4. kat</text></svg>"
+    },
+    {
+     "yaz": "Dört aile var: Kaya, Polat, Tekin, Uslu. “Uslu 2. katta.” “Kaya, Polat’ın **hemen üstünde**.”"
+    },
+    {
+     "yaz": "Birlikte dizelim.",
+     "satir": [
+      "Kesin: Uslu 2",
+      "Çift: altta Polat, üstte Kaya",
+      "Yan yana boş iki kat: 3 ve 4",
+      "Polat 3, Kaya 4, kalan Tekin 1"
+     ]
+    },
+    {
+     "yaz": "Bitmiş hâli bu. Altını üstünü cümleden denetle.",
+     "sekil": "<svg viewBox='0 0 320 156'><rect class='c-dolu3' x='110' y='116' width='110' height='34' rx='2'/><text class='c-yazi' x='165' y='138' font-size='14' text-anchor='middle'>Tekin</text><text class='c-yazi' x='100' y='138' font-size='13' text-anchor='end'>1. kat</text><rect class='c-dolu' x='110' y='80' width='110' height='34' rx='2'/><text class='c-yazi' x='165' y='102' font-size='14' text-anchor='middle'>Uslu</text><text class='c-yazi' x='100' y='102' font-size='13' text-anchor='end'>2. kat</text><rect class='c-dolu2' x='110' y='44' width='110' height='34' rx='2'/><text class='c-yazi' x='165' y='66' font-size='14' text-anchor='middle'>Polat</text><text class='c-yazi' x='100' y='66' font-size='13' text-anchor='end'>3. kat</text><rect class='c-dolu2' x='110' y='8' width='110' height='34' rx='2'/><text class='c-yazi' x='165' y='30' font-size='14' text-anchor='middle'>Kaya</text><text class='c-yazi' x='100' y='30' font-size='13' text-anchor='end'>4. kat</text></svg>"
+    },
+    {
+     "yaz": "Bazı dolaplarda her rafta **sol** ve **sağ** iki göz olur. “Tabak, çatalın hemen altında.” derse ikisi **aynı yandadır**, komşu raflardadır.",
+     "sekil": "<svg viewBox='0 0 320 100'><rect class='c-cizgi' x='90' y='8' width='70' height='36' rx='0'/><rect class='c-dolu2' x='160' y='8' width='70' height='36' rx='0'/><rect class='c-cizgi' x='90' y='44' width='70' height='36' rx='0'/><rect class='c-dolu2' x='160' y='44' width='70' height='36' rx='0'/><text class='c-yazi' x='195' y='31' font-size='14' text-anchor='middle'>çatal</text><text class='c-yazi' x='195' y='67' font-size='14' text-anchor='middle'>tabak</text><text class='c-yazi' x='82' y='31' font-size='13' text-anchor='end'>üst raf</text><text class='c-yazi' x='82' y='67' font-size='13' text-anchor='end'>alt raf</text><text class='c-yazi' x='125' y='96' font-size='13' text-anchor='middle'>sol</text><text class='c-yazi' x='195' y='96' font-size='13' text-anchor='middle'>sağ</text></svg>"
+    }
+   ],
+   "soru": {
+    "kok": "Üç katta Arda, Berna, Cem oturuyor. Berna, Arda’nın hemen üstünde. Arda en altta değil. En altta kim var?",
+    "sik": [
+     "Berna",
+     "Arda",
+     "Cem"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Berna, Arda’nın üstünde. Altında biri varsa en altta olamaz.",
+     "Arda’nın en altta olmadığı yazıyor.",
+     null
+    ],
+    "evet": "Evet: Arda 2, Berna 3, en alta Cem kalır."
+   },
+   "yine": [
+    {
+     "yaz": "Çifti iki yere oturtmayı dene. Altta 1 ve 2 olursa Arda en alta düşer, yasak. Öyleyse 2 ve 3.",
+     "sekil": "<svg viewBox='0 0 320 120'><rect class='c-cizgi' x='110' y='80' width='110' height='34' rx='2'/><text class='c-yazi' x='165' y='102' font-size='14' text-anchor='middle'>?</text><text class='c-yazi' x='100' y='102' font-size='13' text-anchor='end'>1. kat</text><rect class='c-dolu2' x='110' y='44' width='110' height='34' rx='2'/><text class='c-yazi' x='165' y='66' font-size='14' text-anchor='middle'>Arda</text><text class='c-yazi' x='100' y='66' font-size='13' text-anchor='end'>2. kat</text><rect class='c-dolu2' x='110' y='8' width='110' height='34' rx='2'/><text class='c-yazi' x='165' y='30' font-size='14' text-anchor='middle'>Berna</text><text class='c-yazi' x='100' y='30' font-size='13' text-anchor='end'>3. kat</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Dört kutu üst üste. Sarı en üstte, kırmızı en altta. Mavi, yeşilin hemen altında. Alttan ikinci kutu hangisidir?",
+    "sik": [
+     "Yeşil",
+     "Mavi",
+     "Kırmızı"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Yeşil, mavinin üstünde. İkisi 2 ve 3’e oturuyor.",
+     null,
+     "Kırmızının yeri kesin: en alt, yani birinci."
+    ],
+    "evet": "Evet: kırmızı, mavi, yeşil, sarı."
+   }
+  },
+  {
+   "bolum": "Sıraya dizmek",
+   "baslik": "Büyük, küçük: zincir kurmak",
+   "adim": [
+    {
+     "yaz": "Yer numarası yoksa kutu çizemezsin. “Selim, Nuri’den büyük. Nuri, Ömer’den büyük.” O zaman **zincir** çiz. Ok büyükten küçüğe gitsin.",
+     "sekil": "<svg viewBox='0 0 320 56'><rect class='c-cizgi' x='15' y='12' width='74' height='32' rx='5'/><text class='c-yazi' x='52' y='33' font-size='14' text-anchor='middle'>Selim</text><line class='c-cizgi' x1='92' y1='28' x2='120' y2='28'/><path class='c-cizgi' d='M112.1 23.7 L120 28 L112.1 32.3'/><rect class='c-cizgi' x='123' y='12' width='74' height='32' rx='5'/><text class='c-yazi' x='160' y='33' font-size='14' text-anchor='middle'>Nuri</text><line class='c-cizgi' x1='200' y1='28' x2='228' y2='28'/><path class='c-cizgi' d='M220.1 23.7 L228 28 L220.1 32.3'/><rect class='c-cizgi' x='231' y='12' width='74' height='32' rx='5'/><text class='c-yazi' x='268' y='33' font-size='14' text-anchor='middle'>Ömer</text></svg>"
+    },
+    {
+     "yaz": "Selim ile Ömer’i kimse karşılaştırmadı. Ama okları izleyerek Selim’den Ömer’e **gidebiliyorsun**. Demek ki Selim, Ömer’den büyük."
+    },
+    {
+     "yaz": "Yeni ipucu: “Pınar da Ömer’den büyük.” Pınar ikinci bir kol açar.",
+     "sekil": "<svg viewBox='0 0 320 118'><rect class='c-cizgi' x='15' y='12' width='74' height='32' rx='5'/><text class='c-yazi' x='52' y='33' font-size='14' text-anchor='middle'>Selim</text><line class='c-cizgi' x1='92' y1='28' x2='120' y2='28'/><path class='c-cizgi' d='M112.1 23.7 L120 28 L112.1 32.3'/><rect class='c-cizgi' x='123' y='12' width='74' height='32' rx='5'/><text class='c-yazi' x='160' y='33' font-size='14' text-anchor='middle'>Nuri</text><line class='c-cizgi' x1='200' y1='34' x2='232' y2='50'/><path class='c-cizgi' d='M226.9 42.6 L232 50 L223.0 50.3'/><rect class='c-cizgi' x='231' y='44' width='74' height='32' rx='5'/><text class='c-yazi' x='268' y='65' font-size='14' text-anchor='middle'>Ömer</text><rect class='c-dolu2' x='123' y='78' width='74' height='32' rx='5'/><text class='c-yazi' x='160' y='99' font-size='14' text-anchor='middle'>Pınar</text><line class='c-cizgi' x1='200' y1='86' x2='232' y2='70'/><path class='c-cizgi' d='M223.0 69.7 L232 70 L226.9 77.4'/></svg>"
+    },
+    {
+     "yaz": "Pınar ile Nuri hangisi büyük? Birinden ötekine ok yolu **yok**. Bu bilgilerle **karşılaştırılamaz**."
+    },
+    {
+     "yaz": "“Küçük” sözü yönü karıştırır. Hepsini “büyük”e çevir.",
+     "satir": [
+      "“Ömer, Nuri’den küçük.”",
+      "aynı şey: “Nuri, Ömer’den büyük.”",
+      "ok: Nuri → Ömer"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Ceviz erikten pahalı. Erik kirazdan pahalı. Hangisi kesindir?",
+    "sik": [
+     "Kiraz cevizden pahalıdır.",
+     "Ceviz kirazdan pahalıdır.",
+     "Erik en pahalısıdır."
+    ],
+    "dogru": 1,
+    "neden": [
+     "Okları çiz: ceviz, erik, kiraz. Pahalıdan ucuza gidiyor.",
+     null,
+     "Cevizin erikten pahalı olduğu ilk cümlede yazıyor."
+    ],
+    "evet": "Evet: ceviz → erik → kiraz, yol var."
+   },
+   "yine": [
+    {
+     "yaz": "Merdiven düşün. Ceviz en üst basamakta, erik ortada, kiraz altta. Üsttekiyle alttaki de karşılaştırılmış olur.",
+     "sekil": "<svg viewBox='0 0 320 120'><rect class='c-dolu' x='110' y='80' width='110' height='34' rx='2'/><text class='c-yazi' x='165' y='102' font-size='14' text-anchor='middle'>kiraz</text><text class='c-yazi' x='100' y='102' font-size='13' text-anchor='end'>1. basamak</text><rect class='c-dolu' x='110' y='44' width='110' height='34' rx='2'/><text class='c-yazi' x='165' y='66' font-size='14' text-anchor='middle'>erik</text><text class='c-yazi' x='100' y='66' font-size='13' text-anchor='end'>2. basamak</text><rect class='c-dolu' x='110' y='8' width='110' height='34' rx='2'/><text class='c-yazi' x='165' y='30' font-size='14' text-anchor='middle'>ceviz</text><text class='c-yazi' x='100' y='30' font-size='13' text-anchor='end'>3. basamak</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Yeşil ip maviden uzun. Sarı ip maviden uzun. Hangi ikisi karşılaştırılamaz?",
+    "sik": [
+     "Yeşil ile mavi",
+     "Sarı ile mavi",
+     "Yeşil ile sarı"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Bu ilk cümlede yazıyor: yeşil daha uzun.",
+     "Bu ikinci cümlede yazıyor: sarı daha uzun.",
+     null
+    ],
+    "evet": "Evet: ikisi de maviden uzun ama aralarında ok yolu yok."
+   }
+  },
+  {
+   "bolum": "Tabloyla eşleştirmek",
+   "baslik": "Kim ne aldı? Tablo kur",
+   "adim": [
+    {
+     "yaz": "Bazı sorularda sıra yoktur. “Kim hangi yiyeceği aldı?” gibi iki şey eşlenir. Bunun en rahat yolu **tablodur**."
+    },
+    {
+     "yaz": "**Kişileri** alt alta yaz, **yiyecekleri** üste yan yana yaz. Arada kutular oluşur.",
+     "sekil": "<svg viewBox='0 0 320 130'><text class='c-yazi' x='140' y='20' font-size='13' text-anchor='middle'>simit</text><text class='c-yazi' x='202' y='20' font-size='13' text-anchor='middle'>poğaça</text><text class='c-yazi' x='264' y='20' font-size='13' text-anchor='middle'>börek</text><text class='c-yazi' x='101' y='49' font-size='14' text-anchor='end'>Ada</text><rect class='c-cizgi' x='109' y='28' width='62' height='32' rx='0'/><rect class='c-cizgi' x='171' y='28' width='62' height='32' rx='0'/><rect class='c-cizgi' x='233' y='28' width='62' height='32' rx='0'/><text class='c-yazi' x='101' y='81' font-size='14' text-anchor='end'>Beren</text><rect class='c-cizgi' x='109' y='60' width='62' height='32' rx='0'/><rect class='c-cizgi' x='171' y='60' width='62' height='32' rx='0'/><rect class='c-cizgi' x='233' y='60' width='62' height='32' rx='0'/><text class='c-yazi' x='101' y='113' font-size='14' text-anchor='end'>Cihan</text><rect class='c-cizgi' x='109' y='92' width='62' height='32' rx='0'/><rect class='c-cizgi' x='171' y='92' width='62' height='32' rx='0'/><rect class='c-cizgi' x='233' y='92' width='62' height='32' rx='0'/></svg>"
+    },
+    {
+     "yaz": "Yana giden kutu dizisine **satır**, aşağı inene **sütun** denir. Ada’nın satırı en üsttedir. Böreğin sütunu en sağdadır."
+    },
+    {
+     "yaz": "Her kutu bir sorudur. Ada satırı ile simit sütununun buluştuğu kutu “**Ada simit aldı mı?**” diye sorar."
+    },
+    {
+     "yaz": "Evet ise **artı**, hayır ise **eksi** koy. Bilmiyorsan boş bırak."
+    },
+    {
+     "yaz": "İpuçlarını işleyelim.",
+     "satir": [
+      "“Ada simit almadı.” Ada satırı, simit: −",
+      "“Beren börek aldı.” Beren satırı, börek: +"
+     ]
+    },
+    {
+     "yaz": "Tablo şimdi böyle.",
+     "sekil": "<svg viewBox='0 0 320 130'><text class='c-yazi' x='140' y='20' font-size='13' text-anchor='middle'>simit</text><text class='c-yazi' x='202' y='20' font-size='13' text-anchor='middle'>poğaça</text><text class='c-yazi' x='264' y='20' font-size='13' text-anchor='middle'>börek</text><text class='c-yazi' x='101' y='49' font-size='14' text-anchor='end'>Ada</text><rect class='c-dolu2' x='109' y='28' width='62' height='32' rx='0'/><text class='c-yazi' x='140' y='50' font-size='20' text-anchor='middle'>−</text><rect class='c-cizgi' x='171' y='28' width='62' height='32' rx='0'/><rect class='c-cizgi' x='233' y='28' width='62' height='32' rx='0'/><text class='c-yazi' x='101' y='81' font-size='14' text-anchor='end'>Beren</text><rect class='c-cizgi' x='109' y='60' width='62' height='32' rx='0'/><rect class='c-cizgi' x='171' y='60' width='62' height='32' rx='0'/><rect class='c-dolu3' x='233' y='60' width='62' height='32' rx='0'/><text class='c-yazi' x='264' y='83' font-size='20' text-anchor='middle'>+</text><text class='c-yazi' x='101' y='113' font-size='14' text-anchor='end'>Cihan</text><rect class='c-cizgi' x='109' y='92' width='62' height='32' rx='0'/><rect class='c-cizgi' x='171' y='92' width='62' height='32' rx='0'/><rect class='c-cizgi' x='233' y='92' width='62' height='32' rx='0'/></svg>"
+    }
+   ],
+   "soru": {
+    "kok": "“Cihan poğaça almadı.” ipucunu tabloya nasıl işlersin?",
+    "sik": [
+     "Cihan satırında poğaçaya eksi",
+     "Cihan satırının tamamına eksi",
+     "Cihan satırında poğaçaya artı"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Yalnız poğaça elendi. Öbür yiyecekler hâlâ olabilir.",
+     "Artı “aldı” demektir. Cümle “almadı” diyor."
+    ],
+    "evet": "Evet: tek kutu, o da eksi."
+   },
+   "yine": [
+    {
+     "yaz": "Bir parmağını Cihan’dan sağa, öbürünü poğaçadan aşağı yürüt. Buluştukları kutu aradığın yerdir. “Almadı” dediği için eksi.",
+     "sekil": "<svg viewBox='0 0 320 130'><text class='c-yazi' x='140' y='20' font-size='13' text-anchor='middle'>simit</text><text class='c-yazi' x='202' y='20' font-size='13' text-anchor='middle'>poğaça</text><text class='c-yazi' x='264' y='20' font-size='13' text-anchor='middle'>börek</text><text class='c-yazi' x='101' y='49' font-size='14' text-anchor='end'>Ada</text><rect class='c-cizgi' x='109' y='28' width='62' height='32' rx='0'/><rect class='c-cizgi' x='171' y='28' width='62' height='32' rx='0'/><rect class='c-cizgi' x='233' y='28' width='62' height='32' rx='0'/><text class='c-yazi' x='101' y='81' font-size='14' text-anchor='end'>Beren</text><rect class='c-cizgi' x='109' y='60' width='62' height='32' rx='0'/><rect class='c-cizgi' x='171' y='60' width='62' height='32' rx='0'/><rect class='c-cizgi' x='233' y='60' width='62' height='32' rx='0'/><text class='c-yazi' x='101' y='113' font-size='14' text-anchor='end'>Cihan</text><rect class='c-cizgi' x='109' y='92' width='62' height='32' rx='0'/><rect class='c-dolu2' x='171' y='92' width='62' height='32' rx='0'/><text class='c-yazi' x='202' y='114' font-size='20' text-anchor='middle'>−</text><rect class='c-cizgi' x='233' y='92' width='62' height='32' rx='0'/></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "“Sevda gitar çalıyor.” ipucunu tabloya nasıl işlersin?",
+    "sik": [
+     "Gitar sütununun tamamına artı",
+     "Sevda satırında gitara eksi",
+     "Sevda satırında gitara artı"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Yalnız Sevda’nın çaldığını biliyoruz, herkesin değil.",
+     "Eksi “çalmıyor” demektir. Cümle “çalıyor” diyor.",
+     null
+    ],
+    "evet": "Evet: tek kutu, o da artı."
+   }
+  },
+  {
+   "bolum": "Tabloyla eşleştirmek",
+   "baslik": "Artı koyunca satırı ve sütunu kapat",
+   "adim": [
+    {
+     "yaz": "Soru “**herkes farklı bir yiyecek aldı**” diyorsa bir artı sana çok şey kazandırır. Beren börek aldı.",
+     "sekil": "<svg viewBox='0 0 320 130'><text class='c-yazi' x='140' y='20' font-size='13' text-anchor='middle'>simit</text><text class='c-yazi' x='202' y='20' font-size='13' text-anchor='middle'>poğaça</text><text class='c-yazi' x='264' y='20' font-size='13' text-anchor='middle'>börek</text><text class='c-yazi' x='101' y='49' font-size='14' text-anchor='end'>Ada</text><rect class='c-cizgi' x='109' y='28' width='62' height='32' rx='0'/><text class='c-yazi' x='140' y='50' font-size='20' text-anchor='middle'>−</text><rect class='c-cizgi' x='171' y='28' width='62' height='32' rx='0'/><rect class='c-cizgi' x='233' y='28' width='62' height='32' rx='0'/><text class='c-yazi' x='101' y='81' font-size='14' text-anchor='end'>Beren</text><rect class='c-cizgi' x='109' y='60' width='62' height='32' rx='0'/><rect class='c-cizgi' x='171' y='60' width='62' height='32' rx='0'/><rect class='c-dolu3' x='233' y='60' width='62' height='32' rx='0'/><text class='c-yazi' x='264' y='83' font-size='20' text-anchor='middle'>+</text><text class='c-yazi' x='101' y='113' font-size='14' text-anchor='end'>Cihan</text><rect class='c-cizgi' x='109' y='92' width='62' height='32' rx='0'/><rect class='c-cizgi' x='171' y='92' width='62' height='32' rx='0'/><rect class='c-cizgi' x='233' y='92' width='62' height='32' rx='0'/></svg>"
+    },
+    {
+     "yaz": "Beren tek yiyecek aldı. Öyleyse simit ve poğaça almadı: Beren’in **satırına** eksi koy."
+    },
+    {
+     "yaz": "Böreği Beren aldı. Öyleyse Ada ve Cihan börek almadı: böreğin **sütununa** da eksi koy.",
+     "sekil": "<svg viewBox='0 0 320 152'><text class='c-yazi' x='140' y='20' font-size='13' text-anchor='middle'>simit</text><text class='c-yazi' x='202' y='20' font-size='13' text-anchor='middle'>poğaça</text><text class='c-yazi' x='264' y='20' font-size='13' text-anchor='middle'>börek</text><text class='c-yazi' x='101' y='49' font-size='14' text-anchor='end'>Ada</text><rect class='c-cizgi' x='109' y='28' width='62' height='32' rx='0'/><text class='c-yazi' x='140' y='50' font-size='20' text-anchor='middle'>−</text><rect class='c-cizgi' x='171' y='28' width='62' height='32' rx='0'/><rect class='c-dolu2' x='233' y='28' width='62' height='32' rx='0'/><text class='c-yazi' x='264' y='50' font-size='20' text-anchor='middle'>−</text><text class='c-yazi' x='101' y='81' font-size='14' text-anchor='end'>Beren</text><rect class='c-dolu2' x='109' y='60' width='62' height='32' rx='0'/><text class='c-yazi' x='140' y='82' font-size='20' text-anchor='middle'>−</text><rect class='c-dolu2' x='171' y='60' width='62' height='32' rx='0'/><text class='c-yazi' x='202' y='82' font-size='20' text-anchor='middle'>−</text><rect class='c-dolu3' x='233' y='60' width='62' height='32' rx='0'/><text class='c-yazi' x='264' y='83' font-size='20' text-anchor='middle'>+</text><text class='c-yazi' x='101' y='113' font-size='14' text-anchor='end'>Cihan</text><rect class='c-cizgi' x='109' y='92' width='62' height='32' rx='0'/><rect class='c-cizgi' x='171' y='92' width='62' height='32' rx='0'/><rect class='c-dolu2' x='233' y='92' width='62' height='32' rx='0'/><text class='c-yazi' x='264' y='114' font-size='20' text-anchor='middle'>−</text><text class='c-yazi' x='160' y='142' font-size='13' text-anchor='middle'>sarılar yeni eksiler</text></svg>"
+    },
+    {
+     "yaz": "Şimdi tek boş kutusu kalan satırı ara.",
+     "satir": [
+      "Ada: simit −, börek −",
+      "geriye poğaça kaldı: artı",
+      "poğaça sütununu da kapat",
+      "Cihan’a simit kalır: artı"
+     ]
+    },
+    {
+     "yaz": "Tablo doldu.",
+     "sekil": "<svg viewBox='0 0 320 130'><text class='c-yazi' x='140' y='20' font-size='13' text-anchor='middle'>simit</text><text class='c-yazi' x='202' y='20' font-size='13' text-anchor='middle'>poğaça</text><text class='c-yazi' x='264' y='20' font-size='13' text-anchor='middle'>börek</text><text class='c-yazi' x='101' y='49' font-size='14' text-anchor='end'>Ada</text><rect class='c-cizgi' x='109' y='28' width='62' height='32' rx='0'/><text class='c-yazi' x='140' y='50' font-size='20' text-anchor='middle'>−</text><rect class='c-dolu3' x='171' y='28' width='62' height='32' rx='0'/><text class='c-yazi' x='202' y='51' font-size='20' text-anchor='middle'>+</text><rect class='c-cizgi' x='233' y='28' width='62' height='32' rx='0'/><text class='c-yazi' x='264' y='50' font-size='20' text-anchor='middle'>−</text><text class='c-yazi' x='101' y='81' font-size='14' text-anchor='end'>Beren</text><rect class='c-cizgi' x='109' y='60' width='62' height='32' rx='0'/><text class='c-yazi' x='140' y='82' font-size='20' text-anchor='middle'>−</text><rect class='c-cizgi' x='171' y='60' width='62' height='32' rx='0'/><text class='c-yazi' x='202' y='82' font-size='20' text-anchor='middle'>−</text><rect class='c-dolu3' x='233' y='60' width='62' height='32' rx='0'/><text class='c-yazi' x='264' y='83' font-size='20' text-anchor='middle'>+</text><text class='c-yazi' x='101' y='113' font-size='14' text-anchor='end'>Cihan</text><rect class='c-dolu3' x='109' y='92' width='62' height='32' rx='0'/><text class='c-yazi' x='140' y='115' font-size='20' text-anchor='middle'>+</text><rect class='c-cizgi' x='171' y='92' width='62' height='32' rx='0'/><text class='c-yazi' x='202' y='114' font-size='20' text-anchor='middle'>−</text><rect class='c-cizgi' x='233' y='92' width='62' height='32' rx='0'/><text class='c-yazi' x='264' y='114' font-size='20' text-anchor='middle'>−</text></svg>"
+    },
+    {
+     "yaz": "En sık unutulan iş **sütunu** kapatmaktır. Unutursan aynı böreği iki kişiye verirsin."
+    },
+    {
+     "yaz": "Ama soru “herkes farklı” **demiyorsa** sütunu kapatma. O zaman iki kişi aynı şeyi almış olabilir."
+    }
+   ],
+   "soru": {
+    "kok": "Elma, nar, muz üç kişiye birer tane verildi. Fulya nar aldı. Gürkan elma almadı. İnci ne aldı?",
+    "sik": [
+     "Nar",
+     "Elma",
+     "Muz"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Narı Fulya aldı, nar sütunu kapandı.",
+     null,
+     "Önce Gürkan’a bak: nar gitti, elma değil. Muz ona kaldı."
+    ],
+    "evet": "Evet: Gürkan muz, İnci’ye elma kaldı."
+   },
+   "yine": [
+    {
+     "yaz": "Tabloda Gürkan’ın satırına bak. İki eksi var, tek boş kutu muz.",
+     "sekil": "<svg viewBox='0 0 320 130'><text class='c-yazi' x='140' y='20' font-size='13' text-anchor='middle'>elma</text><text class='c-yazi' x='202' y='20' font-size='13' text-anchor='middle'>nar</text><text class='c-yazi' x='264' y='20' font-size='13' text-anchor='middle'>muz</text><text class='c-yazi' x='101' y='49' font-size='14' text-anchor='end'>Fulya</text><rect class='c-cizgi' x='109' y='28' width='62' height='32' rx='0'/><text class='c-yazi' x='140' y='50' font-size='20' text-anchor='middle'>−</text><rect class='c-dolu3' x='171' y='28' width='62' height='32' rx='0'/><text class='c-yazi' x='202' y='51' font-size='20' text-anchor='middle'>+</text><rect class='c-cizgi' x='233' y='28' width='62' height='32' rx='0'/><text class='c-yazi' x='264' y='50' font-size='20' text-anchor='middle'>−</text><text class='c-yazi' x='101' y='81' font-size='14' text-anchor='end'>Gürkan</text><rect class='c-cizgi' x='109' y='60' width='62' height='32' rx='0'/><text class='c-yazi' x='140' y='82' font-size='20' text-anchor='middle'>−</text><rect class='c-cizgi' x='171' y='60' width='62' height='32' rx='0'/><text class='c-yazi' x='202' y='82' font-size='20' text-anchor='middle'>−</text><rect class='c-cizgi' x='233' y='60' width='62' height='32' rx='0'/><text class='c-yazi' x='101' y='113' font-size='14' text-anchor='end'>İnci</text><rect class='c-cizgi' x='109' y='92' width='62' height='32' rx='0'/><rect class='c-cizgi' x='171' y='92' width='62' height='32' rx='0'/><text class='c-yazi' x='202' y='114' font-size='20' text-anchor='middle'>−</text><rect class='c-cizgi' x='233' y='92' width='62' height='32' rx='0'/></svg>"
+    },
+    {
+     "yaz": "Muz Gürkan’a gidince İnci’nin satırında yalnız elma kalır."
+    }
+   ],
+   "soru2": {
+    "kok": "Koşu, yüzme, güreş: Üç kişi farklı sporlar yapıyor. Naz yüzüyor. Ozan koşmuyor. Pınar hangi sporu yapıyor?",
+    "sik": [
+     "Koşu",
+     "Güreş",
+     "Yüzme"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Önce Ozan’a bak: yüzme gitti, koşu değil. Güreş ona kaldı.",
+     "Yüzmeyi Naz yapıyor, sütun kapandı."
+    ],
+    "evet": "Evet: Ozan güreş, Pınar’a koşu kaldı."
+   }
+  },
+  {
+   "bolum": "Tabloyla eşleştirmek",
+   "baslik": "Dörtlü tablo: baştan sona",
+   "adim": [
+    {
+     "yaz": "Sınavda tablo çoğu zaman dörtlü olur. İş aynı, yalnız birkaç eksi fazla.",
+     "sekil": "<svg viewBox='0 0 320 231'><rect class='c-cizgi' x='6' y='6' width='308' height='50' rx='5'/><text class='c-yazi' x='16' y='26' font-size='14' text-anchor='start'>Lale, Murat, Nihan, Orkun birer ürün</text><text class='c-yazi' x='16' y='45' font-size='14' text-anchor='start'>satıyor.</text><rect class='c-cizgi' x='6' y='62' width='308' height='50' rx='5'/><text class='c-yazi' x='16' y='82' font-size='14' text-anchor='start'>Ürünler: bal, peynir, zeytin, yumurta. Hepsi</text><text class='c-yazi' x='16' y='101' font-size='14' text-anchor='start'>farklı.</text><rect class='c-cizgi' x='6' y='118' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='138' font-size='14' text-anchor='start'>Lale bal satıyor.</text><rect class='c-cizgi' x='6' y='155' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='175' font-size='14' text-anchor='start'>Murat ne peynir ne yumurta satıyor.</text><rect class='c-cizgi' x='6' y='192' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='212' font-size='14' text-anchor='start'>Nihan peynir satmıyor.</text></svg>"
+    },
+    {
+     "yaz": "Kesin bilgi: Lale, bal. Artıyı koy, satırı ve sütunu kapat.",
+     "sekil": "<svg viewBox='0 0 320 184'><text class='c-yazi' x='117.25' y='20' font-size='13' text-anchor='middle'>bal</text><text class='c-yazi' x='173.75' y='20' font-size='13' text-anchor='middle'>peynir</text><text class='c-yazi' x='230.25' y='20' font-size='13' text-anchor='middle'>zeytin</text><text class='c-yazi' x='286.75' y='20' font-size='13' text-anchor='middle'>yum.</text><text class='c-yazi' x='81' y='49' font-size='14' text-anchor='end'>Lale</text><rect class='c-dolu3' x='89' y='28' width='56.5' height='32' rx='0'/><text class='c-yazi' x='117.25' y='51' font-size='20' text-anchor='middle'>+</text><rect class='c-dolu2' x='145.5' y='28' width='56.5' height='32' rx='0'/><text class='c-yazi' x='173.75' y='50' font-size='20' text-anchor='middle'>−</text><rect class='c-dolu2' x='202' y='28' width='56.5' height='32' rx='0'/><text class='c-yazi' x='230.25' y='50' font-size='20' text-anchor='middle'>−</text><rect class='c-dolu2' x='258.5' y='28' width='56.5' height='32' rx='0'/><text class='c-yazi' x='286.75' y='50' font-size='20' text-anchor='middle'>−</text><text class='c-yazi' x='81' y='81' font-size='14' text-anchor='end'>Murat</text><rect class='c-dolu2' x='89' y='60' width='56.5' height='32' rx='0'/><text class='c-yazi' x='117.25' y='82' font-size='20' text-anchor='middle'>−</text><rect class='c-cizgi' x='145.5' y='60' width='56.5' height='32' rx='0'/><rect class='c-cizgi' x='202' y='60' width='56.5' height='32' rx='0'/><rect class='c-cizgi' x='258.5' y='60' width='56.5' height='32' rx='0'/><text class='c-yazi' x='81' y='113' font-size='14' text-anchor='end'>Nihan</text><rect class='c-dolu2' x='89' y='92' width='56.5' height='32' rx='0'/><text class='c-yazi' x='117.25' y='114' font-size='20' text-anchor='middle'>−</text><rect class='c-cizgi' x='145.5' y='92' width='56.5' height='32' rx='0'/><rect class='c-cizgi' x='202' y='92' width='56.5' height='32' rx='0'/><rect class='c-cizgi' x='258.5' y='92' width='56.5' height='32' rx='0'/><text class='c-yazi' x='81' y='145' font-size='14' text-anchor='end'>Orkun</text><rect class='c-dolu2' x='89' y='124' width='56.5' height='32' rx='0'/><text class='c-yazi' x='117.25' y='146' font-size='20' text-anchor='middle'>−</text><rect class='c-cizgi' x='145.5' y='124' width='56.5' height='32' rx='0'/><rect class='c-cizgi' x='202' y='124' width='56.5' height='32' rx='0'/><rect class='c-cizgi' x='258.5' y='124' width='56.5' height='32' rx='0'/><text class='c-yazi' x='160' y='174' font-size='13' text-anchor='middle'>yum. = yumurta</text></svg>"
+    },
+    {
+     "yaz": "Murat’ta peynir ve yumurta eksi. Tek boş kutu kaldı: **zeytin**. Artı koy, zeytin sütununu kapat.",
+     "sekil": "<svg viewBox='0 0 320 162'><text class='c-yazi' x='117.25' y='20' font-size='13' text-anchor='middle'>bal</text><text class='c-yazi' x='173.75' y='20' font-size='13' text-anchor='middle'>peynir</text><text class='c-yazi' x='230.25' y='20' font-size='13' text-anchor='middle'>zeytin</text><text class='c-yazi' x='286.75' y='20' font-size='13' text-anchor='middle'>yum.</text><text class='c-yazi' x='81' y='49' font-size='14' text-anchor='end'>Lale</text><rect class='c-dolu3' x='89' y='28' width='56.5' height='32' rx='0'/><text class='c-yazi' x='117.25' y='51' font-size='20' text-anchor='middle'>+</text><rect class='c-cizgi' x='145.5' y='28' width='56.5' height='32' rx='0'/><text class='c-yazi' x='173.75' y='50' font-size='20' text-anchor='middle'>−</text><rect class='c-cizgi' x='202' y='28' width='56.5' height='32' rx='0'/><text class='c-yazi' x='230.25' y='50' font-size='20' text-anchor='middle'>−</text><rect class='c-cizgi' x='258.5' y='28' width='56.5' height='32' rx='0'/><text class='c-yazi' x='286.75' y='50' font-size='20' text-anchor='middle'>−</text><text class='c-yazi' x='81' y='81' font-size='14' text-anchor='end'>Murat</text><rect class='c-cizgi' x='89' y='60' width='56.5' height='32' rx='0'/><text class='c-yazi' x='117.25' y='82' font-size='20' text-anchor='middle'>−</text><rect class='c-dolu2' x='145.5' y='60' width='56.5' height='32' rx='0'/><text class='c-yazi' x='173.75' y='82' font-size='20' text-anchor='middle'>−</text><rect class='c-dolu3' x='202' y='60' width='56.5' height='32' rx='0'/><text class='c-yazi' x='230.25' y='83' font-size='20' text-anchor='middle'>+</text><rect class='c-dolu2' x='258.5' y='60' width='56.5' height='32' rx='0'/><text class='c-yazi' x='286.75' y='82' font-size='20' text-anchor='middle'>−</text><text class='c-yazi' x='81' y='113' font-size='14' text-anchor='end'>Nihan</text><rect class='c-cizgi' x='89' y='92' width='56.5' height='32' rx='0'/><text class='c-yazi' x='117.25' y='114' font-size='20' text-anchor='middle'>−</text><rect class='c-cizgi' x='145.5' y='92' width='56.5' height='32' rx='0'/><rect class='c-dolu2' x='202' y='92' width='56.5' height='32' rx='0'/><text class='c-yazi' x='230.25' y='114' font-size='20' text-anchor='middle'>−</text><rect class='c-cizgi' x='258.5' y='92' width='56.5' height='32' rx='0'/><text class='c-yazi' x='81' y='145' font-size='14' text-anchor='end'>Orkun</text><rect class='c-cizgi' x='89' y='124' width='56.5' height='32' rx='0'/><text class='c-yazi' x='117.25' y='146' font-size='20' text-anchor='middle'>−</text><rect class='c-cizgi' x='145.5' y='124' width='56.5' height='32' rx='0'/><rect class='c-dolu2' x='202' y='124' width='56.5' height='32' rx='0'/><text class='c-yazi' x='230.25' y='146' font-size='20' text-anchor='middle'>−</text><rect class='c-cizgi' x='258.5' y='124' width='56.5' height='32' rx='0'/></svg>"
+    },
+    {
+     "yaz": "Sıra Nihan’da.",
+     "satir": [
+      "bal −, zeytin −",
+      "peynir − (ipucu)",
+      "kalan: yumurta +",
+      "Orkun’a son ürün kalır: peynir"
+     ]
+    },
+    {
+     "yaz": "Bitmiş tablo. Her satırda ve her sütunda **tek artı** var. Yoksa bir yerde yanlış vardır.",
+     "sekil": "<svg viewBox='0 0 320 162'><text class='c-yazi' x='117.25' y='20' font-size='13' text-anchor='middle'>bal</text><text class='c-yazi' x='173.75' y='20' font-size='13' text-anchor='middle'>peynir</text><text class='c-yazi' x='230.25' y='20' font-size='13' text-anchor='middle'>zeytin</text><text class='c-yazi' x='286.75' y='20' font-size='13' text-anchor='middle'>yum.</text><text class='c-yazi' x='81' y='49' font-size='14' text-anchor='end'>Lale</text><rect class='c-dolu3' x='89' y='28' width='56.5' height='32' rx='0'/><text class='c-yazi' x='117.25' y='51' font-size='20' text-anchor='middle'>+</text><rect class='c-cizgi' x='145.5' y='28' width='56.5' height='32' rx='0'/><text class='c-yazi' x='173.75' y='50' font-size='20' text-anchor='middle'>−</text><rect class='c-cizgi' x='202' y='28' width='56.5' height='32' rx='0'/><text class='c-yazi' x='230.25' y='50' font-size='20' text-anchor='middle'>−</text><rect class='c-cizgi' x='258.5' y='28' width='56.5' height='32' rx='0'/><text class='c-yazi' x='286.75' y='50' font-size='20' text-anchor='middle'>−</text><text class='c-yazi' x='81' y='81' font-size='14' text-anchor='end'>Murat</text><rect class='c-cizgi' x='89' y='60' width='56.5' height='32' rx='0'/><text class='c-yazi' x='117.25' y='82' font-size='20' text-anchor='middle'>−</text><rect class='c-cizgi' x='145.5' y='60' width='56.5' height='32' rx='0'/><text class='c-yazi' x='173.75' y='82' font-size='20' text-anchor='middle'>−</text><rect class='c-dolu3' x='202' y='60' width='56.5' height='32' rx='0'/><text class='c-yazi' x='230.25' y='83' font-size='20' text-anchor='middle'>+</text><rect class='c-cizgi' x='258.5' y='60' width='56.5' height='32' rx='0'/><text class='c-yazi' x='286.75' y='82' font-size='20' text-anchor='middle'>−</text><text class='c-yazi' x='81' y='113' font-size='14' text-anchor='end'>Nihan</text><rect class='c-cizgi' x='89' y='92' width='56.5' height='32' rx='0'/><text class='c-yazi' x='117.25' y='114' font-size='20' text-anchor='middle'>−</text><rect class='c-cizgi' x='145.5' y='92' width='56.5' height='32' rx='0'/><text class='c-yazi' x='173.75' y='114' font-size='20' text-anchor='middle'>−</text><rect class='c-cizgi' x='202' y='92' width='56.5' height='32' rx='0'/><text class='c-yazi' x='230.25' y='114' font-size='20' text-anchor='middle'>−</text><rect class='c-dolu3' x='258.5' y='92' width='56.5' height='32' rx='0'/><text class='c-yazi' x='286.75' y='115' font-size='20' text-anchor='middle'>+</text><text class='c-yazi' x='81' y='145' font-size='14' text-anchor='end'>Orkun</text><rect class='c-cizgi' x='89' y='124' width='56.5' height='32' rx='0'/><text class='c-yazi' x='117.25' y='146' font-size='20' text-anchor='middle'>−</text><rect class='c-dolu3' x='145.5' y='124' width='56.5' height='32' rx='0'/><text class='c-yazi' x='173.75' y='147' font-size='20' text-anchor='middle'>+</text><rect class='c-cizgi' x='202' y='124' width='56.5' height='32' rx='0'/><text class='c-yazi' x='230.25' y='146' font-size='20' text-anchor='middle'>−</text><rect class='c-cizgi' x='258.5' y='124' width='56.5' height='32' rx='0'/><text class='c-yazi' x='286.75' y='146' font-size='20' text-anchor='middle'>−</text></svg>"
+    }
+   ],
+   "soru": {
+    "kok": "Herkesin mesleği farklı. Umay’ın mesleği nedir?",
+    "sik": [
+     "Berber",
+     "Doktor",
+     "Aşçı"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Turan’a bak: çiftçi ve doktor gitti, aşçı değil. Berberlik ona kaldı.",
+     "Sibel’e bak: aşçı ve berber değil, çiftçilik gitti. Doktorluk ona kaldı.",
+     null
+    ],
+    "evet": "Evet: Rıza çiftçi, Sibel doktor, Turan berber.",
+    "sekil": "<svg viewBox='0 0 320 193'><rect class='c-cizgi' x='6' y='6' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='26' font-size='14' text-anchor='start'>Rıza, Sibel, Turan, Umay</text><rect class='c-cizgi' x='6' y='43' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='63' font-size='14' text-anchor='start'>aşçı, berber, çiftçi, doktor</text><rect class='c-cizgi' x='6' y='80' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='100' font-size='14' text-anchor='start'>Rıza çiftçi.</text><rect class='c-cizgi' x='6' y='117' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='137' font-size='14' text-anchor='start'>Sibel ne aşçı ne berber.</text><rect class='c-cizgi' x='6' y='154' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='174' font-size='14' text-anchor='start'>Turan aşçı değil.</text></svg>"
+   },
+   "yine": [
+    {
+     "yaz": "Sırayla doldur, her artıdan sonra sütunu kapat.",
+     "satir": [
+      "Rıza: çiftçi +",
+      "Sibel: çiftçi, aşçı, berber − → doktor +",
+      "Turan: çiftçi, doktor, aşçı − → berber +"
+     ]
+    },
+    {
+     "yaz": "Son satıra tek kutu kaldı. Ona bakmadan önce üçünü bitirmen gerekiyordu.",
+     "sekil": "<svg viewBox='0 0 320 162'><text class='c-yazi' x='117.25' y='20' font-size='13' text-anchor='middle'>aşçı</text><text class='c-yazi' x='173.75' y='20' font-size='13' text-anchor='middle'>berber</text><text class='c-yazi' x='230.25' y='20' font-size='13' text-anchor='middle'>çiftçi</text><text class='c-yazi' x='286.75' y='20' font-size='13' text-anchor='middle'>doktor</text><text class='c-yazi' x='81' y='49' font-size='14' text-anchor='end'>Rıza</text><rect class='c-cizgi' x='89' y='28' width='56.5' height='32' rx='0'/><text class='c-yazi' x='117.25' y='50' font-size='20' text-anchor='middle'>−</text><rect class='c-cizgi' x='145.5' y='28' width='56.5' height='32' rx='0'/><text class='c-yazi' x='173.75' y='50' font-size='20' text-anchor='middle'>−</text><rect class='c-dolu3' x='202' y='28' width='56.5' height='32' rx='0'/><text class='c-yazi' x='230.25' y='51' font-size='20' text-anchor='middle'>+</text><rect class='c-cizgi' x='258.5' y='28' width='56.5' height='32' rx='0'/><text class='c-yazi' x='286.75' y='50' font-size='20' text-anchor='middle'>−</text><text class='c-yazi' x='81' y='81' font-size='14' text-anchor='end'>Sibel</text><rect class='c-cizgi' x='89' y='60' width='56.5' height='32' rx='0'/><text class='c-yazi' x='117.25' y='82' font-size='20' text-anchor='middle'>−</text><rect class='c-cizgi' x='145.5' y='60' width='56.5' height='32' rx='0'/><text class='c-yazi' x='173.75' y='82' font-size='20' text-anchor='middle'>−</text><rect class='c-cizgi' x='202' y='60' width='56.5' height='32' rx='0'/><text class='c-yazi' x='230.25' y='82' font-size='20' text-anchor='middle'>−</text><rect class='c-dolu3' x='258.5' y='60' width='56.5' height='32' rx='0'/><text class='c-yazi' x='286.75' y='83' font-size='20' text-anchor='middle'>+</text><text class='c-yazi' x='81' y='113' font-size='14' text-anchor='end'>Turan</text><rect class='c-cizgi' x='89' y='92' width='56.5' height='32' rx='0'/><text class='c-yazi' x='117.25' y='114' font-size='20' text-anchor='middle'>−</text><rect class='c-dolu3' x='145.5' y='92' width='56.5' height='32' rx='0'/><text class='c-yazi' x='173.75' y='115' font-size='20' text-anchor='middle'>+</text><rect class='c-cizgi' x='202' y='92' width='56.5' height='32' rx='0'/><text class='c-yazi' x='230.25' y='114' font-size='20' text-anchor='middle'>−</text><rect class='c-cizgi' x='258.5' y='92' width='56.5' height='32' rx='0'/><text class='c-yazi' x='286.75' y='114' font-size='20' text-anchor='middle'>−</text><text class='c-yazi' x='81' y='145' font-size='14' text-anchor='end'>Umay</text><rect class='c-cizgi' x='89' y='124' width='56.5' height='32' rx='0'/><rect class='c-cizgi' x='145.5' y='124' width='56.5' height='32' rx='0'/><text class='c-yazi' x='173.75' y='146' font-size='20' text-anchor='middle'>−</text><rect class='c-cizgi' x='202' y='124' width='56.5' height='32' rx='0'/><text class='c-yazi' x='230.25' y='146' font-size='20' text-anchor='middle'>−</text><rect class='c-cizgi' x='258.5' y='124' width='56.5' height='32' rx='0'/><text class='c-yazi' x='286.75' y='146' font-size='20' text-anchor='middle'>−</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Herkesin çantası farklı renkte. Didem’in çantası ne renktir?",
+    "sik": [
+     "Yeşil",
+     "Beyaz",
+     "Siyah"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Ceyhun’a bak: mor ve siyah gitti, yeşil değil. Beyaz ona kaldı.",
+     "Bilal’e bak: yeşil ve beyaz değil, mor gitti. Siyah ona kaldı."
+    ],
+    "evet": "Evet: Arzu mor, Bilal siyah, Ceyhun beyaz.",
+    "sekil": "<svg viewBox='0 0 320 193'><rect class='c-cizgi' x='6' y='6' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='26' font-size='14' text-anchor='start'>Arzu, Bilal, Ceyhun, Didem</text><rect class='c-cizgi' x='6' y='43' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='63' font-size='14' text-anchor='start'>beyaz, siyah, mor, yeşil</text><rect class='c-cizgi' x='6' y='80' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='100' font-size='14' text-anchor='start'>Arzu’nun çantası mor.</text><rect class='c-cizgi' x='6' y='117' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='137' font-size='14' text-anchor='start'>Bilal’in çantası ne yeşil ne beyaz.</text><rect class='c-cizgi' x='6' y='154' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='174' font-size='14' text-anchor='start'>Ceyhun’un çantası yeşil değil.</text></svg>"
+   }
+  },
+  {
+   "bolum": "Kesin mi, olabilir mi?",
+   "baslik": "Kesin mi, olabilir mi, olamaz mı?",
+   "adim": [
+    {
+     "yaz": "Bazen ipuçları tek bir sıra bırakmaz. Bu bir yanlışlık değil. Sorunun kendisi böyledir."
+    },
+    {
+     "yaz": "Üç kişi kuyrukta: Ayla, Bekir, Canan. Tek ipucu: “Ayla, Bekir’den önce.” Uyan bütün sıralar bunlar.",
+     "sekil": "<svg viewBox='0 0 320 192'><rect class='c-cizgi' x='49' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='84' y='30' font-size='14' text-anchor='middle'>Ayla</text><text class='c-yazi' x='84' y='58' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='125' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='160' y='30' font-size='14' text-anchor='middle'>Bekir</text><text class='c-yazi' x='160' y='58' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='201' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='236' y='30' font-size='14' text-anchor='middle'>Canan</text><text class='c-yazi' x='236' y='58' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='49' y='68' width='70' height='34' rx='5'/><text class='c-yazi' x='84' y='90' font-size='14' text-anchor='middle'>Ayla</text><text class='c-yazi' x='84' y='118' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='125' y='68' width='70' height='34' rx='5'/><text class='c-yazi' x='160' y='90' font-size='14' text-anchor='middle'>Canan</text><text class='c-yazi' x='160' y='118' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='201' y='68' width='70' height='34' rx='5'/><text class='c-yazi' x='236' y='90' font-size='14' text-anchor='middle'>Bekir</text><text class='c-yazi' x='236' y='118' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='49' y='128' width='70' height='34' rx='5'/><text class='c-yazi' x='84' y='150' font-size='14' text-anchor='middle'>Canan</text><text class='c-yazi' x='84' y='178' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='125' y='128' width='70' height='34' rx='5'/><text class='c-yazi' x='160' y='150' font-size='14' text-anchor='middle'>Ayla</text><text class='c-yazi' x='160' y='178' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='201' y='128' width='70' height='34' rx='5'/><text class='c-yazi' x='236' y='150' font-size='14' text-anchor='middle'>Bekir</text><text class='c-yazi' x='236' y='178' font-size='13' text-anchor='middle'>3</text></svg>"
+    },
+    {
+     "yaz": "**Kesin doğru**, sıraların **hepsinde** doğru olandır. “Ayla sonuncu değil.” Üçünde de öyle: kesin."
+    },
+    {
+     "yaz": "**Olabilir**, en az **birinde** doğru olandır. “Canan sonuncu.” İlk sırada öyle: olabilir."
+    },
+    {
+     "yaz": "**Olamaz** ya da **kesinlikle yanlış**, **hiçbirinde** doğru olmayandır. “Ayla üçüncü.” Hiçbirinde yok: olamaz."
+    },
+    {
+     "yaz": "Tuzak: “Ayla birincidir.” kesin mi?",
+     "satir": [
+      "1. sıra: Ayla birinci",
+      "2. sıra: Ayla birinci",
+      "3. sıra: Canan birinci, bozuldu",
+      "kesin değil, yalnız olabilir"
+     ]
+    },
+    {
+     "yaz": "Demek ki bir sözün kesin olmadığını göstermek için **tek bir** ters sıra yeter."
+    }
+   ],
+   "soru": {
+    "kok": "Aynı üç sıraya bak. “Canan ikincidir.” sözü için ne denir?",
+    "sik": [
+     "Kesin doğrudur.",
+     "Olabilir.",
+     "Olamaz."
+    ],
+    "dogru": 1,
+    "neden": [
+     "Birinci sırada Canan üçüncü. Hepsinde doğru değil.",
+     null,
+     "İkinci sırada Canan gerçekten ikinci. En az birinde doğru."
+    ],
+    "evet": "Evet: birinde doğru, ötekilerde değil.",
+    "sekil": "<svg viewBox='0 0 320 192'><rect class='c-cizgi' x='49' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='84' y='30' font-size='14' text-anchor='middle'>Ayla</text><text class='c-yazi' x='84' y='58' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='125' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='160' y='30' font-size='14' text-anchor='middle'>Bekir</text><text class='c-yazi' x='160' y='58' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='201' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='236' y='30' font-size='14' text-anchor='middle'>Canan</text><text class='c-yazi' x='236' y='58' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='49' y='68' width='70' height='34' rx='5'/><text class='c-yazi' x='84' y='90' font-size='14' text-anchor='middle'>Ayla</text><text class='c-yazi' x='84' y='118' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='125' y='68' width='70' height='34' rx='5'/><text class='c-yazi' x='160' y='90' font-size='14' text-anchor='middle'>Canan</text><text class='c-yazi' x='160' y='118' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='201' y='68' width='70' height='34' rx='5'/><text class='c-yazi' x='236' y='90' font-size='14' text-anchor='middle'>Bekir</text><text class='c-yazi' x='236' y='118' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='49' y='128' width='70' height='34' rx='5'/><text class='c-yazi' x='84' y='150' font-size='14' text-anchor='middle'>Canan</text><text class='c-yazi' x='84' y='178' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='125' y='128' width='70' height='34' rx='5'/><text class='c-yazi' x='160' y='150' font-size='14' text-anchor='middle'>Ayla</text><text class='c-yazi' x='160' y='178' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='201' y='128' width='70' height='34' rx='5'/><text class='c-yazi' x='236' y='150' font-size='14' text-anchor='middle'>Bekir</text><text class='c-yazi' x='236' y='178' font-size='13' text-anchor='middle'>3</text></svg>"
+   },
+   "yine": [
+    {
+     "yaz": "Sözü üç sıraya da sor, say.",
+     "satir": [
+      "1. sıra: hayır",
+      "2. sıra: evet",
+      "3. sıra: hayır",
+      "1 evet var: olabilir"
+     ]
+    },
+    {
+     "yaz": "Üç evet olsaydı kesin, hiç evet olmasaydı olamaz derdik."
+    }
+   ],
+   "soru2": {
+    "kok": "Aynı üç sıraya bak. “Bekir birincidir.” sözü için ne denir?",
+    "sik": [
+     "Olabilir.",
+     "Kesin doğrudur.",
+     "Olamaz."
+    ],
+    "dogru": 2,
+    "neden": [
+     "Olabilir demek için en az bir sıra göstermelisin. Bekir hiç birinci mi?",
+     "Kesin için üçünde de doğru olmalı. Birinci kutulara bak.",
+     null
+    ],
+    "evet": "Evet: üç sıranın hiçbirinde Bekir birinci değil.",
+    "sekil": "<svg viewBox='0 0 320 192'><rect class='c-cizgi' x='49' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='84' y='30' font-size='14' text-anchor='middle'>Ayla</text><text class='c-yazi' x='84' y='58' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='125' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='160' y='30' font-size='14' text-anchor='middle'>Bekir</text><text class='c-yazi' x='160' y='58' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='201' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='236' y='30' font-size='14' text-anchor='middle'>Canan</text><text class='c-yazi' x='236' y='58' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='49' y='68' width='70' height='34' rx='5'/><text class='c-yazi' x='84' y='90' font-size='14' text-anchor='middle'>Ayla</text><text class='c-yazi' x='84' y='118' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='125' y='68' width='70' height='34' rx='5'/><text class='c-yazi' x='160' y='90' font-size='14' text-anchor='middle'>Canan</text><text class='c-yazi' x='160' y='118' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='201' y='68' width='70' height='34' rx='5'/><text class='c-yazi' x='236' y='90' font-size='14' text-anchor='middle'>Bekir</text><text class='c-yazi' x='236' y='118' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='49' y='128' width='70' height='34' rx='5'/><text class='c-yazi' x='84' y='150' font-size='14' text-anchor='middle'>Canan</text><text class='c-yazi' x='84' y='178' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='125' y='128' width='70' height='34' rx='5'/><text class='c-yazi' x='160' y='150' font-size='14' text-anchor='middle'>Ayla</text><text class='c-yazi' x='160' y='178' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='201' y='128' width='70' height='34' rx='5'/><text class='c-yazi' x='236' y='150' font-size='14' text-anchor='middle'>Bekir</text><text class='c-yazi' x='236' y='178' font-size='13' text-anchor='middle'>3</text></svg>"
+   }
+  },
+  {
+   "bolum": "Kesin mi, olabilir mi?",
+   "baslik": "Tıkanınca iki yol aç",
+   "adim": [
+    {
+     "yaz": "Bir parça iki yere de sığıyorsa tahmin etme. İki sıra çiz, **ikisini de** sonuna kadar götür."
+    },
+    {
+     "yaz": "Beş gün, beş iş. Ütü çarşamba. Süpürme ile cam bir çift.",
+     "sekil": "<svg viewBox='0 0 320 132'><text class='c-yazi' x='6' y='30' font-size='13' text-anchor='start'>1. yol</text><rect class='c-dolu2' x='70' y='8' width='45.2' height='34' rx='5'/><text class='c-yazi' x='92.6' y='30' font-size='14' text-anchor='middle'>süp.</text><text class='c-yazi' x='92.6' y='58' font-size='13' text-anchor='middle'>Pt</text><rect class='c-dolu2' x='121.2' y='8' width='45.2' height='34' rx='5'/><text class='c-yazi' x='143.8' y='30' font-size='14' text-anchor='middle'>cam</text><text class='c-yazi' x='143.8' y='58' font-size='13' text-anchor='middle'>Sa</text><rect class='c-dolu' x='172.4' y='8' width='45.2' height='34' rx='5'/><text class='c-yazi' x='195' y='30' font-size='14' text-anchor='middle'>ütü</text><text class='c-yazi' x='195' y='58' font-size='13' text-anchor='middle'>Ça</text><rect class='c-cizgi' x='223.6' y='8' width='45.2' height='34' rx='5'/><text class='c-yazi' x='246.2' y='30' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='246.2' y='58' font-size='13' text-anchor='middle'>Pe</text><rect class='c-cizgi' x='274.8' y='8' width='45.2' height='34' rx='5'/><text class='c-yazi' x='297.4' y='30' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='297.4' y='58' font-size='13' text-anchor='middle'>Cu</text><text class='c-yazi' x='6' y='90' font-size='13' text-anchor='start'>2. yol</text><rect class='c-cizgi' x='70' y='68' width='45.2' height='34' rx='5'/><text class='c-yazi' x='92.6' y='90' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='92.6' y='118' font-size='13' text-anchor='middle'>Pt</text><rect class='c-cizgi' x='121.2' y='68' width='45.2' height='34' rx='5'/><text class='c-yazi' x='143.8' y='90' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='143.8' y='118' font-size='13' text-anchor='middle'>Sa</text><rect class='c-dolu' x='172.4' y='68' width='45.2' height='34' rx='5'/><text class='c-yazi' x='195' y='90' font-size='14' text-anchor='middle'>ütü</text><text class='c-yazi' x='195' y='118' font-size='13' text-anchor='middle'>Ça</text><rect class='c-dolu2' x='223.6' y='68' width='45.2' height='34' rx='5'/><text class='c-yazi' x='246.2' y='90' font-size='14' text-anchor='middle'>süp.</text><text class='c-yazi' x='246.2' y='118' font-size='13' text-anchor='middle'>Pe</text><rect class='c-dolu2' x='274.8' y='68' width='45.2' height='34' rx='5'/><text class='c-yazi' x='297.4' y='90' font-size='14' text-anchor='middle'>cam</text><text class='c-yazi' x='297.4' y='118' font-size='13' text-anchor='middle'>Cu</text></svg>"
+    },
+    {
+     "yaz": "Yeni ipucu: “Alışveriş, camdan **sonra**.” Bunu iki yola da sor."
+    },
+    {
+     "yaz": "Hangi yol dayanır?",
+     "satir": [
+      "1. yol: camdan sonra perşembe ve cuma boş, olur",
+      "2. yol: camdan sonra gün yok, olmaz ✗",
+      "2. yol elendi"
+     ]
+    },
+    {
+     "yaz": "Yalnız 1. yol kaldı. Ama perşembe mi alışveriş, cuma mı, belli değil. Beşinci iş yemek de oraya gelecek.",
+     "sekil": "<svg viewBox='0 0 320 150'><rect class='c-dolu2' x='10' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='37.6' y='30' font-size='14' text-anchor='middle'>süp.</text><text class='c-yazi' x='37.6' y='58' font-size='13' text-anchor='middle'>Pt</text><rect class='c-dolu2' x='71.2' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='98.8' y='30' font-size='14' text-anchor='middle'>cam</text><text class='c-yazi' x='98.8' y='58' font-size='13' text-anchor='middle'>Sa</text><rect class='c-dolu' x='132.4' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='160' y='30' font-size='14' text-anchor='middle'>ütü</text><text class='c-yazi' x='160' y='58' font-size='13' text-anchor='middle'>Ça</text><rect class='c-dolu3' x='193.6' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='221.2' y='30' font-size='14' text-anchor='middle'>alışv.</text><text class='c-yazi' x='221.2' y='58' font-size='13' text-anchor='middle'>Pe</text><rect class='c-dolu3' x='254.8' y='8' width='55.2' height='34' rx='5'/><text class='c-yazi' x='282.4' y='30' font-size='14' text-anchor='middle'>yemek</text><text class='c-yazi' x='282.4' y='58' font-size='13' text-anchor='middle'>Cu</text><rect class='c-dolu2' x='10' y='68' width='55.2' height='34' rx='5'/><text class='c-yazi' x='37.6' y='90' font-size='14' text-anchor='middle'>süp.</text><text class='c-yazi' x='37.6' y='118' font-size='13' text-anchor='middle'>Pt</text><rect class='c-dolu2' x='71.2' y='68' width='55.2' height='34' rx='5'/><text class='c-yazi' x='98.8' y='90' font-size='14' text-anchor='middle'>cam</text><text class='c-yazi' x='98.8' y='118' font-size='13' text-anchor='middle'>Sa</text><rect class='c-dolu' x='132.4' y='68' width='55.2' height='34' rx='5'/><text class='c-yazi' x='160' y='90' font-size='14' text-anchor='middle'>ütü</text><text class='c-yazi' x='160' y='118' font-size='13' text-anchor='middle'>Ça</text><rect class='c-dolu3' x='193.6' y='68' width='55.2' height='34' rx='5'/><text class='c-yazi' x='221.2' y='90' font-size='14' text-anchor='middle'>yemek</text><text class='c-yazi' x='221.2' y='118' font-size='13' text-anchor='middle'>Pe</text><rect class='c-dolu3' x='254.8' y='68' width='55.2' height='34' rx='5'/><text class='c-yazi' x='282.4' y='90' font-size='14' text-anchor='middle'>alışv.</text><text class='c-yazi' x='282.4' y='118' font-size='13' text-anchor='middle'>Cu</text><text class='c-yazi' x='160' y='140' font-size='13' text-anchor='middle'>süp. = süpürme · alışv. = alışveriş</text></svg>"
+    },
+    {
+     "yaz": "Kalan sıralarda **ortak** olan kesindir: süpürme, cam ve ütünün günleri. **Değişen** kesin değildir: alışveriş ve yemek."
+    }
+   ],
+   "soru": {
+    "kok": "Kurallara uyan yalnız bu iki sıra kaldı. Hangisi kesindir?",
+    "sik": [
+     "Alp ikincidir.",
+     "Sude birincidir.",
+     "Baha üçüncüdür."
+    ],
+    "dogru": 1,
+    "neden": [
+     "2. yolda Alp üçüncü. İki yolda ortak değil.",
+     null,
+     "2. yolda Baha ikinci. İki yolda ortak değil."
+    ],
+    "evet": "Evet: iki yolda da birinci kutuda Sude var.",
+    "sekil": "<svg viewBox='0 0 320 132'><text class='c-yazi' x='6' y='30' font-size='13' text-anchor='start'>1. yol</text><rect class='c-cizgi' x='70' y='8' width='58' height='34' rx='5'/><text class='c-yazi' x='99' y='30' font-size='14' text-anchor='middle'>Sude</text><text class='c-yazi' x='99' y='58' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='134' y='8' width='58' height='34' rx='5'/><text class='c-yazi' x='163' y='30' font-size='14' text-anchor='middle'>Alp</text><text class='c-yazi' x='163' y='58' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='198' y='8' width='58' height='34' rx='5'/><text class='c-yazi' x='227' y='30' font-size='14' text-anchor='middle'>Baha</text><text class='c-yazi' x='227' y='58' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='262' y='8' width='58' height='34' rx='5'/><text class='c-yazi' x='291' y='30' font-size='14' text-anchor='middle'>Cenk</text><text class='c-yazi' x='291' y='58' font-size='13' text-anchor='middle'>4</text><text class='c-yazi' x='6' y='90' font-size='13' text-anchor='start'>2. yol</text><rect class='c-cizgi' x='70' y='68' width='58' height='34' rx='5'/><text class='c-yazi' x='99' y='90' font-size='14' text-anchor='middle'>Sude</text><text class='c-yazi' x='99' y='118' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='134' y='68' width='58' height='34' rx='5'/><text class='c-yazi' x='163' y='90' font-size='14' text-anchor='middle'>Baha</text><text class='c-yazi' x='163' y='118' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='198' y='68' width='58' height='34' rx='5'/><text class='c-yazi' x='227' y='90' font-size='14' text-anchor='middle'>Alp</text><text class='c-yazi' x='227' y='118' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='262' y='68' width='58' height='34' rx='5'/><text class='c-yazi' x='291' y='90' font-size='14' text-anchor='middle'>Cenk</text><text class='c-yazi' x='291' y='118' font-size='13' text-anchor='middle'>4</text></svg>"
+   },
+   "yine": [
+    {
+     "yaz": "İki sırayı üst üste koy, ışığa tut. **Aynı yerde aynı ad** görünen kutular kesindir. Üst üste binmeyenler kesin değildir.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-dolu3' x='11' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='46' y='30' font-size='14' text-anchor='middle'>Sude</text><text class='c-yazi' x='46' y='58' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='87' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='122' y='30' font-size='14' text-anchor='middle'>?</text><text class='c-yazi' x='122' y='58' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='163' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='198' y='30' font-size='14' text-anchor='middle'>?</text><text class='c-yazi' x='198' y='58' font-size='13' text-anchor='middle'>3</text><rect class='c-dolu3' x='239' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='274' y='30' font-size='14' text-anchor='middle'>Cenk</text><text class='c-yazi' x='274' y='58' font-size='13' text-anchor='middle'>4</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Kurallara uyan yalnız bu iki sıra kaldı. Hangisi kesindir?",
+    "sik": [
+     "Mavi birincidir.",
+     "Yeşil üçüncüdür.",
+     "Sarı ikincidir."
+    ],
+    "dogru": 2,
+    "neden": [
+     "2. yolda birinci yeşil. İki yolda ortak değil.",
+     "2. yolda yeşil birinci. İki yolda ortak değil.",
+     null
+    ],
+    "evet": "Evet: iki yolda da ikinci kutu sarı.",
+    "sekil": "<svg viewBox='0 0 320 132'><text class='c-yazi' x='6' y='30' font-size='13' text-anchor='start'>1. yol</text><rect class='c-cizgi' x='70' y='8' width='58' height='34' rx='5'/><text class='c-yazi' x='99' y='30' font-size='14' text-anchor='middle'>mavi</text><text class='c-yazi' x='99' y='58' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='134' y='8' width='58' height='34' rx='5'/><text class='c-yazi' x='163' y='30' font-size='14' text-anchor='middle'>sarı</text><text class='c-yazi' x='163' y='58' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='198' y='8' width='58' height='34' rx='5'/><text class='c-yazi' x='227' y='30' font-size='14' text-anchor='middle'>yeşil</text><text class='c-yazi' x='227' y='58' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='262' y='8' width='58' height='34' rx='5'/><text class='c-yazi' x='291' y='30' font-size='14' text-anchor='middle'>mor</text><text class='c-yazi' x='291' y='58' font-size='13' text-anchor='middle'>4</text><text class='c-yazi' x='6' y='90' font-size='13' text-anchor='start'>2. yol</text><rect class='c-cizgi' x='70' y='68' width='58' height='34' rx='5'/><text class='c-yazi' x='99' y='90' font-size='14' text-anchor='middle'>yeşil</text><text class='c-yazi' x='99' y='118' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='134' y='68' width='58' height='34' rx='5'/><text class='c-yazi' x='163' y='90' font-size='14' text-anchor='middle'>sarı</text><text class='c-yazi' x='163' y='118' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='198' y='68' width='58' height='34' rx='5'/><text class='c-yazi' x='227' y='90' font-size='14' text-anchor='middle'>mavi</text><text class='c-yazi' x='227' y='118' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='262' y='68' width='58' height='34' rx='5'/><text class='c-yazi' x='291' y='90' font-size='14' text-anchor='middle'>mor</text><text class='c-yazi' x='291' y='118' font-size='13' text-anchor='middle'>4</text></svg>"
+   }
+  },
+  {
+   "bolum": "Kesin mi, olabilir mi?",
+   "baslik": "Şıkları kurala vur",
+   "adim": [
+    {
+     "yaz": "“Hangi sıra kurallara **uyar**?” sorusunda kendin sıra kurma. Hazır sıralar şıklarda duruyor. Kuralı al, uymayanı çiz."
+    },
+    {
+     "yaz": "İki kural ve üç sıra var.",
+     "sekil": "<svg viewBox='0 0 320 193'><rect class='c-cizgi' x='6' y='6' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='26' font-size='14' text-anchor='start'>Kural: Fırına, kasaptan önce gidilecek.</text><rect class='c-cizgi' x='6' y='43' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='63' font-size='14' text-anchor='start'>Kural: Manav ne ilk ne son durak.</text><rect class='c-cizgi' x='6' y='80' width='308' height='31' rx='5'/><text class='c-yazi' x='24' y='100.5' font-size='14' text-anchor='middle'>1</text><text class='c-yazi' x='42' y='100' font-size='14' text-anchor='start'>manav, fırın, kasap</text><rect class='c-cizgi' x='6' y='117' width='308' height='31' rx='5'/><text class='c-yazi' x='24' y='137.5' font-size='14' text-anchor='middle'>2</text><text class='c-yazi' x='42' y='137' font-size='14' text-anchor='start'>fırın, manav, kasap</text><rect class='c-cizgi' x='6' y='154' width='308' height='31' rx='5'/><text class='c-yazi' x='24' y='174.5' font-size='14' text-anchor='middle'>3</text><text class='c-yazi' x='42' y='174' font-size='14' text-anchor='start'>kasap, manav, fırın</text></svg>"
+    },
+    {
+     "yaz": "**İlk kural:** fırın, kasaptan önce.",
+     "satir": [
+      "1: fırın önce, kalır",
+      "2: fırın önce, kalır",
+      "3: kasap önce, ✗"
+     ]
+    },
+    {
+     "yaz": "**İkinci kural:** manav ne ilk ne son.",
+     "satir": [
+      "1: manav ilk, ✗",
+      "2: manav ortada, kalır",
+      "cevap: fırın, manav, kasap"
+     ]
+    },
+    {
+     "yaz": "1 numara ilk kurala uyuyordu. Orada durup seçseydin yanılırdın. **Bütün** kuralları bitirmeden seçme."
+    },
+    {
+     "yaz": "Bir de şu soru var: “Hangi bilgi eklenirse sıra **tek** kalır?” Her şıktaki bilgiyi sırayla ekle, kaç sıra kaldığını say. **Bir** kalan cevaptır."
+    }
+   ],
+   "soru": {
+    "kok": "Hangi sıra kurallara uyar?",
+    "sik": [
+     "un, süt, yumurta",
+     "süt, yumurta, un",
+     "süt, un, yumurta"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Un, sütten önce yazılmış. İlk kurala uymuyor.",
+     "İlk kurala uyuyor ama yumurta sonda değil.",
+     null
+    ],
+    "evet": "Evet: süt undan önce, yumurta sonda.",
+    "sekil": "<svg viewBox='0 0 320 82'><rect class='c-cizgi' x='6' y='6' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='26' font-size='14' text-anchor='start'>Kural: Süt, undan önce konur.</text><rect class='c-cizgi' x='6' y='43' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='63' font-size='14' text-anchor='start'>Kural: Yumurta en son konur.</text></svg>"
+   },
+   "yine": [
+    {
+     "yaz": "Kuralı bir elek gibi düşün. Üç sırayı ilk elekten geçir. Kalanı ikinci elekten geçir. En son elekte kalan cevaptır."
+    },
+    {
+     "yaz": "Elekler:",
+     "satir": [
+      "süt undan önce: iki sıra kaldı",
+      "yumurta sonda: tek sıra kaldı"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Hangi sıra kurallara uyar?",
+    "sik": [
+     "kale, göl, müze",
+     "müze, göl, kale",
+     "göl, müze, kale"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Müze, kaleden önce yazılmış. İlk kurala uymuyor.",
+     "Göl ilk durak olmuş. İkinci kurala uymuyor."
+    ],
+    "evet": "Evet: kale müzeden önce, göl ortada.",
+    "sekil": "<svg viewBox='0 0 320 82'><rect class='c-cizgi' x='6' y='6' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='26' font-size='14' text-anchor='start'>Kural: Kaleye, müzeden önce gidilir.</text><rect class='c-cizgi' x='6' y='43' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='63' font-size='14' text-anchor='start'>Kural: Göl ilk durak değildir.</text></svg>"
+   }
+  },
+  {
+   "bolum": "Kesin mi, olabilir mi?",
+   "baslik": "Gruplara ayırmak",
+   "adim": [
+    {
+     "yaz": "Bazı sorularda kişiler sıraya değil **gruplara** ayrılır: masalar, çadırlar, takımlar. Her grup için yer sayısı kadar kutu çiz."
+    },
+    {
+     "yaz": "Beş kişi var: Ela, Fikri, Gaye, Hakan, Işıl. Büyük masa üç, küçük masa iki kişilik.",
+     "sekil": "<svg viewBox='0 0 320 96'><text class='c-yazi' x='6' y='30' font-size='13' text-anchor='start'>büyük</text><rect class='c-cizgi' x='84' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='119' y='30' font-size='14' text-anchor='middle'></text><rect class='c-cizgi' x='160' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='195' y='30' font-size='14' text-anchor='middle'></text><rect class='c-cizgi' x='236' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='271' y='30' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='6' y='72' font-size='13' text-anchor='start'>küçük</text><rect class='c-cizgi' x='122' y='50' width='70' height='34' rx='5'/><text class='c-yazi' x='157' y='72' font-size='14' text-anchor='middle'></text><rect class='c-cizgi' x='198' y='50' width='70' height='34' rx='5'/><text class='c-yazi' x='233' y='72' font-size='14' text-anchor='middle'></text></svg>"
+    },
+    {
+     "yaz": "İki kural: “Ela ile Fikri **aynı** masada.” “Gaye ile Hakan **ayrı** masalarda.”"
+    },
+    {
+     "yaz": "Ela ile Fikri küçük masada olsun.",
+     "satir": [
+      "küçük masa doldu",
+      "Gaye ile Hakan büyük masada buluşur",
+      "ama ayrı olmalılar ✗"
+     ]
+    },
+    {
+     "yaz": "Öyleyse büyük masadalar.",
+     "satir": [
+      "büyük: Ela, Fikri, bir yer kaldı",
+      "o yere Gaye ya da Hakan gelir",
+      "küçük: öteki ve Işıl"
+     ]
+    },
+    {
+     "yaz": "Gaye ile Hakan’ın yeri değişebilir. Ama Işıl’ın yeri **kesin**: küçük masa.",
+     "sekil": "<svg viewBox='0 0 320 114'><text class='c-yazi' x='6' y='30' font-size='13' text-anchor='start'>büyük</text><rect class='c-dolu2' x='84' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='119' y='30' font-size='14' text-anchor='middle'>Ela</text><rect class='c-dolu2' x='160' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='195' y='30' font-size='14' text-anchor='middle'>Fikri</text><rect class='c-cizgi' x='236' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='271' y='30' font-size='14' text-anchor='middle'>G/H</text><text class='c-yazi' x='6' y='72' font-size='13' text-anchor='start'>küçük</text><rect class='c-cizgi' x='122' y='50' width='70' height='34' rx='5'/><text class='c-yazi' x='157' y='72' font-size='14' text-anchor='middle'>G/H</text><rect class='c-dolu3' x='198' y='50' width='70' height='34' rx='5'/><text class='c-yazi' x='233' y='72' font-size='14' text-anchor='middle'>Işıl</text><text class='c-yazi' x='160' y='104' font-size='13' text-anchor='middle'>G/H: Gaye ya da Hakan</text></svg>"
+    },
+    {
+     "yaz": "Akılda kalsın: **ayrı** olan iki kişi her gruptan **birer yer** alır. Yerleri sayarken onları düş."
+    }
+   ],
+   "soru": {
+    "kok": "Nil, Oya, Pars, Rana ikişer kişilik iki odada. Nil ile Pars aynı odada. Oya kiminledir?",
+    "sik": [
+     "Nil",
+     "Rana",
+     "Pars"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Nil’in odası Pars ile doldu.",
+     null,
+     "Pars’ın odası Nil ile doldu."
+    ],
+    "evet": "Evet: bir oda doldu, öbürüne Oya ile Rana kaldı."
+   },
+   "yine": [
+    {
+     "yaz": "Odaları çiz, dolanı kapat.",
+     "sekil": "<svg viewBox='0 0 320 96'><text class='c-yazi' x='6' y='30' font-size='13' text-anchor='start'>1. oda</text><rect class='c-dolu2' x='122' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='157' y='30' font-size='14' text-anchor='middle'>Nil</text><rect class='c-dolu2' x='198' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='233' y='30' font-size='14' text-anchor='middle'>Pars</text><text class='c-yazi' x='6' y='72' font-size='13' text-anchor='start'>2. oda</text><rect class='c-cizgi' x='122' y='50' width='70' height='34' rx='5'/><text class='c-yazi' x='157' y='72' font-size='14' text-anchor='middle'>?</text><rect class='c-cizgi' x='198' y='50' width='70' height='34' rx='5'/><text class='c-yazi' x='233' y='72' font-size='14' text-anchor='middle'>?</text></svg>"
+    },
+    {
+     "yaz": "Adı yazılmayan iki kişi ikinci odaya kalır."
+    }
+   ],
+   "soru2": {
+    "kok": "Sude, Tan, Ufuk, Vera ikişer kişilik iki çadırda. Tan ile Sude ayrı. Tan ile Ufuk da ayrı. Tan kiminledir?",
+    "sik": [
+     "Sude",
+     "Ufuk",
+     "Vera"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Tan ile Sude’nin ayrı olduğu yazıyor.",
+     "Tan ile Ufuk’un ayrı olduğu yazıyor.",
+     null
+    ],
+    "evet": "Evet: iki kişi elendi, Vera kaldı."
+   }
+  },
+  {
+   "bolum": "Kurallar, düzenekler ve sınav",
+   "baslik": "“-se, -sa” kuralı tek yönlüdür",
+   "adim": [
+    {
+     "yaz": "Kural: “Yağmur yağarsa maç iptal edilir.” Bunu bir okla yaz. Ok, **nedenden sonuca** gider.",
+     "sekil": "<svg viewBox='0 0 320 56'><rect class='c-dolu' x='30' y='12' width='100' height='32' rx='5'/><text class='c-yazi' x='80' y='33' font-size='14' text-anchor='middle'>yağmur</text><line class='c-cizgi' x1='134' y1='28' x2='184' y2='28'/><path class='c-cizgi' d='M176.1 23.7 L184 28 L176.1 32.3'/><rect class='c-dolu2' x='190' y='12' width='100' height='32' rx='5'/><text class='c-yazi' x='240' y='33' font-size='14' text-anchor='middle'>maç iptal</text></svg>"
+    },
+    {
+     "yaz": "Yağmur yağdı. Maç ne oldu? İptal. Ok yönünde gidersen sonuç **kesindir**."
+    },
+    {
+     "yaz": "Şimdi tersinden: Maç iptal edildi. Yağmur mu yağdı? **Kesin değil.** Belki hakem gelmedi, belki saha bozuldu. Kural bunlardan söz etmiyor."
+    },
+    {
+     "yaz": "Yağmur yağmadı. Maç yapıldı mı? Yine **kesin değil.** Başka bir nedenle iptal edilmiş olabilir."
+    },
+    {
+     "yaz": "Demek ki oku ters çevirme.",
+     "satir": [
+      "yağmur var → iptal: kesin",
+      "iptal → yağmur var: kesin değil",
+      "yağmur yok → maç var: kesin değil"
+     ]
+    },
+    {
+     "yaz": "Çok düşülen tuzak budur. Kural bir nedeni söyler, “**tek neden bu**” demez."
+    }
+   ],
+   "soru": {
+    "kok": "Kural: “Zil çalarsa herkes sınıfa girer.” Şu an herkes sınıfta. Ne söylenir?",
+    "sik": [
+     "Zil kesin çalmıştır.",
+     "Zilin çaldığı kesin değildir.",
+     "Zil kesin çalmamıştır."
+    ],
+    "dogru": 1,
+    "neden": [
+     "Oku ters çevirmek bu. Öğretmen çağırdığı için de girmiş olabilirler.",
+     null,
+     "Çalmış da olabilir. Elimizde bunu söyleyen bilgi yok."
+    ],
+    "evet": "Evet: sınıfa başka nedenle de girilmiş olabilir."
+   },
+   "yine": [
+    {
+     "yaz": "Tek yönlü bir sokak düşün. Zilden sınıfa gidilir, sınıftan zile dönülmez.",
+     "sekil": "<svg viewBox='0 0 320 56'><rect class='c-dolu' x='30' y='12' width='100' height='32' rx='5'/><text class='c-yazi' x='80' y='33' font-size='14' text-anchor='middle'>zil çaldı</text><line class='c-cizgi' x1='134' y1='28' x2='184' y2='28'/><path class='c-cizgi' d='M176.1 23.7 L184 28 L176.1 32.3'/><rect class='c-dolu2' x='190' y='12' width='100' height='32' rx='5'/><text class='c-yazi' x='240' y='33' font-size='14' text-anchor='middle'>sınıftalar</text></svg>"
+    },
+    {
+     "yaz": "Başka sokaklar da sınıfa çıkabilir: soğuk hava, bir duyuru, öğretmenin çağırması."
+    }
+   ],
+   "soru2": {
+    "kok": "Kural: “Kapı açılırsa lamba yanar.” Kapı açılmadı. Lamba için ne söylenir?",
+    "sik": [
+     "Kesin yanmıyordur.",
+     "Kesin yanıyordur.",
+     "Yanıp yanmadığı kesin değildir."
+    ],
+    "dogru": 2,
+    "neden": [
+     "Kural yalnız kapının açılmasını söylüyor. Biri düğmeye de basmış olabilir.",
+     "Kapı açılmamış. Lambayı yakan kesin bir bilgi yok.",
+     null
+    ],
+    "evet": "Evet: lamba başka yolla da yanabilir."
+   }
+  },
+  {
+   "bolum": "Kurallar, düzenekler ve sınav",
+   "baslik": "Kuralın kesin olan öbür yüzü",
+   "adim": [
+    {
+     "yaz": "Oku ters çeviremeyiz dedik. Ama kuraldan çıkan **ikinci bir kesin bilgi** daha var."
+    },
+    {
+     "yaz": "Kural yine aynı: “Yağmur yağarsa maç iptal edilir.” Bu kez maç **iptal edilmedi**, oynandı."
+    },
+    {
+     "yaz": "Yağmur yağmış olabilir mi?",
+     "satir": [
+      "yağsaydı maç iptal olurdu",
+      "ama maç oynandı",
+      "demek ki yağmur yağmadı: kesin"
+     ]
+    },
+    {
+     "yaz": "Kısası: **sonuç yoksa neden de yoktur**.",
+     "sekil": "<svg viewBox='0 0 320 162'><rect class='c-dolu' x='10' y='6' width='105' height='30' rx='0'/><text class='c-yazi' x='62.5' y='26.5' font-size='14' text-anchor='middle'>bildiğim</text><rect class='c-dolu' x='115' y='6' width='105' height='30' rx='0'/><text class='c-yazi' x='167.5' y='26.5' font-size='14' text-anchor='middle'>bulduğum</text><rect class='c-dolu' x='220' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='265' y='26.5' font-size='14' text-anchor='middle'></text><rect class='c-cizgi' x='10' y='36' width='105' height='30' rx='0'/><text class='c-yazi' x='62.5' y='56.5' font-size='14' text-anchor='middle'>yağmur var</text><rect class='c-cizgi' x='115' y='36' width='105' height='30' rx='0'/><text class='c-yazi' x='167.5' y='56.5' font-size='14' text-anchor='middle'>iptal</text><rect class='c-cizgi' x='220' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='265' y='56.5' font-size='14' text-anchor='middle'>kesin</text><rect class='c-cizgi' x='10' y='66' width='105' height='30' rx='0'/><text class='c-yazi' x='62.5' y='86.5' font-size='14' text-anchor='middle'>iptal yok</text><rect class='c-cizgi' x='115' y='66' width='105' height='30' rx='0'/><text class='c-yazi' x='167.5' y='86.5' font-size='14' text-anchor='middle'>yağmur yok</text><rect class='c-cizgi' x='220' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='265' y='86.5' font-size='14' text-anchor='middle'>kesin</text><rect class='c-cizgi' x='10' y='96' width='105' height='30' rx='0'/><text class='c-yazi' x='62.5' y='116.5' font-size='14' text-anchor='middle'>iptal</text><rect class='c-cizgi' x='115' y='96' width='105' height='30' rx='0'/><text class='c-yazi' x='167.5' y='116.5' font-size='14' text-anchor='middle'>yağmur ?</text><rect class='c-cizgi' x='220' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='265' y='116.5' font-size='14' text-anchor='middle'>bilinmez</text><rect class='c-cizgi' x='10' y='126' width='105' height='30' rx='0'/><text class='c-yazi' x='62.5' y='146.5' font-size='14' text-anchor='middle'>yağmur yok</text><rect class='c-cizgi' x='115' y='126' width='105' height='30' rx='0'/><text class='c-yazi' x='167.5' y='146.5' font-size='14' text-anchor='middle'>maç ?</text><rect class='c-cizgi' x='220' y='126' width='90' height='30' rx='0'/><text class='c-yazi' x='265' y='146.5' font-size='14' text-anchor='middle'>bilinmez</text></svg>"
+    },
+    {
+     "yaz": "Kural “-se” ile yazılmayabilir. “Kartı olmayan içeri giremez.” aynı kuraldır: kart **yoksa** giriş yok. İçeride birini gördün: kartı **vardır**."
+    },
+    {
+     "yaz": "Kartı olan herkes içeride midir? Hayır. Kartı vardır ama gelmemiş olabilir."
+    },
+    {
+     "yaz": "Kurallar **zincir** de olabilir.",
+     "satir": [
+      "su kesilirse motor durur",
+      "motor durursa lamba yanar",
+      "lamba yanmıyor → motor durmamış",
+      "motor durmamış → su kesilmemiş"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Kural: “Fırın yanarsa baca tüter.” Baca tütmüyor. Ne söylenir?",
+    "sik": [
+     "Fırın kesin yanmıyordur.",
+     "Fırının yandığı kesindir.",
+     "Bir şey söylenemez."
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Yansaydı baca tüterdi. Baca tütmüyor.",
+     "Söylenir. Fırın yanıyor olsaydı ne görürdük?"
+    ],
+    "evet": "Evet: sonuç yok, demek ki neden de yok."
+   },
+   "yine": [
+    {
+     "yaz": "“Fırın yanıyor” diye varsay. O zaman baca tütmeli. Pencereden bak: tütmüyor. Varsayımın bozuldu. Demek ki fırın yanmıyor.",
+     "sekil": "<svg viewBox='0 0 320 56'><rect class='c-dolu' x='30' y='12' width='100' height='32' rx='5'/><text class='c-yazi' x='80' y='33' font-size='14' text-anchor='middle'>fırın yanar</text><line class='c-cizgi' x1='134' y1='28' x2='184' y2='28'/><path class='c-cizgi' d='M176.1 23.7 L184 28 L176.1 32.3'/><rect class='c-dolu2' x='190' y='12' width='100' height='32' rx='5'/><text class='c-yazi' x='240' y='33' font-size='14' text-anchor='middle'>baca tüter</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Kural: “Adı listede olmayan geziye katılamaz.” Mina geziye katıldı. Ne söylenir?",
+    "sik": [
+     "Mina’nın adı listede değildir.",
+     "Mina’nın adı kesin listededir.",
+     "Listedeki herkes geziye katılmıştır."
+    ],
+    "dogru": 1,
+    "neden": [
+     "Listede olmasaydı katılamazdı. Oysa katılmış.",
+     null,
+     "Kural bunu demiyor. Listede olup gelmeyen de olabilir."
+    ],
+    "evet": "Evet: katıldığına göre adı listede."
+   }
+  },
+  {
+   "bolum": "Kurallar, düzenekler ve sınav",
+   "baslik": "Şifre: kuralı sırayla uygula",
+   "adim": [
+    {
+     "yaz": "Şifre sorusunda bir kural verilir. Örnek: “Her harfin yerine alfabede **hemen sonra** geleni yaz.”"
+    },
+    {
+     "yaz": "Alfabemizde 29 harf var. **Ç, Ğ, I ile İ, Ö, Ş, Ü** sık atlanır. Alfabeyi kâğıdın kenarına yaz.",
+     "sekil": "<svg viewBox='0 0 320 92'><text class='c-yazi' x='20' y='28' font-size='15' text-anchor='middle'>A</text><text class='c-yazi' x='40' y='28' font-size='15' text-anchor='middle'>B</text><text class='c-yazi' x='60' y='28' font-size='15' text-anchor='middle'>C</text><text class='c-yazi' x='80' y='28' font-size='15' text-anchor='middle'>Ç</text><text class='c-yazi' x='100' y='28' font-size='15' text-anchor='middle'>D</text><text class='c-yazi' x='120' y='28' font-size='15' text-anchor='middle'>E</text><text class='c-yazi' x='140' y='28' font-size='15' text-anchor='middle'>F</text><text class='c-yazi' x='160' y='28' font-size='15' text-anchor='middle'>G</text><text class='c-yazi' x='180' y='28' font-size='15' text-anchor='middle'>Ğ</text><text class='c-yazi' x='200' y='28' font-size='15' text-anchor='middle'>H</text><text class='c-yazi' x='220' y='28' font-size='15' text-anchor='middle'>I</text><text class='c-yazi' x='240' y='28' font-size='15' text-anchor='middle'>İ</text><text class='c-yazi' x='260' y='28' font-size='15' text-anchor='middle'>J</text><text class='c-yazi' x='280' y='28' font-size='15' text-anchor='middle'>K</text><text class='c-yazi' x='300' y='28' font-size='15' text-anchor='middle'>L</text><text class='c-yazi' x='20' y='62' font-size='15' text-anchor='middle'>M</text><text class='c-yazi' x='40' y='62' font-size='15' text-anchor='middle'>N</text><text class='c-yazi' x='60' y='62' font-size='15' text-anchor='middle'>O</text><text class='c-yazi' x='80' y='62' font-size='15' text-anchor='middle'>Ö</text><text class='c-yazi' x='100' y='62' font-size='15' text-anchor='middle'>P</text><text class='c-yazi' x='120' y='62' font-size='15' text-anchor='middle'>R</text><text class='c-yazi' x='140' y='62' font-size='15' text-anchor='middle'>S</text><text class='c-yazi' x='160' y='62' font-size='15' text-anchor='middle'>Ş</text><text class='c-yazi' x='180' y='62' font-size='15' text-anchor='middle'>T</text><text class='c-yazi' x='200' y='62' font-size='15' text-anchor='middle'>U</text><text class='c-yazi' x='220' y='62' font-size='15' text-anchor='middle'>Ü</text><text class='c-yazi' x='240' y='62' font-size='15' text-anchor='middle'>V</text><text class='c-yazi' x='260' y='62' font-size='15' text-anchor='middle'>Y</text><text class='c-yazi' x='280' y='62' font-size='15' text-anchor='middle'>Z</text><text class='c-yazi' x='160' y='86' font-size='13' text-anchor='middle'>29 harf, soldan sağa</text></svg>"
+    },
+    {
+     "yaz": "KEDİ sözcüğünü şifreleyelim.",
+     "satir": [
+      "K → L",
+      "E → F",
+      "D → E",
+      "İ → J",
+      "şifre: LFEJ"
+     ]
+    },
+    {
+     "yaz": "Kural **iki adımlıysa** sıra önemlidir. “Önce tersten yaz, sonra harfleri bir ileri al.”"
+    },
+    {
+     "yaz": "EV sözcüğü:",
+     "satir": [
+      "önce ters: VE",
+      "V → Y, E → F",
+      "şifre: YF"
+     ]
+    },
+    {
+     "yaz": "Kuralda “harf sayısı **çift ise**… **tek ise**…” varsa önce harfleri say. Hangi yolu izleyeceğin buna bağlı."
+    },
+    {
+     "yaz": "Şifreyi **geri çözmek** için son işten başla. Bir ileri alınmışsa bir geri al, ters yazılmışsa yeniden ters çevir."
+    }
+   ],
+   "soru": {
+    "kok": "Her harfin yerine hemen sonraki yazılıyor. SU sözcüğünün şifresi nedir?",
+    "sik": [
+     "TÜ",
+     "RT",
+     "ŞÜ"
+    ],
+    "dogru": 2,
+    "neden": [
+     "S’den sonra T değil, arada Ş var.",
+     "Harfler geriye alınmış. Kural “sonra gelen” diyor.",
+     null
+    ],
+    "evet": "Evet: S → Ş, U → Ü."
+   },
+   "yine": [
+    {
+     "yaz": "Alfabeyi parmağınla izle. S’nin üstünde dur, bir adım sağa git.",
+     "sekil": "<svg viewBox='0 0 320 54'><rect class='c-cizgi' x='63' y='8' width='44' height='34' rx='5'/><text class='c-yazi' x='85' y='30' font-size='14' text-anchor='middle'>R</text><rect class='c-dolu2' x='113' y='8' width='44' height='34' rx='5'/><text class='c-yazi' x='135' y='30' font-size='14' text-anchor='middle'>S</text><rect class='c-dolu3' x='163' y='8' width='44' height='34' rx='5'/><text class='c-yazi' x='185' y='30' font-size='14' text-anchor='middle'>Ş</text><rect class='c-cizgi' x='213' y='8' width='44' height='34' rx='5'/><text class='c-yazi' x='235' y='30' font-size='14' text-anchor='middle'>T</text></svg>"
+    },
+    {
+     "yaz": "Şimdi U: T, U, Ü. Bir adım sağda Ü var."
+    }
+   ],
+   "soru2": {
+    "kok": "Her harfin yerine hemen sonraki yazılıyor. ÇAY sözcüğünün şifresi nedir?",
+    "sik": [
+     "DBZ",
+     "ÇBZ",
+     "DBY"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "İlk harf değişmemiş. Ç’den sonra D gelir.",
+     "Son harf değişmemiş. Y’den sonra Z gelir."
+    ],
+    "evet": "Evet: Ç → D, A → B, Y → Z."
+   }
+  },
+  {
+   "bolum": "Kurallar, düzenekler ve sınav",
+   "baslik": "Her adımda durumu yeniden yaz",
+   "adim": [
+    {
+     "yaz": "Bazı sorularda bir düzenek adım adım değişir. Aklında tutma. **Her adımdan sonra** son durumu yaz."
+    },
+    {
+     "yaz": "Üç lamba, iki düğme var. **1. düğme** 1 ve 2 numaralı lambaları değiştirir. **2. düğme** 2 ve 3 numaralı lambaları değiştirir."
+    },
+    {
+     "yaz": "“**Değiştirir**” demek şu: Yanan söner, sönük olan yanar. Başta hepsi sönük. Önce 1’e, sonra 2’ye basıldı.",
+     "sekil": "<svg viewBox='0 0 320 146'><text class='c-yazi' x='8' y='31' font-size='13' text-anchor='start'>başta</text><circle class='c-cizgi' cx='170' cy='26' r='15'/><text class='c-yazi' x='170' y='31' font-size='13' text-anchor='middle'>1</text><circle class='c-cizgi' cx='222' cy='26' r='15'/><text class='c-yazi' x='222' y='31' font-size='13' text-anchor='middle'>2</text><circle class='c-cizgi' cx='274' cy='26' r='15'/><text class='c-yazi' x='274' y='31' font-size='13' text-anchor='middle'>3</text><text class='c-yazi' x='8' y='77' font-size='13' text-anchor='start'>1’e basıldı</text><circle class='c-dolu2' cx='170' cy='72' r='15'/><text class='c-yazi' x='170' y='77' font-size='13' text-anchor='middle'>1</text><circle class='c-dolu2' cx='222' cy='72' r='15'/><text class='c-yazi' x='222' y='77' font-size='13' text-anchor='middle'>2</text><circle class='c-cizgi' cx='274' cy='72' r='15'/><text class='c-yazi' x='274' y='77' font-size='13' text-anchor='middle'>3</text><text class='c-yazi' x='8' y='123' font-size='13' text-anchor='start'>2’ye basıldı</text><circle class='c-dolu2' cx='170' cy='118' r='15'/><text class='c-yazi' x='170' y='123' font-size='13' text-anchor='middle'>1</text><circle class='c-cizgi' cx='222' cy='118' r='15'/><text class='c-yazi' x='222' y='123' font-size='13' text-anchor='middle'>2</text><circle class='c-dolu2' cx='274' cy='118' r='15'/><text class='c-yazi' x='274' y='123' font-size='13' text-anchor='middle'>3</text></svg>"
+    },
+    {
+     "yaz": "İkinci basışta 2 numaralı lamba **söndü**. Çünkü yanıyordu. En çok burada yanılınır."
+    },
+    {
+     "yaz": "Aynı düğmeye iki kez basarsan?",
+     "satir": [
+      "sönük → yanar",
+      "yanar → söner",
+      "başa döndün"
+     ]
+    },
+    {
+     "yaz": "Çarklarda da böyledir. Birbirine **değen** iki çark ters döner. Üçüncü çark yeniden ilkinin yönüne döner. Her çarkın üstüne yönünü ok ile yaz.",
+     "sekil": "<svg viewBox='0 0 320 96'><circle class='c-dolu' cx='80' cy='44' r='38'/><text class='c-yazi' x='80' y='40' font-size='15' text-anchor='middle'>1</text><text class='c-yazi' x='80' y='60' font-size='13' text-anchor='middle'>sağa</text><circle class='c-dolu2' cx='160' cy='44' r='38'/><text class='c-yazi' x='160' y='40' font-size='15' text-anchor='middle'>2</text><text class='c-yazi' x='160' y='60' font-size='13' text-anchor='middle'>sola</text><circle class='c-dolu' cx='240' cy='44' r='38'/><text class='c-yazi' x='240' y='40' font-size='15' text-anchor='middle'>3</text><text class='c-yazi' x='240' y='60' font-size='13' text-anchor='middle'>sağa</text></svg>"
+    }
+   ],
+   "soru": {
+    "kok": "Lambalar sönük. Yalnız 1. düğmeye iki kez basıldı. Hangi lambalar yanar?",
+    "sik": [
+     "1 ve 2",
+     "2 ve 3",
+     "Hiçbiri"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Bu, ilk basıştan sonraki durum. Bir basış daha var.",
+     "2 ve 3’ü ikinci düğme değiştirir. Ona basılmadı.",
+     null
+    ],
+    "evet": "Evet: ilkinde yandı, ikincisinde söndü."
+   },
+   "yine": [
+    {
+     "yaz": "Çocuk odasının ışığını düşün. Düğmeye bastın yandı. Bir daha bastın söndü. İki basış, başa dönmek demek.",
+     "sekil": "<svg viewBox='0 0 320 146'><text class='c-yazi' x='8' y='31' font-size='13' text-anchor='start'>başta</text><circle class='c-cizgi' cx='170' cy='26' r='15'/><text class='c-yazi' x='170' y='31' font-size='13' text-anchor='middle'>1</text><circle class='c-cizgi' cx='222' cy='26' r='15'/><text class='c-yazi' x='222' y='31' font-size='13' text-anchor='middle'>2</text><circle class='c-cizgi' cx='274' cy='26' r='15'/><text class='c-yazi' x='274' y='31' font-size='13' text-anchor='middle'>3</text><text class='c-yazi' x='8' y='77' font-size='13' text-anchor='start'>1. basış</text><circle class='c-dolu2' cx='170' cy='72' r='15'/><text class='c-yazi' x='170' y='77' font-size='13' text-anchor='middle'>1</text><circle class='c-dolu2' cx='222' cy='72' r='15'/><text class='c-yazi' x='222' y='77' font-size='13' text-anchor='middle'>2</text><circle class='c-cizgi' cx='274' cy='72' r='15'/><text class='c-yazi' x='274' y='77' font-size='13' text-anchor='middle'>3</text><text class='c-yazi' x='8' y='123' font-size='13' text-anchor='start'>2. basış</text><circle class='c-cizgi' cx='170' cy='118' r='15'/><text class='c-yazi' x='170' y='123' font-size='13' text-anchor='middle'>1</text><circle class='c-cizgi' cx='222' cy='118' r='15'/><text class='c-yazi' x='222' y='123' font-size='13' text-anchor='middle'>2</text><circle class='c-cizgi' cx='274' cy='118' r='15'/><text class='c-yazi' x='274' y='123' font-size='13' text-anchor='middle'>3</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Lambalar sönük. Sırayla 1, 2 ve yeniden 1. düğmeye basıldı. Hangi lambalar yanar?",
+    "sik": [
+     "1 ve 3",
+     "2 ve 3",
+     "Yalnız 3"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Bu, ilk iki basıştan sonraki durum. Üçüncüsü 1 ve 2’yi değiştirir.",
+     null,
+     "Son basışta 1 söner, 2 ise sönüktü, yanar."
+    ],
+    "evet": "Evet: son basışta 1 söndü, 2 yandı."
+   }
+  },
+  {
+   "bolum": "Kurallar, düzenekler ve sınav",
+   "baslik": "Şema okumak: soru, ok, sonuç",
+   "adim": [
+    {
+     "yaz": "**Akış şeması**, karar veren bir yol haritasıdır. En üstteki sorudan başlarsın, cevabına göre oku izlersin.",
+     "sekil": "<svg viewBox='0 0 320 214'><rect class='c-dolu2' x='110' y='8' width='100' height='32' rx='5'/><text class='c-yazi' x='160' y='29' font-size='14' text-anchor='middle'>Ezik mi?</text><line class='c-cizgi' x1='110' y1='24' x2='60' y2='62'/><path class='c-cizgi' d='M68.9 60.7 L60 62 L63.7 53.8'/><text class='c-yazi' x='66' y='38' font-size='13' text-anchor='middle'>evet</text><line class='c-cizgi' x1='210' y1='24' x2='240' y2='62'/><path class='c-cizgi' d='M238.5 53.1 L240 62 L231.7 58.5'/><text class='c-yazi' x='248' y='38' font-size='13' text-anchor='middle'>hayır</text><rect class='c-dolu3' x='16' y='66' width='80' height='32' rx='5'/><text class='c-yazi' x='56' y='87' font-size='14' text-anchor='middle'>Reçel</text><rect class='c-dolu2' x='186' y='66' width='100' height='32' rx='5'/><text class='c-yazi' x='236' y='87' font-size='14' text-anchor='middle'>Büyük mü?</text><line class='c-cizgi' x1='210' y1='98' x2='176' y2='150'/><path class='c-cizgi' d='M183.9 145.8 L176 150 L176.7 141.0'/><text class='c-yazi' x='172' y='124' font-size='13' text-anchor='middle'>evet</text><line class='c-cizgi' x1='256' y1='98' x2='270' y2='150'/><path class='c-cizgi' d='M272.1 141.3 L270 150 L263.8 143.5'/><text class='c-yazi' x='288' y='124' font-size='13' text-anchor='middle'>hayır</text><rect class='c-dolu3' x='126' y='154' width='80' height='32' rx='5'/><text class='c-yazi' x='166' y='175' font-size='14' text-anchor='middle'>Kasa</text><rect class='c-dolu3' x='230' y='154' width='80' height='32' rx='5'/><text class='c-yazi' x='270' y='175' font-size='14' text-anchor='middle'>Torba</text><text class='c-yazi' x='56' y='196' font-size='13' text-anchor='middle'>en üstten başla</text></svg>"
+    },
+    {
+     "yaz": "Ezik olmayan büyük bir elmayı götürelim.",
+     "satir": [
+      "Ezik mi? Hayır: sağ ok",
+      "Büyük mü? Evet: sol ok",
+      "vardığım yer: Kasa"
+     ]
+    },
+    {
+     "yaz": "Ezik bir elmada “Büyük mü?” sorusuna **hiç uğramazsın**. Ok seni doğruca reçele götürür. Önüne gelmeyen soruyu sorma."
+    },
+    {
+     "yaz": "Borulu düzeneklerde de yolu parmağınla izle. **Kapalı vana** suyu geçirmez. Vana, borudaki musluktur."
+    },
+    {
+     "yaz": "Kovaya **tek yol** varsa ve su geldiyse o yoldaki vanaların **hepsi** çalışıyordur. Hepsini açtın, yine gelmediyse yoldakilerden **en az biri** bozuktur.",
+     "sekil": "<svg viewBox='0 0 320 84'><rect class='c-dolu' x='9' y='12' width='62' height='32' rx='5'/><text class='c-yazi' x='40' y='33' font-size='14' text-anchor='middle'>depo</text><line class='c-cizgi' x1='71' y1='28' x2='104' y2='28'/><rect class='c-dolu2' x='104' y='12' width='40' height='32' rx='5'/><text class='c-yazi' x='124' y='33' font-size='14' text-anchor='middle'>1</text><line class='c-cizgi' x1='144' y1='28' x2='184' y2='28'/><rect class='c-dolu2' x='184' y='12' width='40' height='32' rx='5'/><text class='c-yazi' x='204' y='33' font-size='14' text-anchor='middle'>2</text><line class='c-cizgi' x1='224' y1='28' x2='252' y2='28'/><rect class='c-dolu3' x='253' y='12' width='62' height='32' rx='5'/><text class='c-yazi' x='284' y='33' font-size='14' text-anchor='middle'>kova</text><text class='c-yazi' x='160' y='70' font-size='13' text-anchor='middle'>su geldi: 1 de 2 de çalışıyor</text></svg>"
+    }
+   ],
+   "soru": {
+    "kok": "Şemaya göre ezik ve büyük bir elma nereye gider?",
+    "sik": [
+     "Kasa",
+     "Reçel",
+     "Torba"
+    ],
+    "dogru": 1,
+    "neden": [
+     "“Büyük mü?” sorusuna gelmeden yol ayrıldı. En üstten başla.",
+     null,
+     "Ezik mi? Evet. Hangi ok “evet” yazıyor?"
+    ],
+    "evet": "Evet: ilk soruda yol bitti.",
+    "sekil": "<svg viewBox='0 0 320 214'><rect class='c-dolu2' x='110' y='8' width='100' height='32' rx='5'/><text class='c-yazi' x='160' y='29' font-size='14' text-anchor='middle'>Ezik mi?</text><line class='c-cizgi' x1='110' y1='24' x2='60' y2='62'/><path class='c-cizgi' d='M68.9 60.7 L60 62 L63.7 53.8'/><text class='c-yazi' x='66' y='38' font-size='13' text-anchor='middle'>evet</text><line class='c-cizgi' x1='210' y1='24' x2='240' y2='62'/><path class='c-cizgi' d='M238.5 53.1 L240 62 L231.7 58.5'/><text class='c-yazi' x='248' y='38' font-size='13' text-anchor='middle'>hayır</text><rect class='c-dolu3' x='16' y='66' width='80' height='32' rx='5'/><text class='c-yazi' x='56' y='87' font-size='14' text-anchor='middle'>Reçel</text><rect class='c-dolu2' x='186' y='66' width='100' height='32' rx='5'/><text class='c-yazi' x='236' y='87' font-size='14' text-anchor='middle'>Büyük mü?</text><line class='c-cizgi' x1='210' y1='98' x2='176' y2='150'/><path class='c-cizgi' d='M183.9 145.8 L176 150 L176.7 141.0'/><text class='c-yazi' x='172' y='124' font-size='13' text-anchor='middle'>evet</text><line class='c-cizgi' x1='256' y1='98' x2='270' y2='150'/><path class='c-cizgi' d='M272.1 141.3 L270 150 L263.8 143.5'/><text class='c-yazi' x='288' y='124' font-size='13' text-anchor='middle'>hayır</text><rect class='c-dolu3' x='126' y='154' width='80' height='32' rx='5'/><text class='c-yazi' x='166' y='175' font-size='14' text-anchor='middle'>Kasa</text><rect class='c-dolu3' x='230' y='154' width='80' height='32' rx='5'/><text class='c-yazi' x='270' y='175' font-size='14' text-anchor='middle'>Torba</text><text class='c-yazi' x='56' y='196' font-size='13' text-anchor='middle'>en üstten başla</text></svg>"
+   },
+   "yine": [
+    {
+     "yaz": "Her soruda dur, cevabı söyle, okunu izle.",
+     "satir": [
+      "Ezik mi? Evet",
+      "evet oku nereye gidiyor? Reçel",
+      "orada başka soru yok, bitti"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Şemaya göre ezik olmayan küçük bir elma nereye gider?",
+    "sik": [
+     "Torba",
+     "Reçel",
+     "Kasa"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Reçel oku “evet” diyor. Elma ezik değil.",
+     "Kasa oku “evet, büyük” diyor. Elma küçük."
+    ],
+    "evet": "Evet: hayır, sonra yine hayır.",
+    "sekil": "<svg viewBox='0 0 320 214'><rect class='c-dolu2' x='110' y='8' width='100' height='32' rx='5'/><text class='c-yazi' x='160' y='29' font-size='14' text-anchor='middle'>Ezik mi?</text><line class='c-cizgi' x1='110' y1='24' x2='60' y2='62'/><path class='c-cizgi' d='M68.9 60.7 L60 62 L63.7 53.8'/><text class='c-yazi' x='66' y='38' font-size='13' text-anchor='middle'>evet</text><line class='c-cizgi' x1='210' y1='24' x2='240' y2='62'/><path class='c-cizgi' d='M238.5 53.1 L240 62 L231.7 58.5'/><text class='c-yazi' x='248' y='38' font-size='13' text-anchor='middle'>hayır</text><rect class='c-dolu3' x='16' y='66' width='80' height='32' rx='5'/><text class='c-yazi' x='56' y='87' font-size='14' text-anchor='middle'>Reçel</text><rect class='c-dolu2' x='186' y='66' width='100' height='32' rx='5'/><text class='c-yazi' x='236' y='87' font-size='14' text-anchor='middle'>Büyük mü?</text><line class='c-cizgi' x1='210' y1='98' x2='176' y2='150'/><path class='c-cizgi' d='M183.9 145.8 L176 150 L176.7 141.0'/><text class='c-yazi' x='172' y='124' font-size='13' text-anchor='middle'>evet</text><line class='c-cizgi' x1='256' y1='98' x2='270' y2='150'/><path class='c-cizgi' d='M272.1 141.3 L270 150 L263.8 143.5'/><text class='c-yazi' x='288' y='124' font-size='13' text-anchor='middle'>hayır</text><rect class='c-dolu3' x='126' y='154' width='80' height='32' rx='5'/><text class='c-yazi' x='166' y='175' font-size='14' text-anchor='middle'>Kasa</text><rect class='c-dolu3' x='230' y='154' width='80' height='32' rx='5'/><text class='c-yazi' x='270' y='175' font-size='14' text-anchor='middle'>Torba</text><text class='c-yazi' x='56' y='196' font-size='13' text-anchor='middle'>en üstten başla</text></svg>"
+   }
+  },
+  {
+   "bolum": "Kurallar, düzenekler ve sınav",
+   "baslik": "“Sağına dön”: kimin sağı?",
+   "adim": [
+    {
+     "yaz": "Yönergede “sağına dön” derse **yürüyenin** sağı kastedilir. Kâğıdın sağı değil. Yürüyen hangi yöne bakıyor, önce onu bul."
+    },
+    {
+     "yaz": "Yukarı bakıyorsa işin rahat. Sağı, kâğıdın da sağıdır. Yönü değişince sağı da değişir.",
+     "sekil": "<svg viewBox='0 0 320 234'><circle class='c-dolu2' cx='80' cy='50' r='9'/><line class='c-cizgi' x1='80' y1='40' x2='80' y2='14'/><path class='c-cizgi' d='M75.7 21.9 L80 14 L84.3 21.9'/><g><line class='c-vurgu' x1='90' y1='50' x2='110' y2='50'/><path class='c-vurgu' d='M102.1 45.7 L110 50 L102.1 54.3'/></g><text class='c-yazi' x='80' y='104' font-size='13' text-anchor='middle'>yukarı bakan: sağı sağa</text><circle class='c-dolu2' cx='240' cy='50' r='9'/><line class='c-cizgi' x1='250' y1='50' x2='276' y2='50'/><path class='c-cizgi' d='M268.1 45.7 L276 50 L268.1 54.3'/><g><line class='c-vurgu' x1='240' y1='60' x2='240' y2='80'/><path class='c-vurgu' d='M244.3 72.1 L240 80 L235.7 72.1'/></g><text class='c-yazi' x='240' y='104' font-size='13' text-anchor='middle'>sağa bakan: sağı aşağıya</text><circle class='c-dolu2' cx='80' cy='170' r='9'/><line class='c-cizgi' x1='80' y1='180' x2='80' y2='206'/><path class='c-cizgi' d='M84.3 198.1 L80 206 L75.7 198.1'/><g><line class='c-vurgu' x1='70' y1='170' x2='50' y2='170'/><path class='c-vurgu' d='M57.9 174.3 L50 170 L57.9 165.7'/></g><text class='c-yazi' x='80' y='224' font-size='13' text-anchor='middle'>aşağı bakan: sağı sola</text><circle class='c-dolu2' cx='240' cy='170' r='9'/><line class='c-cizgi' x1='230' y1='170' x2='204' y2='170'/><path class='c-cizgi' d='M211.9 174.3 L204 170 L211.9 165.7'/><g><line class='c-vurgu' x1='240' y1='160' x2='240' y2='140'/><path class='c-vurgu' d='M235.7 147.9 L240 140 L244.3 147.9'/></g><text class='c-yazi' x='240' y='224' font-size='13' text-anchor='middle'>sola bakan: sağı yukarıya</text></svg>"
+    },
+    {
+     "yaz": "Kırmızı oklar yürüyenin sağını gösteriyor. **Aşağı** bakanın sağı kâğıdın **soluna** düşer. Karşında duran birinin sağ eli de senin solunda kalır."
+    },
+    {
+     "yaz": "Birlikte: Yukarı bakıyorsun. Sağına dön. Yeniden sağına dön.",
+     "satir": [
+      "yukarı bakan sağına döndü: sağa bakıyor",
+      "sağa bakan sağına döndü: aşağı bakıyor",
+      "son yön: aşağı"
+     ]
+    },
+    {
+     "yaz": "Emin olamazsan kâğıdı **çevir**. Yürüyenin baktığı yön yukarı gelsin. O zaman onun sağı senin de sağındır."
+    }
+   ],
+   "soru": {
+    "kok": "Kâğıtta aşağı bakıyorsun ve sağına döndün. Artık kâğıdın hangi yanına bakıyorsun?",
+    "sik": [
+     "Sol",
+     "Sağ",
+     "Yukarı"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Bu, yukarı bakanın sağı. Aşağı bakınca sağ sol yer değiştirir.",
+     "Dönüş çeyrek dönüş. Yukarı bakmak için iki kez dönmen gerekir."
+    ],
+    "evet": "Evet: aşağı bakanın sağı, kâğıdın solu."
+   },
+   "yine": [
+    {
+     "yaz": "Ayağa kalk, sağ elini kaldır. Şimdi arkanı dön. Elin hâlâ sağ elin. Ama odanın öbür yanını gösteriyor. Kâğıtta da böyle olur."
+    }
+   ],
+   "soru2": {
+    "kok": "Kâğıtta sağa bakıyorsun ve soluna döndün. Artık kâğıdın hangi yanına bakıyorsun?",
+    "sik": [
+     "Aşağı",
+     "Sol",
+     "Yukarı"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Aşağı, sağa bakanın sağıdır. Soluna dönmen isteniyor.",
+     "Tam tersine bakmak için iki kez dönmen gerekir.",
+     null
+    ],
+    "evet": "Evet: sağa bakanın solu yukarıdadır."
+   }
+  },
+  {
+   "bolum": "Kurallar, düzenekler ve sınav",
+   "baslik": "Hangi söz doğru? Varsay ve say",
+   "adim": [
+    {
+     "yaz": "Bazı sorularda sözlerin bir bölümü **yanlıştır**. Hangisi olduğunu bilmezsin. O zaman yerleri tek tek dener, doğruları sayarsın."
+    },
+    {
+     "yaz": "Bir kutuda altın var. Notlardan **yalnız biri** doğru.",
+     "sekil": "<svg viewBox='0 0 320 119'><rect class='c-cizgi' x='6' y='6' width='308' height='31' rx='5'/><text class='c-yazi' x='24' y='26.5' font-size='14' text-anchor='middle'>1</text><text class='c-yazi' x='42' y='26' font-size='14' text-anchor='start'>Altın burada.</text><rect class='c-cizgi' x='6' y='43' width='308' height='31' rx='5'/><text class='c-yazi' x='24' y='63.5' font-size='14' text-anchor='middle'>2</text><text class='c-yazi' x='42' y='63' font-size='14' text-anchor='start'>Altın burada değil.</text><rect class='c-cizgi' x='6' y='80' width='308' height='31' rx='5'/><text class='c-yazi' x='24' y='100.5' font-size='14' text-anchor='middle'>3</text><text class='c-yazi' x='42' y='100' font-size='14' text-anchor='start'>Altın 1. kutuda değil.</text></svg>"
+    },
+    {
+     "yaz": "Altın 1’de olsun.",
+     "satir": [
+      "1. not: doğru",
+      "2. not: doğru",
+      "3. not: yanlış",
+      "iki doğru var ✗"
+     ]
+    },
+    {
+     "yaz": "Altın 2’de olsun.",
+     "satir": [
+      "1. not: yanlış",
+      "2. not: yanlış",
+      "3. not: doğru",
+      "bir doğru var, uyuyor"
+     ]
+    },
+    {
+     "yaz": "Altın 3’te olsun. Yine de dene.",
+     "satir": [
+      "1. not: yanlış",
+      "2. not: doğru",
+      "3. not: doğru",
+      "iki doğru var ✗"
+     ]
+    },
+    {
+     "yaz": "Tek uyan yer 2. kutu. İlk uyanı bulunca durma, **hepsini** dene ki emin olasın."
+    },
+    {
+     "yaz": "“Burada” sözü notun **kendi kutusunu** gösterir. 2. kutudaki “burada değil”, altın 2’de değil demektir."
+    }
+   ],
+   "soru": {
+    "kok": "Notlardan yalnız biri doğru. Top hangi kutudadır?",
+    "sik": [
+     "2",
+     "1",
+     "3"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Top 2’de olsa 1. ve 2. not doğru çıkar. İki doğru olur.",
+     null,
+     "Top 3’te olsa 1. ve 3. not doğru çıkar. İki doğru olur."
+    ],
+    "evet": "Evet: 1’de olunca yalnız 2. not doğru.",
+    "sekil": "<svg viewBox='0 0 320 119'><rect class='c-cizgi' x='6' y='6' width='308' height='31' rx='5'/><text class='c-yazi' x='24' y='26.5' font-size='14' text-anchor='middle'>1</text><text class='c-yazi' x='42' y='26' font-size='14' text-anchor='start'>Top burada değil.</text><rect class='c-cizgi' x='6' y='43' width='308' height='31' rx='5'/><text class='c-yazi' x='24' y='63.5' font-size='14' text-anchor='middle'>2</text><text class='c-yazi' x='42' y='63' font-size='14' text-anchor='start'>Top 3. kutuda değil.</text><rect class='c-cizgi' x='6' y='80' width='308' height='31' rx='5'/><text class='c-yazi' x='24' y='100.5' font-size='14' text-anchor='middle'>3</text><text class='c-yazi' x='42' y='100' font-size='14' text-anchor='start'>Top burada.</text></svg>"
+   },
+   "yine": [
+    {
+     "yaz": "Bir tablo çiz. Topu sırayla her kutuya koy, doğru çıkan notları say.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='10' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='55' y='26.5' font-size='14' text-anchor='middle'>top nerede</text><rect class='c-dolu' x='100' y='6' width='120' height='30' rx='0'/><text class='c-yazi' x='160' y='26.5' font-size='14' text-anchor='middle'>doğru notlar</text><rect class='c-dolu' x='220' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='265' y='26.5' font-size='14' text-anchor='middle'>kaç tane</text><rect class='c-cizgi' x='10' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='55' y='56.5' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='100' y='36' width='120' height='30' rx='0'/><text class='c-yazi' x='160' y='56.5' font-size='14' text-anchor='middle'>2. not</text><rect class='c-cizgi' x='220' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='265' y='56.5' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='10' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='55' y='86.5' font-size='14' text-anchor='middle'>2</text><rect class='c-cizgi' x='100' y='66' width='120' height='30' rx='0'/><text class='c-yazi' x='160' y='86.5' font-size='14' text-anchor='middle'>1. ve 2. not</text><rect class='c-cizgi' x='220' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='265' y='86.5' font-size='14' text-anchor='middle'>2</text><rect class='c-cizgi' x='10' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='55' y='116.5' font-size='14' text-anchor='middle'>3</text><rect class='c-cizgi' x='100' y='96' width='120' height='30' rx='0'/><text class='c-yazi' x='160' y='116.5' font-size='14' text-anchor='middle'>1. ve 3. not</text><rect class='c-cizgi' x='220' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='265' y='116.5' font-size='14' text-anchor='middle'>2</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Notlardan yalnız biri doğru. Top hangi kutudadır?",
+    "sik": [
+     "1",
+     "2",
+     "3"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Top 1’de olsa 2. ve 3. not doğru çıkar. İki doğru olur.",
+     "Top 2’de olsa 1. ve 3. not doğru çıkar. İki doğru olur.",
+     null
+    ],
+    "evet": "Evet: 3’te olunca yalnız 2. not doğru.",
+    "sekil": "<svg viewBox='0 0 320 119'><rect class='c-cizgi' x='6' y='6' width='308' height='31' rx='5'/><text class='c-yazi' x='24' y='26.5' font-size='14' text-anchor='middle'>1</text><text class='c-yazi' x='42' y='26' font-size='14' text-anchor='start'>Top 2. kutuda.</text><rect class='c-cizgi' x='6' y='43' width='308' height='31' rx='5'/><text class='c-yazi' x='24' y='63.5' font-size='14' text-anchor='middle'>2</text><text class='c-yazi' x='42' y='63' font-size='14' text-anchor='start'>Top burada değil.</text><rect class='c-cizgi' x='6' y='80' width='308' height='31' rx='5'/><text class='c-yazi' x='24' y='100.5' font-size='14' text-anchor='middle'>3</text><text class='c-yazi' x='42' y='100' font-size='14' text-anchor='start'>Top burada değil.</text></svg>"
+   }
+  },
+  {
+   "bolum": "Kurallar, düzenekler ve sınav",
+   "baslik": "Soruya nereden başlarım?",
+   "adim": [
+    {
+     "yaz": "Uzun metin gözünü korkutmasın. Hikâyenin çoğu süstür. İşine yarayan, **kuralların** olduğu satırlardır."
+    },
+    {
+     "yaz": "Önce şunu sor: Ne tür bir soru bu? Çizeceğin şekil ona bağlı.",
+     "sekil": "<svg viewBox='0 0 320 162'><rect class='c-cizgi' x='20' y='6' width='130' height='30' rx='0'/><text class='c-yazi' x='85' y='26.5' font-size='14' text-anchor='middle'>sıra, gün, saat</text><rect class='c-cizgi' x='150' y='6' width='150' height='30' rx='0'/><text class='c-yazi' x='225' y='26.5' font-size='14' text-anchor='middle'>yan yana kutu</text><rect class='c-cizgi' x='20' y='36' width='130' height='30' rx='0'/><text class='c-yazi' x='85' y='56.5' font-size='14' text-anchor='middle'>kat, raf</text><rect class='c-cizgi' x='150' y='36' width='150' height='30' rx='0'/><text class='c-yazi' x='225' y='56.5' font-size='14' text-anchor='middle'>üst üste kutu</text><rect class='c-cizgi' x='20' y='66' width='130' height='30' rx='0'/><text class='c-yazi' x='85' y='86.5' font-size='14' text-anchor='middle'>kim ne aldı</text><rect class='c-cizgi' x='150' y='66' width='150' height='30' rx='0'/><text class='c-yazi' x='225' y='86.5' font-size='14' text-anchor='middle'>tablo</text><rect class='c-cizgi' x='20' y='96' width='130' height='30' rx='0'/><text class='c-yazi' x='85' y='116.5' font-size='14' text-anchor='middle'>büyük, küçük</text><rect class='c-cizgi' x='150' y='96' width='150' height='30' rx='0'/><text class='c-yazi' x='225' y='116.5' font-size='14' text-anchor='middle'>oklu zincir</text><rect class='c-cizgi' x='20' y='126' width='130' height='30' rx='0'/><text class='c-yazi' x='85' y='146.5' font-size='14' text-anchor='middle'>masa, takım</text><rect class='c-cizgi' x='150' y='126' width='150' height='30' rx='0'/><text class='c-yazi' x='225' y='146.5' font-size='14' text-anchor='middle'>grup kutuları</text></svg>"
+    },
+    {
+     "yaz": "Sonra hep aynı yol.",
+     "satir": [
+      "1. şekli çiz",
+      "2. kesin bilgiyi yaz",
+      "3. çiftleri kur, yerlerini dene",
+      "4. boş kalanı doldur",
+      "5. ipuçlarını baştan oku, denetle"
+     ]
+    },
+    {
+     "yaz": "En son **soru köküne** dön: kesin mi istiyor, olabilir mi, olamaz mı? “**Yanlıştır, olamaz**” gibi sözlerin altını çiz."
+    },
+    {
+     "yaz": "Kullanmadığın ipucu kaldıysa dur. İpuçları çoğu zaman boşuna yazılmaz. Üstüne çizik atarak ilerle ki atladığını görürsün."
+    }
+   ],
+   "soru": {
+    "kok": "“Dört arkadaşın her biri farklı bir çalgı çalıyor. Kim ne çalıyor?” Bu soru için ne çizersin?",
+    "sik": [
+     "Üst üste kutular",
+     "Oklu zincir",
+     "Kişi ve çalgı tablosu"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Üst üste kutu kat ve raf içindir. Burada kişi ile çalgı eşleniyor.",
+     "Zincir büyüklük karşılaştırması içindir. Burada kişi ile çalgı eşleniyor.",
+     null
+    ],
+    "evet": "Evet: iki şey eşleniyorsa tablo."
+   },
+   "yine": [
+    {
+     "yaz": "Sorunun son cümlesine bak. “Kim **ne** çalıyor?” İki liste var: kişiler ve çalgılar. İki liste eşlenecekse tablo çizersin.",
+     "sekil": "<svg viewBox='0 0 320 162'><text class='c-yazi' x='117.25' y='20' font-size='13' text-anchor='middle'>ney</text><text class='c-yazi' x='173.75' y='20' font-size='13' text-anchor='middle'>gitar</text><text class='c-yazi' x='230.25' y='20' font-size='13' text-anchor='middle'>davul</text><text class='c-yazi' x='286.75' y='20' font-size='13' text-anchor='middle'>ut</text><text class='c-yazi' x='81' y='49' font-size='14' text-anchor='end'>?</text><rect class='c-cizgi' x='89' y='28' width='56.5' height='32' rx='0'/><rect class='c-cizgi' x='145.5' y='28' width='56.5' height='32' rx='0'/><rect class='c-cizgi' x='202' y='28' width='56.5' height='32' rx='0'/><rect class='c-cizgi' x='258.5' y='28' width='56.5' height='32' rx='0'/><text class='c-yazi' x='81' y='81' font-size='14' text-anchor='end'>?</text><rect class='c-cizgi' x='89' y='60' width='56.5' height='32' rx='0'/><rect class='c-cizgi' x='145.5' y='60' width='56.5' height='32' rx='0'/><rect class='c-cizgi' x='202' y='60' width='56.5' height='32' rx='0'/><rect class='c-cizgi' x='258.5' y='60' width='56.5' height='32' rx='0'/><text class='c-yazi' x='81' y='113' font-size='14' text-anchor='end'>?</text><rect class='c-cizgi' x='89' y='92' width='56.5' height='32' rx='0'/><rect class='c-cizgi' x='145.5' y='92' width='56.5' height='32' rx='0'/><rect class='c-cizgi' x='202' y='92' width='56.5' height='32' rx='0'/><rect class='c-cizgi' x='258.5' y='92' width='56.5' height='32' rx='0'/><text class='c-yazi' x='81' y='145' font-size='14' text-anchor='end'>?</text><rect class='c-cizgi' x='89' y='124' width='56.5' height='32' rx='0'/><rect class='c-cizgi' x='145.5' y='124' width='56.5' height='32' rx='0'/><rect class='c-cizgi' x='202' y='124' width='56.5' height='32' rx='0'/><rect class='c-cizgi' x='258.5' y='124' width='56.5' height='32' rx='0'/></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "“Beş minibüs farklı saatlerde kalkıyor. Hangisi üçüncü kalkar?” Bu soru için ne çizersin?",
+    "sik": [
+     "Yan yana kutular",
+     "Grup kutuları",
+     "Oklu zincir"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Grup, birlikte olanlar içindir. Burada kalkış sırası soruluyor.",
+     "Kaçıncı olduğu soruluyor. Numaralı yerler gerekli."
+    ],
+    "evet": "Evet: saat sırası, numaralı kutu ister."
+   }
+  },
+  {
+   "bolum": "Kurallar, düzenekler ve sınav",
+   "baslik": "Hepsi birlikte: gün, kişi, iş",
+   "adim": [
+    {
+     "yaz": "Son örnekte hem **sıra** hem **eşleştirme** var. Dört arkadaş dört gün yaylada kalıyor.",
+     "sekil": "<svg viewBox='0 0 320 286'><rect class='c-cizgi' x='6' y='6' width='308' height='50' rx='5'/><text class='c-yazi' x='16' y='26' font-size='14' text-anchor='start'>Eda, Faruk, Gizem, Hilmi: her gün biri</text><text class='c-yazi' x='16' y='45' font-size='14' text-anchor='start'>çalışır.</text><rect class='c-cizgi' x='6' y='62' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='82' font-size='14' text-anchor='start'>İşler: çay, ekmek, sofra, bulaşık.</text><rect class='c-cizgi' x='6' y='99' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='119' font-size='14' text-anchor='start'>Eda’nın günü, Gizem’in hemen ertesi günü.</text><rect class='c-cizgi' x='6' y='136' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='156' font-size='14' text-anchor='start'>Sofra, çaydan önceki bir günde kurulur.</text><rect class='c-cizgi' x='6' y='173' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='193' font-size='14' text-anchor='start'>Ekmeği Hilmi alır.</text><rect class='c-cizgi' x='6' y='210' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='230' font-size='14' text-anchor='start'>Faruk’un günü çarşamba.</text><rect class='c-cizgi' x='6' y='247' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='267' font-size='14' text-anchor='start'>Bulaşık pazartesi yıkanır.</text></svg>"
+    },
+    {
+     "yaz": "Günler sıra demek: dört kutu. Her kutuya **iki satır** ayır, biri kişi, biri iş. Kesinleri yaz: Faruk çarşamba, bulaşık pazartesi.",
+     "sekil": "<svg viewBox='0 0 320 132'><text class='c-yazi' x='6' y='30' font-size='13' text-anchor='start'>kişi</text><rect class='c-cizgi' x='70' y='8' width='58' height='34' rx='5'/><text class='c-yazi' x='99' y='30' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='99' y='58' font-size='13' text-anchor='middle'>Pt</text><rect class='c-cizgi' x='134' y='8' width='58' height='34' rx='5'/><text class='c-yazi' x='163' y='30' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='163' y='58' font-size='13' text-anchor='middle'>Sa</text><rect class='c-dolu' x='198' y='8' width='58' height='34' rx='5'/><text class='c-yazi' x='227' y='30' font-size='14' text-anchor='middle'>Faruk</text><text class='c-yazi' x='227' y='58' font-size='13' text-anchor='middle'>Ça</text><rect class='c-cizgi' x='262' y='8' width='58' height='34' rx='5'/><text class='c-yazi' x='291' y='30' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='291' y='58' font-size='13' text-anchor='middle'>Pe</text><text class='c-yazi' x='6' y='90' font-size='13' text-anchor='start'>iş</text><rect class='c-dolu' x='70' y='68' width='58' height='34' rx='5'/><text class='c-yazi' x='99' y='90' font-size='14' text-anchor='middle'>bulaşık</text><text class='c-yazi' x='99' y='118' font-size='13' text-anchor='middle'>Pt</text><rect class='c-cizgi' x='134' y='68' width='58' height='34' rx='5'/><text class='c-yazi' x='163' y='90' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='163' y='118' font-size='13' text-anchor='middle'>Sa</text><rect class='c-cizgi' x='198' y='68' width='58' height='34' rx='5'/><text class='c-yazi' x='227' y='90' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='227' y='118' font-size='13' text-anchor='middle'>Ça</text><rect class='c-cizgi' x='262' y='68' width='58' height='34' rx='5'/><text class='c-yazi' x='291' y='90' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='291' y='118' font-size='13' text-anchor='middle'>Pe</text></svg>"
+    },
+    {
+     "yaz": "Çift: Gizem, ardından Eda.",
+     "satir": [
+      "Pt ve Sa boş, olur",
+      "Sa ve Ça: Faruk var, olmaz",
+      "Ça ve Pe: Faruk var, olmaz",
+      "Gizem Pt, Eda Sa"
+     ]
+    },
+    {
+     "yaz": "Kalanlar:",
+     "satir": [
+      "kişi olarak Pe boş: Hilmi",
+      "ekmeği Hilmi alıyor: ekmek Pe",
+      "iş olarak Sa ve Ça boş: sofra ile çay",
+      "sofra önce: sofra Sa, çay Ça"
+     ]
+    },
+    {
+     "yaz": "Bitti. Şimdi ne sorulursa sorulsun çizelgeden okursun. “Sofrayı kim kurdu?” Eda.",
+     "sekil": "<svg viewBox='0 0 320 132'><text class='c-yazi' x='6' y='30' font-size='13' text-anchor='start'>kişi</text><rect class='c-dolu2' x='70' y='8' width='58' height='34' rx='5'/><text class='c-yazi' x='99' y='30' font-size='14' text-anchor='middle'>Gizem</text><text class='c-yazi' x='99' y='58' font-size='13' text-anchor='middle'>Pt</text><rect class='c-dolu2' x='134' y='8' width='58' height='34' rx='5'/><text class='c-yazi' x='163' y='30' font-size='14' text-anchor='middle'>Eda</text><text class='c-yazi' x='163' y='58' font-size='13' text-anchor='middle'>Sa</text><rect class='c-dolu' x='198' y='8' width='58' height='34' rx='5'/><text class='c-yazi' x='227' y='30' font-size='14' text-anchor='middle'>Faruk</text><text class='c-yazi' x='227' y='58' font-size='13' text-anchor='middle'>Ça</text><rect class='c-dolu3' x='262' y='8' width='58' height='34' rx='5'/><text class='c-yazi' x='291' y='30' font-size='14' text-anchor='middle'>Hilmi</text><text class='c-yazi' x='291' y='58' font-size='13' text-anchor='middle'>Pe</text><text class='c-yazi' x='6' y='90' font-size='13' text-anchor='start'>iş</text><rect class='c-dolu' x='70' y='68' width='58' height='34' rx='5'/><text class='c-yazi' x='99' y='90' font-size='14' text-anchor='middle'>bulaşık</text><text class='c-yazi' x='99' y='118' font-size='13' text-anchor='middle'>Pt</text><rect class='c-dolu3' x='134' y='68' width='58' height='34' rx='5'/><text class='c-yazi' x='163' y='90' font-size='14' text-anchor='middle'>sofra</text><text class='c-yazi' x='163' y='118' font-size='13' text-anchor='middle'>Sa</text><rect class='c-dolu3' x='198' y='68' width='58' height='34' rx='5'/><text class='c-yazi' x='227' y='90' font-size='14' text-anchor='middle'>çay</text><text class='c-yazi' x='227' y='118' font-size='13' text-anchor='middle'>Ça</text><rect class='c-dolu3' x='262' y='68' width='58' height='34' rx='5'/><text class='c-yazi' x='291' y='90' font-size='14' text-anchor='middle'>ekmek</text><text class='c-yazi' x='291' y='118' font-size='13' text-anchor='middle'>Pe</text></svg>"
+    },
+    {
+     "yaz": "Dikkat et: Yazılış sırasına uymadık. Önce altıncı ve yedinci cümleyi kullandık. Çünkü kesin olan onlardı."
+    }
+   ],
+   "soru": {
+    "kok": "Fıkrayı kim anlattı?",
+    "sik": [
+     "Lamia",
+     "Kenan",
+     "Mine"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Lamia türkü söylemiş. Herkes tek iş yaptı.",
+     null,
+     "Mine ilk çıkan. İlk çıkan ne yapmış?"
+    ],
+    "evet": "Evet: Mine şiir, Kenan fıkra, Lamia türkü.",
+    "sekil": "<svg viewBox='0 0 320 249'><rect class='c-cizgi' x='6' y='6' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='26' font-size='14' text-anchor='start'>Kenan, Lamia, Mine sırayla sahneye çıktı.</text><rect class='c-cizgi' x='6' y='43' width='308' height='50' rx='5'/><text class='c-yazi' x='16' y='63' font-size='14' text-anchor='start'>Biri şiir okudu, biri türkü söyledi, biri</text><text class='c-yazi' x='16' y='82' font-size='14' text-anchor='start'>fıkra anlattı.</text><rect class='c-cizgi' x='6' y='99' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='119' font-size='14' text-anchor='start'>Lamia, Kenan’dan sonra çıktı.</text><rect class='c-cizgi' x='6' y='136' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='156' font-size='14' text-anchor='start'>Türküyü Lamia söyledi.</text><rect class='c-cizgi' x='6' y='173' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='193' font-size='14' text-anchor='start'>İlk çıkan şiir okudu.</text><rect class='c-cizgi' x='6' y='210' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='230' font-size='14' text-anchor='start'>Kenan ikinci çıktı.</text></svg>"
+   },
+   "yine": [
+    {
+     "yaz": "Üç kutu, iki satır. Kesinleri yaz.",
+     "sekil": "<svg viewBox='0 0 320 132'><text class='c-yazi' x='6' y='30' font-size='13' text-anchor='start'>kişi</text><rect class='c-cizgi' x='84' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='119' y='30' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='119' y='58' font-size='13' text-anchor='middle'>1</text><rect class='c-dolu' x='160' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='195' y='30' font-size='14' text-anchor='middle'>Kenan</text><text class='c-yazi' x='195' y='58' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='236' y='8' width='70' height='34' rx='5'/><text class='c-yazi' x='271' y='30' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='271' y='58' font-size='13' text-anchor='middle'>3</text><text class='c-yazi' x='6' y='90' font-size='13' text-anchor='start'>iş</text><rect class='c-dolu' x='84' y='68' width='70' height='34' rx='5'/><text class='c-yazi' x='119' y='90' font-size='14' text-anchor='middle'>şiir</text><text class='c-yazi' x='119' y='118' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='160' y='68' width='70' height='34' rx='5'/><text class='c-yazi' x='195' y='90' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='195' y='118' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='236' y='68' width='70' height='34' rx='5'/><text class='c-yazi' x='271' y='90' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='271' y='118' font-size='13' text-anchor='middle'>3</text></svg>"
+    },
+    {
+     "yaz": "Sonra:",
+     "satir": [
+      "Lamia, Kenan’dan sonra: 3",
+      "türkü Lamia’nın: 3",
+      "boş kalan iş: 2. kutuya fıkra"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Kedi hangi ailenindir?",
+    "sik": [
+     "Ak",
+     "Can",
+     "Boz"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Can en altta. En altta hangi hayvan var?",
+     "Boz’un kedisinin olmadığı yazıyor."
+    ],
+    "evet": "Evet: Can kuş, Ak kedi, Boz balık.",
+    "sekil": "<svg viewBox='0 0 320 230'><rect class='c-cizgi' x='6' y='6' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='26' font-size='14' text-anchor='start'>Üç katta Ak, Boz, Can aileleri oturuyor.</text><rect class='c-cizgi' x='6' y='43' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='63' font-size='14' text-anchor='start'>Hayvanları kedi, kuş, balık. Hepsi farklı.</text><rect class='c-cizgi' x='6' y='80' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='100' font-size='14' text-anchor='start'>Ak, Can’ın hemen üstünde.</text><rect class='c-cizgi' x='6' y='117' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='137' font-size='14' text-anchor='start'>Boz en üstte.</text><rect class='c-cizgi' x='6' y='154' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='174' font-size='14' text-anchor='start'>Kuş en altta.</text><rect class='c-cizgi' x='6' y='191' width='308' height='31' rx='5'/><text class='c-yazi' x='16' y='211' font-size='14' text-anchor='start'>Boz’un kedisi yok.</text></svg>"
+   }
+  }
+ ]
+}

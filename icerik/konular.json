@@ -1,4 +1,30 @@
-{"matematik":[
-["carpanlar","Çarpanlar ve katlar",[]],["uslu","Üslü ifadeler",[],1],["karekoklu","Kareköklü ifadeler",["uslu","carpanlar"]],["veri","Veri analizi",[]],["olasilik","Basit olayların olasılığı",[]],["cebirsel","Cebirsel ifadeler ve özdeşlikler",["uslu"]],["denklem","Doğrusal denklemler",["cebirsel"]],["esitsizlik","Eşitsizlikler",["denklem"]],["ucgen","Üçgenler",["karekoklu"]],["benzerlik","Eşlik ve benzerlik",["ucgen"]],["donusum","Dönüşüm geometrisi",[]],["cisim","Geometrik cisimler",["ucgen"]]],
-"turkce":[
-["sozcuk","Sözcükte anlam",[]],["cumle","Cümlede anlam",["sozcuk"]],["ana-dusunce","Paragrafta ana düşünce",["cumle"]],["yapi","Paragrafta yapı ve anlatım",["ana-dusunce"]],["mantik","Sözel mantık",[]],["gorsel","Görsel ve tablo okuma",[]],["yazim","Yazım ve noktalama",[]],["fiilimsi","Fiilimsiler",[],1],["ogeler","Cümlenin ögeleri",["fiilimsi"]],["cati","Fiilde çatı ve cümle türleri",["ogeler"]],["bozukluk","Anlatım bozuklukları",["ogeler"]],["sanat","Söz sanatları ve metin türleri",["cumle"]]]}
+{
+ "matematik": [
+  ["carpanlar","Çarpanlar ve katlar",[],1],
+  ["uslu","Üslü ifadeler",[],1],
+  ["karekoklu","Kareköklü ifadeler",["uslu","carpanlar"],1],
+  ["veri","Veri analizi",[],1],
+  ["olasilik","Basit olayların olasılığı",[],1],
+  ["cebirsel","Cebirsel ifadeler ve özdeşlikler",["uslu"],1],
+  ["denklem","Doğrusal denklemler",["cebirsel"],1],
+  ["esitsizlik","Eşitsizlikler",["denklem"],1],
+  ["ucgen","Üçgenler",["karekoklu"],1],
+  ["benzerlik","Eşlik ve benzerlik",["ucgen"],1],
+  ["donusum","Dönüşüm geometrisi",[],1],
+  ["cisim","Geometrik cisimler",["ucgen"],1]
+ ],
+ "turkce": [
+  ["sozcuk","Sözcükte anlam",[],1],
+  ["cumle","Cümlede anlam",["sozcuk"],1],
+  ["ana-dusunce","Paragrafta ana düşünce",["cumle"],1],
+  ["yapi","Paragrafta yapı ve anlatım",["ana-dusunce"],1],
+  ["mantik","Sözel mantık",[],1],
+  ["gorsel","Görsel ve tablo okuma",[],1],
+  ["yazim","Yazım ve noktalama",[],1],
+  ["fiilimsi","Fiilimsiler",[],1],
+  ["ogeler","Cümlenin ögeleri",["fiilimsi"],1],
+  ["cati","Fiilde çatı ve cümle türleri",["ogeler"],1],
+  ["bozukluk","Anlatım bozuklukları",["ogeler"],1],
+  ["sanat","Söz sanatları ve metin türleri",["cumle"],1]
+ ]
+}

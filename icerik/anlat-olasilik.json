@@ -1,0 +1,2430 @@
+{
+ "konu": "olasilik",
+ "parca": [
+  {
+   "bolum": "Olası durumları saymak",
+   "baslik": "Belki olur, belki olmaz",
+   "adim": [
+    {
+     "yaz": "Sabah pencereden baktın, gökyüzü bulutlu. Yağmur yağar mı? Bilmiyorsun. Yağabilir de yağmayabilir de."
+    },
+    {
+     "yaz": "Bazı işlerin sonucu önceden **bilinmez**. Ama hangisinin daha beklenir olduğunu yine de söyleyebiliriz. Bu konu tam olarak bununla ilgili."
+    },
+    {
+     "yaz": "Günlük dilde üç söz kullanırız: **olamaz**, **belki**, **mutlaka**.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-cizgi' x='10' y='6' width='210' height='30' rx='0'/><text class='c-yazi' x='115' y='26.5' font-size='14' text-anchor='middle'>Buzun ateşte donması</text><rect class='c-cizgi' x='220' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='265' y='26.5' font-size='14' text-anchor='middle'>olamaz</text><rect class='c-cizgi' x='10' y='36' width='210' height='30' rx='0'/><text class='c-yazi' x='115' y='56.5' font-size='14' text-anchor='middle'>Yarın yağmur yağması</text><rect class='c-cizgi' x='220' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='265' y='56.5' font-size='14' text-anchor='middle'>belki</text><rect class='c-cizgi' x='10' y='66' width='210' height='30' rx='0'/><text class='c-yazi' x='115' y='86.5' font-size='14' text-anchor='middle'>Bugünden sonra yarın olması</text><rect class='c-cizgi' x='220' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='265' y='86.5' font-size='14' text-anchor='middle'>mutlaka</text></svg>"
+    },
+    {
+     "yaz": "Olma şansını **sayıyla** söylemeye **olasılık** denir. “Belki” demek yerine “10’da 3” gibi bir sayı söyleyeceğiz."
+    },
+    {
+     "yaz": "Birlikte bakalım. İçinde yalnız sarı top olan bir torbadan bakmadan top alıyorsun.",
+     "satir": [
+      "sarı top gelmesi: mutlaka",
+      "mavi top gelmesi: olamaz, içeride mavi yok"
+     ]
+    },
+    {
+     "yaz": "Torbaya bir de mavi top koyalım. Artık sarı da gelebilir mavi de: ikisi için de “belki” deriz.",
+     "sekil": "<svg viewBox='0 0 320 52'><rect class='c-cizgi' x='96' y='6' width='128' height='40' rx='12'/><circle class='c-dolu2' cx='118' cy='26' r='11'/><text class='c-yazi' x='118' y='30.5' font-size='12' text-anchor='middle'>S</text><circle class='c-dolu2' cx='146' cy='26' r='11'/><text class='c-yazi' x='146' y='30.5' font-size='12' text-anchor='middle'>S</text><circle class='c-dolu2' cx='174' cy='26' r='11'/><text class='c-yazi' x='174' y='30.5' font-size='12' text-anchor='middle'>S</text><circle class='c-dolu' cx='202' cy='26' r='11'/><text class='c-yazi' x='202' y='30.5' font-size='12' text-anchor='middle'>M</text></svg>"
+    }
+   ],
+   "soru": {
+    "kok": "Kutuda yalnız kırmızı ve yeşil kalemler var. Bakmadan bir kalem alıyorsun. Yeşil gelmesi için ne dersin?",
+    "sik": [
+     "Mutlaka",
+     "Belki",
+     "Olamaz"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Kutuda kırmızı da var, elin ona da gidebilir.",
+     null,
+     "Kutuda yeşil kalem var, eline gelebilir."
+    ],
+    "evet": "Evet: yeşil de gelebilir, kırmızı da."
+   },
+   "yine": [
+    {
+     "yaz": "Kendine iki şey sor. İçeride **hiç** var mı? Yoksa olamaz. İçeride **yalnız** o mu var? Öyleyse mutlaka."
+    },
+    {
+     "yaz": "İkisi de değilse, yani hem o var hem başkası, cevap “belki”dir."
+    }
+   ],
+   "soru2": {
+    "kok": "Sepette yalnız elma ve armut var. Bakmadan bir meyve alıyorsun. Portakal gelmesi için ne dersin?",
+    "sik": [
+     "Belki",
+     "Mutlaka",
+     "Olamaz"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Elin yalnız sepettekilere değebilir. Portakal orada mı?",
+     "Mutlaka demek için sepette yalnız portakal olmalıydı.",
+     null
+    ],
+    "evet": "Evet: sepette hiç portakal yok."
+   }
+  },
+  {
+   "bolum": "Olası durumları saymak",
+   "baslik": "Eline gelebilecek her şeyi say",
+   "adim": [
+    {
+     "yaz": "Bir torbada 3 mavi, 2 sarı bilye var. Bakmadan bir tane çekeceksin.",
+     "sekil": "<svg viewBox='0 0 320 52'><rect class='c-cizgi' x='82' y='6' width='156' height='40' rx='12'/><circle class='c-dolu' cx='104' cy='26' r='11'/><text class='c-yazi' x='104' y='30.5' font-size='12' text-anchor='middle'>M</text><circle class='c-dolu' cx='132' cy='26' r='11'/><text class='c-yazi' x='132' y='30.5' font-size='12' text-anchor='middle'>M</text><circle class='c-dolu' cx='160' cy='26' r='11'/><text class='c-yazi' x='160' y='30.5' font-size='12' text-anchor='middle'>M</text><circle class='c-dolu2' cx='188' cy='26' r='11'/><text class='c-yazi' x='188' y='30.5' font-size='12' text-anchor='middle'>S</text><circle class='c-dolu2' cx='216' cy='26' r='11'/><text class='c-yazi' x='216' y='30.5' font-size='12' text-anchor='middle'>S</text></svg>"
+    },
+    {
+     "yaz": "Soru şu: eline kaç **ayrı** bilye gelebilir? Renge değil, bilyelere bak. Tek tek say: 1, 2, 3, 4, 5."
+    },
+    {
+     "yaz": "Eline gelebilecek her bir şeye **olası durum** denir. Burada 5 olası durum var."
+    },
+    {
+     "yaz": "“İki renk var, demek ki 2 durum” demek sık yapılan bir yanlış. Oysa torbadan **renk** çekmiyorsun, **bilye** çekiyorsun."
+    },
+    {
+     "yaz": "Aynı renkteki bilyelere numara yapıştırdığını düşün: mavi 1, mavi 2, mavi 3. Üçü de ayrı bilye."
+    },
+    {
+     "yaz": "Birlikte: kutuda 4 mavi, 3 sarı, 2 yeşil düğme var. Kaç olası durum var?",
+     "satir": [
+      "her düğme bir durum",
+      "4 + 3 + 2 = 9",
+      "9 olası durum"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Bir kutuda 5 kırmızı ve 2 beyaz mum var. Bakmadan bir mum alınıyor. Kaç olası durum vardır?",
+    "sik": [
+     "2",
+     "5",
+     "7"
+    ],
+    "dogru": 2,
+    "neden": [
+     "2, renk sayısı. Sen renk değil mum alıyorsun.",
+     "Beyaz mumlar da eline gelebilir, onları da say.",
+     null
+    ],
+    "evet": "Evet: 5 + 2 = 7 mum, 7 durum."
+   },
+   "yine": [
+    {
+     "yaz": "Beş kişilik bir aileyi düşün. İkisi çocuk, üçü yetişkin. Aralarından biri seçilecek."
+    },
+    {
+     "yaz": "Seçilebilecek kaç kişi var? “Çocuk ve yetişkin, 2” demezsin. Beş kişinin her biri seçilebilir: 5 durum."
+    }
+   ],
+   "soru2": {
+    "kok": "Bir tabakta 6 cevizli, 4 fıstıklı kurabiye var. Bakmadan bir kurabiye alınıyor. Kaç olası durum vardır?",
+    "sik": [
+     "10",
+     "2",
+     "24"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "2, çeşit sayısı. Kurabiyeleri tek tek say.",
+     "6 ile 4 çarpılmış. Tabaktakileri saymak için toplarız."
+    ],
+    "evet": "Evet: 6 + 4 = 10 kurabiye."
+   }
+  },
+  {
+   "bolum": "Olası durumları saymak",
+   "baslik": "Harf kartları nasıl sayılır?",
+   "adim": [
+    {
+     "yaz": "Bazen torbada harf kartları olur. KALE kelimesinin her harfi ayrı karta yazılsa 4 kart olur: K, A, L, E."
+    },
+    {
+     "yaz": "Aynı harf iki kez geçerse iki **ayrı kart** yazılır. ARABA’da üç tane A var, üçü de sayılır.",
+     "sekil": "<svg viewBox='0 0 320 40'><rect class='c-dolu2' x='87' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='100' y='25' font-size='14' text-anchor='middle'>A</text><rect class='c-cizgi' x='117' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='130' y='25' font-size='14' text-anchor='middle'>R</text><rect class='c-dolu2' x='147' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='160' y='25' font-size='14' text-anchor='middle'>A</text><rect class='c-cizgi' x='177' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='190' y='25' font-size='14' text-anchor='middle'>B</text><rect class='c-dolu2' x='207' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='220' y='25' font-size='14' text-anchor='middle'>A</text></svg>"
+    },
+    {
+     "yaz": "Birlikte: ARABA için kaç olası durum var?",
+     "satir": [
+      "kartlar: A, R, A, B, A",
+      "5 kart, 5 olası durum"
+     ]
+    },
+    {
+     "yaz": "Bazı sorular **ünlü** harfi sorar. Türkçede sekiz ünlü var: a, e, ı, i, o, ö, u, ü. Öteki harflere **ünsüz** denir."
+    },
+    {
+     "yaz": "ARABA kartlarının kaçında ünlü harf var?",
+     "satir": [
+      "ünlüler: A, A, A",
+      "3 kart, tekrar edenler de sayılır"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "LALE kelimesinin her harfi ayrı karta yazılıyor. Karıştırılan kartlardan biri çekilecek. Kaç olası durum vardır?",
+    "sik": [
+     "3",
+     "2",
+     "4"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Harf çeşidi sayılmış. İki L ayrı kartlarda duruyor.",
+     "Yalnız ünlüler ya da yalnız L’ler sayılmış. Bütün kartları say.",
+     null
+    ],
+    "evet": "Evet: L, A, L, E: 4 kart."
+   },
+   "yine": [
+    {
+     "yaz": "Kelimeyi harf harf söyle, her harfte masaya bir kart koy. Harf daha önce geçmiş mi diye bakma. Sonra masadaki kartları say.",
+     "sekil": "<svg viewBox='0 0 320 40'><rect class='c-cizgi' x='102' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='115' y='25' font-size='14' text-anchor='middle'>L</text><rect class='c-cizgi' x='132' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='145' y='25' font-size='14' text-anchor='middle'>A</text><rect class='c-cizgi' x='162' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='175' y='25' font-size='14' text-anchor='middle'>L</text><rect class='c-cizgi' x='192' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='205' y='25' font-size='14' text-anchor='middle'>E</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "PAPATYA kelimesinin her harfi ayrı karta yazılıyor. Kartlardan biri çekilecek. Kaç olası durum vardır?",
+    "sik": [
+     "7",
+     "4",
+     "3"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Harf çeşidi sayılmış: P, A, T, Y. Tekrar edenler de ayrı karttır.",
+     "Yalnız ünlüler sayılmış. Soru bütün kartları istiyor."
+    ],
+    "evet": "Evet: P, A, P, A, T, Y, A: 7 kart."
+   }
+  },
+  {
+   "bolum": "Olası durumları saymak",
+   "baslik": "Numaralar nasıl sayılır?",
+   "adim": [
+    {
+     "yaz": "Bazen kartlarda numara olur: “1’den 20’ye kadar”. Burada 20 kart vardır.",
+     "sekil": "<svg viewBox='0 0 320 74'><rect class='c-cizgi' x='12' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='25' y='25' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='42' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='55' y='25' font-size='14' text-anchor='middle'>2</text><rect class='c-cizgi' x='72' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='85' y='25' font-size='14' text-anchor='middle'>3</text><rect class='c-cizgi' x='102' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='115' y='25' font-size='14' text-anchor='middle'>4</text><rect class='c-cizgi' x='132' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='145' y='25' font-size='14' text-anchor='middle'>5</text><rect class='c-cizgi' x='162' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='175' y='25' font-size='14' text-anchor='middle'>6</text><rect class='c-cizgi' x='192' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='205' y='25' font-size='14' text-anchor='middle'>7</text><rect class='c-cizgi' x='222' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='235' y='25' font-size='14' text-anchor='middle'>8</text><rect class='c-cizgi' x='252' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='265' y='25' font-size='14' text-anchor='middle'>9</text><rect class='c-cizgi' x='282' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='295' y='25' font-size='14' text-anchor='middle'>10</text><rect class='c-cizgi' x='12' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='25' y='59' font-size='14' text-anchor='middle'>11</text><rect class='c-cizgi' x='42' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='55' y='59' font-size='14' text-anchor='middle'>12</text><rect class='c-cizgi' x='72' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='85' y='59' font-size='14' text-anchor='middle'>13</text><rect class='c-cizgi' x='102' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='115' y='59' font-size='14' text-anchor='middle'>14</text><rect class='c-cizgi' x='132' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='145' y='59' font-size='14' text-anchor='middle'>15</text><rect class='c-cizgi' x='162' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='175' y='59' font-size='14' text-anchor='middle'>16</text><rect class='c-cizgi' x='192' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='205' y='59' font-size='14' text-anchor='middle'>17</text><rect class='c-cizgi' x='222' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='235' y='59' font-size='14' text-anchor='middle'>18</text><rect class='c-cizgi' x='252' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='265' y='59' font-size='14' text-anchor='middle'>19</text><rect class='c-cizgi' x='282' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='295' y='59' font-size='14' text-anchor='middle'>20</text></svg>"
+    },
+    {
+     "yaz": "**Dahil** kelimesi “o sayı da içinde” demektir. “1 ve 20 dahil” ise 1 de var, 20 de var."
+    },
+    {
+     "yaz": "1’den başlamıyorsa dikkat: 10’dan 14’e kadar, 10 ve 14 dahil. Yazıp sayalım.",
+     "satir": [
+      "10, 11, 12, 13, 14",
+      "5 tane"
+     ]
+    },
+    {
+     "yaz": "14 − 10 = 4 çıkıyor, ama kart 5 tane. Çünkü çıkarınca baştaki 10 sayılmıyor."
+    },
+    {
+     "yaz": "O yüzden **büyükten küçüğü çıkar, 1 ekle**.",
+     "satir": [
+      "14 − 10 = 4",
+      "4 + 1 = 5"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Dolaplar 21’den 30’a kadar numaralı, 21 ve 30 dahil. Kaç dolap vardır?",
+    "sik": [
+     "9",
+     "10",
+     "30"
+    ],
+    "dogru": 1,
+    "neden": [
+     "30 − 21 = 9 doğru, ama 21 numaralı dolap sayılmadı. 1 ekle.",
+     null,
+     "1’den 20’ye kadar olan dolaplar burada yok."
+    ],
+    "evet": "Evet: 30 − 21 + 1 = 10."
+   },
+   "yine": [
+    {
+     "yaz": "Parmaklarını kullan. 3’ten 5’e kadar say: 3, 4, 5. Üç parmak kalktı. 5 − 3 ise 2. İlk parmak eksik kalıyor."
+    },
+    {
+     "yaz": "Emin olamazsan sayıları yan yana yaz ve tek tek say. Uzun sürmez, yanılmazsın.",
+     "sekil": "<svg viewBox='0 0 320 40'><rect class='c-cizgi' x='12' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='25' y='25' font-size='14' text-anchor='middle'>21</text><rect class='c-cizgi' x='42' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='55' y='25' font-size='14' text-anchor='middle'>22</text><rect class='c-cizgi' x='72' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='85' y='25' font-size='14' text-anchor='middle'>23</text><rect class='c-cizgi' x='102' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='115' y='25' font-size='14' text-anchor='middle'>24</text><rect class='c-cizgi' x='132' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='145' y='25' font-size='14' text-anchor='middle'>25</text><rect class='c-cizgi' x='162' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='175' y='25' font-size='14' text-anchor='middle'>26</text><rect class='c-cizgi' x='192' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='205' y='25' font-size='14' text-anchor='middle'>27</text><rect class='c-cizgi' x='222' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='235' y='25' font-size='14' text-anchor='middle'>28</text><rect class='c-cizgi' x='252' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='265' y='25' font-size='14' text-anchor='middle'>29</text><rect class='c-cizgi' x='282' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='295' y='25' font-size='14' text-anchor='middle'>30</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Biletler 5’ten 12’ye kadar numaralı, 5 ve 12 dahil. Kaç bilet vardır?",
+    "sik": [
+     "7",
+     "12",
+     "8"
+    ],
+    "dogru": 2,
+    "neden": [
+     "12 − 5 = 7 doğru, ama 5 numaralı bilet sayılmadı. 1 ekle.",
+     "1, 2, 3 ve 4 numaralı biletler burada yok.",
+     null
+    ],
+    "evet": "Evet: 12 − 5 + 1 = 8."
+   }
+  },
+  {
+   "bolum": "Olası durumları saymak",
+   "baslik": "Hangisinin gelmesi daha beklenir?",
+   "adim": [
+    {
+     "yaz": "Torbada 6 mavi, 3 sarı, 3 yeşil top var. Bakmadan bir top çekeceksin. Hangi rengi beklersin?",
+     "sekil": "<svg viewBox='0 0 320 80'><rect class='c-cizgi' x='68' y='6' width='184' height='68' rx='12'/><circle class='c-dolu' cx='90' cy='26' r='11'/><text class='c-yazi' x='90' y='30.5' font-size='12' text-anchor='middle'>M</text><circle class='c-dolu' cx='118' cy='26' r='11'/><text class='c-yazi' x='118' y='30.5' font-size='12' text-anchor='middle'>M</text><circle class='c-dolu' cx='146' cy='26' r='11'/><text class='c-yazi' x='146' y='30.5' font-size='12' text-anchor='middle'>M</text><circle class='c-dolu' cx='174' cy='26' r='11'/><text class='c-yazi' x='174' y='30.5' font-size='12' text-anchor='middle'>M</text><circle class='c-dolu' cx='202' cy='26' r='11'/><text class='c-yazi' x='202' y='30.5' font-size='12' text-anchor='middle'>M</text><circle class='c-dolu' cx='230' cy='26' r='11'/><text class='c-yazi' x='230' y='30.5' font-size='12' text-anchor='middle'>M</text><circle class='c-dolu2' cx='90' cy='54' r='11'/><text class='c-yazi' x='90' y='58.5' font-size='12' text-anchor='middle'>S</text><circle class='c-dolu2' cx='118' cy='54' r='11'/><text class='c-yazi' x='118' y='58.5' font-size='12' text-anchor='middle'>S</text><circle class='c-dolu2' cx='146' cy='54' r='11'/><text class='c-yazi' x='146' y='58.5' font-size='12' text-anchor='middle'>S</text><circle class='c-dolu3' cx='174' cy='54' r='11'/><text class='c-yazi' x='174' y='58.5' font-size='12' text-anchor='middle'>Y</text><circle class='c-dolu3' cx='202' cy='54' r='11'/><text class='c-yazi' x='202' y='58.5' font-size='12' text-anchor='middle'>Y</text><circle class='c-dolu3' cx='230' cy='54' r='11'/><text class='c-yazi' x='230' y='58.5' font-size='12' text-anchor='middle'>Y</text></svg>"
+    },
+    {
+     "yaz": "En çok maviyi. Çünkü eline değebilecek mavi top daha çok."
+    },
+    {
+     "yaz": "Aynı torbada sayısı **çok olanın** olasılığı **daha fazladır**. Sayısı **az olanınki daha azdır**."
+    },
+    {
+     "yaz": "Sarı ile yeşil üçer tane. Sayıları aynıysa olasılıkları da **eşittir**."
+    },
+    {
+     "yaz": "Birlikte: sepette 5 elma, 8 armut, 5 ayva var.",
+     "satir": [
+      "en çok armut var: olasılığı en fazla",
+      "elma 5, ayva 5: olasılıkları eşit"
+     ]
+    },
+    {
+     "yaz": "“Daha fazla” demek “mutlaka o gelir” demek değildir. Az olan da gelebilir. Yalnız onu daha az bekleriz."
+    }
+   ],
+   "soru": {
+    "kok": "Kutuda 7 mavi, 4 siyah, 7 kırmızı kalem var. Bakmadan bir kalem alınıyor. Hangisi doğrudur?",
+    "sik": [
+     "Siyah gelme olasılığı en fazladır.",
+     "Mavi ile kırmızının olasılığı eşittir.",
+     "Üç rengin olasılığı da eşittir."
+    ],
+    "dogru": 1,
+    "neden": [
+     "Siyahtan 4 tane var, ötekilerden daha az.",
+     null,
+     "Üç renk var ama sayıları aynı değil: siyah daha az."
+    ],
+    "evet": "Evet: ikisinden de 7 tane var."
+   },
+   "yine": [
+    {
+     "yaz": "Bir çekiliş düşün. Senin adın 5 kâğıtta, arkadaşının adı 1 kâğıtta yazılı. Hanginizin çıkmasını beklersin?"
+    },
+    {
+     "yaz": "Seninkini, çünkü kâğıdın çok. Arkadaşın da çıkabilir ama daha az beklenir. Torbadaki toplar da o kâğıtlar gibidir."
+    }
+   ],
+   "soru2": {
+    "kok": "Bir sınıfta 14 kız, 11 erkek var. Sınıftan bakmadan bir kişi seçiliyor. Hangisi doğrudur?",
+    "sik": [
+     "Kız seçilme olasılığı daha fazladır.",
+     "İkisinin olasılığı eşittir.",
+     "Mutlaka kız seçilir."
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "İki çeşit var ama sayıları aynı değil: 14 ve 11.",
+     "Sınıfta 11 erkek var, onlardan biri de seçilebilir."
+    ],
+    "evet": "Evet: 14, 11’den fazla."
+   }
+  },
+  {
+   "bolum": "Olası durumları saymak",
+   "baslik": "Olasılıkları eşitlemek",
+   "adim": [
+    {
+     "yaz": "Bir torbada 3 sarı, 5 mavi top var. İki rengin olasılığı eşit olsun istiyoruz. Ne yapabiliriz?",
+     "sekil": "<svg viewBox='0 0 320 80'><rect class='c-cizgi' x='82' y='6' width='156' height='68' rx='12'/><circle class='c-dolu2' cx='132' cy='26' r='11'/><text class='c-yazi' x='132' y='30.5' font-size='12' text-anchor='middle'>S</text><circle class='c-dolu2' cx='160' cy='26' r='11'/><text class='c-yazi' x='160' y='30.5' font-size='12' text-anchor='middle'>S</text><circle class='c-dolu2' cx='188' cy='26' r='11'/><text class='c-yazi' x='188' y='30.5' font-size='12' text-anchor='middle'>S</text><circle class='c-dolu' cx='104' cy='54' r='11'/><text class='c-yazi' x='104' y='58.5' font-size='12' text-anchor='middle'>M</text><circle class='c-dolu' cx='132' cy='54' r='11'/><text class='c-yazi' x='132' y='58.5' font-size='12' text-anchor='middle'>M</text><circle class='c-dolu' cx='160' cy='54' r='11'/><text class='c-yazi' x='160' y='58.5' font-size='12' text-anchor='middle'>M</text><circle class='c-dolu' cx='188' cy='54' r='11'/><text class='c-yazi' x='188' y='58.5' font-size='12' text-anchor='middle'>M</text><circle class='c-dolu' cx='216' cy='54' r='11'/><text class='c-yazi' x='216' y='58.5' font-size='12' text-anchor='middle'>M</text></svg>"
+    },
+    {
+     "yaz": "Aynı torbada olasılıkların eşit olması için **sayılar eşit** olmalı. Sarılar maviye yetişsin."
+    },
+    {
+     "yaz": "Yetişmesi için kaç sarı eklemeli?",
+     "satir": [
+      "mavi 5, sarı 3",
+      "5 − 3 = 2",
+      "2 sarı top eklenir"
+     ]
+    },
+    {
+     "yaz": "Başka yol da var: 2 mavi top **çıkarmak**. O zaman 3 sarı, 3 mavi kalır. Soru hangisini soruyorsa onu yap."
+    },
+    {
+     "yaz": "Tersinden de sorarlar: 10 sarı, 6 mavi var. Olasılıklar eşitlenene kadar mavi ekleniyor. Son durumda torbada kaç top olur?",
+     "satir": [
+      "10 − 6 = 4 mavi eklenir",
+      "mavi de 10 olur",
+      "10 + 10 = 20 top"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Kutuda 4 beyaz, 9 siyah düğme var. İki rengin olasılığı eşit olsun diye kaç beyaz düğme eklenmelidir?",
+    "sik": [
+     "5",
+     "9",
+     "13"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Kutuda zaten 4 beyaz var. Yalnız eksik olanı ekle.",
+     "4 ile 9 toplanmış. Aradaki farkı bulmalısın."
+    ],
+    "evet": "Evet: 9 − 4 = 5."
+   },
+   "yine": [
+    {
+     "yaz": "İki çocuğa eşit ceviz vereceksin. Birinde 9, ötekinde 4 var. Azı olan kaç tane daha almalı?"
+    },
+    {
+     "yaz": "4’ten 9’a kadar say: 5, 6, 7, 8, 9. Beş tane saydın. Fark bu."
+    }
+   ],
+   "soru2": {
+    "kok": "Kutuda 12 mavi, 7 yeşil boncuk var. Olasılıklar eşit olsun diye kaç mavi boncuk **çıkarılmalıdır**?",
+    "sik": [
+     "7",
+     "19",
+     "5"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Yeşil sayısı 7. Mavi de 7 kalmalı, 7 tane çıkarılmamalı.",
+     "12 ile 7 toplanmış. Aradaki farkı bul.",
+     null
+    ],
+    "evet": "Evet: 12 − 5 = 7, ikisi de 7 oldu."
+   }
+  },
+  {
+   "bolum": "Olasılığı kesirle yazmak",
+   "baslik": "Kesri hatırlayalım",
+   "adim": [
+    {
+     "yaz": "Olasılığı kesirle yazacağız. O yüzden önce kesri hatırlayalım."
+    },
+    {
+     "yaz": "Bir çikolatayı 5 eş parçaya böl, 2 parçasını al. Aldığın kısım “5’te 2”dir.",
+     "sekil": "<svg viewBox='0 0 320 68'><rect class='c-dolu2' x='40' y='8' width='48' height='32' rx='0'/><rect class='c-dolu2' x='88' y='8' width='48' height='32' rx='0'/><rect class='c-cizgi' x='136' y='8' width='48' height='32' rx='0'/><rect class='c-cizgi' x='184' y='8' width='48' height='32' rx='0'/><rect class='c-cizgi' x='232' y='8' width='48' height='32' rx='0'/><text class='c-yazi' x='160' y='60' font-size='14' text-anchor='middle'>5 eş parçanın 2’si</text></svg>"
+    },
+    {
+     "yaz": "Bunu {{2|5}} diye yazarız. Alttaki 5, **kaç eş parça** olduğunu söyler. Üstteki 2, **kaçını aldığını** söyler."
+    },
+    {
+     "yaz": "Kesirde üstteki sayıya **pay**, alttakine **payda** denir. Akılda kalsın: payda **aşağıda**."
+    },
+    {
+     "yaz": "Birlikte: 8 dilim pizzanın 3 dilimi yendi. Yenen kısım kaç?",
+     "satir": [
+      "bütün 8 dilim: alta 8",
+      "yenen 3 dilim: üste 3",
+      "{{3|8}}"
+     ]
+    },
+    {
+     "yaz": "Hepsi yenseydi {{8|8}} olurdu. Bu, pizzanın tamamıdır, yani **1**. Hiç yenmeseydi {{0|8}} olurdu, yani **0**."
+    }
+   ],
+   "soru": {
+    "kok": "10 yumurtanın 3’ü kırıldı. Kırılan yumurtalar bütünün kaçta kaçıdır?",
+    "sik": [
+     "{{3|7}}",
+     "{{3|10}}",
+     "{{10|3}}"
+    ],
+    "dogru": 1,
+    "neden": [
+     "7, sağlam yumurtalar. Alta bütün yumurtalar yazılır.",
+     null,
+     "Yerleri değişmiş. Bütün alta, sorulan üste gelir."
+    ],
+    "evet": "Evet: bütün 10 altta, kırılan 3 üstte."
+   },
+   "yine": [
+    {
+     "yaz": "Önce **altını** yaz: hepsi kaç? Sonra **üstünü** yaz: sorulan kaç? Bu sırayla gidersen yerleri karışmaz.",
+     "sekil": "<svg viewBox='0 0 320 68'><rect class='c-dolu2' x='40' y='8' width='24' height='32' rx='0'/><rect class='c-dolu2' x='64' y='8' width='24' height='32' rx='0'/><rect class='c-dolu2' x='88' y='8' width='24' height='32' rx='0'/><rect class='c-cizgi' x='112' y='8' width='24' height='32' rx='0'/><rect class='c-cizgi' x='136' y='8' width='24' height='32' rx='0'/><rect class='c-cizgi' x='160' y='8' width='24' height='32' rx='0'/><rect class='c-cizgi' x='184' y='8' width='24' height='32' rx='0'/><rect class='c-cizgi' x='208' y='8' width='24' height='32' rx='0'/><rect class='c-cizgi' x='232' y='8' width='24' height='32' rx='0'/><rect class='c-cizgi' x='256' y='8' width='24' height='32' rx='0'/><text class='c-yazi' x='160' y='60' font-size='14' text-anchor='middle'>10 kutu, 3’ü boyalı</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Bir duvarda 9 fayans var, 4’ü mavi. Mavi fayanslar bütünün kaçta kaçıdır?",
+    "sik": [
+     "{{4|5}}",
+     "{{9|4}}",
+     "{{4|9}}"
+    ],
+    "dogru": 2,
+    "neden": [
+     "5, mavi olmayanlar. Alta fayansların hepsini yaz.",
+     "Yerleri değişmiş. Hepsi alta yazılır.",
+     null
+    ],
+    "evet": "Evet: hepsi 9 altta, mavi 4 üstte."
+   }
+  },
+  {
+   "bolum": "Olasılığı kesirle yazmak",
+   "baslik": "Olasılık kesri: istenen bölü hepsi",
+   "adim": [
+    {
+     "yaz": "Torbada 3 sarı, 5 mavi bilye var. Bakmadan çekilen bilyenin sarı olma olasılığı kaçtır?",
+     "sekil": "<svg viewBox='0 0 320 52'><rect class='c-cizgi' x='40' y='6' width='240' height='40' rx='12'/><circle class='c-dolu2' cx='62' cy='26' r='11'/><text class='c-yazi' x='62' y='30.5' font-size='12' text-anchor='middle'>S</text><circle class='c-dolu2' cx='90' cy='26' r='11'/><text class='c-yazi' x='90' y='30.5' font-size='12' text-anchor='middle'>S</text><circle class='c-dolu2' cx='118' cy='26' r='11'/><text class='c-yazi' x='118' y='30.5' font-size='12' text-anchor='middle'>S</text><circle class='c-dolu' cx='146' cy='26' r='11'/><text class='c-yazi' x='146' y='30.5' font-size='12' text-anchor='middle'>M</text><circle class='c-dolu' cx='174' cy='26' r='11'/><text class='c-yazi' x='174' y='30.5' font-size='12' text-anchor='middle'>M</text><circle class='c-dolu' cx='202' cy='26' r='11'/><text class='c-yazi' x='202' y='30.5' font-size='12' text-anchor='middle'>M</text><circle class='c-dolu' cx='230' cy='26' r='11'/><text class='c-yazi' x='230' y='30.5' font-size='12' text-anchor='middle'>M</text><circle class='c-dolu' cx='258' cy='26' r='11'/><text class='c-yazi' x='258' y='30.5' font-size='12' text-anchor='middle'>M</text></svg>"
+    },
+    {
+     "yaz": "Önce **hepsini** say: 3 + 5 = 8. Eline 8 bilyeden biri gelecek. Bu sayı alta yazılır."
+    },
+    {
+     "yaz": "Sonra **istenenleri** say. Soru sarıyı soruyor, 3 tane sarı var. Bu sayı üste yazılır."
+    },
+    {
+     "yaz": "Olasılık {{3|8}}. “8 bilyeden 3’ü işime yarıyor” demektir."
+    },
+    {
+     "yaz": "Kural çıktı. Olasılık = **istenen durum sayısı** bölü **bütün durumların sayısı**.",
+     "sekil": "<svg viewBox='0 0 320 92'><text class='c-yazi' x='150' y='36' font-size='26' text-anchor='middle'>3</text><line class='c-cizgi' x1='130' y1='46' x2='170' y2='46'/><text class='c-yazi' x='150' y='74' font-size='26' text-anchor='middle'>5</text><line class='c-cizgi' x1='176' y1='28' x2='206' y2='28'/><text class='c-yazi' x='212' y='33' font-size='13' text-anchor='start'>pay: istenen</text><line class='c-cizgi' x1='176' y1='66' x2='206' y2='66'/><text class='c-yazi' x='212' y='71' font-size='13' text-anchor='start'>payda: hepsi</text></svg>"
+    },
+    {
+     "yaz": "Sorularda **rastgele** sözü geçer. “Bakmadan, seçmeden, gelişigüzel” demektir. Her birinin eline gelme şansı aynıdır."
+    },
+    {
+     "yaz": "Birlikte: 2 kırmızı, 4 mavi, 5 yeşil kalemden biri rastgele alınıyor. Yeşil olma olasılığı kaç?",
+     "satir": [
+      "hepsi: 2 + 4 + 5 = 11",
+      "istenen: yeşil, 5",
+      "{{5|11}}"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Kutuda 4 vişneli, 3 limonlu şeker var. Rastgele alınan şekerin limonlu olma olasılığı kaçtır?",
+    "sik": [
+     "{{3|4}}",
+     "{{4|7}}",
+     "{{3|7}}"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Alta yalnız vişneliler yazılmış. Oysa limonlular da eline gelebilir, hepsini say.",
+     "4, vişnelilerin sayısı. Soru limonluyu istiyor.",
+     null
+    ],
+    "evet": "Evet: hepsi 7, limonlu 3."
+   },
+   "yine": [
+    {
+     "yaz": "Kâğıda hep şu iki satırı aç, sonra doldur.",
+     "satir": [
+      "Hepsi: 4 + 3 = …",
+      "İstenen: limonlu, …",
+      "istenen üste, hepsi alta"
+     ]
+    },
+    {
+     "yaz": "En sık yanlış, alta **öteki rengi** yazmaktır. Alt sayı, istenenleri de içine alır. Bu yüzden payda paydan küçük olamaz."
+    }
+   ],
+   "soru2": {
+    "kok": "Bir rafta 5 roman, 8 öykü kitabı var. Rastgele alınan kitabın roman olma olasılığı kaçtır?",
+    "sik": [
+     "{{5|13}}",
+     "{{5|8}}",
+     "{{8|13}}"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Alta yalnız öyküler yazılmış. Rafta kaç kitap var?",
+     "8, öykü kitapları. Soru romanı istiyor."
+    ],
+    "evet": "Evet: hepsi 13, roman 5."
+   }
+  },
+  {
+   "bolum": "Olasılığı kesirle yazmak",
+   "baslik": "Tek bir şey soruluyorsa",
+   "adim": [
+    {
+     "yaz": "25 kişilik sınıfta öğretmen rastgele bir kişi seçecek. **Senin** seçilme olasılığın kaç?"
+    },
+    {
+     "yaz": "Kural aynı.",
+     "satir": [
+      "hepsi: 25 kişi",
+      "istenen: yalnız sen, 1 kişi",
+      "{{1|25}}"
+     ]
+    },
+    {
+     "yaz": "Sınıftaki herkes için aynı kesir çıkar. Herkesin şansı eşittir. Hepsi eşit şanslı n tane durum varsa her birinin olasılığı {{1|n}} olur. n burada “kaç taneyse o” demek."
+    },
+    {
+     "yaz": "Şöyle düşünen çok olur: “Ya seçilirim ya seçilmem. İki ihtimal var, demek ki {{1|2}}.” Bu **yanlış**."
+    },
+    {
+     "yaz": "Seçilmen için 1 kişi var, seçilmemen için 24 kişi. Bu ikisi eşit şanslı değil.",
+     "sekil": "<svg viewBox='0 0 320 134'><rect class='c-cizgi' x='110' y='6' width='20' height='20' rx='0'/><rect class='c-cizgi' x='130' y='6' width='20' height='20' rx='0'/><rect class='c-cizgi' x='150' y='6' width='20' height='20' rx='0'/><rect class='c-cizgi' x='170' y='6' width='20' height='20' rx='0'/><rect class='c-cizgi' x='190' y='6' width='20' height='20' rx='0'/><rect class='c-cizgi' x='110' y='26' width='20' height='20' rx='0'/><rect class='c-cizgi' x='130' y='26' width='20' height='20' rx='0'/><rect class='c-cizgi' x='150' y='26' width='20' height='20' rx='0'/><rect class='c-cizgi' x='170' y='26' width='20' height='20' rx='0'/><rect class='c-cizgi' x='190' y='26' width='20' height='20' rx='0'/><rect class='c-cizgi' x='110' y='46' width='20' height='20' rx='0'/><rect class='c-cizgi' x='130' y='46' width='20' height='20' rx='0'/><rect class='c-dolu2' x='150' y='46' width='20' height='20' rx='0'/><rect class='c-cizgi' x='170' y='46' width='20' height='20' rx='0'/><rect class='c-cizgi' x='190' y='46' width='20' height='20' rx='0'/><rect class='c-cizgi' x='110' y='66' width='20' height='20' rx='0'/><rect class='c-cizgi' x='130' y='66' width='20' height='20' rx='0'/><rect class='c-cizgi' x='150' y='66' width='20' height='20' rx='0'/><rect class='c-cizgi' x='170' y='66' width='20' height='20' rx='0'/><rect class='c-cizgi' x='190' y='66' width='20' height='20' rx='0'/><rect class='c-cizgi' x='110' y='86' width='20' height='20' rx='0'/><rect class='c-cizgi' x='130' y='86' width='20' height='20' rx='0'/><rect class='c-cizgi' x='150' y='86' width='20' height='20' rx='0'/><rect class='c-cizgi' x='170' y='86' width='20' height='20' rx='0'/><rect class='c-cizgi' x='190' y='86' width='20' height='20' rx='0'/><text class='c-yazi' x='160' y='126' font-size='14' text-anchor='middle'>25 kişiden biri sensin</text></svg>"
+    },
+    {
+     "yaz": "İki sonuç, ancak **şansları eşitse** {{1|2}} olur. Düzgün bir paranın yazı ya da tura gelmesi böyledir."
+    },
+    {
+     "yaz": "Zar da böyledir. Zar, yüzlerinde 1’den 6’ya kadar noktalar olan küçük küptür. 4 gelme olasılığı kaç?",
+     "satir": [
+      "yüzler: 1, 2, 3, 4, 5, 6",
+      "hepsi 6, istenen 1 tane",
+      "{{1|6}}"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "1’den 30’a kadar numaralı 30 eş karttan biri rastgele çekiliyor. 17 numaralı kartın gelme olasılığı kaçtır?",
+    "sik": [
+     "{{17|30}}",
+     "{{1|2}}",
+     "{{1|30}}"
+    ],
+    "dogru": 2,
+    "neden": [
+     "17, kartın üstündeki yazı. O karttan kaç tane var?",
+     "“Gelir ya da gelmez” iki eşit şans değil. 29 kart gelmemesi için var.",
+     null
+    ],
+    "evet": "Evet: 30 karttan yalnız biri 17."
+   },
+   "yine": [
+    {
+     "yaz": "Büyük bir çekilişte bir biletin var. “Ya çıkar ya çıkmaz, yarı yarıya” diyebilir misin? Hayır, binlerce bilet var."
+    },
+    {
+     "yaz": "Senin biletin 1 tane. Bütün biletler alta yazılır. Bilet çoksa şansın küçük olur."
+    }
+   ],
+   "soru2": {
+    "kok": "Bir apartmanda 12 daire var. Yönetici bir daireyi rastgele seçiyor. 5 numaralı dairenin seçilme olasılığı kaçtır?",
+    "sik": [
+     "{{1|12}}",
+     "{{5|12}}",
+     "{{1|5}}"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "5, dairenin adı gibi. 5 numaralı daireden bir tane var.",
+     "Alta bütün daireler yazılır: 12."
+    ],
+    "evet": "Evet: 12 daireden yalnız biri."
+   }
+  },
+  {
+   "bolum": "Olasılığı kesirle yazmak",
+   "baslik": "Kesri sadeleştirmek",
+   "adim": [
+    {
+     "yaz": "Torbada 4 sarı, 6 mor top var. Sarı olasılığı {{4|10}}. Ama şıklarda {{4|10}} yok, {{2|5}} var. Yanlış mı yaptın?"
+    },
+    {
+     "yaz": "Hayır. {{4|10}} ile {{2|5}} aynı büyüklükte. Şeritlere bak.",
+     "sekil": "<svg viewBox='0 0 320 90'><rect class='c-dolu2' x='14' y='8' width='22' height='30' rx='0'/><rect class='c-dolu2' x='36' y='8' width='22' height='30' rx='0'/><rect class='c-dolu2' x='58' y='8' width='22' height='30' rx='0'/><rect class='c-dolu2' x='80' y='8' width='22' height='30' rx='0'/><rect class='c-cizgi' x='102' y='8' width='22' height='30' rx='0'/><rect class='c-cizgi' x='124' y='8' width='22' height='30' rx='0'/><rect class='c-cizgi' x='146' y='8' width='22' height='30' rx='0'/><rect class='c-cizgi' x='168' y='8' width='22' height='30' rx='0'/><rect class='c-cizgi' x='190' y='8' width='22' height='30' rx='0'/><rect class='c-cizgi' x='212' y='8' width='22' height='30' rx='0'/><text class='c-yazi' x='246' y='28' font-size='14' text-anchor='start'>4/10</text><rect class='c-dolu2' x='14' y='52' width='44' height='30' rx='0'/><rect class='c-dolu2' x='58' y='52' width='44' height='30' rx='0'/><rect class='c-cizgi' x='102' y='52' width='44' height='30' rx='0'/><rect class='c-cizgi' x='146' y='52' width='44' height='30' rx='0'/><rect class='c-cizgi' x='190' y='52' width='44' height='30' rx='0'/><text class='c-yazi' x='246' y='72' font-size='14' text-anchor='start'>2/5</text></svg>"
+    },
+    {
+     "yaz": "10 parçayı ikişer ikişer birleştirdik. 10 parça 5 oldu, boyalı 4 parça 2 oldu. Boyalı yer değişmedi."
+    },
+    {
+     "yaz": "Kural: üstü ve altı **aynı sayıya bölersen** kesrin değeri değişmez. Buna **sadeleştirme** denir."
+    },
+    {
+     "yaz": "Birlikte: {{12|30}}",
+     "satir": [
+      "ikisi de 2’ye bölünür: {{6|15}}",
+      "ikisi de 3’e bölünür: {{2|5}}",
+      "başka ortak bölen yok, bitti"
+     ]
+    },
+    {
+     "yaz": "Sırayla **2, 3, 5** dene. İkisi de bölünüyorsa böl, yeniden dene. Bölünmüyorsa sonrakine geç. Yetmezse 7 ile 11’i de dene."
+    },
+    {
+     "yaz": "Yalnız üstü ya da yalnız altı bölersen kesir değişir. Üstten ve alttan **çıkarma** yapmak da olmaz: {{4|10}} ile {{3|9}} aynı değildir."
+    }
+   ],
+   "soru": {
+    "kok": "{{6|15}} kesrinin sadeleşmiş hâli hangisidir?",
+    "sik": [
+     "{{2|5}}",
+     "{{3|5}}",
+     "{{2|15}}"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "6’yı 3’e bölünce 2 olur. Üst ve alt aynı sayıya bölünmeli.",
+     "Yalnız üst bölünmüş. 15’i de 3’e böl."
+    ],
+    "evet": "Evet: ikisini de 3’e böldün."
+   },
+   "yine": [
+    {
+     "yaz": "Küçük adımlarla: {{8|20}}",
+     "satir": [
+      "ikisi de çift, 2’ye böl: {{4|10}}",
+      "yine ikisi de çift: {{2|5}}",
+      "2 ile 5’in ortak böleni yok"
+     ]
+    },
+    {
+     "yaz": "Çift sayı 2’ye bölünür. Sonu 0 ya da 5 olan 5’e bölünür. Rakamlarının toplamı 3’e bölünen sayı 3’e bölünür: 15 için 1 + 5 = 6."
+    }
+   ],
+   "soru2": {
+    "kok": "Bir kutuda 9 mavi, 3 beyaz çorap var. Rastgele alınan çorabın mavi olma olasılığının en sade hâli hangisidir?",
+    "sik": [
+     "{{1|3}}",
+     "{{1|4}}",
+     "{{3|4}}"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Beyaz, maviye bölünmüş. İstenen mavi, alta da hepsi yazılır: {{9|12}}.",
+     "Bu, beyaz çorabın olasılığı. Soru maviyi istiyor.",
+     null
+    ],
+    "evet": "Evet: {{9|12}}, ikisini 3’e böldün."
+   }
+  },
+  {
+   "bolum": "Olasılığı kesirle yazmak",
+   "baslik": "Söylenmeyen sayıyı önce bul",
+   "adim": [
+    {
+     "yaz": "Bazen soru istediğin sayıyı vermez, onu senin bulmanı bekler."
+    },
+    {
+     "yaz": "“40 kitabın 16’sı öykü, **kalanı** roman.” Roman sayısı yazmıyor. “Kalanı” sözü sana çıkarma yap diyor."
+    },
+    {
+     "yaz": "Seçilen kitabın roman olma olasılığı kaç?",
+     "satir": [
+      "roman: 40 − 16 = 24",
+      "hepsi: 40",
+      "{{24|40}}: ikisini 8’e böl, {{3|5}}"
+     ]
+    },
+    {
+     "yaz": "8’e böldük, çünkü 8 ikisini de bölüyor. Göremeseydin üç kez 2’ye bölerdin. Sonuç aynı çıkar."
+    }
+   ],
+   "soru": {
+    "kok": "24 saksının 9’u domates, 5’i biber, kalanı patlıcan. Rastgele alınan saksının patlıcan olma olasılığı kaçtır?",
+    "sik": [
+     "{{7|12}}",
+     "{{5|12}}",
+     "{{5|7}}"
+    ],
+    "dogru": 1,
+    "neden": [
+     "{{14|24}} bulunmuş. 14, domates ile biberin toplamı. Kalanı bul: 24 − 14.",
+     null,
+     "10, 14’e bölünmüş. Alta bütün saksılar yazılır: 24."
+    ],
+    "evet": "Evet: 24 − 9 − 5 = 10, {{10|24}} = {{5|12}}."
+   },
+   "yine": [
+    {
+     "yaz": "Verilenleri bir liste yap, eksik yeri doldur.",
+     "satir": [
+      "domates 9",
+      "biber 5",
+      "patlıcan ?",
+      "hepsi 24"
+     ]
+    },
+    {
+     "yaz": "9 + 5 = 14. 14’ten 24’e kaç var? İşte patlıcan sayısı o. Sonra istenen üste, hepsi alta."
+    }
+   ],
+   "soru2": {
+    "kok": "18 balonun 7’si mavi, 5’i sarı, kalanı yeşil. Rastgele alınan balonun yeşil olma olasılığı kaçtır?",
+    "sik": [
+     "{{1|3}}",
+     "{{2|3}}",
+     "{{1|2}}"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "{{12|18}} bulunmuş. 12, mavi ile sarının toplamı. Yeşili bul: 18 − 12.",
+     "Yeşil, ötekilere bölünmüş: {{6|12}}. Alta bütün balonlar yazılır."
+    ],
+    "evet": "Evet: 18 − 7 − 5 = 6, {{6|18}} = {{1|3}}."
+   }
+  },
+  {
+   "bolum": "Olasılığı kesirle yazmak",
+   "baslik": "Bir sayının kesrini bulmak",
+   "adim": [
+    {
+     "yaz": "“48 dolabın {{1|3}}’ü dolu.” Kaç dolap dolu, yazmıyor. Onu da önce sen bulacaksın."
+    },
+    {
+     "yaz": "{{1|3}}, “3 eş parçanın 1’i” demekti. Öyleyse 48 dolabı 3 eş parçaya böleceğiz.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-dolu2' x='40' y='10' width='80' height='34' rx='0'/><rect class='c-cizgi' x='120' y='10' width='80' height='34' rx='0'/><rect class='c-cizgi' x='200' y='10' width='80' height='34' rx='0'/><text class='c-yazi' x='160' y='64' font-size='14' text-anchor='middle'>3 eş parçanın 1 tanesi</text></svg>"
+    },
+    {
+     "yaz": "Hesaplayalım.",
+     "satir": [
+      "48 ÷ 3 = 16",
+      "dolu: 16 dolap"
+     ]
+    },
+    {
+     "yaz": "Üstte 1’den büyük sayı varsa: 60’ın {{2|5}}’i kaç?",
+     "satir": [
+      "önce alttakine böl: 60 ÷ 5 = 12",
+      "bu bir parça, 2 parça al",
+      "12 × 2 = 24"
+     ]
+    },
+    {
+     "yaz": "Bulduğun sayı neyin sayısı, yanına yaz. 48 dolabın 16’sı **dolu**. Soru boş olanı istiyorsa bir adım daha var: 48 − 16 = 32."
+    }
+   ],
+   "soru": {
+    "kok": "35 çocuğun {{3|5}}’i yüzme biliyor. Kaç çocuk yüzme biliyor?",
+    "sik": [
+     "7",
+     "21",
+     "14"
+    ],
+    "dogru": 1,
+    "neden": [
+     "7, beş eş parçadan biri. Üç parça alacaksın.",
+     null,
+     "14, yüzme bilmeyenler. Soru bilenleri istiyor."
+    ],
+    "evet": "Evet: 35 ÷ 5 = 7, 7 × 3 = 21."
+   },
+   "yine": [
+    {
+     "yaz": "Çocukları 5 eş gruba ayır. Bir grupta kaç çocuk olur? Boyalı üç grubu topla.",
+     "sekil": "<svg viewBox='0 0 320 68'><rect class='c-dolu2' x='40' y='8' width='48' height='32' rx='0'/><rect class='c-dolu2' x='88' y='8' width='48' height='32' rx='0'/><rect class='c-dolu2' x='136' y='8' width='48' height='32' rx='0'/><rect class='c-cizgi' x='184' y='8' width='48' height='32' rx='0'/><rect class='c-cizgi' x='232' y='8' width='48' height='32' rx='0'/><text class='c-yazi' x='160' y='60' font-size='14' text-anchor='middle'>hepsi 35 çocuk, 3 grup boyalı</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "30 koltuğun {{2|5}}’i dolu. Rastgele seçilen koltuğun **boş** olma olasılığı kaçtır?",
+    "sik": [
+     "{{2|5}}",
+     "{{12|18}}",
+     "{{3|5}}"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Bu dolu olma olasılığı: 12 koltuk dolu. Boşlar kaç tane?",
+     "Dolu, boşa bölünmüş. İstenen boş üste, hepsi alta: 30.",
+     null
+    ],
+    "evet": "Evet: 12 dolu, 18 boş, {{18|30}} = {{3|5}}."
+   }
+  },
+  {
+   "bolum": "Olasılığı kesirle yazmak",
+   "baslik": "İki özelliği olanlar: tablo kur",
+   "adim": [
+    {
+     "yaz": "Bir otobüste 50 yolcu var: 20 öğrenci, 30 yetişkin. Öğrencilerin 8’i, yetişkinlerin 6’sı ayakta. Bir yolcu rastgele seçilecek."
+    },
+    {
+     "yaz": "Her yolcunun iki özelliği var: öğrenci mi yetişkin mi, ayakta mı oturuyor mu? Böyle işlerde **tablo** çiz, bilinenleri yerleştir.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-dolu' x='13' y='6' width='84' height='30' rx='0'/><text class='c-yazi' x='55' y='26.5' font-size='14' text-anchor='middle'></text><rect class='c-dolu' x='97' y='6' width='70' height='30' rx='0'/><text class='c-yazi' x='132' y='26.5' font-size='14' text-anchor='middle'>ayakta</text><rect class='c-dolu' x='167' y='6' width='70' height='30' rx='0'/><text class='c-yazi' x='202' y='26.5' font-size='14' text-anchor='middle'>oturan</text><rect class='c-dolu' x='237' y='6' width='70' height='30' rx='0'/><text class='c-yazi' x='272' y='26.5' font-size='14' text-anchor='middle'>hepsi</text><rect class='c-cizgi' x='13' y='36' width='84' height='30' rx='0'/><text class='c-yazi' x='55' y='56.5' font-size='14' text-anchor='middle'>öğrenci</text><rect class='c-cizgi' x='97' y='36' width='70' height='30' rx='0'/><text class='c-yazi' x='132' y='56.5' font-size='14' text-anchor='middle'>8</text><rect class='c-cizgi' x='167' y='36' width='70' height='30' rx='0'/><text class='c-yazi' x='202' y='56.5' font-size='14' text-anchor='middle'>?</text><rect class='c-cizgi' x='237' y='36' width='70' height='30' rx='0'/><text class='c-yazi' x='272' y='56.5' font-size='14' text-anchor='middle'>20</text><rect class='c-cizgi' x='13' y='66' width='84' height='30' rx='0'/><text class='c-yazi' x='55' y='86.5' font-size='14' text-anchor='middle'>yetişkin</text><rect class='c-cizgi' x='97' y='66' width='70' height='30' rx='0'/><text class='c-yazi' x='132' y='86.5' font-size='14' text-anchor='middle'>6</text><rect class='c-cizgi' x='167' y='66' width='70' height='30' rx='0'/><text class='c-yazi' x='202' y='86.5' font-size='14' text-anchor='middle'>?</text><rect class='c-cizgi' x='237' y='66' width='70' height='30' rx='0'/><text class='c-yazi' x='272' y='86.5' font-size='14' text-anchor='middle'>30</text></svg>"
+    },
+    {
+     "yaz": "Boş yerleri çıkararak doldur.",
+     "satir": [
+      "oturan öğrenci: 20 − 8 = 12",
+      "oturan yetişkin: 30 − 6 = 24"
+     ]
+    },
+    {
+     "yaz": "Tablo doldu. Artık soru ne sorarsa kutusuna bakarız.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-dolu' x='13' y='6' width='84' height='30' rx='0'/><text class='c-yazi' x='55' y='26.5' font-size='14' text-anchor='middle'></text><rect class='c-dolu' x='97' y='6' width='70' height='30' rx='0'/><text class='c-yazi' x='132' y='26.5' font-size='14' text-anchor='middle'>ayakta</text><rect class='c-dolu' x='167' y='6' width='70' height='30' rx='0'/><text class='c-yazi' x='202' y='26.5' font-size='14' text-anchor='middle'>oturan</text><rect class='c-dolu' x='237' y='6' width='70' height='30' rx='0'/><text class='c-yazi' x='272' y='26.5' font-size='14' text-anchor='middle'>hepsi</text><rect class='c-cizgi' x='13' y='36' width='84' height='30' rx='0'/><text class='c-yazi' x='55' y='56.5' font-size='14' text-anchor='middle'>öğrenci</text><rect class='c-cizgi' x='97' y='36' width='70' height='30' rx='0'/><text class='c-yazi' x='132' y='56.5' font-size='14' text-anchor='middle'>8</text><rect class='c-cizgi' x='167' y='36' width='70' height='30' rx='0'/><text class='c-yazi' x='202' y='56.5' font-size='14' text-anchor='middle'>12</text><rect class='c-cizgi' x='237' y='36' width='70' height='30' rx='0'/><text class='c-yazi' x='272' y='56.5' font-size='14' text-anchor='middle'>20</text><rect class='c-cizgi' x='13' y='66' width='84' height='30' rx='0'/><text class='c-yazi' x='55' y='86.5' font-size='14' text-anchor='middle'>yetişkin</text><rect class='c-cizgi' x='97' y='66' width='70' height='30' rx='0'/><text class='c-yazi' x='132' y='86.5' font-size='14' text-anchor='middle'>6</text><rect class='c-cizgi' x='167' y='66' width='70' height='30' rx='0'/><text class='c-yazi' x='202' y='86.5' font-size='14' text-anchor='middle'>24</text><rect class='c-cizgi' x='237' y='66' width='70' height='30' rx='0'/><text class='c-yazi' x='272' y='86.5' font-size='14' text-anchor='middle'>30</text></svg>"
+    },
+    {
+     "yaz": "Seçilen yolcunun **oturan bir yetişkin** olma olasılığı kaç?",
+     "satir": [
+      "istenen kutu: 24",
+      "bütün yolcular: 50",
+      "{{24|50}} = {{12|25}}"
+     ]
+    },
+    {
+     "yaz": "Alta 30 yazmadık. Seçim bütün yolcular arasından yapılıyor. “**Yetişkinlerden** biri seçiliyor” deseydi alta 30 yazardık. Seçim nereden yapılıyorsa alta o yazılır."
+    }
+   ],
+   "soru": {
+    "kok": "Aynı otobüste 50 yolcudan biri rastgele seçiliyor. Seçilenin **ayakta** olma olasılığı kaçtır? (Ayakta: 8 öğrenci, 6 yetişkin.)",
+    "sik": [
+     "{{7|25}}",
+     "{{4|25}}",
+     "{{7|18}}"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Yalnız 8 öğrenci sayılmış. Ayakta duran yetişkinler de var.",
+     "Alta oturanlar yazılmış: 36. Seçim 50 kişiden yapılıyor."
+    ],
+    "evet": "Evet: 8 + 6 = 14, {{14|50}} = {{7|25}}."
+   },
+   "yine": [
+    {
+     "yaz": "Tabloda sorulan kutuya parmağını koy: o **üst** sayı. Sonra seçimin nereden yapıldığına bak: o **alt** sayı."
+    },
+    {
+     "yaz": "“Ayakta” sorulunca iki kutu birden uygundur, ikisini topla.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='70' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='120' y='26.5' font-size='14' text-anchor='middle'></text><rect class='c-dolu' x='170' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='210' y='26.5' font-size='14' text-anchor='middle'>ayakta</text><rect class='c-cizgi' x='70' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='120' y='56.5' font-size='14' text-anchor='middle'>öğrenci</text><rect class='c-cizgi' x='170' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='210' y='56.5' font-size='14' text-anchor='middle'>8</text><rect class='c-cizgi' x='70' y='66' width='100' height='30' rx='0'/><text class='c-yazi' x='120' y='86.5' font-size='14' text-anchor='middle'>yetişkin</text><rect class='c-cizgi' x='170' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='210' y='86.5' font-size='14' text-anchor='middle'>6</text><rect class='c-cizgi' x='70' y='96' width='100' height='30' rx='0'/><text class='c-yazi' x='120' y='116.5' font-size='14' text-anchor='middle'>hepsi</text><rect class='c-cizgi' x='170' y='96' width='80' height='30' rx='0'/><text class='c-yazi' x='210' y='116.5' font-size='14' text-anchor='middle'>14</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Bir kafede 12 çay, 8 kahve siparişi var. Çayların 5’i, kahvelerin 2’si şekersiz. Rastgele seçilen siparişin **şekerli çay** olma olasılığı kaçtır?",
+    "sik": [
+     "{{7|12}}",
+     "{{7|20}}",
+     "{{1|4}}"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Alta yalnız çaylar yazılmış. Seçim bütün siparişler arasından.",
+     null,
+     "{{5|20}} bulunmuş. 5, şekersiz çay. Şekerli çay: 12 − 5."
+    ],
+    "evet": "Evet: şekerli çay 7, hepsi 20."
+   }
+  },
+  {
+   "bolum": "Kartlardan uygun olanı seçmek",
+   "baslik": "Tek, çift ve katlar",
+   "adim": [
+    {
+     "yaz": "Numaralı kartlarda soru renk değil **sayı özelliği** sorar. En çok sorulanları hatırlayalım."
+    },
+    {
+     "yaz": "**Çift sayı** 2’ye tam bölünür: sonu 0, 2, 4, 6, 8. **Tek sayının** sonu 1, 3, 5, 7, 9 olur."
+    },
+    {
+     "yaz": "**Kat**, o sayıyı arka arkaya ekleyince çıkan sayılardır. 3’ün katları: 3, 6, 9, 12… İlk kat sayının **kendisidir**."
+    },
+    {
+     "yaz": "Birlikte: 1’den 20’ye kadar numaralı kartlar var, 1 ve 20 dahil. 3’ün katı gelme olasılığı kaç?",
+     "satir": [
+      "listele: 3, 6, 9, 12, 15, 18",
+      "sonraki 21, kart yok, dur",
+      "6 kart uygun",
+      "{{6|20}} = {{3|10}}"
+     ]
+    },
+    {
+     "yaz": "Uygun kartları işaretledik.",
+     "sekil": "<svg viewBox='0 0 320 74'><rect class='c-cizgi' x='12' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='25' y='25' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='42' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='55' y='25' font-size='14' text-anchor='middle'>2</text><rect class='c-dolu2' x='72' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='85' y='25' font-size='14' text-anchor='middle'>3</text><rect class='c-cizgi' x='102' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='115' y='25' font-size='14' text-anchor='middle'>4</text><rect class='c-cizgi' x='132' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='145' y='25' font-size='14' text-anchor='middle'>5</text><rect class='c-dolu2' x='162' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='175' y='25' font-size='14' text-anchor='middle'>6</text><rect class='c-cizgi' x='192' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='205' y='25' font-size='14' text-anchor='middle'>7</text><rect class='c-cizgi' x='222' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='235' y='25' font-size='14' text-anchor='middle'>8</text><rect class='c-dolu2' x='252' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='265' y='25' font-size='14' text-anchor='middle'>9</text><rect class='c-cizgi' x='282' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='295' y='25' font-size='14' text-anchor='middle'>10</text><rect class='c-cizgi' x='12' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='25' y='59' font-size='14' text-anchor='middle'>11</text><rect class='c-dolu2' x='42' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='55' y='59' font-size='14' text-anchor='middle'>12</text><rect class='c-cizgi' x='72' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='85' y='59' font-size='14' text-anchor='middle'>13</text><rect class='c-cizgi' x='102' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='115' y='59' font-size='14' text-anchor='middle'>14</text><rect class='c-dolu2' x='132' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='145' y='59' font-size='14' text-anchor='middle'>15</text><rect class='c-cizgi' x='162' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='175' y='59' font-size='14' text-anchor='middle'>16</text><rect class='c-cizgi' x='192' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='205' y='59' font-size='14' text-anchor='middle'>17</text><rect class='c-dolu2' x='222' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='235' y='59' font-size='14' text-anchor='middle'>18</text><rect class='c-cizgi' x='252' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='265' y='59' font-size='14' text-anchor='middle'>19</text><rect class='c-cizgi' x='282' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='295' y='59' font-size='14' text-anchor='middle'>20</text></svg>"
+    },
+    {
+     "yaz": "Günler de böyle listelenir. Ayın 1’i cumartesiyse öteki cumartesiler? Hafta 7 gün, hep 7 ekle.",
+     "satir": [
+      "1, 8, 15, 22, 29",
+      "sonraki 36, ayda yok, dur"
+     ]
+    },
+    {
+     "yaz": "Listeyi akıldan sayma, **yaz**. En sık unutulan, listenin **ucundaki** sayıdır. Son sayı da kat mı diye ayrıca bak."
+    }
+   ],
+   "soru": {
+    "kok": "1’den 12’ye kadar numaralı 12 karttan biri rastgele çekiliyor. 4’ün katı gelme olasılığı kaçtır?",
+    "sik": [
+     "{{1|6}}",
+     "{{1|3}}",
+     "{{1|4}}"
+    ],
+    "dogru": 2,
+    "neden": [
+     "{{2|12}} bulunmuş. Listeyi yaz: 4, 8, … Uçtaki sayıya da bak.",
+     "{{4|12}} bulunmuş. 4 kartın adı. Kaç tane kat var, say.",
+     null
+    ],
+    "evet": "Evet: 4, 8, 12: {{3|12}} = {{1|4}}."
+   },
+   "yine": [
+    {
+     "yaz": "Kartları önüne dizdiğini düşün. Her dördüncü karta bir işaret koy. Sonra işaretleri say.",
+     "sekil": "<svg viewBox='0 0 320 74'><rect class='c-cizgi' x='72' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='85' y='25' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='102' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='115' y='25' font-size='14' text-anchor='middle'>2</text><rect class='c-cizgi' x='132' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='145' y='25' font-size='14' text-anchor='middle'>3</text><rect class='c-dolu2' x='162' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='175' y='25' font-size='14' text-anchor='middle'>4</text><rect class='c-cizgi' x='192' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='205' y='25' font-size='14' text-anchor='middle'>5</text><rect class='c-cizgi' x='222' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='235' y='25' font-size='14' text-anchor='middle'>6</text><rect class='c-cizgi' x='72' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='85' y='59' font-size='14' text-anchor='middle'>7</text><rect class='c-dolu2' x='102' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='115' y='59' font-size='14' text-anchor='middle'>8</text><rect class='c-cizgi' x='132' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='145' y='59' font-size='14' text-anchor='middle'>9</text><rect class='c-cizgi' x='162' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='175' y='59' font-size='14' text-anchor='middle'>10</text><rect class='c-cizgi' x='192' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='205' y='59' font-size='14' text-anchor='middle'>11</text><rect class='c-dolu2' x='222' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='235' y='59' font-size='14' text-anchor='middle'>12</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "1’den 15’e kadar numaralı 15 karttan biri rastgele çekiliyor. 5’in katı gelme olasılığı kaçtır?",
+    "sik": [
+     "{{1|3}}",
+     "{{1|5}}",
+     "{{2|15}}"
+    ],
+    "dogru": 1,
+    "neden": [
+     "{{5|15}} bulunmuş. 5’in katlarını listele, kaç tane?",
+     null,
+     "Yalnız iki kat sayılmış. 5 ile 10’dan sonra bir tane daha var."
+    ],
+    "evet": "Evet: 5, 10, 15: {{3|15}} = {{1|5}}."
+   }
+  },
+  {
+   "bolum": "Kartlardan uygun olanı seçmek",
+   "baslik": "Bölen ve asal sayı",
+   "adim": [
+    {
+     "yaz": "12 cevizi eş gruplara ayıracaksın, hiç artmayacak. 3’erli olur: 12 ÷ 3 = 4. 5’erli olmaz, 2 tane artar."
+    },
+    {
+     "yaz": "Bir sayıyı **artansız** bölen sayılara onun **böleni** denir. 12’nin bölenleri: 1, 2, 3, 4, 6, 12."
+    },
+    {
+     "yaz": "Şimdi 7’ye bak. 7 ceviz ya tek tek ayrılır ya da 7’si bir arada. Başka yolu yok. Bölenleri yalnız 1 ve 7."
+    },
+    {
+     "yaz": "Yalnız **iki** böleni olan (1 ve kendisi) sayılara **asal sayı** denir. 7 asaldır, 12 değildir."
+    },
+    {
+     "yaz": "İki tuzak var. **1 asal değildir**, çünkü tek böleni var. **2 asaldır**, tek çift asal odur."
+    },
+    {
+     "yaz": "30’a kadar asallar işaretli. Şimdilik bakarak kullan, sınava kadar aklında kalsın.",
+     "sekil": "<svg viewBox='0 0 320 108'><rect class='c-cizgi' x='12' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='25' y='25' font-size='14' text-anchor='middle'>1</text><rect class='c-dolu2' x='42' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='55' y='25' font-size='14' text-anchor='middle'>2</text><rect class='c-dolu2' x='72' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='85' y='25' font-size='14' text-anchor='middle'>3</text><rect class='c-cizgi' x='102' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='115' y='25' font-size='14' text-anchor='middle'>4</text><rect class='c-dolu2' x='132' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='145' y='25' font-size='14' text-anchor='middle'>5</text><rect class='c-cizgi' x='162' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='175' y='25' font-size='14' text-anchor='middle'>6</text><rect class='c-dolu2' x='192' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='205' y='25' font-size='14' text-anchor='middle'>7</text><rect class='c-cizgi' x='222' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='235' y='25' font-size='14' text-anchor='middle'>8</text><rect class='c-cizgi' x='252' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='265' y='25' font-size='14' text-anchor='middle'>9</text><rect class='c-cizgi' x='282' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='295' y='25' font-size='14' text-anchor='middle'>10</text><rect class='c-dolu2' x='12' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='25' y='59' font-size='14' text-anchor='middle'>11</text><rect class='c-cizgi' x='42' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='55' y='59' font-size='14' text-anchor='middle'>12</text><rect class='c-dolu2' x='72' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='85' y='59' font-size='14' text-anchor='middle'>13</text><rect class='c-cizgi' x='102' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='115' y='59' font-size='14' text-anchor='middle'>14</text><rect class='c-cizgi' x='132' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='145' y='59' font-size='14' text-anchor='middle'>15</text><rect class='c-cizgi' x='162' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='175' y='59' font-size='14' text-anchor='middle'>16</text><rect class='c-dolu2' x='192' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='205' y='59' font-size='14' text-anchor='middle'>17</text><rect class='c-cizgi' x='222' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='235' y='59' font-size='14' text-anchor='middle'>18</text><rect class='c-dolu2' x='252' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='265' y='59' font-size='14' text-anchor='middle'>19</text><rect class='c-cizgi' x='282' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='295' y='59' font-size='14' text-anchor='middle'>20</text><rect class='c-cizgi' x='12' y='74' width='26' height='28' rx='4'/><text class='c-yazi' x='25' y='93' font-size='14' text-anchor='middle'>21</text><rect class='c-cizgi' x='42' y='74' width='26' height='28' rx='4'/><text class='c-yazi' x='55' y='93' font-size='14' text-anchor='middle'>22</text><rect class='c-dolu2' x='72' y='74' width='26' height='28' rx='4'/><text class='c-yazi' x='85' y='93' font-size='14' text-anchor='middle'>23</text><rect class='c-cizgi' x='102' y='74' width='26' height='28' rx='4'/><text class='c-yazi' x='115' y='93' font-size='14' text-anchor='middle'>24</text><rect class='c-cizgi' x='132' y='74' width='26' height='28' rx='4'/><text class='c-yazi' x='145' y='93' font-size='14' text-anchor='middle'>25</text><rect class='c-cizgi' x='162' y='74' width='26' height='28' rx='4'/><text class='c-yazi' x='175' y='93' font-size='14' text-anchor='middle'>26</text><rect class='c-cizgi' x='192' y='74' width='26' height='28' rx='4'/><text class='c-yazi' x='205' y='93' font-size='14' text-anchor='middle'>27</text><rect class='c-cizgi' x='222' y='74' width='26' height='28' rx='4'/><text class='c-yazi' x='235' y='93' font-size='14' text-anchor='middle'>28</text><rect class='c-dolu2' x='252' y='74' width='26' height='28' rx='4'/><text class='c-yazi' x='265' y='93' font-size='14' text-anchor='middle'>29</text><rect class='c-cizgi' x='282' y='74' width='26' height='28' rx='4'/><text class='c-yazi' x='295' y='93' font-size='14' text-anchor='middle'>30</text></svg>"
+    },
+    {
+     "yaz": "Unutursan dene: 21 asal mı?",
+     "satir": [
+      "2’ye bölünmez",
+      "3’e bölünür: 21 ÷ 3 = 7",
+      "1 ve 21’den başka böleni var, asal değil"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "1’den 10’a kadar numaralı 10 karttan biri rastgele çekiliyor. Asal sayı gelme olasılığı kaçtır?",
+    "sik": [
+     "{{1|2}}",
+     "{{3|10}}",
+     "{{2|5}}"
+    ],
+    "dogru": 2,
+    "neden": [
+     "1 ya da 9 da asal sayılmış. 1’in tek böleni var, 9 ise 3’e bölünür.",
+     "2 unutulmuş. 2 çift ama asaldır.",
+     null
+    ],
+    "evet": "Evet: 2, 3, 5, 7: {{4|10}} = {{2|5}}."
+   },
+   "yine": [
+    {
+     "yaz": "Sayı kadar taşı dikdörtgen diz. 6 taş 2 sıra 3’erli dizilir: asal değil.",
+     "sekil": "<svg viewBox='0 0 320 56'><rect class='c-dolu2' x='127' y='6' width='22' height='22' rx='0'/><rect class='c-dolu2' x='149' y='6' width='22' height='22' rx='0'/><rect class='c-dolu2' x='171' y='6' width='22' height='22' rx='0'/><rect class='c-dolu2' x='127' y='28' width='22' height='22' rx='0'/><rect class='c-dolu2' x='149' y='28' width='22' height='22' rx='0'/><rect class='c-dolu2' x='171' y='28' width='22' height='22' rx='0'/></svg>"
+    },
+    {
+     "yaz": "5 taşı yalnız tek sıra dizebilirsin. Tek sıradan başka yolu olmayan sayılar asaldır. 1 bunun dışında kalır."
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisi asal sayıdır?",
+    "sik": [
+     "15",
+     "2",
+     "1"
+    ],
+    "dogru": 1,
+    "neden": [
+     "15, 3’e ve 5’e bölünür. 1 ve kendisinden başka böleni var.",
+     null,
+     "1’in yalnız bir böleni var. Asal için iki bölen gerekir."
+    ],
+    "evet": "Evet: 2’nin bölenleri yalnız 1 ve 2."
+   }
+  },
+  {
+   "bolum": "Kartlardan uygun olanı seçmek",
+   "baslik": "Tam kare sayılar",
+   "adim": [
+    {
+     "yaz": "Aynı sayıyı kendisiyle çarp: 3 × 3 = 9. 9 kareyi 3 sıra, 3 sütun dizersin, ortaya tam bir kare çıkar.",
+     "sekil": "<svg viewBox='0 0 320 84'><rect class='c-dolu2' x='124' y='6' width='24' height='24' rx='0'/><rect class='c-dolu2' x='148' y='6' width='24' height='24' rx='0'/><rect class='c-dolu2' x='172' y='6' width='24' height='24' rx='0'/><rect class='c-dolu2' x='124' y='30' width='24' height='24' rx='0'/><rect class='c-dolu2' x='148' y='30' width='24' height='24' rx='0'/><rect class='c-dolu2' x='172' y='30' width='24' height='24' rx='0'/><rect class='c-dolu2' x='124' y='54' width='24' height='24' rx='0'/><rect class='c-dolu2' x='148' y='54' width='24' height='24' rx='0'/><rect class='c-dolu2' x='172' y='54' width='24' height='24' rx='0'/></svg>"
+    },
+    {
+     "yaz": "Böyle sayılara **tam kare** denir. Bir sayının kendisiyle çarpımıdır."
+    },
+    {
+     "yaz": "Sırayla yazalım.",
+     "satir": [
+      "1 × 1 = 1",
+      "2 × 2 = 4",
+      "3 × 3 = 9",
+      "4 × 4 = 16",
+      "5 × 5 = 25"
+     ]
+    },
+    {
+     "yaz": "Devamı 36, 49, 64, 81, 100 diye gider. **1 de tam karedir**, onu atlama."
+    },
+    {
+     "yaz": "Birlikte: 1’den 20’ye kadar numaralı 20 karttan biri çekiliyor. Tam kare gelme olasılığı kaç?",
+     "satir": [
+      "listele: 1, 4, 9, 16",
+      "sonraki 25, kart yok",
+      "{{4|20}} = {{1|5}}"
+     ]
+    },
+    {
+     "yaz": "“Tam kare” ile “2’nin katı” karışmasın. 6, 2’nin katıdır ama hiçbir sayının kendisiyle çarpımı değildir."
+    }
+   ],
+   "soru": {
+    "kok": "1’den 40’a kadar numaralı 40 karttan biri çekiliyor. Kaç kart tam karedir?",
+    "sik": [
+     "5",
+     "6",
+     "20"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Listede bir eksik var. 1’den başla: 1, 4, 9, … 6 × 6 kaç?",
+     null,
+     "Çift sayılar sayılmış. Tam kare, bir sayının kendisiyle çarpımıdır."
+    ],
+    "evet": "Evet: 1, 4, 9, 16, 25, 36."
+   },
+   "yine": [
+    {
+     "yaz": "Taşlarla dene. 4 taş 2’ye 2 kare olur. 9 taş 3’e 3 olur. 6 taşla kare yapamazsın, ya eksik kalır ya artar."
+    },
+    {
+     "yaz": "Listeyi çarpım tablosundan çıkar: 1 × 1, 2 × 2, 3 × 3… Sonuç kart sayısını geçince dur."
+    }
+   ],
+   "soru2": {
+    "kok": "1’den 25’e kadar numaralı 25 karttan biri çekiliyor. Tam kare gelme olasılığı kaçtır?",
+    "sik": [
+     "{{1|5}}",
+     "{{4|25}}",
+     "{{12|25}}"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Uçlardan biri unutulmuş. 1 ve 25 de tam karedir.",
+     "Çift sayılar sayılmış: 12 tane. Tam kare başka bir şey."
+    ],
+    "evet": "Evet: 1, 4, 9, 16, 25: {{5|25}} = {{1|5}}."
+   }
+  },
+  {
+   "bolum": "Kartlardan uygun olanı seçmek",
+   "baslik": "İki şart birden varsa",
+   "adim": [
+    {
+     "yaz": "Bazen soru iki şart koyar: “Hem çift hem 10’dan büyük.” İkisini de sağlayan kartlar sayılır."
+    },
+    {
+     "yaz": "Yol şu: önce **bir** şarta göre listele. Sonra listeden öteki şarta **uymayanları çiz**."
+    },
+    {
+     "yaz": "Birlikte: 1’den 20’ye kadar kartlardan “çift ve 3’ün katı” olanlar",
+     "satir": [
+      "3’ün katları: 3, 6, 9, 12, 15, 18",
+      "tek olanları çiz: 3, 9, 15",
+      "kalan: 6, 12, 18",
+      "{{3|20}}"
+     ]
+    },
+    {
+     "yaz": "Şartta **olmayan** da geçebilir: “4’ün katı olmayan çift sayılar”. Yine aynı yol: çiftleri yaz, 4’ün katlarını çiz."
+    },
+    {
+     "yaz": "1’den 12’ye kadar deneyelim.",
+     "satir": [
+      "çiftler: 2, 4, 6, 8, 10, 12",
+      "4’ün katlarını çiz: 4, 8, 12",
+      "kalan: 2, 6, 10",
+      "{{3|12}} = {{1|4}}"
+     ]
+    },
+    {
+     "yaz": "Sarı kalanlar cevap.",
+     "sekil": "<svg viewBox='0 0 320 74'><rect class='c-cizgi' x='72' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='85' y='25' font-size='14' text-anchor='middle'>1</text><rect class='c-dolu2' x='102' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='115' y='25' font-size='14' text-anchor='middle'>2</text><rect class='c-cizgi' x='132' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='145' y='25' font-size='14' text-anchor='middle'>3</text><rect class='c-cizgi' x='162' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='175' y='25' font-size='14' text-anchor='middle'>4</text><rect class='c-cizgi' x='192' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='205' y='25' font-size='14' text-anchor='middle'>5</text><rect class='c-dolu2' x='222' y='6' width='26' height='28' rx='4'/><text class='c-yazi' x='235' y='25' font-size='14' text-anchor='middle'>6</text><rect class='c-cizgi' x='72' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='85' y='59' font-size='14' text-anchor='middle'>7</text><rect class='c-cizgi' x='102' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='115' y='59' font-size='14' text-anchor='middle'>8</text><rect class='c-cizgi' x='132' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='145' y='59' font-size='14' text-anchor='middle'>9</text><rect class='c-dolu2' x='162' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='175' y='59' font-size='14' text-anchor='middle'>10</text><rect class='c-cizgi' x='192' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='205' y='59' font-size='14' text-anchor='middle'>11</text><rect class='c-cizgi' x='222' y='40' width='26' height='28' rx='4'/><text class='c-yazi' x='235' y='59' font-size='14' text-anchor='middle'>12</text></svg>"
+    },
+    {
+     "yaz": "Üç şart varsa yol değişmez. Kalan listeye üçüncü şartla bir kez daha bakar, uymayanları yine çizersin."
+    }
+   ],
+   "soru": {
+    "kok": "1’den 10’a kadar numaralı 10 karttan biri çekiliyor. Hem tek hem 5’ten büyük gelme olasılığı kaçtır?",
+    "sik": [
+     "{{1|5}}",
+     "{{1|2}}",
+     "{{3|10}}"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Yalnız bir şarta bakılmış. Listeden öteki şarta uymayanları çiz.",
+     "5 de sayılmış. 5’ten **büyük** diyor, 5’in kendisi olmaz."
+    ],
+    "evet": "Evet: 7 ve 9: {{2|10}} = {{1|5}}."
+   },
+   "yine": [
+    {
+     "yaz": "Kapıda iki görevli var. Birincisi “tek misin?” diye soruyor, ikincisi “5’ten büyük müsün?” diye. İkisinden de geçen içeri girer."
+    },
+    {
+     "yaz": "Sırayla geçir.",
+     "satir": [
+      "birinciden geçen: 1, 3, 5, 7, 9",
+      "ikinciden geçen: 7, 9"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "1’den 20’ye kadar numaralı kartlardan kaç tanesi hem 5’in katı hem tektir?",
+    "sik": [
+     "4",
+     "2",
+     "10"
+    ],
+    "dogru": 1,
+    "neden": [
+     "5, 10, 15, 20 yazılmış ama çift olanlar çizilmemiş.",
+     null,
+     "Bütün tek sayılar sayılmış. 5’in katı olmayanları çiz."
+    ],
+    "evet": "Evet: 5 ve 15."
+   }
+  },
+  {
+   "bolum": "0 ile 1 arasında",
+   "baslik": "Hiç olmaz: 0, mutlaka olur: 1",
+   "adim": [
+    {
+     "yaz": "Kutuda yalnız 6 mavi kalem var. Rastgele birini alacaksın. Kırmızı gelme olasılığını yazalım."
+    },
+    {
+     "yaz": "Kural aynı.",
+     "satir": [
+      "hepsi 6",
+      "kırmızı 0 tane",
+      "{{0|6}} = 0"
+     ]
+    },
+    {
+     "yaz": "Hiç gerçekleşemeyen olaya **imkânsız olay** denir. Olasılığı **0**’dır."
+    },
+    {
+     "yaz": "Peki mavi gelme olasılığı?",
+     "satir": [
+      "hepsi 6",
+      "mavi 6 tane",
+      "{{6|6}} = 1"
+     ]
+    },
+    {
+     "yaz": "Mutlaka gerçekleşen olaya **kesin olay** denir. Olasılığı **1**’dir."
+    },
+    {
+     "yaz": "Öteki bütün olasılıklar bu ikisinin arasındadır. 0’a yakınsa az beklenir, 1’e yakınsa çok beklenir.",
+     "sekil": "<svg viewBox='0 0 320 88'><line class='c-vurgu' x1='36' y1='52' x2='284' y2='52'/><line class='c-cizgi' x1='36' y1='45' x2='36' y2='59'/><text class='c-yazi' x='36' y='78' font-size='15' text-anchor='middle'>0</text><line class='c-cizgi' x1='98' y1='45' x2='98' y2='59'/><text class='c-yazi' x='98' y='78' font-size='15' text-anchor='middle'>¼</text><line class='c-cizgi' x1='160' y1='45' x2='160' y2='59'/><text class='c-yazi' x='160' y='78' font-size='15' text-anchor='middle'>½</text><line class='c-cizgi' x1='222' y1='45' x2='222' y2='59'/><text class='c-yazi' x='222' y='78' font-size='15' text-anchor='middle'>¾</text><line class='c-cizgi' x1='284' y1='45' x2='284' y2='59'/><text class='c-yazi' x='284' y='78' font-size='15' text-anchor='middle'>1</text><text class='c-yazi' x='36' y='26' font-size='13' text-anchor='middle'>imkânsız</text><text class='c-yazi' x='160' y='26' font-size='13' text-anchor='middle'>yarı yarıya</text><text class='c-yazi' x='284' y='26' font-size='13' text-anchor='middle'>kesin</text><circle class='c-dolu2' cx='98' cy='52' r='7'/><circle class='c-dolu2' cx='222' cy='52' r='7'/></svg>"
+    },
+    {
+     "yaz": "Demek ki olasılık 0’dan küçük, 1’den büyük **olamaz**. {{5|4}} bulduysan bir yanlış var: 4 bilyenin 5’i sarı olamaz. Büyük olasılıkla pay ile payda yer değiştirmiştir."
+    }
+   ],
+   "soru": {
+    "kok": "Hangi sayı bir olayın olasılığı **olamaz**?",
+    "sik": [
+     "0",
+     "{{7|5}}",
+     "{{5|7}}"
+    ],
+    "dogru": 1,
+    "neden": [
+     "0 olabilir. İmkânsız olayın olasılığı budur.",
+     null,
+     "5, 7’den küçük. Bu sayı 0 ile 1 arasında, olabilir."
+    ],
+    "evet": "Evet: 7, 5’ten büyük. Sayı 1’i geçiyor."
+   },
+   "yine": [
+    {
+     "yaz": "Bir şişeyi düşün. Boşsa 0, tam doluysa 1. Şişe boştan daha boş, doludan daha dolu olmaz."
+    },
+    {
+     "yaz": "Olasılık da böyledir. Kesirde üstteki, alttakini geçerse şişe taşmış demektir: olmaz.",
+     "sekil": "<svg viewBox='0 0 320 68'><rect class='c-dolu2' x='40' y='8' width='60' height='32' rx='0'/><rect class='c-dolu2' x='100' y='8' width='60' height='32' rx='0'/><rect class='c-dolu2' x='160' y='8' width='60' height='32' rx='0'/><rect class='c-cizgi' x='220' y='8' width='60' height='32' rx='0'/><text class='c-yazi' x='160' y='60' font-size='14' text-anchor='middle'>4’te 3: şişe tam dolu değil</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Yüzlerinde 1’den 6’ya kadar sayılar olan bir küp atılıyor. Hangisi **kesin** olaydır?",
+    "sik": [
+     "Çift sayı gelmesi",
+     "6 gelmesi",
+     "7’den küçük gelmesi"
+    ],
+    "dogru": 2,
+    "neden": [
+     "1, 3 ya da 5 gelirse olmaz. Kesin demek, her durumda olmak.",
+     "Altı yüzden yalnız biri 6. Başka sayı da gelebilir.",
+     null
+    ],
+    "evet": "Evet: altı sayının hepsi 7’den küçük."
+   }
+  },
+  {
+   "bolum": "0 ile 1 arasında",
+   "baslik": "Kesirden yüzdeye",
+   "adim": [
+    {
+     "yaz": "“Yüzde 50 indirim” deriz. **Yüzde**, “100’de kaç” demektir. Yüzde 50 = {{50|100}}. Kısa işareti %50."
+    },
+    {
+     "yaz": "Bazı sorular olasılığı yüzde ister. O zaman kesrin altını **100 yapacağız**."
+    },
+    {
+     "yaz": "Sadeleştirirken bölüyorduk. Tersi de olur: üstü ve altı **aynı sayıyla çarparsan** değer değişmez. Buna **genişletme** denir.",
+     "sekil": "<svg viewBox='0 0 320 90'><rect class='c-dolu2' x='14' y='8' width='44' height='30' rx='0'/><rect class='c-dolu2' x='58' y='8' width='44' height='30' rx='0'/><rect class='c-cizgi' x='102' y='8' width='44' height='30' rx='0'/><rect class='c-cizgi' x='146' y='8' width='44' height='30' rx='0'/><rect class='c-cizgi' x='190' y='8' width='44' height='30' rx='0'/><text class='c-yazi' x='246' y='28' font-size='14' text-anchor='start'>2/5</text><rect class='c-dolu2' x='14' y='52' width='22' height='30' rx='0'/><rect class='c-dolu2' x='36' y='52' width='22' height='30' rx='0'/><rect class='c-dolu2' x='58' y='52' width='22' height='30' rx='0'/><rect class='c-dolu2' x='80' y='52' width='22' height='30' rx='0'/><rect class='c-cizgi' x='102' y='52' width='22' height='30' rx='0'/><rect class='c-cizgi' x='124' y='52' width='22' height='30' rx='0'/><rect class='c-cizgi' x='146' y='52' width='22' height='30' rx='0'/><rect class='c-cizgi' x='168' y='52' width='22' height='30' rx='0'/><rect class='c-cizgi' x='190' y='52' width='22' height='30' rx='0'/><rect class='c-cizgi' x='212' y='52' width='22' height='30' rx='0'/><text class='c-yazi' x='246' y='72' font-size='14' text-anchor='start'>4/10</text></svg>"
+    },
+    {
+     "yaz": "Birlikte: olasılık {{2|5}} ise yüzde kaç?",
+     "satir": [
+      "5’i 100 yapan sayı: 100 ÷ 5 = 20",
+      "üstü de 20 ile çarp: 2 × 20 = 40",
+      "{{40|100}}, yani yüzde 40"
+     ]
+    },
+    {
+     "yaz": "Alttaki sayı 100’ü bölmüyorsa önce sadeleştir: {{6|8}} = {{3|4}} = {{75|100}}, yüzde 75."
+    },
+    {
+     "yaz": "Olasılık virgüllü de yazılır. {{75|100}}, 100 kuruşun 75’idir: 0,75 lira. Yani {{75|100}} = 0,75."
+    },
+    {
+     "yaz": "Virgüllü sayıyı yüzdeye çevirirken de kuruş gibi oku.",
+     "satir": [
+      "0,25: 25 kuruş, yüzde 25",
+      "0,3: 30 kuruş, yüzde 30"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Bir olayın olasılığı {{3|10}} ise bu yüzde kaçtır?",
+    "sik": [
+     "3",
+     "30",
+     "13"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Alt sayı 10 iken okunmuş. Önce altı 100 yap.",
+     null,
+     "3 ile 10 toplanmış. Üstü ve altı 10 ile çarp."
+    ],
+    "evet": "Evet: {{3|10}} = {{30|100}}."
+   },
+   "yine": [
+    {
+     "yaz": "Yarım ekmek, ekmeğin yüzde 50’sidir. Çeyreği yüzde 25’idir. Üç çeyreği yüzde 75’idir.",
+     "sekil": "<svg viewBox='0 0 320 68'><rect class='c-dolu2' x='40' y='8' width='60' height='32' rx='0'/><rect class='c-dolu2' x='100' y='8' width='60' height='32' rx='0'/><rect class='c-dolu2' x='160' y='8' width='60' height='32' rx='0'/><rect class='c-cizgi' x='220' y='8' width='60' height='32' rx='0'/><text class='c-yazi' x='160' y='60' font-size='14' text-anchor='middle'>her parça 25, üç parça 75</text></svg>"
+    },
+    {
+     "yaz": "Bütünü hep 100 say. Kaç parçaysa 100’ü o kadara böl. Sonra aldığın parça kadar topla."
+    }
+   ],
+   "soru2": {
+    "kok": "20 öğrencinin 5’i gözlüklü. Rastgele seçilen öğrencinin gözlüklü olma olasılığı yüzde kaçtır?",
+    "sik": [
+     "5",
+     "20",
+     "25"
+    ],
+    "dogru": 2,
+    "neden": [
+     "5, kişi sayısı. Kesri yaz: {{5|20}}, sonra altı 100 yap.",
+     "20, sınıftaki kişi sayısı. Kesri yaz, altı 100 yap.",
+     null
+    ],
+    "evet": "Evet: {{5|20}} = {{25|100}}."
+   }
+  },
+  {
+   "bolum": "0 ile 1 arasında",
+   "baslik": "Olmama olasılığı",
+   "adim": [
+    {
+     "yaz": "8 bilyenin 3’ü sarı. Sarı **gelme** olasılığı {{3|8}}. Peki sarı **gelmeme** olasılığı?",
+     "sekil": "<svg viewBox='0 0 320 52'><rect class='c-cizgi' x='40' y='6' width='240' height='40' rx='12'/><circle class='c-dolu2' cx='62' cy='26' r='11'/><text class='c-yazi' x='62' y='30.5' font-size='12' text-anchor='middle'>S</text><circle class='c-dolu2' cx='90' cy='26' r='11'/><text class='c-yazi' x='90' y='30.5' font-size='12' text-anchor='middle'>S</text><circle class='c-dolu2' cx='118' cy='26' r='11'/><text class='c-yazi' x='118' y='30.5' font-size='12' text-anchor='middle'>S</text><circle class='c-dolu' cx='146' cy='26' r='11'/><text class='c-yazi' x='146' y='30.5' font-size='12' text-anchor='middle'>M</text><circle class='c-dolu' cx='174' cy='26' r='11'/><text class='c-yazi' x='174' y='30.5' font-size='12' text-anchor='middle'>M</text><circle class='c-dolu' cx='202' cy='26' r='11'/><text class='c-yazi' x='202' y='30.5' font-size='12' text-anchor='middle'>M</text><circle class='c-dolu' cx='230' cy='26' r='11'/><text class='c-yazi' x='230' y='30.5' font-size='12' text-anchor='middle'>M</text><circle class='c-dolu' cx='258' cy='26' r='11'/><text class='c-yazi' x='258' y='30.5' font-size='12' text-anchor='middle'>M</text></svg>"
+    },
+    {
+     "yaz": "Sarı olmayanlar 5 tane. Demek ki gelmeme olasılığı {{5|8}}."
+    },
+    {
+     "yaz": "İkisini yan yana koy: 3 parça ile 5 parça bütünü doldurdu. {{3|8}} + {{5|8}} = {{8|8}} = 1",
+     "sekil": "<svg viewBox='0 0 320 68'><rect class='c-dolu2' x='40' y='8' width='30' height='32' rx='0'/><rect class='c-dolu2' x='70' y='8' width='30' height='32' rx='0'/><rect class='c-dolu2' x='100' y='8' width='30' height='32' rx='0'/><rect class='c-cizgi' x='130' y='8' width='30' height='32' rx='0'/><rect class='c-cizgi' x='160' y='8' width='30' height='32' rx='0'/><rect class='c-cizgi' x='190' y='8' width='30' height='32' rx='0'/><rect class='c-cizgi' x='220' y='8' width='30' height='32' rx='0'/><rect class='c-cizgi' x='250' y='8' width='30' height='32' rx='0'/><text class='c-yazi' x='160' y='60' font-size='14' text-anchor='middle'>3 parça gelme, 5 parça gelmeme</text></svg>"
+    },
+    {
+     "yaz": "Bir olay ya olur ya olmaz, üçüncüsü yok. Bu yüzden olma ile olmamanın toplamı **her zaman 1’dir**."
+    },
+    {
+     "yaz": "Öyleyse olmama olasılığını bulmak için 1’den çıkar. 1’i, kesrin altındaki sayıyla yaz: altı 8 ise 1 = {{8|8}}."
+    },
+    {
+     "yaz": "Birlikte: gelme olasılığı {{2|7}}. Gelmeme olasılığı kaç?",
+     "satir": [
+      "1 = {{7|7}}",
+      "altlar aynı, üstleri çıkar: 7 − 2 = 5",
+      "{{5|7}}"
+     ]
+    },
+    {
+     "yaz": "Virgüllüyse: olma olasılığı 0,3. Olmama kaç? Lira gibi düşün.",
+     "satir": [
+      "1 lira 100 kuruş, 0,3 lira 30 kuruş",
+      "100 − 30 = 70 kuruş",
+      "0,7"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Bir olayın olma olasılığı {{4|9}}. Olmama olasılığı kaçtır?",
+    "sik": [
+     "{{9|4}}",
+     "{{5|9}}",
+     "−{{4|9}}"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Kesir ters çevrilmiş. 1’den büyük oldu, olasılık böyle olamaz.",
+     null,
+     "Önüne eksi konmuş. Olasılık 0’dan küçük olamaz. 1’den çıkar."
+    ],
+    "evet": "Evet: {{9|9}} − {{4|9}} = {{5|9}}."
+   },
+   "yine": [
+    {
+     "yaz": "9 dilim börekten 4’ü yendi. Yenmeyen kaç dilim? 5. Yani 9’da 5.",
+     "sekil": "<svg viewBox='0 0 320 68'><rect class='c-dolu2' x='40' y='8' width='26.6667' height='32' rx='0'/><rect class='c-dolu2' x='66.6667' y='8' width='26.6667' height='32' rx='0'/><rect class='c-dolu2' x='93.3333' y='8' width='26.6667' height='32' rx='0'/><rect class='c-dolu2' x='120' y='8' width='26.6667' height='32' rx='0'/><rect class='c-cizgi' x='146.667' y='8' width='26.6667' height='32' rx='0'/><rect class='c-cizgi' x='173.333' y='8' width='26.6667' height='32' rx='0'/><rect class='c-cizgi' x='200' y='8' width='26.6667' height='32' rx='0'/><rect class='c-cizgi' x='226.667' y='8' width='26.6667' height='32' rx='0'/><rect class='c-cizgi' x='253.333' y='8' width='26.6667' height='32' rx='0'/><text class='c-yazi' x='160' y='60' font-size='14' text-anchor='middle'>yenen 4, yenmeyen 5</text></svg>"
+    },
+    {
+     "yaz": "Alt sayı değişmez, çünkü börek aynı börek. Yalnız üst, kalan dilime döner."
+    }
+   ],
+   "soru2": {
+    "kok": "Yarın yağmur yağma olasılığı yüzde 35. Yağmama olasılığı yüzde kaçtır?",
+    "sik": [
+     "65",
+     "35",
+     "135"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Olma ile olmama ancak yüzde 50’de eşit olur. Toplam 100 etmeli.",
+     "100 ile 35 toplanmış. 100’den çıkarmalısın."
+    ],
+    "evet": "Evet: 100 − 35 = 65."
+   }
+  },
+  {
+   "bolum": "0 ile 1 arasında",
+   "baslik": "İki torbadan hangisi?",
+   "adim": [
+    {
+     "yaz": "Birinci torbada 3 mavi, 2 sarı top var. İkinci torbada 4 mavi, 6 sarı. Mavi istiyorsan elini hangisine uzatırsın?",
+     "sekil": "<svg viewBox='0 0 320 104'><rect class='c-cizgi' x='8' y='6' width='144' height='72' rx='10'/><circle class='c-dolu' cx='28' cy='24' r='7'/><circle class='c-dolu' cx='54' cy='24' r='7'/><circle class='c-dolu' cx='80' cy='24' r='7'/><circle class='c-dolu2' cx='106' cy='24' r='7'/><circle class='c-dolu2' cx='132' cy='24' r='7'/><text class='c-yazi' x='80' y='96' font-size='13' text-anchor='middle'>1. torba</text><rect class='c-cizgi' x='168' y='6' width='144' height='72' rx='10'/><circle class='c-dolu' cx='188' cy='24' r='7'/><circle class='c-dolu' cx='214' cy='24' r='7'/><circle class='c-dolu' cx='240' cy='24' r='7'/><circle class='c-dolu' cx='266' cy='24' r='7'/><circle class='c-dolu2' cx='292' cy='24' r='7'/><circle class='c-dolu2' cx='188' cy='42' r='7'/><circle class='c-dolu2' cx='214' cy='42' r='7'/><circle class='c-dolu2' cx='240' cy='42' r='7'/><circle class='c-dolu2' cx='266' cy='42' r='7'/><circle class='c-dolu2' cx='292' cy='42' r='7'/><text class='c-yazi' x='240' y='96' font-size='13' text-anchor='middle'>2. torba</text></svg>"
+    },
+    {
+     "yaz": "“İkincide 4 mavi var, daha çok” demek yanıltır. Orada sarı da çok. Torbalar **farklıysa** sayıya değil **olasılığa** bak."
+    },
+    {
+     "yaz": "Kesirleri yazalım.",
+     "satir": [
+      "1. torba: {{3|5}}",
+      "2. torba: {{4|10}}"
+     ]
+    },
+    {
+     "yaz": "Kesirleri karşılaştırmak için **altlarını eşitle**. Altlar aynıyken üstü büyük olan büyüktür."
+    },
+    {
+     "yaz": "5’i 10 yapabiliriz.",
+     "satir": [
+      "{{3|5}} = {{6|10}}",
+      "{{6|10}}, {{4|10}}’dan büyük",
+      "1. torba daha iyi"
+     ]
+    },
+    {
+     "yaz": "Altlar birbirine denk gelmezse ikisini çarp: {{3|5}} ile {{4|7}}",
+     "satir": [
+      "ortak alt: 5 × 7 = 35",
+      "{{3|5}} = {{21|35}}",
+      "{{4|7}} = {{20|35}}",
+      "{{3|5}} biraz daha büyük"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "A kutusunda 2 kırmızı, 2 beyaz; B kutusunda 3 kırmızı, 5 beyaz top var. Kırmızı gelme olasılığı hangisinde fazladır?",
+    "sik": [
+     "A kutusunda",
+     "B kutusunda",
+     "İkisinde eşit"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "B’de kırmızı daha çok ama beyaz da çok: {{3|8}}. A’da {{2|4}}.",
+     "Kesirleri aynı alta getir: {{2|4}} = {{4|8}}, öteki {{3|8}}."
+    ],
+    "evet": "Evet: {{4|8}}, {{3|8}}’den büyük."
+   },
+   "yine": [
+    {
+     "yaz": "Altlar aynı olunca parçaların boyu da aynı olur. Artık yalnız kaç parça boyalı, ona bakarsın.",
+     "sekil": "<svg viewBox='0 0 320 90'><rect class='c-dolu2' x='14' y='8' width='27.5' height='30' rx='0'/><rect class='c-dolu2' x='41.5' y='8' width='27.5' height='30' rx='0'/><rect class='c-dolu2' x='69' y='8' width='27.5' height='30' rx='0'/><rect class='c-dolu2' x='96.5' y='8' width='27.5' height='30' rx='0'/><rect class='c-cizgi' x='124' y='8' width='27.5' height='30' rx='0'/><rect class='c-cizgi' x='151.5' y='8' width='27.5' height='30' rx='0'/><rect class='c-cizgi' x='179' y='8' width='27.5' height='30' rx='0'/><rect class='c-cizgi' x='206.5' y='8' width='27.5' height='30' rx='0'/><text class='c-yazi' x='246' y='28' font-size='14' text-anchor='start'>A: 4/8</text><rect class='c-dolu2' x='14' y='52' width='27.5' height='30' rx='0'/><rect class='c-dolu2' x='41.5' y='52' width='27.5' height='30' rx='0'/><rect class='c-dolu2' x='69' y='52' width='27.5' height='30' rx='0'/><rect class='c-cizgi' x='96.5' y='52' width='27.5' height='30' rx='0'/><rect class='c-cizgi' x='124' y='52' width='27.5' height='30' rx='0'/><rect class='c-cizgi' x='151.5' y='52' width='27.5' height='30' rx='0'/><rect class='c-cizgi' x='179' y='52' width='27.5' height='30' rx='0'/><rect class='c-cizgi' x='206.5' y='52' width='27.5' height='30' rx='0'/><text class='c-yazi' x='246' y='72' font-size='14' text-anchor='start'>B: 3/8</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Hangi kesir en büyüktür?",
+    "sik": [
+     "{{1|2}}",
+     "{{3|10}}",
+     "{{3|5}}"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Hepsini 10’luk yap: {{1|2}} = {{5|10}}. Ötekine bak.",
+     "Üstü 3 ama altı büyük, parçaları küçük. Hepsini 10’luk yap.",
+     null
+    ],
+    "evet": "Evet: {{3|5}} = {{6|10}}, en büyüğü."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi sorular",
+   "baslik": "Olasılıktan sayıya dönmek",
+   "adim": [
+    {
+     "yaz": "Bu kez soru tersten geliyor. Olasılık belli, **sayı** soruluyor."
+    },
+    {
+     "yaz": "Kutuda 28 kalem var. Kurşun kalem gelme olasılığı {{2|7}}. Kaç kurşun kalem var? {{2|7}}, “her 7 kalemden 2’si” demek."
+    },
+    {
+     "yaz": "Altı 28 olana kadar genişlet.",
+     "satir": [
+      "7’yi 28 yapan sayı: 28 ÷ 7 = 4",
+      "üstü de 4 ile çarp: 2 × 4 = 8",
+      "{{2|7}} = {{8|28}}: 8 kurşun kalem"
+     ]
+    },
+    {
+     "yaz": "Yedişerli 4 paket düşün. Her pakette 2 kurşun kalem var: 4 × 2 = 8.",
+     "sekil": "<svg viewBox='0 0 320 76'><rect class='c-cizgi' x='8' y='8' width='70' height='34' rx='5'/><rect class='c-cizgi' x='86' y='8' width='70' height='34' rx='5'/><rect class='c-cizgi' x='164' y='8' width='70' height='34' rx='5'/><rect class='c-cizgi' x='242' y='8' width='70' height='34' rx='5'/><circle class='c-dolu2' cx='16' cy='25' r='4'/><circle class='c-dolu2' cx='25' cy='25' r='4'/><circle class='c-cizgi' cx='34' cy='25' r='4'/><circle class='c-cizgi' cx='43' cy='25' r='4'/><circle class='c-cizgi' cx='52' cy='25' r='4'/><circle class='c-cizgi' cx='61' cy='25' r='4'/><circle class='c-cizgi' cx='70' cy='25' r='4'/><circle class='c-dolu2' cx='94' cy='25' r='4'/><circle class='c-dolu2' cx='103' cy='25' r='4'/><circle class='c-cizgi' cx='112' cy='25' r='4'/><circle class='c-cizgi' cx='121' cy='25' r='4'/><circle class='c-cizgi' cx='130' cy='25' r='4'/><circle class='c-cizgi' cx='139' cy='25' r='4'/><circle class='c-cizgi' cx='148' cy='25' r='4'/><circle class='c-dolu2' cx='172' cy='25' r='4'/><circle class='c-dolu2' cx='181' cy='25' r='4'/><circle class='c-cizgi' cx='190' cy='25' r='4'/><circle class='c-cizgi' cx='199' cy='25' r='4'/><circle class='c-cizgi' cx='208' cy='25' r='4'/><circle class='c-cizgi' cx='217' cy='25' r='4'/><circle class='c-cizgi' cx='226' cy='25' r='4'/><circle class='c-dolu2' cx='250' cy='25' r='4'/><circle class='c-dolu2' cx='259' cy='25' r='4'/><circle class='c-cizgi' cx='268' cy='25' r='4'/><circle class='c-cizgi' cx='277' cy='25' r='4'/><circle class='c-cizgi' cx='286' cy='25' r='4'/><circle class='c-cizgi' cx='295' cy='25' r='4'/><circle class='c-cizgi' cx='304' cy='25' r='4'/><text class='c-yazi' x='160' y='64' font-size='14' text-anchor='middle'>4 paket, her birinde 2 tane</text></svg>"
+    },
+    {
+     "yaz": "Sorunun son cümlesini iyi oku. “Kurşun kalem **olmayan** kaç kalem var?” derse iş bitmedi: 28 − 8 = 20."
+    }
+   ],
+   "soru": {
+    "kok": "Bir sınıfta 30 kişi var. Rastgele seçilen kişinin solak olma olasılığı {{1|10}}. Kaç solak vardır?",
+    "sik": [
+     "10",
+     "3",
+     "20"
+    ],
+    "dogru": 1,
+    "neden": [
+     "10, kesrin altındaki sayı. 10’u 30 yapan sayıyla üstü de çarp.",
+     null,
+     "30’dan 10 çıkarılmış. Kesri genişletmelisin: 10 kaç ile çarpılınca 30 olur?"
+    ],
+    "evet": "Evet: {{1|10}} = {{3|30}}."
+   },
+   "yine": [
+    {
+     "yaz": "Paylaştırarak da bulunur: 30’un {{1|10}}’u",
+     "satir": [
+      "30’u 10 eş gruba böl: 3",
+      "1 grup al: 3 kişi"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Bir torbada 24 bilye var. Mavi gelme olasılığı {{3|8}}. Mavi **olmayan** kaç bilye vardır?",
+    "sik": [
+     "9",
+     "16",
+     "15"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Bu mavi sayısı. Soru mavi olmayanı istiyor.",
+     "{{3|8}}’i genişlet: 8’i 24 yapan sayı 3. Mavi 9 olur, sonra çıkar.",
+     null
+    ],
+    "evet": "Evet: mavi 9, kalan 24 − 9 = 15."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi sorular",
+   "baslik": "Toplam bilinmiyorsa",
+   "adim": [
+    {
+     "yaz": "Şimdi de toplam yazmıyor. Torbada 6 sarı ve birkaç mor bilye var. Sarı gelme olasılığı {{3|8}}. Kaç mor bilye var?"
+    },
+    {
+     "yaz": "Toplama bir harf verelim: T. Harf, “şimdilik bilmediğimiz sayı” demek. Sarı olasılığı {{6|T}} olur. Bu, {{3|8}} ile aynı."
+    },
+    {
+     "yaz": "Bu kez **üstlere** bak.",
+     "satir": [
+      "3, 6 olmuş: 2 ile çarpılmış",
+      "alt da 2 ile çarpılır: 8 × 2 = 16",
+      "T = 16"
+     ]
+    },
+    {
+     "yaz": "T, bilyelerin **hepsi**. Mor için sarıları çıkar.",
+     "satir": [
+      "16 − 6 = 10",
+      "10 mor bilye",
+      "kontrol: {{6|16}} = {{3|8}}, tuttu"
+     ]
+    },
+    {
+     "yaz": "En sık yanlış 16’da durmaktır. Toplamı mı soruyor, moru mu? Son cümleye dön bak."
+    }
+   ],
+   "soru": {
+    "kok": "Sepette 4 turuncu top ve başka renkte toplar var. Turuncu gelme olasılığı {{1|5}}. Sepette **toplam** kaç top vardır?",
+    "sik": [
+     "20",
+     "16",
+     "5"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Bu, turuncu olmayanlar. Soru toplamı istiyor.",
+     "5, kesrin altı. 1’i 4 yapan sayıyla 5’i de çarp."
+    ],
+    "evet": "Evet: {{1|5}} = {{4|20}}."
+   },
+   "yine": [
+    {
+     "yaz": "{{1|5}} demek, her turuncu topa karşılık 5’li bir grup var demek. 4 turuncu top varsa 4 grup var.",
+     "sekil": "<svg viewBox='0 0 320 76'><rect class='c-cizgi' x='12' y='8' width='71' height='34' rx='5'/><rect class='c-cizgi' x='87' y='8' width='71' height='34' rx='5'/><rect class='c-cizgi' x='162' y='8' width='71' height='34' rx='5'/><rect class='c-cizgi' x='237' y='8' width='71' height='34' rx='5'/><circle class='c-dolu2' cx='21.5' cy='25' r='5'/><circle class='c-cizgi' cx='34.5' cy='25' r='5'/><circle class='c-cizgi' cx='47.5' cy='25' r='5'/><circle class='c-cizgi' cx='60.5' cy='25' r='5'/><circle class='c-cizgi' cx='73.5' cy='25' r='5'/><circle class='c-dolu2' cx='96.5' cy='25' r='5'/><circle class='c-cizgi' cx='109.5' cy='25' r='5'/><circle class='c-cizgi' cx='122.5' cy='25' r='5'/><circle class='c-cizgi' cx='135.5' cy='25' r='5'/><circle class='c-cizgi' cx='148.5' cy='25' r='5'/><circle class='c-dolu2' cx='171.5' cy='25' r='5'/><circle class='c-cizgi' cx='184.5' cy='25' r='5'/><circle class='c-cizgi' cx='197.5' cy='25' r='5'/><circle class='c-cizgi' cx='210.5' cy='25' r='5'/><circle class='c-cizgi' cx='223.5' cy='25' r='5'/><circle class='c-dolu2' cx='246.5' cy='25' r='5'/><circle class='c-cizgi' cx='259.5' cy='25' r='5'/><circle class='c-cizgi' cx='272.5' cy='25' r='5'/><circle class='c-cizgi' cx='285.5' cy='25' r='5'/><circle class='c-cizgi' cx='298.5' cy='25' r='5'/><text class='c-yazi' x='160' y='64' font-size='14' text-anchor='middle'>4 grup, her birinde 5 top</text></svg>"
+    },
+    {
+     "yaz": "4 grup, her birinde 5 top: 4 × 5. Turuncu olmayanlar için de her grupta 4 tane."
+    }
+   ],
+   "soru2": {
+    "kok": "Kutuda 6 mavi kalem ve birkaç siyah kalem var. Mavi gelme olasılığı {{2|5}}. Kaç **siyah** kalem vardır?",
+    "sik": [
+     "15",
+     "9",
+     "3"
+    ],
+    "dogru": 1,
+    "neden": [
+     "15, kalemlerin hepsi. Mavileri çıkar.",
+     null,
+     "2’yi 6 yapan sayı 3. Bu sayıyla altı çarp, sonra mavileri çıkar."
+    ],
+    "evet": "Evet: {{2|5}} = {{6|15}}, 15 − 6 = 9."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi sorular",
+   "baslik": "Bir şey eklenir ya da çıkarsa",
+   "adim": [
+    {
+     "yaz": "Sepette 18 beyaz, 12 kahverengi yumurta vardı. 3 beyaz çatladı, ayrıldı. Sepetten rastgele alınan yumurtanın kahverengi olma olasılığı kaç?"
+    },
+    {
+     "yaz": "Bir şey değiştiyse eski sayılarla işin bitti. **Yeni durumu baştan yaz.**",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='25' y='6' width='110' height='30' rx='0'/><text class='c-yazi' x='80' y='26.5' font-size='14' text-anchor='middle'></text><rect class='c-dolu' x='135' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='175' y='26.5' font-size='14' text-anchor='middle'>önce</text><rect class='c-dolu' x='215' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='255' y='26.5' font-size='14' text-anchor='middle'>sonra</text><rect class='c-cizgi' x='25' y='36' width='110' height='30' rx='0'/><text class='c-yazi' x='80' y='56.5' font-size='14' text-anchor='middle'>beyaz</text><rect class='c-cizgi' x='135' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='175' y='56.5' font-size='14' text-anchor='middle'>18</text><rect class='c-cizgi' x='215' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='255' y='56.5' font-size='14' text-anchor='middle'>15</text><rect class='c-cizgi' x='25' y='66' width='110' height='30' rx='0'/><text class='c-yazi' x='80' y='86.5' font-size='14' text-anchor='middle'>kahverengi</text><rect class='c-cizgi' x='135' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='175' y='86.5' font-size='14' text-anchor='middle'>12</text><rect class='c-cizgi' x='215' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='255' y='86.5' font-size='14' text-anchor='middle'>12</text><rect class='c-cizgi' x='25' y='96' width='110' height='30' rx='0'/><text class='c-yazi' x='80' y='116.5' font-size='14' text-anchor='middle'>hepsi</text><rect class='c-cizgi' x='135' y='96' width='80' height='30' rx='0'/><text class='c-yazi' x='175' y='116.5' font-size='14' text-anchor='middle'>30</text><rect class='c-cizgi' x='215' y='96' width='80' height='30' rx='0'/><text class='c-yazi' x='255' y='116.5' font-size='14' text-anchor='middle'>27</text></svg>"
+    },
+    {
+     "yaz": "Şimdi yalnız “sonra” sütununa bak.",
+     "satir": [
+      "istenen: 12",
+      "hepsi: 27",
+      "{{12|27}} = {{4|9}}"
+     ]
+    },
+    {
+     "yaz": "Kahverengi sayısı değişmedi ama olasılığı değişti. Çünkü **toplam** değişti. {{12|30}} yazan, toplamı eski bırakmış olur."
+    },
+    {
+     "yaz": "Bazen toplam değişmez. Bir kulüpten ötekine **geçiş** ya da birini söküp yerine başkasını koyma böyledir. Biri azalır, öteki aynı kadar artar."
+    },
+    {
+     "yaz": "Birlikte: 40 çocuktan 16’sı yüzücü, 10’u voleybolcu. 4 yüzücü voleybola geçti. Yüzücü olma olasılığı kaç oldu?",
+     "satir": [
+      "yüzücü: 16 − 4 = 12",
+      "toplam yine 40",
+      "{{12|40}} = {{3|10}}"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Torbada 5 sarı, 7 mavi bilye var. Torbaya 3 sarı bilye ekleniyor. Rastgele çekilen bilyenin sarı olma olasılığı kaçtır?",
+    "sik": [
+     "{{2|3}}",
+     "{{1|3}}",
+     "{{8|15}}"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Üst yenilenmiş ama alt eski: {{8|12}}. Eklenen bilyeler toplama da girer.",
+     "Üst eski kalmış: {{5|15}}. Sarılar da arttı.",
+     null
+    ],
+    "evet": "Evet: sarı 8, hepsi 15."
+   },
+   "yine": [
+    {
+     "yaz": "Eski sayıların üstünü çiz, yenilerini yaz. Sonra soruyu yeni sayılarla ilk kez görüyormuş gibi çöz."
+    },
+    {
+     "yaz": "sarı: 5 → 8",
+     "satir": [
+      "mavi: 7 → 7",
+      "hepsi: 12 → 15"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Kutuda 9 kırmızı, 6 mavi kalem var. Kutudan 5 kırmızı kalem alınıp götürülüyor. Sonra rastgele alınan kalemin mavi olma olasılığı kaçtır?",
+    "sik": [
+     "{{3|5}}",
+     "{{2|5}}",
+     "{{6|9}}"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Toplam eski kalmış: {{6|15}}. Kutuda artık 10 kalem var.",
+     "Alta eski kırmızılar yazılmış. Yeni toplamı bul: 4 + 6."
+    ],
+    "evet": "Evet: kırmızı 4, mavi 6, {{6|10}} = {{3|5}}."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi sorular",
+   "baslik": "Olasılık sana sayıyı söyler",
+   "adim": [
+    {
+     "yaz": "İki kutulu sorular uzun görünür. Ama her seferinde **bir kutuya** bakarsan sadeleşir."
+    },
+    {
+     "yaz": "1. kutuda 8 sarı, 12 mavi; 2. kutuda 5 sarı, 6 mavi bilye var. 1. kutudan bir miktar mavi alınıp 2. kutuya konuyor.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-dolu' x='25' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='70' y='26.5' font-size='14' text-anchor='middle'></text><rect class='c-dolu' x='115' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='160' y='26.5' font-size='14' text-anchor='middle'>1. kutu</text><rect class='c-dolu' x='205' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='250' y='26.5' font-size='14' text-anchor='middle'>2. kutu</text><rect class='c-cizgi' x='25' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='70' y='56.5' font-size='14' text-anchor='middle'>sarı</text><rect class='c-cizgi' x='115' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='160' y='56.5' font-size='14' text-anchor='middle'>8</text><rect class='c-cizgi' x='205' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='250' y='56.5' font-size='14' text-anchor='middle'>5</text><rect class='c-cizgi' x='25' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='70' y='86.5' font-size='14' text-anchor='middle'>mavi</text><rect class='c-cizgi' x='115' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='160' y='86.5' font-size='14' text-anchor='middle'>12</text><rect class='c-cizgi' x='205' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='250' y='86.5' font-size='14' text-anchor='middle'>6</text></svg>"
+    },
+    {
+     "yaz": "Sonra 1. kutudan sarı gelme olasılığı {{1|2}} oluyor. Bu bize ne söyler? {{1|2}} demek, **yarısı sarı** demek."
+    },
+    {
+     "yaz": "1. kutuya bak. Sarıya dokunulmadı.",
+     "satir": [
+      "sarı 8, yarısı sarıysa mavi de 8",
+      "12 mavi vardı, 8 kaldı",
+      "12 − 8 = 4 mavi taşındı"
+     ]
+    },
+    {
+     "yaz": "Şimdi 2. kutuya bak. Sarı gelme olasılığı kaç?",
+     "satir": [
+      "mavi: 6 + 4 = 10",
+      "sarı: 5, hepsi: 15",
+      "{{5|15}} = {{1|3}}"
+     ]
+    },
+    {
+     "yaz": "Kural olsun: olasılık verildiyse önce onu **sayıya çevir**. Olasılıklar eşitse sayılar eşittir. {{1|2}} ise istenen, ötekilerin toplamı kadardır."
+    }
+   ],
+   "soru": {
+    "kok": "Torbada 9 sarı bilye ve mavi bilyeler var. Mavi gelme olasılığı {{1|2}} ise kaç mavi bilye vardır?",
+    "sik": [
+     "18",
+     "9",
+     "2"
+    ],
+    "dogru": 1,
+    "neden": [
+     "18, bilyelerin hepsi olur. Yarısı mavi.",
+     null,
+     "{{1|2}} iki bilye demek değil, yarısı demek."
+    ],
+    "evet": "Evet: yarısı mavi, yarısı sarı: 9 ve 9."
+   },
+   "yine": [
+    {
+     "yaz": "Bir ekmeği ortadan böldün. Bir yarısı 9 sarı. Öteki yarısı ondan büyük ya da küçük olamaz.",
+     "sekil": "<svg viewBox='0 0 320 66'><rect class='c-dolu2' x='40' y='8' width='120' height='32' rx='0'/><rect class='c-dolu' x='160' y='8' width='120' height='32' rx='0'/><text class='c-yazi' x='100' y='29' font-size='14' text-anchor='middle'>9 sarı</text><text class='c-yazi' x='220' y='29' font-size='14' text-anchor='middle'>? mavi</text><text class='c-yazi' x='160' y='58' font-size='14' text-anchor='middle'>iki eş yarı</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Kutuda 7 mavi, 13 siyah kalem var. Bir miktar siyah kalem alınınca siyah gelme olasılığı {{1|2}} oluyor. Kaç siyah kalem alınmıştır?",
+    "sik": [
+     "7",
+     "3",
+     "6"
+    ],
+    "dogru": 2,
+    "neden": [
+     "7, kutuda kalan siyah kalem. Alınanı bul.",
+     "Toplam 20’nin yarısı 10 diye düşünülmüş. Ama kalem alınınca toplam da azalır.",
+     null
+    ],
+    "evet": "Evet: siyah 7 kaldı, 13 − 7 = 6."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi sorular",
+   "baslik": "Çark, pano ve kareli şekiller",
+   "adim": [
+    {
+     "yaz": "Şekilli sorularda da kural aynı: **istenen bölme sayısı** bölü **bütün bölmeler**."
+    },
+    {
+     "yaz": "Bir şart var: bölmeler **eş**, yani aynı büyüklükte olmalı. Soru “eş bölme” ya da “eş kare” diyorsa sayman yeter."
+    },
+    {
+     "yaz": "Birlikte: 12 eş karelik panonun 5 karesi boyalı. Rastgele seçilen karenin boyalı olma olasılığı kaç?",
+     "satir": [
+      "hepsi: 4 × 3 = 12 kare",
+      "boyalı: 5",
+      "{{5|12}}"
+     ]
+    },
+    {
+     "yaz": "Şekli bu. Kareleri tek tek sayma, bir sıradaki sayıyı sıra sayısıyla çarp.",
+     "sekil": "<svg viewBox='0 0 320 90'><rect class='c-dolu2' x='108' y='6' width='26' height='26' rx='0'/><rect class='c-dolu2' x='134' y='6' width='26' height='26' rx='0'/><rect class='c-cizgi' x='160' y='6' width='26' height='26' rx='0'/><rect class='c-cizgi' x='186' y='6' width='26' height='26' rx='0'/><rect class='c-cizgi' x='108' y='32' width='26' height='26' rx='0'/><rect class='c-cizgi' x='134' y='32' width='26' height='26' rx='0'/><rect class='c-dolu2' x='160' y='32' width='26' height='26' rx='0'/><rect class='c-cizgi' x='186' y='32' width='26' height='26' rx='0'/><rect class='c-dolu2' x='108' y='58' width='26' height='26' rx='0'/><rect class='c-cizgi' x='134' y='58' width='26' height='26' rx='0'/><rect class='c-cizgi' x='160' y='58' width='26' height='26' rx='0'/><rect class='c-dolu2' x='186' y='58' width='26' height='26' rx='0'/></svg>"
+    },
+    {
+     "yaz": "Bölmeler eş **değilse** saymak yanıltır. Şu çubukta 3 bölme var ama sarı bölme yarısı kadar yer tutuyor: {{1|3}} değil {{1|2}}.",
+     "sekil": "<svg viewBox='0 0 320 48'><rect class='c-dolu2' x='40' y='8' width='120' height='32' rx='0'/><rect class='c-dolu' x='160' y='8' width='60' height='32' rx='0'/><rect class='c-dolu3' x='220' y='8' width='60' height='32' rx='0'/></svg>"
+    }
+   ],
+   "soru": {
+    "kok": "5 sıra, her sırada 4 eş kare olan panoda 8 kare boyalı. Rastgele seçilen karenin boyalı olma olasılığı kaçtır?",
+    "sik": [
+     "{{8|9}}",
+     "{{2|5}}",
+     "{{2|3}}"
+    ],
+    "dogru": 1,
+    "neden": [
+     "5 ile 4 toplanmış. 5 sıranın her birinde 4 kare var: çarp.",
+     null,
+     "Alta boyasız kareler yazılmış: 12. Bütün kareleri yaz."
+    ],
+    "evet": "Evet: 5 × 4 = 20, {{8|20}} = {{2|5}}."
+   },
+   "yine": [
+    {
+     "yaz": "Önce alt sayıyı bul: panoda kaç kare var? Bir sırayı say, sıra sayısıyla çarp.",
+     "sekil": "<svg viewBox='0 0 320 144'><rect class='c-dolu2' x='116' y='6' width='22' height='22' rx='0'/><rect class='c-dolu2' x='138' y='6' width='22' height='22' rx='0'/><rect class='c-dolu2' x='160' y='6' width='22' height='22' rx='0'/><rect class='c-dolu2' x='182' y='6' width='22' height='22' rx='0'/><rect class='c-dolu2' x='116' y='28' width='22' height='22' rx='0'/><rect class='c-dolu2' x='138' y='28' width='22' height='22' rx='0'/><rect class='c-dolu2' x='160' y='28' width='22' height='22' rx='0'/><rect class='c-dolu2' x='182' y='28' width='22' height='22' rx='0'/><rect class='c-cizgi' x='116' y='50' width='22' height='22' rx='0'/><rect class='c-cizgi' x='138' y='50' width='22' height='22' rx='0'/><rect class='c-cizgi' x='160' y='50' width='22' height='22' rx='0'/><rect class='c-cizgi' x='182' y='50' width='22' height='22' rx='0'/><rect class='c-cizgi' x='116' y='72' width='22' height='22' rx='0'/><rect class='c-cizgi' x='138' y='72' width='22' height='22' rx='0'/><rect class='c-cizgi' x='160' y='72' width='22' height='22' rx='0'/><rect class='c-cizgi' x='182' y='72' width='22' height='22' rx='0'/><rect class='c-cizgi' x='116' y='94' width='22' height='22' rx='0'/><rect class='c-cizgi' x='138' y='94' width='22' height='22' rx='0'/><rect class='c-cizgi' x='160' y='94' width='22' height='22' rx='0'/><rect class='c-cizgi' x='182' y='94' width='22' height='22' rx='0'/><text class='c-yazi' x='160' y='136' font-size='14' text-anchor='middle'>8 boyalı, 20 kare</text></svg>"
+    },
+    {
+     "yaz": "Boyalı 2 tam sıra gibi toplansa 5 sıranın 2’si eder. Kesir gözünün önünde."
+    }
+   ],
+   "soru2": {
+    "kok": "8 eş bölmeli çarkın 2 bölmesi sarı, 3’ü mavi, kalanı yeşil. Ok bir bölmede duruyor. Yeşilde durma olasılığı kaçtır?",
+    "sik": [
+     "{{1|3}}",
+     "{{5|8}}",
+     "{{3|8}}"
+    ],
+    "dogru": 2,
+    "neden": [
+     "“Üç renk var” diye düşünülmüş. Renkleri değil bölmeleri say.",
+     "5, sarı ile mavinin toplamı. Yeşil: 8 − 5.",
+     null
+    ],
+    "evet": "Evet: 8 − 2 − 3 = 3 yeşil bölme."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi sorular",
+   "baslik": "Üst üste boyanırsa",
+   "adim": [
+    {
+     "yaz": "Bir panoda kareler 1’den 24’e kadar numaralı. Önce 3’ün katları **maviye** boyanıyor.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-cizgi' x='40' y='6' width='30' height='30' rx='0'/><text class='c-yazi' x='55' y='26' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='70' y='6' width='30' height='30' rx='0'/><text class='c-yazi' x='85' y='26' font-size='14' text-anchor='middle'>2</text><rect class='c-dolu' x='100' y='6' width='30' height='30' rx='0'/><text class='c-yazi' x='115' y='26' font-size='14' text-anchor='middle'>3</text><rect class='c-cizgi' x='130' y='6' width='30' height='30' rx='0'/><text class='c-yazi' x='145' y='26' font-size='14' text-anchor='middle'>4</text><rect class='c-cizgi' x='160' y='6' width='30' height='30' rx='0'/><text class='c-yazi' x='175' y='26' font-size='14' text-anchor='middle'>5</text><rect class='c-dolu' x='190' y='6' width='30' height='30' rx='0'/><text class='c-yazi' x='205' y='26' font-size='14' text-anchor='middle'>6</text><rect class='c-cizgi' x='220' y='6' width='30' height='30' rx='0'/><text class='c-yazi' x='235' y='26' font-size='14' text-anchor='middle'>7</text><rect class='c-cizgi' x='250' y='6' width='30' height='30' rx='0'/><text class='c-yazi' x='265' y='26' font-size='14' text-anchor='middle'>8</text><rect class='c-dolu' x='40' y='36' width='30' height='30' rx='0'/><text class='c-yazi' x='55' y='56' font-size='14' text-anchor='middle'>9</text><rect class='c-cizgi' x='70' y='36' width='30' height='30' rx='0'/><text class='c-yazi' x='85' y='56' font-size='14' text-anchor='middle'>10</text><rect class='c-cizgi' x='100' y='36' width='30' height='30' rx='0'/><text class='c-yazi' x='115' y='56' font-size='14' text-anchor='middle'>11</text><rect class='c-dolu' x='130' y='36' width='30' height='30' rx='0'/><text class='c-yazi' x='145' y='56' font-size='14' text-anchor='middle'>12</text><rect class='c-cizgi' x='160' y='36' width='30' height='30' rx='0'/><text class='c-yazi' x='175' y='56' font-size='14' text-anchor='middle'>13</text><rect class='c-cizgi' x='190' y='36' width='30' height='30' rx='0'/><text class='c-yazi' x='205' y='56' font-size='14' text-anchor='middle'>14</text><rect class='c-dolu' x='220' y='36' width='30' height='30' rx='0'/><text class='c-yazi' x='235' y='56' font-size='14' text-anchor='middle'>15</text><rect class='c-cizgi' x='250' y='36' width='30' height='30' rx='0'/><text class='c-yazi' x='265' y='56' font-size='14' text-anchor='middle'>16</text><rect class='c-cizgi' x='40' y='66' width='30' height='30' rx='0'/><text class='c-yazi' x='55' y='86' font-size='14' text-anchor='middle'>17</text><rect class='c-dolu' x='70' y='66' width='30' height='30' rx='0'/><text class='c-yazi' x='85' y='86' font-size='14' text-anchor='middle'>18</text><rect class='c-cizgi' x='100' y='66' width='30' height='30' rx='0'/><text class='c-yazi' x='115' y='86' font-size='14' text-anchor='middle'>19</text><rect class='c-cizgi' x='130' y='66' width='30' height='30' rx='0'/><text class='c-yazi' x='145' y='86' font-size='14' text-anchor='middle'>20</text><rect class='c-dolu' x='160' y='66' width='30' height='30' rx='0'/><text class='c-yazi' x='175' y='86' font-size='14' text-anchor='middle'>21</text><rect class='c-cizgi' x='190' y='66' width='30' height='30' rx='0'/><text class='c-yazi' x='205' y='86' font-size='14' text-anchor='middle'>22</text><rect class='c-cizgi' x='220' y='66' width='30' height='30' rx='0'/><text class='c-yazi' x='235' y='86' font-size='14' text-anchor='middle'>23</text><rect class='c-dolu' x='250' y='66' width='30' height='30' rx='0'/><text class='c-yazi' x='265' y='86' font-size='14' text-anchor='middle'>24</text></svg>"
+    },
+    {
+     "yaz": "Boya kuruyunca 4’ün katları **sarıya** boyanıyor. Sarı, altındaki maviyi kapatıyor.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-cizgi' x='40' y='6' width='30' height='30' rx='0'/><text class='c-yazi' x='55' y='26' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='70' y='6' width='30' height='30' rx='0'/><text class='c-yazi' x='85' y='26' font-size='14' text-anchor='middle'>2</text><rect class='c-dolu' x='100' y='6' width='30' height='30' rx='0'/><text class='c-yazi' x='115' y='26' font-size='14' text-anchor='middle'>3</text><rect class='c-dolu2' x='130' y='6' width='30' height='30' rx='0'/><text class='c-yazi' x='145' y='26' font-size='14' text-anchor='middle'>4</text><rect class='c-cizgi' x='160' y='6' width='30' height='30' rx='0'/><text class='c-yazi' x='175' y='26' font-size='14' text-anchor='middle'>5</text><rect class='c-dolu' x='190' y='6' width='30' height='30' rx='0'/><text class='c-yazi' x='205' y='26' font-size='14' text-anchor='middle'>6</text><rect class='c-cizgi' x='220' y='6' width='30' height='30' rx='0'/><text class='c-yazi' x='235' y='26' font-size='14' text-anchor='middle'>7</text><rect class='c-dolu2' x='250' y='6' width='30' height='30' rx='0'/><text class='c-yazi' x='265' y='26' font-size='14' text-anchor='middle'>8</text><rect class='c-dolu' x='40' y='36' width='30' height='30' rx='0'/><text class='c-yazi' x='55' y='56' font-size='14' text-anchor='middle'>9</text><rect class='c-cizgi' x='70' y='36' width='30' height='30' rx='0'/><text class='c-yazi' x='85' y='56' font-size='14' text-anchor='middle'>10</text><rect class='c-cizgi' x='100' y='36' width='30' height='30' rx='0'/><text class='c-yazi' x='115' y='56' font-size='14' text-anchor='middle'>11</text><rect class='c-dolu2' x='130' y='36' width='30' height='30' rx='0'/><text class='c-yazi' x='145' y='56' font-size='14' text-anchor='middle'>12</text><rect class='c-cizgi' x='160' y='36' width='30' height='30' rx='0'/><text class='c-yazi' x='175' y='56' font-size='14' text-anchor='middle'>13</text><rect class='c-cizgi' x='190' y='36' width='30' height='30' rx='0'/><text class='c-yazi' x='205' y='56' font-size='14' text-anchor='middle'>14</text><rect class='c-dolu' x='220' y='36' width='30' height='30' rx='0'/><text class='c-yazi' x='235' y='56' font-size='14' text-anchor='middle'>15</text><rect class='c-dolu2' x='250' y='36' width='30' height='30' rx='0'/><text class='c-yazi' x='265' y='56' font-size='14' text-anchor='middle'>16</text><rect class='c-cizgi' x='40' y='66' width='30' height='30' rx='0'/><text class='c-yazi' x='55' y='86' font-size='14' text-anchor='middle'>17</text><rect class='c-dolu' x='70' y='66' width='30' height='30' rx='0'/><text class='c-yazi' x='85' y='86' font-size='14' text-anchor='middle'>18</text><rect class='c-cizgi' x='100' y='66' width='30' height='30' rx='0'/><text class='c-yazi' x='115' y='86' font-size='14' text-anchor='middle'>19</text><rect class='c-dolu2' x='130' y='66' width='30' height='30' rx='0'/><text class='c-yazi' x='145' y='86' font-size='14' text-anchor='middle'>20</text><rect class='c-dolu' x='160' y='66' width='30' height='30' rx='0'/><text class='c-yazi' x='175' y='86' font-size='14' text-anchor='middle'>21</text><rect class='c-cizgi' x='190' y='66' width='30' height='30' rx='0'/><text class='c-yazi' x='205' y='86' font-size='14' text-anchor='middle'>22</text><rect class='c-cizgi' x='220' y='66' width='30' height='30' rx='0'/><text class='c-yazi' x='235' y='86' font-size='14' text-anchor='middle'>23</text><rect class='c-dolu2' x='250' y='66' width='30' height='30' rx='0'/><text class='c-yazi' x='265' y='86' font-size='14' text-anchor='middle'>24</text></svg>"
+    },
+    {
+     "yaz": "Demek ki **son boya görünür**. İki listede de olan sayılar sarıdır, onları mavi listeden çiz."
+    },
+    {
+     "yaz": "Mavi görünme olasılığı kaç?",
+     "satir": [
+      "3’ün katları: 3, 6, 9, 12, 15, 18, 21, 24",
+      "4’ün de katı olanlar: 12, 24",
+      "8 − 2 = 6 kare mavi kalır",
+      "{{6|24}} = {{1|4}}"
+     ]
+    },
+    {
+     "yaz": "Soru rengi değil, **boyalı** kareyi de sorabilir. Mavi görünen 6, sarı görünen 6 kare var: 12 boyalı kare."
+    },
+    {
+     "yaz": "Listelerden de bulunur. İki listede de olanı bir kez say.",
+     "satir": [
+      "mavi liste 8, sarı liste 6",
+      "ortak olan 2",
+      "8 + 6 − 2 = 12"
+     ]
+    },
+    {
+     "yaz": "Saydam kâğıt katlanınca da böyle olur. Üst üste gelen iki boyalı kare **tek yer** sayılır."
+    }
+   ],
+   "soru": {
+    "kok": "1’den 12’ye kadar numaralı karelerde önce 2’nin katları maviye, sonra 3’ün katları sarıya boyanıyor. Kaç kare **mavi** görünür?",
+    "sik": [
+     "6",
+     "4",
+     "2"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Bütün çift sayılar sayılmış. Bazıları sonradan sarıya döndü.",
+     null,
+     "2, sarıya dönen karelerin sayısı. Mavi kalanları say."
+    ],
+    "evet": "Evet: 2, 4, 8, 10."
+   },
+   "yine": [
+    {
+     "yaz": "İki listeyi alt alta yaz.",
+     "satir": [
+      "mavi: 2, 4, 6, 8, 10, 12",
+      "sarı: 3, 6, 9, 12",
+      "sarıda da olanı maviden çiz",
+      "kalanları say"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "1’den 20’ye kadar numaralı karelerde önce 5’in katları maviye, sonra 2’nin katları sarıya boyanıyor. Rastgele seçilen karenin mavi görünme olasılığı kaçtır?",
+    "sik": [
+     "{{1|5}}",
+     "{{1|2}}",
+     "{{1|10}}"
+    ],
+    "dogru": 2,
+    "neden": [
+     "{{4|20}} bulunmuş. 5’in katlarından çift olanlar sarıya döndü.",
+     "{{10|20}} bulunmuş. Bu, sarı görünenlerin sayısı.",
+     null
+    ],
+    "evet": "Evet: 5 ve 15 mavi kalır, {{2|20}} = {{1|10}}."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi sorular",
+   "baslik": "Bilinmeyene harf koymak",
+   "adim": [
+    {
+     "yaz": "Zor sorularda sayılar birbirine bağlanır: “Mavi, sarının 2 katı.” Bilmediğimiz sayıya **x** deriz. x, yerini tuttuğu sayıdır."
+    },
+    {
+     "yaz": "x + 2x ne eder? Bir kutu elma, iki kutu daha elma: **üç kutu**. Yani 3x.",
+     "sekil": "<svg viewBox='0 0 320 66'><rect class='c-dolu2' x='56' y='8' width='64' height='32' rx='5'/><rect class='c-dolu' x='128' y='8' width='64' height='32' rx='5'/><rect class='c-dolu' x='200' y='8' width='64' height='32' rx='5'/><text class='c-yazi' x='88' y='30' font-size='16' text-anchor='middle'>x</text><text class='c-yazi' x='160' y='30' font-size='16' text-anchor='middle'>x</text><text class='c-yazi' x='232' y='30' font-size='16' text-anchor='middle'>x</text><text class='c-yazi' x='160' y='60' font-size='14' text-anchor='middle'>x + 2x = 3x</text></svg>"
+    },
+    {
+     "yaz": "Toplam belliyse x bulunur. Sarı x, mavi 2x, hepsi 18 top.",
+     "satir": [
+      "x + 2x = 3x",
+      "3 tane x 18 ediyor",
+      "x = 18 ÷ 3 = 6",
+      "sarı 6, mavi 12"
+     ]
+    },
+    {
+     "yaz": "Başka bir soru: “M beden, S’nin 2 katı. L beden, M’den 6 **eksik**.” S’ye x de. M 2x olur, L de 2x − 6.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='65' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='105' y='26.5' font-size='14' text-anchor='middle'>beden</text><rect class='c-dolu' x='145' y='6' width='110' height='30' rx='0'/><text class='c-yazi' x='200' y='26.5' font-size='14' text-anchor='middle'>sayısı</text><rect class='c-cizgi' x='65' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='105' y='56.5' font-size='14' text-anchor='middle'>S</text><rect class='c-cizgi' x='145' y='36' width='110' height='30' rx='0'/><text class='c-yazi' x='200' y='56.5' font-size='14' text-anchor='middle'>x</text><rect class='c-cizgi' x='65' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='105' y='86.5' font-size='14' text-anchor='middle'>M</text><rect class='c-cizgi' x='145' y='66' width='110' height='30' rx='0'/><text class='c-yazi' x='200' y='86.5' font-size='14' text-anchor='middle'>2x</text><rect class='c-cizgi' x='65' y='96' width='80' height='30' rx='0'/><text class='c-yazi' x='105' y='116.5' font-size='14' text-anchor='middle'>L</text><rect class='c-cizgi' x='145' y='96' width='110' height='30' rx='0'/><text class='c-yazi' x='200' y='116.5' font-size='14' text-anchor='middle'>2x − 6</text></svg>"
+    },
+    {
+     "yaz": "Hepsi kaç? x’leri bir araya topla.",
+     "satir": [
+      "x + 2x + 2x − 6",
+      "1 + 2 + 2 = 5 tane x",
+      "hepsi: 5x − 6"
+     ]
+    },
+    {
+     "yaz": "5x ile 6’yı birleştirme. Biri “5 kutu”, öteki 6 tek parça. Kutunun içini bilmeden 5x − 6 öylece kalır."
+    }
+   ],
+   "soru": {
+    "kok": "Sarı top x tane, mavi top 3x tane. Başka top yok. Hepsi kaç toptur?",
+    "sik": [
+     "3x",
+     "4x",
+     "x + 3"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Yalnız maviler yazılmış. Sarıları da ekle.",
+     null,
+     "Mavi, sarının 3 **katı**. 3 fazlası değil."
+    ],
+    "evet": "Evet: x + 3x = 4x."
+   },
+   "yine": [
+    {
+     "yaz": "x yerine küçük bir sayı koy, bak. Sarı 2 olsun. Mavi 3 katı: 6. Hepsi 8, yani 2’nin 4 katı."
+    },
+    {
+     "yaz": "Sarı 5 olsaydı mavi 15, hepsi 20: yine 4 katı. Demek ki hep 4x."
+    }
+   ],
+   "soru2": {
+    "kok": "Sarı x tane, mavi 2x tane. Hepsi 15 top. Kaç **sarı** top vardır?",
+    "sik": [
+     "10",
+     "3",
+     "5"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Bu mavi sayısı: 2x. Soru sarıyı istiyor.",
+     "15, 5’e bölünmüş. Kaç tane x var? x + 2x = 3x.",
+     null
+    ],
+    "evet": "Evet: 3x = 15, x = 5."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi sorular",
+   "baslik": "İki kesir eşitse çapraz çarp",
+   "adim": [
+    {
+     "yaz": "Torbada x sarı, 2x mavi, 3 beyaz top var. Sarı gelme olasılığı {{1|4}}. Kesri yazalım.",
+     "satir": [
+      "hepsi: x + 2x + 3 = 3x + 3",
+      "{{x|3x + 3}} = {{1|4}}"
+     ]
+    },
+    {
+     "yaz": "Eşit iki kesirde **çapraz çarpımlar** da eşittir: birinin üstü ile ötekinin altı. {{2|3}} = {{4|6}} ile dene: 2 × 6 = 12, 4 × 3 = 12."
+    },
+    {
+     "yaz": "Bizimkinde çaprazları çarpalım. 4 tane x, kısaca 4x yazılır.",
+     "satir": [
+      "x ile 4 çarpılır: 4x",
+      "3x + 3 ile 1 çarpılır: 3x + 3",
+      "4x = 3x + 3"
+     ]
+    },
+    {
+     "yaz": "Eşitlik, dengedeki **terazi** gibidir. İki yandan aynı şeyi alırsan denge bozulmaz. İki yandan da 3 tane x al: x = 3.",
+     "sekil": "<svg viewBox='0 0 320 46'><rect class='c-dolu2' x='25' y='8' width='26' height='30' rx='4'/><text class='c-yazi' x='38' y='28' font-size='15' text-anchor='middle'>x</text><rect class='c-dolu2' x='54' y='8' width='26' height='30' rx='4'/><text class='c-yazi' x='67' y='28' font-size='15' text-anchor='middle'>x</text><rect class='c-dolu2' x='83' y='8' width='26' height='30' rx='4'/><text class='c-yazi' x='96' y='28' font-size='15' text-anchor='middle'>x</text><rect class='c-dolu2' x='112' y='8' width='26' height='30' rx='4'/><text class='c-yazi' x='125' y='28' font-size='15' text-anchor='middle'>x</text><text class='c-yazi' x='158' y='29' font-size='20' text-anchor='middle'>=</text><rect class='c-dolu2' x='178' y='8' width='26' height='30' rx='4'/><text class='c-yazi' x='191' y='28' font-size='15' text-anchor='middle'>x</text><rect class='c-dolu2' x='207' y='8' width='26' height='30' rx='4'/><text class='c-yazi' x='220' y='28' font-size='15' text-anchor='middle'>x</text><rect class='c-dolu2' x='236' y='8' width='26' height='30' rx='4'/><text class='c-yazi' x='249' y='28' font-size='15' text-anchor='middle'>x</text><rect class='c-dolu3' x='265' y='8' width='30' height='30' rx='4'/><text class='c-yazi' x='280' y='28' font-size='15' text-anchor='middle'>3</text></svg>"
+    },
+    {
+     "yaz": "Yerine koyup kontrol et.",
+     "satir": [
+      "sarı 3, mavi 6, beyaz 3: hepsi 12",
+      "{{3|12}} = {{1|4}}, tuttu"
+     ]
+    },
+    {
+     "yaz": "Alttaki yazı 1’den büyük bir sayıyla çarpılıyorsa sayı **her parçaya** gider. 5x − 6’nın 2 katı: 10x − 12."
+    },
+    {
+     "yaz": "Formalarda S gelme olasılığı {{2|9}} olsun: {{x|5x − 6}} = {{2|9}}",
+     "satir": [
+      "çapraz çarp: 9x = 10x − 12",
+      "iki yandan 9x al: 0 = x − 12",
+      "12 çıkınca 0 kalıyor: x = 12"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Torbada x sarı, 6 mavi top var. Sarı gelme olasılığı {{1|3}}. x kaçtır?",
+    "sik": [
+     "2",
+     "6",
+     "3"
+    ],
+    "dogru": 2,
+    "neden": [
+     "6, 3’e bölünmüş. Kesrin altı mavi değil, hepsi: x + 6.",
+     "2x = 6 bulunup durulmuş. Bu iki tane x, birini bul.",
+     null
+    ],
+    "evet": "Evet: 3x = x + 6, 2x = 6, x = 3."
+   },
+   "yine": [
+    {
+     "yaz": "Harfsiz de bulunur. Olasılık {{1|3}} ise her 3 topun 1’i sarı, 2’si mavidir.",
+     "sekil": "<svg viewBox='0 0 320 52'><rect class='c-cizgi' x='110' y='6' width='100' height='40' rx='12'/><circle class='c-dolu2' cx='132' cy='26' r='11'/><text class='c-yazi' x='132' y='30.5' font-size='12' text-anchor='middle'>S</text><circle class='c-dolu' cx='160' cy='26' r='11'/><text class='c-yazi' x='160' y='30.5' font-size='12' text-anchor='middle'>M</text><circle class='c-dolu' cx='188' cy='26' r='11'/><text class='c-yazi' x='188' y='30.5' font-size='12' text-anchor='middle'>M</text></svg>"
+    },
+    {
+     "yaz": "Mavileri böyle ikişer ikişer gruplara dağıt. Kaç grup oldu? Her grupta bir sarı var."
+    }
+   ],
+   "soru2": {
+    "kok": "Torbada x sarı, 10 mavi top var. Sarı gelme olasılığı {{2|7}}. x kaçtır?",
+    "sik": [
+     "4",
+     "20",
+     "5"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "5x = 20 bulunup durulmuş. Bir tane x’i bul.",
+     "10, 2’ye bölünmüş. Çapraz çarp: 7x = 2x + 20."
+    ],
+    "evet": "Evet: 7x = 2x + 20, 5x = 20, x = 4."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi sorular",
+   "baslik": "En büyük eş kareler: EBOB",
+   "adim": [
+    {
+     "yaz": "Bazı sorularda olasılık son adımdır. Asıl iş, parçaları **saymaktır**. Örnek: 48 cm’ye 60 cm bir karton, hiç artmadan **en büyük** eş karelere kesiliyor."
+    },
+    {
+     "yaz": "Karenin kenarı 10 cm olsa? 60’a 6 kere sığar. Ama 48’de 8 cm artar, olmaz. Kenar, ikisini de **artansız** bölmeli."
+    },
+    {
+     "yaz": "1, 2, 3, 4, 6 ve 12 ikisini de böler. Soru en büyüğünü istiyor: 12. Buna **en büyük ortak bölen**, kısaca **EBOB** denir."
+    },
+    {
+     "yaz": "Listelemeden de bulunur. İkisini **birlikte** bölen sayılara böl.",
+     "satir": [
+      "48 ve 60, 2’ye böl: 24 ve 30",
+      "yine 2’ye böl: 12 ve 15",
+      "3’e böl: 4 ve 5",
+      "4 ile 5’i birlikte bölen yok, dur"
+     ]
+    },
+    {
+     "yaz": "Böldüğün sayıları çarp.",
+     "satir": [
+      "2 × 2 × 3 = 12",
+      "EBOB 12: karenin kenarı 12 cm"
+     ]
+    },
+    {
+     "yaz": "Şimdi kareleri say.",
+     "satir": [
+      "48 ÷ 12 = 4 sıra",
+      "60 ÷ 12 = 5 kare her sırada",
+      "4 × 5 = 20 kare"
+     ]
+    },
+    {
+     "yaz": "EBOB kare sayısı **değildir**, kenar uzunluğudur. Yanına “kenar 12 cm” diye yaz, karışmasın."
+    }
+   ],
+   "soru": {
+    "kok": "12 cm’ye 18 cm bir kâğıt, hiç artmadan en büyük eş karelere kesiliyor. Kaç kare çıkar?",
+    "sik": [
+     "6",
+     "36",
+     "216"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "36, 12 ile 18’in ortak katı. İkisini de **bölen** en büyük sayıyı bul, sonra kareleri say.",
+     "1 cm’lik karelere bölünmüş. En büyük kare isteniyor."
+    ],
+    "evet": "Evet: kenar 6 cm, 2 × 3 = 6 kare."
+   },
+   "yine": [
+    {
+     "yaz": "Bölenleri iki satıra yaz.",
+     "satir": [
+      "12: 1, 2, 3, 4, 6, 12",
+      "18: 1, 2, 3, 6, 9, 18",
+      "ikisinde de olanların en büyüğünü seç"
+     ]
+    },
+    {
+     "yaz": "Karenin kenarını bulunca kâğıdın iki kenarını da ona böl. Çıkan iki sayıyı çarp."
+    }
+   ],
+   "soru2": {
+    "kok": "20 cm’ye 30 cm bir karton, hiç artmadan en büyük eş karelere kesiliyor. Kaç kare çıkar?",
+    "sik": [
+     "10",
+     "6",
+     "24"
+    ],
+    "dogru": 1,
+    "neden": [
+     "10, karenin kenarı. 20 ile 30’u ona böl, çıkanları çarp.",
+     null,
+     "Kenar 5 cm alınmış. 5 ikisini de böler ama daha büyüğü var."
+    ],
+    "evet": "Evet: kenar 10 cm, 2 × 3 = 6 kare."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi sorular",
+   "baslik": "Kenara değmeyen kareler",
+   "adim": [
+    {
+     "yaz": "Aynı karton: 4 sıra, her sırada 5 kare. Kesmeden önce dört kenarına şerit yapıştırılmıştı. Hangi karelerde şerit **yok**?",
+     "sekil": "<svg viewBox='0 0 320 116'><rect class='c-cizgi' x='95' y='6' width='26' height='26' rx='0'/><rect class='c-cizgi' x='121' y='6' width='26' height='26' rx='0'/><rect class='c-cizgi' x='147' y='6' width='26' height='26' rx='0'/><rect class='c-cizgi' x='173' y='6' width='26' height='26' rx='0'/><rect class='c-cizgi' x='199' y='6' width='26' height='26' rx='0'/><rect class='c-cizgi' x='95' y='32' width='26' height='26' rx='0'/><rect class='c-cizgi' x='121' y='32' width='26' height='26' rx='0'/><rect class='c-cizgi' x='147' y='32' width='26' height='26' rx='0'/><rect class='c-cizgi' x='173' y='32' width='26' height='26' rx='0'/><rect class='c-cizgi' x='199' y='32' width='26' height='26' rx='0'/><rect class='c-cizgi' x='95' y='58' width='26' height='26' rx='0'/><rect class='c-cizgi' x='121' y='58' width='26' height='26' rx='0'/><rect class='c-cizgi' x='147' y='58' width='26' height='26' rx='0'/><rect class='c-cizgi' x='173' y='58' width='26' height='26' rx='0'/><rect class='c-cizgi' x='199' y='58' width='26' height='26' rx='0'/><rect class='c-cizgi' x='95' y='84' width='26' height='26' rx='0'/><rect class='c-cizgi' x='121' y='84' width='26' height='26' rx='0'/><rect class='c-cizgi' x='147' y='84' width='26' height='26' rx='0'/><rect class='c-cizgi' x='173' y='84' width='26' height='26' rx='0'/><rect class='c-cizgi' x='199' y='84' width='26' height='26' rx='0'/></svg>"
+    },
+    {
+     "yaz": "Üst sıra ile alt sırada şerit var. İkisini çıkar: 4 − 2 = 2 sıra kaldı."
+    },
+    {
+     "yaz": "Kalan sıraların en solundaki ve en sağındaki karede de şerit var: 5 − 2 = 3 kare kaldı.",
+     "sekil": "<svg viewBox='0 0 320 138'><rect class='c-cizgi' x='95' y='6' width='26' height='26' rx='0'/><rect class='c-cizgi' x='121' y='6' width='26' height='26' rx='0'/><rect class='c-cizgi' x='147' y='6' width='26' height='26' rx='0'/><rect class='c-cizgi' x='173' y='6' width='26' height='26' rx='0'/><rect class='c-cizgi' x='199' y='6' width='26' height='26' rx='0'/><rect class='c-cizgi' x='95' y='32' width='26' height='26' rx='0'/><rect class='c-dolu2' x='121' y='32' width='26' height='26' rx='0'/><rect class='c-dolu2' x='147' y='32' width='26' height='26' rx='0'/><rect class='c-dolu2' x='173' y='32' width='26' height='26' rx='0'/><rect class='c-cizgi' x='199' y='32' width='26' height='26' rx='0'/><rect class='c-cizgi' x='95' y='58' width='26' height='26' rx='0'/><rect class='c-dolu2' x='121' y='58' width='26' height='26' rx='0'/><rect class='c-dolu2' x='147' y='58' width='26' height='26' rx='0'/><rect class='c-dolu2' x='173' y='58' width='26' height='26' rx='0'/><rect class='c-cizgi' x='199' y='58' width='26' height='26' rx='0'/><rect class='c-cizgi' x='95' y='84' width='26' height='26' rx='0'/><rect class='c-cizgi' x='121' y='84' width='26' height='26' rx='0'/><rect class='c-cizgi' x='147' y='84' width='26' height='26' rx='0'/><rect class='c-cizgi' x='173' y='84' width='26' height='26' rx='0'/><rect class='c-cizgi' x='199' y='84' width='26' height='26' rx='0'/><text class='c-yazi' x='160' y='130' font-size='14' text-anchor='middle'>sarılar kenara değmiyor</text></svg>"
+    },
+    {
+     "yaz": "Artık bildiğin iş. Seçilen karede şerit olmama olasılığı:",
+     "satir": [
+      "istenen: 2 × 3 = 6",
+      "hepsi: 4 × 5 = 20",
+      "{{6|20}} = {{3|10}}"
+     ]
+    },
+    {
+     "yaz": "Her yönden **2** çıkar, 1 değil. Kenar iki tarafta da var."
+    }
+   ],
+   "soru": {
+    "kok": "Karelere ayrılmış bir karton 5 sıra, her sırada 6 kare. Kenara değmeyen kaç kare vardır?",
+    "sik": [
+     "20",
+     "12",
+     "30"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Her yönden yalnız bir sıra eksiltilmiş. Hem üstten hem alttan gider: 5 − 2 = 3.",
+     null,
+     "30 karenin hepsi. Kenardakileri çıkar."
+    ],
+    "evet": "Evet: 3 × 4 = 12."
+   },
+   "yine": [
+    {
+     "yaz": "Çiz ve boya. Üst sıra, alt sıra, sol sütun, sağ sütun kenara değer. Geriye ortadaki dikdörtgen kalır.",
+     "sekil": "<svg viewBox='0 0 320 122'><rect class='c-cizgi' x='94' y='6' width='22' height='22' rx='0'/><rect class='c-cizgi' x='116' y='6' width='22' height='22' rx='0'/><rect class='c-cizgi' x='138' y='6' width='22' height='22' rx='0'/><rect class='c-cizgi' x='160' y='6' width='22' height='22' rx='0'/><rect class='c-cizgi' x='182' y='6' width='22' height='22' rx='0'/><rect class='c-cizgi' x='204' y='6' width='22' height='22' rx='0'/><rect class='c-cizgi' x='94' y='28' width='22' height='22' rx='0'/><rect class='c-dolu2' x='116' y='28' width='22' height='22' rx='0'/><rect class='c-dolu2' x='138' y='28' width='22' height='22' rx='0'/><rect class='c-dolu2' x='160' y='28' width='22' height='22' rx='0'/><rect class='c-dolu2' x='182' y='28' width='22' height='22' rx='0'/><rect class='c-cizgi' x='204' y='28' width='22' height='22' rx='0'/><rect class='c-cizgi' x='94' y='50' width='22' height='22' rx='0'/><rect class='c-dolu2' x='116' y='50' width='22' height='22' rx='0'/><rect class='c-dolu2' x='138' y='50' width='22' height='22' rx='0'/><rect class='c-dolu2' x='160' y='50' width='22' height='22' rx='0'/><rect class='c-dolu2' x='182' y='50' width='22' height='22' rx='0'/><rect class='c-cizgi' x='204' y='50' width='22' height='22' rx='0'/><rect class='c-cizgi' x='94' y='72' width='22' height='22' rx='0'/><rect class='c-dolu2' x='116' y='72' width='22' height='22' rx='0'/><rect class='c-dolu2' x='138' y='72' width='22' height='22' rx='0'/><rect class='c-dolu2' x='160' y='72' width='22' height='22' rx='0'/><rect class='c-dolu2' x='182' y='72' width='22' height='22' rx='0'/><rect class='c-cizgi' x='204' y='72' width='22' height='22' rx='0'/><rect class='c-cizgi' x='94' y='94' width='22' height='22' rx='0'/><rect class='c-cizgi' x='116' y='94' width='22' height='22' rx='0'/><rect class='c-cizgi' x='138' y='94' width='22' height='22' rx='0'/><rect class='c-cizgi' x='160' y='94' width='22' height='22' rx='0'/><rect class='c-cizgi' x='182' y='94' width='22' height='22' rx='0'/><rect class='c-cizgi' x='204' y='94' width='22' height='22' rx='0'/></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "5 sıra, her sırada 5 kare olan kartondan rastgele bir kare seçiliyor. Kenara **değmeme** olasılığı kaçtır?",
+    "sik": [
+     "{{16|25}}",
+     "{{4|5}}",
+     "{{9|25}}"
+    ],
+    "dogru": 2,
+    "neden": [
+     "16, kenara değen karelerin sayısı. Ortada kalanları say.",
+     "{{20|25}} bulunmuş. Yalnız bir sıra çıkarılmış; dört kenarı da düşün.",
+     null
+    ],
+    "evet": "Evet: 3 × 3 = 9 kare ortada kalır."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi sorular",
+   "baslik": "Soruya nereden başlarım?",
+   "adim": [
+    {
+     "yaz": "Uzun bir soru gelince hepsini birden anlamaya çalışma. Dört işi sırayla yap.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-cizgi' x='25' y='6' width='40' height='30' rx='0'/><text class='c-yazi' x='45' y='26.5' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='65' y='6' width='230' height='30' rx='0'/><text class='c-yazi' x='180' y='26.5' font-size='14' text-anchor='middle'>Ne seçiliyor? Nereden?</text><rect class='c-cizgi' x='25' y='36' width='40' height='30' rx='0'/><text class='c-yazi' x='45' y='56.5' font-size='14' text-anchor='middle'>2</text><rect class='c-cizgi' x='65' y='36' width='230' height='30' rx='0'/><text class='c-yazi' x='180' y='56.5' font-size='14' text-anchor='middle'>Hepsi kaç? (alta)</text><rect class='c-cizgi' x='25' y='66' width='40' height='30' rx='0'/><text class='c-yazi' x='45' y='86.5' font-size='14' text-anchor='middle'>3</text><rect class='c-cizgi' x='65' y='66' width='230' height='30' rx='0'/><text class='c-yazi' x='180' y='86.5' font-size='14' text-anchor='middle'>İstenen kaç? (üste)</text><rect class='c-cizgi' x='25' y='96' width='40' height='30' rx='0'/><text class='c-yazi' x='45' y='116.5' font-size='14' text-anchor='middle'>4</text><rect class='c-cizgi' x='65' y='96' width='230' height='30' rx='0'/><text class='c-yazi' x='180' y='116.5' font-size='14' text-anchor='middle'>Sadeleştir, soruya dön</text></svg>"
+    },
+    {
+     "yaz": "Örnek: “Bir köy okulunda 45 öğrenci var. 12’si satranç, 15’i robotik, kalanlar tiyatro kulübünde. Okulun bahçesinde 8 ağaç var. Bir öğrenci rastgele seçiliyor.”"
+    },
+    {
+     "yaz": "Soru: seçilen öğrencinin tiyatro kulübünden **olmama** olasılığı kaç? 8 ağaç işimize yaramıyor, onu çiz."
+    },
+    {
+     "yaz": "Sırayla yapalım.",
+     "satir": [
+      "seçilen: öğrenci, 45 kişiden",
+      "hepsi: 45",
+      "tiyatroda **olmayan**: 12 + 15 = 27",
+      "{{27|45}}: ikisini 9’a böl, {{3|5}}"
+     ]
+    },
+    {
+     "yaz": "Başka yoldan da bakalım, aynı çıkmalı.",
+     "satir": [
+      "tiyatro: 45 − 27 = 18",
+      "olma: {{18|45}} = {{2|5}}",
+      "olmama: 1 − {{2|5}} = {{3|5}}"
+     ]
+    },
+    {
+     "yaz": "Son bir kontrol: cevap 0 ile 1 arasında mı? Soru “olma” mı “olmama” mı diyordu? İkisi de tamamsa işaretle."
+    }
+   ],
+   "soru": {
+    "kok": "36 yolcunun 9’u öğrenci, 15’i emekli, kalanı çalışan. Rastgele seçilen yolcunun çalışan olma olasılığı kaçtır?",
+    "sik": [
+     "{{1|3}}",
+     "{{2|3}}",
+     "{{1|2}}"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "{{24|36}} bulunmuş. 24, öğrenci ile emeklilerin toplamı. Kalanı bul.",
+     "Çalışan, ötekilere bölünmüş: {{12|24}}. Alta bütün yolcular yazılır."
+    ],
+    "evet": "Evet: 36 − 24 = 12, {{12|36}} = {{1|3}}."
+   },
+   "yine": [
+    {
+     "yaz": "Dört satırı doldur.",
+     "satir": [
+      "seçilen: yolcu",
+      "hepsi: 36",
+      "istenen: 36 − 9 − 15 = 12",
+      "{{12|36}}: ikisini 12’ye böl"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "20 ekmeğin 6’sı kepekli, 4’ü çavdarlı, kalanı beyaz. Rastgele alınan ekmeğin beyaz **olmama** olasılığı kaçtır?",
+    "sik": [
+     "{{3|10}}",
+     "{{1|5}}",
+     "{{1|2}}"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Yalnız kepekliler sayılmış. Çavdarlılar da beyaz değil.",
+     "Yalnız çavdarlılar sayılmış. Kepekliler de beyaz değil.",
+     null
+    ],
+    "evet": "Evet: 6 + 4 = 10, {{10|20}} = {{1|2}}."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi sorular",
+   "baslik": "Uzun soruyu birlikte çözelim",
+   "adim": [
+    {
+     "yaz": "“Bir bahçeye çam, meşe ve ceviz olmak üzere 60 fidan dikildi. Rastgele seçilen fidanın çam olma olasılığı {{1|4}}, meşe olma olasılığı {{2|5}}.”"
+    },
+    {
+     "yaz": "“Kışın 3 çam, 5 meşe kurudu. Yerlerine birer ceviz dikildi. Şimdi rastgele seçilen fidanın ceviz olma olasılığı kaçtır?”"
+    },
+    {
+     "yaz": "**1.** Olasılıkları sayıya çevir.",
+     "satir": [
+      "çam: 60 ÷ 4 = 15",
+      "meşe: 60 ÷ 5 = 12, 12 × 2 = 24",
+      "ceviz: 60 − 15 − 24 = 21"
+     ]
+    },
+    {
+     "yaz": "**2.** Değişikliği işle.",
+     "satir": [
+      "sökülen: 3 + 5 = 8",
+      "yerine 8 ceviz: 21 + 8 = 29",
+      "toplam değişmedi: 60"
+     ]
+    },
+    {
+     "yaz": "Yeni durumu tabloda görelim.",
+     "sekil": "<svg viewBox='0 0 320 162'><rect class='c-dolu' x='25' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='70' y='26.5' font-size='14' text-anchor='middle'></text><rect class='c-dolu' x='115' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='160' y='26.5' font-size='14' text-anchor='middle'>önce</text><rect class='c-dolu' x='205' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='250' y='26.5' font-size='14' text-anchor='middle'>sonra</text><rect class='c-cizgi' x='25' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='70' y='56.5' font-size='14' text-anchor='middle'>çam</text><rect class='c-cizgi' x='115' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='160' y='56.5' font-size='14' text-anchor='middle'>15</text><rect class='c-cizgi' x='205' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='250' y='56.5' font-size='14' text-anchor='middle'>12</text><rect class='c-cizgi' x='25' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='70' y='86.5' font-size='14' text-anchor='middle'>meşe</text><rect class='c-cizgi' x='115' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='160' y='86.5' font-size='14' text-anchor='middle'>24</text><rect class='c-cizgi' x='205' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='250' y='86.5' font-size='14' text-anchor='middle'>19</text><rect class='c-cizgi' x='25' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='70' y='116.5' font-size='14' text-anchor='middle'>ceviz</text><rect class='c-cizgi' x='115' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='160' y='116.5' font-size='14' text-anchor='middle'>21</text><rect class='c-cizgi' x='205' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='250' y='116.5' font-size='14' text-anchor='middle'>29</text><rect class='c-cizgi' x='25' y='126' width='90' height='30' rx='0'/><text class='c-yazi' x='70' y='146.5' font-size='14' text-anchor='middle'>hepsi</text><rect class='c-cizgi' x='115' y='126' width='90' height='30' rx='0'/><text class='c-yazi' x='160' y='146.5' font-size='14' text-anchor='middle'>60</text><rect class='c-cizgi' x='205' y='126' width='90' height='30' rx='0'/><text class='c-yazi' x='250' y='146.5' font-size='14' text-anchor='middle'>60</text></svg>"
+    },
+    {
+     "yaz": "**3.** Kesri yaz.",
+     "satir": [
+      "istenen 29, hepsi 60",
+      "{{29|60}}",
+      "29 asal, 60’ı bölmez: sadeleşmez"
+     ]
+    },
+    {
+     "yaz": "Uzun soru, art arda dizilmiş kısa sorulardır. Her adımda yalnız bir sayı bul, yanına adını yaz. Bu derste gördüklerin bunun için yeter."
+    }
+   ],
+   "soru": {
+    "kok": "Aynı bahçede son durumda çam 12, meşe 19, ceviz 29 fidan var. Rastgele seçilen fidanın çam olma olasılığı kaçtır?",
+    "sik": [
+     "{{1|4}}",
+     "{{1|5}}",
+     "{{3|13}}"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Bu eski olasılık. Çam sayısı 15’ten 12’ye indi.",
+     null,
+     "Toplam 52 alınmış. Sökülen 8 fidanın yerine ceviz dikildi, toplam yine 60."
+    ],
+    "evet": "Evet: {{12|60}} = {{1|5}}."
+   },
+   "yine": [
+    {
+     "yaz": "Tablonun “sonra” sütununa parmağını koy. Çam satırı üste, hepsi satırı alta gider. Kalanını sadeleştirme halleder."
+    },
+    {
+     "yaz": "{{12|60}}",
+     "satir": [
+      "2’ye böl: {{6|30}}",
+      "2’ye böl: {{3|15}}",
+      "3’e böl"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "50 kolinin {{2|5}}’i cam, kalanı plastik doluydu. 5 cam koli götürülüp yerine 5 plastik koli kondu. Cam koli seçilme olasılığı kaç oldu?",
+    "sik": [
+     "{{2|5}}",
+     "{{1|3}}",
+     "{{3|10}}"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Bu ilk durumdaki olasılık. Cam kolilerden 5’i gitti.",
+     "Toplam 45 alınmış. Giden kadar yenisi kondu, toplam yine 50.",
+     null
+    ],
+    "evet": "Evet: cam 20 − 5 = 15, {{15|50}} = {{3|10}}."
+   }
+  }
+ ]
+}

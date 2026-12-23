@@ -2,280 +2,1042 @@
  "konu": "fiilimsi",
  "parca": [
   {
-   "baslik": "Önce fiili tanı",
+   "bolum": "Hazırlık",
+   "baslik": "Fiil: iş anlatan söz",
    "adim": [
     {
-     "yaz": "Fiil bir iş, oluş ya da durum anlatır. Kolay sınaması var: sonuna **-mak / -mek** getir, anlamlı oluyor mu?",
-     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-cizgi' x='25' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='65' y='26.5' font-size='14' text-anchor='middle'>koş-</text><rect class='c-cizgi' x='105' y='6' width='190' height='30' rx='0'/><text class='c-yazi' x='200' y='26.5' font-size='14' text-anchor='middle'>koşmak: olur, fiil</text><rect class='c-cizgi' x='25' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='65' y='56.5' font-size='14' text-anchor='middle'>uyu-</text><rect class='c-cizgi' x='105' y='36' width='190' height='30' rx='0'/><text class='c-yazi' x='200' y='56.5' font-size='14' text-anchor='middle'>uyumak: olur, fiil</text><rect class='c-cizgi' x='25' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='65' y='86.5' font-size='14' text-anchor='middle'>masa</text><rect class='c-cizgi' x='105' y='66' width='190' height='30' rx='0'/><text class='c-yazi' x='200' y='86.5' font-size='14' text-anchor='middle'>masamak: olmaz</text></svg>"
+     "yaz": "Konumuzun adı fiilimsi. İçinde “fiil” sözü saklı. O yüzden en baştan, fiilden başlıyoruz."
     },
     {
-     "yaz": "Sözcük ek almış olabilir. Ekleri **sondan** soy, -mak getirebildiğin yerde dur: koştular → koş- → koşmak. başlayınca → başla- → başlamak."
+     "yaz": "Pencereden bak. Biri **yürüyor**, biri **gülüyor**, bir kedi **uyuyor**. Bunlar birer iş ya da durum. İş ya da durum anlatan söze **fiil** denir."
+    },
+    {
+     "yaz": "Kedi, pencere, mavi, simit… Bunlar bir iş anlatmaz. Fiil değildirler."
+    },
+    {
+     "yaz": "Emin olmak için bir sınama var. Sözün sonuna **-mak** ya da **-mek** ekle. Yapılan bir iş çıkıyorsa fiildir.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-cizgi' x='20' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='65' y='26.5' font-size='14' text-anchor='middle'>yürü-</text><rect class='c-cizgi' x='110' y='6' width='190' height='30' rx='0'/><text class='c-yazi' x='205' y='26.5' font-size='14' text-anchor='middle'>yürümek: olur, fiil</text><rect class='c-cizgi' x='20' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='65' y='56.5' font-size='14' text-anchor='middle'>gül-</text><rect class='c-cizgi' x='110' y='36' width='190' height='30' rx='0'/><text class='c-yazi' x='205' y='56.5' font-size='14' text-anchor='middle'>gülmek: olur, fiil</text><rect class='c-cizgi' x='20' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='65' y='86.5' font-size='14' text-anchor='middle'>simit</text><rect class='c-cizgi' x='110' y='66' width='190' height='30' rx='0'/><text class='c-yazi' x='205' y='86.5' font-size='14' text-anchor='middle'>simitmek: olmaz</text></svg>"
+    },
+    {
+     "yaz": "Birlikte deneyelim: “bekle-” ve “bahçe”",
+     "satir": [
+      "bekle- → beklemek: böyle bir iş var",
+      "bahçe → bahçemek: böyle bir iş yok",
+      "fiil olan: bekle-"
+     ]
     }
    ],
    "soru": {
-    "kok": "Hangisinin içinde fiil **yoktur**?",
+    "kok": "Hangisi fiildir?",
     "sik": [
-     "yazdık",
-     "kitaplık",
-     "beklerken"
+     "pencere",
+     "taşı-",
+     "yeşil"
     ],
     "dogru": 1,
     "neden": [
-     "Eklerini soy: yaz- → yazmak. Fiil var.",
+     "Sonuna -mek ekle: “penceremek”. Böyle bir iş var mı?",
      null,
-     "Eklerini soy: bekle- → beklemek. Fiil var."
+     "Sonuna -mek ekle: “yeşilmek”. Böyle bir iş var mı?"
     ],
-    "evet": "Evet: kitap → “kitapmak” olmaz."
+    "evet": "Evet: “taşımak” diye bir iş var."
    },
    "yine": [
     {
-     "yaz": "Sözcüğü ekiyle birlikte ezberleme, içindeki parçaya bak. “Gidiyoruz” → git- → gitmek: olur. “Simitçi” → simit → “simitmek”? Öyle bir iş yok, olmaz."
+     "yaz": "Birine “Haydi, şunu yap!” dediğini düşün. “Yürü!” dersen yürür. “Bekle!” dersen bekler."
     },
     {
-     "yaz": "Bulduğun -mak’lı söz, ilk sözcükle **aynı anlamı** taşımalı. Taşıyorsa içinde fiil var."
+     "yaz": "“Pencere!” dersen ne yapacağını bilemez. Çünkü pencere bir iş değil, bir şeyin adı."
     }
    ],
    "soru2": {
-    "kok": "Hangisinin içinde fiil vardır?",
+    "kok": "Hangisi fiil **değildir**?",
     "sik": [
-     "denizci",
-     "sabahleyin",
-     "anlatınca"
-    ],
-    "dogru": 2,
-    "neden": [
-     "Kökü deniz. “Denizmek” olmaz.",
-     "Kökü sabah. “Sabahmak” olmaz.",
-     null
-    ],
-    "evet": "Evet: anlat- → anlatmak."
-   }
-  },
-  {
-   "baslik": "Yüklem: yargıyı söyleyen söz",
-   "adim": [
-    {
-     "yaz": "Her cümle bir yargı söyler: ne oldu, ne yapıldı ya da nasıldır? Bunu söyleyen söze **yüklem** denir.",
-     "sekil": "<svg viewBox='0 0 320 66'><text class='c-yazi' x='93.4' y='28' font-size='15' text-anchor='middle'>Kuşlar</text><text class='c-yazi' x='163.8' y='28' font-size='15' text-anchor='middle'>yuvaya</text><rect class='c-cizgi' x='202' y='8' width='56.8' height='30' rx='5'/><text class='c-yazi' x='230.4' y='28' font-size='15' text-anchor='middle'>döndü</text><text class='c-yazi' x='230.4' y='54' font-size='12' text-anchor='middle'>ne oldu?</text></svg>"
-    },
-    {
-     "yaz": "Yüklem çoğu zaman sondadır ama şart değil: “**Geldi** annem.” Bir cümlede birden çok da olabilir: “**Koştu**, **terledi**, su **içti**.” Üçü de yüklem."
-    },
-    {
-     "yaz": "“Geldi, geliyor, gelmeli” gibi yargıyı söyleyip bitiren fiile **çekimli fiil** denir. Az sonra kılık değiştirmiş fiilleri arayacağız. O zaman ilk iş, çekimli fiilleri kenara koymak."
-    }
-   ],
-   "soru": {
-    "kok": "“Annem akşam erkenden eve geldi.” cümlesinin yüklemi hangisidir?",
-    "sik": [
-     "geldi",
-     "erkenden",
-     "annem"
+     "çorba",
+     "dinle-",
+     "koş-"
     ],
     "dogru": 0,
     "neden": [
      null,
-     "“Erkenden” ne zaman geldiğini söylüyor. Ne olduğunu söyleyen söz hangisi?",
-     "“Annem” işi yapan kişi. Ne yaptığını söyleyen söz hangisi?"
+     "“Dinlemek” diye bir iş var. Bu fiildir.",
+     "“Koşmak” diye bir iş var. Bu fiildir."
     ],
-    "evet": "Evet: ne oldu? Geldi."
-   },
-   "yine": [
-    {
-     "yaz": "Cümleyi tek sözcüğe indir. Birine yalnız “Geldi.” dersen bir şey anlatmış olursun."
-    },
-    {
-     "yaz": "“Erkenden.” ya da “Annem.” deyince karşındaki “Ee, ne olmuş?” der. O soruyu kapatan söz yüklemdir.",
-     "sekil": "<svg viewBox='0 0 320 66'><text class='c-yazi' x='65.2' y='28' font-size='15' text-anchor='middle'>Annem</text><text class='c-yazi' x='139.8' y='28' font-size='15' text-anchor='middle'>erkenden</text><rect class='c-cizgi' x='186.4' y='8' width='96.4' height='30' rx='5'/><text class='c-yazi' x='234.6' y='28' font-size='15' text-anchor='middle'>geldi</text><text class='c-yazi' x='234.6' y='54' font-size='12' text-anchor='middle'>soruyu kapatan</text></svg>"
-    }
-   ],
-   "soru2": {
-    "kok": "“Kırıldı dün bahçedeki eski salıncak.” cümlesinin yüklemi hangisidir?",
-    "sik": [
-     "salıncak",
-     "dün",
-     "kırıldı"
-    ],
-    "dogru": 2,
-    "neden": [
-     "En sonda duruyor ama yargıyı söylemiyor. Salıncağa ne olmuş?",
-     "“Dün” zamanı söylüyor. Ne olduğunu söyleyen söz hangisi?",
-     null
-    ],
-    "evet": "Evet: başta duruyor ama ne olduğunu o söylüyor."
+    "evet": "Evet: “çorbamak” diye bir iş yok."
    }
   },
   {
+   "bolum": "Hazırlık",
+   "baslik": "Sözcüğün içindeki fiili bulmak",
+   "adim": [
+    {
+     "yaz": "Cümlelerde fiiller çıplak gezmez. Arkalarına küçük parçalar takılır: gel-**di**, gel-**iyor**, gel-**ince**. Bu parçalara **ek** denir."
+    },
+    {
+     "yaz": "Ekler gidince geriye en küçük anlamlı parça kalır. Ona **kök** denir.",
+     "sekil": "<svg viewBox='0 0 320 66'><rect class='c-cizgi' x='99.4' y='8' width='39.2' height='30' rx='5'/><text class='c-yazi' x='119' y='28' font-size='15' text-anchor='middle'>koş</text><text class='c-yazi' x='119' y='54' font-size='12' text-anchor='middle'>kök</text><text class='c-yazi' x='160' y='28' font-size='15' text-anchor='middle'>tu</text><text class='c-yazi' x='160' y='54' font-size='12' text-anchor='middle'>ek</text><text class='c-yazi' x='201' y='28' font-size='15' text-anchor='middle'>lar</text><text class='c-yazi' x='201' y='54' font-size='12' text-anchor='middle'>ek</text></svg>"
+    },
+    {
+     "yaz": "Fiili bulmak için ekleri **sondan** soy. “Başlayınca” sözüne bakalım.",
+     "satir": [
+      "başlayınca → sondaki -ınca gitsin",
+      "geriye başla- kaldı",
+      "başlamak: olur, içinde fiil var"
+     ]
+    },
+    {
+     "yaz": "Bir de “kitaplar” sözü.",
+     "satir": [
+      "kitaplar → sondaki -lar gitsin",
+      "geriye kitap kaldı",
+      "kitapmak: olmaz, içinde fiil yok"
+     ]
+    },
+    {
+     "yaz": "Bir uyarı: Bulduğun iş, sözcükle **ilgili** olmalı. “Kazak” giydiğin şeydir. “Kaz-” diye bölersen kazmak çıkar ama kazağın kazmakla ilgisi yok."
+    }
+   ],
+   "soru": {
+    "kok": "Hangisinin içinde fiil vardır?",
+    "sik": [
+     "denizci",
+     "evlerden",
+     "anlatınca"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Ekini soy: deniz kaldı. “Denizmek” diye bir iş var mı?",
+     "Eklerini soy: ev kaldı. “Evmek” diye bir iş var mı?",
+     null
+    ],
+    "evet": "Evet: anlat- kaldı, anlatmak bir iş."
+   },
+   "yine": [
+    {
+     "yaz": "Soğan soyar gibi düşün. Dıştan başla, her seferinde bir kat çıkar. Ortada kalan parça bir iş mi, ona bak.",
+     "sekil": "<svg viewBox='0 0 320 66'><rect class='c-cizgi' x='86.8' y='8' width='56' height='30' rx='5'/><text class='c-yazi' x='114.8' y='28' font-size='15' text-anchor='middle'>bekle</text><text class='c-yazi' x='114.8' y='54' font-size='12' text-anchor='middle'>ortası</text><text class='c-yazi' x='168.4' y='28' font-size='15' text-anchor='middle'>yen</text><text class='c-yazi' x='168.4' y='54' font-size='12' text-anchor='middle'>kat</text><text class='c-yazi' x='213.6' y='28' font-size='15' text-anchor='middle'>ler</text><text class='c-yazi' x='213.6' y='54' font-size='12' text-anchor='middle'>kat</text></svg>"
+    },
+    {
+     "yaz": "Ortada bekle- kaldı. Beklemek bir iş. Demek ki “bekleyenler” sözünün içinde fiil var."
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisinin içinde fiil **yoktur**?",
+    "sik": [
+     "yazarken",
+     "gülüşü",
+     "kapıcı"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Eki soy: yaz- kaldı. Yazmak bir iş.",
+     "Ekleri soy: gül- kaldı. Gülmek bir iş.",
+     null
+    ],
+    "evet": "Evet: kapı bir şeyin adı, iş değil."
+   }
+  },
+  {
+   "bolum": "Hazırlık",
+   "baslik": "Yüklem: cümleyi tamamlayan söz",
+   "adim": [
+    {
+     "yaz": "Biri sana “Annem akşam eve…” deyip sussa, “Ee, ne oldu?” dersin. Çünkü cümle bitmedi."
+    },
+    {
+     "yaz": "“Annem akşam eve **geldi**.” Şimdi bitti. Ne olduğunu öğrendik.",
+     "sekil": "<svg viewBox='0 0 320 66'><text class='c-yazi' x='75' y='28' font-size='15' text-anchor='middle'>Annem</text><text class='c-yazi' x='137' y='28' font-size='15' text-anchor='middle'>akşam</text><text class='c-yazi' x='190.6' y='28' font-size='15' text-anchor='middle'>eve</text><rect class='c-cizgi' x='216.2' y='8' width='56.8' height='30' rx='5'/><text class='c-yazi' x='244.6' y='28' font-size='15' text-anchor='middle'>geldi</text><text class='c-yazi' x='244.6' y='54' font-size='12' text-anchor='middle'>ne oldu?</text></svg>"
+    },
+    {
+     "yaz": "Ne olduğunu ya da ne yapıldığını söyleyip cümleyi tamamlayan söze **yüklem** denir."
+    },
+    {
+     "yaz": "Birlikte bulalım: “Kedi dün gece çatıda miyavladı.”",
+     "satir": [
+      "“Kedi” deyip dursam? Ne olmuş, belli değil",
+      "“Çatıda” deyip dursam? Yine belli değil",
+      "“Miyavladı” deyince belli oldu",
+      "yüklem: miyavladı"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "“Komşumuz sabah erkenden balkona çıktı.” cümlesini tamamlayan söz, yani yüklem hangisidir?",
+    "sik": [
+     "erkenden",
+     "çıktı",
+     "komşumuz"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Bu söz ne zaman olduğunu anlatıyor. Peki ne oldu?",
+     null,
+     "Bu söz işi yapanı söylüyor. Peki o ne yaptı?"
+    ],
+    "evet": "Evet: ne oldu? Çıktı."
+   },
+   "yine": [
+    {
+     "yaz": "Cümleyi bir telgraf gibi kısalt. Tek bir söz yollayabiliyorsun. Hangisi gidince karşındaki bir şey öğrenir?"
+    },
+    {
+     "yaz": "“Erkenden.” yollasan bir şey anlaşılmaz. “Çıktı.” yollasan biri bir yere çıkmış, en azından onu anlar."
+    }
+   ],
+   "soru2": {
+    "kok": "“Kardeşim bütün pastayı bitirdi.” cümlesinin yüklemi hangisidir?",
+    "sik": [
+     "bitirdi",
+     "pastayı",
+     "bütün"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Bu, bitirilen şey. Ne yapıldığını hangi söz söylüyor?",
+     "Bu, pastanın hepsini anlatıyor. Ne yapıldığını hangi söz söylüyor?"
+    ],
+    "evet": "Evet: ne yaptı? Bitirdi."
+   }
+  },
+  {
+   "bolum": "Hazırlık",
+   "baslik": "Yüklemin yeri ve sayısı değişebilir",
+   "adim": [
+    {
+     "yaz": "Yüklem çoğu zaman cümlenin sonundadır. Ama bu bir şart değil."
+    },
+    {
+     "yaz": "“**Kırıldı** dün bahçedeki salıncak.” Burada yüklem en başta. Salıncağa ne oldu? Kırıldı.",
+     "sekil": "<svg viewBox='0 0 320 66'><rect class='c-cizgi' x='9.6' y='8' width='72.8' height='30' rx='5'/><text class='c-yazi' x='46' y='28' font-size='15' text-anchor='middle'>Kırıldı</text><text class='c-yazi' x='46' y='54' font-size='12' text-anchor='middle'>yüklem</text><text class='c-yazi' x='108' y='28' font-size='15' text-anchor='middle'>dün</text><text class='c-yazi' x='178.4' y='28' font-size='15' text-anchor='middle'>bahçedeki</text><text class='c-yazi' x='269.8' y='28' font-size='15' text-anchor='middle'>salıncak</text></svg>"
+    },
+    {
+     "yaz": "Bir cümlede birden çok yüklem de olabilir. “Ali **koştu**, **yoruldu**, bir banka **oturdu**.” Üç ayrı iş, üçü de tamam."
+    },
+    {
+     "yaz": "Birlikte: “Kapı çaldı, köpek havladı.” Kaç yüklem var?",
+     "satir": [
+      "Kapıya ne oldu? çaldı",
+      "Köpek ne yaptı? havladı",
+      "2 yüklem: çaldı, havladı"
+     ]
+    },
+    {
+     "yaz": "Demek ki yüklemi yerinden değil, **işinden** tanırsın: ne olduğunu söyler."
+    }
+   ],
+   "soru": {
+    "kok": "“Geldi sonunda beklediğimiz yağmur.” cümlesinin yüklemi hangisidir?",
+    "sik": [
+     "geldi",
+     "yağmur",
+     "sonunda"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Sonda duruyor ama ne olduğunu söylemiyor. Yağmura ne olmuş?",
+     "Bu söz işin zamanını anlatıyor. Ne olmuş?"
+    ],
+    "evet": "Evet: başta duruyor ama ne olduğunu o söylüyor."
+   },
+   "yine": [
+    {
+     "yaz": "Sözlerin yerini zihninde değiştir. “Yağmur sonunda geldi.” Anlam aynı kaldı.",
+     "sekil": "<svg viewBox='0 0 320 66'><text class='c-yazi' x='89.6' y='28' font-size='15' text-anchor='middle'>yağmur</text><text class='c-yazi' x='164.2' y='28' font-size='15' text-anchor='middle'>sonunda</text><rect class='c-cizgi' x='206.6' y='8' width='56' height='30' rx='5'/><text class='c-yazi' x='234.6' y='28' font-size='15' text-anchor='middle'>geldi</text><text class='c-yazi' x='234.6' y='54' font-size='12' text-anchor='middle'>yüklem</text></svg>"
+    },
+    {
+     "yaz": "Yer değişti ama ne olduğunu söyleyen söz hep aynı. Yüklem odur."
+    }
+   ],
+   "soru2": {
+    "kok": "“Çocuklar güldü, zıpladı, el salladı.” cümlesinde kaç yüklem vardır?",
+    "sik": [
+     "1",
+     "2",
+     "3"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Yalnız sondakine bakma. Çocuklar önce ne yaptı, sonra ne yaptı?",
+     "Virgüllerle ayrılan işleri tek tek say.",
+     null
+    ],
+    "evet": "Evet: güldü, zıpladı, el salladı."
+   }
+  },
+  {
+   "bolum": "Hazırlık",
+   "baslik": "Çekimli fiil: zamanı ve kişisi belli",
+   "adim": [
+    {
+     "yaz": "“Geldim” sözüne bak. Tek sözcük ama iki şey daha söylüyor.",
+     "sekil": "<svg viewBox='0 0 320 66'><rect class='c-cizgi' x='57.8' y='8' width='39.2' height='30' rx='5'/><text class='c-yazi' x='77.4' y='28' font-size='15' text-anchor='middle'>gel</text><text class='c-yazi' x='77.4' y='54' font-size='12' text-anchor='middle'>iş</text><text class='c-yazi' x='147.9' y='28' font-size='15' text-anchor='middle'>di</text><text class='c-yazi' x='147.9' y='54' font-size='12' text-anchor='middle'>zaman: geçmiş</text><text class='c-yazi' x='230.5' y='28' font-size='15' text-anchor='middle'>m</text><text class='c-yazi' x='230.5' y='54' font-size='12' text-anchor='middle'>kişi: ben</text></svg>"
+    },
+    {
+     "yaz": "Zaman ya da istek bildiren, kimin yaptığı da anlaşılan fiile **çekimli fiil** denir. Geldim, gelecek, geliyoruz, gelmiş…"
+    },
+    {
+     "yaz": "Çekimli fiil cümleyi tek başına kurabilir: “Geldim.” Nokta koyarsın, olur. Yani yüklem olur."
+    },
+    {
+     "yaz": "Emirler de çekimlidir: “Gel!”, “Oturunuz.”, “Koşma!” Karşındakine bir şey yap ya da yapma diyorsun, cümle tamam."
+    },
+    {
+     "yaz": "Birlikte ayıralım: “uyudu” ile “uyuyunca”",
+     "satir": [
+      "“Bebek uyudu.” Nokta konur, cümle tamam",
+      "“Bebek uyuyunca…” Ee, ne oldu? Tamam değil",
+      "çekimli fiil: uyudu"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Hangisi çekimli fiildir?",
+    "sik": [
+     "okuyunca",
+     "okuyoruz",
+     "okuyan"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Bununla cümle bitmiyor: “Okuyunca…” ee, ne oluyor?",
+     null,
+     "Bununla cümle bitmiyor: “Okuyan…” kim, ne yapmış?"
+    ],
+    "evet": "Evet: şimdi, biz okuyoruz. Cümle tamam."
+   },
+   "yine": [
+    {
+     "yaz": "Sözün arkasına nokta koy ve yüksek sesle söyle. Kulağın rahat ediyorsa çekimli fiildir."
+    },
+    {
+     "yaz": "“Yazdık.” Rahat. “Yazarken.” Rahat değil, arkasını bekliyorsun.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-cizgi' x='45' y='6' width='130' height='30' rx='0'/><text class='c-yazi' x='110' y='26.5' font-size='14' text-anchor='middle'>Yazdık.</text><rect class='c-cizgi' x='175' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='225' y='26.5' font-size='14' text-anchor='middle'>tamam</text><rect class='c-cizgi' x='45' y='36' width='130' height='30' rx='0'/><text class='c-yazi' x='110' y='56.5' font-size='14' text-anchor='middle'>Yazacaksın.</text><rect class='c-cizgi' x='175' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='225' y='56.5' font-size='14' text-anchor='middle'>tamam</text><rect class='c-cizgi' x='45' y='66' width='130' height='30' rx='0'/><text class='c-yazi' x='110' y='86.5' font-size='14' text-anchor='middle'>Yazarken…</text><rect class='c-cizgi' x='175' y='66' width='100' height='30' rx='0'/><text class='c-yazi' x='225' y='86.5' font-size='14' text-anchor='middle'>yarım</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisi çekimli fiil **değildir**?",
+    "sik": [
+     "güldüm",
+     "gülme!",
+     "gülerek"
+    ],
+    "dogru": 2,
+    "neden": [
+     "“Güldüm.” deyince cümle tamam. Kim? Ben. Çekimli fiil.",
+     "“Gülme!” bir emir, cümle tamam. Çekimli fiil.",
+     null
+    ],
+    "evet": "Evet: “Gülerek…” yarım kaldı, arkasını bekliyoruz."
+   }
+  },
+  {
+   "bolum": "Hazırlık",
+   "baslik": "Yüklem fiil olmayabilir",
+   "adim": [
+    {
+     "yaz": "Her cümlede bir iş anlatılmaz. “Hava **güzel**.” Burada yapılan bir iş yok, havanın nasıl olduğu var."
+    },
+    {
+     "yaz": "Yine de cümle tamam. Tamamlayan söz “güzel”. Demek ki yüklem burada “güzel”.",
+     "sekil": "<svg viewBox='0 0 320 66'><text class='c-yazi' x='75.4' y='28' font-size='15' text-anchor='middle'>Hava</text><text class='c-yazi' x='133.2' y='28' font-size='15' text-anchor='middle'>bugün</text><text class='c-yazi' x='186.8' y='28' font-size='15' text-anchor='middle'>çok</text><rect class='c-cizgi' x='212.4' y='8' width='56' height='30' rx='5'/><text class='c-yazi' x='240.4' y='28' font-size='15' text-anchor='middle'>güzel</text><text class='c-yazi' x='240.4' y='54' font-size='12' text-anchor='middle'>yüklem</text></svg>"
+    },
+    {
+     "yaz": "**Var** ve **yok** da böyledir: “Dolapta süt **yok**.” Yüklem: yok."
+    },
+    {
+     "yaz": "Birlikte: “Burada balık tutmak yasaktır.”",
+     "satir": [
+      "“Tutmak” deyip dursam? Yarım kalır",
+      "“Yasaktır” deyince tamam oldu",
+      "yüklem: yasaktır"
+     ]
+    },
+    {
+     "yaz": "Bu cümlede “tutmak” içinde fiil var ama yüklem o değil. Bunu aklında tut, birazdan çok işine yarayacak."
+    }
+   ],
+   "soru": {
+    "kok": "“Erken kalkmak zordur.” cümlesinin yüklemi hangisidir?",
+    "sik": [
+     "zordur",
+     "kalkmak",
+     "erken"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "İçinde fiil var ama “kalkmak” deyip durunca söz yarım kalıyor.",
+     "Bu söz kalkmanın zamanını anlatıyor. Cümleyi hangi söz tamamlıyor?"
+    ],
+    "evet": "Evet: erken kalkmak nasıl? Zordur."
+   },
+   "yine": [
+    {
+     "yaz": "Cümleyi ikiye ayır: neden söz ediyorum, onun hakkında ne diyorum?"
+    },
+    {
+     "yaz": "Söz ettiğim şey: erken kalkmak. Dediğim şey: zordur. Yüklem, **dediğim şeydir**.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-dolu' x='25' y='6' width='150' height='30' rx='0'/><text class='c-yazi' x='100' y='26.5' font-size='14' text-anchor='middle'>neden söz ettim?</text><rect class='c-dolu' x='175' y='6' width='120' height='30' rx='0'/><text class='c-yazi' x='235' y='26.5' font-size='14' text-anchor='middle'>ne dedim?</text><rect class='c-cizgi' x='25' y='36' width='150' height='30' rx='0'/><text class='c-yazi' x='100' y='56.5' font-size='14' text-anchor='middle'>erken kalkmak</text><rect class='c-cizgi' x='175' y='36' width='120' height='30' rx='0'/><text class='c-yazi' x='235' y='56.5' font-size='14' text-anchor='middle'>zordur</text><rect class='c-cizgi' x='25' y='66' width='150' height='30' rx='0'/><text class='c-yazi' x='100' y='86.5' font-size='14' text-anchor='middle'>hava</text><rect class='c-cizgi' x='175' y='66' width='120' height='30' rx='0'/><text class='c-yazi' x='235' y='86.5' font-size='14' text-anchor='middle'>güzel</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "“Çantamda iki kalem var.” cümlesinin yüklemi hangisidir?",
+    "sik": [
+     "kalem",
+     "var",
+     "çantamda"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Neden söz ettiğimiz bu. Onun hakkında ne dedik?",
+     null,
+     "Bu, kalemlerin yerini söylüyor. Cümleyi hangi söz tamamlıyor?"
+    ],
+    "evet": "Evet: iki kalem ne durumda? Var."
+   }
+  },
+  {
+   "bolum": "Hazırlık",
+   "baslik": "Ad, sıfat, zarf: üç görev",
+   "adim": [
+    {
+     "yaz": "Fiilimsiler birazdan bu üç kılığa girecek. O yüzden üçünü kısaca hatırlayalım."
+    },
+    {
+     "yaz": "**Ad**, bir şeyin ismidir: kedi, kapı, sevgi, Elif. “Ne?” ya da “Kim?” diye sorunca gelir."
+    },
+    {
+     "yaz": "**Sıfat**, bir adın önünde durur, onu anlatır: **küçük** kedi, **şu** kapı. “Hangi?” ya da “Nasıl?” diye **ada** sorarsın.",
+     "sekil": "<svg viewBox='0 0 320 66'><rect class='c-dolu2' x='94.9' y='8' width='76.6' height='30' rx='5'/><text class='c-yazi' x='133.2' y='28' font-size='15' text-anchor='middle'>küçük</text><text class='c-yazi' x='133.2' y='54' font-size='12' text-anchor='middle'>nasıl kedi?</text><text class='c-yazi' x='201.3' y='28' font-size='15' text-anchor='middle'>kedi</text><text class='c-yazi' x='201.3' y='54' font-size='12' text-anchor='middle'>ad</text></svg>"
+    },
+    {
+     "yaz": "**Zarf**, işi anlatır: **hızlı** koştu, **dün** geldi. “Nasıl?” ya da “Ne zaman?” diye **yükleme** sorarsın.",
+     "sekil": "<svg viewBox='0 0 320 66'><rect class='c-dolu' x='87.4' y='8' width='83.2' height='30' rx='5'/><text class='c-yazi' x='129' y='28' font-size='15' text-anchor='middle'>hızlı</text><text class='c-yazi' x='129' y='54' font-size='12' text-anchor='middle'>nasıl koştu?</text><rect class='c-cizgi' x='176.6' y='8' width='56' height='30' rx='5'/><text class='c-yazi' x='204.6' y='28' font-size='15' text-anchor='middle'>koştu</text><text class='c-yazi' x='204.6' y='54' font-size='12' text-anchor='middle'>yüklem</text></svg>"
+    },
+    {
+     "yaz": "Birlikte: “Yaşlı adam yavaş yürüdü.”",
+     "satir": [
+      "yaşlı → nasıl adam? Adı anlatıyor: sıfat",
+      "yavaş → nasıl yürüdü? İşi anlatıyor: zarf",
+      "adam → kim? Ad"
+     ]
+    },
+    {
+     "yaz": "Fark tek bir soruda: Neyi anlatıyor, bir **adı** mı, yoksa bir **işi** mi?"
+    }
+   ],
+   "soru": {
+    "kok": "“Kardeşim sessizce ağladı.” cümlesinde “sessizce” neyi anlatıyor?",
+    "sik": [
+     "kardeşimi",
+     "ağlama işini",
+     "bir eşyayı"
+    ],
+    "dogru": 1,
+    "neden": [
+     "“Sessiz kardeşim” denseydi öyle olurdu. Burada nasıl ağladı, onu söylüyor.",
+     null,
+     "Cümlede eşya yok. “Nasıl ağladı?” diye sor."
+    ],
+    "evet": "Evet: nasıl ağladı? Sessizce. Bu bir zarf."
+   },
+   "yine": [
+    {
+     "yaz": "Sözü oynat ve kimin yanına yakıştığına bak. “Kırmızı **araba**” deriz, “kırmızı **geldi**” demeyiz. Kırmızı bir sıfat."
+    },
+    {
+     "yaz": "“Yarın **geleceğim**” deriz, “yarın **araba**” demeyiz. Yarın bir zarf."
+    }
+   ],
+   "soru2": {
+    "kok": "“Eski masa dün kırıldı.” cümlesinde hangi söz bir adı anlatıyor?",
+    "sik": [
+     "eski",
+     "dün",
+     "kırıldı"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Ne zaman kırıldı? Dün. Bu söz işi anlatıyor.",
+     "Bu söz cümleyi tamamlıyor, yüklem."
+    ],
+    "evet": "Evet: hangi masa? Eski masa. Bu bir sıfat."
+   }
+  },
+  {
+   "bolum": "Fiilimsi ne demek?",
    "baslik": "Fiil kılık değiştirirse",
    "adim": [
     {
-     "yaz": "Şu cümleye bak. İki yerde fiil var: gül- ve gel-. Ama yargıyı yalnız biri söylüyor.",
+     "yaz": "Şimdi asıl konuya geldik. “Gülen çocuk yanımıza geldi.” Bu cümlede iki fiil saklı: gül- ve gel-."
+    },
+    {
+     "yaz": "Cümleyi hangisi tamamlıyor? “Geldi.” Yüklem o.",
      "sekil": "<svg viewBox='0 0 320 66'><rect class='c-dolu2' x='26.4' y='8' width='56' height='30' rx='5'/><text class='c-yazi' x='54.4' y='28' font-size='15' text-anchor='middle'>Gülen</text><text class='c-yazi' x='54.4' y='54' font-size='12' text-anchor='middle'>gül-</text><text class='c-yazi' x='116.4' y='28' font-size='15' text-anchor='middle'>çocuk</text><text class='c-yazi' x='191' y='28' font-size='15' text-anchor='middle'>yanımıza</text><rect class='c-cizgi' x='237.6' y='8' width='56' height='30' rx='5'/><text class='c-yazi' x='265.6' y='28' font-size='15' text-anchor='middle'>geldi</text><text class='c-yazi' x='265.6' y='54' font-size='12' text-anchor='middle'>yüklem</text></svg>"
     },
     {
-     "yaz": "“Gülen” deyip durursan söz yarım kalır. Kökü fiil ama işi değişmiş: çocuğu anlatıyor. Fiilden gelen, özel bir ek alan ama çekimli olmayan bu sözlere **fiilimsi** denir."
+     "yaz": "Peki “gülen” ne yapıyor? “Gülen…” deyip dursan söz yarım kalır. O, cümleyi bitirmiyor. Çocuğu anlatıyor."
     },
     {
-     "yaz": "Bir fiil üç kılığa girer. **Sıfat gibi**: bir adı anlatır (gülen çocuk). **Ad gibi**: işin adı olur (gülmeyi sevmek). **Zarf gibi**: ne zaman, nasıl olduğunu söyler (gülünce).",
-     "sekil": "<svg viewBox='0 0 320 130'><rect class='c-cizgi' x='110' y='6' width='100' height='34' rx='5'/><text class='c-yazi' x='160' y='28' font-size='16' text-anchor='middle'>gül-</text><line class='c-cizgi' x1='160' y1='40' x2='55' y2='70'/><rect class='c-dolu2' x='8' y='70' width='94' height='34' rx='5'/><text class='c-yazi' x='55' y='92' font-size='16' text-anchor='middle'>gülen</text><text class='c-yazi' x='55' y='122' font-size='13' text-anchor='middle'>sıfat gibi</text><line class='c-cizgi' x1='160' y1='40' x2='160' y2='70'/><rect class='c-dolu3' x='113' y='70' width='94' height='34' rx='5'/><text class='c-yazi' x='160' y='92' font-size='16' text-anchor='middle'>gülmeyi</text><text class='c-yazi' x='160' y='122' font-size='13' text-anchor='middle'>ad gibi</text><line class='c-cizgi' x1='160' y1='40' x2='265' y2='70'/><rect class='c-dolu' x='218' y='70' width='94' height='34' rx='5'/><text class='c-yazi' x='265' y='92' font-size='16' text-anchor='middle'>gülünce</text><text class='c-yazi' x='265' y='122' font-size='13' text-anchor='middle'>zarf gibi</text></svg>"
+     "yaz": "İçinde fiil olan ama çekimli fiil olmayan, cümlede başka bir iş gören bu sözlere **fiilimsi** denir."
+    },
+    {
+     "yaz": "Adı da bunu söylüyor: “Fiil**imsi**”, fiile benzeyen demek. “Yeşilimsi” nasıl yeşile benzeyen demekse, öyle."
+    },
+    {
+     "yaz": "Birlikte: “Kapıyı açıp dışarı baktı.”",
+     "satir": [
+      "fiil saklı sözler: açıp, baktı",
+      "baktı → cümleyi tamamlıyor, yüklem",
+      "açıp → yarım kalıyor, fiilimsi"
+     ]
     }
    ],
    "soru": {
     "kok": "“Koşan kedi ağaca tırmandı.” cümlesinde fiilimsi hangisidir?",
     "sik": [
      "tırmandı",
-     "koşan",
-     "ağaca"
+     "ağaca",
+     "koşan"
     ],
-    "dogru": 1,
+    "dogru": 2,
     "neden": [
-     "Bu çekimli fiil: zamanı da kişiyi de söylüyor. Onu kenara koymuştuk.",
-     null,
-     "Kökü ağaç; içinde fiil yok."
+     "Bu söz cümleyi tamamlıyor. Yüklemi fiilimsi saymıyoruz.",
+     "Ekini soy: ağaç kaldı. İçinde fiil yok.",
+     null
     ],
-    "evet": "Evet: koş- fiilinden geliyor ama çekimli değil, kediyi anlatıyor."
+    "evet": "Evet: koş- fiilinden geliyor ama cümleyi bitirmiyor."
    },
    "yine": [
     {
-     "yaz": "İki soruluk bir süzgeç kur. **1)** İçinde fiil var mı? **2)** Çekimli fiil mi? İlkine evet, ikincisine hayır diyorsan büyük ihtimalle fiilimsi buldun."
+     "yaz": "Bir oyuncu düşün. Kendisi hep aynı kişi ama sahnede başka roldeki kıyafeti giyer. “Gül-” de öyle: içi fiil, görevi başka."
     },
     {
-     "yaz": "“Uyuyan bebek uyandı.” Uyuyan: fiil var, çekimli değil → fiilimsi. Uyandı: çekimli → değil.",
-     "sekil": "<svg viewBox='0 0 320 66'><rect class='c-dolu2' x='52.2' y='8' width='64.4' height='30' rx='5'/><text class='c-yazi' x='84.4' y='28' font-size='15' text-anchor='middle'>Uyuyan</text><text class='c-yazi' x='84.4' y='54' font-size='12' text-anchor='middle'>fiilimsi</text><text class='c-yazi' x='150.6' y='28' font-size='15' text-anchor='middle'>bebek</text><rect class='c-cizgi' x='184.6' y='8' width='83.2' height='30' rx='5'/><text class='c-yazi' x='226.2' y='28' font-size='15' text-anchor='middle'>uyandı</text><text class='c-yazi' x='226.2' y='54' font-size='12' text-anchor='middle'>çekimli fiil</text></svg>"
+     "yaz": "Bu yüzden iki şeye birden bakarız: **içi** ve **işi**.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='15' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='55' y='26.5' font-size='14' text-anchor='middle'>söz</text><rect class='c-dolu' x='95' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='145' y='26.5' font-size='14' text-anchor='middle'>içi</text><rect class='c-dolu' x='195' y='6' width='110' height='30' rx='0'/><text class='c-yazi' x='250' y='26.5' font-size='14' text-anchor='middle'>cümleyi…</text><rect class='c-cizgi' x='15' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='55' y='56.5' font-size='14' text-anchor='middle'>geldi</text><rect class='c-cizgi' x='95' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='145' y='56.5' font-size='14' text-anchor='middle'>fiil</text><rect class='c-cizgi' x='195' y='36' width='110' height='30' rx='0'/><text class='c-yazi' x='250' y='56.5' font-size='14' text-anchor='middle'>bitirdi</text><rect class='c-cizgi' x='15' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='55' y='86.5' font-size='14' text-anchor='middle'>gülen</text><rect class='c-cizgi' x='95' y='66' width='100' height='30' rx='0'/><text class='c-yazi' x='145' y='86.5' font-size='14' text-anchor='middle'>fiil</text><rect class='c-cizgi' x='195' y='66' width='110' height='30' rx='0'/><text class='c-yazi' x='250' y='86.5' font-size='14' text-anchor='middle'>bitirmedi</text><rect class='c-cizgi' x='15' y='96' width='80' height='30' rx='0'/><text class='c-yazi' x='55' y='116.5' font-size='14' text-anchor='middle'>çocuk</text><rect class='c-cizgi' x='95' y='96' width='100' height='30' rx='0'/><text class='c-yazi' x='145' y='116.5' font-size='14' text-anchor='middle'>fiil değil</text><rect class='c-cizgi' x='195' y='96' width='110' height='30' rx='0'/><text class='c-yazi' x='250' y='116.5' font-size='14' text-anchor='middle'>bitirmedi</text></svg>"
     }
    ],
    "soru2": {
-    "kok": "“Kapıyı açıp dışarı baktı.” cümlesinde fiilimsi hangisidir?",
+    "kok": "“Düşen elma çimenlere yuvarlandı.” cümlesinde fiilimsi hangisidir?",
     "sik": [
-     "açıp",
-     "baktı",
-     "kapıyı"
+     "yuvarlandı",
+     "çimenlere",
+     "düşen"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Bu söz cümleyi tamamlıyor, yüklem.",
+     "Eklerini soy: çimen kaldı. Bir iş değil.",
+     null
+    ],
+    "evet": "Evet: düş- fiilinden geliyor, cümleyi bitirmiyor."
+   }
+  },
+  {
+   "bolum": "Fiilimsi ne demek?",
+   "baslik": "İki soruluk süzgeç",
+   "adim": [
+    {
+     "yaz": "Uzun cümlede fiilimsiyi gözle aramak yorar. Sırayla gidersen hiçbirini kaçırmazsın."
+    },
+    {
+     "yaz": "**1. soru:** Bu sözün içinde fiil var mı? Yoksa geç. **2. soru:** Cümleyi tamamlayan yüklem mi? Yüklemse geç."
+    },
+    {
+     "yaz": "Süzgeçte kalan söz büyük ihtimalle fiilimsidir. Üç istisna var, onları tuzaklar bölümünde göreceğiz."
+    },
+    {
+     "yaz": "Birlikte: “Uyuyan bebek sesi duyunca ağladı.”",
+     "satir": [
+      "fiil saklı sözler: uyuyan, duyunca, ağladı",
+      "yüklem: ağladı, onu kenara koy",
+      "kalanlar: uyuyan, duyunca",
+      "2 fiilimsi var"
+     ]
+    },
+    {
+     "yaz": "Kâğıtta şöyle görünür.",
+     "sekil": "<svg viewBox='0 0 320 122'><rect class='c-dolu2' x='30.6' y='8' width='64.4' height='30' rx='5'/><text class='c-yazi' x='62.8' y='28' font-size='15' text-anchor='middle'>Uyuyan</text><text class='c-yazi' x='62.8' y='54' font-size='12' text-anchor='middle'>fiilimsi</text><text class='c-yazi' x='129' y='28' font-size='15' text-anchor='middle'>bebek</text><text class='c-yazi' x='186.8' y='28' font-size='15' text-anchor='middle'>sesi</text><rect class='c-dolu' x='216.6' y='8' width='72.8' height='30' rx='5'/><text class='c-yazi' x='253' y='28' font-size='15' text-anchor='middle'>duyunca</text><text class='c-yazi' x='253' y='54' font-size='12' text-anchor='middle'>fiilimsi</text><rect class='c-cizgi' x='127.8' y='64' width='64.4' height='30' rx='5'/><text class='c-yazi' x='160' y='84' font-size='15' text-anchor='middle'>ağladı</text><text class='c-yazi' x='160' y='110' font-size='12' text-anchor='middle'>yüklem</text></svg>"
+    },
+    {
+     "yaz": "Bazı cümlelerde hiç fiilimsi olmaz: “Dün akşam çok güldük.” Tek fiil “güldük”, o da yüklem."
+    }
+   ],
+   "soru": {
+    "kok": "“Yorulan çocuklar oturup su içti.” cümlesinde kaç fiilimsi vardır?",
+    "sik": [
+     "1",
+     "2",
+     "3"
+    ],
+    "dogru": 1,
+    "neden": [
+     "İçinde fiil olan her sözü işaretle: yorulan, oturup, içti. Sonra yalnız yüklemi çıkar.",
+     null,
+     "İşaretlediklerin arasında yüklem de var. Onu çıkar."
+    ],
+    "evet": "Evet: yorulan ve oturup. “İçti” yüklem."
+   },
+   "yine": [
+    {
+     "yaz": "İki renk kalem al. İçinde fiil olan her sözün altını çiz. Sonra cümleyi tamamlayanın üstünü karala."
+    },
+    {
+     "yaz": "Altı çizili kalanları say. Örnek: “Ağlayan bebek sustu.”",
+     "satir": [
+      "altı çizili: ağlayan, sustu",
+      "üstü karalı: sustu",
+      "kalan: 1 tane"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisinde fiilimsi **yoktur**?",
+    "sik": [
+     "Akşam erkenden uyuduk.",
+     "Yağan kar yolu kapattı.",
+     "Eve gelince uyuduk."
     ],
     "dogru": 0,
     "neden": [
      null,
-     "“Baktı” çekimli fiil: geçmişte, o baktı.",
-     "Kökü kapı; içinde fiil yok."
+     "“Kapattı” yüklem. Ama “yağan” sözünde de fiil var.",
+     "“Uyuduk” yüklem. Ama “gelince” sözünde de fiil var."
     ],
-    "evet": "Evet: aç- fiilinden geliyor, çekimli değil."
+    "evet": "Evet: tek fiil “uyuduk”, o da yüklem."
    }
   },
   {
-   "baslik": "1. kılık: “Hangi?” sorusuna cevap verir",
+   "bolum": "Fiilimsi ne demek?",
+   "baslik": "Üç kılık, üç soru",
    "adim": [
     {
-     "yaz": "“Hangi çocuk?” diye sor. “**Gülen** çocuk.” Bir adı anlatan fiilimsiye **sıfat-fiil** denir.",
-     "sekil": "<svg viewBox='0 0 320 162'><rect class='c-dolu2' x='101' y='8' width='56' height='30' rx='5'/><text class='c-yazi' x='129' y='28' font-size='15' text-anchor='middle'>gülen</text><text class='c-yazi' x='191' y='28' font-size='15' text-anchor='middle'>çocuk</text><rect class='c-dolu2' x='92.6' y='46' width='64.4' height='30' rx='5'/><text class='c-yazi' x='124.8' y='66' font-size='15' text-anchor='middle'>solmuş</text><text class='c-yazi' x='195.2' y='66' font-size='15' text-anchor='middle'>yaprak</text><rect class='c-dolu2' x='92.6' y='84' width='72.8' height='30' rx='5'/><text class='c-yazi' x='129' y='104' font-size='15' text-anchor='middle'>gelecek</text><text class='c-yazi' x='199.4' y='104' font-size='15' text-anchor='middle'>hafta</text><rect class='c-dolu2' x='105.2' y='122' width='64.4' height='30' rx='5'/><text class='c-yazi' x='137.4' y='142' font-size='15' text-anchor='middle'>bitmez</text><text class='c-yazi' x='195.2' y='142' font-size='15' text-anchor='middle'>yol</text></svg>"
+     "yaz": "Aynı fiili üç cümlede izleyelim: gül-. Her birinde başka bir işe giriyor.",
+     "sekil": "<svg viewBox='0 0 320 130'><rect class='c-cizgi' x='110' y='6' width='100' height='34' rx='5'/><text class='c-yazi' x='160' y='28' font-size='16' text-anchor='middle'>gül-</text><line class='c-cizgi' x1='160' y1='40' x2='55' y2='70'/><rect class='c-dolu2' x='8' y='70' width='94' height='34' rx='5'/><text class='c-yazi' x='55' y='92' font-size='16' text-anchor='middle'>gülen</text><text class='c-yazi' x='55' y='122' font-size='13' text-anchor='middle'>sıfat gibi</text><line class='c-cizgi' x1='160' y1='40' x2='160' y2='70'/><rect class='c-dolu3' x='113' y='70' width='94' height='34' rx='5'/><text class='c-yazi' x='160' y='92' font-size='16' text-anchor='middle'>gülmeyi</text><text class='c-yazi' x='160' y='122' font-size='13' text-anchor='middle'>ad gibi</text><line class='c-cizgi' x1='160' y1='40' x2='265' y2='70'/><rect class='c-dolu' x='218' y='70' width='94' height='34' rx='5'/><text class='c-yazi' x='265' y='92' font-size='16' text-anchor='middle'>gülünce</text><text class='c-yazi' x='265' y='122' font-size='13' text-anchor='middle'>zarf gibi</text></svg>"
     },
     {
-     "yaz": "Eklerini tek sözle hatırla: **an-ası-mez-ar-dik-ecek-miş**. Gül-**en** çocuk, öpül-**esi** el, bit-**mez** yol, gül-**er** yüz, tanı-**dık** yüz, gel-**ecek** hafta, sol-**muş** yaprak. Harfleri sözcüğe göre değişir."
+     "yaz": "“**Gülen** çocuk geldi.” Hangi çocuk? Gülen. Bir adı anlattı, **sıfat gibi** çalıştı."
     },
     {
-     "yaz": "Ek tek başına yetmez, göreve de bak. “Babam yarın **gelecek**.” çekimli fiil, yüklem. “**Gelecek** hafta” derken hangi hafta olduğunu söylüyor: sıfat-fiil."
+     "yaz": "“**Gülmeyi** severim.” Neyi severim? Gülmeyi. Bir işin **adı** oldu."
+    },
+    {
+     "yaz": "“**Gülünce** gözleri kapandı.” Ne zaman kapandı? Gülünce. İşin zamanını söyledi, **zarf gibi** çalıştı."
+    },
+    {
+     "yaz": "Türlerin adı da buradan gelir: **sıfat-fiil**, **isim-fiil**, **zarf-fiil**. İsim, ad demektir."
+    },
+    {
+     "yaz": "Türü bulmak için üç soruyu sırayla dene.",
+     "satir": [
+      "Hangi? → sıfat-fiil",
+      "Ne, neyi, neye? → isim-fiil",
+      "Ne zaman, nasıl? → zarf-fiil"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "“Yağmur başlayınca eve girdik.” cümlesinde “başlayınca” hangi soruya cevap verir?",
+    "sik": [
+     "Ne zaman girdik?",
+     "Neyi sevdik?",
+     "Hangi ev?"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Cümlede sevilen bir şey yok. Başlayınca ne olmuş, ona bak.",
+     "Evi anlatan bir söz yok. “Başlayınca” girme işini anlatıyor."
+    ],
+    "evet": "Evet: yağmur başlayınca. Zaman bildiriyor."
+   },
+   "yine": [
+    {
+     "yaz": "Üç kapı düşün. Birinde “hangi?”, birinde “neyi?”, birinde “ne zaman, nasıl?” yazıyor. Fiilimsiyi elinde tut, hangi kapıya uyuyorsa oradan geçir."
+    },
+    {
+     "yaz": "“Koşan at” → hangi at? “Koşmayı sever” → neyi? “Koşarak geldi” → nasıl?",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-cizgi' x='35' y='6' width='140' height='30' rx='0'/><text class='c-yazi' x='105' y='26.5' font-size='14' text-anchor='middle'>koşan at</text><rect class='c-cizgi' x='175' y='6' width='110' height='30' rx='0'/><text class='c-yazi' x='230' y='26.5' font-size='14' text-anchor='middle'>hangi?</text><rect class='c-cizgi' x='35' y='36' width='140' height='30' rx='0'/><text class='c-yazi' x='105' y='56.5' font-size='14' text-anchor='middle'>koşmayı sever</text><rect class='c-cizgi' x='175' y='36' width='110' height='30' rx='0'/><text class='c-yazi' x='230' y='56.5' font-size='14' text-anchor='middle'>neyi?</text><rect class='c-cizgi' x='35' y='66' width='140' height='30' rx='0'/><text class='c-yazi' x='105' y='86.5' font-size='14' text-anchor='middle'>koşarak geldi</text><rect class='c-cizgi' x='175' y='66' width='110' height='30' rx='0'/><text class='c-yazi' x='230' y='86.5' font-size='14' text-anchor='middle'>nasıl?</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "“Şarkı söyleyen kız benim kuzenim.” cümlesinde “söyleyen” hangi soruya cevap verir?",
+    "sik": [
+     "Ne zaman söyledi?",
+     "Neyi söyledi?",
+     "Hangi kız?"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Cümlede zaman anlatan bir söz yok. “Söyleyen” kimin yanında duruyor?",
+     "Bunun cevabı şarkı. “Söyleyen” sözü kızı anlatıyor.",
+     null
+    ],
+    "evet": "Evet: şarkı söyleyen kız."
+   }
+  },
+  {
+   "bolum": "Üç türü",
+   "baslik": "Sıfat-fiil: “Hangi?”",
+   "adim": [
+    {
+     "yaz": "Kalabalıkta birini tarif ediyorsun: “Şu **el sallayan** çocuk.” “Hangi çocuk?” sorusunu cevapladın."
+    },
+    {
+     "yaz": "Bir adı böyle anlatan fiilimsiye **sıfat-fiil** denir. Anlattığı ad çoğu zaman hemen arkasındadır.",
+     "sekil": "<svg viewBox='0 0 320 66'><rect class='c-dolu2' x='87.4' y='8' width='83.2' height='30' rx='5'/><text class='c-yazi' x='129' y='28' font-size='15' text-anchor='middle'>sallayan</text><text class='c-yazi' x='129' y='54' font-size='12' text-anchor='middle'>hangi çocuk?</text><text class='c-yazi' x='204.6' y='28' font-size='15' text-anchor='middle'>çocuk</text><text class='c-yazi' x='204.6' y='54' font-size='12' text-anchor='middle'>ad</text></svg>"
+    },
+    {
+     "yaz": "Başka örnekler: **solmuş** gül, **kırılan** bardak, **gelecek** yolcu. Her birine “hangi?” diye sorabilirsin."
+    },
+    {
+     "yaz": "Birlikte: “Ütülenmiş gömleği dolaba astı.”",
+     "satir": [
+      "yüklem: astı, kenara",
+      "içinde fiil olan: ütülenmiş",
+      "hangi gömlek? ütülenmiş gömlek",
+      "sıfat-fiil: ütülenmiş"
+     ]
+    },
+    {
+     "yaz": "Dikkat, soruyu fiilimsinin **yanındaki ada** soruyorsun, yükleme değil."
+    }
+   ],
+   "soru": {
+    "kok": "“Paslanan kilidi babam yağladı.” cümlesinde sıfat-fiil hangisidir?",
+    "sik": [
+     "yağladı",
+     "paslanan",
+     "kilidi"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Bu söz cümleyi tamamlıyor, yüklem.",
+     null,
+     "Kilit bir eşya. İçinde yapılan bir iş yok."
+    ],
+    "evet": "Evet: hangi kilit? Paslanan kilit."
+   },
+   "yine": [
+    {
+     "yaz": "Etiket yapıştırdığını düşün. Rafta beş bardak var. Birinin üstüne “çatlayan”, ötekine “yıkanmış” yazdın.",
+     "sekil": "<svg viewBox='0 0 320 122'><rect class='c-dolu2' x='84.2' y='8' width='81.2' height='30' rx='5'/><text class='c-yazi' x='124.8' y='28' font-size='15' text-anchor='middle'>çatlayan</text><text class='c-yazi' x='124.8' y='54' font-size='12' text-anchor='middle'>etiket</text><text class='c-yazi' x='203.6' y='28' font-size='15' text-anchor='middle'>bardak</text><text class='c-yazi' x='203.6' y='54' font-size='12' text-anchor='middle'>ad</text><rect class='c-dolu2' x='84.2' y='64' width='81.2' height='30' rx='5'/><text class='c-yazi' x='124.8' y='84' font-size='15' text-anchor='middle'>yıkanmış</text><text class='c-yazi' x='124.8' y='110' font-size='12' text-anchor='middle'>etiket</text><text class='c-yazi' x='203.6' y='84' font-size='15' text-anchor='middle'>bardak</text><text class='c-yazi' x='203.6' y='110' font-size='12' text-anchor='middle'>ad</text></svg>"
+    },
+    {
+     "yaz": "Sıfat-fiil bu etikettir. Hangi bardaktan söz ettiğini belli eder."
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisinde altı çizili söz sıfat-fiildir?",
+    "sik": [
+     "__Beklemek__ onu yordu.",
+     "Yolcular biraz __bekledi__.",
+     "__Bekleyen__ yolcular içeri girdi."
+    ],
+    "dogru": 2,
+    "neden": [
+     "“Hangi?” sorusuna cevap vermiyor. Onu yoran işin adı.",
+     "Bu söz cümleyi tamamlıyor, yüklem.",
+     null
+    ],
+    "evet": "Evet: hangi yolcular? Bekleyen yolcular."
+   }
+  },
+  {
+   "bolum": "Üç türü",
+   "baslik": "Sıfat-fiilin ekleri",
+   "adim": [
+    {
+     "yaz": "Sıfat-fiil yapan yedi ek var. Ezberi kolay olsun diye yan yana söylenir: **an-ası-mez-ar-dik-ecek-miş**"
+    },
+    {
+     "yaz": "Hepsini bir örnekle gör.",
+     "sekil": "<svg viewBox='0 0 320 252'><rect class='c-dolu' x='40' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='80' y='26.5' font-size='14' text-anchor='middle'>ek</text><rect class='c-dolu' x='120' y='6' width='160' height='30' rx='0'/><text class='c-yazi' x='200' y='26.5' font-size='14' text-anchor='middle'>örnek</text><rect class='c-cizgi' x='40' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='80' y='56.5' font-size='14' text-anchor='middle'>-an</text><rect class='c-cizgi' x='120' y='36' width='160' height='30' rx='0'/><text class='c-yazi' x='200' y='56.5' font-size='14' text-anchor='middle'>koşan at</text><rect class='c-cizgi' x='40' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='80' y='86.5' font-size='14' text-anchor='middle'>-ası</text><rect class='c-cizgi' x='120' y='66' width='160' height='30' rx='0'/><text class='c-yazi' x='200' y='86.5' font-size='14' text-anchor='middle'>görülesi yer</text><rect class='c-cizgi' x='40' y='96' width='80' height='30' rx='0'/><text class='c-yazi' x='80' y='116.5' font-size='14' text-anchor='middle'>-mez</text><rect class='c-cizgi' x='120' y='96' width='160' height='30' rx='0'/><text class='c-yazi' x='200' y='116.5' font-size='14' text-anchor='middle'>bitmez yol</text><rect class='c-cizgi' x='40' y='126' width='80' height='30' rx='0'/><text class='c-yazi' x='80' y='146.5' font-size='14' text-anchor='middle'>-ar</text><rect class='c-cizgi' x='120' y='126' width='160' height='30' rx='0'/><text class='c-yazi' x='200' y='146.5' font-size='14' text-anchor='middle'>güler yüz</text><rect class='c-cizgi' x='40' y='156' width='80' height='30' rx='0'/><text class='c-yazi' x='80' y='176.5' font-size='14' text-anchor='middle'>-dik</text><rect class='c-cizgi' x='120' y='156' width='160' height='30' rx='0'/><text class='c-yazi' x='200' y='176.5' font-size='14' text-anchor='middle'>tanıdık yüz</text><rect class='c-cizgi' x='40' y='186' width='80' height='30' rx='0'/><text class='c-yazi' x='80' y='206.5' font-size='14' text-anchor='middle'>-ecek</text><rect class='c-cizgi' x='120' y='186' width='160' height='30' rx='0'/><text class='c-yazi' x='200' y='206.5' font-size='14' text-anchor='middle'>okunacak kitap</text><rect class='c-cizgi' x='40' y='216' width='80' height='30' rx='0'/><text class='c-yazi' x='80' y='236.5' font-size='14' text-anchor='middle'>-miş</text><rect class='c-cizgi' x='120' y='216' width='160' height='30' rx='0'/><text class='c-yazi' x='200' y='236.5' font-size='14' text-anchor='middle'>solmuş gül</text></svg>"
+    },
+    {
+     "yaz": "Ekin harfleri sözcüğe uyar. “-an” bazen “-en” olur: bak**an**, gel**en**. “-miş” bazen “-muş” olur: ol**muş**. Ek yine aynı ektir."
+    },
+    {
+     "yaz": "Birlikte: “Yıkanacak halıları balkona taşıdık.”",
+     "satir": [
+      "yüklem: taşıdık",
+      "fiilimsi: yıkanacak, eki -acak",
+      "hangi halılar? yıkanacak halılar",
+      "sıfat-fiil"
+     ]
+    },
+    {
+     "yaz": "Ek sana ipucu verir. Ama son kararı **soru** verir. Neden böyle olduğunu hemen sonraki parçada göreceksin."
+    }
+   ],
+   "soru": {
+    "kok": "Hangisi sıfat-fiil eki almıştır?",
+    "sik": [
+     "çözülmemiş soru",
+     "çözmek zor",
+     "çözünce sevindi"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "“Çözmek” sözünün eki -mek. Yedi ek arasında o var mı?",
+     "“Çözünce” sözünün eki -ünce. Yedi ek arasında o var mı?"
+    ],
+    "evet": "Evet: eki -miş. Hangi soru? Çözülmemiş soru."
+   },
+   "yine": [
+    {
+     "yaz": "Ekleri birer adın önünde dene. Çöz**en** çocuk, çözül**mez** soru, çözül**ecek** soru, çözül**müş** soru. Hepsi bir adın önünde rahat duruyor."
+    },
+    {
+     "yaz": "“Çözmek soru” ya da “çözünce soru” diyemezsin. Onlar başka türlerin ekleri."
+    }
+   ],
+   "soru2": {
+    "kok": "“Akan musluğu usta onardı.” cümlesindeki sıfat-fiilin eki hangisidir?",
+    "sik": [
+     "-dı",
+     "-an",
+     "-u"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Bu ek “onardı” sözünde. O söz yüklem.",
+     null,
+     "Bu ek “musluğu” sözünde. Musluk bir eşya."
+    ],
+    "evet": "Evet: ak-an musluk. Hangi musluk? Akan."
+   }
+  },
+  {
+   "bolum": "Üç türü",
+   "baslik": "Aynı ek, başka iş",
+   "adim": [
+    {
+     "yaz": "“Babam yarın **gelecek**.” ile “**Gelecek** hafta tatil.” İki cümlede aynı söz var. Ama işleri farklı."
+    },
+    {
+     "yaz": "Birincide “gelecek” cümleyi tamamlıyor. Nokta kondu, bitti. Bu çekimli fiil, yüklem.",
+     "sekil": "<svg viewBox='0 0 320 66'><text class='c-yazi' x='89.6' y='28' font-size='15' text-anchor='middle'>Babam</text><text class='c-yazi' x='151.6' y='28' font-size='15' text-anchor='middle'>yarın</text><rect class='c-cizgi' x='185.6' y='8' width='72.8' height='30' rx='5'/><text class='c-yazi' x='222' y='28' font-size='15' text-anchor='middle'>gelecek</text><text class='c-yazi' x='222' y='54' font-size='12' text-anchor='middle'>yüklem</text></svg>"
+    },
+    {
+     "yaz": "İkincide haftayı anlatıyor. Hangi hafta? Gelecek hafta. Bu sıfat-fiil.",
+     "sekil": "<svg viewBox='0 0 320 66'><rect class='c-dolu2' x='56.4' y='8' width='83.2' height='30' rx='5'/><text class='c-yazi' x='98' y='28' font-size='15' text-anchor='middle'>Gelecek</text><text class='c-yazi' x='98' y='54' font-size='12' text-anchor='middle'>hangi hafta?</text><text class='c-yazi' x='173.6' y='28' font-size='15' text-anchor='middle'>hafta</text><rect class='c-cizgi' x='207.6' y='8' width='56' height='30' rx='5'/><text class='c-yazi' x='235.6' y='28' font-size='15' text-anchor='middle'>tatil</text><text class='c-yazi' x='235.6' y='54' font-size='12' text-anchor='middle'>yüklem</text></svg>"
+    },
+    {
+     "yaz": "-miş, -mez ve -ar da böyledir. Hem yüklem hem sıfat-fiil yapabilirler. O yüzden eke bakıp karar vermek yetmez."
+    },
+    {
+     "yaz": "Birlikte: “Çiçekler kurumuş.” ve “Kurumuş çiçekleri attı.”",
+     "satir": [
+      "1. cümle: çiçeklere ne olmuş? kurumuş",
+      "tamamladı, demek ki yüklem",
+      "2. cümle: yüklem “attı”",
+      "hangi çiçekler? kurumuş: sıfat-fiil"
+     ]
     }
    ],
    "soru": {
     "kok": "Hangisinde altı çizili söz sıfat-fiildir?",
     "sik": [
-     "Babam yarın __gelecek__.",
-     "__Bekleyen__ yolcular içeri girdi.",
-     "__Beklemek__ onu yordu."
+     "Bu düğüm kolay __çözülmez__.",
+     "__Çözülmez__ düğümü makasla kesti.",
+     "Düğümü yarın __çözecek__."
     ],
     "dogru": 1,
     "neden": [
-     "Burada yargıyı o söylüyor, yüklem. “Gelecek hafta” deseydik sıfat-fiil olurdu.",
+     "Burada cümleyi o tamamlıyor. “Kesti” gibi başka bir yüklem yok.",
      null,
-     "“Hangi?” sorusuna cevap vermiyor. Yoran şey bir iş: beklemek."
+     "Burada cümleyi o tamamlıyor, yüklem."
     ],
-    "evet": "Evet: hangi yolcular? Bekleyen yolcular."
+    "evet": "Evet: hangi düğüm? Çözülmez düğüm. Yüklem “kesti”."
    },
    "yine": [
     {
-     "yaz": "Parmağınla bir kalabalıktan birini gösterdiğini düşün. “Şu **şarkı söyleyen** kız, şu **düşen** çocuk…” Hangisi olduğunu tarif ediyorsun."
+     "yaz": "Arkasına bak. Sözün arkasında **nokta** mı var, yoksa anlattığı bir **ad** mı?"
     },
     {
-     "yaz": "Sıfat-fiil bu tariftir. Tarif ettiği ad çoğu zaman hemen ardında durur: düşen **çocuk**, yanmış **ekmek**."
+     "yaz": "“Ekmek yanmış**.**” Arkasında nokta. “Yanmış **ekmek**” Arkasında ad. Birincisi yüklem, ikincisi sıfat-fiil.",
+     "sekil": "<svg viewBox='0 0 320 122'><text class='c-yazi' x='118.7' y='28' font-size='15' text-anchor='middle'>Ekmek</text><rect class='c-cizgi' x='152.7' y='8' width='76.6' height='30' rx='5'/><text class='c-yazi' x='191' y='28' font-size='15' text-anchor='middle'>yanmış.</text><text class='c-yazi' x='191' y='54' font-size='12' text-anchor='middle'>nokta geldi</text><rect class='c-dolu2' x='96.8' y='64' width='64.4' height='30' rx='5'/><text class='c-yazi' x='129' y='84' font-size='15' text-anchor='middle'>yanmış</text><text class='c-yazi' x='129' y='110' font-size='12' text-anchor='middle'>ad geldi</text><text class='c-yazi' x='195.2' y='84' font-size='15' text-anchor='middle'>ekmek</text></svg>"
     }
    ],
    "soru2": {
-    "kok": "“Kırılmış bardağı annem çöpe attı.” cümlesinde sıfat-fiil hangisidir?",
+    "kok": "Hangisinde altı çizili söz fiilimsi **değildir**?",
     "sik": [
-     "attı",
-     "çöpe",
-     "kırılmış"
+     "Dedem bu akşam __dönecek__.",
+     "__Boyanacak__ kapıyı sildik.",
+     "__Erimiş__ kar yolu ıslattı."
     ],
-    "dogru": 2,
+    "dogru": 0,
     "neden": [
-     "Bu çekimli fiil, cümlenin yüklemi.",
-     "Kökü çöp; içinde fiil yok.",
-     null
+     null,
+     "Yüklem “sildik”. Hangi kapı? Boyanacak kapı.",
+     "Yüklem “ıslattı”. Hangi kar? Erimiş kar."
     ],
-    "evet": "Evet: hangi bardak? Kırılmış bardak."
+    "evet": "Evet: cümleyi tamamlıyor, yüklem."
    }
   },
   {
-   "baslik": "Sıfat-fiilin iki sürprizi",
+   "bolum": "Üç türü",
+   "baslik": "“Okuduğum kitap”: -dik kılık değiştirir",
    "adim": [
     {
-     "yaz": "**Ad düşebilir.** “Geciken kişiler içeri alınmadı.” yerine “**Gecikenler** içeri alınmadı.” deriz. Kişiler sözü gitti, ama anlam duruyor. Bu yine sıfat-fiildir; adına adlaşmış sıfat-fiil denir.",
-     "sekil": "<svg viewBox='0 0 320 104'><rect class='c-dolu2' x='84.2' y='8' width='72.8' height='30' rx='5'/><text class='c-yazi' x='120.6' y='28' font-size='15' text-anchor='middle'>geciken</text><text class='c-yazi' x='199.4' y='28' font-size='15' text-anchor='middle'>kişiler</text><rect class='c-dolu2' x='111' y='46' width='98' height='30' rx='5'/><text class='c-yazi' x='160' y='66' font-size='15' text-anchor='middle'>gecikenler</text><text class='c-yazi' x='160' y='92' font-size='12' text-anchor='middle'>ad düştü</text></svg>"
+     "yaz": "Yedi ekten biri **-dik** idi: “tanıdık yüz”. Ama bu ek çoğu zaman başka kılıkta gezer."
     },
     {
-     "yaz": "**-dik eki kılığını değiştirir.** Üstüne -im, -imiz gibi iyelik eki gelince -diğ- olur: “**okuduğum** kitap”, “**gittiğimiz** köy”. “Okuduğum…” deyip durursan yargı bitmez; demek ki çekimli fiil değil. Hangi kitap? Okuduğum kitap: sıfat-fiil."
+     "yaz": "Arkasına kimin yaptığını söyleyen küçük bir ek gelir: ben için **-im**, biz için **-imiz**. O zaman sondaki k, **ğ** olur.",
+     "sekil": "<svg viewBox='0 0 320 162'><rect class='c-dolu' x='35' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='75' y='26.5' font-size='14' text-anchor='middle'>kim?</text><rect class='c-dolu' x='115' y='6' width='170' height='30' rx='0'/><text class='c-yazi' x='200' y='26.5' font-size='14' text-anchor='middle'>söyleyişi</text><rect class='c-cizgi' x='35' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='75' y='56.5' font-size='14' text-anchor='middle'>ben</text><rect class='c-cizgi' x='115' y='36' width='170' height='30' rx='0'/><text class='c-yazi' x='200' y='56.5' font-size='14' text-anchor='middle'>okuduğum kitap</text><rect class='c-cizgi' x='35' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='75' y='86.5' font-size='14' text-anchor='middle'>sen</text><rect class='c-cizgi' x='115' y='66' width='170' height='30' rx='0'/><text class='c-yazi' x='200' y='86.5' font-size='14' text-anchor='middle'>okuduğun kitap</text><rect class='c-cizgi' x='35' y='96' width='80' height='30' rx='0'/><text class='c-yazi' x='75' y='116.5' font-size='14' text-anchor='middle'>o</text><rect class='c-cizgi' x='115' y='96' width='170' height='30' rx='0'/><text class='c-yazi' x='200' y='116.5' font-size='14' text-anchor='middle'>okuduğu kitap</text><rect class='c-cizgi' x='35' y='126' width='80' height='30' rx='0'/><text class='c-yazi' x='75' y='146.5' font-size='14' text-anchor='middle'>biz</text><rect class='c-cizgi' x='115' y='126' width='170' height='30' rx='0'/><text class='c-yazi' x='200' y='146.5' font-size='14' text-anchor='middle'>okuduğumuz kitap</text></svg>"
+    },
+    {
+     "yaz": "“Okuduğum…” deyip dursan söz yarım kalır. Demek ki yüklem değil."
+    },
+    {
+     "yaz": "Birlikte: “Diktiğimiz fidan çiçek açtı.”",
+     "satir": [
+      "yüklem: çiçek açtı",
+      "içinde fiil olan: diktiğimiz, dik- fiili",
+      "hangi fidan? diktiğimiz fidan",
+      "sıfat-fiil"
+     ]
+    },
+    {
+     "yaz": "“-ecek” de aynısını yapar: “okuyaca**ğım** kitap”, “gidece**ğimiz** köy”. Bunlar da sıfat-fiildir."
     }
    ],
    "soru": {
     "kok": "Hangisinde sıfat-fiil vardır?",
     "sik": [
      "Dün çok yorulduk.",
-     "Kitap okumayı seviyor.",
+     "Renk seçmeyi sevmem.",
      "Seçtiğim renk maviydi."
     ],
     "dogru": 2,
     "neden": [
-     "“Yorulduk” çekimli fiil, cümlenin yüklemi.",
-     "“Neyi seviyor?” sorusuna cevap veriyor; bir adı tarif etmiyor.",
+     "“Yorulduk” cümleyi tamamlıyor. Bir adı anlatmıyor.",
+     "“Seçmeyi” bir adı anlatmıyor; sevmediğim işin adı.",
      null
     ],
     "evet": "Evet: hangi renk? Seçtiğim renk."
    },
    "yine": [
     {
-     "yaz": "“Seçtiğim renk maviydi.” Hangi renk? **Seçtiğim** renk. İçinde seç- var ve rengi tarif ediyor: sıfat-fiil."
+     "yaz": "“Aldığım ayakkabı” sözünü şöyle aç: Bir ayakkabı var. Onu ben aldım. Hangi ayakkabı? **Benim aldığım.**"
     },
     {
-     "yaz": "Bir de düşen adı geri koymayı dene. “Kazananlar alkışlandı.” → “Kazanan **kişiler** alkışlandı.” Oturuyorsa sıfat-fiil.",
-     "sekil": "<svg viewBox='0 0 320 104'><rect class='c-dolu2' x='111' y='8' width='98' height='30' rx='5'/><text class='c-yazi' x='160' y='28' font-size='15' text-anchor='middle'>kazananlar</text><rect class='c-dolu2' x='82.3' y='46' width='72.8' height='30' rx='5'/><text class='c-yazi' x='118.7' y='66' font-size='15' text-anchor='middle'>kazanan</text><text class='c-yazi' x='199.4' y='66' font-size='15' text-anchor='middle'>kişiler</text><text class='c-yazi' x='199.4' y='92' font-size='12' text-anchor='middle'>geri koyduk</text></svg>"
+     "yaz": "Bir adı tarif ettiği için sıfat-fiil. Sondaki -ım yalnızca “bunu yapan benim” diyor.",
+     "sekil": "<svg viewBox='0 0 320 66'><rect class='c-cizgi' x='94.8' y='8' width='30.8' height='30' rx='5'/><text class='c-yazi' x='110.2' y='28' font-size='15' text-anchor='middle'>al</text><text class='c-yazi' x='110.2' y='54' font-size='12' text-anchor='middle'>iş</text><rect class='c-dolu2' x='131.6' y='8' width='56.8' height='30' rx='5'/><text class='c-yazi' x='160' y='28' font-size='15' text-anchor='middle'>dığ</text><text class='c-yazi' x='160' y='54' font-size='12' text-anchor='middle'>-dik eki</text><text class='c-yazi' x='209.8' y='28' font-size='15' text-anchor='middle'>ım</text><text class='c-yazi' x='209.8' y='54' font-size='12' text-anchor='middle'>ben</text></svg>"
     }
    ],
    "soru2": {
-    "kok": "“Bilenler elini kaldırdı.” cümlesinde “bilenler” nedir?",
+    "kok": "“Anlattığın masal çok güzeldi.” cümlesinde sıfat-fiil hangisidir?",
     "sik": [
-     "yüklem",
-     "sıfat-fiil",
-     "fiilimsi değil"
+     "güzeldi",
+     "masal",
+     "anlattığın"
     ],
-    "dogru": 1,
+    "dogru": 2,
     "neden": [
-     "Yargıyı söyleyen “kaldırdı”.",
-     null,
-     "İçinde bil- fiili var ve “bilen kişiler” demek."
+     "Bu söz cümleyi tamamlıyor, yüklem.",
+     "Bu, anlatılan şeyin adı. Onu tarif eden söz hangisi?",
+     null
     ],
-    "evet": "Evet: “bilen kişiler”den kişiler düşmüş."
+    "evet": "Evet: hangi masal? Anlattığın masal."
    }
   },
   {
-   "baslik": "2. kılık: Bir işin adı",
+   "bolum": "Üç türü",
+   "baslik": "Ad düşerse",
    "adim": [
     {
-     "yaz": "“Neyi seviyorsun?” diye sorunca “**Yüzmeyi**.” dersin. Burada yüzmek bir işin **adı** olmuş. Buna **isim-fiil** denir.",
-     "sekil": "<svg viewBox='0 0 320 66'><text class='c-yazi' x='81.2' y='28' font-size='15' text-anchor='middle'>Kardeşim</text><rect class='c-dolu3' x='127.8' y='8' width='72.8' height='30' rx='5'/><text class='c-yazi' x='164.2' y='28' font-size='15' text-anchor='middle'>yüzmeyi</text><text class='c-yazi' x='164.2' y='54' font-size='12' text-anchor='middle'>neyi?</text><rect class='c-cizgi' x='206.6' y='8' width='72.8' height='30' rx='5'/><text class='c-yazi' x='243' y='28' font-size='15' text-anchor='middle'>seviyor</text><text class='c-yazi' x='243' y='54' font-size='12' text-anchor='middle'>yüklem</text></svg>"
+     "yaz": "Bazen herkes neden söz ettiğimizi bilir. O zaman adı söylemeyiz."
     },
     {
-     "yaz": "Üç eki var: **-ma, -ış, -mak**. Oku-**ma**, gül-**üş**, koş-**mak**. Üstüne başka ek de gelebilir: okuma-yı, gülüş-ün, koşmak-tan."
+     "yaz": "“**Geciken kişiler** arkada bekledi.” yerine “**Gecikenler** arkada bekledi.” deriz. “Kişiler” sözü gitti, -ler eki “geciken”e kaldı.",
+     "sekil": "<svg viewBox='0 0 320 86'><rect class='c-dolu2' x='70' y='8' width='72.8' height='30' rx='5'/><text class='c-yazi' x='106.4' y='28' font-size='15' text-anchor='middle'>geciken</text><text class='c-yazi' x='185.2' y='28' font-size='15' text-anchor='middle'>kişiler</text><text class='c-yazi' x='238.8' y='28' font-size='15' text-anchor='middle'>→</text><rect class='c-dolu2' x='111' y='46' width='98' height='30' rx='5'/><text class='c-yazi' x='160' y='66' font-size='15' text-anchor='middle'>gecikenler</text></svg>"
     },
     {
-     "yaz": "İki şeye birden bak: bu eklerden birini almış mı ve **yapılan işi** mi anlatıyor? İkisi de evetse isim-fiildir."
+     "yaz": "Bu söz yine sıfat-fiildir. Yalnız anlattığı adın **yerine geçmiştir**. Buna **adlaşmış sıfat-fiil** denir."
+    },
+    {
+     "yaz": "Sınaması: Düşen adı geri koy.",
+     "satir": [
+      "“Kazananlar alkışlandı.”",
+      "kazanan **kişiler** alkışlandı",
+      "oldu, anlam aynı: sıfat-fiil"
+     ]
+    },
+    {
+     "yaz": "Başka ekler de alabilir: “**Kaybolanı** bulduk.” yani kaybolan şeyi. “**Gördüklerimi** yazdım.” yani gördüğüm şeyleri."
+    }
+   ],
+   "soru": {
+    "kok": "“Soruyu bilenler elini kaldırdı.” cümlesinde “bilenler” nedir?",
+    "sik": [
+     "yüklem",
+     "sıfat-fiil",
+     "isim-fiil"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Cümleyi tamamlayan söz “kaldırdı”.",
+     null,
+     "Bir işin adı değil. “Bilen kişiler” diye aç, bak oluyor mu?"
+    ],
+    "evet": "Evet: “bilen kişiler” demek, “kişiler” düşmüş."
+   },
+   "yine": [
+    {
+     "yaz": "Manavda “Olgun olanlardan ver.” dersin. Manav “olgun olan domatesler” dediğini anlar. Söylemedin ama ikiniz de biliyorsunuz."
+    },
+    {
+     "yaz": "Sıfat-fiilin arkasında ad göremezsen “kişi” ya da “şey” ekle. Oturuyorsa ad düşmüştür.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-cizgi' x='30' y='6' width='110' height='30' rx='0'/><text class='c-yazi' x='85' y='26.5' font-size='14' text-anchor='middle'>gelenler</text><rect class='c-cizgi' x='140' y='6' width='150' height='30' rx='0'/><text class='c-yazi' x='215' y='26.5' font-size='14' text-anchor='middle'>gelen kişiler</text><rect class='c-cizgi' x='30' y='36' width='110' height='30' rx='0'/><text class='c-yazi' x='85' y='56.5' font-size='14' text-anchor='middle'>kırılanı</text><rect class='c-cizgi' x='140' y='36' width='150' height='30' rx='0'/><text class='c-yazi' x='215' y='56.5' font-size='14' text-anchor='middle'>kırılan şeyi</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisinde sıfat-fiil, düşen bir adın yerine geçmiştir?",
+    "sik": [
+     "Düşeni yerden kaldırdı.",
+     "Düşen kalemi kaldırdı.",
+     "Kalem yere düştü."
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Anlattığı ad burada duruyor: kalem.",
+     "Burada “düştü” yüklem. Fiilimsi yok."
+    ],
+    "evet": "Evet: düşen şeyi ya da kişiyi kaldırdı."
+   }
+  },
+  {
+   "bolum": "Üç türü",
+   "baslik": "İsim-fiil: işin adı",
+   "adim": [
+    {
+     "yaz": "Bir arkadaşına soruyorsun: “Neyi seversin?” “Çayı” diyebilir. “**Yürümeyi**” de diyebilir."
+    },
+    {
+     "yaz": "Çay bir şeyin adı. Yürümek de bir **işin** adı. İşin adı olan fiilimsiye **isim-fiil** denir.",
+     "sekil": "<svg viewBox='0 0 320 66'><text class='c-yazi' x='85.4' y='28' font-size='15' text-anchor='middle'>Dedem</text><rect class='c-dolu3' x='119.4' y='8' width='81.2' height='30' rx='5'/><text class='c-yazi' x='160' y='28' font-size='15' text-anchor='middle'>yürümeyi</text><text class='c-yazi' x='160' y='54' font-size='12' text-anchor='middle'>neyi?</text><rect class='c-cizgi' x='206.6' y='8' width='56' height='30' rx='5'/><text class='c-yazi' x='234.6' y='28' font-size='15' text-anchor='middle'>sever</text><text class='c-yazi' x='234.6' y='54' font-size='12' text-anchor='middle'>yüklem</text></svg>"
+    },
+    {
+     "yaz": "“Ne, neyi, neye, neyin?” sorularına cevap verir. Tıpkı bir ad gibi. “Neden?” de olur ama “hangi şeyden?” anlamında."
+    },
+    {
+     "yaz": "Bir sınama daha: Sözün yanına “işi” ekle. **Yürüme işi**, **okuma işi**. Oluyorsa isim-fiildir."
+    },
+    {
+     "yaz": "Birlikte: “Ablam araba kullanmaya başladı.”",
+     "satir": [
+      "yüklem: başladı",
+      "içinde fiil olan: kullanmaya",
+      "neye başladı? kullanma işine",
+      "isim-fiil: kullanmaya"
+     ]
     }
    ],
    "soru": {
@@ -283,125 +1045,420 @@
     "sik": [
      "Ablam resim __yapmayı__ öğrendi.",
      "Resim __yapan__ ablam gülümsedi.",
-     "Ablam resim __yaptı__."
+     "Ablam güzel bir resim __yaptı__."
     ],
     "dogru": 0,
     "neden": [
      null,
      "“Hangi ablam?” sorusuna cevap veriyor: sıfat-fiil.",
-     "Çekimli fiil, cümlenin yüklemi."
+     "Bu söz cümleyi tamamlıyor, yüklem."
     ],
     "evet": "Evet: neyi öğrendi? Yapma işini."
    },
    "yine": [
     {
-     "yaz": "Bir hobi listesi yaz: **okumak**, **koşmak**, **yüzme**… Her satır bir işin adı. İsim-fiiller bu listeye yazılabilir."
+     "yaz": "Boş zaman listesi yaz: **okumak**, **koşmak**, **balık tutmak**. Her satır bir işin adı. İsim-fiil bu listeye yazılabilir."
     },
     {
-     "yaz": "“Okuyan” ya da “okuyunca” hobi listesine yazılmaz. Onlar başka kılıkta."
+     "yaz": "“Okuyan” ya da “okuyunca” bu listeye yazılmaz. Onlar işin adı değil."
     }
    ],
    "soru2": {
-    "kok": "“Erken kalkmak ona zor geliyor.” cümlesinde isim-fiil hangisidir?",
+    "kok": "“Erken yatmak bana iyi geliyor.” cümlesinde isim-fiil hangisidir?",
     "sik": [
      "geliyor",
-     "kalkmak",
-     "erken"
+     "erken",
+     "yatmak"
     ],
-    "dogru": 1,
+    "dogru": 2,
     "neden": [
-     "Çekimli fiil, cümlenin yüklemi.",
-     null,
-     "İçinde fiil yok; ne zaman kalktığını söylüyor."
+     "Bu söz yüklemin içinde: iyi geliyor.",
+     "Yatmanın zamanını anlatıyor. İçinde fiil yok.",
+     null
     ],
-    "evet": "Evet: ne zor geliyor? Kalkma işi."
+    "evet": "Evet: ne iyi geliyor? Yatma işi."
    }
   },
   {
-   "baslik": "3. kılık: “Ne zaman, nasıl?”",
+   "bolum": "Üç türü",
+   "baslik": "İsim-fiilin ekleri",
    "adim": [
     {
-     "yaz": "“Ne zaman eve gittik?” diye sorunca “Yağmur **başlayınca**.” dersin. İşin ne zaman ya da nasıl yapıldığını söyleyen fiilimsi **zarf-fiildir**.",
-     "sekil": "<svg viewBox='0 0 320 66'><text class='c-yazi' x='50.2' y='28' font-size='15' text-anchor='middle'>Yağmur</text><rect class='c-dolu' x='88.4' y='8' width='98' height='30' rx='5'/><text class='c-yazi' x='137.4' y='28' font-size='15' text-anchor='middle'>başlayınca</text><text class='c-yazi' x='137.4' y='54' font-size='12' text-anchor='middle'>ne zaman?</text><text class='c-yazi' x='212' y='28' font-size='15' text-anchor='middle'>eve</text><rect class='c-cizgi' x='237.6' y='8' width='64.4' height='30' rx='5'/><text class='c-yazi' x='269.8' y='28' font-size='15' text-anchor='middle'>gittik</text><text class='c-yazi' x='269.8' y='54' font-size='12' text-anchor='middle'>yüklem</text></svg>"
+     "yaz": "İsim-fiilin yalnız üç eki var: **-ma**, **-ış**, **-mak**. “Ma-ış-mak” diye yan yana söyle, aklında kalır."
     },
     {
-     "yaz": "Sık gördüklerin: gel-**ince**, uyur-**ken**, koş-**arak**, al-**ıp**, dur-**madan**, gül-**dükçe**, gel-**eli**, gel-**ir** gel-**mez**. “-ıp” iki işi art arda da bağlar: “Kalk**ıp** gitti.”"
+     "yaz": "Hepsini aynı fiille görelim.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-cizgi' x='7.5' y='6' width='55' height='30' rx='0'/><text class='c-yazi' x='35' y='26.5' font-size='14' text-anchor='middle'>-ma</text><rect class='c-cizgi' x='62.5' y='6' width='85' height='30' rx='0'/><text class='c-yazi' x='105' y='26.5' font-size='14' text-anchor='middle'>okuma</text><rect class='c-cizgi' x='147.5' y='6' width='165' height='30' rx='0'/><text class='c-yazi' x='230' y='26.5' font-size='14' text-anchor='middle'>Okuma hızım arttı.</text><rect class='c-cizgi' x='7.5' y='36' width='55' height='30' rx='0'/><text class='c-yazi' x='35' y='56.5' font-size='14' text-anchor='middle'>-ış</text><rect class='c-cizgi' x='62.5' y='36' width='85' height='30' rx='0'/><text class='c-yazi' x='105' y='56.5' font-size='14' text-anchor='middle'>okuyuş</text><rect class='c-cizgi' x='147.5' y='36' width='165' height='30' rx='0'/><text class='c-yazi' x='230' y='56.5' font-size='14' text-anchor='middle'>Okuyuşu güzel.</text><rect class='c-cizgi' x='7.5' y='66' width='55' height='30' rx='0'/><text class='c-yazi' x='35' y='86.5' font-size='14' text-anchor='middle'>-mak</text><rect class='c-cizgi' x='62.5' y='66' width='85' height='30' rx='0'/><text class='c-yazi' x='105' y='86.5' font-size='14' text-anchor='middle'>okumak</text><rect class='c-cizgi' x='147.5' y='66' width='165' height='30' rx='0'/><text class='c-yazi' x='230' y='86.5' font-size='14' text-anchor='middle'>Okumak iyi gelir.</text></svg>"
     },
     {
-     "yaz": "Soruyu çoğu zaman yükleme sorarsın: “Nasıl geldi?” “**Koşarak** geldi.” “Durmadan”daki -ma seni şaşırtmasın; ek bütün olarak **-madan**."
+     "yaz": "Harfler yine sözcüğe uyar: gel**me**, gül**üş**, bak**ış**, gör**mek**."
+    },
+    {
+     "yaz": "Üstüne başka ekler gelebilir. Asıl ek arada kalır, gözden kaçar: okuma-**yı**, gülüş-**ün**, koşmak-**tan**, gelme-**sine**."
+    },
+    {
+     "yaz": "Birlikte: “Annem erken gelmemize sevindi.”",
+     "satir": [
+      "yüklem: sevindi",
+      "içinde fiil olan: gelmemize",
+      "sondan soy: gel-me-miz-e",
+      "neye sevindi? gelme işine: isim-fiil"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "“Kuşların süzülüşünü izledik.” cümlesinde isim-fiil hangisidir?",
+    "sik": [
+     "izledik",
+     "süzülüşünü",
+     "kuşların"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Bu söz cümleyi tamamlıyor, yüklem.",
+     null,
+     "Eklerini soy: kuş kaldı. İçinde fiil yok."
+    ],
+    "evet": "Evet: süzül-üş, eki -ış. Neyi izledik? Süzülme işini."
+   },
+   "yine": [
+    {
+     "yaz": "Uzun sözü trene benzet. Lokomotif fiildir, hemen arkasındaki vagon türü söyler. Sondaki vagonlar türü değiştirmez.",
+     "sekil": "<svg viewBox='0 0 320 66'><rect class='c-cizgi' x='58.7' y='8' width='56' height='30' rx='5'/><text class='c-yazi' x='86.7' y='28' font-size='15' text-anchor='middle'>konuş</text><text class='c-yazi' x='86.7' y='54' font-size='12' text-anchor='middle'>fiil</text><rect class='c-dolu3' x='120.7' y='8' width='50.2' height='30' rx='5'/><text class='c-yazi' x='145.8' y='28' font-size='15' text-anchor='middle'>ma</text><text class='c-yazi' x='145.8' y='54' font-size='12' text-anchor='middle'>türü bu</text><text class='c-yazi' x='196.5' y='28' font-size='15' text-anchor='middle'>mız</text><text class='c-yazi' x='196.5' y='54' font-size='12' text-anchor='middle'>ek</text><text class='c-yazi' x='241.7' y='28' font-size='15' text-anchor='middle'>dan</text><text class='c-yazi' x='241.7' y='54' font-size='12' text-anchor='middle'>ek</text></svg>"
+    },
+    {
+     "yaz": "İkinci vagonda -ma var. Demek ki isim-fiil: konuşma işi."
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisi isim-fiil eki almıştır?",
+    "sik": [
+     "bakan",
+     "bakınca",
+     "bakışı"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Bu -an eki. Üç ekimiz -ma, -ış, -mak.",
+     "Bu -ınca eki. Üç ekimiz -ma, -ış, -mak.",
+     null
+    ],
+    "evet": "Evet: bak-ış-ı. Eki -ış."
+   }
+  },
+  {
+   "bolum": "Üç türü",
+   "baslik": "Zarf-fiil: “Ne zaman, nasıl?”",
+   "adim": [
+    {
+     "yaz": "Bir film sahnesi düşün. “Kapı çalınca kalktı. Gülerek açtı.” Asıl işler: kalktı, açtı."
+    },
+    {
+     "yaz": "**Ne zaman** kalktı? Kapı **çalınca**. **Nasıl** açtı? **Gülerek**.",
+     "sekil": "<svg viewBox='0 0 320 66'><text class='c-yazi' x='91.9' y='28' font-size='15' text-anchor='middle'>Kapıyı</text><rect class='c-dolu' x='130.1' y='8' width='76.6' height='30' rx='5'/><text class='c-yazi' x='168.4' y='28' font-size='15' text-anchor='middle'>gülerek</text><text class='c-yazi' x='168.4' y='54' font-size='12' text-anchor='middle'>nasıl açtı?</text><rect class='c-cizgi' x='212.7' y='8' width='47.6' height='30' rx='5'/><text class='c-yazi' x='236.5' y='28' font-size='15' text-anchor='middle'>açtı</text><text class='c-yazi' x='236.5' y='54' font-size='12' text-anchor='middle'>yüklem</text></svg>"
+    },
+    {
+     "yaz": "Asıl işin zamanını ya da nasıl yapıldığını anlatan fiilimsiye **zarf-fiil** denir."
+    },
+    {
+     "yaz": "Soruyu bu kez **yükleme** soruyorsun. Sıfat-fiilde ise yanındaki ada soruyordun. Fark burada."
+    },
+    {
+     "yaz": "Birlikte: “Annem şarkı söyleyerek yemek yaptı.”",
+     "satir": [
+      "yüklem: yaptı",
+      "içinde fiil olan: söyleyerek",
+      "nasıl yaptı? şarkı söyleyerek",
+      "zarf-fiil: söyleyerek"
+     ]
     }
    ],
    "soru": {
     "kok": "Hangisinde altı çizili söz zarf-fiildir?",
     "sik": [
+     "Okula __koşarak__ gitti.",
      "__Koşan__ çocuk düştü.",
-     "__Koşmayı__ çok seviyor.",
-     "Okula __koşarak__ gitti."
+     "__Koşmayı__ çok seviyor."
     ],
-    "dogru": 2,
+    "dogru": 0,
     "neden": [
+     null,
      "“Hangi çocuk?” sorusuna cevap veriyor: sıfat-fiil.",
-     "“Neyi seviyor?” sorusuna cevap veriyor: isim-fiil.",
-     null
+     "“Neyi seviyor?” sorusuna cevap veriyor: isim-fiil."
     ],
-    "evet": "Evet: nasıl gitti? Koşarak gitti."
+    "evet": "Evet: nasıl gitti? Koşarak."
    },
    "yine": [
     {
-     "yaz": "Cümleyi bir film sahnesi say. Asıl olay yüklem. Zarf-fiil o olayın ne zaman ve nasıl olduğunu gösterir: “Kapı **çalınca** kalktı. **Gülerek** açtı.”"
+     "yaz": "Zarf-fiili cümleden çıkar. Asıl iş yerinde durur, yalnız ayrıntısı gider: “Şarkı söyleyerek yemek **yaptı**.” → “Yemek **yaptı**.”"
     },
     {
-     "yaz": "Zarf-fiili, ona bağlı sözlerle birlikte çıkar; asıl olay yerinde durur: “Kalktı. Açtı.” Yalnız ne zaman ve nasıl olduğu eksilir."
+     "yaz": "Giden ayrıntı zamanı ya da nasıl yapıldığını anlatıyorsa o söz zarf-fiildir.",
+     "sekil": "<svg viewBox='0 0 320 66'><rect class='c-dolu' x='84.2' y='8' width='89.6' height='30' rx='5'/><text class='c-yazi' x='129' y='28' font-size='15' text-anchor='middle'>ıslanınca</text><text class='c-yazi' x='129' y='54' font-size='12' text-anchor='middle'>ne zaman?</text><rect class='c-cizgi' x='179.8' y='8' width='56' height='30' rx='5'/><text class='c-yazi' x='207.8' y='28' font-size='15' text-anchor='middle'>üşüdü</text><text class='c-yazi' x='207.8' y='54' font-size='12' text-anchor='middle'>asıl iş</text></svg>"
     }
    ],
    "soru2": {
-    "kok": "“Yemeğini bitirmeden sofradan kalktı.” cümlesinde zarf-fiil hangisidir?",
+    "kok": "“Güneş batarken eve döndük.” cümlesinde “batarken” neyi anlatıyor?",
     "sik": [
-     "kalktı",
-     "bitirmeden",
-     "sofradan"
+     "evin yerini",
+     "dönmenin zamanını",
+     "bir işin adını"
     ],
     "dogru": 1,
     "neden": [
-     "Çekimli fiil, cümlenin yüklemi.",
+     "“Hangi ev?” sorusunun cevabı değil. Yükleme sor: ne zaman döndük?",
      null,
-     "Kökü sofra; içinde fiil yok."
+     "“Neyi?” sorusunun cevabı değil. Yükleme sor: ne zaman döndük?"
     ],
-    "evet": "Evet: nasıl kalktı? Bitirmeden. Ek bütün olarak -meden."
+    "evet": "Evet: ne zaman döndük? Güneş batarken."
    }
   },
   {
-   "baslik": "Tuzak 1: İşi bırakmış, ad olmuş",
+   "bolum": "Üç türü",
+   "baslik": "Zaman bildiren zarf-fiil ekleri",
    "adim": [
     {
-     "yaz": "Dondurma, çakmak, dolma, danışma… Hepsi fiilden doğmuş. Ama artık bir işi değil, **bir şeyin ya da yerin yerleşmiş adını** söylüyorlar. Bunlara **kalıcı isim** denir, fiilimsi sayılmazlar."
+     "yaz": "Zarf-fiil ekleri biraz çok. Ezberlemeye çalışma, örnekleriyle tanı. Önce **zamanı** söyleyenler."
     },
     {
-     "yaz": "“Dondurma aldım.” derken dondurma işini almadın, yiyeceği aldın. “Danışmaya sordum.” derken bir yeri söylüyorsun."
+     "yaz": "Çoğu “Ne zaman?” sorusuna cevap verir.",
+     "sekil": "<svg viewBox='0 0 320 222'><rect class='c-dolu' x='40' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='85' y='26.5' font-size='14' text-anchor='middle'>ek</text><rect class='c-dolu' x='130' y='6' width='150' height='30' rx='0'/><text class='c-yazi' x='205' y='26.5' font-size='14' text-anchor='middle'>örnek</text><rect class='c-cizgi' x='40' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='85' y='56.5' font-size='14' text-anchor='middle'>-ınca</text><rect class='c-cizgi' x='130' y='36' width='150' height='30' rx='0'/><text class='c-yazi' x='205' y='56.5' font-size='14' text-anchor='middle'>zil çalınca</text><rect class='c-cizgi' x='40' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='85' y='86.5' font-size='14' text-anchor='middle'>-ken</text><rect class='c-cizgi' x='130' y='66' width='150' height='30' rx='0'/><text class='c-yazi' x='205' y='86.5' font-size='14' text-anchor='middle'>yürürken</text><rect class='c-cizgi' x='40' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='85' y='116.5' font-size='14' text-anchor='middle'>-dığında</text><rect class='c-cizgi' x='130' y='96' width='150' height='30' rx='0'/><text class='c-yazi' x='205' y='116.5' font-size='14' text-anchor='middle'>eve vardığında</text><rect class='c-cizgi' x='40' y='126' width='90' height='30' rx='0'/><text class='c-yazi' x='85' y='146.5' font-size='14' text-anchor='middle'>-dıkça</text><rect class='c-cizgi' x='130' y='126' width='150' height='30' rx='0'/><text class='c-yazi' x='205' y='146.5' font-size='14' text-anchor='middle'>gördükçe</text><rect class='c-cizgi' x='40' y='156' width='90' height='30' rx='0'/><text class='c-yazi' x='85' y='176.5' font-size='14' text-anchor='middle'>-alı</text><rect class='c-cizgi' x='130' y='156' width='150' height='30' rx='0'/><text class='c-yazi' x='205' y='176.5' font-size='14' text-anchor='middle'>taşınalı</text><rect class='c-cizgi' x='40' y='186' width='90' height='30' rx='0'/><text class='c-yazi' x='85' y='206.5' font-size='14' text-anchor='middle'>-r -maz</text><rect class='c-cizgi' x='130' y='186' width='150' height='30' rx='0'/><text class='c-yazi' x='205' y='206.5' font-size='14' text-anchor='middle'>görür görmez</text></svg>"
     },
     {
-     "yaz": "Aynı söz iki türlü kullanılabilir; cümle karar verir.",
-     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-cizgi' x='5' y='6' width='165' height='30' rx='0'/><text class='c-yazi' x='87.5' y='26.5' font-size='14' text-anchor='middle'>Kazmayı depoya koy.</text><rect class='c-cizgi' x='170' y='6' width='145' height='30' rx='0'/><text class='c-yazi' x='242.5' y='26.5' font-size='14' text-anchor='middle'>alet: kalıcı isim</text><rect class='c-cizgi' x='5' y='36' width='165' height='30' rx='0'/><text class='c-yazi' x='87.5' y='56.5' font-size='14' text-anchor='middle'>Toprağı kazmayı bırak.</text><rect class='c-cizgi' x='170' y='36' width='145' height='30' rx='0'/><text class='c-yazi' x='242.5' y='56.5' font-size='14' text-anchor='middle'>yapılan iş: isim-fiil</text></svg>"
+     "yaz": "**-dığında** ekine dikkat. “Okuduğum kitap” sözündeki -dik burada da saklı. Ama işi başka."
+    },
+    {
+     "yaz": "“Okuduğum” kitabı anlatıyor: hangi kitap? Sıfat-fiil. “Okuduğumda” ise ağlamanın zamanını söylüyor: ne zaman? Zarf-fiil.",
+     "sekil": "<svg viewBox='0 0 320 122'><rect class='c-dolu2' x='87.4' y='8' width='83.2' height='30' rx='5'/><text class='c-yazi' x='129' y='28' font-size='15' text-anchor='middle'>okuduğum</text><text class='c-yazi' x='129' y='54' font-size='12' text-anchor='middle'>hangi kitap?</text><text class='c-yazi' x='204.6' y='28' font-size='15' text-anchor='middle'>kitap</text><rect class='c-dolu' x='71.6' y='64' width='98' height='30' rx='5'/><text class='c-yazi' x='120.6' y='84' font-size='15' text-anchor='middle'>okuduğumda</text><text class='c-yazi' x='120.6' y='110' font-size='12' text-anchor='middle'>ne zaman?</text><rect class='c-cizgi' x='175.6' y='64' width='72.8' height='30' rx='5'/><text class='c-yazi' x='212' y='84' font-size='15' text-anchor='middle'>ağladım</text><text class='c-yazi' x='212' y='110' font-size='12' text-anchor='middle'>yüklem</text></svg>"
+    },
+    {
+     "yaz": "Birlikte: “Eve vardığımızda yağmur başladı.”",
+     "satir": [
+      "yüklem: başladı",
+      "içinde fiil olan: vardığımızda, var- fiili",
+      "ne zaman başladı? eve vardığımızda",
+      "zarf-fiil"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Hangisinde altı çizili söz zarf-fiildir?",
+    "sik": [
+     "__Gittiğimiz__ dükkân çok kalabalıktı.",
+     "__Gittiğimizde__ dükkân kapalıydı.",
+     "Dün akşam dükkâna __gittik__."
+    ],
+    "dogru": 1,
+    "neden": [
+     "“Hangi dükkân?” sorusuna cevap veriyor: sıfat-fiil.",
+     null,
+     "Bu söz cümleyi tamamlıyor, yüklem."
+    ],
+    "evet": "Evet: ne zaman kapalıydı? Gittiğimizde."
+   },
+   "yine": [
+    {
+     "yaz": "Sözün yerine “**o zaman**” koymayı dene. “Zil çaldığında kalktı.” → “O zaman kalktı.” Oturdu: zaman bildiriyor."
+    },
+    {
+     "yaz": "“Çaldığı kapı açıldı.” sözünde zaman yok. Hangi kapının açıldığı var.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-cizgi' x='25' y='6' width='150' height='30' rx='0'/><text class='c-yazi' x='100' y='26.5' font-size='14' text-anchor='middle'>çaldığında kalktı</text><rect class='c-cizgi' x='175' y='6' width='120' height='30' rx='0'/><text class='c-yazi' x='235' y='26.5' font-size='14' text-anchor='middle'>ne zaman?</text><rect class='c-cizgi' x='25' y='36' width='150' height='30' rx='0'/><text class='c-yazi' x='100' y='56.5' font-size='14' text-anchor='middle'>çalınca kalktı</text><rect class='c-cizgi' x='175' y='36' width='120' height='30' rx='0'/><text class='c-yazi' x='235' y='56.5' font-size='14' text-anchor='middle'>ne zaman?</text><rect class='c-cizgi' x='25' y='66' width='150' height='30' rx='0'/><text class='c-yazi' x='100' y='86.5' font-size='14' text-anchor='middle'>çaldığı kapı</text><rect class='c-cizgi' x='175' y='66' width='120' height='30' rx='0'/><text class='c-yazi' x='235' y='86.5' font-size='14' text-anchor='middle'>hangi kapı?</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisi zarf-fiil eki almıştır?",
+    "sik": [
+     "anlattıkça",
+     "anlattığım",
+     "anlatmak"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "“Anlattığım masal” deriz. Hangi masal? Sıfat-fiil.",
+     "Eki -mak. İşin adı: isim-fiil."
+    ],
+    "evet": "Evet: eki -dıkça: “anlattıkça güldük”."
+   }
+  },
+  {
+   "bolum": "Üç türü",
+   "baslik": "Nasıl bildiren zarf-fiil ekleri ve -ıp",
+   "adim": [
+    {
+     "yaz": "Şimdi işin **nasıl** yapıldığını söyleyen ekler.",
+     "sekil": "<svg viewBox='0 0 320 162'><rect class='c-dolu' x='30' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='75' y='26.5' font-size='14' text-anchor='middle'>ek</text><rect class='c-dolu' x='120' y='6' width='170' height='30' rx='0'/><text class='c-yazi' x='205' y='26.5' font-size='14' text-anchor='middle'>örnek</text><rect class='c-cizgi' x='30' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='75' y='56.5' font-size='14' text-anchor='middle'>-arak</text><rect class='c-cizgi' x='120' y='36' width='170' height='30' rx='0'/><text class='c-yazi' x='205' y='56.5' font-size='14' text-anchor='middle'>gülerek açtı</text><rect class='c-cizgi' x='30' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='75' y='86.5' font-size='14' text-anchor='middle'>-madan</text><rect class='c-cizgi' x='120' y='66' width='170' height='30' rx='0'/><text class='c-yazi' x='205' y='86.5' font-size='14' text-anchor='middle'>konuşmadan yürüdü</text><rect class='c-cizgi' x='30' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='75' y='116.5' font-size='14' text-anchor='middle'>-a -a</text><rect class='c-cizgi' x='120' y='96' width='170' height='30' rx='0'/><text class='c-yazi' x='205' y='116.5' font-size='14' text-anchor='middle'>koşa koşa geldi</text><rect class='c-cizgi' x='30' y='126' width='90' height='30' rx='0'/><text class='c-yazi' x='75' y='146.5' font-size='14' text-anchor='middle'>-casına</text><rect class='c-cizgi' x='120' y='126' width='170' height='30' rx='0'/><text class='c-yazi' x='205' y='146.5' font-size='14' text-anchor='middle'>uçarcasına indi</text></svg>"
+    },
+    {
+     "yaz": "“-madan” bazen zaman da bildirir: “Kar yağ**madan** döndük.” Ne zaman döndük? Kar yağmadan. Yine zarf-fiil."
+    },
+    {
+     "yaz": "**-ıp** eki iki işi arka arkaya bağlar: “Kalk**ıp** gitti.” Yani önce kalktı, sonra gitti. Bu da zarf-fiildir."
+    },
+    {
+     "yaz": "Birlikte: “Mektubu okuyup ağladı.”",
+     "satir": [
+      "yüklem: ağladı",
+      "okuyup: oku- fiili, eki -up",
+      "önce okudu, sonra ağladı: iki iş bağlandı",
+      "zarf-fiil"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Hangisinde altı çizili söz işin **nasıl** yapıldığını söyler?",
+    "sik": [
+     "Akşam eve __gelince__ hemen uyudu.",
+     "Yolda __koşan__ kız eve geldi.",
+     "Eve __koşa koşa__ geldi."
+    ],
+    "dogru": 2,
+    "neden": [
+     "“Gelince” hangi sorunun cevabı: nasıl mı, ne zaman mı?",
+     "“Hangi kız?” sorusuna cevap veriyor: sıfat-fiil.",
+     null
+    ],
+    "evet": "Evet: nasıl geldi? Koşa koşa."
+   },
+   "yine": [
+    {
+     "yaz": "Boşluğu doldur: “… güldü.” Bakarak güldü, bakınca güldü, bakıp güldü, baktıkça güldü. Hepsi oturuyor, hepsi zarf-fiil."
+    },
+    {
+     "yaz": "“Bakan güldü” dersen kimin güldüğünü söylersin. “Bakmak güldü” hiç olmaz."
+    }
+   ],
+   "soru2": {
+    "kok": "“Çantasını alıp çıktı.” cümlesinde “alıp” ne yapıyor?",
+    "sik": [
+     "çantayı tarif ediyor",
+     "cümleyi bitiriyor",
+     "iki işi bağlıyor"
+    ],
+    "dogru": 2,
+    "neden": [
+     "“Hangi çanta?” sorusuna cevap vermiyor. İki işi sırala: ne yaptı, sonra ne yaptı?",
+     "“Çantasını alıp…” deyince söz yarım kalıyor. Bitiren söz “çıktı”.",
+     null
+    ],
+    "evet": "Evet: önce aldı, sonra çıktı."
+   }
+  },
+  {
+   "bolum": "Tuzaklar",
+   "baslik": "Tuzak: “durmadan” isim-fiil değildir",
+   "adim": [
+    {
+     "yaz": "“Durmadan çalıştı.” İçinde -ma görünüyor. İsim-fiilin eki de -ma idi. Karıştırmamak için yakından bakalım."
+    },
+    {
+     "yaz": "Buradaki ek **bütün olarak -madan**. Ortasından bölünmez.",
+     "sekil": "<svg viewBox='0 0 320 66'><rect class='c-cizgi' x='109.4' y='8' width='39.2' height='30' rx='5'/><text class='c-yazi' x='129' y='28' font-size='15' text-anchor='middle'>dur</text><text class='c-yazi' x='129' y='54' font-size='12' text-anchor='middle'>fiil</text><rect class='c-dolu' x='154.6' y='8' width='56' height='30' rx='5'/><text class='c-yazi' x='182.6' y='28' font-size='15' text-anchor='middle'>madan</text><text class='c-yazi' x='182.6' y='54' font-size='12' text-anchor='middle'>tek ek</text></svg>"
+    },
+    {
+     "yaz": "Nasıl çalıştı? Durmadan. İşin nasıl yapıldığını söylüyor: zarf-fiil."
+    },
+    {
+     "yaz": "Benzeyen bir söz daha var: “**Durmaktan** sıkıldı.” Bunun eki -mak, üstüne -tan gelmiş. Neden sıkıldı? Durma işinden: isim-fiil."
+    },
+    {
+     "yaz": "Yan yana koyalım.",
+     "satir": [
+      "konuşmadan dinledi → nasıl? zarf-fiil",
+      "konuşmaktan yoruldu → neden? isim-fiil",
+      "-madan: zarf-fiil",
+      "-mak + tan: isim-fiil"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "“Kahvaltı yapmadan evden çıktı.” cümlesinde “yapmadan” hangi türdür?",
+    "sik": [
+     "isim-fiil",
+     "zarf-fiil",
+     "sıfat-fiil"
+    ],
+    "dogru": 1,
+    "neden": [
+     "İçinde -ma var gibi görünüyor. Ama buradaki ek -madan, ortadan bölünmez. Yükleme “nasıl?” diye sor.",
+     null,
+     "Arkasındaki ev, “yapmadan” ile anlatılmıyor. Yükleme “nasıl?” diye sor."
+    ],
+    "evet": "Evet: nasıl çıktı? Yapmadan. Eki bütün olarak -madan."
+   },
+   "yine": [
+    {
+     "yaz": "Yerine “-arak” koymayı dene. “Durmadan çalıştı.” → “Koş**arak** çalıştı.” İkisi de “nasıl?” sorusunun cevabı, aynı yere oturdu."
+    },
+    {
+     "yaz": "“Durmaktan sıkıldı” sözünde bunu yapamazsın. Orada sıkıldığın şeyin **adı** var."
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisinde altı çizili söz isim-fiildir?",
+    "sik": [
+     "__Beklemekten__ yoruldu.",
+     "__Beklemeden__ gitti.",
+     "Biraz __bekledi__."
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Eki -meden. Nasıl gitti? Beklemeden: zarf-fiil.",
+     "Bu söz cümleyi tamamlıyor, yüklem."
+    ],
+    "evet": "Evet: bekle-mek-ten. Neden yoruldu? Bekleme işinden."
+   }
+  },
+  {
+   "bolum": "Tuzaklar",
+   "baslik": "Tuzak: iş değil, eşya",
+   "adim": [
+    {
+     "yaz": "Süzgeçte üç istisna var demiştik. Birincisi bu: Bazı sözler fiilden doğmuş ama artık bir **şeyin adı** olmuş."
+    },
+    {
+     "yaz": "Dondurma, çakmak, dolma, uçurtma, içecek… Bunları duyunca aklına bir iş değil, bir **eşya** ya da yiyecek gelir.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-cizgi' x='25' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='75' y='26.5' font-size='14' text-anchor='middle'>çakmak</text><rect class='c-cizgi' x='125' y='6' width='170' height='30' rx='0'/><text class='c-yazi' x='210' y='26.5' font-size='14' text-anchor='middle'>ateş yakan alet</text><rect class='c-cizgi' x='25' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='75' y='56.5' font-size='14' text-anchor='middle'>dolma</text><rect class='c-cizgi' x='125' y='36' width='170' height='30' rx='0'/><text class='c-yazi' x='210' y='56.5' font-size='14' text-anchor='middle'>yemek</text><rect class='c-cizgi' x='25' y='66' width='100' height='30' rx='0'/><text class='c-yazi' x='75' y='86.5' font-size='14' text-anchor='middle'>uçurtma</text><rect class='c-cizgi' x='125' y='66' width='170' height='30' rx='0'/><text class='c-yazi' x='210' y='86.5' font-size='14' text-anchor='middle'>oyuncak</text><rect class='c-cizgi' x='25' y='96' width='100' height='30' rx='0'/><text class='c-yazi' x='75' y='116.5' font-size='14' text-anchor='middle'>içecek</text><rect class='c-cizgi' x='125' y='96' width='170' height='30' rx='0'/><text class='c-yazi' x='210' y='116.5' font-size='14' text-anchor='middle'>su, çay gibi şey</text></svg>"
+    },
+    {
+     "yaz": "Bunlara **kalıcı isim** denir. Fiilimsi **sayılmazlar**."
+    },
+    {
+     "yaz": "Çoğu zaman şu sınama yeter: “Bunu elimle gösterebilir miyim?” Dolmayı gösterirsin. “Yürümeyi” ise eline alamazsın, o bir iş."
+    },
+    {
+     "yaz": "Birlikte: “Dondurma yiyen çocuk güldü.”",
+     "satir": [
+      "yüklem: güldü",
+      "dondurma: yenen şey, kalıcı isim, geç",
+      "yiyen: hangi çocuk? sıfat-fiil",
+      "1 fiilimsi: yiyen"
+     ]
     }
    ],
    "soru": {
     "kok": "Hangisinde altı çizili söz fiilimsi **değildir**?",
     "sik": [
-     "__Gülmeyi__ özledim.",
      "Cebinden __çakmak__ çıkardı.",
+     "__Gülmeyi__ özledim.",
      "__Dinlenmek__ istiyorum."
     ],
-    "dogru": 1,
+    "dogru": 0,
     "neden": [
-     "Neyi özledim? Gülme işini. Bu isim-fiil.",
      null,
-     "Ne istiyorum? Dinlenme işini. Bu isim-fiil."
+     "Özlenen şey bir iş: gülme işi. İsim-fiil.",
+     "İstenen şey bir iş: dinlenme işi. İsim-fiil."
     ],
-    "evet": "Evet: yapılan bir iş değil, bir eşyanın adı."
+    "evet": "Evet: bir alet, eline alabilirsin."
    },
    "yine": [
     {
-     "yaz": "Sor: **Bu söz burada bir eylemi mi, bir şeyin adını mı söylüyor?** “Gülmeyi özledim.” Gülmek bir eylem: isim-fiil. “Dolma pişti.” Dolma bir yemeğin adı: kalıcı isim."
+     "yaz": "Market listesi ile yapılacaklar listesi düşün. Dondurma, dolma, içecek **market** listesine yazılır.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-dolu' x='25' y='6' width='130' height='30' rx='0'/><text class='c-yazi' x='90' y='26.5' font-size='14' text-anchor='middle'>market listesi</text><rect class='c-dolu' x='155' y='6' width='140' height='30' rx='0'/><text class='c-yazi' x='225' y='26.5' font-size='14' text-anchor='middle'>yapılacak işler</text><rect class='c-cizgi' x='25' y='36' width='130' height='30' rx='0'/><text class='c-yazi' x='90' y='56.5' font-size='14' text-anchor='middle'>dondurma</text><rect class='c-cizgi' x='155' y='36' width='140' height='30' rx='0'/><text class='c-yazi' x='225' y='56.5' font-size='14' text-anchor='middle'>yürümek</text><rect class='c-cizgi' x='25' y='66' width='130' height='30' rx='0'/><text class='c-yazi' x='90' y='86.5' font-size='14' text-anchor='middle'>içecek</text><rect class='c-cizgi' x='155' y='66' width='140' height='30' rx='0'/><text class='c-yazi' x='225' y='86.5' font-size='14' text-anchor='middle'>temizlemek</text></svg>"
+    },
+    {
+     "yaz": "Yürümek, temizlemek **yapılacaklar** listesine yazılır. Yapılacaklar listesindekiler isim-fiil olabilir. Marketteki olamaz."
     }
    ],
    "soru2": {
@@ -413,82 +1470,404 @@
     ],
     "dogru": 2,
     "neden": [
-     "Burada bir yemeğin adı; yapılan işi anlatmıyor.",
-     "Çekimli fiil, cümlenin yüklemi.",
+     "Bu burada bir yemek, tabağa konur. Yapılan işi anlatmıyor.",
+     "Bu söz cümleyi tamamlıyor, yüklem.",
      null
     ],
     "evet": "Evet: nasıl yaptı? Sararak. Dolma ise yemeğin adı."
    }
   },
   {
-   "baslik": "Tuzak 2: “-ma” iki ayrı iş yapar",
+   "bolum": "Tuzaklar",
+   "baslik": "Aynı söz iki türlü olabilir",
    "adim": [
     {
-     "yaz": "“Geç **kalma**!” Burada -ma işi **yasaklıyor**. Olumlusunu söyleyebilirsin: “Geç kal.” Bu olumsuzluk ekidir, “gel**me**di”deki gibi. Söz de çekimli fiil, yani yüklem."
+     "yaz": "“Kazma” sözü bir alet mi, bir iş mi? Tek başına bilemezsin. **Cümle** karar verir."
     },
     {
-     "yaz": "“Geç **kalmayı** sevmem.” Burada -ma yasaklamıyor, bir işin adını yapıyor: isim-fiil.",
-     "sekil": "<svg viewBox='0 0 320 122'><text class='c-yazi' x='112.1' y='28' font-size='15' text-anchor='middle'>Geç</text><rect class='c-cizgi' x='137.7' y='8' width='89.8' height='30' rx='5'/><text class='c-yazi' x='182.6' y='28' font-size='15' text-anchor='middle'>kalma!</text><text class='c-yazi' x='182.6' y='54' font-size='12' text-anchor='middle'>yasak: yüklem</text><text class='c-yazi' x='57.1' y='84' font-size='15' text-anchor='middle'>Geç</text><rect class='c-dolu3' x='82.7' y='64' width='129.4' height='30' rx='5'/><text class='c-yazi' x='147.4' y='84' font-size='15' text-anchor='middle'>kalmayı</text><text class='c-yazi' x='147.4' y='110' font-size='12' text-anchor='middle'>işin adı: isim-fiil</text><rect class='c-cizgi' x='218.1' y='64' width='64.4' height='30' rx='5'/><text class='c-yazi' x='250.3' y='84' font-size='15' text-anchor='middle'>sevmem</text></svg>"
+     "yaz": "“**Kazmayı** depoya koydu.” Depoya konan şey bir alet. Kalıcı isim, fiilimsi değil.",
+     "sekil": "<svg viewBox='0 0 320 66'><text class='c-yazi' x='93.8' y='28' font-size='15' text-anchor='middle'>Kazmayı</text><text class='c-yazi' x='93.8' y='54' font-size='12' text-anchor='middle'>alet</text><text class='c-yazi' x='168.4' y='28' font-size='15' text-anchor='middle'>depoya</text><rect class='c-cizgi' x='206.6' y='8' width='56' height='30' rx='5'/><text class='c-yazi' x='234.6' y='28' font-size='15' text-anchor='middle'>koydu</text><text class='c-yazi' x='234.6' y='54' font-size='12' text-anchor='middle'>yüklem</text></svg>"
     },
     {
-     "yaz": "Yerine değil, **anlamına** bak. “Merdivende **koşma**, düşersin.” Cümlenin ortasında ama yasaklıyor: yüklem. “**Koşma** yarışı” derken bir işin adı: isim-fiil."
+     "yaz": "“Toprağı **kazmayı** bıraktı.” Bırakılan şey bir iş, kazma işi. İsim-fiil.",
+     "sekil": "<svg viewBox='0 0 320 66'><text class='c-yazi' x='81.2' y='28' font-size='15' text-anchor='middle'>Toprağı</text><rect class='c-dolu3' x='123.6' y='8' width='72.8' height='30' rx='5'/><text class='c-yazi' x='160' y='28' font-size='15' text-anchor='middle'>kazmayı</text><text class='c-yazi' x='160' y='54' font-size='12' text-anchor='middle'>iş</text><rect class='c-cizgi' x='202.4' y='8' width='72.8' height='30' rx='5'/><text class='c-yazi' x='238.8' y='28' font-size='15' text-anchor='middle'>bıraktı</text><text class='c-yazi' x='238.8' y='54' font-size='12' text-anchor='middle'>yüklem</text></svg>"
+    },
+    {
+     "yaz": "Birlikte: “Sarma” sözüne bakalım.",
+     "satir": [
+      "“Sofraya sarma koydu.” → yemek, kalıcı isim",
+      "“Yarayı sarmayı öğrendi.” → sarma işi, isim-fiil"
+     ]
+    },
+    {
+     "yaz": "İpucu: İşten etkilenen bir şey yanında duruyorsa çoğu zaman iştir. Toprağı kazmak, yarayı sarmak gibi."
     }
    ],
    "soru": {
     "kok": "Hangisinde altı çizili söz isim-fiildir?",
     "sik": [
-     "Kapıyı açık __bırakma__.",
-     "Sakın __korkma__!",
-     "__Okuma__ hızım arttı."
+     "Tabakta üç __dolma__ kaldı.",
+     "Balonu __yakalamayı__ başardı.",
+     "Soğuk bir __içecek__ aldı."
     ],
-    "dogru": 2,
+    "dogru": 1,
     "neden": [
-     "Olumlusunu söyle: “Kapıyı açık bırak.” Oluyor, demek ki olumsuzluk.",
-     "Olumlusunu söyle: “Kork.” Oluyor, demek ki olumsuzluk.",
-     null
+     "Tabakta duran şey bir yemek. Kalıcı isim.",
+     null,
+     "Alınan şey bardakta duruyor. Kalıcı isim."
     ],
-    "evet": "Evet: kimseye bir şey yasaklamıyor, okuma işinin hızını söylüyor."
+    "evet": "Evet: başardığı şey bir iş: yakalama işi."
    },
    "yine": [
     {
-     "yaz": "Sözü birine **emir** gibi söyle. “Koşma!” deyince karşındaki durur mu? Duruyorsa -ma olumsuzluk ekidir."
+     "yaz": "Yanına iki söz ekleyip dene: “… **işi**” ve “… **adlı şey**”."
     },
     {
-     "yaz": "“Koşma yarışına girdi.” deyince kimse durmaz; hangi eylemin yarışı olduğunu söylüyorsun. Bu isim-fiil."
+     "yaz": "“Kazmayı omzuna aldı.”",
+     "satir": [
+      "kazma işini omzuna aldı: olmadı",
+      "kazma adlı aleti omzuna aldı: oldu",
+      "kalıcı isim"
+     ]
     }
    ],
    "soru2": {
-    "kok": "“Bana kızma, beklemeyi unuttum.” cümlesinde isim-fiil hangisidir?",
+    "kok": "“Dolabı boyamayı yarına bıraktı, kazmayı duvara dayadı.” cümlesinde isim-fiil hangisidir?",
     "sik": [
-     "beklemeyi",
-     "kızma",
-     "unuttum"
+     "kazmayı",
+     "dayadı",
+     "boyamayı"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Duvara dayanan şey bir alet. Kalıcı isim.",
+     "Bu söz ikinci yüklem.",
+     null
+    ],
+    "evet": "Evet: bırakılan şey bir iş: boyama işi."
+   }
+  },
+  {
+   "bolum": "Tuzaklar",
+   "baslik": "Tuzak: “Koşma!” diyen -ma",
+   "adim": [
+    {
+     "yaz": "İkinci istisna -ma ekinde. Bu ek iki ayrı iş yapabilir."
+    },
+    {
+     "yaz": "“Merdivende **koşma**!” Burada -ma **yapma** diyor. Bir uyarı. Buna **olumsuzluk eki** denir. Söz de yüklemdir, fiilimsi değildir."
+    },
+    {
+     "yaz": "“**Koşma** yarışına girdi.” Burada kimseye yapma demiyor. Koşma işinin adı: isim-fiil.",
+     "sekil": "<svg viewBox='0 0 320 122'><text class='c-yazi' x='112.1' y='28' font-size='15' text-anchor='middle'>Merdivende</text><rect class='c-cizgi' x='167.1' y='8' width='89.8' height='30' rx='5'/><text class='c-yazi' x='212' y='28' font-size='15' text-anchor='middle'>koşma!</text><text class='c-yazi' x='212' y='54' font-size='12' text-anchor='middle'>yapma: yüklem</text><rect class='c-dolu3' x='57' y='64' width='56.8' height='30' rx='5'/><text class='c-yazi' x='85.4' y='84' font-size='15' text-anchor='middle'>Koşma</text><text class='c-yazi' x='85.4' y='110' font-size='12' text-anchor='middle'>işin adı</text><text class='c-yazi' x='160.4' y='84' font-size='15' text-anchor='middle'>yarışına</text><rect class='c-cizgi' x='207' y='64' width='56' height='30' rx='5'/><text class='c-yazi' x='235' y='84' font-size='15' text-anchor='middle'>girdi</text><text class='c-yazi' x='235' y='110' font-size='12' text-anchor='middle'>yüklem</text></svg>"
+    },
+    {
+     "yaz": "Sınaması: **-ma’yı at.** “Merdivende koş!” Cümle oldu, anlamı tersine döndü. Demek ki -ma olumsuzluk eki."
+    },
+    {
+     "yaz": "Birlikte: “Sakın geç kalma, beklemeyi sevmem.”",
+     "satir": [
+      "kalma: “geç kal” olur, yapma diyor",
+      "yani olumsuz, yüklem: geç",
+      "beklemeyi: neyi sevmem? bekleme işini",
+      "isim-fiil: beklemeyi"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Hangisinde altı çizili söz isim-fiildir?",
+    "sik": [
+     "__Okuma__ hızım arttı.",
+     "Kapıyı açık __bırakma__.",
+     "Gece tek başına __çıkma__."
     ],
     "dogru": 0,
     "neden": [
      null,
-     "Yasaklıyor: “Kızma!” Olumlusu “Kız.” Ortada dursa da yüklem.",
-     "Çekimli fiil: geçmişte, ben unuttum."
+     "-ma’yı at: “Kapıyı açık bırak.” Oldu. Demek ki yapma diyor.",
+     "-ma’yı at: “Tek başına çık.” Oldu. Demek ki yapma diyor."
     ],
-    "evet": "Evet: neyi unuttum? Bekleme işini."
+    "evet": "Evet: kimseye yapma demiyor, okuma işinin hızı."
+   },
+   "yine": [
+    {
+     "yaz": "Sözü birine **yüksek sesle** söyle. “Koşma!” deyince karşındaki durur mu? Duruyorsa -ma olumsuzluk ekidir."
+    },
+    {
+     "yaz": "“Koşma yarışı” deyince kimse durmaz. Yalnızca hangi yarış olduğunu anlar."
+    }
+   ],
+   "soru2": {
+    "kok": "“Bana kızma, anahtarı almayı unuttum.” cümlesinde isim-fiil hangisidir?",
+    "sik": [
+     "kızma",
+     "almayı",
+     "unuttum"
+    ],
+    "dogru": 1,
+    "neden": [
+     "-ma’yı at: “Bana kız.” Oldu. Demek ki yapma diyor, yüklem.",
+     null,
+     "Bu söz cümleyi tamamlıyor, yüklem."
+    ],
+    "evet": "Evet: neyi unuttum? Alma işini."
    }
   },
   {
-   "baslik": "Hepsi bir cümlede",
+   "bolum": "Tuzaklar",
+   "baslik": "Tuzak: isim-fiil yüklem olursa",
    "adim": [
     {
-     "yaz": "Şimdi hepsini birlikte kullanalım. “Okuldan **çıkan** çocuklar **koşarak** top **oynamaya** gitti.” Önce çekimli fiili kenara koy: gitti.",
-     "sekil": "<svg viewBox='0 0 320 122'><rect class='c-dolu2' x='92.6' y='8' width='56' height='30' rx='5'/><text class='c-yazi' x='120.6' y='28' font-size='15' text-anchor='middle'>çıkan</text><text class='c-yazi' x='120.6' y='54' font-size='12' text-anchor='middle'>hangi?</text><rect class='c-dolu' x='154.6' y='8' width='72.8' height='30' rx='5'/><text class='c-yazi' x='191' y='28' font-size='15' text-anchor='middle'>koşarak</text><text class='c-yazi' x='191' y='54' font-size='12' text-anchor='middle'>nasıl?</text><rect class='c-dolu3' x='88.4' y='64' width='81.2' height='30' rx='5'/><text class='c-yazi' x='129' y='84' font-size='15' text-anchor='middle'>oynamaya</text><text class='c-yazi' x='129' y='110' font-size='12' text-anchor='middle'>neye?</text><rect class='c-cizgi' x='175.6' y='64' width='56' height='30' rx='5'/><text class='c-yazi' x='203.6' y='84' font-size='15' text-anchor='middle'>gitti</text><text class='c-yazi' x='203.6' y='110' font-size='12' text-anchor='middle'>yüklem</text></svg>"
+     "yaz": "Üçüncü istisna az görülür. Buraya kadar yüklemi hep kenara koyduk, çünkü çoğu zaman **çekimli fiildi**."
     },
     {
-     "yaz": "Kalanlara soru sor. **Hangi** çocuklar? Çıkan: sıfat-fiil. **Nasıl** gitti? Koşarak: zarf-fiil. **Neye** gitti? Oynamaya: isim-fiil."
+     "yaz": "“Tek isteğim **uyumak**.” Cümleyi “uyumak” tamamlıyor. Yani yüklem o.",
+     "sekil": "<svg viewBox='0 0 320 66'><text class='c-yazi' x='72.7' y='28' font-size='15' text-anchor='middle'>Tek</text><text class='c-yazi' x='134.7' y='28' font-size='15' text-anchor='middle'>isteğim</text><rect class='c-dolu3' x='177.1' y='8' width='89.8' height='30' rx='5'/><text class='c-yazi' x='222' y='28' font-size='15' text-anchor='middle'>uyumak</text><text class='c-yazi' x='222' y='54' font-size='12' text-anchor='middle'>burada yüklem</text></svg>"
     },
     {
-     "yaz": "Sınavda iş sırası: çekimli fiilleri ayır, kalıcı isimleri ele, kalanlara soruyu sor."
+     "yaz": "Ama çekimli fiil değil. Uyuma işinin **adı**, eki de -mak. O yüzden yüklem olsa da **isim-fiildir**."
+    },
+    {
+     "yaz": "Sonuna başka ek gelebilir: “Görevi beklemek**ti**.” Eki soy, beklemek kalır. Yine isim-fiil."
+    },
+    {
+     "yaz": "Birlikte: “Dedemin zevki balık tutmaktır.”",
+     "satir": [
+      "yüklem: balık tutmaktır",
+      "sondaki -tır gitsin: tutmak",
+      "çekimli fiil değil, tutma işinin adı",
+      "isim-fiil"
+     ]
     }
    ],
    "soru": {
-    "kok": "“Yağmur dinince balkona çıkıp toprağın kokusunu içine çekti.” cümlesinde kaç fiilimsi vardır?",
+    "kok": "Hangi cümlenin yüklemi isim-fiildir?",
+    "sik": [
+     "Fırıncı her sabah ekmek pişirir.",
+     "Onun işi ekmek pişirmek.",
+     "Ekmek pişiren fırıncı gülümsedi."
+    ],
+    "dogru": 1,
+    "neden": [
+     "“Pişirir” çekimli fiil. İşin adı değil.",
+     null,
+     "“Gülümsedi” çekimli fiil. “Pişiren” ise yüklem değil."
+    ],
+    "evet": "Evet: işi ne? Pişirmek. İşin adı, eki -mek."
+   },
+   "yine": [
+    {
+     "yaz": "Yüklemin yerine bir **ad** koymayı dene. “Tek isteğim uyumak.” → “Tek isteğim su.” Oldu. Demek ki uyumak burada ad gibi."
+    },
+    {
+     "yaz": "“Bebek uyudu.” → “Bebek su.” Olmadı. Uyudu bir ad gibi değil, çekimli fiil.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-cizgi' x='15' y='6' width='140' height='30' rx='0'/><text class='c-yazi' x='85' y='26.5' font-size='14' text-anchor='middle'>isteğim uyumak</text><rect class='c-cizgi' x='155' y='6' width='150' height='30' rx='0'/><text class='c-yazi' x='230' y='26.5' font-size='14' text-anchor='middle'>ad gibi: isim-fiil</text><rect class='c-cizgi' x='15' y='36' width='140' height='30' rx='0'/><text class='c-yazi' x='85' y='56.5' font-size='14' text-anchor='middle'>bebek uyudu</text><rect class='c-cizgi' x='155' y='36' width='150' height='30' rx='0'/><text class='c-yazi' x='230' y='56.5' font-size='14' text-anchor='middle'>çekimli fiil</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "“Amacımız yarışı bitirmekti.” cümlesindeki “bitirmekti” için hangisi doğrudur?",
+    "sik": [
+     "Hem yüklem hem isim-fiildir.",
+     "Yüklemdir, bu yüzden fiilimsi olamaz.",
+     "Zarf-fiildir, amacın zamanını söyler."
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Sondaki -ti ekini soy. Kalan söz bir işin adı mı?",
+     "“Ne zaman?” diye sor. Cevap çıkıyor mu?"
+    ],
+    "evet": "Evet: cümleyi tamamlıyor, içinde bitir-mek var."
+   }
+  },
+  {
+   "bolum": "Hepsi birlikte",
+   "baslik": "Bütün adımlar bir cümlede",
+   "adim": [
+    {
+     "yaz": "Artık her parçayı biliyorsun. Şimdi dört adımı sıraya koyalım."
+    },
+    {
+     "yaz": "Her cümlede aynı yolu izle.",
+     "satir": [
+      "1. İçinde fiil olan sözleri işaretle",
+      "2. Çekimli fiil olan yüklemi kenara koy",
+      "3. Eşya adı olmuş sözleri ele",
+      "4. Kalanlara soruyu sor"
+     ]
+    },
+    {
+     "yaz": "Cümlemiz: “Uçurtması kopan çocuk ağlayarak yardım istemeye gitti.”"
+    },
+    {
+     "yaz": "Önce ilk üç adım.",
+     "satir": [
+      "işaretle: uçurtması, kopan, ağlayarak, istemeye, gitti",
+      "yüklem: gitti, kenara",
+      "uçurtma: oyuncak, ele",
+      "kalan: kopan, ağlayarak, istemeye"
+     ]
+    },
+    {
+     "yaz": "Şimdi sorular.",
+     "sekil": "<svg viewBox='0 0 320 122'><rect class='c-dolu2' x='27' y='8' width='83.2' height='30' rx='5'/><text class='c-yazi' x='68.6' y='28' font-size='15' text-anchor='middle'>kopan</text><text class='c-yazi' x='68.6' y='54' font-size='12' text-anchor='middle'>hangi çocuk?</text><rect class='c-dolu' x='116.2' y='8' width='89.6' height='30' rx='5'/><text class='c-yazi' x='161' y='28' font-size='15' text-anchor='middle'>ağlayarak</text><text class='c-yazi' x='161' y='54' font-size='12' text-anchor='middle'>nasıl gitti?</text><rect class='c-dolu3' x='211.8' y='8' width='81.2' height='30' rx='5'/><text class='c-yazi' x='252.4' y='28' font-size='15' text-anchor='middle'>istemeye</text><text class='c-yazi' x='252.4' y='54' font-size='12' text-anchor='middle'>neye gitti?</text><rect class='c-cizgi' x='132' y='64' width='56' height='30' rx='5'/><text class='c-yazi' x='160' y='84' font-size='15' text-anchor='middle'>gitti</text><text class='c-yazi' x='160' y='110' font-size='12' text-anchor='middle'>yüklem</text></svg>"
+    },
+    {
+     "yaz": "Kopan: sıfat-fiil. Ağlayarak: zarf-fiil. İstemeye: isim-fiil. Üç türü de bulduk."
+    }
+   ],
+   "soru": {
+    "kok": "“Gülümseyen kadın beklemeyi bıraktı.” cümlesindeki fiilimsiler sırasıyla hangi türdendir?",
+    "sik": [
+     "isim-fiil, sıfat-fiil",
+     "sıfat-fiil, zarf-fiil",
+     "sıfat-fiil, isim-fiil"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Sıra ters. İlk fiilimsi “gülümseyen”: hangi kadın?",
+     "“Beklemeyi” zaman ya da nasıl demiyor. Neyi bıraktığını söylüyor.",
+     null
+    ],
+    "evet": "Evet: hangi kadın? Gülümseyen. Neyi bıraktı? Beklemeyi."
+   },
+   "yine": [
+    {
+     "yaz": "Kendine küçük bir tablo çiz. Fiilimsiyi yaz, yanına sorusunu, onun yanına türünü.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-cizgi' x='15' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='60' y='26.5' font-size='14' text-anchor='middle'>çalan</text><rect class='c-cizgi' x='105' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='155' y='26.5' font-size='14' text-anchor='middle'>hangi?</text><rect class='c-cizgi' x='205' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='255' y='26.5' font-size='14' text-anchor='middle'>sıfat-fiil</text><rect class='c-cizgi' x='15' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='60' y='56.5' font-size='14' text-anchor='middle'>bırakıp</text><rect class='c-cizgi' x='105' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='155' y='56.5' font-size='14' text-anchor='middle'>önce, sonra</text><rect class='c-cizgi' x='205' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='255' y='56.5' font-size='14' text-anchor='middle'>zarf-fiil</text><rect class='c-cizgi' x='15' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='60' y='86.5' font-size='14' text-anchor='middle'>görmeye</text><rect class='c-cizgi' x='105' y='66' width='100' height='30' rx='0'/><text class='c-yazi' x='155' y='86.5' font-size='14' text-anchor='middle'>neye?</text><rect class='c-cizgi' x='205' y='66' width='100' height='30' rx='0'/><text class='c-yazi' x='255' y='86.5' font-size='14' text-anchor='middle'>isim-fiil</text></svg>"
+    },
+    {
+     "yaz": "Bu tablo şu cümleden: “Kapıyı çalan postacı mektubu bırakıp bizi görmeye geldi.”"
+    }
+   ],
+   "soru2": {
+    "kok": "“Yağmur dinince balkona çıkıp havayı kokladı.” cümlesindeki iki fiilimsinin türü nedir?",
+    "sik": [
+     "ikisi de isim-fiil",
+     "ikisi de sıfat-fiil",
+     "ikisi de zarf-fiil"
+    ],
+    "dogru": 2,
+    "neden": [
+     "“Neyi?” diye sor: havayı. Dinince ve çıkıp bir işin adı değil.",
+     "“Hangi?” diye sor. Dinince ve çıkıp bir adı tarif etmiyor.",
+     null
+    ],
+    "evet": "Evet: ne zaman? Dinince. “Çıkıp” iki işi bağlıyor."
+   }
+  },
+  {
+   "bolum": "Hepsi birlikte",
+   "baslik": "İki cümleyi tek cümle yapmak",
+   "adim": [
+    {
+     "yaz": "Sınavda bazen iki kısa cümle verilir. “Bunları fiilimsiyle birleştir” denir."
+    },
+    {
+     "yaz": "“Zil çaldı. Çocuklar çıktı.” İki yüklem var. Birini fiilimsiye çevireceğiz, öteki yüklem kalacak."
+    },
+    {
+     "yaz": "Hangi iş önce olmuş? Zilin çalması.",
+     "satir": [
+      "çaldı → çalınca",
+      "Zil çalınca çocuklar çıktı.",
+      "tek yüklem kaldı: çıktı"
+     ]
+    },
+    {
+     "yaz": "İstenen türe göre ek değişir.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='10' y='6' width='95' height='30' rx='0'/><text class='c-yazi' x='57.5' y='26.5' font-size='14' text-anchor='middle'>istenen</text><rect class='c-dolu' x='105' y='6' width='205' height='30' rx='0'/><text class='c-yazi' x='207.5' y='26.5' font-size='14' text-anchor='middle'>cümle</text><rect class='c-cizgi' x='10' y='36' width='95' height='30' rx='0'/><text class='c-yazi' x='57.5' y='56.5' font-size='14' text-anchor='middle'>zarf-fiil</text><rect class='c-cizgi' x='105' y='36' width='205' height='30' rx='0'/><text class='c-yazi' x='207.5' y='56.5' font-size='14' text-anchor='middle'>Zil çalınca çıktılar.</text><rect class='c-cizgi' x='10' y='66' width='95' height='30' rx='0'/><text class='c-yazi' x='57.5' y='86.5' font-size='14' text-anchor='middle'>sıfat-fiil</text><rect class='c-cizgi' x='105' y='66' width='205' height='30' rx='0'/><text class='c-yazi' x='207.5' y='86.5' font-size='14' text-anchor='middle'>Çalan zili duyduk.</text><rect class='c-cizgi' x='10' y='96' width='95' height='30' rx='0'/><text class='c-yazi' x='57.5' y='116.5' font-size='14' text-anchor='middle'>isim-fiil</text><rect class='c-cizgi' x='105' y='96' width='205' height='30' rx='0'/><text class='c-yazi' x='207.5' y='116.5' font-size='14' text-anchor='middle'>Zilin çalmasını bekledik.</text></svg>"
+    },
+    {
+     "yaz": "İki şeyi kontrol et: **Anlam** aynı kaldı mı? İstenen **tür** mü oldu? “Zil çaldı ve çocuklar çıktı.” dersen fiilimsi yok, yalnız “ve” koymuş olursun."
+    },
+    {
+     "yaz": "Birlikte: “Ali kapıyı açtı. Ali dışarı baktı.” Zarf-fiille birleştir.",
+     "satir": [
+      "aynı kişi, arka arkaya iki iş: -ıp uyar",
+      "açtı → açıp",
+      "Ali kapıyı açıp dışarı baktı."
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "“Kar yağdı. Yollar kapandı.” cümleleri zarf-fiille nasıl birleşir?",
+    "sik": [
+     "Kar yağdı ve yollar kapandı.",
+     "Kar yağınca yollar kapandı.",
+     "Yağan kar yolları kapattı."
+    ],
+    "dogru": 1,
+    "neden": [
+     "Burada iki yüklem duruyor, araya “ve” gelmiş. Fiilimsi yok.",
+     null,
+     "“Yağan” hangi kar olduğunu söylüyor: sıfat-fiil. İstenen zarf-fiil."
+    ],
+    "evet": "Evet: “yağınca” zarf-fiil, tek yüklem “kapandı”."
+   },
+   "yine": [
+    {
+     "yaz": "İki vagonu bağladığını düşün. Yüklem olarak yalnız biri kalacak. Ötekinin sonuna bağlantı eki takılacak: -ınca, -ıp, -arak, -ken.",
+     "sekil": "<svg viewBox='0 0 320 66'><rect class='c-dolu' x='79' y='8' width='72.8' height='30' rx='5'/><text class='c-yazi' x='115.4' y='28' font-size='15' text-anchor='middle'>yağınca</text><text class='c-yazi' x='115.4' y='54' font-size='12' text-anchor='middle'>bağlantı</text><rect class='c-cizgi' x='157.8' y='8' width='83.2' height='30' rx='5'/><text class='c-yazi' x='199.4' y='28' font-size='15' text-anchor='middle'>kapandı</text><text class='c-yazi' x='199.4' y='54' font-size='12' text-anchor='middle'>yüklem kaldı</text></svg>"
+    },
+    {
+     "yaz": "Bağladıktan sonra yüklemleri say. Bir taneyse doğru yoldasın."
+    }
+   ],
+   "soru2": {
+    "kok": "“Çocuk güldü. Çocuk el salladı.” cümleleri zarf-fiille nasıl birleşir?",
+    "sik": [
+     "Çocuk gülerek el salladı.",
+     "Gülen çocuk el salladı.",
+     "Çocuk güldü, el salladı."
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "“Gülen” hangi çocuk olduğunu söylüyor: sıfat-fiil. İstenen zarf-fiil.",
+     "İki yüklem de duruyor. Fiilimsi yok."
+    ],
+    "evet": "Evet: nasıl salladı? Gülerek. Tek yüklem kaldı."
+   }
+  },
+  {
+   "bolum": "Hepsi birlikte",
+   "baslik": "Paragrafta fiilimsi saymak",
+   "adim": [
+    {
+     "yaz": "Sınavda çoğu zaman bir paragraf verilir, “Kaç tane var?” denir. Telaş yok. **Cümle cümle** gideceksin."
+    },
+    {
+     "yaz": "Paragrafımız: “Esen rüzgâr çadırı salladı. Ateşi yakmayı ablam denedi. Kibrit ıslanınca hepimiz sustuk. Babam, ‘Üzülme!’ dedi.”"
+    },
+    {
+     "yaz": "1. ve 2. cümle.",
+     "satir": [
+      "yüklem: salladı. Kalan: esen",
+      "hangi rüzgâr? esen → sıfat-fiil",
+      "yüklem: denedi. Kalan: yakmayı",
+      "neyi? yakmayı → isim-fiil"
+     ]
+    },
+    {
+     "yaz": "3. ve 4. cümle.",
+     "satir": [
+      "yüklem: sustuk. Kalan: ıslanınca",
+      "ne zaman? ıslanınca → zarf-fiil",
+      "“Üzülme!” yapma diyor: yüklem",
+      "“dedi” de yüklem. Fiilimsi yok"
+     ]
+    },
+    {
+     "yaz": "Bulduklarını hemen tabloya at, yoksa unutursun.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-dolu' x='17.5' y='6' width='95' height='30' rx='0'/><text class='c-yazi' x='65' y='26.5' font-size='14' text-anchor='middle'>isim-fiil</text><rect class='c-dolu' x='112.5' y='6' width='95' height='30' rx='0'/><text class='c-yazi' x='160' y='26.5' font-size='14' text-anchor='middle'>sıfat-fiil</text><rect class='c-dolu' x='207.5' y='6' width='95' height='30' rx='0'/><text class='c-yazi' x='255' y='26.5' font-size='14' text-anchor='middle'>zarf-fiil</text><rect class='c-cizgi' x='17.5' y='36' width='95' height='30' rx='0'/><text class='c-yazi' x='65' y='56.5' font-size='14' text-anchor='middle'>yakmayı</text><rect class='c-cizgi' x='112.5' y='36' width='95' height='30' rx='0'/><text class='c-yazi' x='160' y='56.5' font-size='14' text-anchor='middle'>esen</text><rect class='c-cizgi' x='207.5' y='36' width='95' height='30' rx='0'/><text class='c-yazi' x='255' y='56.5' font-size='14' text-anchor='middle'>ıslanınca</text><rect class='c-cizgi' x='17.5' y='66' width='95' height='30' rx='0'/><text class='c-yazi' x='65' y='86.5' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='112.5' y='66' width='95' height='30' rx='0'/><text class='c-yazi' x='160' y='86.5' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='207.5' y='66' width='95' height='30' rx='0'/><text class='c-yazi' x='255' y='86.5' font-size='14' text-anchor='middle'>1</text></svg>"
+    },
+    {
+     "yaz": "En çok kaçan yer burası: -ma eki alan “Üzülme!” ile cümle sonundaki “-maz, -miş, -ecek” sözleri. Bunları sayıma alma."
+    }
+   ],
+   "soru": {
+    "kok": "“Düşen yapraklar yolu örttü. Dedem süpürmeye başladı. Rüzgâr yine esecek.” Burada kaç fiilimsi vardır?",
     "sik": [
      "1",
      "2",
@@ -496,32 +1875,120 @@
     ],
     "dogru": 1,
     "neden": [
-     "“Dinince”yi de “çıkıp”ı da say. İkisinin de içinde fiil var, ikisi de çekimli değil.",
+     "İkinci cümleye de bak: neye başladı?",
      null,
-     "“Çekti” çekimli fiil, sayılmaz. “Koku” burada bir ad."
+     "“Esecek” cümleyi tamamlıyor, yüklem. Onu sayma."
     ],
-    "evet": "Evet: dinince ve çıkıp. İkisi de zarf-fiil."
+    "evet": "Evet: düşen ve süpürmeye. “Esecek” yüklem."
    },
    "yine": [
     {
-     "yaz": "Acele etme, tek tek yürü. “Kapıyı çalan postacı mektubu bırakıp gitti.” Gitti: çekimli, ayır. Çalan: fiil var → hangi postacı? Bırakıp: fiil var → nasıl gitti?",
-     "sekil": "<svg viewBox='0 0 320 66'><rect class='c-dolu2' x='54.6' y='8' width='70' height='30' rx='5'/><text class='c-yazi' x='89.6' y='28' font-size='15' text-anchor='middle'>çalan</text><text class='c-yazi' x='89.6' y='54' font-size='12' text-anchor='middle'>sıfat-fiil</text><rect class='c-dolu' x='130.6' y='8' width='72.8' height='30' rx='5'/><text class='c-yazi' x='167' y='28' font-size='15' text-anchor='middle'>bırakıp</text><text class='c-yazi' x='167' y='54' font-size='12' text-anchor='middle'>zarf-fiil</text><rect class='c-cizgi' x='209.4' y='8' width='56' height='30' rx='5'/><text class='c-yazi' x='237.4' y='28' font-size='15' text-anchor='middle'>gitti</text><text class='c-yazi' x='237.4' y='54' font-size='12' text-anchor='middle'>yüklem</text></svg>"
+     "yaz": "Her cümlenin sonundaki noktayı bir durak say. Durağa gelmeden öteki cümleye geçme."
+    },
+    {
+     "yaz": "Tek cümle için yapacağın iş kısa.",
+     "satir": [
+      "yüklemi çiz",
+      "kalan fiilleri bul",
+      "soruyu sor, tabloya yaz"
+     ]
     }
    ],
    "soru2": {
-    "kok": "“Gülümseyen kadın beklemeyi bıraktı.” cümlesindeki fiilimsiler sırasıyla hangi türdendir?",
+    "kok": "“Koşma, düşersin! Islanan taşlar kaygan. Tutunarak in.” Burada kaç fiilimsi vardır?",
     "sik": [
-     "sıfat-fiil, isim-fiil",
-     "isim-fiil, sıfat-fiil",
-     "sıfat-fiil, zarf-fiil"
+     "1",
+     "2",
+     "3"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Üçüncü cümleye de bak: nasıl in?",
+     null,
+     "“Koşma” sözünden -ma’yı at: “Koş.” Oldu. Demek ki yüklem, sayılmaz."
+    ],
+    "evet": "Evet: ıslanan ve tutunarak. “Koşma” yapma diyor."
+   }
+  },
+  {
+   "bolum": "Hepsi birlikte",
+   "baslik": "Soruya nereden başlarım?",
+   "adim": [
+    {
+     "yaz": "Son iş: sınavdaki gibi bir soruyu baştan sona birlikte çözelim."
+    },
+    {
+     "yaz": "Efe defterine dört not yazdı. (I) Bu çeşme yazın kurumaz. (II) Kurumayan boya elime bulaştı. (III) Köye yarın yağmur gelecek. (IV) Bardakta içecek kaldı. Hangisinde fiilimsi var?"
+    },
+    {
+     "yaz": "**Önce soruyu oku.** Aranan şey fiilimsi. Şimdi her cümlenin yüklemini bul.",
+     "satir": [
+      "I: kurumaz",
+      "II: bulaştı",
+      "III: gelecek",
+      "IV: kaldı"
+     ]
+    },
+    {
+     "yaz": "Yüklem dışında, içinde fiil olan söz kaldı mı?",
+     "satir": [
+      "I: kalmadı",
+      "II: kurumayan",
+      "III: kalmadı",
+      "IV: içecek"
+     ]
+    },
+    {
+     "yaz": "İki aday var: kurumayan, içecek.",
+     "satir": [
+      "içecek: bardaktaki şey, kalıcı isim, ele",
+      "kurumayan: hangi boya? sıfat-fiil",
+      "cevap: II"
+     ]
+    },
+    {
+     "yaz": "Kısaca: soruyu oku, yüklemi ayır, eşya adını ele, soruyu sor. Dört adımın hepsi bu.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-cizgi' x='45' y='6' width='40' height='30' rx='0'/><text class='c-yazi' x='65' y='26.5' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='85' y='6' width='190' height='30' rx='0'/><text class='c-yazi' x='180' y='26.5' font-size='14' text-anchor='middle'>soruyu oku</text><rect class='c-cizgi' x='45' y='36' width='40' height='30' rx='0'/><text class='c-yazi' x='65' y='56.5' font-size='14' text-anchor='middle'>2</text><rect class='c-cizgi' x='85' y='36' width='190' height='30' rx='0'/><text class='c-yazi' x='180' y='56.5' font-size='14' text-anchor='middle'>yüklemi ayır</text><rect class='c-cizgi' x='45' y='66' width='40' height='30' rx='0'/><text class='c-yazi' x='65' y='86.5' font-size='14' text-anchor='middle'>3</text><rect class='c-cizgi' x='85' y='66' width='190' height='30' rx='0'/><text class='c-yazi' x='180' y='86.5' font-size='14' text-anchor='middle'>eşya adını ele</text><rect class='c-cizgi' x='45' y='96' width='40' height='30' rx='0'/><text class='c-yazi' x='65' y='116.5' font-size='14' text-anchor='middle'>4</text><rect class='c-cizgi' x='85' y='96' width='190' height='30' rx='0'/><text class='c-yazi' x='180' y='116.5' font-size='14' text-anchor='middle'>hangi, neyi, nasıl?</text></svg>"
+    }
+   ],
+   "soru": {
+    "kok": "Hangi cümlede fiilimsi vardır?",
+    "sik": [
+     "Ateş sabaha kadar sönmez.",
+     "Sönen ateşi yeniden yaktı.",
+     "Ateşi çakmakla yaktı."
+    ],
+    "dogru": 1,
+    "neden": [
+     "Tek fiil “sönmez”, o da yüklem. Arkasında ad değil nokta var.",
+     null,
+     "“Çakmak” burada bir alet. “Yaktı” yüklem. Kalan fiil yok."
+    ],
+    "evet": "Evet: hangi ateş? Sönen. Yüklem “yaktı”."
+   },
+   "yine": [
+    {
+     "yaz": "Dedektif gibi çalış. Önce herkesi şüpheli say, sonra temize çıkanları gönder. Yüklem gider, eşya adı gider."
+    },
+    {
+     "yaz": "Odada kalan söz senin fiilimsindir. Ona üç soruyu sor, türünü de öğrenirsin.",
+     "sekil": "<svg viewBox='0 0 320 66'><text class='c-yazi' x='68.6' y='28' font-size='15' text-anchor='middle'>yüklem</text><text class='c-yazi' x='68.6' y='54' font-size='12' text-anchor='middle'>gitti</text><text class='c-yazi' x='147.4' y='28' font-size='15' text-anchor='middle'>eşya adı</text><text class='c-yazi' x='147.4' y='54' font-size='12' text-anchor='middle'>gitti</text><rect class='c-dolu2' x='194' y='8' width='89.6' height='30' rx='5'/><text class='c-yazi' x='238.8' y='28' font-size='15' text-anchor='middle'>kalan söz</text><text class='c-yazi' x='238.8' y='54' font-size='12' text-anchor='middle'>fiilimsi</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "“Acele etme, dolmayı yerken konuşuruz.” cümlesinde kaç fiilimsi vardır?",
+    "sik": [
+     "1",
+     "2",
+     "3"
     ],
     "dogru": 0,
     "neden": [
      null,
-     "Soruları sor: hangi kadın? Neyi bıraktı?",
-     "“Beklemeyi” ne zaman ya da nasıl demiyor; neyi bıraktığını söylüyor."
+     "“Etme” yapma diyor, “dolma” bir yemek. İkisini de ele, ne kaldı?",
+     "Yüklemleri ve eşya adını çıkarmadan saymışsın. Tek tek ele."
     ],
-    "evet": "Evet: hangi kadın? Gülümseyen. Neyi bıraktı? Beklemeyi."
+    "evet": "Evet: yalnız “yerken”: ne zaman konuşuruz?"
    }
   }
  ]

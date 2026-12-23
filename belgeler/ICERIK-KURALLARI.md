@@ -85,7 +85,7 @@ Dört gözlü incelemeden çıkan kurallar:
 - Kural önce verilmez: açıp yazılır, sayılır, kural sonunda çıkar.
 - Her parçada kâğıtta satır satır birlikte çözülen örnek (`satir`) olur; satır atlanmaz.
 - Kısa yolun ne zaman çalışmadığı aynı parçada söylenir.
-- Parça sayısı serbesttir (5-32), `bolum` ile kümelenir.
+- Parça sayısı serbesttir (5-36), `bolum` ile kümelenir.
 
 ### Geçme kuralı (sürüm 0.7)
 - Basamak: 3 soruda 2 doğru. İki turda olmazsa bir alt basamağa dönülür; geçmeden ilerlenmez.

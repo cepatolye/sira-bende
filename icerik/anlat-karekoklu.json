@@ -1,0 +1,2320 @@
+{
+ "konu": "karekoklu",
+ "parca": [
+  {
+   "bolum": "Karekök ne demek?",
+   "baslik": "Kare ve alanı",
+   "adim": [
+    {
+     "yaz": "Karekök, kareyle ilgili bir konu. Önce kareyi hatırlayalım: dört kenarı da **eşit** olan şekil."
+    },
+    {
+     "yaz": "Kenarı 3 cm olan bir kareyi 1 cm’lik küçük karelere böl. 3 sıra var, her sırada 3 kare.",
+     "sekil": "<svg viewBox='0 0 320 116'><rect class='c-dolu' x='121' y='8' width='26' height='26' rx='0'/><rect class='c-dolu' x='121' y='34' width='26' height='26' rx='0'/><rect class='c-dolu' x='121' y='60' width='26' height='26' rx='0'/><rect class='c-dolu' x='147' y='8' width='26' height='26' rx='0'/><rect class='c-dolu' x='147' y='34' width='26' height='26' rx='0'/><rect class='c-dolu' x='147' y='60' width='26' height='26' rx='0'/><rect class='c-dolu' x='173' y='8' width='26' height='26' rx='0'/><rect class='c-dolu' x='173' y='34' width='26' height='26' rx='0'/><rect class='c-dolu' x='173' y='60' width='26' height='26' rx='0'/><text class='c-yazi' x='160' y='106' font-size='14' text-anchor='middle'>3 × 3 = 9</text></svg>"
+    },
+    {
+     "yaz": "İçinde kaç küçük kare varsa **alanı** odur: 3 × 3 = 9. Buna 9 santimetrekare denir, 9 cm² diye yazılır."
+    },
+    {
+     "yaz": "Demek ki karenin alanı, **kenarın kendisiyle çarpımıdır**."
+    },
+    {
+     "yaz": "Birlikte: kenarı 5 cm olan karenin alanı?",
+     "satir": [
+      "kenar × kenar",
+      "5 × 5 = 25",
+      "alan 25 cm²"
+     ]
+    },
+    {
+     "yaz": "Bir sayıyı kendisiyle çarpmaya **karesini almak** denir. 5’in karesi 25’tir, kısaca 5^{2} = 25. Üstteki 2, “iki tane 5 çarp” demek."
+    }
+   ],
+   "soru": {
+    "kok": "Kenarı 6 cm olan karenin alanı kaç cm²’dir?",
+    "sik": [
+     "12",
+     "24",
+     "36"
+    ],
+    "dogru": 2,
+    "neden": [
+     "6 ile 2 çarpılmış. Kare için 6’yı kendisiyle çarp.",
+     "Dört kenar toplanmış. O **çevre**, yani etrafı. Alan içidir.",
+     null
+    ],
+    "evet": "Evet: 6 × 6 = 36."
+   },
+   "yine": [
+    {
+     "yaz": "Kareli defterde kenarı 4 kare olan bir kare çiz, içini say. 4 sıra, her sırada 4: toplam 16.",
+     "sekil": "<svg viewBox='0 0 320 126'><rect class='c-dolu' x='116' y='8' width='22' height='22' rx='0'/><rect class='c-dolu' x='116' y='30' width='22' height='22' rx='0'/><rect class='c-dolu' x='116' y='52' width='22' height='22' rx='0'/><rect class='c-dolu' x='116' y='74' width='22' height='22' rx='0'/><rect class='c-dolu' x='138' y='8' width='22' height='22' rx='0'/><rect class='c-dolu' x='138' y='30' width='22' height='22' rx='0'/><rect class='c-dolu' x='138' y='52' width='22' height='22' rx='0'/><rect class='c-dolu' x='138' y='74' width='22' height='22' rx='0'/><rect class='c-dolu' x='160' y='8' width='22' height='22' rx='0'/><rect class='c-dolu' x='160' y='30' width='22' height='22' rx='0'/><rect class='c-dolu' x='160' y='52' width='22' height='22' rx='0'/><rect class='c-dolu' x='160' y='74' width='22' height='22' rx='0'/><rect class='c-dolu' x='182' y='8' width='22' height='22' rx='0'/><rect class='c-dolu' x='182' y='30' width='22' height='22' rx='0'/><rect class='c-dolu' x='182' y='52' width='22' height='22' rx='0'/><rect class='c-dolu' x='182' y='74' width='22' height='22' rx='0'/><text class='c-yazi' x='160' y='116' font-size='14' text-anchor='middle'>4 × 4 = 16</text></svg>"
+    },
+    {
+     "yaz": "Etrafında yürürsen 4 + 4 + 4 + 4 yaparsın. İçini boyarsan 4 × 4 kare boyarsın. Alan boyadığın yer."
+    }
+   ],
+   "soru2": {
+    "kok": "8’in karesi kaçtır?",
+    "sik": [
+     "64",
+     "16",
+     "32"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "8 ile 2 çarpılmış. İki tane 8’i çarp.",
+     "8 ile 4 çarpılmış. O, karenin çevresi olurdu."
+    ],
+    "evet": "Evet: 8 × 8 = 64."
+   }
+  },
+  {
+   "bolum": "Karekök ne demek?",
+   "baslik": "Tam kare sayılar",
+   "adim": [
+    {
+     "yaz": "Kenarı 1, 2, 3, 4 olan kareleri yan yana koyalım.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-dolu' x='23' y='56' width='16' height='16' rx='0'/><text class='c-yazi' x='31' y='92' font-size='14' text-anchor='middle'>1 × 1 = 1</text><rect class='c-dolu' x='77' y='40' width='16' height='16' rx='0'/><rect class='c-dolu' x='77' y='56' width='16' height='16' rx='0'/><rect class='c-dolu' x='93' y='40' width='16' height='16' rx='0'/><rect class='c-dolu' x='93' y='56' width='16' height='16' rx='0'/><text class='c-yazi' x='93' y='92' font-size='14' text-anchor='middle'>2 × 2 = 4</text><rect class='c-dolu' x='147' y='24' width='16' height='16' rx='0'/><rect class='c-dolu' x='147' y='40' width='16' height='16' rx='0'/><rect class='c-dolu' x='147' y='56' width='16' height='16' rx='0'/><rect class='c-dolu' x='163' y='24' width='16' height='16' rx='0'/><rect class='c-dolu' x='163' y='40' width='16' height='16' rx='0'/><rect class='c-dolu' x='163' y='56' width='16' height='16' rx='0'/><rect class='c-dolu' x='179' y='24' width='16' height='16' rx='0'/><rect class='c-dolu' x='179' y='40' width='16' height='16' rx='0'/><rect class='c-dolu' x='179' y='56' width='16' height='16' rx='0'/><text class='c-yazi' x='171' y='92' font-size='14' text-anchor='middle'>3 × 3 = 9</text><rect class='c-dolu' x='233' y='8' width='16' height='16' rx='0'/><rect class='c-dolu' x='233' y='24' width='16' height='16' rx='0'/><rect class='c-dolu' x='233' y='40' width='16' height='16' rx='0'/><rect class='c-dolu' x='233' y='56' width='16' height='16' rx='0'/><rect class='c-dolu' x='249' y='8' width='16' height='16' rx='0'/><rect class='c-dolu' x='249' y='24' width='16' height='16' rx='0'/><rect class='c-dolu' x='249' y='40' width='16' height='16' rx='0'/><rect class='c-dolu' x='249' y='56' width='16' height='16' rx='0'/><rect class='c-dolu' x='265' y='8' width='16' height='16' rx='0'/><rect class='c-dolu' x='265' y='24' width='16' height='16' rx='0'/><rect class='c-dolu' x='265' y='40' width='16' height='16' rx='0'/><rect class='c-dolu' x='265' y='56' width='16' height='16' rx='0'/><rect class='c-dolu' x='281' y='8' width='16' height='16' rx='0'/><rect class='c-dolu' x='281' y='24' width='16' height='16' rx='0'/><rect class='c-dolu' x='281' y='40' width='16' height='16' rx='0'/><rect class='c-dolu' x='281' y='56' width='16' height='16' rx='0'/><text class='c-yazi' x='265' y='92' font-size='14' text-anchor='middle'>4 × 4 = 16</text></svg>"
+    },
+    {
+     "yaz": "Alanları 1, 4, 9, 16 çıktı. Bir doğal sayının karesi olan bu sayılara **tam kare** denir. Doğal sayı, 0, 1, 2, 3 diye giden sayılardır."
+    },
+    {
+     "yaz": "10 tam kare mi? 3 × 3 = 9, 4 × 4 = 16. Arada 10 yok. Demek ki tam kare **değil**."
+    },
+    {
+     "yaz": "İlk on beşi çok lazım olacak. Bir kâğıda yazıp yanında tut.",
+     "sekil": "<svg viewBox='0 0 320 162'><rect class='c-cizgi' x='17.5' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='62.5' y='26.5' font-size='14' text-anchor='middle'>1 → 1</text><rect class='c-cizgi' x='107.5' y='6' width='95' height='30' rx='0'/><text class='c-yazi' x='155' y='26.5' font-size='14' text-anchor='middle'>6 → 36</text><rect class='c-cizgi' x='202.5' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='252.5' y='26.5' font-size='14' text-anchor='middle'>11 → 121</text><rect class='c-cizgi' x='17.5' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='62.5' y='56.5' font-size='14' text-anchor='middle'>2 → 4</text><rect class='c-cizgi' x='107.5' y='36' width='95' height='30' rx='0'/><text class='c-yazi' x='155' y='56.5' font-size='14' text-anchor='middle'>7 → 49</text><rect class='c-cizgi' x='202.5' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='252.5' y='56.5' font-size='14' text-anchor='middle'>12 → 144</text><rect class='c-cizgi' x='17.5' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='62.5' y='86.5' font-size='14' text-anchor='middle'>3 → 9</text><rect class='c-cizgi' x='107.5' y='66' width='95' height='30' rx='0'/><text class='c-yazi' x='155' y='86.5' font-size='14' text-anchor='middle'>8 → 64</text><rect class='c-cizgi' x='202.5' y='66' width='100' height='30' rx='0'/><text class='c-yazi' x='252.5' y='86.5' font-size='14' text-anchor='middle'>13 → 169</text><rect class='c-cizgi' x='17.5' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='62.5' y='116.5' font-size='14' text-anchor='middle'>4 → 16</text><rect class='c-cizgi' x='107.5' y='96' width='95' height='30' rx='0'/><text class='c-yazi' x='155' y='116.5' font-size='14' text-anchor='middle'>9 → 81</text><rect class='c-cizgi' x='202.5' y='96' width='100' height='30' rx='0'/><text class='c-yazi' x='252.5' y='116.5' font-size='14' text-anchor='middle'>14 → 196</text><rect class='c-cizgi' x='17.5' y='126' width='90' height='30' rx='0'/><text class='c-yazi' x='62.5' y='146.5' font-size='14' text-anchor='middle'>5 → 25</text><rect class='c-cizgi' x='107.5' y='126' width='95' height='30' rx='0'/><text class='c-yazi' x='155' y='146.5' font-size='14' text-anchor='middle'>10 → 100</text><rect class='c-cizgi' x='202.5' y='126' width='100' height='30' rx='0'/><text class='c-yazi' x='252.5' y='146.5' font-size='14' text-anchor='middle'>15 → 225</text></svg>"
+    },
+    {
+     "yaz": "20 ile 50 arasında kaç tam kare var? Sırayla yaz.",
+     "satir": [
+      "4 × 4 = 16: küçük kaldı",
+      "25, 36, 49: üçü de arada",
+      "8 × 8 = 64: büyük",
+      "3 tane"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Hangisi tam karedir?",
+    "sik": [
+     "48",
+     "81",
+     "20"
+    ],
+    "dogru": 1,
+    "neden": [
+     "7 × 7 = 49. 48 onun bir eksiği, tam kare değil.",
+     null,
+     "4 × 4 = 16, 5 × 5 = 25. 20 arada kalıyor."
+    ],
+    "evet": "Evet: 9 × 9 = 81."
+   },
+   "yine": [
+    {
+     "yaz": "Elinde o kadar küçük kare olsun. Hepsini kullanıp büyük bir kare dizebiliyorsan sayı tam karedir. 12 kareyle dene: 3 × 3 yaparsın, 3 kare artar.",
+     "sekil": "<svg viewBox='0 0 320 110'><rect class='c-dolu' x='124' y='8' width='24' height='24' rx='0'/><rect class='c-dolu' x='124' y='32' width='24' height='24' rx='0'/><rect class='c-dolu' x='124' y='56' width='24' height='24' rx='0'/><rect class='c-dolu' x='148' y='8' width='24' height='24' rx='0'/><rect class='c-dolu' x='148' y='32' width='24' height='24' rx='0'/><rect class='c-dolu' x='148' y='56' width='24' height='24' rx='0'/><rect class='c-dolu' x='172' y='8' width='24' height='24' rx='0'/><rect class='c-dolu' x='172' y='32' width='24' height='24' rx='0'/><rect class='c-dolu' x='172' y='56' width='24' height='24' rx='0'/><text class='c-yazi' x='160' y='100' font-size='14' text-anchor='middle'>3 × 3 = 9</text></svg>"
+    },
+    {
+     "yaz": "16 kareyle 4 × 4 olur, hiç artmaz."
+    }
+   ],
+   "soru2": {
+    "kok": "50 ile 130 arasında kaç tam kare vardır?",
+    "sik": [
+     "4",
+     "5",
+     "3"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "49 da sayılmış olabilir. O 50’den küçük.",
+     "Listede 64’ten başla, 121’de dur ve say."
+    ],
+    "evet": "Evet: 64, 81, 100, 121."
+   }
+  },
+  {
+   "bolum": "Karekök ne demek?",
+   "baslik": "Alandan kenara dönmek: karekök",
+   "adim": [
+    {
+     "yaz": "Şimdi işi tersine çeviriyoruz. Kareli bir bahçenin **alanı** 49 m². Bir **kenarı** kaç metre?",
+     "sekil": "<svg viewBox='0 0 320 128'><rect class='c-dolu' x='115' y='8' width='90' height='90' rx='0'/><text class='c-yazi' x='160' y='58' font-size='14' text-anchor='middle'>alan 49</text><text class='c-yazi' x='160' y='118' font-size='14' text-anchor='middle'>kenar ?</text></svg>"
+    },
+    {
+     "yaz": "“Hangi sayıyı kendisiyle çarparsam 49 eder?” diye sor.",
+     "satir": [
+      "6 × 6 = 36: küçük",
+      "7 × 7 = 49: tam",
+      "kenar 7 metre"
+     ]
+    },
+    {
+     "yaz": "Alandan kenara dönmeye **karekök almak** denir. İşareti √. Şöyle yazılır: √{49} = 7"
+    },
+    {
+     "yaz": "√{49}, “karekök 49” diye okunur. Anlamı: **alanı 49 olan karenin kenarı**."
+    },
+    {
+     "yaz": "Birlikte: √{100} kaç?",
+     "satir": [
+      "hangi sayının karesi 100?",
+      "10 × 10 = 100",
+      "√{100} = 10"
+     ]
+    },
+    {
+     "yaz": "Kareyi almak ile karekök almak birbirinin tersidir.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-cizgi' x='15' y='6' width='85' height='30' rx='0'/><text class='c-yazi' x='57.5' y='26.5' font-size='14' text-anchor='middle'>kenar 7</text><rect class='c-cizgi' x='100' y='6' width='120' height='30' rx='0'/><text class='c-yazi' x='160' y='26.5' font-size='14' text-anchor='middle'>→ karesi →</text><rect class='c-cizgi' x='220' y='6' width='85' height='30' rx='0'/><text class='c-yazi' x='262.5' y='26.5' font-size='14' text-anchor='middle'>alan 49</text><rect class='c-cizgi' x='15' y='36' width='85' height='30' rx='0'/><text class='c-yazi' x='57.5' y='56.5' font-size='14' text-anchor='middle'>alan 49</text><rect class='c-cizgi' x='100' y='36' width='120' height='30' rx='0'/><text class='c-yazi' x='160' y='56.5' font-size='14' text-anchor='middle'>→ karekökü →</text><rect class='c-cizgi' x='220' y='36' width='85' height='30' rx='0'/><text class='c-yazi' x='262.5' y='56.5' font-size='14' text-anchor='middle'>kenar 7</text></svg>"
+    }
+   ],
+   "soru": {
+    "kok": "√{64} kaçtır?",
+    "sik": [
+     "32",
+     "8",
+     "16"
+    ],
+    "dogru": 1,
+    "neden": [
+     "64 ikiye bölünmüş. Kendisiyle çarpınca 64 eden sayıyı ara.",
+     null,
+     "64 dörde bölünmüş. Kendisiyle çarpınca 64 eden sayıyı ara."
+    ],
+    "evet": "Evet: 8 × 8 = 64."
+   },
+   "yine": [
+    {
+     "yaz": "√ işaretini bir soru gibi oku: “Karesi ne olan sayı?” √{36} görünce “Kimin karesi 36?” de."
+    },
+    {
+     "yaz": "Listende sağdaki sayıyı bul, solundakini oku. 36’nın solunda 6 yazıyor."
+    }
+   ],
+   "soru2": {
+    "kok": "Alanı 144 cm² olan karenin kenarı kaç cm’dir?",
+    "sik": [
+     "72",
+     "36",
+     "12"
+    ],
+    "dogru": 2,
+    "neden": [
+     "144 ikiye bölünmüş. Kenar × kenar 144 etmeli.",
+     "144 dörde bölünmüş. O, çevresi 144 olan karenin kenarı olurdu.",
+     null
+    ],
+    "evet": "Evet: 12 × 12 = 144."
+   }
+  },
+  {
+   "bolum": "Karekök ne demek?",
+   "baslik": "Karekök, yarısı demek değil",
+   "adim": [
+    {
+     "yaz": "En sık yanlış, karekökü “yarısı” sanmaktır: √{16} için 8 demek."
+    },
+    {
+     "yaz": "Sınayalım.",
+     "satir": [
+      "8 × 8 = 64, 16 değil",
+      "4 × 4 = 16",
+      "√{16} = 4"
+     ]
+    },
+    {
+     "yaz": "Şekilde gör. Alanı 16 olan karenin kenarı 4. Kenarı 8 olsaydı alan 64 olurdu.",
+     "sekil": "<svg viewBox='0 0 320 134'><rect class='c-dolu' x='69' y='56' width='12' height='12' rx='0'/><rect class='c-dolu' x='69' y='68' width='12' height='12' rx='0'/><rect class='c-dolu' x='69' y='80' width='12' height='12' rx='0'/><rect class='c-dolu' x='69' y='92' width='12' height='12' rx='0'/><rect class='c-dolu' x='81' y='56' width='12' height='12' rx='0'/><rect class='c-dolu' x='81' y='68' width='12' height='12' rx='0'/><rect class='c-dolu' x='81' y='80' width='12' height='12' rx='0'/><rect class='c-dolu' x='81' y='92' width='12' height='12' rx='0'/><rect class='c-dolu' x='93' y='56' width='12' height='12' rx='0'/><rect class='c-dolu' x='93' y='68' width='12' height='12' rx='0'/><rect class='c-dolu' x='93' y='80' width='12' height='12' rx='0'/><rect class='c-dolu' x='93' y='92' width='12' height='12' rx='0'/><rect class='c-dolu' x='105' y='56' width='12' height='12' rx='0'/><rect class='c-dolu' x='105' y='68' width='12' height='12' rx='0'/><rect class='c-dolu' x='105' y='80' width='12' height='12' rx='0'/><rect class='c-dolu' x='105' y='92' width='12' height='12' rx='0'/><text class='c-yazi' x='93' y='124' font-size='14' text-anchor='middle'>4 × 4 = 16</text><rect class='c-dolu' x='155' y='8' width='12' height='12' rx='0'/><rect class='c-dolu' x='155' y='20' width='12' height='12' rx='0'/><rect class='c-dolu' x='155' y='32' width='12' height='12' rx='0'/><rect class='c-dolu' x='155' y='44' width='12' height='12' rx='0'/><rect class='c-dolu' x='155' y='56' width='12' height='12' rx='0'/><rect class='c-dolu' x='155' y='68' width='12' height='12' rx='0'/><rect class='c-dolu' x='155' y='80' width='12' height='12' rx='0'/><rect class='c-dolu' x='155' y='92' width='12' height='12' rx='0'/><rect class='c-dolu' x='167' y='8' width='12' height='12' rx='0'/><rect class='c-dolu' x='167' y='20' width='12' height='12' rx='0'/><rect class='c-dolu' x='167' y='32' width='12' height='12' rx='0'/><rect class='c-dolu' x='167' y='44' width='12' height='12' rx='0'/><rect class='c-dolu' x='167' y='56' width='12' height='12' rx='0'/><rect class='c-dolu' x='167' y='68' width='12' height='12' rx='0'/><rect class='c-dolu' x='167' y='80' width='12' height='12' rx='0'/><rect class='c-dolu' x='167' y='92' width='12' height='12' rx='0'/><rect class='c-dolu' x='179' y='8' width='12' height='12' rx='0'/><rect class='c-dolu' x='179' y='20' width='12' height='12' rx='0'/><rect class='c-dolu' x='179' y='32' width='12' height='12' rx='0'/><rect class='c-dolu' x='179' y='44' width='12' height='12' rx='0'/><rect class='c-dolu' x='179' y='56' width='12' height='12' rx='0'/><rect class='c-dolu' x='179' y='68' width='12' height='12' rx='0'/><rect class='c-dolu' x='179' y='80' width='12' height='12' rx='0'/><rect class='c-dolu' x='179' y='92' width='12' height='12' rx='0'/><rect class='c-dolu' x='191' y='8' width='12' height='12' rx='0'/><rect class='c-dolu' x='191' y='20' width='12' height='12' rx='0'/><rect class='c-dolu' x='191' y='32' width='12' height='12' rx='0'/><rect class='c-dolu' x='191' y='44' width='12' height='12' rx='0'/><rect class='c-dolu' x='191' y='56' width='12' height='12' rx='0'/><rect class='c-dolu' x='191' y='68' width='12' height='12' rx='0'/><rect class='c-dolu' x='191' y='80' width='12' height='12' rx='0'/><rect class='c-dolu' x='191' y='92' width='12' height='12' rx='0'/><rect class='c-dolu' x='203' y='8' width='12' height='12' rx='0'/><rect class='c-dolu' x='203' y='20' width='12' height='12' rx='0'/><rect class='c-dolu' x='203' y='32' width='12' height='12' rx='0'/><rect class='c-dolu' x='203' y='44' width='12' height='12' rx='0'/><rect class='c-dolu' x='203' y='56' width='12' height='12' rx='0'/><rect class='c-dolu' x='203' y='68' width='12' height='12' rx='0'/><rect class='c-dolu' x='203' y='80' width='12' height='12' rx='0'/><rect class='c-dolu' x='203' y='92' width='12' height='12' rx='0'/><rect class='c-dolu' x='215' y='8' width='12' height='12' rx='0'/><rect class='c-dolu' x='215' y='20' width='12' height='12' rx='0'/><rect class='c-dolu' x='215' y='32' width='12' height='12' rx='0'/><rect class='c-dolu' x='215' y='44' width='12' height='12' rx='0'/><rect class='c-dolu' x='215' y='56' width='12' height='12' rx='0'/><rect class='c-dolu' x='215' y='68' width='12' height='12' rx='0'/><rect class='c-dolu' x='215' y='80' width='12' height='12' rx='0'/><rect class='c-dolu' x='215' y='92' width='12' height='12' rx='0'/><rect class='c-dolu' x='227' y='8' width='12' height='12' rx='0'/><rect class='c-dolu' x='227' y='20' width='12' height='12' rx='0'/><rect class='c-dolu' x='227' y='32' width='12' height='12' rx='0'/><rect class='c-dolu' x='227' y='44' width='12' height='12' rx='0'/><rect class='c-dolu' x='227' y='56' width='12' height='12' rx='0'/><rect class='c-dolu' x='227' y='68' width='12' height='12' rx='0'/><rect class='c-dolu' x='227' y='80' width='12' height='12' rx='0'/><rect class='c-dolu' x='227' y='92' width='12' height='12' rx='0'/><rect class='c-dolu' x='239' y='8' width='12' height='12' rx='0'/><rect class='c-dolu' x='239' y='20' width='12' height='12' rx='0'/><rect class='c-dolu' x='239' y='32' width='12' height='12' rx='0'/><rect class='c-dolu' x='239' y='44' width='12' height='12' rx='0'/><rect class='c-dolu' x='239' y='56' width='12' height='12' rx='0'/><rect class='c-dolu' x='239' y='68' width='12' height='12' rx='0'/><rect class='c-dolu' x='239' y='80' width='12' height='12' rx='0'/><rect class='c-dolu' x='239' y='92' width='12' height='12' rx='0'/><text class='c-yazi' x='203' y='124' font-size='14' text-anchor='middle'>8 × 8 = 64</text></svg>"
+    },
+    {
+     "yaz": "Kontrolün hep aynı: bulduğunu **kendisiyle çarp**. Kökün içindeki sayı çıkmalı."
+    },
+    {
+     "yaz": "4’te yarısı da 2, kökü de 2. İnsan buna aldanır. Aynı sonuç yalnız 4’te ve 0’da çıkar."
+    }
+   ],
+   "soru": {
+    "kok": "√{36} kaçtır?",
+    "sik": [
+     "18",
+     "6",
+     "9"
+    ],
+    "dogru": 1,
+    "neden": [
+     "36’nın yarısı alınmış. 18 × 18, 36’dan çok büyük.",
+     null,
+     "36 dörde bölünmüş. 9 × 9 = 81 eder."
+    ],
+    "evet": "Evet: 6 × 6 = 36."
+   },
+   "yine": [
+    {
+     "yaz": "9 küçük kareyi diz. 3 sıra olur, kenarı 3. Oysa 9’un yarısı 4,5’tir. Kök ile yarı ayrı şeyler.",
+     "sekil": "<svg viewBox='0 0 320 110'><rect class='c-dolu' x='124' y='8' width='24' height='24' rx='0'/><rect class='c-dolu' x='124' y='32' width='24' height='24' rx='0'/><rect class='c-dolu' x='124' y='56' width='24' height='24' rx='0'/><rect class='c-dolu' x='148' y='8' width='24' height='24' rx='0'/><rect class='c-dolu' x='148' y='32' width='24' height='24' rx='0'/><rect class='c-dolu' x='148' y='56' width='24' height='24' rx='0'/><rect class='c-dolu' x='172' y='8' width='24' height='24' rx='0'/><rect class='c-dolu' x='172' y='32' width='24' height='24' rx='0'/><rect class='c-dolu' x='172' y='56' width='24' height='24' rx='0'/><text class='c-yazi' x='160' y='100' font-size='14' text-anchor='middle'>3 × 3 = 9</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "√{196} kaçtır?",
+    "sik": [
+     "14",
+     "98",
+     "49"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "196’nın yarısı alınmış. Kendisiyle çarpınca 196 edeni ara.",
+     "196 dörde bölünmüş. 49 × 49, 196’dan çok büyük."
+    ],
+    "evet": "Evet: 14 × 14 = 196."
+   }
+  },
+  {
+   "bolum": "Karekök ne demek?",
+   "baslik": "Eksi işareti nerede duruyor?",
+   "adim": [
+    {
+     "yaz": "(−5) × (−5) de 25 eder, çünkü iki eksinin çarpımı artıdır. Öyleyse √{25} için −5 de denir mi? **Denmez.**"
+    },
+    {
+     "yaz": "√ işareti **eksi olmayanı** ister: √{25} = 5. Kök, kenar uzunluğunu soruyordu; uzunluk eksi olamaz."
+    },
+    {
+     "yaz": "Eksi, kökün **dışındaysa** iş başka: −√{25}",
+     "satir": [
+      "önce kökü al: √{25} = 5",
+      "sonra eksiyi önüne koy: −5"
+     ]
+    },
+    {
+     "yaz": "Kökün **içinde** eksi olamaz. Artı bir sayının karesi de eksi bir sayının karesi de eksi çıkmaz. Yani karesi −25 olan sayı bulamazsın."
+    },
+    {
+     "yaz": "Üçü yan yana.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-cizgi' x='35' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='80' y='26.5' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>25</tspan></text><rect class='c-cizgi' x='125' y='6' width='160' height='30' rx='0'/><text class='c-yazi' x='205' y='26.5' font-size='14' text-anchor='middle'>5</text><rect class='c-cizgi' x='35' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='80' y='56.5' font-size='14' text-anchor='middle'>−√<tspan text-decoration='overline'>25</tspan></text><rect class='c-cizgi' x='125' y='36' width='160' height='30' rx='0'/><text class='c-yazi' x='205' y='56.5' font-size='14' text-anchor='middle'>−5</text><rect class='c-cizgi' x='35' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='80' y='86.5' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>−25</tspan></text><rect class='c-cizgi' x='125' y='66' width='160' height='30' rx='0'/><text class='c-yazi' x='205' y='86.5' font-size='14' text-anchor='middle'>böyle bir sayı yok</text></svg>"
+    }
+   ],
+   "soru": {
+    "kok": "√{49} kaçtır?",
+    "sik": [
+     "−7",
+     "7 ya da −7",
+     "7"
+    ],
+    "dogru": 2,
+    "neden": [
+     "−7’nin karesi 49, doğru. Ama kök işareti eksi olmayanı ister.",
+     "Karesi 49 olan iki sayı var. Kök işareti bunlardan yalnız eksi olmayanı söyler.",
+     null
+    ],
+    "evet": "Evet: kök işareti eksi olmayanı verir."
+   },
+   "yine": [
+    {
+     "yaz": "Eksiyi kapının önünde bekleyen biri say. Sen içeride kökü alırsın, çıkınca o gelip sonucun önüne geçer."
+    },
+    {
+     "yaz": "−√{9} için:",
+     "satir": [
+      "√{9} = 3",
+      "önüne eksi: −3"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "−√{36} kaçtır?",
+    "sik": [
+     "6",
+     "−18",
+     "−6"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Eksi dışarıda duruyor. Kökü aldıktan sonra onu koy.",
+     "36’nın yarısı alınmış. 6 × 6 = 36.",
+     null
+    ],
+    "evet": "Evet: √{36} = 6, eksiyi önüne koyduk."
+   }
+  },
+  {
+   "bolum": "Karekök ne demek?",
+   "baslik": "Listede olmayan büyük tam kareler",
+   "adim": [
+    {
+     "yaz": "√{289} sorulsa? Listen 225’te bitti. Tek tek denemeden bulmanın yolu var."
+    },
+    {
+     "yaz": "Önce **iki onluğun arasına** koy.",
+     "satir": [
+      "10 × 10 = 100",
+      "20 × 20 = 400",
+      "289 arada: kök 10 ile 20 arasında"
+     ]
+    },
+    {
+     "yaz": "Sonra **son rakama** bak. 289’un sonu 9. Hangi rakamın karesi 9 ile biter? 3 × 3 = 9 ve 7 × 7 = 49. Demek ki 13 ya da 17."
+    },
+    {
+     "yaz": "Dene. 13 × 13 = 169 küçük kaldı.",
+     "satir": [
+      "17 × 17",
+      "17 × 10 = 170",
+      "17 × 7 = 119",
+      "170 + 119 = 289: √{289} = 17"
+     ]
+    },
+    {
+     "yaz": "Birlikte bir tane daha: √{576}",
+     "satir": [
+      "20 × 20 = 400, 30 × 30 = 900: arada",
+      "son rakam 6: 4 ya da 6, yani 24 ya da 26",
+      "24 × 24 = 576"
+     ]
+    },
+    {
+     "yaz": "Son rakam yalnız adayı azaltır. Mutlaka çarpıp **kontrol et**."
+    }
+   ],
+   "soru": {
+    "kok": "√{324} kaçtır?",
+    "sik": [
+     "12",
+     "18",
+     "162"
+    ],
+    "dogru": 1,
+    "neden": [
+     "12 × 12 = 144. Son rakam uyuyor ama sayı küçük.",
+     null,
+     "324’ün yarısı alınmış. Kendisiyle çarpınca 324 etmeli."
+    ],
+    "evet": "Evet: 18 × 18 = 324."
+   },
+   "yine": [
+    {
+     "yaz": "Tahmin oyunu gibi. 324, 100 ile 400 arasında ve 400’e yakın. Kök de 20’ye yakın. Sonu 4 olan kareler 2 ve 8 ile gelir. 20’ye yakın olan hangisi?"
+    }
+   ],
+   "soru2": {
+    "kok": "√{361} kaçtır?",
+    "sik": [
+     "19",
+     "11",
+     "21"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "11 × 11 = 121. Son rakam uyuyor ama küçük.",
+     "21 × 21 = 441. Son rakam uyuyor ama büyük."
+    ],
+    "evet": "Evet: 19 × 19 = 361."
+   }
+  },
+  {
+   "bolum": "Tam kare değilse",
+   "baslik": "Kök tam çıkmıyorsa: iki sayının arası",
+   "adim": [
+    {
+     "yaz": "Alanı 30 olan bir kare düşün. Kenarı kaç? 5 × 5 = 25 az, 6 × 6 = 36 çok. Kenar 5’ten uzun, 6’dan kısa.",
+     "sekil": "<svg viewBox='0 0 320 122'><rect class='c-dolu' x='10.5' y='22' width='70' height='70' rx='0'/><text class='c-yazi' x='45.5' y='62' font-size='14' text-anchor='middle'>25</text><text class='c-yazi' x='45.5' y='112' font-size='14' text-anchor='middle'>kenar 5</text><rect class='c-dolu2' x='114.5' y='15' width='77' height='77' rx='0'/><text class='c-yazi' x='153' y='58.5' font-size='14' text-anchor='middle'>30</text><text class='c-yazi' x='153' y='112' font-size='14' text-anchor='middle'>kenar √<tspan text-decoration='overline'>30</tspan></text><rect class='c-dolu' x='225.5' y='8' width='84' height='84' rx='0'/><text class='c-yazi' x='267.5' y='55' font-size='14' text-anchor='middle'>36</text><text class='c-yazi' x='267.5' y='112' font-size='14' text-anchor='middle'>kenar 6</text></svg>"
+    },
+    {
+     "yaz": "Demek ki √{30} diye bir sayı var ama tam sayı değil. **5 ile 6 arasında** bir yerde."
+    },
+    {
+     "yaz": "Yöntem: kökün içindeki sayının iki yanındaki **tam kareleri** bul.",
+     "satir": [
+      "25 < 30 < 36",
+      "kökleri: 5 < √{30} < 6"
+     ]
+    },
+    {
+     "yaz": "< işareti “küçüktür” demek. Sivri ucu küçük olana bakar. 25 < 30: 25, 30’dan küçük."
+    },
+    {
+     "yaz": "Birlikte: √{58} hangi iki tam sayının arasında?",
+     "satir": [
+      "49 < 58 < 64",
+      "√{49} = 7 ve √{64} = 8",
+      "7 ile 8 arasında"
+     ]
+    },
+    {
+     "yaz": "Büyük kare, büyük kenar demek. O yüzden kök içi büyüdükçe **kök de büyür**."
+    }
+   ],
+   "soru": {
+    "kok": "√{20} hangi iki tam sayının arasındadır?",
+    "sik": [
+     "9 ile 11",
+     "4 ile 5",
+     "5 ile 6"
+    ],
+    "dogru": 1,
+    "neden": [
+     "20’nin yarısına bakılmış. Karesi 20’ye yakın olanları ara.",
+     null,
+     "5 × 5 = 25 zaten 20’yi geçti."
+    ],
+    "evet": "Evet: 16 < 20 < 25."
+   },
+   "yine": [
+    {
+     "yaz": "Listene bak, 20’yi araya sok: 16, **20**, 25. Solundaki 4’ün, sağındaki 5’in karesi.",
+     "sekil": "<svg viewBox='0 0 320 92'><line class='c-cizgi' x1='14' y1='56' x2='306' y2='56'/><line class='c-cizgi' x1='30' y1='49' x2='30' y2='63'/><text class='c-yazi' x='30' y='82' font-size='14' text-anchor='middle'>3</text><line class='c-cizgi' x1='116.667' y1='49' x2='116.667' y2='63'/><text class='c-yazi' x='116.667' y='82' font-size='14' text-anchor='middle'>4</text><line class='c-cizgi' x1='203.333' y1='49' x2='203.333' y2='63'/><text class='c-yazi' x='203.333' y='82' font-size='14' text-anchor='middle'>5</text><line class='c-cizgi' x1='290' y1='49' x2='290' y2='63'/><text class='c-yazi' x='290' y='82' font-size='14' text-anchor='middle'>6</text><circle class='c-dolu2' cx='157.6' cy='56' r='6'/><line class='c-ince' x1='157.585' y1='46' x2='157.585' y2='34'/><text class='c-yazi' x='157.585' y='27' font-size='15' text-anchor='middle'>√<tspan text-decoration='overline'>20</tspan></text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisi 8 ile 9 arasındadır?",
+    "sik": [
+     "√{85}",
+     "√{17}",
+     "√{70}"
+    ],
+    "dogru": 2,
+    "neden": [
+     "85, 81’den büyük. Kökü 9’u geçer.",
+     "8 ile 9 toplanmış. 64 ile 81 arasındaki sayıyı ara.",
+     null
+    ],
+    "evet": "Evet: 64 < 70 < 81."
+   }
+  },
+  {
+   "bolum": "Tam kare değilse",
+   "baslik": "Hangisine daha yakın?",
+   "adim": [
+    {
+     "yaz": "√{40}, 6 ile 7 arasında. Peki 6’ya mı yakın, 7’ye mi?"
+    },
+    {
+     "yaz": "Kök içinde uzaklıklara bak.",
+     "satir": [
+      "36’dan 40’a: 4 adım",
+      "40’tan 49’a: 9 adım",
+      "36’ya yakın: √{40}, **6’ya** yakın"
+     ]
+    },
+    {
+     "yaz": "Sayı doğrusunda yeri burası.",
+     "sekil": "<svg viewBox='0 0 320 92'><line class='c-cizgi' x1='14' y1='56' x2='306' y2='56'/><line class='c-cizgi' x1='30' y1='49' x2='30' y2='63'/><text class='c-yazi' x='30' y='82' font-size='14' text-anchor='middle'>5</text><line class='c-cizgi' x1='116.667' y1='49' x2='116.667' y2='63'/><text class='c-yazi' x='116.667' y='82' font-size='14' text-anchor='middle'>6</text><line class='c-cizgi' x1='203.333' y1='49' x2='203.333' y2='63'/><text class='c-yazi' x='203.333' y='82' font-size='14' text-anchor='middle'>7</text><line class='c-cizgi' x1='290' y1='49' x2='290' y2='63'/><text class='c-yazi' x='290' y='82' font-size='14' text-anchor='middle'>8</text><circle class='c-dolu2' cx='144.8' cy='56' r='6'/><line class='c-ince' x1='144.795' y1='46' x2='144.795' y2='34'/><text class='c-yazi' x='144.795' y='27' font-size='15' text-anchor='middle'>√<tspan text-decoration='overline'>40</tspan></text></svg>"
+    },
+    {
+     "yaz": "Emin olmak için **ortayı** da deneyebilirsin. √{70}, 8 ile 9 arasında; ortası 8,5. Önce 8,5’in karesini bulalım."
+    },
+    {
+     "yaz": "8,5 × 8,5 kaç?",
+     "satir": [
+      "virgülsüz çarp: 85 × 85 = 7225",
+      "virgülün sağında birer basamak vardı",
+      "sonuçta iki basamak: 72,25"
+     ]
+    },
+    {
+     "yaz": "Şimdi karşılaştır.",
+     "satir": [
+      "70 < 72,25",
+      "√{70} < 8,5: ortanın solunda",
+      "8’e yakın"
+     ]
+    },
+    {
+     "yaz": "Yakın demek eşit demek değildir. √{40}, 6’ya yakın ama 6 değil. “En yakın tam sayı” sorulursa 6 dersin."
+    }
+   ],
+   "soru": {
+    "kok": "√{60} hangi tam sayıya en yakındır?",
+    "sik": [
+     "7",
+     "30",
+     "8"
+    ],
+    "dogru": 2,
+    "neden": [
+     "49’a 11 adım, 64’e 4 adım var. Hangisi daha az?",
+     "60’ın yarısı alınmış. Önce iki tam karenin arasına koy.",
+     null
+    ],
+    "evet": "Evet: 60, 64’e çok yakın."
+   },
+   "yine": [
+    {
+     "yaz": "İki durak arasında yürüyorsun. Duraklar 49 ve 64, sen 60’tasın. Hangi durağa dönmek daha kısa?",
+     "sekil": "<svg viewBox='0 0 320 92'><line class='c-cizgi' x1='14' y1='56' x2='306' y2='56'/><line class='c-cizgi' x1='30' y1='49' x2='30' y2='63'/><text class='c-yazi' x='30' y='82' font-size='14' text-anchor='middle'>6</text><line class='c-cizgi' x1='116.667' y1='49' x2='116.667' y2='63'/><text class='c-yazi' x='116.667' y='82' font-size='14' text-anchor='middle'>7</text><line class='c-cizgi' x1='203.333' y1='49' x2='203.333' y2='63'/><text class='c-yazi' x='203.333' y='82' font-size='14' text-anchor='middle'>8</text><line class='c-cizgi' x1='290' y1='49' x2='290' y2='63'/><text class='c-yazi' x='290' y='82' font-size='14' text-anchor='middle'>9</text><circle class='c-dolu2' cx='181.3' cy='56' r='6'/><line class='c-ince' x1='181.317' y1='46' x2='181.317' y2='34'/><text class='c-yazi' x='181.317' y='27' font-size='15' text-anchor='middle'>√<tspan text-decoration='overline'>60</tspan></text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "√{85} hangi tam sayıya en yakındır?",
+    "sik": [
+     "10",
+     "9",
+     "8"
+    ],
+    "dogru": 1,
+    "neden": [
+     "100’e 15 adım var, 81’e 4 adım.",
+     null,
+     "8’in karesi 64. 85, 81 ile 100 arasında."
+    ],
+    "evet": "Evet: 81’e 4 adım uzakta."
+   }
+  },
+  {
+   "bolum": "Tam kare değilse",
+   "baslik": "Köklüleri karşılaştırmak ve sıralamak",
+   "adim": [
+    {
+     "yaz": "√{50} mi büyük, 7 mi? Biri köklü, biri köksüz. Karşılaştırmak için **ikisini de köklü** yaz."
+    },
+    {
+     "yaz": "7’yi köke sok.",
+     "satir": [
+      "7 × 7 = 49",
+      "7 = √{49}",
+      "49 < 50: √{49} < √{50}",
+      "√{50} daha büyük"
+     ]
+    },
+    {
+     "yaz": "Kural: iki sayı da artıysa **kök içi büyük olan büyüktür**."
+    },
+    {
+     "yaz": "Birlikte sırala: √{17}, 4, √{12}",
+     "satir": [
+      "4 = √{16}",
+      "12 < 16 < 17",
+      "√{12} < 4 < √{17}"
+     ]
+    },
+    {
+     "yaz": "Virgüllü sayıda da aynı: 3,5 ile √{12}",
+     "satir": [
+      "3,5 × 3,5 = 12,25",
+      "12,25 > 12",
+      "3,5 daha büyük"
+     ]
+    },
+    {
+     "yaz": "Dikkat: önünde **eksi** varsa sıra ters döner. −√{50}, −7’den küçüktür. Çünkü sıfırın daha solundadır.",
+     "sekil": "<svg viewBox='0 0 320 92'><line class='c-cizgi' x1='14' y1='56' x2='306' y2='56'/><line class='c-cizgi' x1='30' y1='49' x2='30' y2='63'/><text class='c-yazi' x='30' y='82' font-size='14' text-anchor='middle'>−8</text><line class='c-cizgi' x1='62.5' y1='49' x2='62.5' y2='63'/><text class='c-yazi' x='62.5' y='82' font-size='14' text-anchor='middle'>−7</text><line class='c-cizgi' x1='95' y1='49' x2='95' y2='63'/><text class='c-yazi' x='95' y='82' font-size='14' text-anchor='middle'>−6</text><line class='c-cizgi' x1='127.5' y1='49' x2='127.5' y2='63'/><text class='c-yazi' x='127.5' y='82' font-size='14' text-anchor='middle'>−5</text><line class='c-cizgi' x1='160' y1='49' x2='160' y2='63'/><text class='c-yazi' x='160' y='82' font-size='14' text-anchor='middle'>−4</text><line class='c-cizgi' x1='192.5' y1='49' x2='192.5' y2='63'/><text class='c-yazi' x='192.5' y='82' font-size='14' text-anchor='middle'>−3</text><line class='c-cizgi' x1='225' y1='49' x2='225' y2='63'/><text class='c-yazi' x='225' y='82' font-size='14' text-anchor='middle'>−2</text><line class='c-cizgi' x1='257.5' y1='49' x2='257.5' y2='63'/><text class='c-yazi' x='257.5' y='82' font-size='14' text-anchor='middle'>−1</text><line class='c-cizgi' x1='290' y1='49' x2='290' y2='63'/><text class='c-yazi' x='290' y='82' font-size='14' text-anchor='middle'>0</text><circle class='c-dolu2' cx='60.2' cy='56' r='6'/><line class='c-ince' x1='60.1903' y1='46' x2='60.1903' y2='34'/><text class='c-yazi' x='60.1903' y='27' font-size='15' text-anchor='middle'>−√<tspan text-decoration='overline'>50</tspan></text></svg>"
+    }
+   ],
+   "soru": {
+    "kok": "Hangisi 6’dan büyüktür?",
+    "sik": [
+     "√{40}",
+     "√{35}",
+     "√{12}"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "6 = √{36}. 35, 36’dan küçük.",
+     "6’nın iki katı 12’dir ama biz karesine bakıyoruz: 36."
+    ],
+    "evet": "Evet: 40 > 36."
+   },
+   "yine": [
+    {
+     "yaz": "Hepsini kare bahçe gibi düşün. Kenarı 6 olanın alanı 36. Alanı 40 olan bahçe daha geniş, kenarı da daha uzun.",
+     "sekil": "<svg viewBox='0 0 320 118'><rect class='c-dolu' x='67' y='16' width='72' height='72' rx='0'/><text class='c-yazi' x='103' y='57' font-size='14' text-anchor='middle'>36</text><text class='c-yazi' x='103' y='108' font-size='14' text-anchor='middle'>kenar 6</text><rect class='c-dolu2' x='173' y='8' width='80' height='80' rx='0'/><text class='c-yazi' x='213' y='53' font-size='14' text-anchor='middle'>40</text><text class='c-yazi' x='213' y='108' font-size='14' text-anchor='middle'>kenar √<tspan text-decoration='overline'>40</tspan></text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisi en küçüktür?",
+    "sik": [
+     "√{10}",
+     "3",
+     "√{8}"
+    ],
+    "dogru": 2,
+    "neden": [
+     "3 = √{9}. 10, 9’dan büyük.",
+     "3 = √{9}. Kök içi 9’dan küçük olan var.",
+     null
+    ],
+    "evet": "Evet: 8 < 9 < 10."
+   }
+  },
+  {
+   "bolum": "Tam kare değilse",
+   "baslik": "En az kaç metre? Yukarı yuvarlamak",
+   "adim": [
+    {
+     "yaz": "Kare bir bahçenin alanı 70 m². Bir kenara tel çekeceksin. Tel yalnız tam metre satılıyor. Kaç metre almalısın?"
+    },
+    {
+     "yaz": "Kenarı araya koy.",
+     "satir": [
+      "64 < 70 < 81",
+      "8 < √{70} < 9"
+     ]
+    },
+    {
+     "yaz": "√{70}, 8’e daha yakın. Ama 8 metre tel **yetmez**, biraz açık kalır. **9 metre** alırsın.",
+     "sekil": "<svg viewBox='0 0 320 92'><line class='c-cizgi' x1='14' y1='56' x2='306' y2='56'/><line class='c-cizgi' x1='30' y1='49' x2='30' y2='63'/><text class='c-yazi' x='30' y='82' font-size='14' text-anchor='middle'>7</text><line class='c-cizgi' x1='116.667' y1='49' x2='116.667' y2='63'/><text class='c-yazi' x='116.667' y='82' font-size='14' text-anchor='middle'>8</text><line class='c-cizgi' x1='203.333' y1='49' x2='203.333' y2='63'/><text class='c-yazi' x='203.333' y='82' font-size='14' text-anchor='middle'>9</text><line class='c-cizgi' x1='290' y1='49' x2='290' y2='63'/><text class='c-yazi' x='290' y='82' font-size='14' text-anchor='middle'>10</text><circle class='c-dolu2' cx='148.4' cy='56' r='6'/><line class='c-ince' x1='148.439' y1='46' x2='148.439' y2='34'/><text class='c-yazi' x='148.439' y='27' font-size='15' text-anchor='middle'>√<tspan text-decoration='overline'>70</tspan></text></svg>"
+    },
+    {
+     "yaz": "Demek ki iki soru farklı. “En yakın tam sayı” sorulursa 8. “**En az** kaç metre gerekir” sorulursa 9."
+    },
+    {
+     "yaz": "Tersi de var. Görüş mesafen √{70} km ise 8 km’deki tekneyi görürsün, 9 km’dekini göremezsin. Burada **aşağıda** kalırsın."
+    },
+    {
+     "yaz": "Dört kenara tel çekilecekse, her kenar ayrı kapatılıyorsa:",
+     "satir": [
+      "bir kenar: 9 metre",
+      "4 × 9 = 36 metre"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Alanı 45 m² olan kare odanın bir duvarına şerit alınacak. Şerit tam metre satılıyor. En az kaç metre?",
+    "sik": [
+     "6",
+     "7",
+     "23"
+    ],
+    "dogru": 1,
+    "neden": [
+     "36 < 45. 6 metre yetmez, bir parça açık kalır.",
+     null,
+     "45’in yarısı alınmış. 45’i iki tam karenin arasına koy."
+    ],
+    "evet": "Evet: 6 yetmiyor, 7 gerekiyor."
+   },
+   "yine": [
+    {
+     "yaz": "Boyun 1,75 metre ise 1 metrelik yatağa sığmazsın, 2 metrelik alırsın. Tam çıkmayan uzunlukta da bir büyüğünü alırsın."
+    }
+   ],
+   "soru2": {
+    "kok": "En fazla √{90} km uzağı görebiliyorsun. Görebildiğin en uzak tekne hangisi?",
+    "sik": [
+     "9 km’deki",
+     "10 km’deki",
+     "45 km’deki"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "10 × 10 = 100, 90’dan büyük. √{90}, 10’a varmaz.",
+     "90’ın yarısı alınmış. 81 < 90 < 100."
+    ],
+    "evet": "Evet: 9 < √{90} < 10."
+   }
+  },
+  {
+   "bolum": "a√b biçimi",
+   "baslik": "3√2 ne demek?",
+   "adim": [
+    {
+     "yaz": "Kenarı √{2} cm olan üç çubuğu uç uca koy. Toplam kaç?",
+     "sekil": "<svg viewBox='0 0 320 74'><rect class='c-dolu' x='20' y='12' width='93.3333' height='30' rx='0'/><text class='c-yazi' x='66.6667' y='32' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>2</tspan></text><rect class='c-dolu' x='113.333' y='12' width='93.3333' height='30' rx='0'/><text class='c-yazi' x='160' y='32' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>2</tspan></text><rect class='c-dolu' x='206.667' y='12' width='93.3333' height='30' rx='0'/><text class='c-yazi' x='253.333' y='32' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>2</tspan></text><text class='c-yazi' x='160' y='64' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>2</tspan> + √<tspan text-decoration='overline'>2</tspan> + √<tspan text-decoration='overline'>2</tspan></text></svg>"
+    },
+    {
+     "yaz": "Üç tane √{2} var. Kısaca **3√{2}** yazılır. Arada görünmeyen bir çarpı var: 3 × √{2}"
+    },
+    {
+     "yaz": "Öndeki 3’e **katsayı** denir. Kökten kaç tane olduğunu söyler."
+    },
+    {
+     "yaz": "Önünde sayı yoksa **bir tane** vardır: √{2} = 1√{2}. Tıpkı “elma” deyince bir elma anlamak gibi."
+    },
+    {
+     "yaz": "Yaklaşık değerini de bulabilirsin. √{2} yaklaşık 1,4 alınırsa:",
+     "satir": [
+      "3√{2} = 3 × √{2}",
+      "3 × 1,4 = 4,2"
+     ]
+    },
+    {
+     "yaz": "Karıştırma: 3√{2} ile √{32} başka şeydir. 3 dışarıda ve büyük yazılır, köke girmez."
+    },
+    {
+     "yaz": "Sorularda çarpı yerine **nokta** da görürsün: √{4 · 2} ile √{4 × 2} aynı şey."
+    }
+   ],
+   "soru": {
+    "kok": "√{5} + √{5} + √{5} + √{5} kısaca nasıl yazılır?",
+    "sik": [
+     "√{20}",
+     "5√{4}",
+     "4√{5}"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Kök içleri toplanmış. Dört tane √{5} var, kaç tane olduğunu öne yaz.",
+     "Yerleri değişmiş. Kökün içinde 5, önünde tane sayısı durur.",
+     null
+    ],
+    "evet": "Evet: dört tane √{5}."
+   },
+   "yine": [
+    {
+     "yaz": "√{5}’i bir kutu say. İçini açmadan kutuları say: bir, iki, üç, dört. Dört kutu, 4√{5}.",
+     "sekil": "<svg viewBox='0 0 320 74'><rect class='c-dolu' x='20' y='12' width='70' height='30' rx='0'/><text class='c-yazi' x='55' y='32' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>5</tspan></text><rect class='c-dolu' x='90' y='12' width='70' height='30' rx='0'/><text class='c-yazi' x='125' y='32' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>5</tspan></text><rect class='c-dolu' x='160' y='12' width='70' height='30' rx='0'/><text class='c-yazi' x='195' y='32' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>5</tspan></text><rect class='c-dolu' x='230' y='12' width='70' height='30' rx='0'/><text class='c-yazi' x='265' y='32' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>5</tspan></text><text class='c-yazi' x='160' y='64' font-size='14' text-anchor='middle'>4 tane √<tspan text-decoration='overline'>5</tspan></text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "6√{3} ne demektir?",
+    "sik": [
+     "6 tane √{3}",
+     "√{63}",
+     "6 + √{3}"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "6 kökün dışında. İçerideki sayının rakamı değil.",
+     "Arada görünmeyen işaret artı değil, çarpıdır."
+    ],
+    "evet": "Evet: 6 × √{3}."
+   }
+  },
+  {
+   "bolum": "a√b biçimi",
+   "baslik": "Kökü ikiye ayırmak",
+   "adim": [
+    {
+     "yaz": "Bir deneme: √{36} = 6. Şimdi 36’yı 4 × 9 diye yaz, kökü ikiye ayır."
+    },
+    {
+     "yaz": "İki yolu karşılaştır.",
+     "satir": [
+      "√{4 × 9} = √{36} = 6",
+      "√{4} × √{9} = 2 × 3 = 6",
+      "aynı sonuç"
+     ]
+    },
+    {
+     "yaz": "Demek ki **çarpımın kökü, köklerin çarpımına** ayrılabilir. Geri birleştirmek de olur: √{4} × √{9} = √{36}"
+    },
+    {
+     "yaz": "Ne işe yarar? √{12}’nin içinde bir tam kare saklı.",
+     "satir": [
+      "12 = 4 × 3",
+      "√{12} = √{4} × √{3}",
+      "√{4} = 2",
+      "√{12} = 2√{3}"
+     ]
+    },
+    {
+     "yaz": "Bu yol yalnız **çarpmada ve bölmede** çalışır. Toplamada çalışmaz: √{9 + 16} = √{25} = 5, oysa 3 + 4 = 7."
+    }
+   ],
+   "soru": {
+    "kok": "√{4 × 25} kaçtır?",
+    "sik": [
+     "10",
+     "50",
+     "7"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "100’ün yarısı alınmış. √{4} ile √{25}’i çarp.",
+     "2 ile 5 toplanmış. Kökler çarpılacak."
+    ],
+    "evet": "Evet: 2 × 5 = 10."
+   },
+   "yine": [
+    {
+     "yaz": "Aynı işi iki yoldan yap. Önce çarp, sonra kök al. Ya da önce kökleri al, sonra çarp."
+    },
+    {
+     "yaz": "√{9 × 4} için:",
+     "satir": [
+      "9 × 4 = 36, √{36} = 6",
+      "√{9} = 3, √{4} = 2, 3 × 2 = 6"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "√{7} × √{7} hangisine eşittir?",
+    "sik": [
+     "√{14}",
+     "√{49}",
+     "49"
+    ],
+    "dogru": 1,
+    "neden": [
+     "7’ler toplanmış. Kökler çarpılırken içleri de çarpılır.",
+     null,
+     "Çarpım kökün içinde kalmalı: √{7 × 7}."
+    ],
+    "evet": "Evet: √{7 × 7} = √{49}, yani 7."
+   }
+  },
+  {
+   "bolum": "a√b biçimi",
+   "baslik": "Tam kareyi kökün dışına çıkarmak",
+   "adim": [
+    {
+     "yaz": "√{12} = 2√{3} bulduk. Şekille de görelim. Alanı 12 olan kareyi dört eş kareye böl. Her birinin alanı 3, kenarı √{3}.",
+     "sekil": "<svg viewBox='0 0 320 150'><rect class='c-dolu' x='105' y='8' width='110' height='110' rx='0'/><line class='c-cizgi' x1='160' y1='8' x2='160' y2='118'/><line class='c-cizgi' x1='105' y1='63' x2='215' y2='63'/><text class='c-yazi' x='132' y='40' font-size='15' text-anchor='middle'>3</text><text class='c-yazi' x='188' y='40' font-size='15' text-anchor='middle'>3</text><text class='c-yazi' x='132' y='95' font-size='15' text-anchor='middle'>3</text><text class='c-yazi' x='188' y='95' font-size='15' text-anchor='middle'>3</text><text class='c-yazi' x='132' y='136' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>3</tspan></text><text class='c-yazi' x='188' y='136' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>3</tspan></text></svg>"
+    },
+    {
+     "yaz": "Büyük karenin kenarında iki tane √{3} var: 2√{3}. Kareyi hiç değiştirmedik, yalnız başka yazdık."
+    },
+    {
+     "yaz": "Kâğıtta yolu şu: √{45}",
+     "satir": [
+      "içinde tam kare ara: 45 = 9 × 5",
+      "√{45} = √{9} × √{5}",
+      "√{9} = 3 dışarı çıkar",
+      "√{45} = 3√{5}"
+     ]
+    },
+    {
+     "yaz": "Dışarı 9 değil **3** çıkar. Tam karenin kendisi değil, **kökü** çıkar."
+    },
+    {
+     "yaz": "Tam kareyi bulmak için sayıyı sırayla 4’e, 9’a, 25’e, 49’a bölmeyi dene. 1’i sayma, 1 işe yaramaz."
+    },
+    {
+     "yaz": "Her kök sadeleşmez. 10 = 2 × 5, 15 = 3 × 5. İçlerinde 1’den büyük tam kare yok. √{10} öylece kalır."
+    }
+   ],
+   "soru": {
+    "kok": "√{50} hangisine eşittir?",
+    "sik": [
+     "25√{2}",
+     "2√{5}",
+     "5√{2}"
+    ],
+    "dogru": 2,
+    "neden": [
+     "25 olduğu gibi çıkmış. Dışarı kökü çıkar.",
+     "Yerleri değişmiş. 25’in kökü dışarıya, 2 içeriye.",
+     null
+    ],
+    "evet": "Evet: 50 = 25 × 2, √{25} = 5."
+   },
+   "yine": [
+    {
+     "yaz": "Kökü bir kapı gibi düşün. Kapıdan yalnız tam kareler geçer. Geçerken de kökü kadar kalır: 25 girer, 5 çıkar."
+    },
+    {
+     "yaz": "√{18} için:",
+     "satir": [
+      "18 = 9 × 2",
+      "9 geçer, 3 olarak çıkar",
+      "2 geçemez, içeride kalır",
+      "3√{2}"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "√{28} hangisine eşittir?",
+    "sik": [
+     "4√{7}",
+     "2√{7}",
+     "7√{2}"
+    ],
+    "dogru": 1,
+    "neden": [
+     "4 olduğu gibi çıkmış. Dışarı kökü çıkar.",
+     null,
+     "7 tam kare değil, dışarı çıkamaz."
+    ],
+    "evet": "Evet: 28 = 4 × 7, √{4} = 2."
+   }
+  },
+  {
+   "bolum": "a√b biçimi",
+   "baslik": "En büyük tam kareyi seç",
+   "adim": [
+    {
+     "yaz": "72’nin içinde birden çok tam kare var. 72 = 4 × 18, 72 = 9 × 8, 72 = 36 × 2. Hangisini seçelim?"
+    },
+    {
+     "yaz": "4 ile başlayalım.",
+     "satir": [
+      "√{72} = 2√{18}",
+      "18’in içinde hâlâ 9 var: √{18} = 3√{2}",
+      "2 × 3√{2} = 6√{2}"
+     ]
+    },
+    {
+     "yaz": "Şimdi en büyüğüyle, 36 ile.",
+     "satir": [
+      "72 = 36 × 2",
+      "√{72} = 6√{2}"
+     ]
+    },
+    {
+     "yaz": "İki yol da aynı yere çıktı. **En büyük tam kareyi** seçersen bir adımda biter."
+    },
+    {
+     "yaz": "Küçüğünü seçtiysen sorun yok. Kökün içinde hâlâ tam kare var mı diye bak, varsa devam et."
+    },
+    {
+     "yaz": "Dışarıda birden çok sayı biriktiyse onları **çarp**, toplama. Yukarıda 2 ile 3 çarpılıp 6 oldu."
+    }
+   ],
+   "soru": {
+    "kok": "√{48} en sade hâliyle hangisidir?",
+    "sik": [
+     "4√{3}",
+     "2√{12}",
+     "16√{3}"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Doğru ama bitmemiş. 12’nin içinde hâlâ 4 var.",
+     "16 olduğu gibi çıkmış. Dışarı kökü çıkar."
+    ],
+    "evet": "Evet: 48 = 16 × 3."
+   },
+   "yine": [
+    {
+     "yaz": "Valizi boşaltır gibi: içeride çıkabilecek bir şey kaldı mı, bir daha bak."
+    },
+    {
+     "yaz": "√{80} için:",
+     "satir": [
+      "80 = 4 × 20: 2√{20}",
+      "20 = 4 × 5: 2 daha çıkar",
+      "2 × 2√{5} = 4√{5}"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "√{98} en sade hâliyle hangisidir?",
+    "sik": [
+     "2√{7}",
+     "14√{7}",
+     "7√{2}"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Yerleri değişmiş. 49’un kökü dışarı çıkar, 2 içeride kalır.",
+     "98 = 14 × 7 yazılmış ama 14 tam kare değil.",
+     null
+    ],
+    "evet": "Evet: 98 = 49 × 2."
+   }
+  },
+  {
+   "bolum": "a√b biçimi",
+   "baslik": "Asallara ayır, çiftleri çıkar",
+   "adim": [
+    {
+     "yaz": "Tam kare gözüne çarpmıyorsa bir yol daha var: sayıyı **asallarına** ayır. Asal, yalnız 1’e ve kendisine bölünen sayıdır: 2, 3, 5, 7…"
+    },
+    {
+     "yaz": "72’yi bölebildiğin en küçük asala böle böle in.",
+     "satir": [
+      "72 → 36 → 18 → 9: üç kez 2’ye böldük",
+      "9 ÷ 3 = 3, 3 ÷ 3 = 1",
+      "72 = 2 × 2 × 2 × 3 × 3"
+     ]
+    },
+    {
+     "yaz": "Aynı iki sayı bir **çift** eder. √{2 × 2} = 2 olduğu için her çift dışarıya **bir tane** olarak çıkar.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-dolu' x='17.5' y='6' width='95' height='30' rx='0'/><text class='c-yazi' x='65' y='26.5' font-size='14' text-anchor='middle'>çift</text><rect class='c-dolu' x='112.5' y='6' width='95' height='30' rx='0'/><text class='c-yazi' x='160' y='26.5' font-size='14' text-anchor='middle'>çift</text><rect class='c-dolu' x='207.5' y='6' width='95' height='30' rx='0'/><text class='c-yazi' x='255' y='26.5' font-size='14' text-anchor='middle'>tek</text><rect class='c-cizgi' x='17.5' y='36' width='95' height='30' rx='0'/><text class='c-yazi' x='65' y='56.5' font-size='14' text-anchor='middle'>2 × 2</text><rect class='c-cizgi' x='112.5' y='36' width='95' height='30' rx='0'/><text class='c-yazi' x='160' y='56.5' font-size='14' text-anchor='middle'>3 × 3</text><rect class='c-cizgi' x='207.5' y='36' width='95' height='30' rx='0'/><text class='c-yazi' x='255' y='56.5' font-size='14' text-anchor='middle'>2</text><rect class='c-cizgi' x='17.5' y='66' width='95' height='30' rx='0'/><text class='c-yazi' x='65' y='86.5' font-size='14' text-anchor='middle'>dışarı 2</text><rect class='c-cizgi' x='112.5' y='66' width='95' height='30' rx='0'/><text class='c-yazi' x='160' y='86.5' font-size='14' text-anchor='middle'>dışarı 3</text><rect class='c-cizgi' x='207.5' y='66' width='95' height='30' rx='0'/><text class='c-yazi' x='255' y='86.5' font-size='14' text-anchor='middle'>içeride 2</text></svg>"
+    },
+    {
+     "yaz": "Birleştir.",
+     "satir": [
+      "dışarıdakiler: 2 × 3 = 6",
+      "içeride tek kalan: 2",
+      "√{72} = 6√{2}"
+     ]
+    },
+    {
+     "yaz": "Çok çıkanlar bunlar. Birkaç kez yaz, elin alışsın.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-cizgi' x='30' y='6' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='26.5' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>8</tspan> = 2√<tspan text-decoration='overline'>2</tspan></text><rect class='c-cizgi' x='160' y='6' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='26.5' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>12</tspan> = 2√<tspan text-decoration='overline'>3</tspan></text><rect class='c-cizgi' x='30' y='36' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='56.5' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>18</tspan> = 3√<tspan text-decoration='overline'>2</tspan></text><rect class='c-cizgi' x='160' y='36' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='56.5' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>27</tspan> = 3√<tspan text-decoration='overline'>3</tspan></text><rect class='c-cizgi' x='30' y='66' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='86.5' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>32</tspan> = 4√<tspan text-decoration='overline'>2</tspan></text><rect class='c-cizgi' x='160' y='66' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='86.5' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>48</tspan> = 4√<tspan text-decoration='overline'>3</tspan></text><rect class='c-cizgi' x='30' y='96' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='116.5' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>50</tspan> = 5√<tspan text-decoration='overline'>2</tspan></text><rect class='c-cizgi' x='160' y='96' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='116.5' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>75</tspan> = 5√<tspan text-decoration='overline'>3</tspan></text></svg>"
+    }
+   ],
+   "soru": {
+    "kok": "108 = 2 × 2 × 3 × 3 × 3 olduğuna göre √{108} hangisidir?",
+    "sik": [
+     "5√{3}",
+     "6√{3}",
+     "36√{3}"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Dışarı çıkan 2 ile 3 toplanmış. Onlar çarpılır.",
+     null,
+     "Çiftler olduğu gibi çıkmış. Her çiftten yalnız bir tane çıkar."
+    ],
+    "evet": "Evet: dışarı 2 × 3 = 6, tek kalan 3 içeride."
+   },
+   "yine": [
+    {
+     "yaz": "Çorap eşlemek gibi. Eşi olanlar çekmeceden çıkar, her çifti bir tane say. Eşi olmayan içeride kalır."
+    },
+    {
+     "yaz": "√{60} için:",
+     "satir": [
+      "60 = 2 × 2 × 3 × 5",
+      "bir çift 2: dışarı 2",
+      "3 ile 5 eşsiz: içeride 3 × 5 = 15",
+      "2√{15}"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "180 = 2 × 2 × 3 × 3 × 5 olduğuna göre √{180} hangisidir?",
+    "sik": [
+     "5√{6}",
+     "30",
+     "6√{5}"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Yerleri değişmiş. Eşi olmayan 5 içeride kalır.",
+     "5 de dışarı çıkarılmış. Onun eşi yok.",
+     null
+    ],
+    "evet": "Evet: dışarı 2 × 3 = 6, içeride 5."
+   }
+  },
+  {
+   "bolum": "a√b biçimi",
+   "baslik": "Dışarıdaki sayıyı içeri almak",
+   "adim": [
+    {
+     "yaz": "Şimdi ters yön: 5√{2}’yi tek bir kök olarak yaz."
+    },
+    {
+     "yaz": "5’i köklü yazarsan birleşir.",
+     "satir": [
+      "5 = √{25}",
+      "5√{2} = √{25} × √{2}",
+      "√{25 × 2} = √{50}"
+     ]
+    },
+    {
+     "yaz": "Kural: dışarıdaki sayı içeri girerken **karesi alınır**, sonra içeridekiyle çarpılır."
+    },
+    {
+     "yaz": "Birlikte: 2√{7}",
+     "satir": [
+      "2’nin karesi 4",
+      "4 × 7 = 28",
+      "2√{7} = √{28}"
+     ]
+    },
+    {
+     "yaz": "Ne işe yarar? Karşılaştırmaya: 3√{5} mi büyük, 4√{3} mü?",
+     "satir": [
+      "3√{5} = √{9 × 5} = √{45}",
+      "4√{3} = √{16 × 3} = √{48}",
+      "4√{3} daha büyük"
+     ]
+    },
+    {
+     "yaz": "Tam sayılar arasına koymaya da yarar: 2√{7}",
+     "satir": [
+      "2√{7} = √{28}",
+      "25 < 28 < 36",
+      "5 ile 6 arasında"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "3√{6} = √{?} Soru işareti kaçtır?",
+    "sik": [
+     "18",
+     "54",
+     "36"
+    ],
+    "dogru": 1,
+    "neden": [
+     "3 olduğu gibi girmiş: 3 × 6. İçeri girerken karesi alınır.",
+     null,
+     "6’nın karesi alınmış. Karesi alınacak olan dışarıdaki 3."
+    ],
+    "evet": "Evet: 9 × 6 = 54."
+   },
+   "yine": [
+    {
+     "yaz": "Kapıyı hatırla: 9 çıkarken 3 oluyordu. Girerken tersine döner, 3 kapıdan geçince 9 olur."
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisi en büyüktür?",
+    "sik": [
+     "2√{5}",
+     "3√{2}",
+     "√{19}"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "9 × 2 = 18. Ötekileri de köke sok, karşılaştır.",
+     "19. Ama 2√{5}’i köke sokunca kaç çıkıyor?"
+    ],
+    "evet": "Evet: √{20}, √{19} ve √{18}’den büyük."
+   }
+  },
+  {
+   "bolum": "Köklü sayılarla işlem",
+   "baslik": "Köklü sayıları çarpmak",
+   "adim": [
+    {
+     "yaz": "√{3} × √{5} = √{15}. Kökler tek çatı altına girdi, içler çarpıldı. Önlerinde sayı varsa ne olur?"
+    },
+    {
+     "yaz": "2√{3} × 4√{5} demek 2 × √{3} × 4 × √{5} demek. Çarpmada sıra önemli değil, benzerleri yan yana getirelim.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-cizgi' x='30' y='6' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='26.5' font-size='14' text-anchor='middle'>dışarıdakiler</text><rect class='c-cizgi' x='160' y='6' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='26.5' font-size='14' text-anchor='middle'>2 × 4 = 8</text><rect class='c-cizgi' x='30' y='36' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='56.5' font-size='14' text-anchor='middle'>içeridekiler</text><rect class='c-cizgi' x='160' y='36' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='56.5' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>3</tspan> × √<tspan text-decoration='overline'>5</tspan> = √<tspan text-decoration='overline'>15</tspan></text><rect class='c-cizgi' x='30' y='66' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='86.5' font-size='14' text-anchor='middle'>sonuç</text><rect class='c-cizgi' x='160' y='66' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='86.5' font-size='14' text-anchor='middle'>8√<tspan text-decoration='overline'>15</tspan></text></svg>"
+    },
+    {
+     "yaz": "Kural: **dıştakiler kendi arasında, içtekiler kendi arasında** çarpılır."
+    },
+    {
+     "yaz": "Birlikte: 3√{2} × 5√{7}",
+     "satir": [
+      "dış: 3 × 5 = 15",
+      "iç: 2 × 7 = 14",
+      "sonuç: 15√{14}"
+     ]
+    },
+    {
+     "yaz": "Sonuç sadeleşebilir, bir daha bak: 2√{3} × √{6}",
+     "satir": [
+      "dış: 2 × 1 = 2",
+      "iç: 3 × 6 = 18: 2√{18}",
+      "√{18} = 3√{2}",
+      "2 × 3√{2} = 6√{2}"
+     ]
+    },
+    {
+     "yaz": "Çarpmada kök içleri **aynı olmak zorunda değil**. Bu şart toplamada gelecek."
+    }
+   ],
+   "soru": {
+    "kok": "2√{5} × 3√{2} kaçtır?",
+    "sik": [
+     "5√{10}",
+     "6√{7}",
+     "6√{10}"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Dıştakiler toplanmış. Hepsi çarpılıyor: 2 × 3.",
+     "İçtekiler toplanmış: 5 + 2. Onlar da çarpılır.",
+     null
+    ],
+    "evet": "Evet: 2 × 3 = 6, 5 × 2 = 10."
+   },
+   "yine": [
+    {
+     "yaz": "İki sepet düşün. Dış sepete dıştakileri, iç sepete içtekileri at. Her sepeti kendi içinde çarp, sonra yan yana yaz."
+    }
+   ],
+   "soru2": {
+    "kok": "√{2} × √{18} kaçtır?",
+    "sik": [
+     "6",
+     "√{20}",
+     "18"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "İçler toplanmış. Çarp: 2 × 18.",
+     "36’nın yarısı alınmış. 6 × 6 = 36."
+    ],
+    "evet": "Evet: √{36} = 6."
+   }
+  },
+  {
+   "bolum": "Köklü sayılarla işlem",
+   "baslik": "Kök, kendisiyle çarpılınca",
+   "adim": [
+    {
+     "yaz": "Kenarı √{7} olan karenin alanı kaç? Karekök zaten “alanı 7 olan karenin kenarı” demekti. Alan **7**.",
+     "sekil": "<svg viewBox='0 0 320 122'><rect class='c-dolu2' x='118' y='8' width='84' height='84' rx='0'/><text class='c-yazi' x='160' y='55' font-size='14' text-anchor='middle'>alan 7</text><text class='c-yazi' x='160' y='112' font-size='14' text-anchor='middle'>kenar √<tspan text-decoration='overline'>7</tspan></text></svg>"
+    },
+    {
+     "yaz": "Kâğıtta da aynı.",
+     "satir": [
+      "√{7} × √{7}",
+      "√{49}",
+      "7"
+     ]
+    },
+    {
+     "yaz": "Demek ki aynı kök kendisiyle çarpılınca **kök kalkar**: √{7} × √{7} = 7. 49 değil!"
+    },
+    {
+     "yaz": "Önünde sayı varsa onun da karesi alınır: 3√{2} × 3√{2}",
+     "satir": [
+      "dış: 3 × 3 = 9",
+      "iç: √{2} × √{2} = 2",
+      "9 × 2 = 18"
+     ]
+    },
+    {
+     "yaz": "Kısa yazılışı (3√{2})^{2} = 18. Sık yapılan yanlış yalnız 2 deyip 3’ü unutmak ya da 3’ü bir kez yazmaktır."
+    },
+    {
+     "yaz": "Birlikte: kenarları 5√{3} ve 2√{3} olan dikdörtgenin alanı?",
+     "satir": [
+      "dikdörtgenin alanı: en × boy",
+      "dış: 5 × 2 = 10",
+      "iç: √{3} × √{3} = 3",
+      "10 × 3 = 30"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "(2√{5})^{2} kaçtır?",
+    "sik": [
+     "10",
+     "20",
+     "100"
+    ],
+    "dogru": 1,
+    "neden": [
+     "2’nin karesi alınmamış: 2 × 5. 2’den de iki tane var.",
+     null,
+     "5’in karesi alınmış: 4 × 25. √{5} × √{5} yalnız 5 eder."
+    ],
+    "evet": "Evet: 4 × 5 = 20."
+   },
+   "yine": [
+    {
+     "yaz": "İki tane yazıp eşleştir: 4√{3} × 4√{3}",
+     "satir": [
+      "4 × 4 = 16",
+      "√{3} × √{3} = 3",
+      "16 × 3 = 48"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "√{11} × √{11} kaçtır?",
+    "sik": [
+     "121",
+     "√{22}",
+     "11"
+    ],
+    "dogru": 2,
+    "neden": [
+     "121 kökün içinde. Kökünü de almalısın.",
+     "İçler toplanmış. Çarpınca √{121} olur.",
+     null
+    ],
+    "evet": "Evet: kök kalktı, 11."
+   }
+  },
+  {
+   "bolum": "Köklü sayılarla işlem",
+   "baslik": "Köklü sayıları bölmek",
+   "adim": [
+    {
+     "yaz": "Bölme de çarpma gibi. √{36} ÷ √{4} = 6 ÷ 2 = 3. İçleri bölsek: √{36 ÷ 4} = √{9} = 3. Aynı."
+    },
+    {
+     "yaz": "Kural: **dıştakiler kendi arasında, içtekiler kendi arasında** bölünür."
+    },
+    {
+     "yaz": "Birlikte: 12√{10} ÷ 3√{2}",
+     "satir": [
+      "dış: 12 ÷ 3 = 4",
+      "iç: 10 ÷ 2 = 5",
+      "sonuç: 4√{5}"
+     ]
+    },
+    {
+     "yaz": "Bölme işareti yerine iki nokta ya da kesir çizgisi de kullanılır. Üçü de aynı: √{96} ÷ √{6}, √{96} : √{6}, {{√{96}|√{6}}}"
+    },
+    {
+     "yaz": "Tam bölünmüyorsa önce köke sok: 12 ÷ √{6}",
+     "satir": [
+      "12 = √{144}",
+      "144 ÷ 6 = 24: √{24}",
+      "24 = 4 × 6: 2√{6}"
+     ]
+    },
+    {
+     "yaz": "Dikdörtgende alanı kenara bölünce **öteki kenar** çıkar. Alan 30√{10}, kenar 5√{2} ise 30 ÷ 5 = 6 ve 10 ÷ 2 = 5: öteki kenar 6√{5}.",
+     "sekil": "<svg viewBox='0 0 320 134'><rect class='c-dolu' x='75' y='26' width='170' height='90' rx='0'/><text class='c-yazi' x='160' y='18' font-size='14' text-anchor='middle'>öteki kenar: 6√<tspan text-decoration='overline'>5</tspan></text><text class='c-yazi' x='65' y='76' font-size='14' text-anchor='end'>5√<tspan text-decoration='overline'>2</tspan></text><text class='c-yazi' x='160' y='76' font-size='14' text-anchor='middle'>alan 30√<tspan text-decoration='overline'>10</tspan></text></svg>"
+    }
+   ],
+   "soru": {
+    "kok": "10√{15} ÷ 2√{3} kaçtır?",
+    "sik": [
+     "5√{5}",
+     "8√{12}",
+     "5√{12}"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Çıkarılmış. Dışları da içleri de böl.",
+     "Dışlar bölünmüş ama içler çıkarılmış. 15 ÷ 3 yap."
+    ],
+    "evet": "Evet: 10 ÷ 2 = 5, 15 ÷ 3 = 5."
+   },
+   "yine": [
+    {
+     "yaz": "Emin olmak için geri çarp: 6√{14} ÷ 2√{7}",
+     "satir": [
+      "dış 3, iç 2: 3√{2}",
+      "kontrol: 3√{2} × 2√{7}",
+      "6√{14}: tuttu"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "√{75} ÷ √{3} kaçtır?",
+    "sik": [
+     "25",
+     "5",
+     "√{72}"
+    ],
+    "dogru": 1,
+    "neden": [
+     "25 kökün içinde. Kökünü de al.",
+     null,
+     "İçler çıkarılmış. 75’i 3’e böl."
+    ],
+    "evet": "Evet: √{25} = 5."
+   }
+  },
+  {
+   "bolum": "Köklü sayılarla işlem",
+   "baslik": "Toplamak için aynı kök gerekir",
+   "adim": [
+    {
+     "yaz": "2 elma ile 3 elma 5 elma eder. 2 elma ile 3 armut ise 5 elma etmez. Köklü sayılar da böyle."
+    },
+    {
+     "yaz": "2√{3} + 4√{3}: iki tane √{3}, dört tane √{3} daha. Hepsi 6 tane: **6√{3}**",
+     "sekil": "<svg viewBox='0 0 320 74'><rect class='c-dolu' x='20' y='12' width='46.6667' height='30' rx='0'/><text class='c-yazi' x='43.3333' y='32' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>3</tspan></text><rect class='c-dolu' x='66.6667' y='12' width='46.6667' height='30' rx='0'/><text class='c-yazi' x='90' y='32' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>3</tspan></text><rect class='c-dolu2' x='113.333' y='12' width='46.6667' height='30' rx='0'/><text class='c-yazi' x='136.667' y='32' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>3</tspan></text><rect class='c-dolu2' x='160' y='12' width='46.6667' height='30' rx='0'/><text class='c-yazi' x='183.333' y='32' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>3</tspan></text><rect class='c-dolu2' x='206.667' y='12' width='46.6667' height='30' rx='0'/><text class='c-yazi' x='230' y='32' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>3</tspan></text><rect class='c-dolu2' x='253.333' y='12' width='46.6667' height='30' rx='0'/><text class='c-yazi' x='276.667' y='32' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>3</tspan></text><text class='c-yazi' x='160' y='64' font-size='14' text-anchor='middle'>2 tane + 4 tane = 6 tane √<tspan text-decoration='overline'>3</tspan></text></svg>"
+    },
+    {
+     "yaz": "Kural: kök içleri **aynıysa** öndeki sayıları topla ya da çıkar. **Kök aynen kalır.**"
+    },
+    {
+     "yaz": "Birlikte: 7√{2} − 3√{2} + √{2}",
+     "satir": [
+      "√{2} demek 1√{2} demek",
+      "7 − 3 + 1 = 5",
+      "sonuç: 5√{2}"
+     ]
+    },
+    {
+     "yaz": "Kök içi değişmez: 2√{3} + 4√{3}, 6√{6} değildir. Elmaları toplayınca meyvenin adı değişmez."
+    },
+    {
+     "yaz": "Kök içleri farklıysa birleşmez: √{2} + √{3} öylece kalır, √{5} **olmaz**."
+    },
+    {
+     "yaz": "Eksi çıkarsa da aynı: −3√{5} + 2√{5}",
+     "satir": [
+      "−3 + 2 = −1",
+      "−1√{5}, kısaca −√{5}"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "5√{7} + 2√{7} kaçtır?",
+    "sik": [
+     "7√{14}",
+     "7√{7}",
+     "10√{7}"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Kök içleri de toplanmış. Kök, meyvenin adıdır, değişmez.",
+     null,
+     "5 ile 2 çarpılmış. Burada toplama var."
+    ],
+    "evet": "Evet: 5 + 2 = 7 tane √{7}."
+   },
+   "yine": [
+    {
+     "yaz": "√{7}’yi bir kutu say. 5 kutun vardı, 2 kutu daha geldi. Kutunun içi aynı, sayısı değişti.",
+     "sekil": "<svg viewBox='0 0 320 74'><rect class='c-dolu' x='20' y='12' width='40' height='30' rx='0'/><text class='c-yazi' x='40' y='32' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>7</tspan></text><rect class='c-dolu' x='60' y='12' width='40' height='30' rx='0'/><text class='c-yazi' x='80' y='32' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>7</tspan></text><rect class='c-dolu' x='100' y='12' width='40' height='30' rx='0'/><text class='c-yazi' x='120' y='32' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>7</tspan></text><rect class='c-dolu' x='140' y='12' width='40' height='30' rx='0'/><text class='c-yazi' x='160' y='32' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>7</tspan></text><rect class='c-dolu' x='180' y='12' width='40' height='30' rx='0'/><text class='c-yazi' x='200' y='32' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>7</tspan></text><rect class='c-dolu2' x='220' y='12' width='40' height='30' rx='0'/><text class='c-yazi' x='240' y='32' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>7</tspan></text><rect class='c-dolu2' x='260' y='12' width='40' height='30' rx='0'/><text class='c-yazi' x='280' y='32' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>7</tspan></text><text class='c-yazi' x='160' y='64' font-size='14' text-anchor='middle'>7 kutu</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "6√{5} − √{5} kaçtır?",
+    "sik": [
+     "6",
+     "6√{0}",
+     "5√{5}"
+    ],
+    "dogru": 2,
+    "neden": [
+     "√{5} silinmiş. 6 taneden 1 tane gitti, kökler duruyor.",
+     "Kök içleri çıkarılmış. İç değişmez, taneler çıkarılır.",
+     null
+    ],
+    "evet": "Evet: 6 taneden 1 gitti, 5 tane kaldı."
+   }
+  },
+  {
+   "bolum": "Köklü sayılarla işlem",
+   "baslik": "Farklı görünüyorsa önce sadeleştir",
+   "adim": [
+    {
+     "yaz": "√{8} + √{2}: kök içleri farklı. Birleşmez deyip bırakma. Önce **sadeleştirmeyi dene**."
+    },
+    {
+     "yaz": "√{8}’in içinde 4 var.",
+     "satir": [
+      "√{8} = 2√{2}",
+      "2√{2} + 1√{2}",
+      "= 3√{2}"
+     ]
+    },
+    {
+     "yaz": "Aynı meyve, farklı kılıkta saklanmış. Sadeleştirince ortaya çıktı."
+    },
+    {
+     "yaz": "Birlikte: √{75} − √{12}",
+     "satir": [
+      "√{75} = 5√{3}, çünkü 25 × 3",
+      "√{12} = 2√{3}, çünkü 4 × 3",
+      "5√{3} − 2√{3} = 3√{3}"
+     ]
+    },
+    {
+     "yaz": "Bir örnek de yerden: yan yana iki kare bahçe, alanları 50 m² ve 18 m². Yola bakan kenarların toplamı?",
+     "sekil": "<svg viewBox='0 0 320 134'><rect class='c-dolu' x='88' y='10' width='90' height='90' rx='0'/><rect class='c-dolu2' x='178' y='46' width='54' height='54' rx='0'/><text class='c-yazi' x='133' y='60' font-size='14' text-anchor='middle'>50 m²</text><text class='c-yazi' x='205' y='78' font-size='14' text-anchor='middle'>18 m²</text><text class='c-yazi' x='133' y='120' font-size='15' text-anchor='middle'>5√<tspan text-decoration='overline'>2</tspan></text><text class='c-yazi' x='205' y='120' font-size='15' text-anchor='middle'>3√<tspan text-decoration='overline'>2</tspan></text><line class='c-cizgi' x1='20' y1='101' x2='300' y2='101'/></svg>"
+    },
+    {
+     "yaz": "Kenarları bul, topla.",
+     "satir": [
+      "√{50} = 5√{2}",
+      "√{18} = 3√{2}",
+      "5√{2} + 3√{2} = 8√{2} m"
+     ]
+    },
+    {
+     "yaz": "50 + 18 = 68 deyip √{68} yazmak yanlış. O, iki bahçenin toplam alanı kadar **tek** bir kare olurdu."
+    }
+   ],
+   "soru": {
+    "kok": "√{18} + √{2} kaçtır?",
+    "sik": [
+     "√{20}",
+     "4√{2}",
+     "3√{2}"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Kök içleri toplanmış. Önce √{18}’i sadeleştir.",
+     null,
+     "√{18} = 3√{2} doğru. Bir tane √{2} daha var."
+    ],
+    "evet": "Evet: 3√{2} + 1√{2}."
+   },
+   "yine": [
+    {
+     "yaz": "Para gibi: bir 20’lik ile iki 10’luk. 20’liği iki 10’luğa çevirirsen dört tane 10’luk olur. Sadeleştirmek, aynı kâğıda çevirmektir."
+    }
+   ],
+   "soru2": {
+    "kok": "√{45} − √{20} kaçtır?",
+    "sik": [
+     "√{5}",
+     "5√{5}",
+     "√{25}"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Toplanmış: 3 + 2. Soruda çıkarma var.",
+     "Kök içleri çıkarılmış. √{45} = 3√{5} diye başla."
+    ],
+    "evet": "Evet: 3√{5} − 2√{5} = 1√{5}."
+   }
+  },
+  {
+   "bolum": "Köklü sayılarla işlem",
+   "baslik": "Kökleri tek köke toplama tuzağı",
+   "adim": [
+    {
+     "yaz": "En çok puan götüren yanlış: √{9} + √{16} = √{25} demek. Bakalım."
+    },
+    {
+     "yaz": "Doğrusunu hesapla.",
+     "satir": [
+      "√{9} = 3",
+      "√{16} = 4",
+      "3 + 4 = 7",
+      "ama √{25} = 5"
+     ]
+    },
+    {
+     "yaz": "7 ile 5 aynı değil. Demek ki toplarken ve çıkarırken kökler **tek çatı altına girmez**."
+    },
+    {
+     "yaz": "Uç uca koyunca da görünür: kenarı 3 ile kenarı 4 olan karelerin tabanı 7 yer tutar. Alanı 25 olan karenin tabanı 5.",
+     "sekil": "<svg viewBox='0 0 320 118'><rect class='c-dolu' x='30' y='40' width='48' height='48' rx='0'/><text class='c-yazi' x='54' y='69' font-size='14' text-anchor='middle'>9</text><text class='c-yazi' x='54' y='108' font-size='14' text-anchor='middle'>3</text><rect class='c-dolu2' x='112' y='24' width='64' height='64' rx='0'/><text class='c-yazi' x='144' y='61' font-size='14' text-anchor='middle'>16</text><text class='c-yazi' x='144' y='108' font-size='14' text-anchor='middle'>4</text><rect class='c-dolu3' x='210' y='8' width='80' height='80' rx='0'/><text class='c-yazi' x='250' y='53' font-size='14' text-anchor='middle'>25</text><text class='c-yazi' x='250' y='108' font-size='14' text-anchor='middle'>5</text></svg>"
+    },
+    {
+     "yaz": "Yan yana koyalım. Kafan karışırsa küçük tam karelerle dene, sana doğruyu söyler.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-cizgi' x='11' y='6' width='56' height='30' rx='0'/><text class='c-yazi' x='39' y='26.5' font-size='14' text-anchor='middle'>× ve ÷</text><rect class='c-cizgi' x='67' y='6' width='114' height='30' rx='0'/><text class='c-yazi' x='124' y='26.5' font-size='14' text-anchor='middle'>tek köke girer</text><rect class='c-cizgi' x='181' y='6' width='128' height='30' rx='0'/><text class='c-yazi' x='245' y='26.5' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>4</tspan> × √<tspan text-decoration='overline'>9</tspan> = √<tspan text-decoration='overline'>36</tspan></text><rect class='c-cizgi' x='11' y='36' width='56' height='30' rx='0'/><text class='c-yazi' x='39' y='56.5' font-size='14' text-anchor='middle'>+ ve −</text><rect class='c-cizgi' x='67' y='36' width='114' height='30' rx='0'/><text class='c-yazi' x='124' y='56.5' font-size='14' text-anchor='middle'>tek köke girmez</text><rect class='c-cizgi' x='181' y='36' width='128' height='30' rx='0'/><text class='c-yazi' x='245' y='56.5' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>9</tspan> + √<tspan text-decoration='overline'>16</tspan> ≠ √<tspan text-decoration='overline'>25</tspan></text></svg>"
+    },
+    {
+     "yaz": "Şekildeki ≠ işareti “eşit değil” demek."
+    }
+   ],
+   "soru": {
+    "kok": "√{36} + √{64} kaçtır?",
+    "sik": [
+     "14",
+     "48",
+     "√{100}"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "6 ile 8 çarpılmış. Arada artı var.",
+     "İçler toplanmış. Toplamada kökler birleşmez."
+    ],
+    "evet": "Evet: 6 + 8 = 14."
+   },
+   "yine": [
+    {
+     "yaz": "Kökün içinde hazır bir artı varsa iş başka: √{36 + 64}. Orada önce **içeriyi** topla, √{100} = 10."
+    },
+    {
+     "yaz": "Burada iki ayrı kök var. İki ayrı sayı, önce onları bul."
+    }
+   ],
+   "soru2": {
+    "kok": "√{100} − √{36} kaçtır?",
+    "sik": [
+     "8",
+     "4",
+     "32"
+    ],
+    "dogru": 1,
+    "neden": [
+     "100’den 36 çıkarılıp kökü alınmış. Kökleri ayrı al.",
+     null,
+     "Sayıların yarısı alınmış: 50 − 18. Yarı değil, kök gerekiyor."
+    ],
+    "evet": "Evet: 10 − 6 = 4."
+   }
+  },
+  {
+   "bolum": "Ondalıklar ve gerçek sayılar",
+   "baslik": "Virgülü kesre çevirmek",
+   "adim": [
+    {
+     "yaz": "Birazdan √{0,36} bulacağız. Önce virgüllü sayıları kesre çevirmeyi hatırlayalım."
+    },
+    {
+     "yaz": "1 lira 100 kuruştur. 36 kuruş, liranın 100 parçasından 36’sı: 0,36 = {{36|100}}. Üstteki sayıya pay, alttakine payda denir."
+    },
+    {
+     "yaz": "Virgülün sağında kaç basamak varsa altta 1’in yanına **o kadar sıfır** gelir.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-cizgi' x='50' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='100' y='26.5' font-size='14' text-anchor='middle'>0,4</text><rect class='c-cizgi' x='150' y='6' width='120' height='30' rx='0'/><text class='c-yazi' x='210' y='26.5' font-size='14' text-anchor='middle'>4 / 10</text><rect class='c-cizgi' x='50' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='100' y='56.5' font-size='14' text-anchor='middle'>0,36</text><rect class='c-cizgi' x='150' y='36' width='120' height='30' rx='0'/><text class='c-yazi' x='210' y='56.5' font-size='14' text-anchor='middle'>36 / 100</text><rect class='c-cizgi' x='50' y='66' width='100' height='30' rx='0'/><text class='c-yazi' x='100' y='86.5' font-size='14' text-anchor='middle'>1,44</text><rect class='c-cizgi' x='150' y='66' width='120' height='30' rx='0'/><text class='c-yazi' x='210' y='86.5' font-size='14' text-anchor='middle'>144 / 100</text><rect class='c-cizgi' x='50' y='96' width='100' height='30' rx='0'/><text class='c-yazi' x='100' y='116.5' font-size='14' text-anchor='middle'>0,007</text><rect class='c-cizgi' x='150' y='96' width='120' height='30' rx='0'/><text class='c-yazi' x='210' y='116.5' font-size='14' text-anchor='middle'>7 / 1000</text></svg>"
+    },
+    {
+     "yaz": "Birlikte: 2,25",
+     "satir": [
+      "virgülün sağında 2 basamak: altta 100",
+      "virgülü kaldır: 225",
+      "{{225|100}}"
+     ]
+    },
+    {
+     "yaz": "Geri dönmek de lazım: {{13|10}}",
+     "satir": [
+      "altta bir sıfır: virgülün sağında 1 basamak",
+      "1,3"
+     ]
+    },
+    {
+     "yaz": "Sondaki sıfır değeri değiştirmez: 0,4 = 0,40. Yani {{4|10}} = {{40|100}}. Bu az sonra işine yarayacak."
+    }
+   ],
+   "soru": {
+    "kok": "0,09 hangi kesirdir?",
+    "sik": [
+     "{{9|10}}",
+     "{{9|100}}",
+     "{{9|1000}}"
+    ],
+    "dogru": 1,
+    "neden": [
+     "O 0,9’dur. Virgülün sağında iki basamak var.",
+     null,
+     "Üç sıfır için üç basamak gerekir: 0,009."
+    ],
+    "evet": "Evet: iki basamak, iki sıfır."
+   },
+   "yine": [
+    {
+     "yaz": "Kuruşa çevir. 0,09 lira 9 kuruştur, 0,9 lira 90 kuruş. 9 kuruş, 100’ün 9’u."
+    }
+   ],
+   "soru2": {
+    "kok": "{{15|10}} virgüllü nasıl yazılır?",
+    "sik": [
+     "0,15",
+     "15,10",
+     "1,5"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Bu {{15|100}}. Altta tek sıfır var.",
+     "Kesir çizgisi virgüle dönmez. 15’i 10’a böl.",
+     null
+    ],
+    "evet": "Evet: tek sıfır, virgülün sağında tek basamak."
+   }
+  },
+  {
+   "bolum": "Ondalıklar ve gerçek sayılar",
+   "baslik": "Virgüllü sayının karekökü",
+   "adim": [
+    {
+     "yaz": "Kesrin kökü alınırken **üstün kökü ve altın kökü** ayrı ayrı alınır. Çünkü kesir bir bölmedir."
+    },
+    {
+     "yaz": "√{0,36} için:",
+     "satir": [
+      "0,36 = {{36|100}}",
+      "√{36} = 6, √{100} = 10",
+      "{{6|10}} = 0,6",
+      "kontrol: 0,6 × 0,6 = 0,36"
+     ]
+    },
+    {
+     "yaz": "Birlikte: √{1,44}",
+     "satir": [
+      "1,44 = {{144|100}}",
+      "{{12|10}} = 1,2"
+     ]
+    },
+    {
+     "yaz": "Şekilde gör. Kenarı 1 olan kare 100 kutu. 36 kutu boyalı, yani 0,36’sı. Boyalı karenin kenarı 10 parçanın 6’sı: 0,6.",
+     "sekil": "<svg viewBox='0 0 320 150'><rect class='c-cizgi' x='100' y='8' width='12' height='12' rx='0'/><rect class='c-cizgi' x='100' y='20' width='12' height='12' rx='0'/><rect class='c-cizgi' x='100' y='32' width='12' height='12' rx='0'/><rect class='c-cizgi' x='100' y='44' width='12' height='12' rx='0'/><rect class='c-dolu2' x='100' y='56' width='12' height='12' rx='0'/><rect class='c-dolu2' x='100' y='68' width='12' height='12' rx='0'/><rect class='c-dolu2' x='100' y='80' width='12' height='12' rx='0'/><rect class='c-dolu2' x='100' y='92' width='12' height='12' rx='0'/><rect class='c-dolu2' x='100' y='104' width='12' height='12' rx='0'/><rect class='c-dolu2' x='100' y='116' width='12' height='12' rx='0'/><rect class='c-cizgi' x='112' y='8' width='12' height='12' rx='0'/><rect class='c-cizgi' x='112' y='20' width='12' height='12' rx='0'/><rect class='c-cizgi' x='112' y='32' width='12' height='12' rx='0'/><rect class='c-cizgi' x='112' y='44' width='12' height='12' rx='0'/><rect class='c-dolu2' x='112' y='56' width='12' height='12' rx='0'/><rect class='c-dolu2' x='112' y='68' width='12' height='12' rx='0'/><rect class='c-dolu2' x='112' y='80' width='12' height='12' rx='0'/><rect class='c-dolu2' x='112' y='92' width='12' height='12' rx='0'/><rect class='c-dolu2' x='112' y='104' width='12' height='12' rx='0'/><rect class='c-dolu2' x='112' y='116' width='12' height='12' rx='0'/><rect class='c-cizgi' x='124' y='8' width='12' height='12' rx='0'/><rect class='c-cizgi' x='124' y='20' width='12' height='12' rx='0'/><rect class='c-cizgi' x='124' y='32' width='12' height='12' rx='0'/><rect class='c-cizgi' x='124' y='44' width='12' height='12' rx='0'/><rect class='c-dolu2' x='124' y='56' width='12' height='12' rx='0'/><rect class='c-dolu2' x='124' y='68' width='12' height='12' rx='0'/><rect class='c-dolu2' x='124' y='80' width='12' height='12' rx='0'/><rect class='c-dolu2' x='124' y='92' width='12' height='12' rx='0'/><rect class='c-dolu2' x='124' y='104' width='12' height='12' rx='0'/><rect class='c-dolu2' x='124' y='116' width='12' height='12' rx='0'/><rect class='c-cizgi' x='136' y='8' width='12' height='12' rx='0'/><rect class='c-cizgi' x='136' y='20' width='12' height='12' rx='0'/><rect class='c-cizgi' x='136' y='32' width='12' height='12' rx='0'/><rect class='c-cizgi' x='136' y='44' width='12' height='12' rx='0'/><rect class='c-dolu2' x='136' y='56' width='12' height='12' rx='0'/><rect class='c-dolu2' x='136' y='68' width='12' height='12' rx='0'/><rect class='c-dolu2' x='136' y='80' width='12' height='12' rx='0'/><rect class='c-dolu2' x='136' y='92' width='12' height='12' rx='0'/><rect class='c-dolu2' x='136' y='104' width='12' height='12' rx='0'/><rect class='c-dolu2' x='136' y='116' width='12' height='12' rx='0'/><rect class='c-cizgi' x='148' y='8' width='12' height='12' rx='0'/><rect class='c-cizgi' x='148' y='20' width='12' height='12' rx='0'/><rect class='c-cizgi' x='148' y='32' width='12' height='12' rx='0'/><rect class='c-cizgi' x='148' y='44' width='12' height='12' rx='0'/><rect class='c-dolu2' x='148' y='56' width='12' height='12' rx='0'/><rect class='c-dolu2' x='148' y='68' width='12' height='12' rx='0'/><rect class='c-dolu2' x='148' y='80' width='12' height='12' rx='0'/><rect class='c-dolu2' x='148' y='92' width='12' height='12' rx='0'/><rect class='c-dolu2' x='148' y='104' width='12' height='12' rx='0'/><rect class='c-dolu2' x='148' y='116' width='12' height='12' rx='0'/><rect class='c-cizgi' x='160' y='8' width='12' height='12' rx='0'/><rect class='c-cizgi' x='160' y='20' width='12' height='12' rx='0'/><rect class='c-cizgi' x='160' y='32' width='12' height='12' rx='0'/><rect class='c-cizgi' x='160' y='44' width='12' height='12' rx='0'/><rect class='c-dolu2' x='160' y='56' width='12' height='12' rx='0'/><rect class='c-dolu2' x='160' y='68' width='12' height='12' rx='0'/><rect class='c-dolu2' x='160' y='80' width='12' height='12' rx='0'/><rect class='c-dolu2' x='160' y='92' width='12' height='12' rx='0'/><rect class='c-dolu2' x='160' y='104' width='12' height='12' rx='0'/><rect class='c-dolu2' x='160' y='116' width='12' height='12' rx='0'/><rect class='c-cizgi' x='172' y='8' width='12' height='12' rx='0'/><rect class='c-cizgi' x='172' y='20' width='12' height='12' rx='0'/><rect class='c-cizgi' x='172' y='32' width='12' height='12' rx='0'/><rect class='c-cizgi' x='172' y='44' width='12' height='12' rx='0'/><rect class='c-cizgi' x='172' y='56' width='12' height='12' rx='0'/><rect class='c-cizgi' x='172' y='68' width='12' height='12' rx='0'/><rect class='c-cizgi' x='172' y='80' width='12' height='12' rx='0'/><rect class='c-cizgi' x='172' y='92' width='12' height='12' rx='0'/><rect class='c-cizgi' x='172' y='104' width='12' height='12' rx='0'/><rect class='c-cizgi' x='172' y='116' width='12' height='12' rx='0'/><rect class='c-cizgi' x='184' y='8' width='12' height='12' rx='0'/><rect class='c-cizgi' x='184' y='20' width='12' height='12' rx='0'/><rect class='c-cizgi' x='184' y='32' width='12' height='12' rx='0'/><rect class='c-cizgi' x='184' y='44' width='12' height='12' rx='0'/><rect class='c-cizgi' x='184' y='56' width='12' height='12' rx='0'/><rect class='c-cizgi' x='184' y='68' width='12' height='12' rx='0'/><rect class='c-cizgi' x='184' y='80' width='12' height='12' rx='0'/><rect class='c-cizgi' x='184' y='92' width='12' height='12' rx='0'/><rect class='c-cizgi' x='184' y='104' width='12' height='12' rx='0'/><rect class='c-cizgi' x='184' y='116' width='12' height='12' rx='0'/><rect class='c-cizgi' x='196' y='8' width='12' height='12' rx='0'/><rect class='c-cizgi' x='196' y='20' width='12' height='12' rx='0'/><rect class='c-cizgi' x='196' y='32' width='12' height='12' rx='0'/><rect class='c-cizgi' x='196' y='44' width='12' height='12' rx='0'/><rect class='c-cizgi' x='196' y='56' width='12' height='12' rx='0'/><rect class='c-cizgi' x='196' y='68' width='12' height='12' rx='0'/><rect class='c-cizgi' x='196' y='80' width='12' height='12' rx='0'/><rect class='c-cizgi' x='196' y='92' width='12' height='12' rx='0'/><rect class='c-cizgi' x='196' y='104' width='12' height='12' rx='0'/><rect class='c-cizgi' x='196' y='116' width='12' height='12' rx='0'/><rect class='c-cizgi' x='208' y='8' width='12' height='12' rx='0'/><rect class='c-cizgi' x='208' y='20' width='12' height='12' rx='0'/><rect class='c-cizgi' x='208' y='32' width='12' height='12' rx='0'/><rect class='c-cizgi' x='208' y='44' width='12' height='12' rx='0'/><rect class='c-cizgi' x='208' y='56' width='12' height='12' rx='0'/><rect class='c-cizgi' x='208' y='68' width='12' height='12' rx='0'/><rect class='c-cizgi' x='208' y='80' width='12' height='12' rx='0'/><rect class='c-cizgi' x='208' y='92' width='12' height='12' rx='0'/><rect class='c-cizgi' x='208' y='104' width='12' height='12' rx='0'/><rect class='c-cizgi' x='208' y='116' width='12' height='12' rx='0'/><text class='c-yazi' x='92' y='97' font-size='14' text-anchor='end'>0,6</text><text class='c-yazi' x='160' y='146' font-size='14' text-anchor='middle'>kenarı 1 olan kare, 36 kutu boyalı</text></svg>"
+    },
+    {
+     "yaz": "Şaşırtabilir: 0 ile 1 arasındaki sayının kökü **kendisinden büyüktür**. 0,6, 0,36’dan büyük."
+    }
+   ],
+   "soru": {
+    "kok": "√{0,25} kaçtır?",
+    "sik": [
+     "0,05",
+     "0,125",
+     "0,5"
+    ],
+    "dogru": 2,
+    "neden": [
+     "0,05 × 0,05 = 0,0025 eder. √{100} = 10’dur.",
+     "0,25’in yarısı alınmış. Kesre çevir: {{25|100}}.",
+     null
+    ],
+    "evet": "Evet: {{5|10}} = 0,5."
+   },
+   "yine": [
+    {
+     "yaz": "Alanı 0,25 m² olan kare bir masa düşün. Kenarı yarım metre: 0,5. Yarımın yarısı çeyrek, yani 0,25."
+    },
+    {
+     "yaz": "Kesirle:",
+     "satir": [
+      "√{25} = 5",
+      "√{100} = 10",
+      "{{5|10}} = 0,5"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "√{1,21} kaçtır?",
+    "sik": [
+     "1,1",
+     "0,11",
+     "11"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Alt 100, kökü 10. 11’i 10’a böl.",
+     "Altı da hesaba kat: √{100} = 10."
+    ],
+    "evet": "Evet: {{11|10}} = 1,1."
+   }
+  },
+  {
+   "bolum": "Ondalıklar ve gerçek sayılar",
+   "baslik": "Virgülden sonraki basamakları say",
+   "adim": [
+    {
+     "yaz": "√{0,4} için 0,2 demek sık yapılan yanlıştır."
+    },
+    {
+     "yaz": "Sınayalım.",
+     "satir": [
+      "0,2 × 0,2 = 0,04",
+      "0,04 ile 0,4 aynı değil",
+      "demek ki 0,2 olmaz"
+     ]
+    },
+    {
+     "yaz": "Neden olmadı? 0,4 = {{4|10}}. Üstteki 4 tam kare ama alttaki **10 tam kare değil**. 100 ve 10.000 tam karedir, 10 ve 1000 değildir."
+    },
+    {
+     "yaz": "Altı 100 yapmak için sona bir 0 ekle.",
+     "satir": [
+      "0,4 = 0,40 = {{40|100}}",
+      "40 tam kare değil",
+      "√{0,4} tam çıkmaz"
+     ]
+    },
+    {
+     "yaz": "Demek ki virgülden sonra **2 ya da 4 basamak** olsun. Eksikse sona 0 ekle, sonra üste bak.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='5' y='6' width='60' height='30' rx='0'/><text class='c-yazi' x='35' y='26.5' font-size='14' text-anchor='middle'>sayı</text><rect class='c-dolu' x='65' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='115' y='26.5' font-size='14' text-anchor='middle'>kesir</text><rect class='c-dolu' x='165' y='6' width='150' height='30' rx='0'/><text class='c-yazi' x='240' y='26.5' font-size='14' text-anchor='middle'>üst</text><rect class='c-cizgi' x='5' y='36' width='60' height='30' rx='0'/><text class='c-yazi' x='35' y='56.5' font-size='14' text-anchor='middle'>0,09</text><rect class='c-cizgi' x='65' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='115' y='56.5' font-size='14' text-anchor='middle'>9 / 100</text><rect class='c-cizgi' x='165' y='36' width='150' height='30' rx='0'/><text class='c-yazi' x='240' y='56.5' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>9</tspan> = 3: tam</text><rect class='c-cizgi' x='5' y='66' width='60' height='30' rx='0'/><text class='c-yazi' x='35' y='86.5' font-size='14' text-anchor='middle'>0,9</text><rect class='c-cizgi' x='65' y='66' width='100' height='30' rx='0'/><text class='c-yazi' x='115' y='86.5' font-size='14' text-anchor='middle'>90 / 100</text><rect class='c-cizgi' x='165' y='66' width='150' height='30' rx='0'/><text class='c-yazi' x='240' y='86.5' font-size='14' text-anchor='middle'>90 tam kare değil</text><rect class='c-cizgi' x='5' y='96' width='60' height='30' rx='0'/><text class='c-yazi' x='35' y='116.5' font-size='14' text-anchor='middle'>2,5</text><rect class='c-cizgi' x='65' y='96' width='100' height='30' rx='0'/><text class='c-yazi' x='115' y='116.5' font-size='14' text-anchor='middle'>250 / 100</text><rect class='c-cizgi' x='165' y='96' width='150' height='30' rx='0'/><text class='c-yazi' x='240' y='116.5' font-size='14' text-anchor='middle'>250 tam kare değil</text></svg>"
+    },
+    {
+     "yaz": "Dört basamaklı bir örnek: √{0,0169}",
+     "satir": [
+      "{{169|10000}}",
+      "√{169} = 13, √{10000} = 100",
+      "{{13|100}} = 0,13"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "√{0,0049} kaçtır?",
+    "sik": [
+     "0,7",
+     "0,07",
+     "0,007"
+    ],
+    "dogru": 1,
+    "neden": [
+     "0,7 × 0,7 = 0,49 eder. Burada virgülden sonra 4 basamak var.",
+     null,
+     "Altta 10000 var. Onun kökü 1000 değil, 100’dür."
+    ],
+    "evet": "Evet: {{7|100}} = 0,07."
+   },
+   "yine": [
+    {
+     "yaz": "Virgülden sonraki basamakları ikişer ikişer ayır: 00 ve 49. Her ikili, kökte **bir** basamak olur. İki ikili varsa kökte virgülden sonra iki basamak vardır."
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisinin karekökü köksüz yazılabilir?",
+    "sik": [
+     "0,16",
+     "0,9",
+     "1,6"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "0,9 = 0,90 = {{90|100}}. 90 tam kare değil.",
+     "1,6 = 1,60 = {{160|100}}. 160 tam kare değil."
+    ],
+    "evet": "Evet: √{0,16} = {{4|10}} = 0,4."
+   }
+  },
+  {
+   "bolum": "Ondalıklar ve gerçek sayılar",
+   "baslik": "Rasyonel ve irrasyonel sayılar",
+   "adim": [
+    {
+     "yaz": "Bazı sayılar **kesir olarak** yazılabilir. Altı ve üstü tam sayı, altı 0 değil. Bunlara **rasyonel sayı** denir."
+    },
+    {
+     "yaz": "Örnekler.",
+     "satir": [
+      "0,4 = {{4|10}}",
+      "7 = {{7|1}}: tam sayılar da rasyonel",
+      "√{25} = 5 = {{5|1}}"
+     ]
+    },
+    {
+     "yaz": "Virgülden sonra hep tekrar eden sayılar da rasyoneldir. 1’i 3’e böl: 0,333… Bitmiyor ama 3 hep tekrar ediyor. Bu tam olarak {{1|3}}. Böyle sayılara **devirli** denir."
+    },
+    {
+     "yaz": "√{2} ise 1,41421… diye gider. Ne biter ne de düzenli tekrar eder. Hiçbir kesir ona eşit olmaz. Bunlara **irrasyonel sayı** denir."
+    },
+    {
+     "yaz": "Kısa yolu: kökün içindeki doğal sayı **tam kareyse rasyonel, değilse irrasyoneldir**. Kök işareti görmek yetmez.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-cizgi' x='30' y='6' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='26.5' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>49</tspan> = 7</text><rect class='c-cizgi' x='160' y='6' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='26.5' font-size='14' text-anchor='middle'>rasyonel</text><rect class='c-cizgi' x='30' y='36' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='56.5' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>0,16</tspan> = 0,4</text><rect class='c-cizgi' x='160' y='36' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='56.5' font-size='14' text-anchor='middle'>rasyonel</text><rect class='c-cizgi' x='30' y='66' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='86.5' font-size='14' text-anchor='middle'>√<tspan text-decoration='overline'>10</tspan></text><rect class='c-cizgi' x='160' y='66' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='86.5' font-size='14' text-anchor='middle'>irrasyonel</text><rect class='c-cizgi' x='30' y='96' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='116.5' font-size='14' text-anchor='middle'>3√<tspan text-decoration='overline'>2</tspan></text><rect class='c-cizgi' x='160' y='96' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='116.5' font-size='14' text-anchor='middle'>irrasyonel</text></svg>"
+    },
+    {
+     "yaz": "Çemberde kullanılan **π** sayısı da irrasyoneldir. 3,14 onun yaklaşık değeridir."
+    }
+   ],
+   "soru": {
+    "kok": "Hangisi irrasyoneldir?",
+    "sik": [
+     "√{81}",
+     "√{8}",
+     "0,666…"
+    ],
+    "dogru": 1,
+    "neden": [
+     "81 tam kare. Kökü 9, kesir olarak yazılır.",
+     null,
+     "6 düzenli tekrar ediyor. Devirli sayılar rasyoneldir."
+    ],
+    "evet": "Evet: 8 tam kare değil."
+   },
+   "yine": [
+    {
+     "yaz": "Üç soru sor. Kökten kurtuluyor mu? Virgülden sonrası bitiyor mu? Düzenli tekrar ediyor mu? Birine bile evet diyorsan rasyonel."
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisi rasyoneldir?",
+    "sik": [
+     "√{20}",
+     "√{0,09}",
+     "√{3}"
+    ],
+    "dogru": 1,
+    "neden": [
+     "20 tam kare değil: 16 ile 25 arasında.",
+     null,
+     "3 tam kare değil: 1 ile 4 arasında."
+    ],
+    "evet": "Evet: √{0,09} = 0,3."
+   }
+  },
+  {
+   "bolum": "Ondalıklar ve gerçek sayılar",
+   "baslik": "Gerçek sayılar",
+   "adim": [
+    {
+     "yaz": "Rasyoneller ile irrasyoneller birlikte **gerçek sayıları** oluşturur. Sayı doğrusundaki her nokta bir gerçek sayıdır.",
+     "sekil": "<svg viewBox='0 0 320 196'><rect class='c-cizgi' x='6' y='24' width='308' height='164' rx='10'/><text class='c-yazi' x='160' y='17' font-size='14' text-anchor='middle'>gerçek sayılar</text><rect class='c-dolu' x='18' y='38' width='166' height='138' rx='8'/><text class='c-yazi' x='101' y='58' font-size='14' text-anchor='middle'>rasyonel</text><rect class='c-dolu3' x='30' y='92' width='142' height='72' rx='8'/><text class='c-yazi' x='50' y='82' font-size='13' text-anchor='middle'>0,4</text><text class='c-yazi' x='101' y='82' font-size='13' text-anchor='middle'>1/3</text><text class='c-yazi' x='152' y='82' font-size='13' text-anchor='middle'>−2/5</text><text class='c-yazi' x='101' y='112' font-size='13' text-anchor='middle'>tam sayılar</text><text class='c-yazi' x='52' y='140' font-size='13' text-anchor='middle'>−3</text><text class='c-yazi' x='82' y='140' font-size='13' text-anchor='middle'>0</text><text class='c-yazi' x='112' y='140' font-size='13' text-anchor='middle'>7</text><text class='c-yazi' x='146' y='140' font-size='13' text-anchor='middle'>√<tspan text-decoration='overline'>25</tspan></text><rect class='c-dolu2' x='196' y='38' width='106' height='138' rx='8'/><text class='c-yazi' x='249' y='58' font-size='14' text-anchor='middle'>irrasyonel</text><text class='c-yazi' x='249' y='92' font-size='15' text-anchor='middle'>√<tspan text-decoration='overline'>2</tspan></text><text class='c-yazi' x='249' y='120' font-size='15' text-anchor='middle'>√<tspan text-decoration='overline'>10</tspan></text><text class='c-yazi' x='249' y='148' font-size='15' text-anchor='middle'>π</text></svg>"
+    },
+    {
+     "yaz": "Bir sayı aynı anda hem rasyonel hem irrasyonel olamaz. İki kutu ayrı."
+    },
+    {
+     "yaz": "Rasyonel kutusunun içinde küçük bir kutu daha var: tam sayılar. Her tam sayı rasyoneldir. Ama her rasyonel tam sayı değildir: 0,4 gibi."
+    },
+    {
+     "yaz": "√{36}’nın yerini bulalım.",
+     "satir": [
+      "√{36} = 6",
+      "6 tam sayı, öyleyse rasyonel",
+      "her rasyonel gibi o da gerçek sayı"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "√{7} için hangisi doğrudur?",
+    "sik": [
+     "Köklü olduğu için gerçek sayı değildir.",
+     "Hem irrasyonel hem gerçek sayıdır.",
+     "Rasyonel sayıdır."
+    ],
+    "dogru": 1,
+    "neden": [
+     "Köklü sayının da sayı doğrusunda yeri var: √{7}, 2 ile 3 arasında.",
+     null,
+     "7 tam kare değil, kökten kurtulmuyor."
+    ],
+    "evet": "Evet: 7 tam kare değil; irrasyoneller de gerçek sayıdır."
+   },
+   "yine": [
+    {
+     "yaz": "Bir okul düşün, adı Gerçek Sayılar. İki şubesi var: rasyonel ve irrasyonel. Her öğrenci bu okulda, ama yalnız **bir** şubede."
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisi rasyoneldir ama tam sayı **değildir**?",
+    "sik": [
+     "−4",
+     "√{11}",
+     "0,7"
+    ],
+    "dogru": 2,
+    "neden": [
+     "−4 de bir tam sayı. Eksi olması bunu değiştirmez.",
+     "11 tam kare değil. O, irrasyonel kutusunda.",
+     null
+    ],
+    "evet": "Evet: 0,7 = {{7|10}}."
+   }
+  },
+  {
+   "bolum": "Ondalıklar ve gerçek sayılar",
+   "baslik": "Kökten kurtulan çarpım",
+   "adim": [
+    {
+     "yaz": "Köklü iki sayıyı çarpınca kök bazen kaybolur. Ne zaman? **İçerileri aynıysa.** Sadeleştirince belli olur."
+    },
+    {
+     "yaz": "√{8} × √{50}",
+     "satir": [
+      "2√{2} × 5√{2}: içeride ikisinde de 2",
+      "dış: 2 × 5 = 10, iç: √{2} × √{2} = 2",
+      "10 × 2 = 20: doğal sayı"
+     ]
+    },
+    {
+     "yaz": "√{8} × √{12}",
+     "satir": [
+      "2√{2} × 2√{3}: içerileri farklı",
+      "4√{6}: kök kaldı"
+     ]
+    },
+    {
+     "yaz": "Aynı işi başka türlü de sorarlar: “√{3 · n} doğal sayı olsun.” 3 × n tam kare olmalı. Bunun için n’nin içinde bir 3 ve bir tam kare gerekir: 3, 12, 27, 48…"
+    }
+   ],
+   "soru": {
+    "kok": "√{5} hangisiyle çarpılırsa sonuç doğal sayı olur?",
+    "sik": [
+     "√{10}",
+     "√{15}",
+     "√{20}"
+    ],
+    "dogru": 2,
+    "neden": [
+     "√{50} = 5√{2}. Kök kaldı.",
+     "√{75} = 5√{3}. Kök kaldı.",
+     null
+    ],
+    "evet": "Evet: √{100} = 10."
+   },
+   "yine": [
+    {
+     "yaz": "Kökler eşini arar. √{5}, başka bir √{5} bulunca ikisi birlikte 5 olup dışarı çıkar. √{20}’yi sadeleştir, içinde √{5} saklı mı bak."
+    }
+   ],
+   "soru2": {
+    "kok": "√{2} × √{n} doğal sayı olsun. n hangisi olabilir?",
+    "sik": [
+     "8",
+     "6",
+     "4"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "√{12} = 2√{3}. Kök kaldı.",
+     "√{8} = 2√{2}. 4 tam kare ama √{2} eşini bulamadı."
+    ],
+    "evet": "Evet: √{16} = 4."
+   }
+  },
+  {
+   "bolum": "Ondalıklar ve gerçek sayılar",
+   "baslik": "Köklü kenarlarla çevre ve alan",
+   "adim": [
+    {
+     "yaz": "Şekil sorularında iki iş var: **çevre** toplamadır, **alan** çarpmadır. Köklülerde ikisinin kuralı farklı, karıştırma."
+    },
+    {
+     "yaz": "Bir dikdörtgenin kenarları √{50} ve √{8} metre olsun. İlk iş sadeleştirmek: 5√{2} ve 2√{2}.",
+     "sekil": "<svg viewBox='0 0 320 124'><rect class='c-dolu' x='60' y='26' width='200' height='80' rx='0'/><text class='c-yazi' x='160' y='18' font-size='14' text-anchor='middle'>5√<tspan text-decoration='overline'>2</tspan></text><text class='c-yazi' x='50' y='71' font-size='14' text-anchor='end'>2√<tspan text-decoration='overline'>2</tspan></text><text class='c-yazi' x='160' y='71' font-size='14' text-anchor='middle'>alan ?</text></svg>"
+    },
+    {
+     "yaz": "Çevre: dört kenarı topla.",
+     "satir": [
+      "iki kenar: 5√{2} + 2√{2} = 7√{2}",
+      "iki katı: 14√{2} metre"
+     ]
+    },
+    {
+     "yaz": "Alan: en × boy.",
+     "satir": [
+      "dış: 5 × 2 = 10",
+      "iç: √{2} × √{2} = 2",
+      "10 × 2 = 20 metrekare"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Alanı 32 m² olan kare bahçenin çevresi kaç metredir?",
+    "sik": [
+     "4√{2}",
+     "16√{2}",
+     "8√{2}"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Bu yalnız bir kenar. Karede dört kenar var.",
+     null,
+     "İki kenar toplanmış. Dört kenarı da al."
+    ],
+    "evet": "Evet: √{32} = 4√{2}, dört katı 16√{2}."
+   },
+   "yine": [
+    {
+     "yaz": "Çevrede yürürsün, adımları toplarsın. Alanda halı serersin, eni boyla çarparsın."
+    },
+    {
+     "yaz": "Alanı 18 olan karede:",
+     "satir": [
+      "kenar √{18} = 3√{2}",
+      "çevre 4 × 3√{2} = 12√{2}"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Kenarları √{27} ve √{12} olan dikdörtgenin alanı kaçtır?",
+    "sik": [
+     "5√{3}",
+     "6√{3}",
+     "18"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Kenarlar toplanmış. Alanda çarpılır.",
+     "√{3} × √{3} = 3 unutulmuş, kök bir kez yazılmış.",
+     null
+    ],
+    "evet": "Evet: 3√{3} × 2√{3} = 6 × 3 = 18."
+   }
+  },
+  {
+   "bolum": "Ondalıklar ve gerçek sayılar",
+   "baslik": "İki yandan eksilen uzunluk",
+   "adim": [
+    {
+     "yaz": "Kare bir levhanın tam ortasında kare bir ayna var. Levhanın alanı 72, aynanın alanı 18. Çerçevenin **kalınlığı** ne kadar?",
+     "sekil": "<svg viewBox='0 0 320 164'><rect class='c-dolu2' x='70' y='10' width='126' height='126' rx='0'/><rect class='c-dolu' x='101.5' y='41.5' width='63' height='63' rx='0'/><text class='c-yazi' x='133' y='69' font-size='13' text-anchor='middle'>ayna</text><text class='c-yazi' x='133' y='88' font-size='14' text-anchor='middle'>3√<tspan text-decoration='overline'>2</tspan></text><text class='c-yazi' x='133' y='156' font-size='14' text-anchor='middle'>levha: 6√<tspan text-decoration='overline'>2</tspan></text><line class='c-vurgu' x1='164.5' y1='73' x2='196' y2='73'/><text class='c-yazi' x='206' y='78' font-size='14' text-anchor='start'>kalınlık</text></svg>"
+    },
+    {
+     "yaz": "Önce iki kenarı bul.",
+     "satir": [
+      "levha: √{72} = 6√{2}",
+      "ayna: √{18} = 3√{2}"
+     ]
+    },
+    {
+     "yaz": "Farkı al, paylaştır.",
+     "satir": [
+      "6√{2} − 3√{2} = 3√{2}",
+      "bu fark aynanın **iki yanına** paylaşılır",
+      "kalınlık: {{3√{2}|2}}"
+     ]
+    },
+    {
+     "yaz": "En sık yanlış, 3√{2}’de durmaktır. Çerçeve yalnız sağda değil, solda da var."
+    },
+    {
+     "yaz": "Tersi de sorulur. Kenarı 8√{3} olan kartonun her köşesinden, kenarı √{3} olan kare kesiliyor. Ortada kalan kenar?",
+     "satir": [
+      "iki uçtan da √{3} gider: 2√{3}",
+      "8√{3} − 2√{3} = 6√{3}"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Kenarı 10√{2} olan levhanın ortasında kenarı 4√{2} olan ayna var. Çerçevenin kalınlığı kaçtır?",
+    "sik": [
+     "6√{2}",
+     "3√{2}",
+     "7√{2}"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Bu, toplam fark. İki yana paylaştır.",
+     null,
+     "Kenarlar toplanıp ikiye bölünmüş. Önce farkı al."
+    ],
+    "evet": "Evet: fark 6√{2}, yarısı 3√{2}."
+   },
+   "yine": [
+    {
+     "yaz": "Kâğıt 20 cm, ortadaki yazı 16 cm geniş olsun. Boş kalan 4 cm. Sola 2, sağa 2 cm düşer. Kökler de böyle paylaşılır."
+    }
+   ],
+   "soru2": {
+    "kok": "9√{5} uzunluğundaki çubuğun iki ucundan 2√{5}’er kesiliyor. Kaç kalır?",
+    "sik": [
+     "7√{5}",
+     "11√{5}",
+     "5√{5}"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Yalnız bir uç düşülmüş. İki uç var.",
+     "Eklenmiş. Kesilen eksilir.",
+     null
+    ],
+    "evet": "Evet: 9 − 2 − 2 = 5 tane √{5}."
+   }
+  },
+  {
+   "bolum": "Ondalıklar ve gerçek sayılar",
+   "baslik": "Birlikte: ip sorusu",
+   "adim": [
+    {
+     "yaz": "Sınavdaki gibi bir iş: “√{200} metre ipten önce √{8}, sonra √{18} metre kesiliyor. **Kalan ipten** √{2} metrelik kaç parça çıkar?”"
+    },
+    {
+     "yaz": "Hepsini aynı köke çevir.",
+     "satir": [
+      "√{200} = 10√{2}, çünkü 100 × 2",
+      "√{8} = 2√{2}",
+      "√{18} = 3√{2}"
+     ]
+    },
+    {
+     "yaz": "Artık √{2}’yi bir ölçü birimi say. İp 10 birim. 2 birim ve 3 birim kesildi.",
+     "sekil": "<svg viewBox='0 0 320 74'><rect class='c-dolu' x='20' y='12' width='56' height='30' rx='0'/><text class='c-yazi' x='48' y='32' font-size='14' text-anchor='middle'>2√<tspan text-decoration='overline'>2</tspan></text><rect class='c-dolu2' x='76' y='12' width='84' height='30' rx='0'/><text class='c-yazi' x='118' y='32' font-size='14' text-anchor='middle'>3√<tspan text-decoration='overline'>2</tspan></text><rect class='c-dolu3' x='160' y='12' width='140' height='30' rx='0'/><text class='c-yazi' x='230' y='32' font-size='14' text-anchor='middle'>kalan</text><text class='c-yazi' x='160' y='64' font-size='14' text-anchor='middle'>tamamı 10√<tspan text-decoration='overline'>2</tspan></text></svg>"
+    },
+    {
+     "yaz": "Kalanı bul.",
+     "satir": [
+      "2√{2} + 3√{2} = 5√{2} kesildi",
+      "10√{2} − 5√{2} = 5√{2} kaldı"
+     ]
+    },
+    {
+     "yaz": "Parçalara böl.",
+     "satir": [
+      "5√{2} ÷ √{2}",
+      "dış: 5 ÷ 1 = 5, iç: 2 ÷ 2 = 1",
+      "5 parça"
+     ]
+    },
+    {
+     "yaz": "Sayı doğrusunda sıçrayan robot, cetvelde uzunluk, dört eş parça soruları da böyledir. Ortak kökü bul, sonra **tane say**."
+    }
+   ],
+   "soru": {
+    "kok": "√{75} metre kumaştan √{12} metre kesiliyor. Kaç metre kalır?",
+    "sik": [
+     "√{63}",
+     "3√{3}",
+     "7√{3}"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Kök içleri çıkarılmış. Önce ikisini de √{3}’lü yaz.",
+     null,
+     "Toplanmış. Kesilen, eksilir."
+    ],
+    "evet": "Evet: 5√{3} − 2√{3} = 3√{3}."
+   },
+   "yine": [
+    {
+     "yaz": "√{3} metreye “bir karış” de. Kumaş 5 karış, 2 karış kesildi. Kaç karış kaldı?",
+     "sekil": "<svg viewBox='0 0 320 74'><rect class='c-dolu' x='20' y='12' width='112' height='30' rx='0'/><text class='c-yazi' x='76' y='32' font-size='14' text-anchor='middle'>2 karış</text><rect class='c-dolu2' x='132' y='12' width='168' height='30' rx='0'/><text class='c-yazi' x='216' y='32' font-size='14' text-anchor='middle'>kalan</text><text class='c-yazi' x='160' y='64' font-size='14' text-anchor='middle'>tamamı 5 karış</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "√{98} metre ipten √{2} metrelik kaç parça çıkar?",
+    "sik": [
+     "49",
+     "96",
+     "7"
+    ],
+    "dogru": 2,
+    "neden": [
+     "98 ÷ 2 = 49, ama bu kökün içinde. Kökünü al.",
+     "98’den 2 çıkarılmış. Burada bölme var.",
+     null
+    ],
+    "evet": "Evet: 7√{2} ÷ √{2} = 7."
+   }
+  },
+  {
+   "bolum": "Ondalıklar ve gerçek sayılar",
+   "baslik": "Soruya nereden başlarım?",
+   "adim": [
+    {
+     "yaz": "Köklü bir soru görünce şu sırayı izle.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-cizgi' x='11' y='6' width='26' height='30' rx='0'/><text class='c-yazi' x='24' y='26.5' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='37' y='6' width='272' height='30' rx='0'/><text class='c-yazi' x='173' y='26.5' font-size='14' text-anchor='middle'>Alan mı verilmiş? Kökünü al, kenarı bul</text><rect class='c-cizgi' x='11' y='36' width='26' height='30' rx='0'/><text class='c-yazi' x='24' y='56.5' font-size='14' text-anchor='middle'>2</text><rect class='c-cizgi' x='37' y='36' width='272' height='30' rx='0'/><text class='c-yazi' x='173' y='56.5' font-size='14' text-anchor='middle'>Kökleri sadeleştir</text><rect class='c-cizgi' x='11' y='66' width='26' height='30' rx='0'/><text class='c-yazi' x='24' y='86.5' font-size='14' text-anchor='middle'>3</text><rect class='c-cizgi' x='37' y='66' width='272' height='30' rx='0'/><text class='c-yazi' x='173' y='86.5' font-size='14' text-anchor='middle'>Çevre mi (topla), alan mı (çarp)?</text><rect class='c-cizgi' x='11' y='96' width='26' height='30' rx='0'/><text class='c-yazi' x='24' y='116.5' font-size='14' text-anchor='middle'>4</text><rect class='c-cizgi' x='37' y='96' width='272' height='30' rx='0'/><text class='c-yazi' x='173' y='116.5' font-size='14' text-anchor='middle'>Cevap kökle mi, tam sayıyla mı isteniyor?</text></svg>"
+    },
+    {
+     "yaz": "Deneyelim: “Alanı 12 m² olan kare bahçenin çevresine tel çekilecek. Tel tam metre satılıyor. En az kaç metre tel gerekir?”"
+    },
+    {
+     "yaz": "1 ve 2: kenar.",
+     "satir": [
+      "√{12}",
+      "12 = 4 × 3",
+      "2√{3} metre"
+     ]
+    },
+    {
+     "yaz": "3: çevre, dört kenar.",
+     "satir": [
+      "4 × 2√{3}",
+      "8√{3} metre"
+     ]
+    },
+    {
+     "yaz": "4: tam metre isteniyor. Köke sok, araya koy.",
+     "satir": [
+      "8 × 8 = 64, 64 × 3 = 192: √{192}",
+      "13 × 13 = 169: küçük",
+      "14 × 14 = 196: büyük",
+      "√{192}, 13 ile 14 arasında"
+     ]
+    },
+    {
+     "yaz": "13 yetmez, **14 metre** gerekir."
+    },
+    {
+     "yaz": "Yuvarlamayı **en sonda** yaptık. Baştan √{12}’yi 4 alsaydık 4 × 4 = 16 çıkardı: 2 metre fazla."
+    },
+    {
+     "yaz": "Soru “her kenar ayrı ayrı kapatılacak” derse iş değişir. O zaman her kenarı ayrı yuvarlarsın."
+    }
+   ],
+   "soru": {
+    "kok": "Alanı 5 m² olan kare masanın çevresi için, tek parça, en az kaç tam metre şerit alınmalı?",
+    "sik": [
+     "8",
+     "9",
+     "12"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Aşağı yuvarlanmış. Çevre 4√{5} = √{80}, oysa 8 × 8 = 64. Biraz açık kalır.",
+     null,
+     "Kenar baştan 3’e yuvarlanmış. Şerit tek parça, sonda yuvarla."
+    ],
+    "evet": "Evet: çevre 4√{5} = √{80}, 9 × 9 = 81."
+   },
+   "yine": [
+    {
+     "yaz": "Küçük bir örnek: alanı 2 olan karenin çevresi.",
+     "satir": [
+      "kenar √{2}, çevre 4√{2}",
+      "4√{2} = √{16 × 2} = √{32}",
+      "25 < 32 < 36: 5 ile 6 arasında",
+      "en az 6"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Alanı 27 olan karenin çevresi hangisidir?",
+    "sik": [
+     "12√{3}",
+     "6√{3}",
+     "108"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "İki kenar toplanmış. Karede dört kenar var.",
+     "Alan dörtle çarpılmış. Önce alanın kökünü al."
+    ],
+    "evet": "Evet: kenar 3√{3}, dört katı 12√{3}."
+   }
+  }
+ ]
+}

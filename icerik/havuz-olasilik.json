@@ -103,7 +103,10 @@
    "kontrol": {
     "ifade": "aralik(1,30).filter(n=>n>9&&n<25).length/30",
     "sonuc": 0.5
-   }
+   },
+   "gerek": [
+    "karekoklu"
+   ]
   },
   {
    "id": "olasilik-h04",
@@ -138,7 +141,10 @@
    "kontrol": {
     "ifade": "aralik(1,12).filter(n=>n!==[2,6,5,1][2]&&n!==[8,9,12,11][3]&&asalMi(n)).length/(12-2)",
     "sonuc": 0.3
-   }
+   },
+   "gerek": [
+    "carpanlar"
+   ]
   },
   {
    "id": "olasilik-h05",

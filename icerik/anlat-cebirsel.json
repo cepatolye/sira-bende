@@ -1,0 +1,2586 @@
+{
+ "konu": "cebirsel",
+ "parca": [
+  {
+   "bolum": "Harfli yazının dili",
+   "baslik": "Harf ne arıyor burada?",
+   "adim": [
+    {
+     "yaz": "Bir kutuda kaç şeker var, bilmiyoruz. Kutuyu açana kadar sayıya bir ad verelim: **x**."
+    },
+    {
+     "yaz": "Demek ki x bir gizem değil. Yalnızca “şimdilik bilmediğimiz bir sayı” demek. Başka harf de olur: a, b, n…"
+    },
+    {
+     "yaz": "Kutunun yanına 2 şeker daha koyduk. Hepsi kaç? x + 2.",
+     "sekil": "<svg viewBox='0 0 320 66'><rect class='c-dolu' x='117' y='8' width='34' height='30' rx='4'/><text class='c-yazi' x='134' y='28' font-size='15' text-anchor='middle'>x</text><rect class='c-dolu2' x='155' y='8' width='22' height='30' rx='4'/><text class='c-yazi' x='166' y='28' font-size='15' text-anchor='middle'>1</text><rect class='c-dolu2' x='181' y='8' width='22' height='30' rx='4'/><text class='c-yazi' x='192' y='28' font-size='15' text-anchor='middle'>1</text><text class='c-yazi' x='160' y='58' font-size='14' text-anchor='middle'>x + 2</text></svg>"
+    },
+    {
+     "yaz": "x ile 2’yi birleştirip tek sayı yazamayız, çünkü kutuda kaç şeker olduğunu bilmiyoruz. Öyle bırakırız: **x + 2**."
+    },
+    {
+     "yaz": "İçinde harf ve işlem bulunan böyle yazılara **cebirsel ifade** denir."
+    },
+    {
+     "yaz": "Kutuyu açtık, 5 şeker çıktı. Artık hesaplayabiliriz.",
+     "satir": [
+      "x + 2",
+      "x yerine 5 yaz: 5 + 2",
+      "= 7"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Bir otobüste x yolcu vardı. 4 yolcu indi. Kalan yolcu sayısı hangisidir?",
+    "sik": [
+     "x + 4",
+     "4 − x",
+     "x − 4"
+    ],
+    "dogru": 2,
+    "neden": [
+     "İnince yolcu azalır, artı olmaz.",
+     "Sıra ters olmuş. Baştaki yolculardan 4 çıkar.",
+     null
+    ],
+    "evet": "Evet: baştaki x’ten 4 eksildi."
+   },
+   "yine": [
+    {
+     "yaz": "Harf seni durdurursa yerine bir sayı koy. Otobüste 10 yolcu olsun. 4’ü indi: 10 − 4. Şimdi 10’u sil, x yaz."
+    },
+    {
+     "yaz": "Harfle yapılan iş sayıyla yapılanın aynısıdır. Yalnız sonucu hesaplamadan bırakırsın."
+    }
+   ],
+   "soru2": {
+    "kok": "Elif’in x lirası var. Ağabeyi ona 10 lira verdi. Elif’in kaç lirası oldu?",
+    "sik": [
+     "10x",
+     "x + 10",
+     "x − 10"
+    ],
+    "dogru": 1,
+    "neden": [
+     "10x, x’in 10 katıdır. Burada üstüne eklendi.",
+     null,
+     "Para arttı, eksilmedi."
+    ],
+    "evet": "Evet: x’in üstüne 10 eklendi."
+   }
+  },
+  {
+   "bolum": "Harfli yazının dili",
+   "baslik": "3x: üç tane x",
+   "adim": [
+    {
+     "yaz": "Aynı kutudan üç tane var. x + x + x. Kısa yazılışı **3x**.",
+     "sekil": "<svg viewBox='0 0 320 66'><rect class='c-dolu' x='105' y='8' width='34' height='30' rx='4'/><text class='c-yazi' x='122' y='28' font-size='15' text-anchor='middle'>x</text><rect class='c-dolu' x='143' y='8' width='34' height='30' rx='4'/><text class='c-yazi' x='160' y='28' font-size='15' text-anchor='middle'>x</text><rect class='c-dolu' x='181' y='8' width='34' height='30' rx='4'/><text class='c-yazi' x='198' y='28' font-size='15' text-anchor='middle'>x</text><text class='c-yazi' x='160' y='58' font-size='14' text-anchor='middle'>3x</text></svg>"
+    },
+    {
+     "yaz": "3x, “3 çarpı x” demektir. Sayı ile harf yan yanaysa arada **görünmeyen bir çarpı** vardır."
+    },
+    {
+     "yaz": "Çarpı işareti × ile x harfi karışmasın diye bu konuda çarpıyı **nokta** ile yazacağız: 3 · 4 = 12."
+    },
+    {
+     "yaz": "Birlikte: x = 4 ise 3x + 2 kaç?",
+     "satir": [
+      "3x, 3 · x demek",
+      "x yerine 4: 3 · 4 = 12",
+      "12 + 2 = 14"
+     ]
+    },
+    {
+     "yaz": "Dikkat: x = 4 iken 3x, 34 **değildir**. Yan yana yazıp okumuyoruz, çarpıyoruz."
+    },
+    {
+     "yaz": "x’in önünde sayı yoksa orada **1** vardır: x = 1x. “Bir tane kutu” demek."
+    }
+   ],
+   "soru": {
+    "kok": "x = 5 için 2x + 1 kaçtır?",
+    "sik": [
+     "11",
+     "26",
+     "12"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "2 ile 5 yan yana yazılıp 25 okunmuş. Arada çarpı var.",
+     "Önce 5 + 1 yapılmış. 2x + 1’de önce çarpma yapılır."
+    ],
+    "evet": "Evet: 2 · 5 = 10, 10 + 1 = 11."
+   },
+   "yine": [
+    {
+     "yaz": "Şekildeki her kutuya 5 şeker koy. İki kutu ve dışarıda bir şeker var. Hepsini say.",
+     "sekil": "<svg viewBox='0 0 320 66'><rect class='c-dolu' x='111' y='8' width='34' height='30' rx='4'/><text class='c-yazi' x='128' y='28' font-size='15' text-anchor='middle'>x</text><rect class='c-dolu' x='149' y='8' width='34' height='30' rx='4'/><text class='c-yazi' x='166' y='28' font-size='15' text-anchor='middle'>x</text><rect class='c-dolu2' x='187' y='8' width='22' height='30' rx='4'/><text class='c-yazi' x='198' y='28' font-size='15' text-anchor='middle'>1</text><text class='c-yazi' x='160' y='58' font-size='14' text-anchor='middle'>2x + 1</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "x = 6 için 4x − 3 kaçtır?",
+    "sik": [
+     "43",
+     "12",
+     "21"
+    ],
+    "dogru": 2,
+    "neden": [
+     "4 ile 6 yan yana okunmuş: 46 − 3. Oysa 4 · 6.",
+     "Önce 6 − 3 yapılmış. Önce çarp, sonra çıkar.",
+     null
+    ],
+    "evet": "Evet: 4 · 6 = 24, 24 − 3 = 21."
+   }
+  },
+  {
+   "bolum": "Harfli yazının dili",
+   "baslik": "x² ile 2x aynı değil",
+   "adim": [
+    {
+     "yaz": "Aynı sayıyı kendisiyle çarpmanın kısa yazılışı vardı: 5 · 5 = 5^{2}. Üstteki küçük 2’ye **üs** denir: “iki tane 5’i çarp”."
+    },
+    {
+     "yaz": "x için de aynı: x · x = x^{2}. “x kare” diye okunur. İki tane x **çarpılmış**."
+    },
+    {
+     "yaz": "2x ise x + x demek. İki tane x **toplanmış**."
+    },
+    {
+     "yaz": "Kareye “kare” denmesi şekilden gelir. Kenarı x olan karenin içini kaplayan yer x · x = x^{2}’dir. Bu yere **alan** denir.",
+     "sekil": "<svg viewBox='0 0 320 112'><text class='c-yazi' x='166' y='18' font-size='15' text-anchor='middle'>x</text><text class='c-yazi' x='117' y='71' font-size='15' text-anchor='end'>x</text><rect class='c-dolu' x='126' y='26' width='80' height='80' rx='0'/><text class='c-yazi' x='166' y='71' font-size='15' text-anchor='middle'>x²</text></svg>"
+    },
+    {
+     "yaz": "x = 5 koyup farkı görelim.",
+     "satir": [
+      "x^{2} = 5 · 5 = 25",
+      "2x = 2 · 5 = 10"
+     ]
+    },
+    {
+     "yaz": "Bir de 3x^{2} var. Üs yalnız x’indir, 3’ün değil. x = 2 için:",
+     "satir": [
+      "önce kare: 2 · 2 = 4",
+      "sonra 3 ile çarp: 3 · 4 = 12"
+     ]
+    },
+    {
+     "yaz": "Toplarken de fark eder: x^{2} + x^{2} = 2x^{2}. İki tane kare var. Kareler toplanınca üs büyümez."
+    }
+   ],
+   "soru": {
+    "kok": "x = 3 için x^{2} + 2x kaçtır?",
+    "sik": [
+     "12",
+     "15",
+     "18"
+    ],
+    "dogru": 1,
+    "neden": [
+     "x^{2} yerine 2 · 3 alınmış. x^{2} = 3 · 3.",
+     null,
+     "2x yerine de 3 · 3 alınmış. 2x = 2 · 3."
+    ],
+    "evet": "Evet: 9 + 6 = 15."
+   },
+   "yine": [
+    {
+     "yaz": "Kare fayansla döşenmiş bir yer düşün. 4 sıra, her sırada 4 fayans: 4 · 4 = 16 fayans. Bu 4^{2}.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='112' y='6' width='24' height='24' rx='0'/><rect class='c-dolu' x='112' y='30' width='24' height='24' rx='0'/><rect class='c-dolu' x='112' y='54' width='24' height='24' rx='0'/><rect class='c-dolu' x='112' y='78' width='24' height='24' rx='0'/><rect class='c-dolu' x='136' y='6' width='24' height='24' rx='0'/><rect class='c-dolu' x='136' y='30' width='24' height='24' rx='0'/><rect class='c-dolu' x='136' y='54' width='24' height='24' rx='0'/><rect class='c-dolu' x='136' y='78' width='24' height='24' rx='0'/><rect class='c-dolu' x='160' y='6' width='24' height='24' rx='0'/><rect class='c-dolu' x='160' y='30' width='24' height='24' rx='0'/><rect class='c-dolu' x='160' y='54' width='24' height='24' rx='0'/><rect class='c-dolu' x='160' y='78' width='24' height='24' rx='0'/><rect class='c-dolu' x='184' y='6' width='24' height='24' rx='0'/><rect class='c-dolu' x='184' y='30' width='24' height='24' rx='0'/><rect class='c-dolu' x='184' y='54' width='24' height='24' rx='0'/><rect class='c-dolu' x='184' y='78' width='24' height='24' rx='0'/><text class='c-yazi' x='160' y='124' font-size='14' text-anchor='middle'>4 sıra, her sırada 4 kare</text></svg>"
+    },
+    {
+     "yaz": "2 · 4 = 8 ise yalnız iki sıra fayans. x^{2} dolu bir kare, 2x iki sıradır."
+    }
+   ],
+   "soru2": {
+    "kok": "x · x · 5 ifadesinin kısa yazılışı hangisidir?",
+    "sik": [
+     "5x^{2}",
+     "10x",
+     "7x"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "x’ler toplanmış gibi alınmış. x · x = x^{2}.",
+     "x ile 5 toplanmış. Aralarında çarpı var."
+    ],
+    "evet": "Evet: x · x = x^{2}, sayı öne yazılır."
+   }
+  },
+  {
+   "bolum": "Harfli yazının dili",
+   "baslik": "Terim, katsayı, sabit terim",
+   "adim": [
+    {
+     "yaz": "4x^{2} − 7x + 2 uzun görünüyor. Onu artı ve eksilerin **önünden** parçalara keselim.",
+     "sekil": "<svg viewBox='0 0 320 42'><rect class='c-cizgi' x='25' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='70' y='26.5' font-size='14' text-anchor='middle'>4x²</text><rect class='c-cizgi' x='115' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='160' y='26.5' font-size='14' text-anchor='middle'>−7x</text><rect class='c-cizgi' x='205' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='250' y='26.5' font-size='14' text-anchor='middle'>+2</text></svg>"
+    },
+    {
+     "yaz": "Her parçaya **terim** denir. Burada 3 terim var."
+    },
+    {
+     "yaz": "Terimin önündeki işaret o terime **aittir**. İkinci terim 7x değil, **−7x**. İşareti cebinde taşır."
+    },
+    {
+     "yaz": "Harfin önündeki sayıya **katsayı** denir. 4x^{2}’nin katsayısı 4, −7x’in katsayısı −7."
+    },
+    {
+     "yaz": "Yanında harf olmayan terime **sabit terim** denir. x ne olursa olsun değişmez. Burada 2."
+    },
+    {
+     "yaz": "“Bütün **katsayılar**” denirse sabit terim de sayılır. Burada katsayılar 4, −7 ve 2."
+    },
+    {
+     "yaz": "Birlikte: 6a − b + 9",
+     "satir": [
+      "terimler: 6a, −b, 9",
+      "a’nın katsayısı 6",
+      "b’nin katsayısı −1, çünkü −b = −1b",
+      "sabit terim 9"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "5x − 3y + 8 ifadesinde y’li terimin katsayısı kaçtır?",
+    "sik": [
+     "3",
+     "−3",
+     "8"
+    ],
+    "dogru": 1,
+    "neden": [
+     "İşaret unutulmuş. Eksi, 3y’ye ait.",
+     null,
+     "8, yanında harf olmayan sabit terim."
+    ],
+    "evet": "Evet: terim −3y, katsayı −3."
+   },
+   "yine": [
+    {
+     "yaz": "Makasla kes gibi düşün. Makas hep işaretin **soluna** girer. İşaret sağdaki parçada kalır.",
+     "sekil": "<svg viewBox='0 0 320 42'><rect class='c-cizgi' x='25' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='70' y='26.5' font-size='14' text-anchor='middle'>5x</text><rect class='c-cizgi' x='115' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='160' y='26.5' font-size='14' text-anchor='middle'>−3y</text><rect class='c-cizgi' x='205' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='250' y='26.5' font-size='14' text-anchor='middle'>+8</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "x^{2} − 6x − 4 ifadesinin sabit terimi kaçtır?",
+    "sik": [
+     "−4",
+     "4",
+     "−6"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "İşaret unutulmuş. 4’ün önünde eksi var.",
+     "−6, x’in katsayısı. Yanında harf olmayanı ara."
+    ],
+    "evet": "Evet: harfsiz terim −4."
+   }
+  },
+  {
+   "bolum": "Harfli yazının dili",
+   "baslik": "Eksi sayılarla toplama ve çıkarma",
+   "adim": [
+    {
+     "yaz": "Terimleri toplarken eksi sayılar çıkacak. Önce onu hatırlayalım. Artıyı **para**, eksiyi **borç** gibi düşün."
+    },
+    {
+     "yaz": "Borç borca eklenirse büyür: −8 − 5",
+     "satir": [
+      "8 lira borç, 5 lira daha borç",
+      "13 lira borç: −13"
+     ]
+    },
+    {
+     "yaz": "Borcun var, eline para geçti: −8 + 5",
+     "satir": [
+      "8 borcun 5’ini ödedin",
+      "3 lira borç kaldı: −3"
+     ]
+    },
+    {
+     "yaz": "Para borçtan çoksa: −5 + 8",
+     "satir": [
+      "5 borcu ödedin",
+      "3 lira arttı: 3"
+     ]
+    },
+    {
+     "yaz": "Paran yetmezse: 3 − 7",
+     "satir": [
+      "3’ünü verdin",
+      "4 lira borç kaldı: −4"
+     ]
+    },
+    {
+     "yaz": "Kısası: işaretler **aynıysa** sayıları topla, işareti koru. **Farklıysa** büyükten küçüğü çıkar, büyüğün işaretini al.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-cizgi' x='35' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='80' y='26.5' font-size='14' text-anchor='middle'>−8 − 5</text><rect class='c-cizgi' x='125' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='165' y='26.5' font-size='14' text-anchor='middle'>aynı</text><rect class='c-cizgi' x='205' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='245' y='26.5' font-size='14' text-anchor='middle'>−13</text><rect class='c-cizgi' x='35' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='80' y='56.5' font-size='14' text-anchor='middle'>−8 + 5</text><rect class='c-cizgi' x='125' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='165' y='56.5' font-size='14' text-anchor='middle'>farklı</text><rect class='c-cizgi' x='205' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='245' y='56.5' font-size='14' text-anchor='middle'>−3</text><rect class='c-cizgi' x='35' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='80' y='86.5' font-size='14' text-anchor='middle'>−5 + 8</text><rect class='c-cizgi' x='125' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='165' y='86.5' font-size='14' text-anchor='middle'>farklı</text><rect class='c-cizgi' x='205' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='245' y='86.5' font-size='14' text-anchor='middle'>3</text></svg>"
+    }
+   ],
+   "soru": {
+    "kok": "−15 − 4 kaçtır?",
+    "sik": [
+     "−11",
+     "19",
+     "−19"
+    ],
+    "dogru": 2,
+    "neden": [
+     "15’ten 4 çıkarılmış. İkisi de eksi: borç borca eklenir.",
+     "İki eksi yan yana değil, artı olmaz. Toplam borcu bul.",
+     null
+    ],
+    "evet": "Evet: 15 borç, 4 borç daha: 19 borç."
+   },
+   "yine": [
+    {
+     "yaz": "Merdiveni düşün. Yer 0. 15 basamak aşağıdasın. 4 basamak daha **aşağı** in. Kaç basamak aşağıdasın?"
+    },
+    {
+     "yaz": "Artı görsen yukarı çıkardın. Eksi hep aşağı yürümek demek."
+    }
+   ],
+   "soru2": {
+    "kok": "−12 + 7 kaçtır?",
+    "sik": [
+     "−19",
+     "−5",
+     "5"
+    ],
+    "dogru": 1,
+    "neden": [
+     "İki borç gibi toplanmış. 7’nin işareti artı, borcu azaltır.",
+     null,
+     "Büyüklük doğru. Borç daha çok, sonuç hâlâ borç."
+    ],
+    "evet": "Evet: 12 borcun 7’si ödendi, 5 kaldı."
+   }
+  },
+  {
+   "bolum": "Harfli yazının dili",
+   "baslik": "Benzer olanları bir araya topla",
+   "adim": [
+    {
+     "yaz": "3 elma, 2 armut, 4 elma daha. Toplam 7 elma, 2 armut dersin. Elma ile armutu karıştırıp “9 elma” demezsin."
+    },
+    {
+     "yaz": "İfadede de öyle. x’ler bir tür, x^{2}’ler başka bir tür, harfsiz sayılar başka bir tür.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-cizgi' x='25' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='70' y='26.5' font-size='14' text-anchor='middle'>x²’li</text><rect class='c-cizgi' x='115' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='160' y='26.5' font-size='14' text-anchor='middle'>x’li</text><rect class='c-cizgi' x='205' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='250' y='26.5' font-size='14' text-anchor='middle'>harfsiz</text><rect class='c-cizgi' x='25' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='70' y='56.5' font-size='14' text-anchor='middle'>4x²</text><rect class='c-cizgi' x='115' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='160' y='56.5' font-size='14' text-anchor='middle'>3x</text><rect class='c-cizgi' x='205' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='250' y='56.5' font-size='14' text-anchor='middle'>5</text><rect class='c-cizgi' x='25' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='70' y='86.5' font-size='14' text-anchor='middle'>2x²</text><rect class='c-cizgi' x='115' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='160' y='86.5' font-size='14' text-anchor='middle'>−7x</text><rect class='c-cizgi' x='205' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='250' y='86.5' font-size='14' text-anchor='middle'>−1</text></svg>"
+    },
+    {
+     "yaz": "Harfi de harfin üssü de aynı olan terimlere **benzer terim** denir. Yalnız benzer terimler toplanır."
+    },
+    {
+     "yaz": "Birlikte: 3x + 5 + 4x − 2",
+     "satir": [
+      "x’liler: 3x + 4x = 7x",
+      "harfsizler: 5 − 2 = 3",
+      "sonuç: 7x + 3"
+     ]
+    },
+    {
+     "yaz": "İşareti terimle birlikte taşı: 6x^{2} − 8x + 3x",
+     "satir": [
+      "x^{2}’li bir tane: 6x^{2}",
+      "x’liler: −8x + 3x = −5x",
+      "sonuç: 6x^{2} − 5x"
+     ]
+    },
+    {
+     "yaz": "7x + 3’ü 10x yapamazsın. Biri kutu, biri tek şeker. x^{2} + x de birleşmez. Türleri ayrı."
+    }
+   ],
+   "soru": {
+    "kok": "5x + 2 + 3x ifadesinin en sade hâli hangisidir?",
+    "sik": [
+     "10x",
+     "8x^{2} + 2",
+     "8x + 2"
+    ],
+    "dogru": 2,
+    "neden": [
+     "2 de x’lere katılmış. Yanında harf yok, ayrı tür.",
+     "Toplarken üs değişmez. 5 kutu, 3 kutu daha: 8 kutu.",
+     null
+    ],
+    "evet": "Evet: 5x + 3x = 8x, 2 ayrı kaldı."
+   },
+   "yine": [
+    {
+     "yaz": "Kutuları ve tek şekerleri ayrı say.",
+     "sekil": "<svg viewBox='0 0 320 66'><rect class='c-dolu' x='79' y='8' width='34' height='30' rx='4'/><text class='c-yazi' x='96' y='28' font-size='15' text-anchor='middle'>x</text><rect class='c-dolu' x='117' y='8' width='34' height='30' rx='4'/><text class='c-yazi' x='134' y='28' font-size='15' text-anchor='middle'>x</text><rect class='c-dolu2' x='155' y='8' width='22' height='30' rx='4'/><text class='c-yazi' x='166' y='28' font-size='15' text-anchor='middle'>1</text><rect class='c-dolu' x='181' y='8' width='34' height='30' rx='4'/><text class='c-yazi' x='198' y='28' font-size='15' text-anchor='middle'>x</text><rect class='c-dolu2' x='219' y='8' width='22' height='30' rx='4'/><text class='c-yazi' x='230' y='28' font-size='15' text-anchor='middle'>1</text><text class='c-yazi' x='160' y='58' font-size='14' text-anchor='middle'>3x + 2</text></svg>"
+    },
+    {
+     "yaz": "Kutuların içinde kaç şeker var bilmiyorsun. O yüzden tek şekerleri kutulara ekleyemezsin."
+    }
+   ],
+   "soru2": {
+    "kok": "2x^{2} + 7x − 3x ifadesinin en sade hâli hangisidir?",
+    "sik": [
+     "6x^{2}",
+     "2x^{2} + 4x",
+     "2x^{2} + 10x"
+    ],
+    "dogru": 1,
+    "neden": [
+     "x^{2} ile x karışmış. Türleri farklı, ayrı kalır.",
+     null,
+     "3x’in önünde eksi var: 7x’ten 3x çıkar."
+    ],
+    "evet": "Evet: 7x − 3x = 4x, kare ayrı."
+   }
+  },
+  {
+   "bolum": "Parantezleri çarpmak",
+   "baslik": "Eksiyle çarpma, harfle çarpma",
+   "adim": [
+    {
+     "yaz": "Çarpmada işaret kuralı ayrıdır. İşaretler **aynıysa** sonuç artı, **farklıysa** eksi.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-cizgi' x='55' y='6' width='120' height='30' rx='0'/><text class='c-yazi' x='115' y='26.5' font-size='14' text-anchor='middle'>(+) · (+)</text><rect class='c-cizgi' x='175' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='220' y='26.5' font-size='14' text-anchor='middle'>artı</text><rect class='c-cizgi' x='55' y='36' width='120' height='30' rx='0'/><text class='c-yazi' x='115' y='56.5' font-size='14' text-anchor='middle'>(−) · (−)</text><rect class='c-cizgi' x='175' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='220' y='56.5' font-size='14' text-anchor='middle'>artı</text><rect class='c-cizgi' x='55' y='66' width='120' height='30' rx='0'/><text class='c-yazi' x='115' y='86.5' font-size='14' text-anchor='middle'>(+) · (−)</text><rect class='c-cizgi' x='175' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='220' y='86.5' font-size='14' text-anchor='middle'>eksi</text><rect class='c-cizgi' x='55' y='96' width='120' height='30' rx='0'/><text class='c-yazi' x='115' y='116.5' font-size='14' text-anchor='middle'>(−) · (+)</text><rect class='c-cizgi' x='175' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='220' y='116.5' font-size='14' text-anchor='middle'>eksi</text></svg>"
+    },
+    {
+     "yaz": "“İki eksi neden artı?” Eksi, **tersine çevir** demektir. İki kez ters çevirirsen ilk hâline dönersin."
+    },
+    {
+     "yaz": "Harfli terimleri çarparken üç iş yap: işaret, sayı, harf. 3x · 2x",
+     "satir": [
+      "işaret: artı",
+      "sayılar: 3 · 2 = 6",
+      "harfler: x · x = x^{2}",
+      "sonuç: 6x^{2}"
+     ]
+    },
+    {
+     "yaz": "Bir de eksili: −4x · 5",
+     "satir": [
+      "işaretler farklı: eksi",
+      "sayılar: 4 · 5 = 20",
+      "harf: bir tane x",
+      "sonuç: −20x"
+     ]
+    },
+    {
+     "yaz": "İkisi de eksi: (−2x) · (−7)",
+     "satir": [
+      "işaretler aynı: artı",
+      "2 · 7 = 14",
+      "sonuç: 14x"
+     ]
+    },
+    {
+     "yaz": "Toplama ile çarpmayı karıştırma. 3x + 2x = 5x, ama 3x · 2x = 6x^{2}. Toplarken üs değişmez, çarparken x’ler çoğalır."
+    }
+   ],
+   "soru": {
+    "kok": "−3x · 4x kaçtır?",
+    "sik": [
+     "−12x^{2}",
+     "−12x",
+     "12x^{2}"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "İki tane x var: x · x = x^{2}.",
+     "İşaretler farklı, sonuç eksi olur."
+    ],
+    "evet": "Evet: eksi, 12, x^{2}."
+   },
+   "yine": [
+    {
+     "yaz": "Kâğıda üç kutu çiz ve sırayla doldur.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-dolu' x='40' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='80' y='26.5' font-size='14' text-anchor='middle'>işaret</text><rect class='c-dolu' x='120' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='160' y='26.5' font-size='14' text-anchor='middle'>sayı</text><rect class='c-dolu' x='200' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='240' y='26.5' font-size='14' text-anchor='middle'>harf</text><rect class='c-cizgi' x='40' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='80' y='56.5' font-size='14' text-anchor='middle'>−</text><rect class='c-cizgi' x='120' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='160' y='56.5' font-size='14' text-anchor='middle'>12</text><rect class='c-cizgi' x='200' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='240' y='56.5' font-size='14' text-anchor='middle'>x²</text></svg>"
+    },
+    {
+     "yaz": "Her kutuya tek başına bak. İşaretlerde sayıyı, sayılarda harfi düşünme."
+    }
+   ],
+   "soru2": {
+    "kok": "(−5) · (−2x) kaçtır?",
+    "sik": [
+     "−10x",
+     "−7x",
+     "10x"
+    ],
+    "dogru": 2,
+    "neden": [
+     "İki işaret de eksi. Aynıysa sonuç artı.",
+     "Toplanmış. Burada çarpma var: 5 · 2.",
+     null
+    ],
+    "evet": "Evet: iki eksi artı, 5 · 2 = 10."
+   }
+  },
+  {
+   "bolum": "Parantezleri çarpmak",
+   "baslik": "Alan ve çevre farkı",
+   "adim": [
+    {
+     "yaz": "Bu konuda çok sayıda dikdörtgen göreceğiz. İki ölçüyü ayıralım: **alan** ve **çevre**."
+    },
+    {
+     "yaz": "**Alan**, içini kaplayan yerdir. 5 cm’ye 3 cm dikdörtgende 3 sıra, her sırada 5 küçük kare var: 5 · 3 = 15 cm^{2}.",
+     "sekil": "<svg viewBox='0 0 320 104'><rect class='c-dolu' x='85' y='8' width='30' height='30' rx='0'/><rect class='c-dolu' x='85' y='38' width='30' height='30' rx='0'/><rect class='c-dolu' x='85' y='68' width='30' height='30' rx='0'/><rect class='c-dolu' x='115' y='8' width='30' height='30' rx='0'/><rect class='c-dolu' x='115' y='38' width='30' height='30' rx='0'/><rect class='c-dolu' x='115' y='68' width='30' height='30' rx='0'/><rect class='c-dolu' x='145' y='8' width='30' height='30' rx='0'/><rect class='c-dolu' x='145' y='38' width='30' height='30' rx='0'/><rect class='c-dolu' x='145' y='68' width='30' height='30' rx='0'/><rect class='c-dolu' x='175' y='8' width='30' height='30' rx='0'/><rect class='c-dolu' x='175' y='38' width='30' height='30' rx='0'/><rect class='c-dolu' x='175' y='68' width='30' height='30' rx='0'/><rect class='c-dolu' x='205' y='8' width='30' height='30' rx='0'/><rect class='c-dolu' x='205' y='38' width='30' height='30' rx='0'/><rect class='c-dolu' x='205' y='68' width='30' height='30' rx='0'/></svg>"
+    },
+    {
+     "yaz": "cm^{2} “santimetrekare” diye okunur. Kenarı 1 cm olan küçük kareden kaç tane sığdığını söyler."
+    },
+    {
+     "yaz": "**Çevre**, dışından bir tur dönünce yürüdüğün yoldur: 5 + 3 + 5 + 3 = 16 cm. Kısası 2 · (5 + 3)."
+    },
+    {
+     "yaz": "Halı, boya, ekim sorarsa alan. Tel, şerit, saçak sorarsa çevre."
+    },
+    {
+     "yaz": "Harfle de aynı. Kenarlar x ve x + 3 olsun. Önce çevre.",
+     "satir": [
+      "iki kenarı topla: x + x + 3 = 2x + 3",
+      "iki tane var: 2x + 3 + 2x + 3",
+      "= 4x + 6"
+     ]
+    },
+    {
+     "yaz": "Karede dört kenar da eşittir. Kenarı x olan karenin çevresi x + x + x + x = 4x, alanı x^{2}."
+    }
+   ],
+   "soru": {
+    "kok": "Kenarları 6 m ve 4 m olan dikdörtgen bahçenin etrafı telle çevrilecek. Kaç metre tel gerekir?",
+    "sik": [
+     "24",
+     "20",
+     "10"
+    ],
+    "dogru": 1,
+    "neden": [
+     "24 alan. Tel içini kaplamaz, etrafını dolanır.",
+     null,
+     "Yalnız iki kenar toplanmış. Dört kenarın hepsini dolan."
+    ],
+    "evet": "Evet: 6 + 4 + 6 + 4 = 20."
+   },
+   "yine": [
+    {
+     "yaz": "Parmağını köşeye koy, kenarlardan yürüt. Dört kenar geçince başladığın yere dönersin.",
+     "sekil": "<svg viewBox='0 0 320 118'><rect class='c-cizgi' x='100' y='24' width='120' height='70' rx='0'/><text class='c-yazi' x='160' y='16' font-size='15' text-anchor='middle'>6</text><text class='c-yazi' x='160' y='112' font-size='15' text-anchor='middle'>6</text><text class='c-yazi' x='88' y='64' font-size='15' text-anchor='middle'>4</text><text class='c-yazi' x='232' y='64' font-size='15' text-anchor='middle'>4</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Bir kenarı x cm olan karenin çevresi kaç santimetredir?",
+    "sik": [
+     "x^{2}",
+     "2x",
+     "4x"
+    ],
+    "dogru": 2,
+    "neden": [
+     "x^{2} alandır, içini kaplayan yer.",
+     "Yalnız iki kenar sayılmış. Karenin dört kenarı var.",
+     null
+    ],
+    "evet": "Evet: dört tane x."
+   }
+  },
+  {
+   "bolum": "Parantezleri çarpmak",
+   "baslik": "Parantezin önündeki herkesle çarpılır",
+   "adim": [
+    {
+     "yaz": "3 paket var. Her pakette bir kutu ve 2 tek şeker var. Bir paket x + 2, üç paket 3 · (x + 2)."
+    },
+    {
+     "yaz": "Paketleri açalım.",
+     "sekil": "<svg viewBox='0 0 320 130'><rect class='c-cizgi' x='92' y='6' width='136' height='34' rx='5'/><rect class='c-cizgi' x='92' y='46' width='136' height='34' rx='5'/><rect class='c-cizgi' x='92' y='86' width='136' height='34' rx='5'/><rect class='c-dolu' x='100' y='10' width='42' height='26' rx='5'/><rect class='c-dolu' x='100' y='50' width='42' height='26' rx='5'/><rect class='c-dolu' x='100' y='90' width='42' height='26' rx='5'/><text class='c-yazi' x='121' y='28' font-size='15' text-anchor='middle'>x</text><text class='c-yazi' x='121' y='68' font-size='15' text-anchor='middle'>x</text><text class='c-yazi' x='121' y='108' font-size='15' text-anchor='middle'>x</text><rect class='c-dolu2' x='160' y='10' width='24' height='26' rx='5'/><rect class='c-dolu2' x='190' y='10' width='24' height='26' rx='5'/><rect class='c-dolu2' x='160' y='50' width='24' height='26' rx='5'/><rect class='c-dolu2' x='190' y='50' width='24' height='26' rx='5'/><rect class='c-dolu2' x='160' y='90' width='24' height='26' rx='5'/><rect class='c-dolu2' x='190' y='90' width='24' height='26' rx='5'/><text class='c-yazi' x='172' y='28' font-size='14' text-anchor='middle'>1</text><text class='c-yazi' x='202' y='28' font-size='14' text-anchor='middle'>1</text><text class='c-yazi' x='172' y='68' font-size='14' text-anchor='middle'>1</text><text class='c-yazi' x='202' y='68' font-size='14' text-anchor='middle'>1</text><text class='c-yazi' x='172' y='108' font-size='14' text-anchor='middle'>1</text><text class='c-yazi' x='202' y='108' font-size='14' text-anchor='middle'>1</text></svg>"
+    },
+    {
+     "yaz": "3 kutu ve 6 tek şeker çıktı: 3 · (x + 2) = 3x + 6. Demek ki 3, içerideki **iki terimle de** çarpıldı.",
+     "sekil": "<svg viewBox='0 0 320 100'><text class='c-yazi' x='70' y='62' font-size='22' text-anchor='middle'>3</text><text class='c-yazi' x='88' y='60' font-size='22' text-anchor='middle'>·</text><text class='c-yazi' x='104' y='62' font-size='22' text-anchor='middle'>(</text><text class='c-yazi' x='124' y='62' font-size='22' text-anchor='middle'>x</text><text class='c-yazi' x='150' y='62' font-size='20' text-anchor='middle'>+</text><text class='c-yazi' x='176' y='62' font-size='22' text-anchor='middle'>2</text><text class='c-yazi' x='192' y='62' font-size='22' text-anchor='middle'>)</text><path class='c-vurgu' d='M70 42 Q97 14 124 44'/><path class='c-vurgu' d='M70 72 Q123 108 176 70'/><text class='c-yazi' x='206' y='26' font-size='13' text-anchor='start'>1. çarpım: 3x</text><text class='c-yazi' x='206' y='94' font-size='13' text-anchor='start'>2. çarpım: 6</text></svg>"
+    },
+    {
+     "yaz": "Buna **dağılma özelliği** denir. Dıştaki, içeridekilerin **her birine** ayrı ayrı gider."
+    },
+    {
+     "yaz": "İçeride eksi varsa işaret de gelir: 4 · (x − 3)",
+     "satir": [
+      "4 · x = 4x",
+      "4 · (−3) = −12",
+      "4x − 12"
+     ]
+    },
+    {
+     "yaz": "Dışarıda x de olabilir: 2x · (3x + 5)",
+     "satir": [
+      "2x · 3x = 6x^{2}",
+      "2x · 5 = 10x",
+      "6x^{2} + 10x"
+     ]
+    },
+    {
+     "yaz": "En sık yanlış yalnız ilk terimi çarpmaktır: 3 · (x + 2) = 3x + 2 değildir. O zaman iki paketin tek şekerleri kaybolur."
+    }
+   ],
+   "soru": {
+    "kok": "5 · (x + 3) ifadesi hangisine eşittir?",
+    "sik": [
+     "5x + 3",
+     "5x + 15",
+     "8x"
+    ],
+    "dogru": 1,
+    "neden": [
+     "3 çarpılmadan kalmış. 5 paketin hepsinde 3 şeker var.",
+     null,
+     "5 ile 3 toplanmış. Dıştaki, içeridekilerle çarpılır."
+    ],
+    "evet": "Evet: 5 · x ve 5 · 3."
+   },
+   "yine": [
+    {
+     "yaz": "Bunu alanla da görebilirsin. Yüksekliği 5, genişliği x + 3 olan dikdörtgeni ikiye böl.",
+     "sekil": "<svg viewBox='0 0 320 92'><text class='c-yazi' x='136' y='18' font-size='15' text-anchor='middle'>x</text><text class='c-yazi' x='221' y='18' font-size='15' text-anchor='middle'>3</text><text class='c-yazi' x='72' y='61' font-size='15' text-anchor='end'>5</text><rect class='c-dolu' x='81' y='26' width='110' height='60' rx='0'/><text class='c-yazi' x='136' y='61' font-size='15' text-anchor='middle'>5x</text><rect class='c-dolu2' x='191' y='26' width='60' height='60' rx='0'/><text class='c-yazi' x='221' y='61' font-size='15' text-anchor='middle'>15</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "x · (x − 4) ifadesi hangisine eşittir?",
+    "sik": [
+     "x^{2} − 4x",
+     "x^{2} − 4",
+     "2x − 4"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "x, −4 ile çarpılmamış. x · (−4) = −4x.",
+     "x · x toplanmış gibi alınmış. x · x = x^{2}."
+    ],
+    "evet": "Evet: x · x = x^{2}, x · (−4) = −4x."
+   }
+  },
+  {
+   "bolum": "Parantezleri çarpmak",
+   "baslik": "Parantezin önünde eksi varsa",
+   "adim": [
+    {
+     "yaz": "Öndeki sayı eksiyse içerideki **her** terim eksiyle çarpılır. İçerideki işaretlerin **hepsi** değişir."
+    },
+    {
+     "yaz": "−2 · (x − 3) ile başlayalım.",
+     "satir": [
+      "−2 · x = −2x",
+      "−2 · (−3) = 6, iki eksi artı",
+      "−2x + 6"
+     ]
+    },
+    {
+     "yaz": "Bazen parantezin önünde yalnız eksi durur: 10 − (x + 4). Bu, −1 ile çarpmak demektir."
+    },
+    {
+     "yaz": "Neden? 10 liran var. Önce x, sonra 4 lira harcadın. **İkisi de** eksilir: 10 − x − 4."
+    },
+    {
+     "yaz": "Birlikte: 9x − (2x − 5)",
+     "satir": [
+      "−(2x − 5) = −2x + 5",
+      "9x − 2x + 5",
+      "7x + 5"
+     ]
+    },
+    {
+     "yaz": "Uzunu da aynı: 2x · (3x − 4) − x · (6x − 5)",
+     "satir": [
+      "ilk parça: 6x^{2} − 8x",
+      "ikinci parça: −6x^{2} + 5x",
+      "kareler: 6x^{2} − 6x^{2} = 0",
+      "kalan: −8x + 5x = −3x"
+     ]
+    },
+    {
+     "yaz": "Kısaca görelim.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='40' y='6' width='120' height='30' rx='0'/><text class='c-yazi' x='100' y='26.5' font-size='14' text-anchor='middle'>önce</text><rect class='c-dolu' x='160' y='6' width='120' height='30' rx='0'/><text class='c-yazi' x='220' y='26.5' font-size='14' text-anchor='middle'>sonra</text><rect class='c-cizgi' x='40' y='36' width='120' height='30' rx='0'/><text class='c-yazi' x='100' y='56.5' font-size='14' text-anchor='middle'>−(x + 4)</text><rect class='c-cizgi' x='160' y='36' width='120' height='30' rx='0'/><text class='c-yazi' x='220' y='56.5' font-size='14' text-anchor='middle'>−x − 4</text><rect class='c-cizgi' x='40' y='66' width='120' height='30' rx='0'/><text class='c-yazi' x='100' y='86.5' font-size='14' text-anchor='middle'>−(x − 4)</text><rect class='c-cizgi' x='160' y='66' width='120' height='30' rx='0'/><text class='c-yazi' x='220' y='86.5' font-size='14' text-anchor='middle'>−x + 4</text><rect class='c-cizgi' x='40' y='96' width='120' height='30' rx='0'/><text class='c-yazi' x='100' y='116.5' font-size='14' text-anchor='middle'>−3 · (x − 2)</text><rect class='c-cizgi' x='160' y='96' width='120' height='30' rx='0'/><text class='c-yazi' x='220' y='116.5' font-size='14' text-anchor='middle'>−3x + 6</text></svg>"
+    }
+   ],
+   "soru": {
+    "kok": "8x − (3x + 2) ifadesinin en sade hâli hangisidir?",
+    "sik": [
+     "5x + 2",
+     "11x + 2",
+     "5x − 2"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Eksi yalnız ilk terime uygulanmış. 2’nin işareti de değişir.",
+     "3x eklenmiş. Parantezin önünde eksi var, çıkar.",
+     null
+    ],
+    "evet": "Evet: 8x − 3x − 2 = 5x − 2."
+   },
+   "yine": [
+    {
+     "yaz": "Kapıda bir bekçi var: eksi. Parantezden çıkan **herkesin** şapkasını ters çevirir. Artı eksi olur, eksi artı."
+    },
+    {
+     "yaz": "Bir örnek: −(5 − x)",
+     "satir": [
+      "5 artıydı: −5",
+      "−x eksiydi: +x",
+      "−5 + x"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "−4 · (x − 2) ifadesi hangisine eşittir?",
+    "sik": [
+     "−4x + 8",
+     "−4x − 8",
+     "−4x − 2"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "İki eksinin çarpımı artı olur: −4 · (−2).",
+     "−2 olduğu gibi kalmış. O da −4 ile çarpılmalı."
+    ],
+    "evet": "Evet: −4 · x = −4x, −4 · (−2) = 8."
+   }
+  },
+  {
+   "bolum": "Parantezleri çarpmak",
+   "baslik": "İki parantezin çarpımı",
+   "adim": [
+    {
+     "yaz": "Bir odanın kenarları x + 5 ve x + 2 metre. Alanı (x + 5) · (x + 2). Nasıl açacağız? Odayı çizip bölelim.",
+     "sekil": "<svg viewBox='0 0 320 148'><text class='c-yazi' x='136' y='18' font-size='15' text-anchor='middle'>x</text><text class='c-yazi' x='211' y='18' font-size='15' text-anchor='middle'>5</text><text class='c-yazi' x='82' y='71' font-size='15' text-anchor='end'>x</text><rect class='c-dolu' x='91' y='26' width='90' height='80' rx='0'/><text class='c-yazi' x='136' y='71' font-size='15' text-anchor='middle'>x²</text><rect class='c-dolu2' x='181' y='26' width='60' height='80' rx='0'/><text class='c-yazi' x='211' y='71' font-size='15' text-anchor='middle'>5x</text><text class='c-yazi' x='82' y='129' font-size='15' text-anchor='end'>2</text><rect class='c-dolu2' x='91' y='106' width='90' height='36' rx='0'/><text class='c-yazi' x='136' y='129' font-size='15' text-anchor='middle'>2x</text><rect class='c-dolu3' x='181' y='106' width='60' height='36' rx='0'/><text class='c-yazi' x='211' y='129' font-size='15' text-anchor='middle'>10</text></svg>"
+    },
+    {
+     "yaz": "Oda 4 parçaya ayrıldı. Alan, dört parçanın toplamı: x^{2} + 5x + 2x + 10."
+    },
+    {
+     "yaz": "5x ile 2x benzer terim, topla.",
+     "satir": [
+      "5x + 2x = 7x",
+      "x^{2} + 7x + 10"
+     ]
+    },
+    {
+     "yaz": "Çizmeden de olur. Birinci parantezin **her** terimini, ikincinin **her** terimiyle çarp. İki terim, iki terim: **4 çarpım**."
+    },
+    {
+     "yaz": "Birlikte: (x + 3) · (x + 4)",
+     "satir": [
+      "x · x = x^{2}",
+      "x · 4 = 4x",
+      "3 · x = 3x",
+      "3 · 4 = 12",
+      "topla: x^{2} + 7x + 12"
+     ]
+    },
+    {
+     "yaz": "En sık yanlış yalnız x · x ve 3 · 4 yapıp x^{2} + 12 yazmaktır. O zaman iki dikdörtgen unutulur."
+    }
+   ],
+   "soru": {
+    "kok": "(x + 1) · (x + 6) hangisine eşittir?",
+    "sik": [
+     "x^{2} + 6",
+     "x^{2} + 7x + 6",
+     "x^{2} + 6x + 7"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Yalnız iki çarpım yapılmış. 6x ile 1x unutulmuş.",
+     null,
+     "Orta ile son karışmış. 1 · 6 = 6 sona, 6x + 1x ortaya."
+    ],
+    "evet": "Evet: 6x + x = 7x, 1 · 6 = 6."
+   },
+   "yine": [
+    {
+     "yaz": "Sofrada iki aile tanışıyor. Bu aileden iki kişi, karşıdan iki kişi. Herkes karşıdakilerin **hepsiyle** tokalaşır: 4 tokalaşma."
+    },
+    {
+     "yaz": "Tabloyla sayarsan hiçbirini atlamazsın.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-dolu' x='45' y='6' width='70' height='30' rx='0'/><text class='c-yazi' x='80' y='26.5' font-size='14' text-anchor='middle'>·</text><rect class='c-dolu' x='115' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='155' y='26.5' font-size='14' text-anchor='middle'>x</text><rect class='c-dolu' x='195' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='235' y='26.5' font-size='14' text-anchor='middle'>6</text><rect class='c-cizgi' x='45' y='36' width='70' height='30' rx='0'/><text class='c-yazi' x='80' y='56.5' font-size='14' text-anchor='middle'>x</text><rect class='c-cizgi' x='115' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='155' y='56.5' font-size='14' text-anchor='middle'>x²</text><rect class='c-cizgi' x='195' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='235' y='56.5' font-size='14' text-anchor='middle'>6x</text><rect class='c-cizgi' x='45' y='66' width='70' height='30' rx='0'/><text class='c-yazi' x='80' y='86.5' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='115' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='155' y='86.5' font-size='14' text-anchor='middle'>x</text><rect class='c-cizgi' x='195' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='235' y='86.5' font-size='14' text-anchor='middle'>6</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "(x + 2) · (x + 8) açılınca ortadaki x’li terim ne olur?",
+    "sik": [
+     "16x",
+     "8x",
+     "10x"
+    ],
+    "dogru": 2,
+    "neden": [
+     "2 ile 8 çarpılmış. O, harfsiz son terim olur.",
+     "Yalnız 8x alınmış. Bir de 2x var.",
+     null
+    ],
+    "evet": "Evet: 8x + 2x = 10x."
+   }
+  },
+  {
+   "bolum": "Parantezleri çarpmak",
+   "baslik": "Eksili parantezleri çarpmak",
+   "adim": [
+    {
+     "yaz": "(3x − 2) · (x + 4). Yol aynı, 4 çarpım. Yalnız **işaretler terimle birlikte** gelir."
+    },
+    {
+     "yaz": "Birinci parantezin terimleri 3x ve **−2**. Tabloya öyle yaz.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-dolu' x='45' y='6' width='70' height='30' rx='0'/><text class='c-yazi' x='80' y='26.5' font-size='14' text-anchor='middle'>·</text><rect class='c-dolu' x='115' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='155' y='26.5' font-size='14' text-anchor='middle'>x</text><rect class='c-dolu' x='195' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='235' y='26.5' font-size='14' text-anchor='middle'>4</text><rect class='c-cizgi' x='45' y='36' width='70' height='30' rx='0'/><text class='c-yazi' x='80' y='56.5' font-size='14' text-anchor='middle'>3x</text><rect class='c-cizgi' x='115' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='155' y='56.5' font-size='14' text-anchor='middle'>3x²</text><rect class='c-cizgi' x='195' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='235' y='56.5' font-size='14' text-anchor='middle'>12x</text><rect class='c-cizgi' x='45' y='66' width='70' height='30' rx='0'/><text class='c-yazi' x='80' y='86.5' font-size='14' text-anchor='middle'>−2</text><rect class='c-cizgi' x='115' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='155' y='86.5' font-size='14' text-anchor='middle'>−2x</text><rect class='c-cizgi' x='195' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='235' y='86.5' font-size='14' text-anchor='middle'>−8</text></svg>"
+    },
+    {
+     "yaz": "Dördünü topla.",
+     "satir": [
+      "3x^{2} + 12x − 2x − 8",
+      "benzer terimler: 12x − 2x = 10x",
+      "3x^{2} + 10x − 8"
+     ]
+    },
+    {
+     "yaz": "İki eksi birden: (x − 3) · (x − 5)",
+     "satir": [
+      "x · x = x^{2}",
+      "x · (−5) = −5x",
+      "(−3) · x = −3x",
+      "(−3) · (−5) = 15"
+     ]
+    },
+    {
+     "yaz": "Topla.",
+     "satir": [
+      "−5x − 3x = −8x",
+      "x^{2} − 8x + 15"
+     ]
+    },
+    {
+     "yaz": "Son terim artı çıktı, çünkü iki eksi çarpıldı. Orta terim eksi, çünkü iki eksi **toplandı**. İkisi ayrı kural."
+    }
+   ],
+   "soru": {
+    "kok": "(x − 4) · (x + 6) hangisine eşittir?",
+    "sik": [
+     "x^{2} + 2x − 24",
+     "x^{2} + 10x − 24",
+     "x^{2} − 24"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "−4x’in işareti artı alınmış. 6x − 4x olmalı.",
+     "Ortadaki iki çarpım unutulmuş: 6x ve −4x."
+    ],
+    "evet": "Evet: 6x − 4x = 2x, −4 · 6 = −24."
+   },
+   "yine": [
+    {
+     "yaz": "Tablonun kenarlarına işaretleriyle yaz, sonra her kutuyu tek başına doldur.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-dolu' x='45' y='6' width='70' height='30' rx='0'/><text class='c-yazi' x='80' y='26.5' font-size='14' text-anchor='middle'>·</text><rect class='c-dolu' x='115' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='155' y='26.5' font-size='14' text-anchor='middle'>x</text><rect class='c-dolu' x='195' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='235' y='26.5' font-size='14' text-anchor='middle'>6</text><rect class='c-cizgi' x='45' y='36' width='70' height='30' rx='0'/><text class='c-yazi' x='80' y='56.5' font-size='14' text-anchor='middle'>x</text><rect class='c-cizgi' x='115' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='155' y='56.5' font-size='14' text-anchor='middle'>x²</text><rect class='c-cizgi' x='195' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='235' y='56.5' font-size='14' text-anchor='middle'>6x</text><rect class='c-cizgi' x='45' y='66' width='70' height='30' rx='0'/><text class='c-yazi' x='80' y='86.5' font-size='14' text-anchor='middle'>−4</text><rect class='c-cizgi' x='115' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='155' y='86.5' font-size='14' text-anchor='middle'>−4x</text><rect class='c-cizgi' x='195' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='235' y='86.5' font-size='14' text-anchor='middle'>−24</text></svg>"
+    },
+    {
+     "yaz": "Emin değilsen x yerine 10 koy. (10 − 4) · (10 + 6) = 6 · 16 = 96. Açılım da 96 vermeli."
+    }
+   ],
+   "soru2": {
+    "kok": "(x − 2) · (x − 7) hangisine eşittir?",
+    "sik": [
+     "x^{2} − 9x − 14",
+     "x^{2} − 5x + 14",
+     "x^{2} − 9x + 14"
+    ],
+    "dogru": 2,
+    "neden": [
+     "(−2) · (−7) iki eksi: artı olur.",
+     "−7x − 2x toplanırken 7’den 2 çıkarılmış. İkisi de eksi.",
+     null
+    ],
+    "evet": "Evet: −7x − 2x = −9x, son terim +14."
+   }
+  },
+  {
+   "bolum": "Hep işe yarayan üç kalıp",
+   "baslik": "Özdeşlik: her sayıda tutan eşitlik",
+   "adim": [
+    {
+     "yaz": "x + 3 = 10 eşitliği yalnız x = 7 iken doğrudur. Başka sayıda tutmaz."
+    },
+    {
+     "yaz": "2 · (x + 3) = 2x + 6 ise farklı. Hangi sayıyı koyarsan koy tutar.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='15' y='6' width='50' height='30' rx='0'/><text class='c-yazi' x='40' y='26.5' font-size='14' text-anchor='middle'>x</text><rect class='c-dolu' x='65' y='6' width='120' height='30' rx='0'/><text class='c-yazi' x='125' y='26.5' font-size='14' text-anchor='middle'>2 · (x + 3)</text><rect class='c-dolu' x='185' y='6' width='120' height='30' rx='0'/><text class='c-yazi' x='245' y='26.5' font-size='14' text-anchor='middle'>2x + 6</text><rect class='c-cizgi' x='15' y='36' width='50' height='30' rx='0'/><text class='c-yazi' x='40' y='56.5' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='65' y='36' width='120' height='30' rx='0'/><text class='c-yazi' x='125' y='56.5' font-size='14' text-anchor='middle'>2 · 4 = 8</text><rect class='c-cizgi' x='185' y='36' width='120' height='30' rx='0'/><text class='c-yazi' x='245' y='56.5' font-size='14' text-anchor='middle'>2 + 6 = 8</text><rect class='c-cizgi' x='15' y='66' width='50' height='30' rx='0'/><text class='c-yazi' x='40' y='86.5' font-size='14' text-anchor='middle'>5</text><rect class='c-cizgi' x='65' y='66' width='120' height='30' rx='0'/><text class='c-yazi' x='125' y='86.5' font-size='14' text-anchor='middle'>2 · 8 = 16</text><rect class='c-cizgi' x='185' y='66' width='120' height='30' rx='0'/><text class='c-yazi' x='245' y='86.5' font-size='14' text-anchor='middle'>10 + 6 = 16</text><rect class='c-cizgi' x='15' y='96' width='50' height='30' rx='0'/><text class='c-yazi' x='40' y='116.5' font-size='14' text-anchor='middle'>10</text><rect class='c-cizgi' x='65' y='96' width='120' height='30' rx='0'/><text class='c-yazi' x='125' y='116.5' font-size='14' text-anchor='middle'>2 · 13 = 26</text><rect class='c-cizgi' x='185' y='96' width='120' height='30' rx='0'/><text class='c-yazi' x='245' y='116.5' font-size='14' text-anchor='middle'>20 + 6 = 26</text></svg>"
+    },
+    {
+     "yaz": "x ne olursa olsun doğru olan eşitliğe **özdeşlik** denir. İki yanı aynı şeyin iki ayrı yazılışıdır."
+    },
+    {
+     "yaz": "Bunun sana büyük bir yararı var: bir açılımdan emin değilsen **sayı koyup dene**."
+    },
+    {
+     "yaz": "“(x + 3)^{2} = x^{2} + 9” doğru mu? x = 1 koyalım.",
+     "satir": [
+      "sol: (1 + 3)^{2} = 4 · 4 = 16",
+      "sağ: 1 + 9 = 10",
+      "eşit değil, demek ki yanlış"
+     ]
+    },
+    {
+     "yaz": "Bir sayıda **tutmaması** yanlış olduğunu gösterir. Bir sayıda tutması ise yetmez, rastlantı olabilir. İkinci bir sayı da dene. 0 ile 1’i seçmezsen daha güvenli."
+    }
+   ],
+   "soru": {
+    "kok": "Hangisi özdeşliktir?",
+    "sik": [
+     "x + 2 = 5",
+     "3x = x + 4",
+     "3 · (x + 1) = 3x + 3"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Yalnız x = 3 iken doğru. x = 1 koy, tutmaz.",
+     "Yalnız x = 2 iken doğru. x = 1 koy: 3 ile 5.",
+     null
+    ],
+    "evet": "Evet: hangi sayıyı koysan iki yan eşit."
+   },
+   "yine": [
+    {
+     "yaz": "“Yirmi” ile “20” aynı şeyin iki yazılışı. Özdeşlik böyledir, hep aynıdır. “Cebimdeki para 20” ise bazen doğrudur, bazen değil."
+    }
+   ],
+   "soru2": {
+    "kok": "x = 2 koyarak dene. (x + 1)^{2} hangisine eşit **olamaz**?",
+    "sik": [
+     "x^{2} + 2x + 1",
+     "x^{2} + 1",
+     "(x + 1) · (x + 1)"
+    ],
+    "dogru": 1,
+    "neden": [
+     "x = 2 için 4 + 4 + 1 = 9. (2 + 1)^{2} de 9, tutuyor.",
+     null,
+     "Karenin anlamı bu: kendisiyle çarpımı. 3 · 3 = 9."
+    ],
+    "evet": "Evet: 4 + 1 = 5, ama 3^{2} = 9."
+   }
+  },
+  {
+   "bolum": "Hep işe yarayan üç kalıp",
+   "baslik": "Toplamın karesi",
+   "adim": [
+    {
+     "yaz": "(x + 3)^{2}, (x + 3) · (x + 3) demektir. Kenarı x + 3 olan bir **kare** çizelim.",
+     "sekil": "<svg viewBox='0 0 320 176'><text class='c-yazi' x='142' y='18' font-size='15' text-anchor='middle'>x</text><text class='c-yazi' x='214' y='18' font-size='15' text-anchor='middle'>3</text><text class='c-yazi' x='85' y='79' font-size='15' text-anchor='end'>x</text><rect class='c-dolu' x='94' y='26' width='96' height='96' rx='0'/><text class='c-yazi' x='142' y='79' font-size='15' text-anchor='middle'>x²</text><rect class='c-dolu2' x='190' y='26' width='48' height='96' rx='0'/><text class='c-yazi' x='214' y='79' font-size='15' text-anchor='middle'>3x</text><text class='c-yazi' x='85' y='151' font-size='15' text-anchor='end'>3</text><rect class='c-dolu2' x='94' y='122' width='96' height='48' rx='0'/><text class='c-yazi' x='142' y='151' font-size='15' text-anchor='middle'>3x</text><rect class='c-dolu3' x='190' y='122' width='48' height='48' rx='0'/><text class='c-yazi' x='214' y='151' font-size='15' text-anchor='middle'>9</text></svg>"
+    },
+    {
+     "yaz": "Dört parça var: x^{2}, 3x, 3x, 9. İki dikdörtgen birbirinin **aynı**."
+    },
+    {
+     "yaz": "Topla.",
+     "satir": [
+      "x^{2} + 3x + 3x + 9",
+      "x^{2} + 6x + 9"
+     ]
+    },
+    {
+     "yaz": "Kalıp hep böyledir: birincinin karesi, ikisinin çarpımının **iki katı**, ikincinin karesi."
+    },
+    {
+     "yaz": "Harflerle: (a + b)^{2} = a^{2} + 2ab + b^{2}. Buradaki ab, “a çarpı b” demek. Buna **tam kare** özdeşliği denir."
+    },
+    {
+     "yaz": "Birlikte: (x + 7)^{2}",
+     "satir": [
+      "birincinin karesi: x^{2}",
+      "çarpımın iki katı: 2 · x · 7 = 14x",
+      "ikincinin karesi: 49",
+      "x^{2} + 14x + 49"
+     ]
+    },
+    {
+     "yaz": "En sık yanlış x^{2} + 49 yazmaktır. İki dikdörtgen unutulmuş olur. Ortadaki terim dikdörtgenlerdir."
+    }
+   ],
+   "soru": {
+    "kok": "(x + 4)^{2} hangisine eşittir?",
+    "sik": [
+     "x^{2} + 16",
+     "x^{2} + 8x + 16",
+     "x^{2} + 4x + 16"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Köşedeki iki kare sayılmış, iki dikdörtgen unutulmuş.",
+     null,
+     "Dikdörtgenlerden biri unutulmuş. İki tane 4x var."
+    ],
+    "evet": "Evet: 2 · x · 4 = 8x, 4 · 4 = 16."
+   },
+   "yine": [
+    {
+     "yaz": "Kareyi çiz, kenarlara x ve 4 yaz. Her parçanın alanını içine yaz, sonra hepsini topla.",
+     "sekil": "<svg viewBox='0 0 320 176'><text class='c-yazi' x='139' y='18' font-size='15' text-anchor='middle'>x</text><text class='c-yazi' x='211' y='18' font-size='15' text-anchor='middle'>4</text><text class='c-yazi' x='85' y='76' font-size='15' text-anchor='end'>x</text><rect class='c-dolu' x='94' y='26' width='90' height='90' rx='0'/><text class='c-yazi' x='139' y='76' font-size='15' text-anchor='middle'>x²</text><rect class='c-dolu2' x='184' y='26' width='54' height='90' rx='0'/><text class='c-yazi' x='211' y='76' font-size='15' text-anchor='middle'>4x</text><text class='c-yazi' x='85' y='148' font-size='15' text-anchor='end'>4</text><rect class='c-dolu2' x='94' y='116' width='90' height='54' rx='0'/><text class='c-yazi' x='139' y='148' font-size='15' text-anchor='middle'>4x</text><rect class='c-dolu3' x='184' y='116' width='54' height='54' rx='0'/><text class='c-yazi' x='211' y='148' font-size='15' text-anchor='middle'>16</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "(x + 10)^{2} açılınca x’in katsayısı kaç olur?",
+    "sik": [
+     "10",
+     "100",
+     "20"
+    ],
+    "dogru": 2,
+    "neden": [
+     "İki dikdörtgenden yalnız biri alınmış.",
+     "100, son terim: 10 · 10.",
+     null
+    ],
+    "evet": "Evet: 2 · 10 = 20."
+   }
+  },
+  {
+   "bolum": "Hep işe yarayan üç kalıp",
+   "baslik": "x’in önünde sayı varsa",
+   "adim": [
+    {
+     "yaz": "(2x + 3)^{2}. Kalıp değişmez. Yalnız “birinci” artık x değil, **2x**."
+    },
+    {
+     "yaz": "Önce birincinin karesi. Dikkat, 2’nin de karesi alınır.",
+     "satir": [
+      "(2x)^{2} = 2x · 2x",
+      "2 · 2 = 4, x · x = x^{2}",
+      "4x^{2}"
+     ]
+    },
+    {
+     "yaz": "Sonra çarpımın iki katı ve ikincinin karesi.",
+     "satir": [
+      "2 · 2x · 3 = 12x",
+      "3 · 3 = 9",
+      "4x^{2} + 12x + 9"
+     ]
+    },
+    {
+     "yaz": "Şekilde de aynı: iki dikdörtgenin her biri 2x · 3 = 6x.",
+     "sekil": "<svg viewBox='0 0 320 186'><text class='c-yazi' x='144' y='18' font-size='15' text-anchor='middle'>2x</text><text class='c-yazi' x='221' y='18' font-size='15' text-anchor='middle'>3</text><text class='c-yazi' x='80' y='86' font-size='15' text-anchor='end'>2x</text><rect class='c-dolu' x='89' y='26' width='110' height='110' rx='0'/><text class='c-yazi' x='144' y='86' font-size='15' text-anchor='middle'>4x²</text><rect class='c-dolu2' x='199' y='26' width='44' height='110' rx='0'/><text class='c-yazi' x='221' y='86' font-size='15' text-anchor='middle'>6x</text><text class='c-yazi' x='80' y='163' font-size='15' text-anchor='end'>3</text><rect class='c-dolu2' x='89' y='136' width='110' height='44' rx='0'/><text class='c-yazi' x='144' y='163' font-size='15' text-anchor='middle'>6x</text><rect class='c-dolu3' x='199' y='136' width='44' height='44' rx='0'/><text class='c-yazi' x='221' y='163' font-size='15' text-anchor='middle'>9</text></svg>"
+    },
+    {
+     "yaz": "x = 1 koyup doğrula.",
+     "satir": [
+      "sol: (2 + 3)^{2} = 25",
+      "sağ: 4 + 12 + 9 = 25",
+      "tuttu"
+     ]
+    },
+    {
+     "yaz": "Sık yapılan yanlış (2x)^{2} yerine 2x^{2} yazmaktır. Kenarı 2x olan karede dört tane x^{2} vardır."
+    }
+   ],
+   "soru": {
+    "kok": "(3x)^{2} hangisine eşittir?",
+    "sik": [
+     "9x^{2}",
+     "3x^{2}",
+     "6x"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Yalnız x’in karesi alınmış. 3x · 3x yap.",
+     "2 ile çarpılmış. Kare, kendisiyle çarpmaktır."
+    ],
+    "evet": "Evet: 3 · 3 = 9, x · x = x^{2}."
+   },
+   "yine": [
+    {
+     "yaz": "Kenarı 3x olan kareyi x’lik karelere böl. Her sırada 3 tane, 3 sıra. Say.",
+     "sekil": "<svg viewBox='0 0 320 164'><text class='c-yazi' x='122' y='18' font-size='15' text-anchor='middle'>x</text><text class='c-yazi' x='166' y='18' font-size='15' text-anchor='middle'>x</text><text class='c-yazi' x='210' y='18' font-size='15' text-anchor='middle'>x</text><text class='c-yazi' x='91' y='53' font-size='15' text-anchor='end'>x</text><rect class='c-dolu' x='100' y='26' width='44' height='44' rx='0'/><text class='c-yazi' x='122' y='53' font-size='15' text-anchor='middle'>x²</text><rect class='c-dolu' x='144' y='26' width='44' height='44' rx='0'/><text class='c-yazi' x='166' y='53' font-size='15' text-anchor='middle'>x²</text><rect class='c-dolu' x='188' y='26' width='44' height='44' rx='0'/><text class='c-yazi' x='210' y='53' font-size='15' text-anchor='middle'>x²</text><text class='c-yazi' x='91' y='97' font-size='15' text-anchor='end'>x</text><rect class='c-dolu' x='100' y='70' width='44' height='44' rx='0'/><text class='c-yazi' x='122' y='97' font-size='15' text-anchor='middle'>x²</text><rect class='c-dolu' x='144' y='70' width='44' height='44' rx='0'/><text class='c-yazi' x='166' y='97' font-size='15' text-anchor='middle'>x²</text><rect class='c-dolu' x='188' y='70' width='44' height='44' rx='0'/><text class='c-yazi' x='210' y='97' font-size='15' text-anchor='middle'>x²</text><text class='c-yazi' x='91' y='141' font-size='15' text-anchor='end'>x</text><rect class='c-dolu' x='100' y='114' width='44' height='44' rx='0'/><text class='c-yazi' x='122' y='141' font-size='15' text-anchor='middle'>x²</text><rect class='c-dolu' x='144' y='114' width='44' height='44' rx='0'/><text class='c-yazi' x='166' y='141' font-size='15' text-anchor='middle'>x²</text><rect class='c-dolu' x='188' y='114' width='44' height='44' rx='0'/><text class='c-yazi' x='210' y='141' font-size='15' text-anchor='middle'>x²</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "(3x + 2)^{2} açılınca ortadaki terim ne olur?",
+    "sik": [
+     "6x",
+     "5x",
+     "12x"
+    ],
+    "dogru": 2,
+    "neden": [
+     "3x · 2 = 6x doğru, ama bundan iki tane var.",
+     "3 ile 2 toplanmış. Çarp, sonra iki katını al.",
+     null
+    ],
+    "evet": "Evet: 2 · 3x · 2 = 12x."
+   }
+  },
+  {
+   "bolum": "Hep işe yarayan üç kalıp",
+   "baslik": "Farkın karesi",
+   "adim": [
+    {
+     "yaz": "Şimdi (x − 5)^{2}. Yine kendisiyle çarp: (x − 5) · (x − 5)"
+    },
+    {
+     "yaz": "Dört çarpım yapalım.",
+     "satir": [
+      "x · x = x^{2}",
+      "x · (−5) = −5x",
+      "(−5) · x = −5x",
+      "(−5) · (−5) = 25"
+     ]
+    },
+    {
+     "yaz": "Topla.",
+     "satir": [
+      "−5x − 5x = −10x",
+      "x^{2} − 10x + 25"
+     ]
+    },
+    {
+     "yaz": "Toplamın karesine çok benziyor. Yalnız **ortadaki** terim eksi oldu. Son terim **artı**, çünkü iki eksi çarpıldı.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-cizgi' x='35' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='85' y='26.5' font-size='14' text-anchor='middle'>(x + 5)²</text><rect class='c-cizgi' x='135' y='6' width='150' height='30' rx='0'/><text class='c-yazi' x='210' y='26.5' font-size='14' text-anchor='middle'>x² + 10x + 25</text><rect class='c-cizgi' x='35' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='85' y='56.5' font-size='14' text-anchor='middle'>(x − 5)²</text><rect class='c-cizgi' x='135' y='36' width='150' height='30' rx='0'/><text class='c-yazi' x='210' y='56.5' font-size='14' text-anchor='middle'>x² − 10x + 25</text></svg>"
+    },
+    {
+     "yaz": "Harflerle: (a − b)^{2} = a^{2} − 2ab + b^{2}."
+    },
+    {
+     "yaz": "Birlikte: (5x − 2)^{2}",
+     "satir": [
+      "birincinin karesi: 25x^{2}",
+      "çarpımın iki katı: 2 · 5x · 2 = 20x, eksi",
+      "ikincinin karesi: 4",
+      "25x^{2} − 20x + 4"
+     ]
+    },
+    {
+     "yaz": "x = 6 ile (x − 4)^{2} = x^{2} − 8x + 16’yı deneyelim.",
+     "satir": [
+      "sol: (6 − 4)^{2} = 4",
+      "sağ: 36 − 48 + 16 = 4, tuttu"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "(x − 3)^{2} hangisine eşittir?",
+    "sik": [
+     "x^{2} − 9",
+     "x^{2} − 6x + 9",
+     "x^{2} − 6x − 9"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Ortadaki terim unutulmuş. Dört çarpım yap.",
+     null,
+     "Son terim iki eksinin çarpımı: (−3) · (−3)."
+    ],
+    "evet": "Evet: orta −6x, son terim +9."
+   },
+   "yine": [
+    {
+     "yaz": "Kenarı x olan kareden iki şerit kesip küçük bir kare bırakıyorsun. Kalan kare (x − 3)^{2}.",
+     "sekil": "<svg viewBox='0 0 320 172'><text class='c-yazi' x='146' y='18' font-size='14' text-anchor='middle'>x − 3</text><text class='c-yazi' x='216' y='18' font-size='14' text-anchor='middle'>3</text><text class='c-yazi' x='87' y='81' font-size='14' text-anchor='end'>x − 3</text><rect class='c-dolu' x='96' y='26' width='100' height='100' rx='0'/><text class='c-yazi' x='146' y='81' font-size='14' text-anchor='middle'>kalan</text><rect class='c-dolu2' x='196' y='26' width='40' height='100' rx='0'/><text class='c-yazi' x='216' y='81' font-size='14' text-anchor='middle'></text><text class='c-yazi' x='87' y='151' font-size='14' text-anchor='end'>3</text><rect class='c-dolu2' x='96' y='126' width='100' height='40' rx='0'/><text class='c-yazi' x='146' y='151' font-size='14' text-anchor='middle'></text><rect class='c-dolu3' x='196' y='126' width='40' height='40' rx='0'/><text class='c-yazi' x='216' y='151' font-size='14' text-anchor='middle'>9</text></svg>"
+    },
+    {
+     "yaz": "Üstten 3x, yandan 3x çıkarınca köşedeki 9’u **iki kez** çıkarmış olursun. Bir tanesini geri ekle: x^{2} − 6x + 9."
+    }
+   ],
+   "soru2": {
+    "kok": "(2x − 5)^{2} açılınca x’in katsayısı kaç olur?",
+    "sik": [
+     "−20",
+     "−10",
+     "20"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "2x · 5 = 10x doğru, iki tane var. İki katını al.",
+     "Büyüklük doğru. Orta terimin işareti eksi."
+    ],
+    "evet": "Evet: 2 · 2x · 5 = 20x, eksi."
+   }
+  },
+  {
+   "bolum": "Hep işe yarayan üç kalıp",
+   "baslik": "Biri artı biri eksi: orta kaybolur",
+   "adim": [
+    {
+     "yaz": "Bu kez iki parantez **neredeyse** aynı: (x + 3) · (x − 3). Biri toplam, biri fark."
+    },
+    {
+     "yaz": "Dört çarpım yapalım.",
+     "satir": [
+      "x · x = x^{2}",
+      "x · (−3) = −3x",
+      "3 · x = 3x",
+      "3 · (−3) = −9"
+     ]
+    },
+    {
+     "yaz": "Ortadakilere bak: −3x + 3x = 0. Biri 3 adım geri, öteki 3 adım ileri. **Birbirini götürdüler.**"
+    },
+    {
+     "yaz": "Kalan iki terim:",
+     "satir": [
+      "x^{2} − 9",
+      "yani x^{2} − 3^{2}"
+     ]
+    },
+    {
+     "yaz": "Harflerle: (a − b) · (a + b) = a^{2} − b^{2}. Adı **iki kare farkı**. İki kare var, aralarında eksi."
+    },
+    {
+     "yaz": "Birlikte: (2x − 5) · (2x + 5)",
+     "satir": [
+      "birincinin karesi: (2x)^{2} = 4x^{2}",
+      "ikincinin karesi: 25",
+      "aralarına eksi: 4x^{2} − 25"
+     ]
+    },
+    {
+     "yaz": "Üç kalıbı ayır. Orta terim yalnız **işaretler farklıysa** kaybolur.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-cizgi' x='32.5' y='6' width='125' height='30' rx='0'/><text class='c-yazi' x='95' y='26.5' font-size='14' text-anchor='middle'>(x + 3)²</text><rect class='c-cizgi' x='157.5' y='6' width='130' height='30' rx='0'/><text class='c-yazi' x='222.5' y='26.5' font-size='14' text-anchor='middle'>x² + 6x + 9</text><rect class='c-cizgi' x='32.5' y='36' width='125' height='30' rx='0'/><text class='c-yazi' x='95' y='56.5' font-size='14' text-anchor='middle'>(x − 3)²</text><rect class='c-cizgi' x='157.5' y='36' width='130' height='30' rx='0'/><text class='c-yazi' x='222.5' y='56.5' font-size='14' text-anchor='middle'>x² − 6x + 9</text><rect class='c-cizgi' x='32.5' y='66' width='125' height='30' rx='0'/><text class='c-yazi' x='95' y='86.5' font-size='14' text-anchor='middle'>(x + 3)(x − 3)</text><rect class='c-cizgi' x='157.5' y='66' width='130' height='30' rx='0'/><text class='c-yazi' x='222.5' y='86.5' font-size='14' text-anchor='middle'>x² − 9</text></svg>"
+    }
+   ],
+   "soru": {
+    "kok": "(x − 8) · (x + 8) hangisine eşittir?",
+    "sik": [
+     "x^{2} − 64",
+     "x^{2} − 16x + 64",
+     "x^{2} + 64"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Bu (x − 8)^{2}. Burada parantezlerin biri artı.",
+     "−8 · 8 farklı işaretli, sonuç eksi."
+    ],
+    "evet": "Evet: orta gitti, x^{2} − 8^{2}."
+   },
+   "yine": [
+    {
+     "yaz": "Kendin doldur, ortadaki iki kutuya bak.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-dolu' x='45' y='6' width='70' height='30' rx='0'/><text class='c-yazi' x='80' y='26.5' font-size='14' text-anchor='middle'>·</text><rect class='c-dolu' x='115' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='155' y='26.5' font-size='14' text-anchor='middle'>x</text><rect class='c-dolu' x='195' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='235' y='26.5' font-size='14' text-anchor='middle'>8</text><rect class='c-cizgi' x='45' y='36' width='70' height='30' rx='0'/><text class='c-yazi' x='80' y='56.5' font-size='14' text-anchor='middle'>x</text><rect class='c-cizgi' x='115' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='155' y='56.5' font-size='14' text-anchor='middle'>x²</text><rect class='c-cizgi' x='195' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='235' y='56.5' font-size='14' text-anchor='middle'>8x</text><rect class='c-cizgi' x='45' y='66' width='70' height='30' rx='0'/><text class='c-yazi' x='80' y='86.5' font-size='14' text-anchor='middle'>−8</text><rect class='c-cizgi' x='115' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='155' y='86.5' font-size='14' text-anchor='middle'>−8x</text><rect class='c-cizgi' x='195' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='235' y='86.5' font-size='14' text-anchor='middle'>−64</text></svg>"
+    },
+    {
+     "yaz": "8x ile −8x toplanınca sıfır eder."
+    }
+   ],
+   "soru2": {
+    "kok": "Kenarı x olan karenin bir kenarı 5 uzatılıyor, öteki kenarı 5 kısaltılıyor. Alan nasıl değişir?",
+    "sik": [
+     "Değişmez",
+     "25 artar",
+     "25 azalır"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Çevre aynı kalır ama alan değişir. (x + 5) · (x − 5) çarpımını yap.",
+     "Büyüklük doğru. x^{2} − 25, x^{2}’den büyük mü küçük mü?",
+     null
+    ],
+    "evet": "Evet: x^{2} − 25, 25 daha az."
+   }
+  },
+  {
+   "bolum": "Hep işe yarayan üç kalıp",
+   "baslik": "İki kare farkını makasla görelim",
+   "adim": [
+    {
+     "yaz": "Kenarı a olan kare karton al. Köşesinden kenarı b olan küçük kareyi kes at. Kalan: a^{2} − b^{2}.",
+     "sekil": "<svg viewBox='0 0 320 161'><rect class='c-dolu' x='112' y='70' width='105' height='65' rx='0'/><rect class='c-dolu' x='112' y='30' width='65' height='40' rx='0'/><rect class='c-ince' x='177' y='30' width='40' height='40' rx='0'/><text class='c-yazi' x='197' y='55' font-size='14' text-anchor='middle'>b²</text><text class='c-yazi' x='164.5' y='153' font-size='15' text-anchor='middle'>a</text><text class='c-yazi' x='102' y='87.5' font-size='15' text-anchor='end'>a</text><text class='c-yazi' x='227' y='55' font-size='15' text-anchor='start'>b</text><rect x='113.5' y='67' width='62' height='6' class='s-cizgisiz c-dolu'/></svg>"
+    },
+    {
+     "yaz": "Kalan parçayı yatay kes. Altta geniş bir dikdörtgen, üstte küçük bir dikdörtgen olur.",
+     "sekil": "<svg viewBox='0 0 320 161'><rect class='c-dolu' x='112' y='70' width='105' height='65' rx='0'/><rect class='c-dolu2' x='112' y='30' width='65' height='40' rx='0'/><rect class='c-ince' x='177' y='30' width='40' height='40' rx='0'/><text class='c-yazi' x='197' y='55' font-size='14' text-anchor='middle'>b²</text><text class='c-yazi' x='164.5' y='153' font-size='15' text-anchor='middle'>a</text><text class='c-yazi' x='102' y='87.5' font-size='15' text-anchor='end'>a</text><text class='c-yazi' x='227' y='55' font-size='15' text-anchor='start'>b</text><text class='c-yazi' x='144.5' y='22' font-size='13' text-anchor='middle'>a − b</text><text class='c-yazi' x='227' y='107.5' font-size='13' text-anchor='start'>a − b</text></svg>"
+    },
+    {
+     "yaz": "Sarı parçayı çevir, mavinin yanına koy. Tam oturur, çünkü ikisinin de bir kenarı a − b.",
+     "sekil": "<svg viewBox='0 0 320 113'><rect class='c-dolu' x='90' y='20' width='105' height='65' rx='0'/><rect class='c-dolu2' x='195' y='20' width='40' height='65' rx='0'/><text class='c-yazi' x='142.5' y='103' font-size='15' text-anchor='middle'>a</text><text class='c-yazi' x='215' y='103' font-size='15' text-anchor='middle'>b</text><text class='c-yazi' x='82' y='57.5' font-size='13' text-anchor='end'>a − b</text><text class='c-yazi' x='162.5' y='14' font-size='14' text-anchor='middle'>a + b</text></svg>"
+    },
+    {
+     "yaz": "Yeni dikdörtgenin kenarları a + b ve a − b. Karton aynı karton: a^{2} − b^{2} = (a − b) · (a + b)"
+    },
+    {
+     "yaz": "Sayıyla dene. a = 7, b = 3 olsun.",
+     "satir": [
+      "a^{2} − b^{2} = 49 − 9 = 40",
+      "(7 − 3) · (7 + 3) = 4 · 10",
+      "o da 40, tuttu"
+     ]
+    },
+    {
+     "yaz": "Bir şey daha: yeni dikdörtgenin çevresi 2 · (a + b + a − b) = 4a. Yani büyük karenin çevresiyle **aynı**. Alan değişse de çevre değişmemiş."
+    }
+   ],
+   "soru": {
+    "kok": "Kenarı 10 cm olan kareden, kenarı 4 cm olan kare kesiliyor. Kalan parça hangi dikdörtgene dönüşür?",
+    "sik": [
+     "6 cm’ye 10 cm",
+     "6 cm’ye 14 cm",
+     "6 cm’ye 6 cm"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Bu yalnız alttaki parça. Kesilen üst parça da yanına eklenir.",
+     null,
+     "Bir kenar fark, öteki toplam: 10 + 4."
+    ],
+    "evet": "Evet: 10 − 4 = 6 ve 10 + 4 = 14."
+   },
+   "yine": [
+    {
+     "yaz": "Alanla kontrol et. Kalan alan belli.",
+     "satir": [
+      "10 · 10 = 100",
+      "4 · 4 = 16",
+      "100 − 16 = 84",
+      "hangi iki kenarın çarpımı 84?"
+     ]
+    },
+    {
+     "yaz": "6 · 10 = 60 ve 6 · 6 = 36 az kalır."
+    }
+   ],
+   "soru2": {
+    "kok": "9^{2} − 1^{2} hangisine eşittir?",
+    "sik": [
+     "8 · 8",
+     "8 · 9",
+     "8 · 10"
+    ],
+    "dogru": 2,
+    "neden": [
+     "İkisi de fark alınmış. Çarpanlardan biri toplam olmalı.",
+     "İkinci çarpan 9 değil, 9 + 1.",
+     null
+    ],
+    "evet": "Evet: (9 − 1) · (9 + 1) = 80, 81 − 1 de 80."
+   }
+  },
+  {
+   "bolum": "Hep işe yarayan üç kalıp",
+   "baslik": "Kalıplarla kısa hesap",
+   "adim": [
+    {
+     "yaz": "52 · 48 kâğıtsız yapılabilir mi? İkisi de 50’ye **2 uzaklıkta**. Biri 50 + 2, öteki 50 − 2.",
+     "sekil": "<svg viewBox='0 0 320 66'><line class='c-cizgi' x1='40' y1='30' x2='280' y2='30'/><line class='c-cizgi' x1='80' y1='24' x2='80' y2='36'/><line class='c-cizgi' x1='160' y1='24' x2='160' y2='36'/><line class='c-cizgi' x1='240' y1='24' x2='240' y2='36'/><text class='c-yazi' x='80' y='54' font-size='15' text-anchor='middle'>48</text><text class='c-yazi' x='160' y='54' font-size='15' text-anchor='middle'>50</text><text class='c-yazi' x='240' y='54' font-size='15' text-anchor='middle'>52</text><text class='c-yazi' x='120' y='20' font-size='14' text-anchor='middle'>2</text><text class='c-yazi' x='200' y='20' font-size='14' text-anchor='middle'>2</text></svg>"
+    },
+    {
+     "yaz": "İki kare farkı kalıbına oturdu.",
+     "satir": [
+      "(50 + 2) · (50 − 2) = 50^{2} − 2^{2}",
+      "2500 − 4 = 2496"
+     ]
+    },
+    {
+     "yaz": "Tersi de işe yarar: 37^{2} − 27^{2}",
+     "satir": [
+      "(37 − 27) · (37 + 27)",
+      "10 · 64 = 640"
+     ]
+    },
+    {
+     "yaz": "Tam kareyle: 51^{2} = (50 + 1)^{2}",
+     "satir": [
+      "kareler: 2500 ve 1",
+      "çarpımın iki katı: 2 · 50 · 1 = 100",
+      "topla: 2601"
+     ]
+    },
+    {
+     "yaz": "Sınavda harfle sorarlar: a + b = 12, a − b = 5 ise a^{2} − b^{2} kaç? a ile b’yi bulmana **gerek yok**."
+    },
+    {
+     "yaz": "Kalıbı yaz, yerine koy.",
+     "satir": [
+      "a^{2} − b^{2} = (a − b) · (a + b)",
+      "5 · 12 = 60"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "a + b = 9 ve a − b = 4 ise a^{2} − b^{2} kaçtır?",
+    "sik": [
+     "65",
+     "36",
+     "13"
+    ],
+    "dogru": 1,
+    "neden": [
+     "81’den 16 çıkarılmış. Verilenler a ile b değil, toplam ve fark. İkisini çarp.",
+     null,
+     "İkisi toplanmış. Kalıpta çarpma var."
+    ],
+    "evet": "Evet: 4 · 9 = 36."
+   },
+   "yine": [
+    {
+     "yaz": "Kesip birleştirdiğin dikdörtgeni hatırla. Kenarları toplam ve farktı. Alanı için kenarları çarparsın.",
+     "sekil": "<svg viewBox='0 0 320 113'><rect class='c-dolu' x='90' y='20' width='105' height='65' rx='0'/><rect class='c-dolu2' x='195' y='20' width='40' height='65' rx='0'/><text class='c-yazi' x='142.5' y='103' font-size='15' text-anchor='middle'>a</text><text class='c-yazi' x='215' y='103' font-size='15' text-anchor='middle'>b</text><text class='c-yazi' x='82' y='57.5' font-size='13' text-anchor='end'>a − b</text><text class='c-yazi' x='162.5' y='14' font-size='14' text-anchor='middle'>a + b</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "31 · 29 hangisine eşittir?",
+    "sik": [
+     "30^{2} − 1^{2}",
+     "30^{2} + 1^{2}",
+     "31^{2} − 29^{2}"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "(30 + 1) · (30 − 1) çarpımında son terim eksi olur.",
+     "31^{2} − 29^{2}, 2 · 60 eder. 31 · 29 değil."
+    ],
+    "evet": "Evet: (30 + 1) · (30 − 1) = 899."
+   }
+  },
+  {
+   "bolum": "Çarpanlarına geri ayırmak",
+   "baslik": "Ortak çarpanı paranteze almak",
+   "adim": [
+    {
+     "yaz": "3 · 5 = 15. Çarpılan 3 ile 5’e **çarpan** denir. 15’i 3 · 5 diye yazmak, onu **çarpanlarına ayırmaktır**."
+    },
+    {
+     "yaz": "İfadelerde de geriye gideceğiz. 3 · (x + 2) = 3x + 6 yapıyorduk. Şimdi 3x + 6’dan 3 · (x + 2)’ye döneceğiz."
+    },
+    {
+     "yaz": "6x + 10. İki terimi de **artansız** bölen sayı var mı?",
+     "satir": [
+      "6 = 2 · 3, 10 = 2 · 5",
+      "ikisinde de 2 var",
+      "2’yi öne al: 2 · (3x + 5)"
+     ]
+    },
+    {
+     "yaz": "Parantezin içini bulmak için her terimi öne aldığın sayıya **böl**: 6x ÷ 2 = 3x, 10 ÷ 2 = 5.",
+     "sekil": "<svg viewBox='0 0 320 82'><text class='c-yazi' x='131' y='18' font-size='15' text-anchor='middle'>3x</text><text class='c-yazi' x='221' y='18' font-size='15' text-anchor='middle'>5</text><text class='c-yazi' x='67' y='56' font-size='15' text-anchor='end'>2</text><rect class='c-dolu' x='76' y='26' width='110' height='50' rx='0'/><text class='c-yazi' x='131' y='56' font-size='15' text-anchor='middle'>6x</text><rect class='c-dolu2' x='186' y='26' width='70' height='50' rx='0'/><text class='c-yazi' x='221' y='56' font-size='15' text-anchor='middle'>10</text></svg>"
+    },
+    {
+     "yaz": "Birlikte: 12x − 18",
+     "satir": [
+      "ikisini de bölen en büyük sayı: 6",
+      "12x ÷ 6 = 2x",
+      "−18 ÷ 6 = −3",
+      "6 · (2x − 3)"
+     ]
+    },
+    {
+     "yaz": "Kontrolü hazır: geri çarp. 6 · 2x = 12x, 6 · (−3) = −18. İlk ifadeye dönüyorsan doğru."
+    },
+    {
+     "yaz": "**En büyük** ortak böleni al. 2 alsan 2 · (6x − 9) olur. Yanlış değil ama yarım kalmış: içeride hâlâ ortak 3 var."
+    }
+   ],
+   "soru": {
+    "kok": "10x + 15 ifadesinin çarpanlarına ayrılmış hâli hangisidir?",
+    "sik": [
+     "5 · (2x + 15)",
+     "10 · (x + 5)",
+     "5 · (2x + 3)"
+    ],
+    "dogru": 2,
+    "neden": [
+     "15 bölünmeden kalmış. Onu da 5’e böl.",
+     "15, 10’a artansız bölünmez. Geri çarp: 10x + 50 çıkar.",
+     null
+    ],
+    "evet": "Evet: 10x ÷ 5 = 2x, 15 ÷ 5 = 3."
+   },
+   "yine": [
+    {
+     "yaz": "10 elma ve 15 armutu eş tabaklara böl, hepsi aynı olsun. En çok 5 tabak olur. Her tabakta 2 elma, 3 armut."
+    },
+    {
+     "yaz": "Tabak sayısı parantezin önü, bir tabağın içi parantezin içi."
+    }
+   ],
+   "soru2": {
+    "kok": "8x − 20 ifadesinin çarpanlarına ayrılmış hâli hangisidir?",
+    "sik": [
+     "4 · (2x − 20)",
+     "4 · (2x − 5)",
+     "4 · (4x − 5)"
+    ],
+    "dogru": 1,
+    "neden": [
+     "20 bölünmeden kalmış. 20 ÷ 4 yap.",
+     null,
+     "8x ÷ 4 = 2x eder. 8’den 4 çıkarılmaz."
+    ],
+    "evet": "Evet: 8x ÷ 4 = 2x, 20 ÷ 4 = 5."
+   }
+  },
+  {
+   "bolum": "Çarpanlarına geri ayırmak",
+   "baslik": "Ortak çarpan harf de olabilir",
+   "adim": [
+    {
+     "yaz": "x^{2} + 5x. Sayılarda ortak yok (1 ve 5). Ama iki terimde de **x** var."
+    },
+    {
+     "yaz": "x^{2}’yi aç, x’i gör.",
+     "satir": [
+      "x^{2} = x · x",
+      "5x = x · 5",
+      "ortak x’i öne al: x · (x + 5)"
+     ]
+    },
+    {
+     "yaz": "x^{2} ÷ x = x olur. İki tane x’ten biri öne çıktı, biri içeride kaldı.",
+     "sekil": "<svg viewBox='0 0 320 112'><text class='c-yazi' x='121' y='18' font-size='15' text-anchor='middle'>x</text><text class='c-yazi' x='206' y='18' font-size='15' text-anchor='middle'>5</text><text class='c-yazi' x='72' y='71' font-size='15' text-anchor='end'>x</text><rect class='c-dolu' x='81' y='26' width='80' height='80' rx='0'/><text class='c-yazi' x='121' y='71' font-size='15' text-anchor='middle'>x²</text><rect class='c-dolu2' x='161' y='26' width='90' height='80' rx='0'/><text class='c-yazi' x='206' y='71' font-size='15' text-anchor='middle'>5x</text></svg>"
+    },
+    {
+     "yaz": "Hem sayı hem harf: 6x^{2} + 9x",
+     "satir": [
+      "sayılar: 6 ile 9’un ortağı 3",
+      "harf: ikisinde de x var",
+      "ortak çarpan: 3x",
+      "içeri: 6x^{2} ÷ 3x = 2x, 9x ÷ 3x = 3"
+     ]
+    },
+    {
+     "yaz": "Sonuç: 6x^{2} + 9x = 3x · (2x + 3). Geri çarp: 3x · 2x = 6x^{2}, 3x · 3 = 9x. Tuttu."
+    },
+    {
+     "yaz": "Terimin kendisi öne çıkarsa yerine **1** kalır: 4x^{2} + x",
+     "satir": [
+      "ortak: x",
+      "4x^{2} ÷ x = 4x, x ÷ x = 1",
+      "x · (4x + 1)"
+     ]
+    },
+    {
+     "yaz": "Bir terimde harf yoksa harf ortak olamaz: 4x^{2} + 6 = 2 · (2x^{2} + 3)."
+    }
+   ],
+   "soru": {
+    "kok": "5x^{2} + 10x ifadesinin çarpanlarına ayrılmış hâli hangisidir?",
+    "sik": [
+     "5x · (x + 2)",
+     "5x · (x + 10)",
+     "5 · (x^{2} + 10)"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "10x bölünmemiş. 10x ÷ 5x = 2.",
+     "10x’teki x kaybolmuş. İki terimde de x var, onu da öne al."
+    ],
+    "evet": "Evet: 5x^{2} ÷ 5x = x, 10x ÷ 5x = 2."
+   },
+   "yine": [
+    {
+     "yaz": "Her terimi en küçük parçalarına aç.",
+     "satir": [
+      "5x^{2} = 5 · x · x",
+      "10x = 5 · 2 · x",
+      "ikisinde de olanlar: 5 ve x",
+      "kalanlar: x ve 2"
+     ]
+    },
+    {
+     "yaz": "İkisinde de olanlar parantezin önüne, kalanlar içine."
+    }
+   ],
+   "soru2": {
+    "kok": "6x^{2} − 8x ifadesinin çarpanlarına ayrılmış hâli hangisidir?",
+    "sik": [
+     "2x · (3x − 8)",
+     "2x · (3x − 4)",
+     "2x · (4x − 8)"
+    ],
+    "dogru": 1,
+    "neden": [
+     "8x bölünmemiş. 8x ÷ 2x = 4.",
+     null,
+     "6’dan 2 çıkarılmış. 6x^{2} ÷ 2x yap."
+    ],
+    "evet": "Evet: 3x ve −4 içeride kaldı."
+   }
+  },
+  {
+   "bolum": "Çarpanlarına geri ayırmak",
+   "baslik": "İki kare farkını tanımak",
+   "adim": [
+    {
+     "yaz": "x^{2} − 49’da ortak çarpan yok. Ama tanıdık bir hâli var: iki terim, arada **eksi**, ikisi de **kare**."
+    },
+    {
+     "yaz": "49 = 7 · 7 = 7^{2}. “49, neyin karesi?” diye sorunca cevap 7’dir. Bu 7’ye 49’un **karekökü** denir. Yazılışı √{49} = 7."
+    },
+    {
+     "yaz": "Kalıbı tersten yaz: bir fark, bir toplam.",
+     "satir": [
+      "x^{2} − 7^{2}",
+      "(x − 7) · (x + 7)"
+     ]
+    },
+    {
+     "yaz": "Sık çıkan kareler. Şimdilik buraya bak, zamanla aklında kalır.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-cizgi' x='16' y='6' width='48' height='30' rx='0'/><text class='c-yazi' x='40' y='26.5' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='64' y='6' width='48' height='30' rx='0'/><text class='c-yazi' x='88' y='26.5' font-size='14' text-anchor='middle'>4</text><rect class='c-cizgi' x='112' y='6' width='48' height='30' rx='0'/><text class='c-yazi' x='136' y='26.5' font-size='14' text-anchor='middle'>9</text><rect class='c-cizgi' x='160' y='6' width='48' height='30' rx='0'/><text class='c-yazi' x='184' y='26.5' font-size='14' text-anchor='middle'>16</text><rect class='c-cizgi' x='208' y='6' width='48' height='30' rx='0'/><text class='c-yazi' x='232' y='26.5' font-size='14' text-anchor='middle'>25</text><rect class='c-cizgi' x='256' y='6' width='48' height='30' rx='0'/><text class='c-yazi' x='280' y='26.5' font-size='14' text-anchor='middle'>36</text><rect class='c-cizgi' x='16' y='36' width='48' height='30' rx='0'/><text class='c-yazi' x='40' y='56.5' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='64' y='36' width='48' height='30' rx='0'/><text class='c-yazi' x='88' y='56.5' font-size='14' text-anchor='middle'>2</text><rect class='c-cizgi' x='112' y='36' width='48' height='30' rx='0'/><text class='c-yazi' x='136' y='56.5' font-size='14' text-anchor='middle'>3</text><rect class='c-cizgi' x='160' y='36' width='48' height='30' rx='0'/><text class='c-yazi' x='184' y='56.5' font-size='14' text-anchor='middle'>4</text><rect class='c-cizgi' x='208' y='36' width='48' height='30' rx='0'/><text class='c-yazi' x='232' y='56.5' font-size='14' text-anchor='middle'>5</text><rect class='c-cizgi' x='256' y='36' width='48' height='30' rx='0'/><text class='c-yazi' x='280' y='56.5' font-size='14' text-anchor='middle'>6</text><rect class='c-cizgi' x='16' y='66' width='48' height='30' rx='0'/><text class='c-yazi' x='40' y='86.5' font-size='14' text-anchor='middle'>49</text><rect class='c-cizgi' x='64' y='66' width='48' height='30' rx='0'/><text class='c-yazi' x='88' y='86.5' font-size='14' text-anchor='middle'>64</text><rect class='c-cizgi' x='112' y='66' width='48' height='30' rx='0'/><text class='c-yazi' x='136' y='86.5' font-size='14' text-anchor='middle'>81</text><rect class='c-cizgi' x='160' y='66' width='48' height='30' rx='0'/><text class='c-yazi' x='184' y='86.5' font-size='14' text-anchor='middle'>100</text><rect class='c-cizgi' x='208' y='66' width='48' height='30' rx='0'/><text class='c-yazi' x='232' y='86.5' font-size='14' text-anchor='middle'>121</text><rect class='c-cizgi' x='256' y='66' width='48' height='30' rx='0'/><text class='c-yazi' x='280' y='86.5' font-size='14' text-anchor='middle'>144</text><rect class='c-cizgi' x='16' y='96' width='48' height='30' rx='0'/><text class='c-yazi' x='40' y='116.5' font-size='14' text-anchor='middle'>7</text><rect class='c-cizgi' x='64' y='96' width='48' height='30' rx='0'/><text class='c-yazi' x='88' y='116.5' font-size='14' text-anchor='middle'>8</text><rect class='c-cizgi' x='112' y='96' width='48' height='30' rx='0'/><text class='c-yazi' x='136' y='116.5' font-size='14' text-anchor='middle'>9</text><rect class='c-cizgi' x='160' y='96' width='48' height='30' rx='0'/><text class='c-yazi' x='184' y='116.5' font-size='14' text-anchor='middle'>10</text><rect class='c-cizgi' x='208' y='96' width='48' height='30' rx='0'/><text class='c-yazi' x='232' y='116.5' font-size='14' text-anchor='middle'>11</text><rect class='c-cizgi' x='256' y='96' width='48' height='30' rx='0'/><text class='c-yazi' x='280' y='116.5' font-size='14' text-anchor='middle'>12</text></svg>"
+    },
+    {
+     "yaz": "x’in önünde sayı varsa: 16x^{2} − 9",
+     "satir": [
+      "16x^{2} neyin karesi? 4x · 4x",
+      "9 neyin karesi? 3",
+      "(4x − 3) · (4x + 3)"
+     ]
+    },
+    {
+     "yaz": "Birinci bir parantez de olabilir: (x + 5)^{2} − 3^{2}",
+     "satir": [
+      "fark: x + 5 − 3 = x + 2",
+      "toplam: x + 5 + 3 = x + 8",
+      "(x + 2) · (x + 8)"
+     ]
+    },
+    {
+     "yaz": "Arada **artı** varsa bu kalıp olmaz: x^{2} + 49 böyle ayrılmaz. x^{2} − 49 ile (x − 7)^{2} de aynı değildir."
+    }
+   ],
+   "soru": {
+    "kok": "x^{2} − 81 ifadesinin çarpanlarına ayrılmış hâli hangisidir?",
+    "sik": [
+     "(x − 9) · (x − 9)",
+     "(x − 9) · (x + 9)",
+     "x · (x − 81)"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Bu (x − 9)^{2}, ortada −18x çıkar. Biri artı olmalı.",
+     null,
+     "81’de x yok, x öne alınamaz."
+    ],
+    "evet": "Evet: 81 = 9^{2}, bir fark bir toplam."
+   },
+   "yine": [
+    {
+     "yaz": "Üç soru sor. İki terim mi? Arada eksi mi? İkisi de kare mi? Üçü de evetse kalıp budur."
+    },
+    {
+     "yaz": "x^{2} − 81 için:",
+     "satir": [
+      "x^{2}, x’in karesi",
+      "81, 9’un karesi",
+      "iki parantez aç: (x 9) (x 9)",
+      "birine eksi, ötekine artı koy"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "25x^{2} − 4 ifadesinin çarpanlarına ayrılmış hâli hangisidir?",
+    "sik": [
+     "(5x − 2) · (5x + 2)",
+     "(25x − 2) · (x + 2)",
+     "(5x − 4) · (5x + 1)"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "25x^{2}, 5x’in karesidir. İki parantezin başında da 5x olur.",
+     "Geri çarpınca ortada x’li terim kalıyor. İki sayı aynı olmalı."
+    ],
+    "evet": "Evet: (5x)^{2} − 2^{2}."
+   }
+  },
+  {
+   "bolum": "Çarpanlarına geri ayırmak",
+   "baslik": "Tam kareyi geri toplamak",
+   "adim": [
+    {
+     "yaz": "x^{2} + 10x + 25. Üç terim var. Acaba bir parantezin karesi mi?"
+    },
+    {
+     "yaz": "Sınayalım.",
+     "satir": [
+      "ilk terim x’in karesi",
+      "son terim 5’in karesi",
+      "orta: 2 · x · 5 = 10x, tuttu",
+      "demek ki (x + 5)^{2}"
+     ]
+    },
+    {
+     "yaz": "Kareyi parçalardan yeniden kurduk. Ortadaki 10x iki eş dikdörtgene bölündü: 5x ve 5x.",
+     "sekil": "<svg viewBox='0 0 320 172'><text class='c-yazi' x='141' y='18' font-size='15' text-anchor='middle'>x</text><text class='c-yazi' x='211' y='18' font-size='15' text-anchor='middle'>5</text><text class='c-yazi' x='87' y='76' font-size='15' text-anchor='end'>x</text><rect class='c-dolu' x='96' y='26' width='90' height='90' rx='0'/><text class='c-yazi' x='141' y='76' font-size='15' text-anchor='middle'>x²</text><rect class='c-dolu2' x='186' y='26' width='50' height='90' rx='0'/><text class='c-yazi' x='211' y='76' font-size='15' text-anchor='middle'>5x</text><text class='c-yazi' x='87' y='146' font-size='15' text-anchor='end'>5</text><rect class='c-dolu2' x='96' y='116' width='90' height='50' rx='0'/><text class='c-yazi' x='141' y='146' font-size='15' text-anchor='middle'>5x</text><rect class='c-dolu3' x='186' y='116' width='50' height='50' rx='0'/><text class='c-yazi' x='211' y='146' font-size='15' text-anchor='middle'>25</text></svg>"
+    },
+    {
+     "yaz": "Katsayılı olsun: 9x^{2} + 30x + 25",
+     "satir": [
+      "9x^{2}, 3x’in karesi",
+      "25, 5’in karesi",
+      "orta: 2 · 3x · 5 = 30x, tuttu",
+      "(3x + 5)^{2}"
+     ]
+    },
+    {
+     "yaz": "Orta eksiyse parantez de eksili: 4x^{2} − 12x + 9",
+     "satir": [
+      "2x’in karesi ve 3’ün karesi",
+      "orta: 2 · 2x · 3 = 12x, tuttu",
+      "(2x − 3)^{2}"
+     ]
+    },
+    {
+     "yaz": "Orta terimi **mutlaka** sına. x^{2} + 8x + 25’te uçlar kare ama orta 10x değil. Tam kare değildir."
+    },
+    {
+     "yaz": "Karenin alanı böyle verilirse kenarı parantezin içidir. Alan (3x + 5)^{2} ise kenar 3x + 5."
+    }
+   ],
+   "soru": {
+    "kok": "x^{2} + 12x + 36 hangisine eşittir?",
+    "sik": [
+     "(x + 12)^{2}",
+     "(x + 36)^{2}",
+     "(x + 6)^{2}"
+    ],
+    "dogru": 2,
+    "neden": [
+     "12, orta terimin katsayısı. Yarısını al, karesi 36 mı bak.",
+     "36, zaten karesi alınmış sayı. Neyin karesi?",
+     null
+    ],
+    "evet": "Evet: 6^{2} = 36, 2 · 6 = 12."
+   },
+   "yine": [
+    {
+     "yaz": "x’in önünde sayı yoksa kestirme: ortadaki katsayının **yarısını** al. Onun karesi son terimse tam karedir."
+    },
+    {
+     "yaz": "x^{2} + 12x + 36",
+     "satir": [
+      "12’nin yarısı 6",
+      "6 · 6 = 36, son terim bu",
+      "x’e ekle, karesini al"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Alanı x^{2} − 14x + 49 cm^{2} olan karenin bir kenarı kaç santimetredir? (x > 7)",
+    "sik": [
+     "x − 7",
+     "x + 7",
+     "x − 49"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Orta terim eksi. Parantezin içi de eksili olur.",
+     "49 zaten 7’nin karesi. Kenarda 7 olur."
+    ],
+    "evet": "Evet: (x − 7)^{2}, kenar x − 7."
+   }
+  },
+  {
+   "bolum": "Çarpanlarına geri ayırmak",
+   "baslik": "Önce ortak çarpan, sonra kalıp",
+   "adim": [
+    {
+     "yaz": "2x^{2} − 18. 18 bir sayının karesi değil, 2x^{2} de değil. Kalıp yok gibi. Ama **ortak çarpan** var."
+    },
+    {
+     "yaz": "Önce ortak çarpanı al.",
+     "satir": [
+      "2x^{2} − 18 = 2 · (x^{2} − 9)",
+      "içeriye bak: x^{2} − 3^{2}",
+      "2 · (x − 3) · (x + 3)"
+     ]
+    },
+    {
+     "yaz": "Demek ki sıra hep aynı.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-cizgi' x='10' y='6' width='36' height='30' rx='0'/><text class='c-yazi' x='28' y='26.5' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='46' y='6' width='264' height='30' rx='0'/><text class='c-yazi' x='178' y='26.5' font-size='14' text-anchor='middle'>Ortak çarpan var mı? Öne al.</text><rect class='c-cizgi' x='10' y='36' width='36' height='30' rx='0'/><text class='c-yazi' x='28' y='56.5' font-size='14' text-anchor='middle'>2</text><rect class='c-cizgi' x='46' y='36' width='264' height='30' rx='0'/><text class='c-yazi' x='178' y='56.5' font-size='14' text-anchor='middle'>İki terim, arada eksi: kare farkı mı?</text><rect class='c-cizgi' x='10' y='66' width='36' height='30' rx='0'/><text class='c-yazi' x='28' y='86.5' font-size='14' text-anchor='middle'>3</text><rect class='c-cizgi' x='46' y='66' width='264' height='30' rx='0'/><text class='c-yazi' x='178' y='86.5' font-size='14' text-anchor='middle'>Üç terim: tam kare mi?</text><rect class='c-cizgi' x='10' y='96' width='36' height='30' rx='0'/><text class='c-yazi' x='28' y='116.5' font-size='14' text-anchor='middle'>4</text><rect class='c-cizgi' x='46' y='96' width='264' height='30' rx='0'/><text class='c-yazi' x='178' y='116.5' font-size='14' text-anchor='middle'>Geri çarp, kontrol et.</text></svg>"
+    },
+    {
+     "yaz": "Birlikte: 3x^{2} + 12x + 12",
+     "satir": [
+      "ortak 3: 3 · (x^{2} + 4x + 4)",
+      "içerisi: 2 · x · 2 = 4x, tam kare",
+      "3 · (x + 2)^{2}"
+     ]
+    },
+    {
+     "yaz": "Öndeki sayıyı sonuna kadar **taşı**. Sık yapılan yanlış, 2’yi yazmayı unutmaktır."
+    },
+    {
+     "yaz": "Bir de durma yeri var. Parantezin içi hâlâ ayrılıyorsa iş bitmemiştir. x^{2} + 9 ya da x + 3 gibi kalınca durabilirsin."
+    }
+   ],
+   "soru": {
+    "kok": "5x^{2} − 20 ifadesinin tam ayrılmış hâli hangisidir?",
+    "sik": [
+     "5 · (x^{2} − 4)",
+     "5 · (x − 2) · (x + 2)",
+     "(x − 2) · (x + 2)"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Doğru yoldasın ama içerisi hâlâ ayrılıyor: x^{2} − 2^{2}.",
+     null,
+     "Öndeki 5 kaybolmuş. Onu sonuna kadar taşı."
+    ],
+    "evet": "Evet: önce 5, sonra iki kare farkı."
+   },
+   "yine": [
+    {
+     "yaz": "Paket açmak gibi. Dış ambalaj ortak çarpan. Onu açınca içinden bir paket daha çıkabilir. Bak, o da açılıyor mu?"
+    },
+    {
+     "yaz": "5x^{2} − 20",
+     "satir": [
+      "dış ambalaj: 5",
+      "içindeki: x^{2} − 4",
+      "o da açılır"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "4x^{2} − 36 ifadesinin tam ayrılmış hâli hangisidir?",
+    "sik": [
+     "4 · (x − 9) · (x + 9)",
+     "4 · (x − 3)^{2}",
+     "4 · (x − 3) · (x + 3)"
+    ],
+    "dogru": 2,
+    "neden": [
+     "36 ÷ 4 = 9. 9 neyin karesi? Parantezde o yazılır.",
+     "Bir fark bir toplam olmalı. İkisi de fark yazılmış.",
+     null
+    ],
+    "evet": "Evet: 4 · (x^{2} − 9), 9 da 3’ün karesi."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi sorular",
+   "baslik": "Çerçeve sorusu",
+   "adim": [
+    {
+     "yaz": "Şimdi sınavdaki gibi: “Kenarı x cm olan kare fotoğrafın dört yanına 2 cm genişliğinde çerçeve yapılıyor. Çerçevenin alanı kaç cm^{2}?”"
+    },
+    {
+     "yaz": "Önce çiz, ölçüleri yaz.",
+     "sekil": "<svg viewBox='0 0 320 172'><rect class='c-dolu2' x='95' y='6' width='136' height='136' rx='0'/><rect class='c-dolu' x='113' y='24' width='100' height='100' rx='0'/><text class='c-yazi' x='163' y='79' font-size='16' text-anchor='middle'>x</text><text class='c-yazi' x='104' y='79' font-size='13' text-anchor='middle'>2</text><text class='c-yazi' x='222' y='79' font-size='13' text-anchor='middle'>2</text><text class='c-yazi' x='163' y='20' font-size='13' text-anchor='middle'>2</text><text class='c-yazi' x='163' y='138' font-size='13' text-anchor='middle'>2</text><text class='c-yazi' x='163' y='162' font-size='14' text-anchor='middle'>dış kenar: 2 + x + 2 = x + 4</text></svg>"
+    },
+    {
+     "yaz": "Dış kenar x + 2 **değil**. Çerçeve hem solda hem sağda var: x + 4."
+    },
+    {
+     "yaz": "Çerçeve ortası boş bir şekil. Böyle alanlar hep şöyle bulunur: **büyük eksi küçük**."
+    },
+    {
+     "yaz": "Hesaplayalım.",
+     "satir": [
+      "büyük: (x + 4)^{2} = x^{2} + 8x + 16",
+      "küçük: x^{2}",
+      "fark: x^{2} + 8x + 16 − x^{2}",
+      "8x + 16"
+     ]
+    },
+    {
+     "yaz": "İki kare farkıyla da çıkar.",
+     "satir": [
+      "fark: x + 4 − x = 4",
+      "toplam: x + 4 + x = 2x + 4",
+      "4 · (2x + 4) = 8x + 16"
+     ]
+    },
+    {
+     "yaz": "Alan verilirse x bulunur: 8x + 16 = 96. İki yana da aynısını yap.",
+     "satir": [
+      "16 çıkar: 8x = 80",
+      "8’e böl: x = 10"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Kenarı x m olan kare havuzun dört yanına 1 m genişliğinde yol yapılıyor. Yolun alanı kaç m^{2}’dir?",
+    "sik": [
+     "4x + 4",
+     "2x + 1",
+     "4x"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Yol iki yanda da var. Dış kenar x + 1 değil, x + 2.",
+     "Köşelerdeki dört küçük kare unutulmuş."
+    ],
+    "evet": "Evet: (x + 2)^{2} − x^{2} = 4x + 4."
+   },
+   "yine": [
+    {
+     "yaz": "Sayıyla dene. Havuzun kenarı 3 olsun. Yolla birlikte 5. Büyük 25, havuz 9, yol 16.",
+     "sekil": "<svg viewBox='0 0 320 148'><rect class='c-dolu2' x='95' y='8' width='26' height='26' rx='0'/><rect class='c-dolu2' x='95' y='34' width='26' height='26' rx='0'/><rect class='c-dolu2' x='95' y='60' width='26' height='26' rx='0'/><rect class='c-dolu2' x='95' y='86' width='26' height='26' rx='0'/><rect class='c-dolu2' x='95' y='112' width='26' height='26' rx='0'/><rect class='c-dolu2' x='121' y='8' width='26' height='26' rx='0'/><rect class='c-dolu' x='121' y='34' width='26' height='26' rx='0'/><rect class='c-dolu' x='121' y='60' width='26' height='26' rx='0'/><rect class='c-dolu' x='121' y='86' width='26' height='26' rx='0'/><rect class='c-dolu2' x='121' y='112' width='26' height='26' rx='0'/><rect class='c-dolu2' x='147' y='8' width='26' height='26' rx='0'/><rect class='c-dolu' x='147' y='34' width='26' height='26' rx='0'/><rect class='c-dolu' x='147' y='60' width='26' height='26' rx='0'/><rect class='c-dolu' x='147' y='86' width='26' height='26' rx='0'/><rect class='c-dolu2' x='147' y='112' width='26' height='26' rx='0'/><rect class='c-dolu2' x='173' y='8' width='26' height='26' rx='0'/><rect class='c-dolu' x='173' y='34' width='26' height='26' rx='0'/><rect class='c-dolu' x='173' y='60' width='26' height='26' rx='0'/><rect class='c-dolu' x='173' y='86' width='26' height='26' rx='0'/><rect class='c-dolu2' x='173' y='112' width='26' height='26' rx='0'/><rect class='c-dolu2' x='199' y='8' width='26' height='26' rx='0'/><rect class='c-dolu2' x='199' y='34' width='26' height='26' rx='0'/><rect class='c-dolu2' x='199' y='60' width='26' height='26' rx='0'/><rect class='c-dolu2' x='199' y='86' width='26' height='26' rx='0'/><rect class='c-dolu2' x='199' y='112' width='26' height='26' rx='0'/></svg>"
+    },
+    {
+     "yaz": "Şıklara x = 3 koy, 16 vereni ara."
+    }
+   ],
+   "soru2": {
+    "kok": "Kenarı x olan kare kartonun köşesinden kenarı 5 olan kare kesiliyor. Kalan alan hangisidir?",
+    "sik": [
+     "(x − 5)^{2}",
+     "(x − 5) · (x + 5)",
+     "x^{2} − 10"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Bu, kenarı 5 kısalmış kare. Kesilen yalnız köşedeki 25.",
+     null,
+     "5’in karesi 25’tir, 10 değil."
+    ],
+    "evet": "Evet: x^{2} − 25, iki kare farkı."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi sorular",
+   "baslik": "Alan verildi, kenar soruluyor",
+   "adim": [
+    {
+     "yaz": "“Dikdörtgen bir tarlanın alanı (x^{2} − 36) m^{2}, bir kenarı (x − 6) m. Çevresi kaç metre?”"
+    },
+    {
+     "yaz": "Alan = kenar · kenar. Yani alanı **çarpanlarına ayırırsan** iki kenar karşına çıkar."
+    },
+    {
+     "yaz": "Ayıralım.",
+     "satir": [
+      "x^{2} − 36 = (x − 6) · (x + 6)",
+      "bir kenar x − 6",
+      "öteki kenar x + 6"
+     ]
+    },
+    {
+     "yaz": "Çevre için dört kenarı topla.",
+     "satir": [
+      "iki kenar: x − 6 + x + 6 = 2x",
+      "bundan iki tane: 4x"
+     ]
+    },
+    {
+     "yaz": "Çok parçalı şekillerde de böyle. Aynı sıradaki kutuların **yüksekliği aynıdır**. Alanı bilinen kenara bölünce öteki kenar çıkar.",
+     "sekil": "<svg viewBox='0 0 320 148'><text class='c-yazi' x='134' y='18' font-size='15' text-anchor='middle'>?</text><text class='c-yazi' x='211' y='18' font-size='15' text-anchor='middle'>4</text><text class='c-yazi' x='80' y='71' font-size='15' text-anchor='end'>?</text><rect class='c-dolu' x='89' y='26' width='90' height='80' rx='0'/><text class='c-yazi' x='134' y='71' font-size='15' text-anchor='middle'>3x²</text><rect class='c-dolu2' x='179' y='26' width='64' height='80' rx='0'/><text class='c-yazi' x='211' y='71' font-size='15' text-anchor='middle'>12x</text><text class='c-yazi' x='80' y='129' font-size='15' text-anchor='end'>?</text><rect class='c-dolu2' x='89' y='106' width='90' height='36' rx='0'/><text class='c-yazi' x='134' y='129' font-size='15' text-anchor='middle'>2x</text><rect class='c-dolu3' x='179' y='106' width='64' height='36' rx='0'/><text class='c-yazi' x='211' y='129' font-size='15' text-anchor='middle'>8</text></svg>"
+    },
+    {
+     "yaz": "Sağ üstten başla: alanı 12x, bir kenarı 4.",
+     "satir": [
+      "üst yükseklik: 12x ÷ 4 = 3x",
+      "sol genişlik: 3x^{2} ÷ 3x = x",
+      "alt yükseklik: 2x ÷ x = 2",
+      "kenarlar: x + 4 ve 3x + 2"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Alanı x^{2} + 7x olan dikdörtgenin bir kenarı x. Öteki kenarı kaçtır?",
+    "sik": [
+     "7x",
+     "x^{2} + 7",
+     "x + 7"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Yalnız ikinci terim alınmış. x’i paranteze al.",
+     "Yalnız ikinci terim x’e bölünmüş. x^{2} ÷ x yap.",
+     null
+    ],
+    "evet": "Evet: x · (x + 7)."
+   },
+   "yine": [
+    {
+     "yaz": "Kenarı bul demek, “alanı bu kenara böl” demek. Her terimi ayrı ayrı böl.",
+     "sekil": "<svg viewBox='0 0 320 112'><text class='c-yazi' x='116' y='18' font-size='15' text-anchor='middle'>x</text><text class='c-yazi' x='206' y='18' font-size='15' text-anchor='middle'>7</text><text class='c-yazi' x='67' y='71' font-size='15' text-anchor='end'>x</text><rect class='c-dolu' x='76' y='26' width='80' height='80' rx='0'/><text class='c-yazi' x='116' y='71' font-size='15' text-anchor='middle'>x²</text><rect class='c-dolu2' x='156' y='26' width='100' height='80' rx='0'/><text class='c-yazi' x='206' y='71' font-size='15' text-anchor='middle'>7x</text></svg>"
+    },
+    {
+     "yaz": "Üstte yazan iki uzunluğu topla: öteki kenar."
+    }
+   ],
+   "soru2": {
+    "kok": "Alanı 4x^{2} − 25 olan dikdörtgenin bir kenarı 2x + 5. Öteki kenarı kaçtır?",
+    "sik": [
+     "2x − 5",
+     "2x + 5",
+     "4x − 5"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "İki kenar da toplam olsaydı alan tam kare olurdu.",
+     "4x^{2}, 2x’in karesidir. Kenarda 2x olur."
+    ],
+    "evet": "Evet: (2x − 5) · (2x + 5)."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi sorular",
+   "baslik": "Dik üçgen, dikdörtgenin yarısı",
+   "adim": [
+    {
+     "yaz": "Bir dikdörtgeni köşeden köşeye kes. İki **eş** üçgen çıkar. Köşelerinden biri kitap köşesi gibi olan bu üçgene **dik üçgen** denir.",
+     "sekil": "<svg viewBox='0 0 320 118'><rect class='c-dolu' x='75' y='8' width='150' height='84' rx='0'/><polygon class='c-dolu2' points='75,92 225,92 225,8'/><text class='c-yazi' x='150' y='111' font-size='14' text-anchor='middle'>6</text><text class='c-yazi' x='233' y='54' font-size='14' text-anchor='start'>4</text></svg>"
+    },
+    {
+     "yaz": "Dik üçgenin alanı, dikdörtgenin yarısıdır. Dik köşede buluşan iki kenarı çarp, **2’ye böl**: 6 · 4 = 24, 24 ÷ 2 = 12."
+    },
+    {
+     "yaz": "Şimdi sınavdaki gibi: “Kare tahtanın dört köşesinden, dik kenarları x ve x + 3 olan dört eş üçgen kesiliyor. Kalan alan kaç?”",
+     "sekil": "<svg viewBox='0 0 320 176'><rect class='c-dolu2' x='97' y='24' width='126' height='126' rx='0'/><polygon class='c-dolu' points='139,24 223,66 181,150 97,108'/><text class='c-yazi' x='118' y='18' font-size='14' text-anchor='middle'>x</text><text class='c-yazi' x='181' y='18' font-size='14' text-anchor='middle'>x + 3</text><text class='c-yazi' x='230' y='50' font-size='14' text-anchor='start'>x</text><text class='c-yazi' x='230' y='113' font-size='14' text-anchor='start'>x + 3</text><text class='c-yazi' x='160' y='92' font-size='14' text-anchor='middle'>kalan</text><text class='c-yazi' x='160' y='170' font-size='13' text-anchor='middle'>sarılar kesilen dört üçgen</text></svg>"
+    },
+    {
+     "yaz": "Tahtanın bir kenarında bir kısa, bir uzun parça var: x + x + 3 = **2x + 3**."
+    },
+    {
+     "yaz": "Kesilenleri bul. İki üçgen, bir dikdörtgen eder.",
+     "satir": [
+      "iki üçgen: x · (x + 3)",
+      "dört üçgen: 2x · (x + 3)",
+      "= 2x^{2} + 6x"
+     ]
+    },
+    {
+     "yaz": "Tahtanın bütün alanı:",
+     "satir": [
+      "(2x + 3)^{2}",
+      "= 4x^{2} + 12x + 9"
+     ]
+    },
+    {
+     "yaz": "Büyük eksi kesilen.",
+     "satir": [
+      "4x^{2} + 12x + 9 − (2x^{2} + 6x)",
+      "kareler: 4x^{2} − 2x^{2} = 2x^{2}",
+      "x’liler: 12x − 6x = 6x",
+      "kalan: 2x^{2} + 6x + 9"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Dik kenarları 2x ve x + 5 olan dik üçgenin alanı hangisidir?",
+    "sik": [
+     "2x^{2} + 10x",
+     "x^{2} + 5x",
+     "x^{2} + 5"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Bu, dikdörtgenin tamamı. Üçgen onun yarısı.",
+     null,
+     "Yarısını alırken 10x’teki x kaybolmuş. İki terimi de 2’ye böl."
+    ],
+    "evet": "Evet: 2x · (x + 5) = 2x^{2} + 10x, yarısı x^{2} + 5x."
+   },
+   "yine": [
+    {
+     "yaz": "Önce üçgeni dikdörtgene tamamla. Sarı üçgenin aynısından bir tane daha koy, dikdörtgen olur.",
+     "sekil": "<svg viewBox='0 0 320 118'><rect class='c-dolu' x='75' y='8' width='150' height='84' rx='0'/><polygon class='c-dolu2' points='75,92 225,92 225,8'/><text class='c-yazi' x='150' y='111' font-size='14' text-anchor='middle'>2x</text><text class='c-yazi' x='233' y='54' font-size='14' text-anchor='start'>x + 5</text></svg>"
+    },
+    {
+     "yaz": "x = 1 ile dene. Kenarlar 2 ve 6 olur. Dikdörtgen 12, üçgen 6. Şıklardan 6 veren hangisi?"
+    }
+   ],
+   "soru2": {
+    "kok": "Dik kenarları x ve 8 olan dik üçgenin alanı hangisidir?",
+    "sik": [
+     "4x",
+     "8x",
+     "x + 4"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Bu, dikdörtgenin tamamı. Yarısını al.",
+     "Toplama yapılmış. Alan için kenarlar çarpılır, sonra 2’ye bölünür."
+    ],
+    "evet": "Evet: x · 8 = 8x, yarısı 4x."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi sorular",
+   "baslik": "Köşeleri kesip kutu yapmak",
+   "adim": [
+    {
+     "yaz": "Kare kartonun kenarı x + 4 cm. Dört köşesinden kenarı 2 cm olan kareler kesiliyor. Kenarlar yukarı katlanınca **üstü açık** bir kutu oluyor.",
+     "sekil": "<svg viewBox='0 0 320 170'><rect class='c-dolu2' x='98' y='48' width='124' height='76' rx='0'/><rect class='c-dolu2' x='122' y='24' width='76' height='124' rx='0'/><rect class='c-dolu' x='122' y='48' width='76' height='76' rx='0'/><rect class='c-ince' x='98' y='24' width='24' height='24' rx='0'/><rect class='c-ince' x='98' y='124' width='24' height='24' rx='0'/><rect class='c-ince' x='198' y='24' width='24' height='24' rx='0'/><rect class='c-ince' x='198' y='124' width='24' height='24' rx='0'/><text class='c-yazi' x='160' y='18' font-size='14' text-anchor='middle'>x</text><text class='c-yazi' x='110' y='18' font-size='14' text-anchor='middle'>2</text><text class='c-yazi' x='210' y='18' font-size='14' text-anchor='middle'>2</text><text class='c-yazi' x='160' y='91' font-size='14' text-anchor='middle'>taban</text><text class='c-yazi' x='90' y='91' font-size='14' text-anchor='end'>x</text><text class='c-yazi' x='90' y='41' font-size='14' text-anchor='end'>2</text><text class='c-yazi' x='90' y='141' font-size='14' text-anchor='end'>2</text><text class='c-yazi' x='160' y='165' font-size='13' text-anchor='middle'>sarılar yukarı katlanır</text></svg>"
+    },
+    {
+     "yaz": "Bir kenardan iki köşe gitti: x + 4 − 2 − 2 = x. Kutunun tabanı, kenarı x olan karedir."
+    },
+    {
+     "yaz": "Dış yüzün alanı, kesimden sonra kalan kartonun alanıdır.",
+     "satir": [
+      "karton: (x + 4)^{2} = x^{2} + 8x + 16",
+      "kesilen: 4 · 2 · 2 = 16",
+      "kalan: x^{2} + 8x"
+     ]
+    },
+    {
+     "yaz": "Parça parça bulunca da aynı çıkmalı.",
+     "satir": [
+      "taban: x · x = x^{2}",
+      "bir yan yüz: x · 2 = 2x",
+      "dört yan yüz: 4 · 2x = 8x",
+      "toplam: x^{2} + 8x"
+     ]
+    },
+    {
+     "yaz": "Çarpanlarına ayrılmış hâli istenirse:",
+     "satir": [
+      "ortak çarpan x",
+      "x · (x + 8)"
+     ]
+    },
+    {
+     "yaz": "Kutu **kapalıysa** üstte tabanın aynısı bir yüz daha vardır. O zaman 2 taban, 4 yan yüz sayarsın."
+    },
+    {
+     "yaz": "Kapalı kutu: taban x’e x, yükseklik x + 3.",
+     "satir": [
+      "iki taban: 2x^{2}",
+      "dört yan: 4x · (x + 3) = 4x^{2} + 12x",
+      "toplam: 6x^{2} + 12x"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Tabanı kenarı x olan kare, yüksekliği 5 olan **üstü açık** kutunun dış yüzünün alanı hangisidir?",
+    "sik": [
+     "2x^{2} + 20x",
+     "x^{2} + 5x",
+     "x^{2} + 20x"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Üstte de bir yüz sayılmış. Bu kutunun üstü açık.",
+     "Yalnız bir yan yüz alınmış. Kutunun dört yanı var.",
+     null
+    ],
+    "evet": "Evet: taban x^{2}, dört yan 4 · 5x = 20x."
+   },
+   "yine": [
+    {
+     "yaz": "Kutunun yüzlerini tek tek yaz, hiçbirini unutmazsın.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='50' y='6' width='110' height='30' rx='0'/><text class='c-yazi' x='105' y='26.5' font-size='14' text-anchor='middle'>yüz</text><rect class='c-dolu' x='160' y='6' width='110' height='30' rx='0'/><text class='c-yazi' x='215' y='26.5' font-size='14' text-anchor='middle'>alan</text><rect class='c-cizgi' x='50' y='36' width='110' height='30' rx='0'/><text class='c-yazi' x='105' y='56.5' font-size='14' text-anchor='middle'>taban</text><rect class='c-cizgi' x='160' y='36' width='110' height='30' rx='0'/><text class='c-yazi' x='215' y='56.5' font-size='14' text-anchor='middle'>x · x</text><rect class='c-cizgi' x='50' y='66' width='110' height='30' rx='0'/><text class='c-yazi' x='105' y='86.5' font-size='14' text-anchor='middle'>ön ve arka</text><rect class='c-cizgi' x='160' y='66' width='110' height='30' rx='0'/><text class='c-yazi' x='215' y='86.5' font-size='14' text-anchor='middle'>2 · 5x</text><rect class='c-cizgi' x='50' y='96' width='110' height='30' rx='0'/><text class='c-yazi' x='105' y='116.5' font-size='14' text-anchor='middle'>sağ ve sol</text><rect class='c-cizgi' x='160' y='96' width='110' height='30' rx='0'/><text class='c-yazi' x='215' y='116.5' font-size='14' text-anchor='middle'>2 · 5x</text></svg>"
+    },
+    {
+     "yaz": "Üst satırı var mı? Kutu kapalıysa bir de “kapak” satırı ekle, açıksa ekleme."
+    }
+   ],
+   "soru2": {
+    "kok": "Tabanı kenarı x olan kare, yüksekliği 4 olan **kapalı** kutunun bütün yüzlerinin alanı hangisidir?",
+    "sik": [
+     "x^{2} + 16x",
+     "2x^{2} + 16x",
+     "2x^{2} + 4x"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Üstteki yüz unutulmuş. Kutu kapalı.",
+     null,
+     "Yalnız bir yan yüz alınmış. Dört yan var."
+    ],
+    "evet": "Evet: iki taban 2x^{2}, dört yan 4 · 4x = 16x."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi sorular",
+   "baslik": "Dört eş dikdörtgenin sırrı",
+   "adim": [
+    {
+     "yaz": "Kenarları a ve b olan dört eş dikdörtgeni şöyle diz. Dışta büyük bir kare, ortada boş bir kare oluşur.",
+     "sekil": "<svg viewBox='0 0 320 178'><rect class='c-dolu2' x='90' y='8' width='100' height='40' rx='0'/><rect class='c-dolu3' x='190' y='8' width='40' height='100' rx='0'/><rect class='c-dolu2' x='130' y='108' width='100' height='40' rx='0'/><rect class='c-dolu3' x='90' y='48' width='40' height='100' rx='0'/><rect class='c-dolu' x='130' y='48' width='60' height='60' rx='0'/><text class='c-yazi' x='140' y='33' font-size='15' text-anchor='middle'>a</text><text class='c-yazi' x='210' y='33' font-size='15' text-anchor='middle'>b</text><text class='c-yazi' x='160' y='83' font-size='13' text-anchor='middle'>boşluk</text><text class='c-yazi' x='160' y='168' font-size='13' text-anchor='middle'>dış kenar a + b, boşluğun kenarı a − b</text></svg>"
+    },
+    {
+     "yaz": "Bir kenarda bir uzun, bir kısa yan yana: büyük karenin kenarı **a + b**."
+    },
+    {
+     "yaz": "Ortadaki boşlukta uzundan kısa çıkmış: kenarı **a − b**."
+    },
+    {
+     "yaz": "Büyük kare eksi boşluk, dört dikdörtgeni verir.",
+     "satir": [
+      "(a + b)^{2} − (a − b)^{2}",
+      "dört tane ab",
+      "yani 4ab"
+     ]
+    },
+    {
+     "yaz": "“Büyük kare 100, boşluk 36 m^{2}. Bir dikdörtgen kaç m^{2}?”",
+     "satir": [
+      "dördü: 100 − 36 = 64",
+      "biri: 64 ÷ 4 = 16"
+     ]
+    },
+    {
+     "yaz": "Kenarları da bulalım.",
+     "satir": [
+      "a + b = 10, a − b = 6",
+      "topla: 2a = 16, a = 8",
+      "b = 10 − 8 = 2",
+      "8 · 2 = 16, tuttu"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Aynı dizilişte büyük karenin alanı 81, boşluğun alanı 25 cm^{2}. Bir dikdörtgenin alanı kaç cm^{2}’dir?",
+    "sik": [
+     "56",
+     "14",
+     "45"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Bu dört dikdörtgenin toplamı. Birini bul.",
+     null,
+     "Karelerin kenarları çarpılmış: 9 · 5. Alanları çıkar, sonra 4’e böl."
+    ],
+    "evet": "Evet: 81 − 25 = 56, 56 ÷ 4 = 14."
+   },
+   "yine": [
+    {
+     "yaz": "Hiç formül düşünme. Büyük kareden ortadaki deliği çıkar. Kalan yerde kaç eş parça var? Say, o kadara böl."
+    }
+   ],
+   "soru2": {
+    "kok": "a + b = 11, a − b = 3 ise a kaçtır?",
+    "sik": [
+     "8",
+     "4",
+     "7"
+    ],
+    "dogru": 2,
+    "neden": [
+     "11’den 3 çıkarılmış. İkisini **topla**: 2a eder.",
+     "Bu b. 11 − 7 = 4. Soru a’yı istiyor.",
+     null
+    ],
+    "evet": "Evet: 2a = 14, a = 7."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi sorular",
+   "baslik": "Karoları kareye tamamlamak",
+   "adim": [
+    {
+     "yaz": "Kenarı x olan 1 kare, kenarları x ve 1 olan 6 dikdörtgen karo var. Bunlarla büyük bir kare yapmak istiyoruz."
+    },
+    {
+     "yaz": "6 dikdörtgeni iki kenara **eşit** paylaştır: 3 sağa, 3 alta. Köşede boşluk kalır.",
+     "sekil": "<svg viewBox='0 0 320 176'><text class='c-yazi' x='142' y='18' font-size='15' text-anchor='middle'>x</text><text class='c-yazi' x='214' y='18' font-size='15' text-anchor='middle'>3</text><text class='c-yazi' x='85' y='79' font-size='15' text-anchor='end'>x</text><rect class='c-dolu' x='94' y='26' width='96' height='96' rx='0'/><text class='c-yazi' x='142' y='79' font-size='15' text-anchor='middle'>x²</text><rect class='c-dolu2' x='190' y='26' width='48' height='96' rx='0'/><text class='c-yazi' x='214' y='79' font-size='15' text-anchor='middle'>3x</text><text class='c-yazi' x='85' y='151' font-size='15' text-anchor='end'>3</text><rect class='c-dolu2' x='94' y='122' width='96' height='48' rx='0'/><text class='c-yazi' x='142' y='151' font-size='15' text-anchor='middle'>3x</text><rect class='c-cizgi' x='190' y='122' width='48' height='48' rx='0'/><text class='c-yazi' x='214' y='151' font-size='15' text-anchor='middle'>?</text></svg>"
+    },
+    {
+     "yaz": "Köşedeki boşluk kaç tane 1’e 1 karoyla dolar?",
+     "satir": [
+      "boşluğun kenarı 3",
+      "3 · 3 = 9 karo"
+     ]
+    },
+    {
+     "yaz": "Harfle yazalım.",
+     "satir": [
+      "x^{2} + 6x + 9 = (x + 3)^{2}",
+      "büyük karenin kenarı x + 3"
+     ]
+    },
+    {
+     "yaz": "Demek ki eksik sayı, x’in katsayısının **yarısının karesidir**. (x^{2}’nin önünde sayı yoksa böyledir.)"
+    },
+    {
+     "yaz": "Elinde bir miktar varsa çıkar: x^{2} + 10x + 20 tam kare olsun diye kaç eklenir?",
+     "satir": [
+      "10’un yarısı 5, karesi 25",
+      "25 − 20 = 5"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "x^{2} + 8x ifadesine kaç eklenirse tam kare olur?",
+    "sik": [
+     "16",
+     "64",
+     "4"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "8’in kendisinin karesi alınmış. Önce yarısını al.",
+     "Yarısı alınmış, karesi alınmamış."
+    ],
+    "evet": "Evet: yarısı 4, karesi 16: (x + 4)^{2}."
+   },
+   "yine": [
+    {
+     "yaz": "8 dikdörtgeni paylaştır: 4 sağa, 4 alta. Köşede 4’e 4 bir boşluk var. Onu doldur.",
+     "sekil": "<svg viewBox='0 0 320 176'><text class='c-yazi' x='139' y='18' font-size='15' text-anchor='middle'>x</text><text class='c-yazi' x='211' y='18' font-size='15' text-anchor='middle'>4</text><text class='c-yazi' x='85' y='76' font-size='15' text-anchor='end'>x</text><rect class='c-dolu' x='94' y='26' width='90' height='90' rx='0'/><text class='c-yazi' x='139' y='76' font-size='15' text-anchor='middle'>x²</text><rect class='c-dolu2' x='184' y='26' width='54' height='90' rx='0'/><text class='c-yazi' x='211' y='76' font-size='15' text-anchor='middle'>4x</text><text class='c-yazi' x='85' y='148' font-size='15' text-anchor='end'>4</text><rect class='c-dolu2' x='94' y='116' width='90' height='54' rx='0'/><text class='c-yazi' x='139' y='148' font-size='15' text-anchor='middle'>4x</text><rect class='c-cizgi' x='184' y='116' width='54' height='54' rx='0'/><text class='c-yazi' x='211' y='148' font-size='15' text-anchor='middle'>?</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "x^{2} + 12x + 30 ifadesine kaç eklenirse tam kare olur?",
+    "sik": [
+     "36",
+     "6",
+     "114"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Gereken toplam 36. Elinde zaten 30 var.",
+     null,
+     "12’nin karesi alınmış: 144. Önce yarısını al."
+    ],
+    "evet": "Evet: 36 − 30 = 6."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi sorular",
+   "baslik": "Sıralı sayılara harf vermek",
+   "adim": [
+    {
+     "yaz": "Takvimde bir güne **n** diyelim. Sağındaki gün n + 1. Altındaki gün bir hafta sonradır: n + 7.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-cizgi' x='40' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='80' y='26.5' font-size='14' text-anchor='middle'>n</text><rect class='c-cizgi' x='120' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='160' y='26.5' font-size='14' text-anchor='middle'>n + 1</text><rect class='c-cizgi' x='200' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='240' y='26.5' font-size='14' text-anchor='middle'>n + 2</text><rect class='c-cizgi' x='40' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='80' y='56.5' font-size='14' text-anchor='middle'>n + 7</text><rect class='c-cizgi' x='120' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='160' y='56.5' font-size='14' text-anchor='middle'>n + 8</text><rect class='c-cizgi' x='200' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='240' y='56.5' font-size='14' text-anchor='middle'>n + 9</text><rect class='c-cizgi' x='40' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='80' y='86.5' font-size='14' text-anchor='middle'>n + 14</text><rect class='c-cizgi' x='120' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='160' y='86.5' font-size='14' text-anchor='middle'>n + 15</text><rect class='c-cizgi' x='200' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='240' y='86.5' font-size='14' text-anchor='middle'>n + 16</text></svg>"
+    },
+    {
+     "yaz": "Sol üstteki dört kutuya bak: n, n + 1, n + 7, n + 8. **Çapraz** çarp: sağ üst · sol alt. Bundan sol üst · sağ altı çıkar."
+    },
+    {
+     "yaz": "Harfle yapalım.",
+     "satir": [
+      "(n + 1)(n + 7) = n^{2} + 8n + 7",
+      "n · (n + 8) = n^{2} + 8n",
+      "fark: 7"
+     ]
+    },
+    {
+     "yaz": "n’li terimler birbirini götürdü. Hangi günden başlarsan başla sonuç **7**. Örnek n = 3: 4 · 10 − 3 · 11 = 40 − 33 = 7."
+    },
+    {
+     "yaz": "Büyüyen şekillerde n, **kaçıncı adım** olduğunu söyler. Kenar hep adımdan 2 fazlaysa n. adımda kenar n + 2’dir.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-cizgi' x='25' y='6' width='70' height='30' rx='0'/><text class='c-yazi' x='60' y='26.5' font-size='14' text-anchor='middle'>adım</text><rect class='c-cizgi' x='95' y='6' width='45' height='30' rx='0'/><text class='c-yazi' x='117.5' y='26.5' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='140' y='6' width='45' height='30' rx='0'/><text class='c-yazi' x='162.5' y='26.5' font-size='14' text-anchor='middle'>2</text><rect class='c-cizgi' x='185' y='6' width='45' height='30' rx='0'/><text class='c-yazi' x='207.5' y='26.5' font-size='14' text-anchor='middle'>3</text><rect class='c-cizgi' x='230' y='6' width='65' height='30' rx='0'/><text class='c-yazi' x='262.5' y='26.5' font-size='14' text-anchor='middle'>n</text><rect class='c-cizgi' x='25' y='36' width='70' height='30' rx='0'/><text class='c-yazi' x='60' y='56.5' font-size='14' text-anchor='middle'>kenar</text><rect class='c-cizgi' x='95' y='36' width='45' height='30' rx='0'/><text class='c-yazi' x='117.5' y='56.5' font-size='14' text-anchor='middle'>3</text><rect class='c-cizgi' x='140' y='36' width='45' height='30' rx='0'/><text class='c-yazi' x='162.5' y='56.5' font-size='14' text-anchor='middle'>4</text><rect class='c-cizgi' x='185' y='36' width='45' height='30' rx='0'/><text class='c-yazi' x='207.5' y='56.5' font-size='14' text-anchor='middle'>5</text><rect class='c-cizgi' x='230' y='36' width='65' height='30' rx='0'/><text class='c-yazi' x='262.5' y='56.5' font-size='14' text-anchor='middle'>n + 2</text></svg>"
+    },
+    {
+     "yaz": "Bu karelerin dört köşesinden birer karo eksikse:",
+     "satir": [
+      "(n + 2)^{2} − 4",
+      "(n + 2)^{2} − 2^{2}, iki kare farkı",
+      "(n + 2 − 2) · (n + 2 + 2)",
+      "n · (n + 4)"
+     ]
+    },
+    {
+     "yaz": "Bulduğun kuralı **ilk üç adımda** dene. Yalnız ilk adımda tutan bir yazı seni yanıltabilir."
+    }
+   ],
+   "soru": {
+    "kok": "İçi dolu karelerin kenarı 1. adımda 2, 2. adımda 3, 3. adımda 4 karo. n. adımda kaç karo vardır?",
+    "sik": [
+     "(n + 1)^{2}",
+     "n^{2} + 1",
+     "(n + 2)^{2}"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Kenar n + 1 olur ama bütün kenarın karesi alınır. n = 1 koy, 4 çıkmalı.",
+     "n = 1 koy: 9 çıkar. Birinci adımda 2’ye 2, yani 4 karo var."
+    ],
+    "evet": "Evet: kenar n + 1, karo sayısı (n + 1)^{2}."
+   },
+   "yine": [
+    {
+     "yaz": "İki satırlı bir tablo yap. Üstte adım, altta kenar. Adımdan kenara nasıl gidiliyor: kaç ekleniyor?",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-cizgi' x='45' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='85' y='26.5' font-size='14' text-anchor='middle'>adım</text><rect class='c-cizgi' x='125' y='6' width='50' height='30' rx='0'/><text class='c-yazi' x='150' y='26.5' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='175' y='6' width='50' height='30' rx='0'/><text class='c-yazi' x='200' y='26.5' font-size='14' text-anchor='middle'>2</text><rect class='c-cizgi' x='225' y='6' width='50' height='30' rx='0'/><text class='c-yazi' x='250' y='26.5' font-size='14' text-anchor='middle'>3</text><rect class='c-cizgi' x='45' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='85' y='56.5' font-size='14' text-anchor='middle'>kenar</text><rect class='c-cizgi' x='125' y='36' width='50' height='30' rx='0'/><text class='c-yazi' x='150' y='56.5' font-size='14' text-anchor='middle'>2</text><rect class='c-cizgi' x='175' y='36' width='50' height='30' rx='0'/><text class='c-yazi' x='200' y='56.5' font-size='14' text-anchor='middle'>3</text><rect class='c-cizgi' x='225' y='36' width='50' height='30' rx='0'/><text class='c-yazi' x='250' y='56.5' font-size='14' text-anchor='middle'>4</text></svg>"
+    },
+    {
+     "yaz": "Sonra n yerine 1, 2 ve 3 koy. Üçünde de tutan yazı aradığındır."
+    }
+   ],
+   "soru2": {
+    "kok": "İçi dolu karelerin kenarı 1. adımda 4, 2. adımda 5, 3. adımda 6 karo. n. adımda kaç karo vardır?",
+    "sik": [
+     "(n + 4)^{2}",
+     "(n + 3)^{2}",
+     "n^{2} + 9"
+    ],
+    "dogru": 1,
+    "neden": [
+     "n = 1 koy: kenar 5 çıkar. Birinci adımda kenar 4.",
+     null,
+     "n = 1 koy: 10 çıkar. Birinci adımda 16 karo var."
+    ],
+    "evet": "Evet: kenar hep adımdan 3 fazla."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi sorular",
+   "baslik": "Tam sayı deniyorsa çarpanları dene",
+   "adim": [
+    {
+     "yaz": "“Taşlarla içi dolu iki kare diziyorsun. Büyük karede 21 taş fazla var. İki karede toplam en az kaç taş vardır?”"
+    },
+    {
+     "yaz": "Kenarlardaki taş sayılarına a ve b de.",
+     "satir": [
+      "a^{2} − b^{2} = 21",
+      "(a − b) · (a + b) = 21"
+     ]
+    },
+    {
+     "yaz": "Taşın yarısı olmaz: a ile b **tam sayıdır**. Çarpımı 21 olan çiftler 1 · 21 ve 3 · 7. Küçük sayı fark, büyük sayı toplamdır."
+    },
+    {
+     "yaz": "1 · 21 olursa:",
+     "satir": [
+      "a − b = 1, a + b = 21",
+      "topla: 2a = 22, a = 11",
+      "b = 21 − 11 = 10"
+     ]
+    },
+    {
+     "yaz": "3 · 7 olursa:",
+     "satir": [
+      "a − b = 3, a + b = 7",
+      "topla: 2a = 10, a = 5",
+      "b = 7 − 5 = 2"
+     ]
+    },
+    {
+     "yaz": "Taşları say, az olanı seç.",
+     "satir": [
+      "11^{2} + 10^{2} = 121 + 100 = 221",
+      "5^{2} + 2^{2} = 25 + 4 = 29",
+      "en az 29 taş"
+     ]
+    },
+    {
+     "yaz": "Bu yol yalnız **tam sayılarda** işler: taş, kişi, kutu. Uzunluk 2,5 gibi de olabilir, orada başka bilgi gerekir."
+    }
+   ],
+   "soru": {
+    "kok": "a ve b sıfırdan büyük tam sayılar, a^{2} − b^{2} = 15. a hangisi **olabilir**?",
+    "sik": [
+     "5",
+     "6",
+     "4"
+    ],
+    "dogru": 2,
+    "neden": [
+     "25 − 15 = 10. Hangi tam sayının karesi 10? Yok.",
+     "36 − 15 = 21. Hangi tam sayının karesi 21? Yok.",
+     null
+    ],
+    "evet": "Evet: 3 · 5 = 15, a = 4 ve b = 1."
+   },
+   "yine": [
+    {
+     "yaz": "Çarpımı 15 olan çiftleri yaz, her birinden a’yı bul.",
+     "satir": [
+      "1 · 15: 2a = 1 + 15",
+      "3 · 5: 2a = 3 + 5",
+      "iki çift de bir a verir"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "a ve b sıfırdan büyük tam sayılar. (a − b) · (a + b) = 35 ve a − b = 5 ise a kaçtır?",
+    "sik": [
+     "6",
+     "7",
+     "1"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "7, a + b’dir. Fark ile toplamı topla: 2a çıkar.",
+     "Bu b. Soru a’yı istiyor."
+    ],
+    "evet": "Evet: a + b = 7, 2a = 12, a = 6."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi sorular",
+   "baslik": "Soruya nereden başlarım?",
+   "adim": [
+    {
+     "yaz": "Uzun soruda sırayla git: **çiz**, ölçüleri **harfle yaz**, istenen **alan mı çevre mi** bak, kalıbı ara."
+    },
+    {
+     "yaz": "“Bir terzi iki kare kumaşın etrafına toplam 60 dm şerit dikiyor. Büyüğün alanı küçükten 45 dm^{2} fazla. Küçüğün alanı kaç?”",
+     "sekil": "<svg viewBox='0 0 320 118'><rect class='c-dolu' x='50' y='8' width='84' height='84' rx='0'/><rect class='c-dolu2' x='190' y='38' width='54' height='54' rx='0'/><text class='c-yazi' x='92' y='55' font-size='16' text-anchor='middle'>a²</text><text class='c-yazi' x='217' y='70' font-size='16' text-anchor='middle'>b²</text><text class='c-yazi' x='92' y='110' font-size='14' text-anchor='middle'>kenarı a</text><text class='c-yazi' x='217' y='110' font-size='14' text-anchor='middle'>kenarı b</text></svg>"
+    },
+    {
+     "yaz": "Şerit **çevredir**. Kenarlara a ve b diyelim.",
+     "satir": [
+      "4a + 4b = 60",
+      "4’e böl: a + b = 15"
+     ]
+    },
+    {
+     "yaz": "Alan farkı iki kare farkıdır.",
+     "satir": [
+      "a^{2} − b^{2} = 45",
+      "(a − b) · (a + b) = 45",
+      "(a − b) · 15 = 45",
+      "a − b = 3"
+     ]
+    },
+    {
+     "yaz": "Toplam 15, fark 3.",
+     "satir": [
+      "topla: 2a = 18, a = 9",
+      "b = 15 − 9 = 6",
+      "küçüğün alanı: 6 · 6 = 36 dm^{2}"
+     ]
+    },
+    {
+     "yaz": "Kontrol: 81 − 36 = 45, tuttu. Soru **küçüğün alanını** istedi, kenarını değil."
+    },
+    {
+     "yaz": "Takılırsan x yerine 10 gibi bir sayı koyup şıkları dene. Ama iki şık aynı çıkarsa başka bir sayıyla yeniden bak."
+    }
+   ],
+   "soru": {
+    "kok": "İki karenin çevreleri toplamı 40 cm, alanları farkı 20 cm^{2}. Kenarları farkı kaç santimetredir?",
+    "sik": [
+     "20",
+     "2",
+     "6"
+    ],
+    "dogru": 1,
+    "neden": [
+     "20 alan farkı. Onu a + b’ye böl.",
+     null,
+     "Bu büyük karenin kenarı. Soru farkı istiyor."
+    ],
+    "evet": "Evet: a + b = 10, 20 ÷ 10 = 2."
+   },
+   "yine": [
+    {
+     "yaz": "Çevreden toplama geç.",
+     "satir": [
+      "4a + 4b = 40",
+      "a + b = 10",
+      "fark kaçla çarpılınca 20 eder?",
+      "… · 10 = 20"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Kenarları 2x ve x + 3 olan kartondan, kenarı x olan kare kesiliyor. Kalan alan hangisidir?",
+    "sik": [
+     "x^{2} + 3",
+     "2x^{2} + 6x",
+     "x^{2} + 6x"
+    ],
+    "dogru": 2,
+    "neden": [
+     "6x’teki x kaybolmuş. 2x · 3 = 6x.",
+     "Bu kartonun tamamı. Kesilen x^{2} çıkarılmalı.",
+     null
+    ],
+    "evet": "Evet: 2x^{2} + 6x − x^{2} = x^{2} + 6x."
+   }
+  }
+ ]
+}

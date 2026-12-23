@@ -1,0 +1,1620 @@
+{
+ "konu": "bozukluk",
+ "parca": [
+  {
+   "bolum": "Önce cümleyi tanı",
+   "baslik": "Bozuk cümle ne demek?",
+   "adim": [
+    {
+     "yaz": "Bazen bir şey söylersin, karşındaki başka bir şey anlar. Ya da cümlen kulağa bir yerinden takılır. İşte bu konuda o takılan yeri bulacağız."
+    },
+    {
+     "yaz": "Kuzenin yazmış: “Abim beni çok sever ve hep yardım eder.” Anladın ama bir şey eksik. **Kime** yardım eder? Cümlede cevabı yok."
+    },
+    {
+     "yaz": "Eksik sözü yerine koyalım.",
+     "satir": [
+      "Abim beni çok sever",
+      "ve **bana** hep yardım eder."
+     ]
+    },
+    {
+     "yaz": "Cümlenin böyle eksik, fazla ya da yanlış kurulmasına **anlatım bozukluğu** denir. Cümle anlaşılsa bile bozuk olabilir."
+    },
+    {
+     "yaz": "Bozukluklar iki kümede toplanır. **Anlamla ilgili** olanlarda bir sözcük yanlış, fazla ya da çelişkilidir. **Yapıyla ilgili** olanlarda cümlenin bir parçası eksik ya da uyumsuzdur.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-cizgi' x='25' y='6' width='114' height='30' rx='0'/><text class='c-yazi' x='82' y='26.5' font-size='14' text-anchor='middle'>anlamla ilgili</text><rect class='c-cizgi' x='139' y='6' width='156' height='30' rx='0'/><text class='c-yazi' x='217' y='26.5' font-size='14' text-anchor='middle'>sözcükte sorun var</text><rect class='c-cizgi' x='25' y='36' width='114' height='30' rx='0'/><text class='c-yazi' x='82' y='56.5' font-size='14' text-anchor='middle'>yapıyla ilgili</text><rect class='c-cizgi' x='139' y='36' width='156' height='30' rx='0'/><text class='c-yazi' x='217' y='56.5' font-size='14' text-anchor='middle'>cümlenin kuruluşunda</text></svg>"
+    },
+    {
+     "yaz": "Önce cümlenin parçalarını tanıyacağız. Sonra her bozukluğu tek tek göreceğiz."
+    }
+   ],
+   "soru": {
+    "kok": "“Komşumuz bizi görür ve hemen selam verir.” cümlesinde eksik kalan söz hangisidir?",
+    "sik": [
+     "hemen",
+     "bize",
+     "komşumuz"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Bu söz cümlede var, ne zaman selam verdiğini söylüyor.",
+     null,
+     "Selam verenin kim olduğu belli, cümlenin başında duruyor."
+    ],
+    "evet": "Evet: kime selam verir? Bize."
+   },
+   "yine": [
+    {
+     "yaz": "Cümleyi bir yapboz gibi düşün. Parçaların hepsi gelmişse resim tamdır. Bir parça eksikse resmi yine tahmin edersin ama ortada bir boşluk kalır.",
+     "sekil": "<svg viewBox='0 0 320 104'><rect class='c-dolu3' x='105.2' y='8' width='47.6' height='30' rx='5'/><text class='c-yazi' x='129' y='28' font-size='15' text-anchor='middle'>beni</text><rect class='c-cizgi' x='158.8' y='8' width='56' height='30' rx='5'/><text class='c-yazi' x='186.8' y='28' font-size='15' text-anchor='middle'>sever</text><rect class='c-dolu2' x='82' y='46' width='43.6' height='30' rx='5'/><text class='c-yazi' x='103.8' y='66' font-size='15' text-anchor='middle'>?</text><text class='c-yazi' x='103.8' y='92' font-size='12' text-anchor='middle'>boşluk</text><rect class='c-cizgi' x='131.6' y='46' width='106.4' height='30' rx='5'/><text class='c-yazi' x='184.8' y='66' font-size='15' text-anchor='middle'>yardım eder</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "“Annem beni uyandırdı ve su verdi.” cümlesinde hangi sorunun cevabı eksiktir?",
+    "sik": [
+     "Kime su verdi?",
+     "Kimi uyandırdı?",
+     "Kim uyandırdı?"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Cevabı cümlede var: beni.",
+     "Cevabı cümlede var: annem."
+    ],
+    "evet": "Evet: “bana” sözü eksik."
+   }
+  },
+  {
+   "bolum": "Önce cümleyi tanı",
+   "baslik": "Her şey yüklemle başlar",
+   "adim": [
+    {
+     "yaz": "Bozukluğu bulmak için cümleyi parçalara ayıracağız. İlk aranan parça **yüklemdir**."
+    },
+    {
+     "yaz": "**Yüklem**, ne olduğunu ya da ne yapıldığını söyleyen sözdür. “Dedem dün bahçeyi suladı.” Dedem ne yaptı? **Suladı.**",
+     "sekil": "<svg viewBox='0 0 320 66'><text class='c-yazi' x='62.8' y='28' font-size='15' text-anchor='middle'>Dedem</text><text class='c-yazi' x='116.4' y='28' font-size='15' text-anchor='middle'>dün</text><text class='c-yazi' x='178.4' y='28' font-size='15' text-anchor='middle'>bahçeyi</text><rect class='c-cizgi' x='220.8' y='8' width='64.4' height='30' rx='5'/><text class='c-yazi' x='253' y='28' font-size='15' text-anchor='middle'>suladı</text><text class='c-yazi' x='253' y='54' font-size='12' text-anchor='middle'>yüklem</text></svg>"
+    },
+    {
+     "yaz": "Bir cümlede birden çok yüklem olabilir: “Kapıyı **açtı**, içeri **girdi** ve **oturdu**.” Üç yüklem var."
+    },
+    {
+     "yaz": "Yüklem her zaman bir iş söylemez. “Hava çok **soğuktu**.” “Bu ev **bizim**.” Bunlar da nasıl olduğunu, ne olduğunu söyler. Onlar da yüklemdir."
+    },
+    {
+     "yaz": "Birlikte bulalım: “Ablam çiçekleri kuruttu ve deftere koydu.”",
+     "satir": [
+      "Ablam ne yaptı? kuruttu",
+      "Başka ne yaptı? koydu",
+      "iki yüklem var"
+     ]
+    },
+    {
+     "yaz": "Yüklemleri baştan işaretlemeyi alışkanlık yap. Birden çok yüklem varsa bozukluk çoğu zaman **ikincinin** yanında saklanır."
+    }
+   ],
+   "soru": {
+    "kok": "“Çocuklar koştu, yoruldu ve ağacın altında dinlendi.” cümlesinde kaç yüklem vardır?",
+    "sik": [
+     "1",
+     "2",
+     "3"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Son yüklemi saymışsın. Baştakiler de ne yaptıklarını söylüyor.",
+     "Virgülden önceki sözü de, “ve”den önceki sözü de say.",
+     null
+    ],
+    "evet": "Evet: koştu, yoruldu, dinlendi."
+   },
+   "yine": [
+    {
+     "yaz": "Cümleyi film gibi izle. Ekranda ne **oluyor**? Her yeni olay bir yüklemdir. Çocuk koşuyor: bir. Çocuk oturuyor: iki.",
+     "sekil": "<svg viewBox='0 0 320 66'><text class='c-yazi' x='79.6' y='28' font-size='15' text-anchor='middle'>Kedi</text><rect class='c-cizgi' x='109.4' y='8' width='64.4' height='30' rx='5'/><text class='c-yazi' x='141.6' y='28' font-size='15' text-anchor='middle'>atladı</text><text class='c-yazi' x='141.6' y='54' font-size='12' text-anchor='middle'>1</text><text class='c-yazi' x='191' y='28' font-size='15' text-anchor='middle'>,</text><rect class='c-cizgi' x='208.2' y='8' width='56' height='30' rx='5'/><text class='c-yazi' x='236.2' y='28' font-size='15' text-anchor='middle'>kaçtı</text><text class='c-yazi' x='236.2' y='54' font-size='12' text-anchor='middle'>2</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "“Ninem ekmeği böldü ve bize uzattı.” cümlesinin yüklemleri hangileridir?",
+    "sik": [
+     "ninem, bize",
+     "ekmeği, böldü",
+     "böldü, uzattı"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Bunlar kişileri söylüyor. Ne yapıldığını söyleyen sözleri ara.",
+     "“Ekmeği” bölünen şey. Yapılan işlerin ikisini ara.",
+     null
+    ],
+    "evet": "Evet: iki iş, iki yüklem."
+   }
+  },
+  {
+   "bolum": "Önce cümleyi tanı",
+   "baslik": "Yükleme “kim?” ve “neyi?” diye sor",
+   "adim": [
+    {
+     "yaz": "Yüklem tek başına yetmez, yanında başka parçalar ister. Onları **soru sorarak** buluruz."
+    },
+    {
+     "yaz": "“**Kim** yaptı?” ya da “**Ne** oldu?” Cevabı **öznedir**: işi yapan ya da cümlede sözü edilen. “Murat camı sildi.” Kim sildi? **Murat.**"
+    },
+    {
+     "yaz": "Özne yazılmayabilir, yüklemin ekinden anlaşılır. “Camı sildim.” Kim? **Ben.** Bu eksiklik değildir, özne sözcüğün içinde gizlidir."
+    },
+    {
+     "yaz": "“**Neyi**, **kimi**, **ne** sildi?” Cevabı **nesnedir**: işten etkilenen şey. “Murat **camı** sildi.”",
+     "sekil": "<svg viewBox='0 0 320 66'><rect class='c-dolu' x='74.2' y='8' width='56' height='30' rx='5'/><text class='c-yazi' x='102.2' y='28' font-size='15' text-anchor='middle'>Murat</text><text class='c-yazi' x='102.2' y='54' font-size='12' text-anchor='middle'>kim?</text><rect class='c-dolu3' x='136.2' y='8' width='47.6' height='30' rx='5'/><text class='c-yazi' x='160' y='28' font-size='15' text-anchor='middle'>camı</text><text class='c-yazi' x='160' y='54' font-size='12' text-anchor='middle'>neyi?</text><rect class='c-cizgi' x='189.8' y='8' width='56' height='30' rx='5'/><text class='c-yazi' x='217.8' y='28' font-size='15' text-anchor='middle'>sildi</text><text class='c-yazi' x='217.8' y='54' font-size='12' text-anchor='middle'>yüklem</text></svg>"
+    },
+    {
+     "yaz": "Birlikte: “Teyzem beni parka götürdü.”",
+     "satir": [
+      "yüklem: götürdü",
+      "kim götürdü? teyzem: özne",
+      "kimi götürdü? beni: nesne"
+     ]
+    },
+    {
+     "yaz": "Dikkat: Cümlenin bu parçalarına **öge** denir. Yüklem, özne, nesne birer ögedir. Az sonra iki öge daha göreceğiz."
+    }
+   ],
+   "soru": {
+    "kok": "“Kuşlar yemi hemen bitirdi.” cümlesinde nesne hangisidir?",
+    "sik": [
+     "kuşlar",
+     "yemi",
+     "hemen"
+    ],
+    "dogru": 1,
+    "neden": [
+     "“Kim bitirdi?” sorusunun cevabı bu, yani özne.",
+     null,
+     "Bu söz “neyi?” sorusunu değil, “ne zaman?” sorusunu cevaplıyor."
+    ],
+    "evet": "Evet: neyi bitirdi? Yemi."
+   },
+   "yine": [
+    {
+     "yaz": "Bir top oyunu düşün. Topa vuran **özne**, vurulan top **nesne**, vurmak da **yüklem**.",
+     "sekil": "<svg viewBox='0 0 320 66'><rect class='c-dolu' x='81.3' y='8' width='47.6' height='30' rx='5'/><text class='c-yazi' x='105.1' y='28' font-size='15' text-anchor='middle'>Elif</text><text class='c-yazi' x='105.1' y='54' font-size='12' text-anchor='middle'>vuran</text><rect class='c-dolu3' x='134.9' y='8' width='50.2' height='30' rx='5'/><text class='c-yazi' x='160' y='28' font-size='15' text-anchor='middle'>topu</text><text class='c-yazi' x='160' y='54' font-size='12' text-anchor='middle'>vurulan</text><rect class='c-cizgi' x='191.1' y='8' width='47.6' height='30' rx='5'/><text class='c-yazi' x='214.9' y='28' font-size='15' text-anchor='middle'>attı</text><text class='c-yazi' x='214.9' y='54' font-size='12' text-anchor='middle'>iş</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "“Dayım odunları taşıdı.” cümlesinde özne hangisidir?",
+    "sik": [
+     "dayım",
+     "odunları",
+     "taşıdı"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "“Neyi taşıdı?” sorusunun cevabı bu, yani nesne.",
+     "Bu, yapılan işi söylüyor, yani yüklem."
+    ],
+    "evet": "Evet: kim taşıdı? Dayım."
+   }
+  },
+  {
+   "bolum": "Önce cümleyi tanı",
+   "baslik": "“Kime, nerede?” ve “nasıl, ne zaman?”",
+   "adim": [
+    {
+     "yaz": "Bazı yüklemler **kime, neye, nerede, nereden** diye sorar. “Kitabı **arkadaşıma** verdim.” Kime verdim? Arkadaşıma."
+    },
+    {
+     "yaz": "Bu sorulara cevap veren ögeye **yer tamlayıcısı** denir. Eski adı **dolaylı tümleç**. Sınavda ikisini de görebilirsin."
+    },
+    {
+     "yaz": "Ekine bak: yer tamlayıcısı **-e, -de, -den** ekini alır. Nesne ise **-i** ekini alır ya da hiç ek almaz.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-cizgi' x='32' y='6' width='114' height='30' rx='0'/><text class='c-yazi' x='89' y='26.5' font-size='14' text-anchor='middle'>beni, onu, evi</text><rect class='c-cizgi' x='146' y='6' width='142' height='30' rx='0'/><text class='c-yazi' x='217' y='26.5' font-size='14' text-anchor='middle'>nesne: kimi, neyi?</text><rect class='c-cizgi' x='32' y='36' width='114' height='30' rx='0'/><text class='c-yazi' x='89' y='56.5' font-size='14' text-anchor='middle'>bana, ona, eve</text><rect class='c-cizgi' x='146' y='36' width='142' height='30' rx='0'/><text class='c-yazi' x='217' y='56.5' font-size='14' text-anchor='middle'>kime, neye?</text><rect class='c-cizgi' x='32' y='66' width='114' height='30' rx='0'/><text class='c-yazi' x='89' y='86.5' font-size='14' text-anchor='middle'>bende, evde</text><rect class='c-cizgi' x='146' y='66' width='142' height='30' rx='0'/><text class='c-yazi' x='217' y='86.5' font-size='14' text-anchor='middle'>kimde, nerede?</text><rect class='c-cizgi' x='32' y='96' width='114' height='30' rx='0'/><text class='c-yazi' x='89' y='116.5' font-size='14' text-anchor='middle'>benden, evden</text><rect class='c-cizgi' x='146' y='96' width='142' height='30' rx='0'/><text class='c-yazi' x='217' y='116.5' font-size='14' text-anchor='middle'>kimden, nereden?</text></svg>"
+    },
+    {
+     "yaz": "“**Ne zaman, nasıl, ne kadar**?” sorularına cevap veren ögeye **zarf tamlayıcısı** (zarf tümleci) denir: “**Dün** geldi. **Sessizce** oturdu.”"
+    },
+    {
+     "yaz": "Birlikte: “Annem dün bana masal anlattı.”",
+     "satir": [
+      "anlattı: yüklem",
+      "kim? annem · ne? masal",
+      "kime? bana: yer tamlayıcısı",
+      "ne zaman? dün: zarf tamlayıcısı"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "“Ninem akşam torununa çorap ördü.” cümlesinde yer tamlayıcısı hangisidir?",
+    "sik": [
+     "torununa",
+     "akşam",
+     "çorap"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "“Ne zaman ördü?” sorusunun cevabı bu, yani zarf tamlayıcısı.",
+     "“Ne ördü?” sorusunun cevabı bu, yani nesne."
+    ],
+    "evet": "Evet: kime ördü? Torununa."
+   },
+   "yine": [
+    {
+     "yaz": "Bir kargo düşün. **Nesne** kutunun içindekidir. **Yer tamlayıcısı** kutunun üstündeki adrestir. **Zarf tamlayıcısı** teslim saatidir.",
+     "sekil": "<svg viewBox='0 0 320 122'><text class='c-yazi' x='133.2' y='28' font-size='15' text-anchor='middle'>dün</text><text class='c-yazi' x='133.2' y='54' font-size='12' text-anchor='middle'>ne zaman?</text><rect class='c-dolu' x='170.9' y='8' width='47.6' height='30' rx='5'/><text class='c-yazi' x='194.7' y='28' font-size='15' text-anchor='middle'>bana</text><text class='c-yazi' x='194.7' y='54' font-size='12' text-anchor='middle'>kime?</text><rect class='c-dolu3' x='92.6' y='64' width='56' height='30' rx='5'/><text class='c-yazi' x='120.6' y='84' font-size='15' text-anchor='middle'>masal</text><text class='c-yazi' x='120.6' y='110' font-size='12' text-anchor='middle'>ne?</text><rect class='c-cizgi' x='154.6' y='64' width='72.8' height='30' rx='5'/><text class='c-yazi' x='191' y='84' font-size='15' text-anchor='middle'>anlattı</text><text class='c-yazi' x='191' y='110' font-size='12' text-anchor='middle'>yüklem</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "“Çocuklar okuldan geç döndü.” cümlesinde “okuldan” hangi sorunun cevabıdır?",
+    "sik": [
+     "Ne zaman döndü?",
+     "Kim döndü?",
+     "Nereden döndü?"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Bu sorunun cevabı “geç” sözüdür.",
+     "Bu sorunun cevabı “çocuklar” sözüdür.",
+     null
+    ],
+    "evet": "Evet: “-den” eki var, yer tamlayıcısı."
+   }
+  },
+  {
+   "bolum": "Önce cümleyi tanı",
+   "baslik": "Her yüklem kendi sorusunu sorar",
+   "adim": [
+    {
+     "yaz": "Yüklemler **her soruyu sormaz**. Biri “kimi?” der, öteki “kime?”. Bozukluk bulurken en çok bu bilgi işine yarayacak."
+    },
+    {
+     "yaz": "“Sevdim” ile “güvendim” sözlerini deneyelim.",
+     "satir": [
+      "seni sevdim: olur",
+      "sana sevdim: olmaz",
+      "sana güvendim: olur",
+      "seni güvendim: olmaz"
+     ]
+    },
+    {
+     "yaz": "Demek ki “sevmek” **kimi**, “güvenmek” **kime** diye soruyor. Yüklemin hangi soruyu beklediğini kulağına sor.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-cizgi' x='27.5' y='6' width='142' height='30' rx='0'/><text class='c-yazi' x='98.5' y='26.5' font-size='14' text-anchor='middle'>sevmek, özlemek</text><rect class='c-cizgi' x='169.5' y='6' width='58' height='30' rx='0'/><text class='c-yazi' x='198.5' y='26.5' font-size='14' text-anchor='middle'>seni</text><rect class='c-cizgi' x='227.5' y='6' width='65' height='30' rx='0'/><text class='c-yazi' x='260' y='26.5' font-size='14' text-anchor='middle'>kimi?</text><rect class='c-cizgi' x='27.5' y='36' width='142' height='30' rx='0'/><text class='c-yazi' x='98.5' y='56.5' font-size='14' text-anchor='middle'>güvenmek, sarılmak</text><rect class='c-cizgi' x='169.5' y='36' width='58' height='30' rx='0'/><text class='c-yazi' x='198.5' y='56.5' font-size='14' text-anchor='middle'>sana</text><rect class='c-cizgi' x='227.5' y='36' width='65' height='30' rx='0'/><text class='c-yazi' x='260' y='56.5' font-size='14' text-anchor='middle'>kime?</text><rect class='c-cizgi' x='27.5' y='66' width='142' height='30' rx='0'/><text class='c-yazi' x='98.5' y='86.5' font-size='14' text-anchor='middle'>korkmak, sıkılmak</text><rect class='c-cizgi' x='169.5' y='66' width='58' height='30' rx='0'/><text class='c-yazi' x='198.5' y='86.5' font-size='14' text-anchor='middle'>senden</text><rect class='c-cizgi' x='227.5' y='66' width='65' height='30' rx='0'/><text class='c-yazi' x='260' y='86.5' font-size='14' text-anchor='middle'>kimden?</text></svg>"
+    },
+    {
+     "yaz": "Birlikte: “seslenmek” hangi soruyu sorar?",
+     "satir": [
+      "seni seslendim: olmaz",
+      "senden seslendim: olmaz",
+      "sana seslendim: olur",
+      "sorusu: **kime?**"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "“Yardım etmek” sözü hangi soruyla anlamlı olur?",
+    "sik": [
+     "Kimi yardım ettin?",
+     "Kime yardım ettin?",
+     "Kimden yardım ettin?"
+    ],
+    "dogru": 1,
+    "neden": [
+     "“Seni yardım ettim” demeyiz. “Sana” ile dene.",
+     null,
+     "“Senden yardım ettim” demeyiz. “Sana” ile dene."
+    ],
+    "evet": "Evet: sana, ona, bize yardım edilir."
+   },
+   "yine": [
+    {
+     "yaz": "Her yüklemi bir **priz** gibi düşün. Fişin ucu uymuyorsa girmez. “Güvenmek” prizine “sana” girer, “seni” girmez.",
+     "sekil": "<svg viewBox='0 0 320 122'><rect class='c-dolu' x='92.6' y='8' width='47.6' height='30' rx='5'/><text class='c-yazi' x='116.4' y='28' font-size='15' text-anchor='middle'>sana</text><text class='c-yazi' x='116.4' y='54' font-size='12' text-anchor='middle'>uyar</text><rect class='c-cizgi' x='146.2' y='8' width='81.2' height='30' rx='5'/><text class='c-yazi' x='186.8' y='28' font-size='15' text-anchor='middle'>güvendim</text><rect class='c-dolu2' x='92.6' y='64' width='47.6' height='30' rx='5'/><text class='c-yazi' x='116.4' y='84' font-size='15' text-anchor='middle'>seni</text><text class='c-yazi' x='116.4' y='110' font-size='12' text-anchor='middle'>uymaz</text><rect class='c-cizgi' x='146.2' y='64' width='81.2' height='30' rx='5'/><text class='c-yazi' x='186.8' y='84' font-size='15' text-anchor='middle'>güvendim</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "“Teşekkür etmek” sözü hangisiyle anlamlı olur?",
+    "sik": [
+     "Seni teşekkür ettim.",
+     "Sana teşekkür ettim.",
+     "Sende teşekkür ettim."
+    ],
+    "dogru": 1,
+    "neden": [
+     "“Seni” sözü “kimi?” sorusunu cevaplar. Teşekkür “kime?” diye sorar.",
+     null,
+     "“Sende” bir yer söyler. Teşekkür “kime?” diye sorar."
+    ],
+    "evet": "Evet: kime teşekkür ettin? Sana."
+   }
+  },
+  {
+   "bolum": "Anlamla ilgili bozukluklar",
+   "baslik": "Fazla sözcük: sil ve oku",
+   "adim": [
+    {
+     "yaz": "“Aşağı indim.” Zaten inmek aşağı doğru olur. Yukarı inilmez. “Aşağı” silinse anlam eksilmez."
+    },
+    {
+     "yaz": "Silinince hiçbir şey kaybolmayan sözcüğe **gereksiz sözcük** denir. Sınaması kısa: **sil, oku, ne eksildi diye bak**."
+    },
+    {
+     "yaz": "Birlikte: “Paltosunu geri iade etti.”",
+     "satir": [
+      "“geri”yi sil: Paltosunu iade etti.",
+      "iade etmek = geri vermek",
+      "anlam aynı: “geri” gereksiz"
+     ]
+    },
+    {
+     "yaz": "Gereksizlik iki türlü olur. **Bir:** Aynı anlamda iki söz yan yana gelir: “gerekli, lüzumlu malzeme”, “yeniden tekrar”, “yaklaşık on kadar”."
+    },
+    {
+     "yaz": "**İki:** Anlam zaten yüklemin **içinde** vardır: “alçak sesle fısıldadı”, “karşılıklı selamlaştılar”.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-cizgi' x='28.5' y='6' width='128' height='30' rx='0'/><text class='c-yazi' x='92.5' y='26.5' font-size='14' text-anchor='middle'>geri iade etti</text><rect class='c-cizgi' x='156.5' y='6' width='135' height='30' rx='0'/><text class='c-yazi' x='224' y='26.5' font-size='14' text-anchor='middle'>iade: geri vermek</text><rect class='c-cizgi' x='28.5' y='36' width='128' height='30' rx='0'/><text class='c-yazi' x='92.5' y='56.5' font-size='14' text-anchor='middle'>fısıldadı</text><rect class='c-cizgi' x='156.5' y='36' width='135' height='30' rx='0'/><text class='c-yazi' x='224' y='56.5' font-size='14' text-anchor='middle'>zaten alçak sesle</text><rect class='c-cizgi' x='28.5' y='66' width='128' height='30' rx='0'/><text class='c-yazi' x='92.5' y='86.5' font-size='14' text-anchor='middle'>selamlaştılar</text><rect class='c-cizgi' x='156.5' y='66' width='135' height='30' rx='0'/><text class='c-yazi' x='224' y='86.5' font-size='14' text-anchor='middle'>zaten karşılıklı</text><rect class='c-cizgi' x='28.5' y='96' width='128' height='30' rx='0'/><text class='c-yazi' x='92.5' y='116.5' font-size='14' text-anchor='middle'>mecburen zorunda</text><rect class='c-cizgi' x='156.5' y='96' width='135' height='30' rx='0'/><text class='c-yazi' x='224' y='116.5' font-size='14' text-anchor='middle'>ikisi aynı</text></svg>"
+    },
+    {
+     "yaz": "Aynı anlamdaki iki söz bazen **ayrı uçlarda** durur: “Seni **ömrümce**, **hayatım boyunca** unutmam.” Yan yana olmasa da biri fazladır."
+    }
+   ],
+   "soru": {
+    "kok": "“Bu soruyu tekrar yeniden çözdüm.” cümlesinden hangi sözcük çıkarılınca anlam değişmez?",
+    "sik": [
+     "yeniden",
+     "soruyu",
+     "çözdüm"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Bu silinirse neyi çözdüğün belli olmaz.",
+     "Bu yüklem. Silinirse cümle kalmaz."
+    ],
+    "evet": "Evet: “tekrar” ile “yeniden” aynı anlamda."
+   },
+   "yine": [
+    {
+     "yaz": "Cümleyi mesajla yolluyorsun ve her sözcük para. Hangisini silsen karşındaki aynı şeyi anlar? İşte o sözcük fazla.",
+     "sekil": "<svg viewBox='0 0 320 66'><rect class='c-dolu2' x='83.2' y='8' width='64.4' height='30' rx='5'/><text class='c-yazi' x='115.4' y='28' font-size='15' text-anchor='middle'>Yukarı</text><text class='c-yazi' x='115.4' y='54' font-size='12' text-anchor='middle'>fazla</text><rect class='c-cizgi' x='153.6' y='8' width='83.2' height='30' rx='5'/><text class='c-yazi' x='195.2' y='28' font-size='15' text-anchor='middle'>çıktı</text><text class='c-yazi' x='195.2' y='54' font-size='12' text-anchor='middle'>zaten yukarı</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Hangi cümlede gereksiz sözcük vardır?",
+    "sik": [
+     "Sabah ilk o geldi.",
+     "Koşarak, terleyerek geldi.",
+     "Erkenden, vaktinden önce geldi."
+    ],
+    "dogru": 2,
+    "neden": [
+     "“İlk” silinirse herkesten önce geldiği bilgisi kaybolur.",
+     "Koşmak ile terlemek ayrı şeyler, ikisi de bilgi veriyor.",
+     null
+    ],
+    "evet": "Evet: “erkenden” ile “vaktinden önce” aynı."
+   }
+  },
+  {
+   "bolum": "Anlamla ilgili bozukluklar",
+   "baslik": "Her tekrar fazla değildir",
+   "adim": [
+    {
+     "yaz": "Az önceki sınama işine yarar ama acele etme. Yan yana iki benzer söz görünce hemen “gereksiz” deme."
+    },
+    {
+     "yaz": "“**Yavaş yavaş** yürüdü.” Aynı söz iki kez geçti. Birini silince “Yavaş yürüdü.” kalır. Azar azar, uzayan bir hareket anlamı kayboldu."
+    },
+    {
+     "yaz": "Böyle anlamı güçlendiren ikili sözlere **ikileme** denir: bir bir, ağır ağır, sık sık. Anlamı yakın iki sözden de kurulur: güçlü kuvvetli. Bunlar gereksiz sayılmaz."
+    },
+    {
+     "yaz": "Birlikte: “Olanları bir bir anlattı.”",
+     "satir": [
+      "sil: Olanları bir anlattı.",
+      "anlam bozuldu",
+      "gereksiz söz yok"
+     ]
+    },
+    {
+     "yaz": "Bir de bilgi ekleyen söz vardır. “**Kalın** bir roman aldı.” “Kalın” silinirse cümle ayakta kalır ama romanın nasıl olduğu **kaybolur**. Bu da gereksiz değildir.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-cizgi' x='21.5' y='6' width='128' height='30' rx='0'/><text class='c-yazi' x='85.5' y='26.5' font-size='14' text-anchor='middle'>ağır ağır yürüdü</text><rect class='c-cizgi' x='149.5' y='6' width='149' height='30' rx='0'/><text class='c-yazi' x='224' y='26.5' font-size='14' text-anchor='middle'>ikileme: kalır</text><rect class='c-cizgi' x='21.5' y='36' width='128' height='30' rx='0'/><text class='c-yazi' x='85.5' y='56.5' font-size='14' text-anchor='middle'>kalın bir roman</text><rect class='c-cizgi' x='149.5' y='36' width='149' height='30' rx='0'/><text class='c-yazi' x='224' y='56.5' font-size='14' text-anchor='middle'>bilgi verir: kalır</text><rect class='c-cizgi' x='21.5' y='66' width='128' height='30' rx='0'/><text class='c-yazi' x='85.5' y='86.5' font-size='14' text-anchor='middle'>geri iade etti</text><rect class='c-cizgi' x='149.5' y='66' width='149' height='30' rx='0'/><text class='c-yazi' x='224' y='86.5' font-size='14' text-anchor='middle'>bilgi vermez: gider</text></svg>"
+    }
+   ],
+   "soru": {
+    "kok": "Hangisinde gereksiz sözcük vardır?",
+    "sik": [
+     "Damla damla akıyordu.",
+     "Soğuk, uzun bir geceydi.",
+     "Sessizce, ses çıkarmadan bekledi."
+    ],
+    "dogru": 2,
+    "neden": [
+     "Bu bir ikileme, suyun nasıl aktığını anlatıyor.",
+     "“Soğuk” ile “uzun” ayrı bilgiler, ikisi de gerekli.",
+     null
+    ],
+    "evet": "Evet: iki söz de aynı şeyi anlatıyor."
+   },
+   "yine": [
+    {
+     "yaz": "İki soru sor. **Cümle bozuldu mu? Bir bilgi kayboldu mu?** İkisine de “hayır” diyorsan söz fazladır. Birine “evet” diyorsan söz yerinde kalır."
+    }
+   ],
+   "soru2": {
+    "kok": "“Eski defteri usul usul açtı.” cümlesi için hangisi doğrudur?",
+    "sik": [
+     "“Usul” sözlerinden biri gereksizdir.",
+     "Gereksiz sözcük yoktur.",
+     "“Eski” sözü gereksizdir."
+    ],
+    "dogru": 1,
+    "neden": [
+     "Bu bir ikileme. Biri silinince “usul açtı” kalır, olmaz.",
+     null,
+     "Silinirse hangi defter olduğu bilgisi kaybolur."
+    ],
+    "evet": "Evet: hepsi anlama bir şey katıyor."
+   }
+  },
+  {
+   "bolum": "Anlamla ilgili bozukluklar",
+   "baslik": "Anlamı oraya uymayan sözcük",
+   "adim": [
+    {
+     "yaz": "“Buz, düşmemi **sağladı**.” Bir gariplik var. “Sağlamak” çoğu zaman iyi bir sonuç için söylenir. Düşmek iyi bir şey değil."
+    },
+    {
+     "yaz": "Sözcük bilinen bir sözcük ama anlamı o yere uymuyor. Buna **sözcüğün yanlış anlamda kullanılması** denir."
+    },
+    {
+     "yaz": "Önce iyi ve kötü sonuçları ayıralım.",
+     "sekil": "<svg viewBox='0 0 320 162'><rect class='c-dolu' x='28.5' y='6' width='156' height='30' rx='0'/><text class='c-yazi' x='106.5' y='26.5' font-size='14' text-anchor='middle'>söz</text><rect class='c-dolu' x='184.5' y='6' width='107' height='30' rx='0'/><text class='c-yazi' x='238' y='26.5' font-size='14' text-anchor='middle'>ne için</text><rect class='c-cizgi' x='28.5' y='36' width='156' height='30' rx='0'/><text class='c-yazi' x='106.5' y='56.5' font-size='14' text-anchor='middle'>sağladı, katkı verdi</text><rect class='c-cizgi' x='184.5' y='36' width='107' height='30' rx='0'/><text class='c-yazi' x='238' y='56.5' font-size='14' text-anchor='middle'>iyi sonuç</text><rect class='c-cizgi' x='28.5' y='66' width='156' height='30' rx='0'/><text class='c-yazi' x='106.5' y='86.5' font-size='14' text-anchor='middle'>neden oldu, yol açtı</text><rect class='c-cizgi' x='184.5' y='66' width='107' height='30' rx='0'/><text class='c-yazi' x='238' y='86.5' font-size='14' text-anchor='middle'>kötü sonuç</text><rect class='c-cizgi' x='28.5' y='96' width='156' height='30' rx='0'/><text class='c-yazi' x='106.5' y='116.5' font-size='14' text-anchor='middle'>şans</text><rect class='c-cizgi' x='184.5' y='96' width='107' height='30' rx='0'/><text class='c-yazi' x='238' y='116.5' font-size='14' text-anchor='middle'>istenen şey</text><rect class='c-cizgi' x='28.5' y='126' width='156' height='30' rx='0'/><text class='c-yazi' x='106.5' y='146.5' font-size='14' text-anchor='middle'>olasılık, ihtimal</text><rect class='c-cizgi' x='184.5' y='126' width='107' height='30' rx='0'/><text class='c-yazi' x='238' y='146.5' font-size='14' text-anchor='middle'>ikisi için de</text></svg>"
+    },
+    {
+     "yaz": "Birlikte: “Don, çiçeklerin yanma şansını artırdı.”",
+     "satir": [
+      "çiçeğin yanması istenir mi? Hayır",
+      "“şans” olmaz",
+      "çiçeklerin yanma olasılığını artırdı"
+     ]
+    },
+    {
+     "yaz": "Tersi de bozuktur: “Erken ekim, bol ürüne **neden oldu**.” Bol ürün iyi bir şey, burada “**sağladı**” gerekir."
+    }
+   ],
+   "soru": {
+    "kok": "“Sel, köy yolunun kapanmasına …….” Boşluğa hangisi uygundur?",
+    "sik": [
+     "yol açtı",
+     "katkı verdi",
+     "yardım etti"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "“Katkı vermek” iyi sonuçlar için. Yolun kapanması istenmez.",
+     "“Yardım etmek” istenen bir iş için söylenir. Yolun kapanması istenmez."
+    ],
+    "evet": "Evet: istenmeyen bir sonuç için uygun."
+   },
+   "yine": [
+    {
+     "yaz": "Sonuca bakıp yüzünü düşün. Gülüyorsan “sağladı”, üzülüyorsan “neden oldu”.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-cizgi' x='11' y='6' width='135' height='30' rx='0'/><text class='c-yazi' x='78.5' y='26.5' font-size='14' text-anchor='middle'>iyileşti, kazandı</text><rect class='c-cizgi' x='146' y='6' width='163' height='30' rx='0'/><text class='c-yazi' x='227.5' y='26.5' font-size='14' text-anchor='middle'>gülersin: sağladı</text><rect class='c-cizgi' x='11' y='36' width='135' height='30' rx='0'/><text class='c-yazi' x='78.5' y='56.5' font-size='14' text-anchor='middle'>kırıldı, bozuldu</text><rect class='c-cizgi' x='146' y='36' width='163' height='30' rx='0'/><text class='c-yazi' x='227.5' y='56.5' font-size='14' text-anchor='middle'>üzülürsün: neden oldu</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisinde “sağlamak” doğru kullanılmıştır?",
+    "sik": [
+     "Yeni kuyu, tarlaların sulanmasını sağladı.",
+     "Fırtına, çatının uçmasını sağladı.",
+     "Gürültü, uykusuz kalmamızı sağladı."
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Çatının uçması istenmez. “Neden oldu” gerekir.",
+     "Uykusuz kalmak istenmez. “Neden oldu” gerekir."
+    ],
+    "evet": "Evet: tarlanın sulanması iyi bir sonuç."
+   }
+  },
+  {
+   "bolum": "Anlamla ilgili bozukluklar",
+   "baslik": "Karıştırılan sözcük çiftleri",
+   "adim": [
+    {
+     "yaz": "Bazı sözcükler birbirine çok benzer ama anlamları ayrıdır. Sınavda en çok çıkanları yan yana görelim."
+    },
+    {
+     "yaz": "**Öğrenim** görürsün, çünkü öğrenen sensin. **Öğretim** yaptırılır, çünkü öğreten başkasıdır. “Üniversite **öğrenimini** bitirdi.”"
+    },
+    {
+     "yaz": "**Çekingen**: utangaç, konuşmaya çekinen. **Çekimser**: oylamada ne evet ne hayır diyen.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-cizgi' x='25' y='6' width='72' height='30' rx='0'/><text class='c-yazi' x='61' y='26.5' font-size='14' text-anchor='middle'>çekingen</text><rect class='c-cizgi' x='97' y='6' width='198' height='30' rx='0'/><text class='c-yazi' x='196' y='26.5' font-size='14' text-anchor='middle'>utanır</text><rect class='c-cizgi' x='25' y='36' width='72' height='30' rx='0'/><text class='c-yazi' x='61' y='56.5' font-size='14' text-anchor='middle'>çekimser</text><rect class='c-cizgi' x='97' y='36' width='198' height='30' rx='0'/><text class='c-yazi' x='196' y='56.5' font-size='14' text-anchor='middle'>oy vermez, karar bildirmez</text><rect class='c-cizgi' x='25' y='66' width='72' height='30' rx='0'/><text class='c-yazi' x='61' y='86.5' font-size='14' text-anchor='middle'>öğrenim</text><rect class='c-cizgi' x='97' y='66' width='198' height='30' rx='0'/><text class='c-yazi' x='196' y='86.5' font-size='14' text-anchor='middle'>öğrenenin işi</text><rect class='c-cizgi' x='25' y='96' width='72' height='30' rx='0'/><text class='c-yazi' x='61' y='116.5' font-size='14' text-anchor='middle'>öğretim</text><rect class='c-cizgi' x='97' y='96' width='198' height='30' rx='0'/><text class='c-yazi' x='196' y='116.5' font-size='14' text-anchor='middle'>öğretenin işi</text></svg>"
+    },
+    {
+     "yaz": "**Fiyat** yüksek ya da düşük olur. **Mal** pahalı ya da ucuz olur. “Fiyatı pahalı” yanlış, “fiyatı yüksek” ya da “ayakkabı pahalı” doğru."
+    },
+    {
+     "yaz": "**Ölçüler** de karışır. Yukarı çıkan şeyin **yüksekliği**, aşağı inen şeyin **derinliği** olur. Kulenin yüksekliği, kuyunun derinliği."
+    },
+    {
+     "yaz": "Birlikte: “Bilet fiyatları bu yıl çok ucuz.”",
+     "satir": [
+      "ucuz olan ne? bilet",
+      "fiyat ise düşük olur",
+      "Bilet fiyatları bu yıl çok düşük."
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Hangisinde altı çizili sözcük yanlış kullanılmıştır?",
+    "sik": [
+     "Göletin __derinliği__ iki metre.",
+     "Kardeşim çok __çekingen__, konuşmaz.",
+     "Bu dolabın fiyatı çok __pahalı__."
+    ],
+    "dogru": 2,
+    "neden": [
+     "Gölet aşağı doğru iner, “derinlik” doğru.",
+     "Utangaç olduğu anlatılıyor, “çekingen” doğru.",
+     null
+    ],
+    "evet": "Evet: fiyat yüksek olur, dolap pahalı olur."
+   },
+   "yine": [
+    {
+     "yaz": "Sözcüğün **neyin yanında** durduğuna bak. Bir de yerine kısa anlamını koy: “Kardeşim çok **utangaç**, konuşmaz.” Oturdu. “Kardeşim çok **oy vermez**, konuşmaz.” Oturmadı."
+    }
+   ],
+   "soru2": {
+    "kok": "“Oylamada bir üye evet de hayır da demedi, …… kaldı.” Boşluğa hangisi gelir?",
+    "sik": [
+     "çekingen",
+     "çekimser",
+     "çelişkili"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Bu “utangaç” demek. Üye utanmıyor, karar bildirmiyor.",
+     null,
+     "Bu “kendi içinde tutmayan” demek. Üyenin sözleri çatışmıyor."
+    ],
+    "evet": "Evet: oylamada taraf tutmayan çekimserdir."
+   }
+  },
+  {
+   "bolum": "Anlamla ilgili bozukluklar",
+   "baslik": "Birbiriyle çelişen sözcükler",
+   "adim": [
+    {
+     "yaz": "“**Kesinlikle** yarın gelir **galiba**.” Emin mi, değil mi? İkisi bir arada olmaz."
+    },
+    {
+     "yaz": "Bir söz kesinlik, öteki tahmin söylüyorsa **çelişen sözcükler** var demektir. Yani biri ötekinin söylediğini bozuyor.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='21.5' y='6' width='142' height='30' rx='0'/><text class='c-yazi' x='92.5' y='26.5' font-size='14' text-anchor='middle'>kesinlik</text><rect class='c-dolu' x='163.5' y='6' width='135' height='30' rx='0'/><text class='c-yazi' x='231' y='26.5' font-size='14' text-anchor='middle'>tahmin</text><rect class='c-cizgi' x='21.5' y='36' width='142' height='30' rx='0'/><text class='c-yazi' x='92.5' y='56.5' font-size='14' text-anchor='middle'>kesinlikle, eminim</text><rect class='c-cizgi' x='163.5' y='36' width='135' height='30' rx='0'/><text class='c-yazi' x='231' y='56.5' font-size='14' text-anchor='middle'>belki, galiba</text><rect class='c-cizgi' x='21.5' y='66' width='142' height='30' rx='0'/><text class='c-yazi' x='92.5' y='86.5' font-size='14' text-anchor='middle'>tam, mutlaka</text><rect class='c-cizgi' x='163.5' y='66' width='135' height='30' rx='0'/><text class='c-yazi' x='231' y='86.5' font-size='14' text-anchor='middle'>sanırım, yaklaşık</text><rect class='c-cizgi' x='21.5' y='96' width='142' height='30' rx='0'/><text class='c-yazi' x='92.5' y='116.5' font-size='14' text-anchor='middle'>şüphesiz</text><rect class='c-cizgi' x='163.5' y='96' width='135' height='30' rx='0'/><text class='c-yazi' x='231' y='116.5' font-size='14' text-anchor='middle'>aşağı yukarı</text></svg>"
+    },
+    {
+     "yaz": "Tahmin bazen ayrı bir sözcük değil, yüklemin **içindeki ektir**: yağ**abilir**, gel**ebilir**. “Kesinlikle yağabilir” de çelişir."
+    },
+    {
+     "yaz": "Aynı ek bazen **gücü yetmeyi** anlatır: “Bu taşı kesinlikle kaldır**abilirim**.” Burada tahmin yok, “gücüm yeter” deniyor. Çelişki de yok."
+    },
+    {
+     "yaz": "Birlikte: “Tam otuz kişi kadardık.”",
+     "satir": [
+      "tam: kesin sayı",
+      "kadar: tahmin",
+      "çelişiyor",
+      "Otuz kişi kadardık. / Tam otuz kişiydik."
+     ]
+    },
+    {
+     "yaz": "İki söz cümlenin iki **ucunda** olabilir: “**Eminim** bu yaz köye **belki** gideriz.” Cümleyi sonuna kadar oku."
+    },
+    {
+     "yaz": "Gereksiz sözcükle karıştırma. “**Yaklaşık** otuz kişi **kadar**” derken ikisi de tahmin: **gereksiz**. “**Tam** otuz kişi **kadar**” derken biri kesin, biri tahmin: **çelişki**."
+    }
+   ],
+   "soru": {
+    "kok": "Hangisinde çelişen sözcükler vardır?",
+    "sik": [
+     "Sanırım bizi aradı.",
+     "Mutlaka aramış olabilir.",
+     "Kesinlikle bizi aradı."
+    ],
+    "dogru": 1,
+    "neden": [
+     "Yalnız tahmin var, karşısında kesinlik bildiren söz yok.",
+     null,
+     "Yalnız kesinlik var, karşısında tahmin bildiren söz yok."
+    ],
+    "evet": "Evet: “mutlaka” kesin, “olabilir” tahmin."
+   },
+   "yine": [
+    {
+     "yaz": "Bir terazi düşün. Bir kefede “eminim”, öbüründe “belki”. Aynı cümlede ikisi birden doluysa cümle ne dediğini bilmiyor.",
+     "sekil": "<svg viewBox='0 0 320 66'><rect class='c-dolu' x='78.4' y='8' width='56' height='30' rx='5'/><text class='c-yazi' x='106.4' y='28' font-size='15' text-anchor='middle'>kesin</text><text class='c-yazi' x='106.4' y='54' font-size='12' text-anchor='middle'>eminim</text><text class='c-yazi' x='155.8' y='28' font-size='15' text-anchor='middle'>ve</text><rect class='c-dolu2' x='177.2' y='8' width='64.4' height='30' rx='5'/><text class='c-yazi' x='209.4' y='28' font-size='15' text-anchor='middle'>tahmin</text><text class='c-yazi' x='209.4' y='54' font-size='12' text-anchor='middle'>belki</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "“Yaklaşık yüz sayfa civarında okudum.” cümlesindeki sorun nedir?",
+    "sik": [
+     "Gereksiz sözcük",
+     "Çelişen sözcükler",
+     "Eksik öge"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "İki söz de tahmin bildiriyor, birbirini bozmuyor. Aynı şeyi söylüyorlar.",
+     "Kim okudu, ne okudu belli. Hiçbir soru cevapsız değil."
+    ],
+    "evet": "Evet: iki söz de tahmin, biri yeter."
+   }
+  },
+  {
+   "bolum": "Anlamla ilgili bozukluklar",
+   "baslik": "Mantık sırası: “bırakın” ve “hatta”",
+   "adim": [
+    {
+     "yaz": "Bazen sözcükler doğrudur ama **sıraları** ters olur. İki kalıpta çok görülür."
+    },
+    {
+     "yaz": "**“Bırakın A’yı, B bile”** kalıbı. Önce **zor** olan, sonra **daha hafif** olan gelir: “Bırakın koşmayı, yürüyemiyor bile.”"
+    },
+    {
+     "yaz": "Çünkü hafifini yapamayan, zorunu hiç yapamaz. Ters çevir: “Bırakın yürümeyi, koşamıyor bile.” Yürüyemeyenin koşamaması zaten belli. Mantık bozuldu.",
+     "sekil": "<svg viewBox='0 0 320 122'><text class='c-yazi' x='120.6' y='28' font-size='15' text-anchor='middle'>Bırakın</text><rect class='c-dolu2' x='163' y='8' width='72.8' height='30' rx='5'/><text class='c-yazi' x='199.4' y='28' font-size='15' text-anchor='middle'>koşmayı</text><text class='c-yazi' x='199.4' y='54' font-size='12' text-anchor='middle'>zor: önce</text><rect class='c-dolu3' x='80' y='64' width='106.4' height='30' rx='5'/><text class='c-yazi' x='133.2' y='84' font-size='15' text-anchor='middle'>yürüyemiyor</text><text class='c-yazi' x='133.2' y='110' font-size='12' text-anchor='middle'>hafif: sonra</text><text class='c-yazi' x='216.2' y='84' font-size='15' text-anchor='middle'>bile</text></svg>"
+    },
+    {
+     "yaz": "**“A, hatta B”** kalıbında ise tersine, **büyüyerek** gidilir: “Günlerce, **hatta haftalarca** bekledik.” Hafta günden uzundur."
+    },
+    {
+     "yaz": "Birlikte: “Bırakın çuvalı, dağı bile taşıyamaz.”",
+     "satir": [
+      "hangisi zor? dağ",
+      "zor olan “bırakın”dan sonra gelmeliydi",
+      "Bırakın dağı, çuvalı bile taşıyamaz."
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Hangisinde mantık ve sıralama hatası vardır?",
+    "sik": [
+     "Yüzlerce, hatta binlerce kuş vardı.",
+     "Bırakın kitabı, bir sayfa bile okumadı.",
+     "Bırakın bir bardağı, bir kova su bile içemem."
+    ],
+    "dogru": 2,
+    "neden": [
+     "Bin yüzden büyük, “hatta”dan sonra büyüyor. Sıra doğru.",
+     "Önce çok olan, sonra az olan söylenmiş. Sıra doğru.",
+     null
+    ],
+    "evet": "Evet: önce çok olan gelmeliydi: bırakın bir kovayı, bir bardağı bile."
+   },
+   "yine": [
+    {
+     "yaz": "Merdiven düşün. “Bırakın … bile” kalıbında merdivenden **inersin**: zordan hafife. “Hatta” ile merdivenden **çıkarsın**: küçükten büyüğe.",
+     "sekil": "<svg viewBox='0 0 320 118'><rect class='c-dolu2' x='20' y='24' width='50' height='70' rx='5'/><rect class='c-dolu3' x='70' y='64' width='50' height='30' rx='5'/><text class='c-yazi' x='45' y='64' font-size='13' text-anchor='middle'>zor</text><text class='c-yazi' x='95' y='84' font-size='13' text-anchor='middle'>hafif</text><text class='c-yazi' x='70' y='112' font-size='13' text-anchor='middle'>bırakın … bile</text><rect class='c-dolu3' x='200' y='64' width='50' height='30' rx='5'/><rect class='c-dolu2' x='250' y='24' width='50' height='70' rx='5'/><text class='c-yazi' x='225' y='84' font-size='13' text-anchor='middle'>az</text><text class='c-yazi' x='275' y='64' font-size='13' text-anchor='middle'>çok</text><text class='c-yazi' x='250' y='112' font-size='13' text-anchor='middle'>… hatta …</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "“Fiyatlar iki kat, hatta …… arttı.” Boşluğa hangisi gelirse sıra doğru olur?",
+    "sik": [
+     "bir kat",
+     "yarım kat",
+     "üç kat"
+    ],
+    "dogru": 2,
+    "neden": [
+     "“Hatta”dan sonra küçülmez, büyür. İkiden büyük olanı ara.",
+     "“Hatta”dan sonra küçülmez, büyür. İkiden büyük olanı ara.",
+     null
+    ],
+    "evet": "Evet: ikiden üçe, büyüyerek gidiyor."
+   }
+  },
+  {
+   "bolum": "Anlamla ilgili bozukluklar",
+   "baslik": "Yanlış yerde duran sözcük",
+   "adim": [
+    {
+     "yaz": "“**Yeni** eve geldim ki telefon çaldı.” Ne yeni? Ev mi yeni, sen mi daha yeni geldin? Sözcüğün **yeri** karıştırdı."
+    },
+    {
+     "yaz": "Bir sözcük, çoğu zaman **hemen ardından gelen** sözü anlatır. Anlatmak istediği şeyin önünde durmalıdır."
+    },
+    {
+     "yaz": "“Yeni” gelmeyi anlatsın istiyorsan yüklemin önüne al.",
+     "satir": [
+      "Yeni eve geldim. → ev yeni",
+      "Eve yeni geldim. → az önce geldim"
+     ]
+    },
+    {
+     "yaz": "Tabelalarda sık görülür: “**Biletsiz** salona girilmez.” Biletsiz olan salon değil, girecek kişi.",
+     "sekil": "<svg viewBox='0 0 320 66'><text class='c-yazi' x='72.8' y='28' font-size='15' text-anchor='middle'>Salona</text><rect class='c-dolu2' x='111' y='8' width='81.2' height='30' rx='5'/><text class='c-yazi' x='151.6' y='28' font-size='15' text-anchor='middle'>biletsiz</text><text class='c-yazi' x='151.6' y='54' font-size='12' text-anchor='middle'>nasıl?</text><rect class='c-cizgi' x='198.2' y='8' width='81.2' height='30' rx='5'/><text class='c-yazi' x='238.8' y='28' font-size='15' text-anchor='middle'>girilmez</text><text class='c-yazi' x='238.8' y='54' font-size='12' text-anchor='middle'>yüklem</text></svg>"
+    },
+    {
+     "yaz": "Birlikte: “İzinsiz bahçeye girilmez.”",
+     "satir": [
+      "izinsiz olan bahçe mi? Hayır",
+      "“nasıl girilmez?” izinsiz",
+      "Bahçeye izinsiz girilmez."
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Bir levhada “Eldivensiz makineye dokunma.” yazıyor. Doğrusu hangisidir?",
+    "sik": [
+     "Eldivensiz olan makineye dokunma.",
+     "Makineye eldivensiz dokunma.",
+     "Eldivensiz, asla makineye hiç dokunma."
+    ],
+    "dogru": 1,
+    "neden": [
+     "Eldivensiz olan hâlâ makine gibi görünüyor.",
+     null,
+     "Yer değişmemiş, üstelik “asla” ile “hiç” aynı işi yapıyor."
+    ],
+    "evet": "Evet: “eldivensiz” artık dokunmayı anlatıyor."
+   },
+   "yine": [
+    {
+     "yaz": "Sözcükleri kâğıtlara yazdığını düşün. Her kâğıt sağındaki kâğıda bakar. “Biletsiz” kâğıdı “salona” bakarsa salon biletsiz olur. “Girilmez”e bakarsa giren biletsiz olur."
+    }
+   ],
+   "soru2": {
+    "kok": "“Çok çalışmaktan yoruldum.” Kişi yorgunluğunun çok olduğunu söylemek istiyor. Nasıl yazmalıdır?",
+    "sik": [
+     "Çalışmaktan çok yoruldum.",
+     "Çok, çalışmaktan yoruldum.",
+     "Çalışmaktan yoruldum, çalışmak çok."
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Söz hâlâ yüklemden uzakta. Anlattığı şeyin önüne gelmeli.",
+     "Cümle dağıldı. Yalnız bir sözcüğün yerini değiştir."
+    ],
+    "evet": "Evet: “çok” artık yorulmayı anlatıyor."
+   }
+  },
+  {
+   "bolum": "Yapıyla ilgili bozukluklar",
+   "baslik": "Ortak öge: iki yükleme bir söz",
+   "adim": [
+    {
+     "yaz": "Şimdi yapıya geçiyoruz. “Kitabı aldım ve okudum.” İki yüklem var ama “kitabı” bir kez yazılmış. Bozuk mu?"
+    },
+    {
+     "yaz": "Her yükleme ayrı ayrı soralım.",
+     "satir": [
+      "neyi aldım? kitabı",
+      "neyi okudum? kitabı",
+      "ikisine de uydu: sorun yok"
+     ]
+    },
+    {
+     "yaz": "İki yüklemin **paylaştığı** ögeye **ortak öge** denir. Böylece aynı sözü iki kez yazmayız.",
+     "sekil": "<svg viewBox='0 0 320 112'><rect class='c-dolu3' x='110' y='6' width='100' height='32' rx='5'/><text class='c-yazi' x='160' y='27' font-size='15' text-anchor='middle'>kitabı</text><line class='c-cizgi' x1='140' y1='38' x2='80' y2='66'/><line class='c-cizgi' x1='180' y1='38' x2='240' y2='66'/><rect class='c-cizgi' x='30' y='66' width='100' height='32' rx='5'/><text class='c-yazi' x='80' y='87' font-size='15' text-anchor='middle'>aldım</text><rect class='c-cizgi' x='190' y='66' width='100' height='32' rx='5'/><text class='c-yazi' x='240' y='87' font-size='15' text-anchor='middle'>okudum</text></svg>"
+    },
+    {
+     "yaz": "Ama paylaşmanın bir şartı var: söz iki yükleme de **aynı ekle** uymalı."
+    },
+    {
+     "yaz": "Uymayan bir örnek: “Kardeşimi özledim ve mektup yazdım.”",
+     "satir": [
+      "kimi özledim? kardeşimi: uydu",
+      "kime yazdım? kardeşimi: **uymadı**",
+      "kardeşime ya da **ona** gerekir"
+     ]
+    },
+    {
+     "yaz": "Kısacası sözcüğün aynı olması yetmez, **eki** de aynı olmalı."
+    }
+   ],
+   "soru": {
+    "kok": "Hangisinde ortak öge iki yükleme de uyar?",
+    "sik": [
+     "Odayı süpürdüm ve havalandırdım.",
+     "Odayı süpürdüm ve halı serdim.",
+     "Odayı sevdim ve hemen yerleştim."
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Neye halı serdim? “Odayı” uymaz, “odaya” gerekir.",
+     "Nereye yerleştim? “Odayı” uymaz, “odaya” gerekir."
+    ],
+    "evet": "Evet: neyi süpürdüm, neyi havalandırdım? Odayı."
+   },
+   "yine": [
+    {
+     "yaz": "Cümleyi ikiye böl, ortak sözü ikisine de yaz. İkisi de düzgünse paylaşabilirler.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-cizgi' x='67' y='6' width='128' height='30' rx='0'/><text class='c-yazi' x='131' y='26.5' font-size='14' text-anchor='middle'>Odayı sevdim.</text><rect class='c-cizgi' x='195' y='6' width='58' height='30' rx='0'/><text class='c-yazi' x='224' y='26.5' font-size='14' text-anchor='middle'>düzgün</text><rect class='c-cizgi' x='67' y='36' width='128' height='30' rx='0'/><text class='c-yazi' x='131' y='56.5' font-size='14' text-anchor='middle'>Odayı yerleştim.</text><rect class='c-cizgi' x='195' y='36' width='58' height='30' rx='0'/><text class='c-yazi' x='224' y='56.5' font-size='14' text-anchor='middle'>olmadı</text></svg>"
+    },
+    {
+     "yaz": "“Odayı” ikinci cümleye uymadı. Demek ki paylaşamazlar."
+    }
+   ],
+   "soru2": {
+    "kok": "“Çantamı buldum. Çantamı temizledim.” ile “Çantamı buldum. Çantama kalem koydum.” Hangisi “ve” ile birleşip tek “çantamı” sözüyle yetinebilir?",
+    "sik": [
+     "Yalnız ikincisi",
+     "İkisi de",
+     "Yalnız birincisi"
+    ],
+    "dogru": 2,
+    "neden": [
+     "İkincide ekler farklı: çantamı, çantama.",
+     "İkincide ekler farklı: çantamı, çantama. Paylaşamazlar.",
+     null
+    ],
+    "evet": "Evet: birincide iki yükleme de “çantamı” uyuyor."
+   }
+  },
+  {
+   "bolum": "Yapıyla ilgili bozukluklar",
+   "baslik": "Eksik nesne: “kimi, neyi?” cevapsız",
+   "adim": [
+    {
+     "yaz": "“Sana güveniyorum ve seviyorum.” İki yüklem var. Her birine kendi sorusunu soralım."
+    },
+    {
+     "yaz": "Sırayla.",
+     "satir": [
+      "kime güveniyorum? sana: tamam",
+      "kimi seviyorum? “sana” uymaz",
+      "eksik söz: **seni**",
+      "Sana güveniyorum ve seni seviyorum."
+     ]
+    },
+    {
+     "yaz": "“Kimi, neyi?” sorusunun cevabı nesneydi. O cevap yoksa bozukluğun adı **nesne eksikliğidir**.",
+     "sekil": "<svg viewBox='0 0 320 122'><rect class='c-dolu' x='80' y='8' width='47.6' height='30' rx='5'/><text class='c-yazi' x='103.8' y='28' font-size='15' text-anchor='middle'>sana</text><text class='c-yazi' x='103.8' y='54' font-size='12' text-anchor='middle'>kime?</text><rect class='c-cizgi' x='133.6' y='8' width='106.4' height='30' rx='5'/><text class='c-yazi' x='186.8' y='28' font-size='15' text-anchor='middle'>güveniyorum</text><rect class='c-dolu2' x='93.7' y='64' width='37' height='30' rx='5'/><text class='c-yazi' x='112.2' y='84' font-size='15' text-anchor='middle'>?</text><text class='c-yazi' x='112.2' y='110' font-size='12' text-anchor='middle'>kimi?</text><rect class='c-cizgi' x='136.7' y='64' width='89.6' height='30' rx='5'/><text class='c-yazi' x='181.5' y='84' font-size='15' text-anchor='middle'>seviyorum</text></svg>"
+    },
+    {
+     "yaz": "Düzeltmek için eksik sözü ikinci yüklemin önüne koyarız: **onu, beni, seni, bizi, onları**."
+    },
+    {
+     "yaz": "Birlikte: “Yeni köprüye çıktık ve inceledik.”",
+     "satir": [
+      "nereye çıktık? köprüye: tamam",
+      "neyi inceledik? cevap yok",
+      "… çıktık ve **onu** inceledik."
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "“Çocuğa seslendi ve yanına çağırdı.” cümlesinde hangi öge eksiktir?",
+    "sik": [
+     "Özne",
+     "Nesne",
+     "Yer tamlayıcısı"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Seslenen de çağıran da aynı kişi, o eksik değil.",
+     null,
+     "“Kime seslendi?” ve “nereye çağırdı?” cevaplı. “Kimi çağırdı?” sorusuna bak."
+    ],
+    "evet": "Evet: kimi çağırdı? “Onu” eksik."
+   },
+   "yine": [
+    {
+     "yaz": "İki kişiyi aynı eldivenle ısıtmaya çalışma. “Sana” eldiveni “güveniyorum”un eline oldu, “seviyorum”a olmadı. Ona kendi eldivenini ver: “seni”."
+    }
+   ],
+   "soru2": {
+    "kok": "“Bu şarkıya bayılıyorum ve her gün dinliyorum.” cümlesi nasıl düzelir?",
+    "sik": [
+     "“bu” sözcüğü çıkarılır",
+     "“her gün”den önce “onu” eklenir",
+     "“her gün”den önce “ona” eklenir"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Hangi şarkı olduğu kaybolur, eksik öge yine eksik kalır.",
+     null,
+     "“Ona dinliyorum” denmez. “Neyi dinliyorum?” diye sor."
+    ],
+    "evet": "Evet: neyi dinliyorum? Onu."
+   }
+  },
+  {
+   "bolum": "Yapıyla ilgili bozukluklar",
+   "baslik": "Eksik yer tamlayıcısı: “kime, neye?” cevapsız",
+   "adim": [
+    {
+     "yaz": "Bu kez tersi olacak. “Kedimi seviyorum ve her sabah mama veriyorum.”"
+    },
+    {
+     "yaz": "Her yükleme sor.",
+     "satir": [
+      "kimi seviyorum? kedimi: tamam",
+      "neye mama veriyorum? “kedimi” uymaz",
+      "eksik söz: **ona**"
+     ]
+    },
+    {
+     "yaz": "“Kime, neye, nerede, nereden?” cevapsızsa eksik olan **yer tamlayıcısıdır** (dolaylı tümleç).",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='6.5' y='6' width='121' height='30' rx='0'/><text class='c-yazi' x='67' y='26.5' font-size='14' text-anchor='middle'>cevapsız soru</text><rect class='c-dolu' x='127.5' y='6' width='121' height='30' rx='0'/><text class='c-yazi' x='188' y='26.5' font-size='14' text-anchor='middle'>eksik öge</text><rect class='c-dolu' x='248.5' y='6' width='65' height='30' rx='0'/><text class='c-yazi' x='281' y='26.5' font-size='14' text-anchor='middle'>eklenir</text><rect class='c-cizgi' x='6.5' y='36' width='121' height='30' rx='0'/><text class='c-yazi' x='67' y='56.5' font-size='14' text-anchor='middle'>kimi, neyi?</text><rect class='c-cizgi' x='127.5' y='36' width='121' height='30' rx='0'/><text class='c-yazi' x='188' y='56.5' font-size='14' text-anchor='middle'>nesne</text><rect class='c-cizgi' x='248.5' y='36' width='65' height='30' rx='0'/><text class='c-yazi' x='281' y='56.5' font-size='14' text-anchor='middle'>onu</text><rect class='c-cizgi' x='6.5' y='66' width='121' height='30' rx='0'/><text class='c-yazi' x='67' y='86.5' font-size='14' text-anchor='middle'>kime, neye?</text><rect class='c-cizgi' x='127.5' y='66' width='121' height='30' rx='0'/><text class='c-yazi' x='188' y='86.5' font-size='14' text-anchor='middle'>yer tamlayıcısı</text><rect class='c-cizgi' x='248.5' y='66' width='65' height='30' rx='0'/><text class='c-yazi' x='281' y='86.5' font-size='14' text-anchor='middle'>ona</text><rect class='c-cizgi' x='6.5' y='96' width='121' height='30' rx='0'/><text class='c-yazi' x='67' y='116.5' font-size='14' text-anchor='middle'>kimden, neyden?</text><rect class='c-cizgi' x='127.5' y='96' width='121' height='30' rx='0'/><text class='c-yazi' x='188' y='116.5' font-size='14' text-anchor='middle'>yer tamlayıcısı</text><rect class='c-cizgi' x='248.5' y='96' width='65' height='30' rx='0'/><text class='c-yazi' x='281' y='116.5' font-size='14' text-anchor='middle'>ondan</text></svg>"
+    },
+    {
+     "yaz": "Eksik ögenin adını bulmak için önce **eklenecek sözü** bul. “Onu” ekliyorsan nesne, “ona, onda, ondan” ekliyorsan yer tamlayıcısı."
+    },
+    {
+     "yaz": "Birlikte: “Ağaçları budadık ve gübre verdik.”",
+     "satir": [
+      "neyi budadık? ağaçları: tamam",
+      "neye gübre verdik? cevap yok",
+      "ağaç birden çok: **onlara** gübre verdik",
+      "eksik: yer tamlayıcısı"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "“Bu filmi seviyorum ama biraz korkuyorum.” cümlesine hangi söz eklenmelidir?",
+    "sik": [
+     "ondan",
+     "onu",
+     "ona"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "“Onu korkuyorum” denmez. “Neyden korkuyorum?” diye sor.",
+     "“Ona korkuyorum” denmez. “Neyden korkuyorum?” diye sor."
+    ],
+    "evet": "Evet: neyden korkuyorum? Ondan."
+   },
+   "yine": [
+    {
+     "yaz": "Mektup düşün. “Kimi” sorusu mektubun içindeki kişi, “kime” sorusu zarfın üstündeki adrestir. Mama veriyorsan bir **adres** gerekir: ona.",
+     "sekil": "<svg viewBox='0 0 320 122'><rect class='c-dolu3' x='80' y='8' width='64.4' height='30' rx='5'/><text class='c-yazi' x='112.2' y='28' font-size='15' text-anchor='middle'>kedimi</text><text class='c-yazi' x='112.2' y='54' font-size='12' text-anchor='middle'>kimi?</text><rect class='c-cizgi' x='150.4' y='8' width='89.6' height='30' rx='5'/><text class='c-yazi' x='195.2' y='28' font-size='15' text-anchor='middle'>seviyorum</text><rect class='c-dolu' x='71.6' y='64' width='39.2' height='30' rx='5'/><text class='c-yazi' x='91.2' y='84' font-size='15' text-anchor='middle'>ona</text><text class='c-yazi' x='91.2' y='110' font-size='12' text-anchor='middle'>kime?</text><rect class='c-cizgi' x='116.8' y='64' width='131.6' height='30' rx='5'/><text class='c-yazi' x='182.6' y='84' font-size='15' text-anchor='middle'>mama veriyorum</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "“Ustayı selamladı ve bir soru sordu.” cümlesinde hangi öge eksiktir?",
+    "sik": [
+     "Nesne",
+     "Özne",
+     "Yer tamlayıcısı"
+    ],
+    "dogru": 2,
+    "neden": [
+     "“Neyi sordu?” sorusunun cevabı var: bir soru. “Kime sordu?” diye bak.",
+     "Selamlayan da soran da aynı kişi, özne eksik değil.",
+     null
+    ],
+    "evet": "Evet: kime sordu? “Ona” eksik."
+   }
+  },
+  {
+   "bolum": "Yapıyla ilgili bozukluklar",
+   "baslik": "Eksik özne: ikinci iş kimin?",
+   "adim": [
+    {
+     "yaz": "“Okulun duvarları boyandı ve açıldı.” Ne açıldı? Duvarlar mı açıldı? Hayır, **okul** açıldı."
+    },
+    {
+     "yaz": "Her yükleme “ne, kim?” diye sor.",
+     "satir": [
+      "ne boyandı? okulun duvarları: tamam",
+      "ne açıldı? “duvarlar” olmaz",
+      "eksik söz: **okul**"
+     ]
+    },
+    {
+     "yaz": "İkinci yüklemin kendi öznesi yazılmamış. Buna **özne eksikliği** denir. Yüklemin önüne doğru özneyi koyarız.",
+     "sekil": "<svg viewBox='0 0 320 122'><rect class='c-dolu' x='46.4' y='8' width='148.4' height='30' rx='5'/><text class='c-yazi' x='120.6' y='28' font-size='15' text-anchor='middle'>okulun duvarları</text><text class='c-yazi' x='120.6' y='54' font-size='12' text-anchor='middle'>ne?</text><rect class='c-cizgi' x='200.8' y='8' width='72.8' height='30' rx='5'/><text class='c-yazi' x='237.2' y='28' font-size='15' text-anchor='middle'>boyandı</text><rect class='c-dolu2' x='99.7' y='64' width='50.2' height='30' rx='5'/><text class='c-yazi' x='124.8' y='84' font-size='15' text-anchor='middle'>okul</text><text class='c-yazi' x='124.8' y='110' font-size='12' text-anchor='middle'>eklendi</text><rect class='c-cizgi' x='155.9' y='64' width='64.4' height='30' rx='5'/><text class='c-yazi' x='188.1' y='84' font-size='15' text-anchor='middle'>açıldı</text></svg>"
+    },
+    {
+     "yaz": "Her yazılmamış özne eksik değildir. “Murat geldi, oturdu.” Kim oturdu? Murat. Aynı özne ikisine de uyuyor, sorun yok."
+    },
+    {
+     "yaz": "Birlikte: “Arabanın camı kırıldı ve yolda kaldı.”",
+     "satir": [
+      "ne kırıldı? arabanın camı",
+      "ne yolda kaldı? cam değil, araba",
+      "… kırıldı ve **araba** yolda kaldı."
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "“Evin çatısı onarıldı ama hâlâ çok soğuk.” cümlesinde “ama”dan sonra hangi söz eklenmelidir?",
+    "sik": [
+     "çatı",
+     "onu",
+     "ev"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Soğuk olan çatı değil, içinde oturulan yer.",
+     "“Onu soğuk” denmez. “Ne soğuk?” diye sor.",
+     null
+    ],
+    "evet": "Evet: ne soğuk? Ev."
+   },
+   "yine": [
+    {
+     "yaz": "Yüklemi alıp özneyle yan yana koy, gözünde canlandır. “Duvarlar açıldı.” Tuhaf bir resim oldu. Demek ki o iş onun değil, sahibini bul."
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisinde özne eksikliği vardır?",
+    "sik": [
+     "Çocuk ağladı ve sustu.",
+     "Kitabın kapağı yırtıldı ve satılmadı.",
+     "Tren durdu, sonra kalktı."
+    ],
+    "dogru": 1,
+    "neden": [
+     "Kim ağladı, kim sustu? İkisine de “çocuk” uyuyor.",
+     null,
+     "Ne durdu, ne kalktı? İkisine de “tren” uyuyor."
+    ],
+    "evet": "Evet: satılmayan kapak değil, kitap."
+   }
+  },
+  {
+   "bolum": "Yapıyla ilgili bozukluklar",
+   "baslik": "“Hiç kimse” ile “herkes”",
+   "adim": [
+    {
+     "yaz": "“Hiç kimse konuşmadı, dinledi.” Kim dinledi? “Hiç kimse dinledi” diyebilir misin? Diyemezsin."
+    },
+    {
+     "yaz": "“**Hiç kimse, hiçbiri, hiçbir çocuk**” gibi sözler **olumsuz** yüklem ister. Olumsuz, işin yapılmadığını söyleyen demek: gel**me**di, konuş**ma**dı."
+    },
+    {
+     "yaz": "İkinci yüklem **olumlu** olunca, yani iş yapılınca, yeni bir özne gerekir: **herkes**.",
+     "sekil": "<svg viewBox='0 0 320 122'><rect class='c-dolu' x='67.4' y='8' width='89.6' height='30' rx='5'/><text class='c-yazi' x='112.2' y='28' font-size='15' text-anchor='middle'>Hiç kimse</text><rect class='c-cizgi' x='163' y='8' width='89.6' height='30' rx='5'/><text class='c-yazi' x='207.8' y='28' font-size='15' text-anchor='middle'>konuşmadı</text><text class='c-yazi' x='207.8' y='54' font-size='12' text-anchor='middle'>olumsuz</text><rect class='c-dolu2' x='88.4' y='64' width='64.4' height='30' rx='5'/><text class='c-yazi' x='120.6' y='84' font-size='15' text-anchor='middle'>herkes</text><text class='c-yazi' x='120.6' y='110' font-size='12' text-anchor='middle'>eklendi</text><rect class='c-cizgi' x='158.8' y='64' width='72.8' height='30' rx='5'/><text class='c-yazi' x='195.2' y='84' font-size='15' text-anchor='middle'>dinledi</text><text class='c-yazi' x='195.2' y='110' font-size='12' text-anchor='middle'>olumlu</text></svg>"
+    },
+    {
+     "yaz": "Birlikte: “Hiçbiri uyumadı, sabahı bekledi.”",
+     "satir": [
+      "hiçbiri uyumadı: uyuyor",
+      "hiçbiri bekledi: olmaz",
+      "Hiçbiri uyumadı, **hepsi** sabahı bekledi."
+     ]
+    },
+    {
+     "yaz": "İki yüklem de olumsuzsa sorun yok: “Hiç kimse gelmedi, aramadı.” Hiç kimse aramadı: olur."
+    }
+   ],
+   "soru": {
+    "kok": "Hangisinde anlatım bozukluğu vardır?",
+    "sik": [
+     "Hiç kimse gitmedi, yemeği bekledi.",
+     "Hiç kimse gitmedi, uyumadı.",
+     "Herkes geldi, yemeği bekledi."
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "İki yüklem de olumsuz, “hiç kimse” ikisine de uyuyor.",
+     "İki yüklem de olumlu, “herkes” ikisine de uyuyor."
+    ],
+    "evet": "Evet: “hiç kimse bekledi” olmaz, “herkes” gerekir."
+   },
+   "yine": [
+    {
+     "yaz": "“Hiç kimse”yi virgülün ötesine taşı, yüksek sesle söyle: “Hiç kimse yemeği bekledi.” Kulağın hemen itiraz eder."
+    }
+   ],
+   "soru2": {
+    "kok": "“Hiçbir yolcu inmedi, koltuğunda oturdu.” cümlesi nasıl düzelir?",
+    "sik": [
+     "“koltuğunda”dan önce “herkes” eklenir",
+     "“koltuğunda”dan önce “onu” eklenir",
+     "“inmedi” yerine “inmiyordu” yazılır"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "“Neyi oturdu?” diye sorulmaz. “Kim oturdu?” sorusuna bak.",
+     "Zaman değişti ama “hiçbir yolcu oturdu” sorunu duruyor."
+    ],
+    "evet": "Evet: kim oturdu? Herkes."
+   }
+  },
+  {
+   "bolum": "Yapıyla ilgili bozukluklar",
+   "baslik": "Ben ve sen kim eder?",
+   "adim": [
+    {
+     "yaz": "“Ben ve Can yarın **geleceğim**.” İki kişi var ama yüklem tek kişiyi söylüyor. Özne ile yüklem **uyuşmuyor**."
+    },
+    {
+     "yaz": "Yüklemin sonundaki ek kişiyi gösterir: gelece**ğim** (ben), gelece**ğiz** (biz), gelecek**siniz** (siz), gelecek**ler** (onlar)."
+    },
+    {
+     "yaz": "Toplama gibi düşün. İçinde **ben** varsa sonuç **biz**. Ben yok, **sen** varsa sonuç **siz**. Yalnız **o** ve **o** varsa sonuç **onlar**.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-cizgi' x='45' y='6' width='79' height='30' rx='0'/><text class='c-yazi' x='84.5' y='26.5' font-size='14' text-anchor='middle'>ben + sen</text><rect class='c-cizgi' x='124' y='6' width='51' height='30' rx='0'/><text class='c-yazi' x='149.5' y='26.5' font-size='14' text-anchor='middle'>biz</text><rect class='c-cizgi' x='175' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='225' y='26.5' font-size='14' text-anchor='middle'>geleceğiz</text><rect class='c-cizgi' x='45' y='36' width='79' height='30' rx='0'/><text class='c-yazi' x='84.5' y='56.5' font-size='14' text-anchor='middle'>ben + o</text><rect class='c-cizgi' x='124' y='36' width='51' height='30' rx='0'/><text class='c-yazi' x='149.5' y='56.5' font-size='14' text-anchor='middle'>biz</text><rect class='c-cizgi' x='175' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='225' y='56.5' font-size='14' text-anchor='middle'>geleceğiz</text><rect class='c-cizgi' x='45' y='66' width='79' height='30' rx='0'/><text class='c-yazi' x='84.5' y='86.5' font-size='14' text-anchor='middle'>sen + o</text><rect class='c-cizgi' x='124' y='66' width='51' height='30' rx='0'/><text class='c-yazi' x='149.5' y='86.5' font-size='14' text-anchor='middle'>siz</text><rect class='c-cizgi' x='175' y='66' width='100' height='30' rx='0'/><text class='c-yazi' x='225' y='86.5' font-size='14' text-anchor='middle'>geleceksiniz</text><rect class='c-cizgi' x='45' y='96' width='79' height='30' rx='0'/><text class='c-yazi' x='84.5' y='116.5' font-size='14' text-anchor='middle'>o + o</text><rect class='c-cizgi' x='124' y='96' width='51' height='30' rx='0'/><text class='c-yazi' x='149.5' y='116.5' font-size='14' text-anchor='middle'>onlar</text><rect class='c-cizgi' x='175' y='96' width='100' height='30' rx='0'/><text class='c-yazi' x='225' y='116.5' font-size='14' text-anchor='middle'>gelecekler</text></svg>"
+    },
+    {
+     "yaz": "Kişi adları “o” sayılır. “Ben ve Can” = ben + o = biz."
+    },
+    {
+     "yaz": "Bir uyum daha var. İnsan olmayan çok şey için yüklem çoğu zaman **tekil** kalır: “Yapraklar **döküldü**.” “Yapraklar döküldüler” denmez."
+    },
+    {
+     "yaz": "Birlikte: “Sen ve ablan nereye gidiyorlar?”",
+     "satir": [
+      "sen + o = siz",
+      "yüklem “siz” olmalı",
+      "Sen ve ablan nereye **gidiyorsunuz**?"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "“Ben, Selin ve Mert akşam yemeği …….” Boşluğa hangisi gelir?",
+    "sik": [
+     "hazırladılar",
+     "hazırladınız",
+     "hazırladık"
+    ],
+    "dogru": 2,
+    "neden": [
+     "“Onlar” gibi olmuş. Öznenin içinde “ben” var.",
+     "“Siz” gibi olmuş. Öznenin içinde “ben” var.",
+     null
+    ],
+    "evet": "Evet: ben varsa sonuç “biz”."
+   },
+   "yine": [
+    {
+     "yaz": "Kendini o grubun içinde düşün. Konuşan sen isen ağzından “biz” çıkar. Karşındakiyle birlikte bir başkasını söylüyorsan “siz” çıkar."
+    }
+   ],
+   "soru2": {
+    "kok": "“Sen ve kuzenin bu işi iyi …….” Boşluğa hangisi gelir?",
+    "sik": [
+     "biliyorlar",
+     "biliyorsunuz",
+     "biliyoruz"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Öznenin içinde “sen” var, “onlar” olmaz.",
+     null,
+     "Öznenin içinde “ben” yok, “biz” olmaz."
+    ],
+    "evet": "Evet: sen + o = siz."
+   }
+  },
+  {
+   "bolum": "Yapıyla ilgili bozukluklar",
+   "baslik": "Paylaşılamayan yüklem",
+   "adim": [
+    {
+     "yaz": "Ögeler gibi **yüklem** de paylaşılır. “Sabah çay, akşam süt **içerim**.” Çay da süt de içilir. İkisine de uydu, sorun yok."
+    },
+    {
+     "yaz": "Şimdi şuna bak: “Bebeğe elma ve su içirdim.”",
+     "satir": [
+      "su içirdim: olur",
+      "elma içirdim: **olmaz**",
+      "elma yedirilir"
+     ]
+    },
+    {
+     "yaz": "Bir yüklem iki söze de uymuyorsa, uymayana **kendi yüklemini** ver: “Bebeğe elma **yedirdim**, su içirdim.” Bu, **yüklem eksikliğidir**."
+    },
+    {
+     "yaz": "Birlikte: “Sobaya odun, çaydanlığa su koydu.”",
+     "satir": [
+      "çaydanlığa su koydu: olur",
+      "sobaya odun koydu: olur",
+      "ikisine de uydu, bozukluk yok"
+     ]
+    },
+    {
+     "yaz": "Bir de şu: “Akşamları kitap ve müzik dinleriz.”",
+     "satir": [
+      "müzik dinleriz: olur",
+      "kitap dinleriz: burada olmaz, okuruz",
+      "Akşamları kitap **okur**, müzik dinleriz."
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "“Kuzulara ot ve su içirdi.” cümlesi nasıl düzelir?",
+    "sik": [
+     "Kuzuları ot ve su içirdi.",
+     "Kuzulara ot yedirdi, su içirdi.",
+     "Kuzulara taze ot ve su içirdi."
+    ],
+    "dogru": 1,
+    "neden": [
+     "“Ot içirdi” sorunu duruyor, üstelik “kuzulara” da bozuldu.",
+     null,
+     "“Taze” eklenince de ot içirilmiş olur."
+    ],
+    "evet": "Evet: ot kendi yüklemini aldı."
+   },
+   "yine": [
+    {
+     "yaz": "İki sözü tek tek yükleme bağla. “Elma içirdim”, “su içirdim”. Biri kulağı tırmalıyorsa o söz yüklemsiz kalmış demektir.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-cizgi' x='76.5' y='6' width='44' height='30' rx='0'/><text class='c-yazi' x='98.5' y='26.5' font-size='14' text-anchor='middle'>su</text><rect class='c-cizgi' x='120.5' y='6' width='72' height='30' rx='0'/><text class='c-yazi' x='156.5' y='26.5' font-size='14' text-anchor='middle'>içirdim</text><rect class='c-cizgi' x='192.5' y='6' width='51' height='30' rx='0'/><text class='c-yazi' x='218' y='26.5' font-size='14' text-anchor='middle'>olur</text><rect class='c-cizgi' x='76.5' y='36' width='44' height='30' rx='0'/><text class='c-yazi' x='98.5' y='56.5' font-size='14' text-anchor='middle'>elma</text><rect class='c-cizgi' x='120.5' y='36' width='72' height='30' rx='0'/><text class='c-yazi' x='156.5' y='56.5' font-size='14' text-anchor='middle'>içirdim</text><rect class='c-cizgi' x='192.5' y='36' width='51' height='30' rx='0'/><text class='c-yazi' x='218' y='56.5' font-size='14' text-anchor='middle'>olmaz</text><rect class='c-cizgi' x='76.5' y='66' width='44' height='30' rx='0'/><text class='c-yazi' x='98.5' y='86.5' font-size='14' text-anchor='middle'>elma</text><rect class='c-cizgi' x='120.5' y='66' width='72' height='30' rx='0'/><text class='c-yazi' x='156.5' y='86.5' font-size='14' text-anchor='middle'>yedirdim</text><rect class='c-cizgi' x='192.5' y='66' width='51' height='30' rx='0'/><text class='c-yazi' x='218' y='86.5' font-size='14' text-anchor='middle'>olur</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisinde yüklem iki söze de **uymaz**?",
+    "sik": [
+     "Kahvaltıda peynir ve süt içtik.",
+     "Kahvaltıda çay ve süt içtik.",
+     "Kahvaltıda peynir ve zeytin yedik."
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Ayır: çay içtik, süt içtik. İkisi de düzgün.",
+     "Ayır: peynir yedik, zeytin yedik. İkisi de düzgün."
+    ],
+    "evet": "Evet: peynir içilmez, “yedik” eksik."
+   }
+  },
+  {
+   "bolum": "Yapıyla ilgili bozukluklar",
+   "baslik": "Eksik ek: “geniş ama aydınlık değildi”",
+   "adim": [
+    {
+     "yaz": "“Oda geniş ama aydınlık değildi.” Oda geniş miydi, değil miydi? Cümleden tam anlaşılmıyor."
+    },
+    {
+     "yaz": "Nedenini görmek için ikisini de “değildi”ye bağlayalım.",
+     "satir": [
+      "aydınlık değildi: istenen bu",
+      "geniş değildi: **istenmeyen** anlam"
+     ]
+    },
+    {
+     "yaz": "Yani “değildi” sözü iki yana birden uzanıyor. Olumlu olan söz kendi ekini almazsa o da olumsuz gibi okunuyor."
+    },
+    {
+     "yaz": "Birinci söze kendi ekini ver.",
+     "satir": [
+      "geniş → geniş**ti**",
+      "Oda genişti ama aydınlık değildi."
+     ]
+    },
+    {
+     "yaz": "Bu bozukluğa **ek eksikliği** denir. Olumlu olan söz kendi ekini alınca karışıklık biter.",
+     "sekil": "<svg viewBox='0 0 320 66'><rect class='c-dolu3' x='23.8' y='8' width='72.8' height='30' rx='5'/><text class='c-yazi' x='60.2' y='28' font-size='15' text-anchor='middle'>genişti</text><text class='c-yazi' x='60.2' y='54' font-size='12' text-anchor='middle'>olumlu</text><text class='c-yazi' x='122.2' y='28' font-size='15' text-anchor='middle'>ama</text><rect class='c-dolu2' x='147.8' y='8' width='148.4' height='30' rx='5'/><text class='c-yazi' x='222' y='28' font-size='15' text-anchor='middle'>aydınlık değildi</text><text class='c-yazi' x='222' y='54' font-size='12' text-anchor='middle'>olumsuz</text></svg>"
+    },
+    {
+     "yaz": "İkisi de olumsuzsa sorun yok: “Oda geniş ve aydınlık değildi.” Geniş de değildi, aydınlık da değildi."
+    }
+   ],
+   "soru": {
+    "kok": "“Çorba sıcak ama tuzlu değildi.” Çorba sıcaktı, tuzu azdı. Cümle nasıl düzelir?",
+    "sik": [
+     "“ama” yerine “ve” yazılır",
+     "“tuzlu” yerine “tuzsuz” yazılır",
+     "“sıcak” yerine “sıcaktı” yazılır"
+    ],
+    "dogru": 2,
+    "neden": [
+     "O zaman “sıcak ve tuzlu değildi” olur, sıcak olduğu yine anlaşılmaz.",
+     "“Tuzsuz değildi” tuzlu demek olur, anlam ters döner.",
+     null
+    ],
+    "evet": "Evet: “sıcaktı” kendi ekini aldı."
+   },
+   "yine": [
+    {
+     "yaz": "“Değildi”yi büyük bir şemsiye gibi düşün. Altına giren her söz olumsuz olur. “Genişti” dersen o söz şemsiyenin altından çıkar.",
+     "sekil": "<svg viewBox='0 0 320 122'><rect class='c-dolu2' x='49' y='8' width='56' height='30' rx='5'/><text class='c-yazi' x='77' y='28' font-size='15' text-anchor='middle'>geniş</text><text class='c-yazi' x='77' y='54' font-size='12' text-anchor='middle'>altında</text><rect class='c-dolu2' x='111' y='8' width='81.2' height='30' rx='5'/><text class='c-yazi' x='151.6' y='28' font-size='15' text-anchor='middle'>aydınlık</text><text class='c-yazi' x='151.6' y='54' font-size='12' text-anchor='middle'>altında</text><rect class='c-cizgi' x='198.2' y='8' width='72.8' height='30' rx='5'/><text class='c-yazi' x='234.6' y='28' font-size='15' text-anchor='middle'>değildi</text><rect class='c-dolu3' x='123.6' y='64' width='72.8' height='30' rx='5'/><text class='c-yazi' x='160' y='84' font-size='15' text-anchor='middle'>genişti</text><text class='c-yazi' x='160' y='110' font-size='12' text-anchor='middle'>dışarıda</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisinde ek eksikliği vardır?",
+    "sik": [
+     "Yol kısaydı ama düzgün değildi.",
+     "Yol kısaydı, üstelik düzgündü.",
+     "Yol kısa ama düzgün değildi."
+    ],
+    "dogru": 2,
+    "neden": [
+     "“Kısaydı” kendi ekini almış, anlam açık.",
+     "İki söz de kendi ekini almış, anlam açık.",
+     null
+    ],
+    "evet": "Evet: “kısaydı” olmalı."
+   }
+  },
+  {
+   "bolum": "Yapıyla ilgili bozukluklar",
+   "baslik": "Paylaşılamayan ad: “özel ve kamu kuruluşları”",
+   "adim": [
+    {
+     "yaz": "Bazen iki söz, ardından gelen **bir adı** paylaşmak ister. “Kırmızı ve mavi kalemler.” Kırmızı kalemler, mavi kalemler: ikisi de düzgün, paylaşabilirler."
+    },
+    {
+     "yaz": "Şimdi “özel ve kamu kuruluşları” sözüne bak. Ayıralım.",
+     "satir": [
+      "kamu kuruluşları: düzgün",
+      "özel kuruluşları: **olmadı**",
+      "özel kuruluşlar olmalıydı"
+     ]
+    },
+    {
+     "yaz": "Neden? “Kamu” bir addır. “Kamunun kuruluşu” gibi düşün, arkadaki ad ek alır: kamu kuruluş**u**. “Özel” ise nasıl olduğunu söyler, arkadaki ad ek almaz: özel kuruluş.",
+     "sekil": "<svg viewBox='0 0 320 72'><rect class='c-cizgi' x='31' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='81' y='26.5' font-size='14' text-anchor='middle'>okul bahçesi</text><rect class='c-cizgi' x='131' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='181' y='26.5' font-size='14' text-anchor='middle'>ne bahçesi?</text><rect class='c-cizgi' x='231' y='6' width='58' height='30' rx='0'/><text class='c-yazi' x='260' y='26.5' font-size='14' text-anchor='middle'>ek var</text><rect class='c-cizgi' x='31' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='81' y='56.5' font-size='14' text-anchor='middle'>geniş bahçe</text><rect class='c-cizgi' x='131' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='181' y='56.5' font-size='14' text-anchor='middle'>nasıl bahçe?</text><rect class='c-cizgi' x='231' y='36' width='58' height='30' rx='0'/><text class='c-yazi' x='260' y='56.5' font-size='14' text-anchor='middle'>ek yok</text></svg>"
+    },
+    {
+     "yaz": "“Ne?” diye sorulan söz ile “nasıl?” diye sorulan söz aynı adı paylaşamaz. Bu bozukluğa **tamlama yanlışı** denir. Tamlama, bir adı başka bir sözle birlikte anlatmaktır."
+    },
+    {
+     "yaz": "Düzeltmek için adı ikisine de ayrı yaz.",
+     "satir": [
+      "özel kuruluşlar",
+      "ve kamu kuruluşları"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Hangisinde ortak ad iki söze de uyar?",
+    "sik": [
+     "askerî ve devlet hastaneleri",
+     "eski ve yeni evler",
+     "tarihî ve sanat eserleri"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Ayır: “devlet hastaneleri” olur, “askerî hastaneleri” olmaz.",
+     null,
+     "Ayır: “sanat eserleri” olur, “tarihî eserleri” olmaz."
+    ],
+    "evet": "Evet: eski evler, yeni evler. İkisi de düzgün."
+   },
+   "yine": [
+    {
+     "yaz": "Makasla kes. Ortadaki “ve”yi at, iki sözü de adın önüne tek tek koy. İkisi de düzgün okunuyorsa paylaşabilirler.",
+     "sekil": "<svg viewBox='0 0 320 122'><rect class='c-dolu2' x='80' y='8' width='47.6' height='30' rx='5'/><text class='c-yazi' x='103.8' y='28' font-size='15' text-anchor='middle'>özel</text><rect class='c-cizgi' x='133.6' y='8' width='106.4' height='30' rx='5'/><text class='c-yazi' x='186.8' y='28' font-size='15' text-anchor='middle'>kuruluşları</text><text class='c-yazi' x='186.8' y='54' font-size='12' text-anchor='middle'>takıldı</text><rect class='c-dolu3' x='80' y='64' width='47.6' height='30' rx='5'/><text class='c-yazi' x='103.8' y='84' font-size='15' text-anchor='middle'>kamu</text><rect class='c-cizgi' x='133.6' y='64' width='106.4' height='30' rx='5'/><text class='c-yazi' x='186.8' y='84' font-size='15' text-anchor='middle'>kuruluşları</text><text class='c-yazi' x='186.8' y='110' font-size='12' text-anchor='middle'>oturdu</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "“Sosyal ve fen bilimlerine ilgi duyuyor.” cümlesinde “bilimlerine” hangi söze uymaz?",
+    "sik": [
+     "sosyal",
+     "fen",
+     "ikisine de"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "“Fen bilimlerine” düzgün okunuyor.",
+     "“Fen bilimlerine” düzgün okunuyor, yalnız biri takılıyor."
+    ],
+    "evet": "Evet: “sosyal bilimlere” olmalı."
+   }
+  },
+  {
+   "bolum": "Hepsi birlikte",
+   "baslik": "Bozukluğun adını ve çaresini bul",
+   "adim": [
+    {
+     "yaz": "Artık sık sorulan bozuklukları gördün. Şimdi hepsini iki kümeye yerleştirelim. Sınavda “sebebi nedir?” diye sorarlar.",
+     "sekil": "<svg viewBox='0 0 320 252'><rect class='c-dolu' x='53' y='6' width='163' height='30' rx='0'/><text class='c-yazi' x='134.5' y='26.5' font-size='14' text-anchor='middle'>bozukluk</text><rect class='c-dolu' x='216' y='6' width='51' height='30' rx='0'/><text class='c-yazi' x='241.5' y='26.5' font-size='14' text-anchor='middle'>küme</text><rect class='c-cizgi' x='53' y='36' width='163' height='30' rx='0'/><text class='c-yazi' x='134.5' y='56.5' font-size='14' text-anchor='middle'>gereksiz sözcük</text><rect class='c-cizgi' x='216' y='36' width='51' height='30' rx='0'/><text class='c-yazi' x='241.5' y='56.5' font-size='14' text-anchor='middle'>anlam</text><rect class='c-cizgi' x='53' y='66' width='163' height='30' rx='0'/><text class='c-yazi' x='134.5' y='86.5' font-size='14' text-anchor='middle'>yanlış anlamda sözcük</text><rect class='c-cizgi' x='216' y='66' width='51' height='30' rx='0'/><text class='c-yazi' x='241.5' y='86.5' font-size='14' text-anchor='middle'>anlam</text><rect class='c-cizgi' x='53' y='96' width='163' height='30' rx='0'/><text class='c-yazi' x='134.5' y='116.5' font-size='14' text-anchor='middle'>çelişen sözcükler</text><rect class='c-cizgi' x='216' y='96' width='51' height='30' rx='0'/><text class='c-yazi' x='241.5' y='116.5' font-size='14' text-anchor='middle'>anlam</text><rect class='c-cizgi' x='53' y='126' width='163' height='30' rx='0'/><text class='c-yazi' x='134.5' y='146.5' font-size='14' text-anchor='middle'>mantık, sıralama, yer</text><rect class='c-cizgi' x='216' y='126' width='51' height='30' rx='0'/><text class='c-yazi' x='241.5' y='146.5' font-size='14' text-anchor='middle'>anlam</text><rect class='c-cizgi' x='53' y='156' width='163' height='30' rx='0'/><text class='c-yazi' x='134.5' y='176.5' font-size='14' text-anchor='middle'>öge eksikliği</text><rect class='c-cizgi' x='216' y='156' width='51' height='30' rx='0'/><text class='c-yazi' x='241.5' y='176.5' font-size='14' text-anchor='middle'>yapı</text><rect class='c-cizgi' x='53' y='186' width='163' height='30' rx='0'/><text class='c-yazi' x='134.5' y='206.5' font-size='14' text-anchor='middle'>ek eksikliği, tamlama</text><rect class='c-cizgi' x='216' y='186' width='51' height='30' rx='0'/><text class='c-yazi' x='241.5' y='206.5' font-size='14' text-anchor='middle'>yapı</text><rect class='c-cizgi' x='53' y='216' width='163' height='30' rx='0'/><text class='c-yazi' x='134.5' y='236.5' font-size='14' text-anchor='middle'>özne yüklem uyumu</text><rect class='c-cizgi' x='216' y='216' width='51' height='30' rx='0'/><text class='c-yazi' x='241.5' y='236.5' font-size='14' text-anchor='middle'>yapı</text></svg>"
+    },
+    {
+     "yaz": "“Nasıl düzelir?” diye de sorarlar. Dört çare var: **çıkar, ekle, değiştir, yerini değiştir**.",
+     "sekil": "<svg viewBox='0 0 320 162'><rect class='c-dolu' x='35.5' y='6' width='149' height='30' rx='0'/><text class='c-yazi' x='110' y='26.5' font-size='14' text-anchor='middle'>sorun</text><rect class='c-dolu' x='184.5' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='234.5' y='26.5' font-size='14' text-anchor='middle'>çare</text><rect class='c-cizgi' x='35.5' y='36' width='149' height='30' rx='0'/><text class='c-yazi' x='110' y='56.5' font-size='14' text-anchor='middle'>gereksiz, çelişen</text><rect class='c-cizgi' x='184.5' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='234.5' y='56.5' font-size='14' text-anchor='middle'>çıkar</text><rect class='c-cizgi' x='35.5' y='66' width='149' height='30' rx='0'/><text class='c-yazi' x='110' y='86.5' font-size='14' text-anchor='middle'>eksik öge, eksik ek</text><rect class='c-cizgi' x='184.5' y='66' width='100' height='30' rx='0'/><text class='c-yazi' x='234.5' y='86.5' font-size='14' text-anchor='middle'>ekle</text><rect class='c-cizgi' x='35.5' y='96' width='149' height='30' rx='0'/><text class='c-yazi' x='110' y='116.5' font-size='14' text-anchor='middle'>yanlış sözcük, kişi</text><rect class='c-cizgi' x='184.5' y='96' width='100' height='30' rx='0'/><text class='c-yazi' x='234.5' y='116.5' font-size='14' text-anchor='middle'>değiştir</text><rect class='c-cizgi' x='35.5' y='126' width='149' height='30' rx='0'/><text class='c-yazi' x='110' y='146.5' font-size='14' text-anchor='middle'>yanlış sıra, yer</text><rect class='c-cizgi' x='184.5' y='126' width='100' height='30' rx='0'/><text class='c-yazi' x='234.5' y='146.5' font-size='14' text-anchor='middle'>yer değiştir</text></svg>"
+    },
+    {
+     "yaz": "Birlikte: “Babam bahçeyi suladı ve tohum ekti.”",
+     "satir": [
+      "nereye ekti? cevap yok",
+      "eksik öge: yer tamlayıcısı",
+      "küme: yapı",
+      "çare: “oraya” **ekle**"
+     ]
+    },
+    {
+     "yaz": "Bir tane daha: “Seller köprünün yıkılmasını sağladı.”",
+     "satir": [
+      "yıkılma kötü sonuç, “sağladı” olmaz",
+      "yanlış anlamda sözcük, küme: anlam",
+      "çare: “yıkılmasına neden oldu” ile **değiştir**"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "“Kapıyı açtı ve kırmızı boya sürdü.” cümlesi hangi yolla düzelir?",
+    "sik": [
+     "“kırmızı”dan önce “ona” eklenerek",
+     "“kırmızı” sözü çıkarılarak",
+     "“açtı” ile “sürdü” yer değiştirerek"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Boyanın rengi kaybolur, sorun durur. “Neye boya sürdü?” diye sor.",
+     "İşlerin sırasında sorun yok. “Neye boya sürdü?” diye sor."
+    ],
+    "evet": "Evet: neye boya sürdü? Ona."
+   },
+   "yine": [
+    {
+     "yaz": "Doktora gitmek gibi. Önce **hastalığın adını** koyarsın: fazla mı, eksik mi, yanlış mı, yerinde mi değil? Çare ardından kendiliğinden gelir."
+    }
+   ],
+   "soru2": {
+    "kok": "“Hiç kimse kaçmadı, yardım etti.” cümlesindeki bozukluk hangi kümededir?",
+    "sik": [
+     "Anlamla ilgili",
+     "Bozukluk yoktur",
+     "Yapıyla ilgili"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Sözcüklerin anlamı doğru. “Kim yardım etti?” sorusunun cevabı eksik.",
+     "İkinci yükleme “kim?” diye sor. “Hiç kimse yardım etti” olur mu?",
+     null
+    ],
+    "evet": "Evet: özne ile yüklem uyuşmuyor, “herkes” gerekir."
+   }
+  },
+  {
+   "bolum": "Hepsi birlikte",
+   "baslik": "Hepsi birlikte: soruya nereden başlarım?",
+   "adim": [
+    {
+     "yaz": "Önünde bir cümle var, bozuk olan yeri arıyorsun. Rastgele arama. Şu sırayla git."
+    },
+    {
+     "yaz": "Arama sıran.",
+     "satir": [
+      "1. yüklemleri işaretle",
+      "2. fazla ya da çelişen söz var mı?",
+      "3. sözcükler anlamına uygun mu?",
+      "4. her yükleme ayrı sor: kim, kimi, kime?",
+      "5. özne ile yüklem uyuşuyor mu?"
+     ]
+    },
+    {
+     "yaz": "Cümlemiz şu: “Bekçimiz çocukları çok sever ve sık sık şeker verir.” Sırayla yürüyelim."
+    },
+    {
+     "yaz": "Önce 1, 2 ve 3.",
+     "satir": [
+      "yüklemler: sever, verir",
+      "“sık sık” ikileme: gereksiz değil",
+      "çelişen ya da yanlış söz yok"
+     ]
+    },
+    {
+     "yaz": "Şimdi 4.",
+     "satir": [
+      "kim sever, kim verir? bekçimiz: uyuyor",
+      "kimi sever? çocukları: uyuyor",
+      "kime verir? cevap yok",
+      "eksik: **onlara**"
+     ]
+    },
+    {
+     "yaz": "Bulduk: yer tamlayıcısı eksik. “Bekçimiz çocukları çok sever ve **onlara** sık sık şeker verir.”"
+    }
+   ],
+   "soru": {
+    "kok": "“Ben ve ablam pazara gittiler, taze sebze aldılar.” cümlesindeki bozukluğun sebebi nedir?",
+    "sik": [
+     "Nesnenin eksik olması",
+     "Özne ile yüklemin uyuşmaması",
+     "Gereksiz sözcük kullanılması"
+    ],
+    "dogru": 1,
+    "neden": [
+     "“Ne aldılar?” sorusunun cevabı var: taze sebze.",
+     null,
+     "“Taze”yi silersen bilgi kaybolur, hiçbir söz fazla değil."
+    ],
+    "evet": "Evet: ben + o = biz: gittik, aldık."
+   },
+   "yine": [
+    {
+     "yaz": "Kâğıdın kenarına her yüklem için üç soru yaz. Cevabı bulunca işaretle, bulamayınca boş bırak. Boş kalan yer bozukluğun yeridir.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-dolu' x='23' y='6' width='51' height='30' rx='0'/><text class='c-yazi' x='48.5' y='26.5' font-size='14' text-anchor='middle'></text><rect class='c-dolu' x='74' y='6' width='72' height='30' rx='0'/><text class='c-yazi' x='110' y='26.5' font-size='14' text-anchor='middle'>kim?</text><rect class='c-dolu' x='146' y='6' width='79' height='30' rx='0'/><text class='c-yazi' x='185.5' y='26.5' font-size='14' text-anchor='middle'>kimi, ne?</text><rect class='c-dolu' x='225' y='6' width='72' height='30' rx='0'/><text class='c-yazi' x='261' y='26.5' font-size='14' text-anchor='middle'>kime?</text><rect class='c-cizgi' x='23' y='36' width='51' height='30' rx='0'/><text class='c-yazi' x='48.5' y='56.5' font-size='14' text-anchor='middle'>sever</text><rect class='c-cizgi' x='74' y='36' width='72' height='30' rx='0'/><text class='c-yazi' x='110' y='56.5' font-size='14' text-anchor='middle'>bekçimiz</text><rect class='c-cizgi' x='146' y='36' width='79' height='30' rx='0'/><text class='c-yazi' x='185.5' y='56.5' font-size='14' text-anchor='middle'>çocukları</text><rect class='c-cizgi' x='225' y='36' width='72' height='30' rx='0'/><text class='c-yazi' x='261' y='56.5' font-size='14' text-anchor='middle'>sorulmaz</text><rect class='c-cizgi' x='23' y='66' width='51' height='30' rx='0'/><text class='c-yazi' x='48.5' y='86.5' font-size='14' text-anchor='middle'>verir</text><rect class='c-cizgi' x='74' y='66' width='72' height='30' rx='0'/><text class='c-yazi' x='110' y='86.5' font-size='14' text-anchor='middle'>bekçimiz</text><rect class='c-cizgi' x='146' y='66' width='79' height='30' rx='0'/><text class='c-yazi' x='185.5' y='86.5' font-size='14' text-anchor='middle'>şeker</text><rect class='c-cizgi' x='225' y='66' width='72' height='30' rx='0'/><text class='c-yazi' x='261' y='86.5' font-size='14' text-anchor='middle'>boş!</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "“Yolcular otobüse bindi ve doldurdu.” cümlesindeki bozukluğun sebebi nedir?",
+    "sik": [
+     "Yer tamlayıcısının eksik olması",
+     "Nesnenin eksik olması",
+     "Öznenin eksik olması"
+    ],
+    "dogru": 1,
+    "neden": [
+     "“Nereye bindi?” cevaplı: otobüse. “Neyi doldurdu?” sorusuna bak.",
+     null,
+     "Binen de dolduran da yolcular, özne iki yükleme de uyuyor."
+    ],
+    "evet": "Evet: neyi doldurdu? “Onu” eksik."
+   }
+  },
+  {
+   "bolum": "Hepsi birlikte",
+   "baslik": "Hepsi birlikte: paragrafta arama",
+   "adim": [
+    {
+     "yaz": "Uzun sorularda bir paragraf verilir, bozuk cümle aranır. Korkma, paragrafı **cümle cümle** oku. Her birine aynı sırayla bak."
+    },
+    {
+     "yaz": "Paragrafımız: “(I) Sabah dereye indik. (II) Balıkçıya yaklaştık ve uzun uzun izledik. (III) Bize oltasını gösterdi, eski günlerini anlattı.”"
+    },
+    {
+     "yaz": "(I) ile başla.",
+     "satir": [
+      "indik → kim? biz, ekinden belli",
+      "nereye? dereye",
+      "sağlam"
+     ]
+    },
+    {
+     "yaz": "(II)’ye geç.",
+     "satir": [
+      "kime yaklaştık? balıkçıya",
+      "kimi izledik? cevap yok",
+      "bozuk: “onu” eksik, yani nesne"
+     ]
+    },
+    {
+     "yaz": "(III)’e de bak, yarıda bırakma.",
+     "satir": [
+      "neyi? oltasını, eski günlerini",
+      "kime gösterdi, kime anlattı? bize: aynı ek",
+      "sağlam"
+     ]
+    },
+    {
+     "yaz": "Bir tuzak: “Hangisinde bozukluk **yoktur**?” diye sorulursa üçü bozuk, biri sağlamdır. Bozuk bulduğunun üstünü çiz, geriye kalanı seç."
+    }
+   ],
+   "soru": {
+    "kok": "Hangisinde anlatım bozukluğu **yoktur**?",
+    "sik": [
+     "Köpeği yıkadı ve kuruladı.",
+     "Köpeği yıkadı ve su verdi.",
+     "Köpekle oynadı ve yıkadı."
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "“Neye su verdi?” sorusu cevapsız: ona.",
+     "“Neyi yıkadı?” sorusu cevapsız: onu."
+    ],
+    "evet": "Evet: neyi yıkadı, neyi kuruladı? Köpeği."
+   },
+   "yine": [
+    {
+     "yaz": "Her cümlenin yanına küçük bir işaret koy: sağlamsa ✓, bozuksa ✗ ve yanına eksik sözü yaz. Sonunda yalnız işaretlere bakarsın.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='83.5' y='6' width='51' height='30' rx='0'/><text class='c-yazi' x='109' y='26.5' font-size='14' text-anchor='middle'>cümle</text><rect class='c-dolu' x='134.5' y='6' width='51' height='30' rx='0'/><text class='c-yazi' x='160' y='26.5' font-size='14' text-anchor='middle'>durum</text><rect class='c-dolu' x='185.5' y='6' width='51' height='30' rx='0'/><text class='c-yazi' x='211' y='26.5' font-size='14' text-anchor='middle'>eksik</text><rect class='c-cizgi' x='83.5' y='36' width='51' height='30' rx='0'/><text class='c-yazi' x='109' y='56.5' font-size='14' text-anchor='middle'>I</text><rect class='c-cizgi' x='134.5' y='36' width='51' height='30' rx='0'/><text class='c-yazi' x='160' y='56.5' font-size='14' text-anchor='middle'>✓</text><rect class='c-cizgi' x='185.5' y='36' width='51' height='30' rx='0'/><text class='c-yazi' x='211' y='56.5' font-size='14' text-anchor='middle'></text><rect class='c-cizgi' x='83.5' y='66' width='51' height='30' rx='0'/><text class='c-yazi' x='109' y='86.5' font-size='14' text-anchor='middle'>II</text><rect class='c-cizgi' x='134.5' y='66' width='51' height='30' rx='0'/><text class='c-yazi' x='160' y='86.5' font-size='14' text-anchor='middle'>✗</text><rect class='c-cizgi' x='185.5' y='66' width='51' height='30' rx='0'/><text class='c-yazi' x='211' y='86.5' font-size='14' text-anchor='middle'>onu</text><rect class='c-cizgi' x='83.5' y='96' width='51' height='30' rx='0'/><text class='c-yazi' x='109' y='116.5' font-size='14' text-anchor='middle'>III</text><rect class='c-cizgi' x='134.5' y='96' width='51' height='30' rx='0'/><text class='c-yazi' x='160' y='116.5' font-size='14' text-anchor='middle'>✓</text><rect class='c-cizgi' x='185.5' y='96' width='51' height='30' rx='0'/><text class='c-yazi' x='211' y='116.5' font-size='14' text-anchor='middle'></text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "“(I) Tam beş gün civarında kaldık. (II) Ev sahibi bizi iyi ağırladı. (III) Ona teşekkür ettik.” Bozuk cümle hangisidir?",
+    "sik": [
+     "I",
+     "II",
+     "III"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Kimi ağırladı? Bizi. Her soru cevaplı, sağlam.",
+     "Kime teşekkür ettik? Ona. Her soru cevaplı, sağlam."
+    ],
+    "evet": "Evet: “tam” kesin, “civarında” tahmin. Çelişiyorlar."
+   }
+  }
+ ]
+}

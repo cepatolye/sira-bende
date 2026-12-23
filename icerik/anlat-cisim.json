@@ -1,0 +1,2704 @@
+{
+ "konu": "cisim",
+ "parca": [
+  {
+   "bolum": "Cismi tanıyalım",
+   "baslik": "Yüz, ayrıt, köşe",
+   "adim": [
+    {
+     "yaz": "Kâğıda çizdiğin kare düzdür, eline alamazsın. Ayakkabı kutusunu ise alırsın, içine bir şey koyarsın. Yer kaplayan bu şekillere **cisim** denir."
+    },
+    {
+     "yaz": "Kutunun düz yerlerine **yüz** denir. İki yüzün birleştiği çizgi **ayrıttır**. Ayrıtların buluştuğu sivri uç **köşedir**.",
+     "sekil": "<svg viewBox='0 0 320 176'><polygon class='c-dolu' points='52.0,59.1 151.0,77.7 177.1,56.6 78.1,38.0'/><polygon class='c-dolu' points='52.0,118.0 151.0,136.6 151.0,77.7 52.0,59.1'/><polygon class='c-dolu' points='151.0,136.6 177.1,115.6 177.1,56.6 151.0,77.7'/><line class='s-ince c-cizgi' x1='177.1' y1='115.6' x2='78.1' y2='97.0' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='52.0' y1='118.0' x2='78.1' y2='97.0' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='78.1' y1='97.0' x2='78.1' y2='38.0' stroke-dasharray='4 4'/><circle class='c-dolu2' cx='151.0' cy='77.7' r='4.5'/><text class='s-hale2 c-yazi' x='97.0224' y='102.837' font-size='14' text-anchor='middle'>yüz</text><line class='c-vurgu' x1='52' y1='118' x2='151' y2='136.6'/><line class='c-cizgi' x1='101.525' y1='133.316' x2='87.5246' y2='151.316'/><text class='c-yazi' x='85.5246' y='165.316' font-size='14' text-anchor='middle'>ayrıt</text><line class='c-cizgi' x1='155.049' y1='73.6843' x2='248' y2='53.6843'/><text class='c-yazi' x='252' y='55.6843' font-size='14' text-anchor='start'>köşe</text></svg>"
+    },
+    {
+     "yaz": "Kesik kesik çizgiler, arkada kalıp görünmeyen ayrıtlardır. Onları da sayacağız."
+    },
+    {
+     "yaz": "Yüzleri sayalım. Karşılıklı say, arkadakini unutmazsın.",
+     "satir": [
+      "alt ve üst: 2",
+      "ön ve arka: 2",
+      "iki yan: 2",
+      "toplam 6 yüz"
+     ]
+    },
+    {
+     "yaz": "Ayrıtları kat kat sayalım.",
+     "satir": [
+      "altta 4 çizgi",
+      "üstte 4 çizgi",
+      "ayakta duran 4 çizgi",
+      "4 + 4 + 4 = 12 ayrıt"
+     ]
+    },
+    {
+     "yaz": "Köşeler de kat kat.",
+     "satir": [
+      "altta 4, üstte 4",
+      "toplam 8 köşe"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Bir kibrit kutusunun kaç **köşesi** vardır?",
+    "sik": [
+     "12",
+     "6",
+     "8"
+    ],
+    "dogru": 2,
+    "neden": [
+     "12, ayrıt sayısı. Köşe, çizgilerin buluştuğu sivri uçtur.",
+     "6, yüz sayısı. Sivri uçları say: altta kaç, üstte kaç?",
+     null
+    ],
+    "evet": "Evet: altta 4, üstte 4."
+   },
+   "yine": [
+    {
+     "yaz": "Kutuyu bir oda gibi düşün. Duvarlar, taban ve tavan **yüzdür**. Duvarların birleştiği çizgiler **ayrıttır**. Örümceğin ağ kurduğu uçlar **köşedir**."
+    },
+    {
+     "yaz": "Odada tavanda 4 uç, yerde 4 uç vardır."
+    }
+   ],
+   "soru2": {
+    "kok": "Bir oyun zarının kaç **yüzü** vardır?",
+    "sik": [
+     "6",
+     "8",
+     "12"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "8, zarın köşe sayısı. Yüz, üstünde nokta olan düz yerdir.",
+     "12, ayrıt sayısı. Düz yerleri say."
+    ],
+    "evet": "Evet: üstünde 1’den 6’ya kadar noktalar olan 6 yüz."
+   }
+  },
+  {
+   "bolum": "Cismi tanıyalım",
+   "baslik": "Dik prizma ve kısa sayma",
+   "adim": [
+    {
+     "yaz": "Altı ile üstü **eş** (tıpatıp aynı), yanları dikdörtgen olan cisimlere **dik prizma** denir. Alttaki ve üstteki yüzün adı **tabandır**.",
+     "sekil": "<svg viewBox='0 0 320 150'><polygon class='c-dolu2' points='93.6,36.3 32.3,28.1 42.1,50.4'/><polygon class='c-dolu' points='32.3,93.8 42.1,116.1 42.1,50.4 32.3,28.1'/><polygon class='c-dolu' points='42.1,116.1 93.6,102.1 93.6,36.3 42.1,50.4'/><line class='s-ince c-cizgi' x1='93.6' y1='102.1' x2='32.3' y2='93.8' stroke-dasharray='4 4'/><text class='c-yazi' x='56' y='142' font-size='13' text-anchor='middle'>üçgen</text><polygon class='c-dolu2' points='198.5,34.6 151.3,25.7 125.5,41.9 172.7,50.7'/><polygon class='c-dolu' points='125.5,107.7 172.7,116.5 172.7,50.7 125.5,41.9'/><polygon class='c-dolu' points='172.7,116.5 198.5,100.3 198.5,34.6 172.7,50.7'/><line class='s-ince c-cizgi' x1='198.5' y1='100.3' x2='151.3' y2='91.5' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='151.3' y1='91.5' x2='125.5' y2='107.7' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='151.3' y1='91.5' x2='151.3' y2='25.7' stroke-dasharray='4 4'/><text class='c-yazi' x='162' y='142' font-size='13' text-anchor='middle'>kare</text><polygon class='c-dolu2' points='303.2,40.8 291.2,28.5 253.9,25.9 228.8,35.7 240.8,48.0 278.1,50.6'/><polygon class='c-dolu' points='228.8,101.4 240.8,113.8 240.8,48.0 228.8,35.7'/><polygon class='c-dolu' points='240.8,113.8 278.1,116.4 278.1,50.6 240.8,48.0'/><polygon class='c-dolu' points='278.1,116.4 303.2,106.6 303.2,40.8 278.1,50.6'/><line class='s-ince c-cizgi' x1='303.2' y1='106.6' x2='291.2' y2='94.2' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='291.2' y1='94.2' x2='253.9' y2='91.6' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='253.9' y1='91.6' x2='228.8' y2='101.4' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='291.2' y1='94.2' x2='291.2' y2='28.5' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='253.9' y1='91.6' x2='253.9' y2='25.9' stroke-dasharray='4 4'/><text class='c-yazi' x='266' y='142' font-size='13' text-anchor='middle'>altıgen</text></svg>"
+    },
+    {
+     "yaz": "Prizma adını **tabanından** alır. Tabanı üçgense üçgen prizma, altıgense altıgen prizma. Yandaki dikdörtgenlere **yan yüz** denir."
+    },
+    {
+     "yaz": "Dikkat: taban yere değen yüz demek değildir. Çadır yan yatmış bir üçgen prizmadır. Tabanları öndeki ve arkadaki üçgenlerdir.",
+     "sekil": "<svg viewBox='0 0 320 184'><polygon class='c-dolu2' points='60.0,140.0 115.8,163.1 87.9,90.4'/><polygon class='c-dolu' points='115.8,163.1 246.0,135.6 218.1,62.9 87.9,90.4'/><line class='s-ince c-cizgi' x1='190.1' y1='112.5' x2='246.0' y2='135.6' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='190.1' y1='112.5' x2='218.1' y2='62.9' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='60.0' y1='140.0' x2='190.1' y2='112.5' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='87.9' y1='90.4' x2='87.9' y2='151.5' stroke-dasharray='4 4'/><text class='s-hale2 c-yazi' x='81.9208' y='171.538' font-size='13' text-anchor='middle'>6</text><text class='s-hale2 c-yazi' x='192.915' y='167.325' font-size='13' text-anchor='middle'>10</text><text class='s-hale2 c-yazi' x='78.9208' y='132.304' font-size='13' text-anchor='middle'>4</text><text class='s-hale2 c-yazi' x='116.115' y='130.551' font-size='13' text-anchor='middle'>5</text></svg>"
+    },
+    {
+     "yaz": "Altıgen prizmayı sayalım. Tabanın 6 kenarı var.",
+     "satir": [
+      "yüz: 6 yan + 2 taban = 8",
+      "köşe: altta 6 + üstte 6 = 12",
+      "ayrıt: altta 6 + üstte 6 + ayakta 6 = 18"
+     ]
+    },
+    {
+     "yaz": "Taban kaç kenarlıysa kural aynı. Kenar sayısına **n** diyelim: yüz n + 2, köşe 2 × n, ayrıt 3 × n.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='5' y='6' width='66' height='30' rx='0'/><text class='c-yazi' x='38' y='26.5' font-size='14' text-anchor='middle'>taban</text><rect class='c-dolu' x='71' y='6' width='78' height='30' rx='0'/><text class='c-yazi' x='110' y='26.5' font-size='14' text-anchor='middle'>yüz</text><rect class='c-dolu' x='149' y='6' width='82' height='30' rx='0'/><text class='c-yazi' x='190' y='26.5' font-size='14' text-anchor='middle'>köşe</text><rect class='c-dolu' x='231' y='6' width='84' height='30' rx='0'/><text class='c-yazi' x='273' y='26.5' font-size='14' text-anchor='middle'>ayrıt</text><rect class='c-cizgi' x='5' y='36' width='66' height='30' rx='0'/><text class='c-yazi' x='38' y='56.5' font-size='14' text-anchor='middle'>üçgen</text><rect class='c-cizgi' x='71' y='36' width='78' height='30' rx='0'/><text class='c-yazi' x='110' y='56.5' font-size='14' text-anchor='middle'>3 + 2 = 5</text><rect class='c-cizgi' x='149' y='36' width='82' height='30' rx='0'/><text class='c-yazi' x='190' y='56.5' font-size='14' text-anchor='middle'>2 × 3 = 6</text><rect class='c-cizgi' x='231' y='36' width='84' height='30' rx='0'/><text class='c-yazi' x='273' y='56.5' font-size='14' text-anchor='middle'>3 × 3 = 9</text><rect class='c-cizgi' x='5' y='66' width='66' height='30' rx='0'/><text class='c-yazi' x='38' y='86.5' font-size='14' text-anchor='middle'>dörtgen</text><rect class='c-cizgi' x='71' y='66' width='78' height='30' rx='0'/><text class='c-yazi' x='110' y='86.5' font-size='14' text-anchor='middle'>4 + 2 = 6</text><rect class='c-cizgi' x='149' y='66' width='82' height='30' rx='0'/><text class='c-yazi' x='190' y='86.5' font-size='14' text-anchor='middle'>2 × 4 = 8</text><rect class='c-cizgi' x='231' y='66' width='84' height='30' rx='0'/><text class='c-yazi' x='273' y='86.5' font-size='14' text-anchor='middle'>3 × 4 = 12</text><rect class='c-cizgi' x='5' y='96' width='66' height='30' rx='0'/><text class='c-yazi' x='38' y='116.5' font-size='14' text-anchor='middle'>altıgen</text><rect class='c-cizgi' x='71' y='96' width='78' height='30' rx='0'/><text class='c-yazi' x='110' y='116.5' font-size='14' text-anchor='middle'>6 + 2 = 8</text><rect class='c-cizgi' x='149' y='96' width='82' height='30' rx='0'/><text class='c-yazi' x='190' y='116.5' font-size='14' text-anchor='middle'>2 × 6 = 12</text><rect class='c-cizgi' x='231' y='96' width='84' height='30' rx='0'/><text class='c-yazi' x='273' y='116.5' font-size='14' text-anchor='middle'>3 × 6 = 18</text></svg>"
+    },
+    {
+     "yaz": "En sık yanlış, yüz sayarken iki tabanı unutmaktır. Önce yanları say, sonra **alt ve üstü ekle**."
+    }
+   ],
+   "soru": {
+    "kok": "Beşgen dik prizmanın kaç **ayrıtı** vardır?",
+    "sik": [
+     "10",
+     "15",
+     "7"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Yalnız alttakiler ve üsttekiler sayılmış. Ayakta duranlar da var.",
+     null,
+     "7, yüz sayısı. Ayrıtları kat kat say."
+    ],
+    "evet": "Evet: 5 alt, 5 üst, 5 ayakta."
+   },
+   "yine": [
+    {
+     "yaz": "Çubuklarla kendin yaptığını düşün. Önce altta bir beşgen çevir: 5 çubuk. Üstüne aynısını yap: 5 çubuk. Sonra köşeleri birbirine bağlayan direkleri dik: 5 çubuk.",
+     "sekil": "<svg viewBox='0 0 320 130'><polygon class='c-dolu' points='211.7,30.5 171.1,14.8 115.1,23.3 121.2,44.1 180.9,48.6'/><polygon class='c-dolu' points='115.1,89.0 121.2,109.9 121.2,44.1 115.1,23.3'/><polygon class='c-dolu' points='121.2,109.9 180.9,114.3 180.9,48.6 121.2,44.1'/><polygon class='c-dolu' points='180.9,114.3 211.7,96.2 211.7,30.5 180.9,48.6'/><line class='s-ince c-cizgi' x1='211.7' y1='96.2' x2='171.1' y2='80.6' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='171.1' y1='80.6' x2='115.1' y2='89.0' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='171.1' y1='80.6' x2='171.1' y2='14.8' stroke-dasharray='4 4'/></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Sekizgen dik prizmanın kaç **ayrıtı** vardır?",
+    "sik": [
+     "16",
+     "10",
+     "24"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Alt ve üst sayılmış. Ayakta duran 8 tane daha var.",
+     "10, yüz sayısı. Ayrıtları alt, üst, ayakta diye say.",
+     null
+    ],
+    "evet": "Evet: 8 + 8 + 8 = 24."
+   }
+  },
+  {
+   "bolum": "Cismi tanıyalım",
+   "baslik": "Açınım: cismi açıp düzlemek",
+   "adim": [
+    {
+     "yaz": "Bir karton kutunun ayrıtlarını bıçakla kes, yere yay. Ortaya çıkan düz şekle **açınım** denir. Kapatınca kutu geri gelir.",
+     "sekil": "<svg viewBox='0 0 320 200'><rect class='c-dolu' x='112' y='8' width='78' height='39' rx='0'/><text class='c-yazi' x='151' y='32.5' font-size='12' text-anchor='middle'>arka</text><rect class='c-dolu2' x='112' y='47' width='78' height='52' rx='0'/><text class='c-yazi' x='151' y='78' font-size='12' text-anchor='middle'>alt</text><rect class='c-dolu' x='112' y='99' width='78' height='39' rx='0'/><text class='c-yazi' x='151' y='123.5' font-size='12' text-anchor='middle'>ön</text><rect class='c-dolu' x='73' y='47' width='39' height='52' rx='0'/><text class='c-yazi' x='92.5' y='78' font-size='12' text-anchor='middle'>yan</text><rect class='c-dolu' x='190' y='47' width='39' height='52' rx='0'/><text class='c-yazi' x='209.5' y='78' font-size='12' text-anchor='middle'>yan</text><rect class='c-dolu2' x='112' y='138' width='78' height='52' rx='0'/><text class='c-yazi' x='151' y='169' font-size='12' text-anchor='middle'>üst</text></svg>"
+    },
+    {
+     "yaz": "Açınımda hiçbir yüz kaybolmaz. Kutunun 6 yüzü vardı, açınımda da 6 parça var."
+    },
+    {
+     "yaz": "Üçgen prizmanın açınımında 3 dikdörtgen ve 2 üçgen vardır. Dikdörtgenler yanlar, üçgenler tabanlardır.",
+     "sekil": "<svg viewBox='0 0 320 214'><rect class='c-dolu' x='72' y='52' width='55' height='110' rx='0'/><text class='c-yazi' x='99.5' y='112' font-size='13' text-anchor='middle'>yan</text><rect class='c-dolu' x='127' y='52' width='66' height='110' rx='0'/><text class='c-yazi' x='160' y='112' font-size='13' text-anchor='middle'>alt</text><rect class='c-dolu' x='193' y='52' width='55' height='110' rx='0'/><text class='c-yazi' x='220.5' y='112' font-size='13' text-anchor='middle'>yan</text><polygon class='c-dolu2' points='127.0,52.0 193.0,52.0 160.0,8.0'/><polygon class='c-dolu2' points='127.0,162.0 193.0,162.0 160.0,206.0'/></svg>"
+    },
+    {
+     "yaz": "Açınıma bakıp cismi tanıyalım.",
+     "satir": [
+      "dikdörtgen olmayan parçaya bak: üçgen",
+      "üçgenden iki tane var, tabanlar bunlar",
+      "cisim üçgen prizma"
+     ]
+    },
+    {
+     "yaz": "Parçaların **ölçüsü** de tutmalı. Üçgenin kenarı, katlanınca değeceği dikdörtgenin kenarıyla aynı boyda olur. Değilse kapanmaz."
+    }
+   ],
+   "soru": {
+    "kok": "Açınımında 2 beşgen ve 5 dikdörtgen olan cisim hangisidir?",
+    "sik": [
+     "Beşgen prizma",
+     "Dikdörtgenler prizması",
+     "Yedigen prizma"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Dikdörtgenler yan yüzler. Adı, iki tane olan öbür parça verir.",
+     "Parça sayısı 7, ama ad parça sayısından değil tabandan gelir."
+    ],
+    "evet": "Evet: taban beşgen, beş yan yüz."
+   },
+   "yine": [
+    {
+     "yaz": "Bir hediye kutusu yapacağını düşün. Yanları tek uzun şerit gibi sararsın, sonra altını ve üstünü kapatırsın. Altı ile üstü hangi şekilse kutunun adı odur."
+    }
+   ],
+   "soru2": {
+    "kok": "Açınımında 2 altıgen ve 6 dikdörtgen olan cisim hangisidir?",
+    "sik": [
+     "Sekizgen prizma",
+     "Altıgen prizma",
+     "Dörtgen prizma"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Parça sayısı 8, ama ad tabandan gelir. İki tane olan parçaya bak.",
+     null,
+     "Dikdörtgenler yan yüz. Taban, iki tane olan öbür parça."
+    ],
+    "evet": "Evet: taban altıgen."
+   }
+  },
+  {
+   "bolum": "Cismi tanıyalım",
+   "baslik": "Dikdörtgenin ve üçgenin alanı",
+   "adim": [
+    {
+     "yaz": "Bir yüzü boyayacaksan ne kadar yer kapladığını bilmen gerekir. Buna **alan** denir. Alanı küçük karelerle ölçeriz."
+    },
+    {
+     "yaz": "Eni ve boyu 1 cm olan karenin alanı **1 cm²** diye yazılır, “santimetrekare” diye okunur. Buradaki 2, alan olduğunu gösterir.",
+     "sekil": "<svg viewBox='0 0 320 128'><rect class='c-dolu' x='80' y='8' width='32' height='32' rx='0'/><rect class='c-dolu' x='80' y='40' width='32' height='32' rx='0'/><rect class='c-dolu' x='80' y='72' width='32' height='32' rx='0'/><rect class='c-dolu' x='112' y='8' width='32' height='32' rx='0'/><rect class='c-dolu' x='112' y='40' width='32' height='32' rx='0'/><rect class='c-dolu' x='112' y='72' width='32' height='32' rx='0'/><rect class='c-dolu' x='144' y='8' width='32' height='32' rx='0'/><rect class='c-dolu' x='144' y='40' width='32' height='32' rx='0'/><rect class='c-dolu' x='144' y='72' width='32' height='32' rx='0'/><rect class='c-dolu' x='176' y='8' width='32' height='32' rx='0'/><rect class='c-dolu' x='176' y='40' width='32' height='32' rx='0'/><rect class='c-dolu' x='176' y='72' width='32' height='32' rx='0'/><rect class='c-dolu' x='208' y='8' width='32' height='32' rx='0'/><rect class='c-dolu' x='208' y='40' width='32' height='32' rx='0'/><rect class='c-dolu' x='208' y='72' width='32' height='32' rx='0'/><text class='c-yazi' x='160' y='118' font-size='13' text-anchor='middle'>5 kare</text><text class='c-yazi' x='62' y='60' font-size='13' text-anchor='middle'>3 sıra</text></svg>"
+    },
+    {
+     "yaz": "Bu dikdörtgende kaç kare var?",
+     "satir": [
+      "her sırada 5 kare, 3 sıra",
+      "5 × 3 = 15",
+      "alan 15 cm^{2}"
+     ]
+    },
+    {
+     "yaz": "**Üçgen**, dikdörtgenin yarısıdır. Şekle bak: çapraz çizginin iki yanı eş.",
+     "sekil": "<svg viewBox='0 0 320 130'><rect class='c-cizgi' x='80' y='8' width='160' height='100' rx='0'/><polygon class='c-dolu2' points='80.0,108.0 240.0,108.0 80.0,8.0'/><text class='c-yazi' x='160' y='126' font-size='14' text-anchor='middle'>8</text><text class='c-yazi' x='66' y='63' font-size='14' text-anchor='middle'>5</text></svg>"
+    },
+    {
+     "yaz": "Öyleyse çarp, sonra **2’ye böl**.",
+     "satir": [
+      "8 × 5 = 40",
+      "40 ÷ 2 = 20",
+      "üçgenin alanı 20 cm^{2}"
+     ]
+    },
+    {
+     "yaz": "Üçgende yükseklik, tepeden tabana **dik** inen çizgidir. Eğik kenarı yükseklik diye kullanma.",
+     "sekil": "<svg viewBox='0 0 320 118'><polygon class='c-dolu' points='60.0,92.0 260.0,92.0 130.0,12.0'/><line class='c-vurgu' x1='130' y1='12' x2='130' y2='92'/><path class='c-cizgi' d='M130 82 L140 82 L140 92'/><text class='s-hale2 c-yazi' x='164' y='62' font-size='13' text-anchor='middle'>yükseklik</text><text class='c-yazi' x='160' y='112' font-size='13' text-anchor='middle'>taban</text></svg>"
+    }
+   ],
+   "soru": {
+    "kok": "Tabanı 10 cm, bu tabana inen yüksekliği 6 cm olan üçgenin alanı kaç cm^{2} olur?",
+    "sik": [
+     "60",
+     "16",
+     "30"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Bu, dikdörtgenin alanı. Üçgen onun yarısı.",
+     "Sayılar toplanmış. Alanda çarpılır, sonra ikiye bölünür.",
+     null
+    ],
+    "evet": "Evet: 10 × 6 = 60, yarısı 30."
+   },
+   "yine": [
+    {
+     "yaz": "Bir kâğıdı köşeden köşeye kes. Elinde iki eş üçgen kalır. Birinin alanı, kâğıdın alanının yarısıdır."
+    },
+    {
+     "yaz": "Küçük bir kâğıtla dene: 4’e 2.",
+     "satir": [
+      "kâğıt: 4 × 2 = 8",
+      "bir üçgen: 8 ÷ 2 = 4"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Tabanı 12 cm, bu tabana inen yüksekliği 5 cm olan üçgenin alanı kaç cm^{2} olur?",
+    "sik": [
+     "30",
+     "60",
+     "17"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Bu, dikdörtgenin alanı. Üçgen onun yarısı.",
+     "Sayılar toplanmış. Çarpıp ikiye böl."
+    ],
+    "evet": "Evet: 12 × 5 = 60, yarısı 30."
+   }
+  },
+  {
+   "bolum": "Cismi tanıyalım",
+   "baslik": "Prizmanın yüzey alanı",
+   "adim": [
+    {
+     "yaz": "Bir cismin **yüzey alanı**, bütün yüzlerinin alanlarının toplamıdır. Yani cismi kaplayacak kâğıdın miktarıdır."
+    },
+    {
+     "yaz": "Yol hep aynı: açınımı düşün, parçaları listele, alanlarını topla. Çadırı deneyelim. Ön yüz üçgen: tabanı 6, yüksekliği 4, yan kenarları 5. Boyu 10.",
+     "sekil": "<svg viewBox='0 0 320 184'><polygon class='c-dolu2' points='60.0,140.0 115.8,163.1 87.9,90.4'/><polygon class='c-dolu' points='115.8,163.1 246.0,135.6 218.1,62.9 87.9,90.4'/><line class='s-ince c-cizgi' x1='190.1' y1='112.5' x2='246.0' y2='135.6' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='190.1' y1='112.5' x2='218.1' y2='62.9' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='60.0' y1='140.0' x2='190.1' y2='112.5' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='87.9' y1='90.4' x2='87.9' y2='151.5' stroke-dasharray='4 4'/><text class='s-hale2 c-yazi' x='81.9208' y='171.538' font-size='13' text-anchor='middle'>6</text><text class='s-hale2 c-yazi' x='192.915' y='167.325' font-size='13' text-anchor='middle'>10</text><text class='s-hale2 c-yazi' x='78.9208' y='132.304' font-size='13' text-anchor='middle'>4</text><text class='s-hale2 c-yazi' x='116.115' y='130.551' font-size='13' text-anchor='middle'>5</text></svg>"
+    },
+    {
+     "yaz": "Açınımda hangi parçalar var? 2 üçgen, 2 yan dikdörtgen, 1 zemin.",
+     "sekil": "<svg viewBox='0 0 320 214'><rect class='c-dolu' x='72' y='52' width='55' height='110' rx='0'/><text class='c-yazi' x='99.5' y='112' font-size='13' text-anchor='middle'>yan</text><rect class='c-dolu' x='127' y='52' width='66' height='110' rx='0'/><text class='c-yazi' x='160' y='112' font-size='13' text-anchor='middle'>alt</text><rect class='c-dolu' x='193' y='52' width='55' height='110' rx='0'/><text class='c-yazi' x='220.5' y='112' font-size='13' text-anchor='middle'>yan</text><polygon class='c-dolu2' points='127.0,52.0 193.0,52.0 160.0,8.0'/><polygon class='c-dolu2' points='127.0,162.0 193.0,162.0 160.0,206.0'/></svg>"
+    },
+    {
+     "yaz": "Üçgenlerden başla.",
+     "satir": [
+      "bir üçgen: 6 × 4 ÷ 2 = 12",
+      "iki üçgen: 24"
+     ]
+    },
+    {
+     "yaz": "Şimdi dikdörtgenler. Hepsinin boyu 10.",
+     "satir": [
+      "yan: 5 × 10 = 50, iki tane: 100",
+      "zemin: 6 × 10 = 60"
+     ]
+    },
+    {
+     "yaz": "Topla.",
+     "satir": [
+      "24 + 100 + 60",
+      "yüzey alanı 184"
+     ]
+    },
+    {
+     "yaz": "Yandaki dikdörtgenin eni **5**, çünkü üçgenin eğik kenarı kıvrılıp ona değiyor. Yükseklik olan 4’ü oraya yazma."
+    },
+    {
+     "yaz": "Soruyu dikkatle oku: çadırın zemini kumaştan yapılmıyorsa zeminin 60’ını ekleme."
+    }
+   ],
+   "soru": {
+    "kok": "Bir kutunun eni 2, boyu 3, yüksekliği 4 cm. Yüzey alanı kaç cm^{2} olur?",
+    "sik": [
+     "26",
+     "52",
+     "24"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Üç farklı yüz toplanmış. Her yüzün karşısında bir eşi daha var.",
+     null,
+     "Üç sayı çarpılmış, bu içine sığan yer. Yüzleri tek tek bulup topla."
+    ],
+    "evet": "Evet: 6 + 8 + 12 = 26, eşleriyle 52."
+   },
+   "yine": [
+    {
+     "yaz": "Yüzleri çift çift yaz. Kutunun ölçüleri 1, 2 ve 5 olsun.",
+     "satir": [
+      "alt ve üst: 1 × 2 = 2, ikisi 4",
+      "ön ve arka: 1 × 5 = 5, ikisi 10",
+      "iki yan: 2 × 5 = 10, ikisi 20",
+      "4 + 10 + 20 = 34"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Bir kutunun eni 2, boyu 5, yüksekliği 3 cm. Yüzey alanı kaç cm^{2} olur?",
+    "sik": [
+     "31",
+     "30",
+     "62"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Üç farklı yüz toplanmış. Karşıdaki eşlerini de ekle.",
+     "Üç sayı çarpılmış. Yüzey için yüzleri tek tek bul.",
+     null
+    ],
+    "evet": "Evet: 10 + 6 + 15 = 31, eşleriyle 62."
+   }
+  },
+  {
+   "bolum": "Cismi tanıyalım",
+   "baslik": "Hacim: içine ne kadar sığar?",
+   "adim": [
+    {
+     "yaz": "Yüzey alanı kutunun **dışını** kaplar. **Hacim** ise cismin ne kadar yer kapladığıdır, yani içine ne kadar sığdığıdır."
+    },
+    {
+     "yaz": "Hacmi küçük küplerle ölçeriz. Her kenarı 1 cm olan küpün hacmi **1 cm³** diye yazılır, “santimetreküp” diye okunur."
+    },
+    {
+     "yaz": "Bu kutuya kaç küp sığar? Önce alt katı doldur.",
+     "satir": [
+      "bir katta 4 × 3 = 12 küp",
+      "2 kat var",
+      "12 × 2 = 24 küp, 24 cm^{3}"
+     ],
+     "sekil": "<svg viewBox='0 0 320 180'><polygon class='c-dolu' points='64.0,78.5 155.3,98.9 192.7,70.9 101.4,50.6'/><polygon class='c-dolu' points='64.0,126.0 155.3,146.3 155.3,98.9 64.0,78.5'/><polygon class='c-dolu' points='155.3,146.3 192.7,118.4 192.7,70.9 155.3,98.9'/><line class='s-ince c-cizgi' x1='192.7' y1='118.4' x2='101.4' y2='98.1' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='64.0' y1='126.0' x2='101.4' y2='98.1' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='101.4' y1='98.1' x2='101.4' y2='50.6' stroke-dasharray='4 4'/><line class='c-ince' x1='86.8' y1='131.1' x2='86.8' y2='83.6'/><line class='c-ince' x1='86.8' y1='83.6' x2='124.2' y2='55.7'/><line class='c-ince' x1='109.6' y1='136.2' x2='109.6' y2='88.7'/><line class='c-ince' x1='109.6' y1='88.7' x2='147' y2='60.8'/><line class='c-ince' x1='132.5' y1='141.2' x2='132.5' y2='93.8'/><line class='c-ince' x1='132.5' y1='93.8' x2='169.8' y2='65.9'/><line class='c-ince' x1='167.7' y1='137' x2='167.7' y2='89.5'/><line class='c-ince' x1='76.5' y1='69.2' x2='167.7' y2='89.5'/><line class='c-ince' x1='180.2' y1='127.7' x2='180.2' y2='80.2'/><line class='c-ince' x1='88.9' y1='59.9' x2='180.2' y2='80.2'/><line class='c-ince' x1='64' y1='102.3' x2='155.3' y2='122.6'/><line class='c-ince' x1='155.3' y1='122.6' x2='192.7' y2='94.7'/><text class='c-yazi' x='103.634' y='158.166' font-size='14' text-anchor='middle'>4</text><text class='c-yazi' x='185.966' y='148.375' font-size='14' text-anchor='middle'>3</text><text class='c-yazi' x='52' y='107.26' font-size='14' text-anchor='middle'>2</text></svg>"
+    },
+    {
+     "yaz": "Alt kat, taban alanıdır. Kat sayısı ise yükseklik. Demek ki hacim = **taban alanı × yükseklik**."
+    },
+    {
+     "yaz": "Bu kural bütün dik prizmalarda çalışır. Tabanı 12 cm^{2} olan üçgen prizmanın yüksekliği 10 cm olsun.",
+     "satir": [
+      "taban alanı: 12",
+      "12 × 10 = 120 cm^{3}"
+     ]
+    },
+    {
+     "yaz": "Alan **kare** birimle, hacim **küp** birimle yazılır. Boyada cm², suda cm³. Sorudaki birime bakıp ne istendiğini anlayabilirsin."
+    }
+   ],
+   "soru": {
+    "kok": "Eni 5, boyu 4, yüksekliği 3 cm olan kutunun hacmi kaç cm^{3} olur?",
+    "sik": [
+     "12",
+     "60",
+     "20"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Sayılar toplanmış. Bir kattaki küpleri bul, kat sayısıyla çarp.",
+     null,
+     "20, yalnız alt kat. Kaç kat var?"
+    ],
+    "evet": "Evet: bir katta 20 küp, 3 kat."
+   },
+   "yine": [
+    {
+     "yaz": "Bir tepsiye 20 lokum diziyorsun. Üst üste 3 tepsi koyarsan 60 lokum olur. Tepsi tabandır, tepsi sayısı yüksekliktir."
+    }
+   ],
+   "soru2": {
+    "kok": "Taban alanı 15 cm^{2}, yüksekliği 6 cm olan prizmanın hacmi kaç cm^{3} olur?",
+    "sik": [
+     "90",
+     "21",
+     "30"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Toplanmış. Her katta 15 küp var, 6 kat.",
+     "Yalnız iki kat sayılmış. Kat sayısı yüksekliktir."
+    ],
+    "evet": "Evet: 15 × 6 = 90."
+   }
+  },
+  {
+   "bolum": "Cismi tanıyalım",
+   "baslik": "Litre ve birim çevirme",
+   "adim": [
+    {
+     "yaz": "1 litrelik süt kutusunu düşün. İçine 1 cm’lik küplerden tam 1000 tane sığacak kadar yer vardır: **1 litre = 1000 cm³**"
+    },
+    {
+     "yaz": "cm^{3}’ü litreye çevirmek için 1000’e böl.",
+     "satir": [
+      "2500 cm^{3}",
+      "2500 ÷ 1000 = 2,5 litre"
+     ]
+    },
+    {
+     "yaz": "Bir de metreküp var. Eni, boyu, yüksekliği 1 m olan koca bir kutu. İçine **1000 litre** su sığar: 1 m³ = 1000 litre",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-cizgi' x='40' y='6' width='110' height='30' rx='0'/><text class='c-yazi' x='95' y='26.5' font-size='14' text-anchor='middle'>1 litre</text><rect class='c-cizgi' x='150' y='6' width='130' height='30' rx='0'/><text class='c-yazi' x='215' y='26.5' font-size='14' text-anchor='middle'>1000 cm³</text><rect class='c-cizgi' x='40' y='36' width='110' height='30' rx='0'/><text class='c-yazi' x='95' y='56.5' font-size='14' text-anchor='middle'>1 m³</text><rect class='c-cizgi' x='150' y='36' width='130' height='30' rx='0'/><text class='c-yazi' x='215' y='56.5' font-size='14' text-anchor='middle'>1000 litre</text><rect class='c-cizgi' x='40' y='66' width='110' height='30' rx='0'/><text class='c-yazi' x='95' y='86.5' font-size='14' text-anchor='middle'>1 m</text><rect class='c-cizgi' x='150' y='66' width='130' height='30' rx='0'/><text class='c-yazi' x='215' y='86.5' font-size='14' text-anchor='middle'>100 cm</text><rect class='c-cizgi' x='40' y='96' width='110' height='30' rx='0'/><text class='c-yazi' x='95' y='116.5' font-size='14' text-anchor='middle'>1 cm</text><rect class='c-cizgi' x='150' y='96' width='130' height='30' rx='0'/><text class='c-yazi' x='215' y='116.5' font-size='14' text-anchor='middle'>10 mm</text></svg>"
+    },
+    {
+     "yaz": "m^{3}’ü litreye çevirmek için 1000 ile çarp.",
+     "satir": [
+      "3,2 m^{3}",
+      "3,2 × 1000 = 3200 litre"
+     ]
+    },
+    {
+     "yaz": "Çarpmadan önce bütün uzunluklar **aynı birimde** olmalı. Biri metre, öbürü santimetreyse çarpım bir şey anlatmaz."
+    },
+    {
+     "yaz": "Birlikte: taban alanı 3 m^{2}, su yüksekliği 50 cm. Kaç litre?",
+     "satir": [
+      "50 cm = 0,5 m",
+      "3 × 0,5 = 1,5 m^{3}",
+      "1,5 × 1000 = 1500 litre"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "4500 cm^{3} su kaç litredir?",
+    "sik": [
+     "45",
+     "4,5",
+     "450"
+    ],
+    "dogru": 1,
+    "neden": [
+     "100’e bölünmüş. 1 litre 1000 cm^{3} eder.",
+     null,
+     "10’a bölünmüş. 1 litre 1000 cm^{3} eder."
+    ],
+    "evet": "Evet: 4500 ÷ 1000 = 4,5."
+   },
+   "yine": [
+    {
+     "yaz": "Yarım litrelik şişe 500 cm³ alır, 1 litrelik şişe 1000. O zaman 3000 cm³ için kaç tane 1 litrelik şişe gerekir? Üç tane."
+    },
+    {
+     "yaz": "Yani içinde kaç tane 1000 var diye sorarsın."
+    }
+   ],
+   "soru2": {
+    "kok": "7250 cm^{3} su kaç litredir?",
+    "sik": [
+     "72,5",
+     "725",
+     "7,25"
+    ],
+    "dogru": 2,
+    "neden": [
+     "100’e bölünmüş. 1000’e böl, virgül üç adım sola.",
+     "10’a bölünmüş. 1000’e böl, virgül üç adım sola.",
+     null
+    ],
+    "evet": "Evet: 7250 ÷ 1000 = 7,25."
+   }
+  },
+  {
+   "bolum": "Cismi tanıyalım",
+   "baslik": "Kartondan üstü açık kutu",
+   "adim": [
+    {
+     "yaz": "Bir kartonun dört köşesinden eş kareler kes, kenarları yukarı kıvır. Üstü açık bir kutu olur.",
+     "sekil": "<svg viewBox='0 0 320 136'><rect class='c-dolu' x='16' y='18' width='150' height='100' rx='0'/><rect class='c-dolu2' x='16' y='18' width='25' height='25' rx='0'/><rect class='c-dolu2' x='16' y='93' width='25' height='25' rx='0'/><rect class='c-dolu2' x='141' y='18' width='25' height='25' rx='0'/><rect class='c-dolu2' x='141' y='93' width='25' height='25' rx='0'/><line class='s-ince c-cizgi' x1='41.0' y1='43.0' x2='141.0' y2='43.0' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='41.0' y1='93.0' x2='141.0' y2='93.0' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='41.0' y1='43.0' x2='41.0' y2='93.0' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='141.0' y1='43.0' x2='141.0' y2='93.0' stroke-dasharray='4 4'/><text class='c-yazi' x='91' y='73' font-size='13' text-anchor='middle'>20 × 10</text><text class='c-yazi' x='91' y='13' font-size='13' text-anchor='middle'>30</text><text class='c-yazi' x='28.5' y='35.5' font-size='13' text-anchor='middle'>5</text><path class='c-cizgi' d='M172.0 68.0 L194.0 68.0 M187.0 64.2 L194.0 68.0 L187.0 71.8'/><polygon class='c-dolu' points='222.4,96.4 304.4,96.4 304.4,75.9 222.4,75.9'/><polygon class='c-dolu' points='204.0,112.0 222.4,96.4 222.4,75.9 204.0,91.5'/><polygon class='c-dolu3' points='204.0,112.0 286.0,112.0 304.4,96.4 222.4,96.4'/><polygon class='c-dolu' points='286.0,112.0 304.4,96.4 304.4,75.9 286.0,91.5'/><polygon class='c-dolu' points='204.0,112.0 286.0,112.0 286.0,91.5 204.0,91.5'/><text class='c-yazi' x='245' y='128' font-size='13' text-anchor='middle'>20</text><text class='c-yazi' x='305.225' y='116.21' font-size='13' text-anchor='middle'>10</text><text class='c-yazi' x='197' y='106.75' font-size='13' text-anchor='middle'>5</text></svg>"
+    },
+    {
+     "yaz": "Sarı kareler gitti. Kıvrılan parçanın boyu, kesilen karenin kenarı kadar. Demek ki kutunun **yüksekliği 5 cm**."
+    },
+    {
+     "yaz": "Kutunun tabanını bulalım. Kare **iki uçtan da** kesildi.",
+     "satir": [
+      "uzun kenar: 30 − 5 − 5 = 20",
+      "kısa kenar: 20 − 5 − 5 = 10"
+     ]
+    },
+    {
+     "yaz": "Hacim artık bildiğin iş.",
+     "satir": [
+      "taban: 20 × 10 = 200",
+      "200 × 5 = 1000 cm^{3}",
+      "yani 1 litre"
+     ]
+    },
+    {
+     "yaz": "En sık yanlış, kareyi bir kez çıkarmaktır. Kartonun iki ucu var, **iki kez** çıkar."
+    }
+   ],
+   "soru": {
+    "kok": "40 cm’ye 30 cm kartonun köşelerinden 5 cm’lik kareler kesilip kutu yapılıyor. Hacmi kaç cm^{3} olur?",
+    "sik": [
+     "3000",
+     "4375",
+     "6000"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Kareler yalnız birer uçtan çıkarılmış: 35 ve 25. İki uçtan da çıkar.",
+     "Karton kesilmemiş gibi 40 ve 30 alınmış. Köşeler gitti."
+    ],
+    "evet": "Evet: 30 × 20 × 5 = 3000."
+   },
+   "yine": [
+    {
+     "yaz": "Kartonun uzun kenarı boyunca parmağını yürüt. Önce kesik köşe, sonra taban, sonra yine kesik köşe. Taban ortada kalan parçadır.",
+     "sekil": "<svg viewBox='0 0 320 76'><rect class='c-dolu' x='16' y='18' width='288' height='26' rx='0'/><rect class='c-dolu2' x='16' y='18' width='48' height='26' rx='0'/><rect class='c-dolu2' x='256' y='18' width='48' height='26' rx='0'/><text class='c-yazi' x='40' y='36' font-size='13' text-anchor='middle'>5</text><text class='c-yazi' x='160' y='36' font-size='13' text-anchor='middle'>taban: 20</text><text class='c-yazi' x='280' y='36' font-size='13' text-anchor='middle'>5</text><text class='c-yazi' x='160' y='66' font-size='13' text-anchor='middle'>kartonun kenarı: 30</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "50 cm’ye 40 cm kartonun köşelerinden 10 cm’lik kareler kesilip kutu yapılıyor. Hacmi kaç cm^{3} olur?",
+    "sik": [
+     "12 000",
+     "6000",
+     "20 000"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Kareler yalnız birer uçtan çıkarılmış: 40 ve 30. İki uçtan da çıkar.",
+     null,
+     "Karton kesilmemiş gibi 50 ve 40 alınmış. Köşeler gitti."
+    ],
+    "evet": "Evet: 30 × 20 × 10 = 6000."
+   }
+  },
+  {
+   "bolum": "Daire",
+   "baslik": "Yarıçap, çap ve çevre",
+   "adim": [
+    {
+     "yaz": "Silindire geçmeden daireyi tanıyalım, çünkü silindirin altı ve üstü dairedir."
+    },
+    {
+     "yaz": "Dairenin ortasındaki noktaya **merkez** denir. Merkezden kenara kadar olan yol **yarıçaptır**, r ile gösterilir. Merkezden geçip baştan başa giden yol **çaptır**.",
+     "sekil": "<svg viewBox='0 0 320 136'><circle class='c-dolu' cx='82.0' cy='64.0' r='52.0'/><line class='c-vurgu' x1='82' y1='64' x2='134' y2='64'/><circle class='c-dolu2' cx='82.0' cy='64.0' r='3.5'/><text class='s-hale2 c-yazi' x='108' y='56' font-size='13' text-anchor='middle'>yarıçap</text><text class='c-yazi' x='82' y='132' font-size='13' text-anchor='middle'>merkezden kenara</text><circle class='c-dolu' cx='238.0' cy='64.0' r='52.0'/><line class='c-vurgu' x1='186' y1='64' x2='290' y2='64'/><circle class='c-dolu2' cx='238.0' cy='64.0' r='3.5'/><text class='s-hale2 c-yazi' x='238' y='54' font-size='13' text-anchor='middle'>çap</text><text class='c-yazi' x='238' y='132' font-size='13' text-anchor='middle'>baştan başa</text></svg>"
+    },
+    {
+     "yaz": "Çap, iki yarıçaptır. Yarıçapı 5 cm ise çapı 10 cm. Çapı 8 cm ise yarıçapı 4 cm."
+    },
+    {
+     "yaz": "Bir tabağın kenarına ip sar, sonra ipi düz ser. İpin boyu **çevredir**. Çap bu ipe 3 kez sığar, biraz da artar.",
+     "sekil": "<svg viewBox='0 0 320 118'><circle class='c-dolu' cx='60.0' cy='36.0' r='26.0'/><line class='c-vurgu' x1='34' y1='36' x2='86' y2='36'/><text class='s-hale2 c-yazi' x='60' y='30' font-size='12' text-anchor='middle'>çap</text><line class='c-cizgi' x1='34' y1='92' x2='86' y2='92'/><line class='c-cizgi' x1='34' y1='88' x2='34' y2='96'/><line class='c-cizgi' x1='86' y1='88' x2='86' y2='96'/><text class='s-hale2 c-yazi' x='60' y='110' font-size='13' text-anchor='middle'>çap</text><line class='c-cizgi' x1='86' y1='92' x2='138' y2='92'/><line class='c-cizgi' x1='86' y1='88' x2='86' y2='96'/><line class='c-cizgi' x1='138' y1='88' x2='138' y2='96'/><text class='s-hale2 c-yazi' x='112' y='110' font-size='13' text-anchor='middle'>çap</text><line class='c-cizgi' x1='138' y1='92' x2='190' y2='92'/><line class='c-cizgi' x1='138' y1='88' x2='138' y2='96'/><line class='c-cizgi' x1='190' y1='88' x2='190' y2='96'/><text class='s-hale2 c-yazi' x='164' y='110' font-size='13' text-anchor='middle'>çap</text><line class='c-vurgu' x1='34' y1='76' x2='197.363' y2='76'/><line class='s-ince c-cizgi' x1='190.0' y1='92.0' x2='197.4' y2='92.0' stroke-dasharray='4 4'/><line class='c-cizgi' x1='197.363' y1='87' x2='197.363' y2='97'/><text class='c-yazi' x='205.363' y='80' font-size='12' text-anchor='start'>çevre, düz serildi</text><text class='c-yazi' x='205.363' y='97' font-size='12' text-anchor='start'>biraz artıyor</text></svg>"
+    },
+    {
+     "yaz": "Bu “üçten biraz fazla” sayıya **pi** denir, π diye yazılır. Aşağı yukarı 3,14’tür. Soru çoğu zaman “π yerine 3 alınız” der."
+    },
+    {
+     "yaz": "Yani çevre = **çap × π**. Çap 2 × r olduğu için 2 × π × r de aynıdır. Yarıçap 5 cm, π = 3 olsun.",
+     "satir": [
+      "çap: 2 × 5 = 10",
+      "çevre: 10 × 3 = 30 cm"
+     ]
+    },
+    {
+     "yaz": "Yarıçapı 3 cm olan iki kutu yan yana. Çevrelerine gergin bir ip sarılsın. İp uçlarda **yarım çember** döner, arada düz gider.",
+     "sekil": "<svg viewBox='0 0 320 108'><path class='c-vurgu' d='M100 24 L160 24 A30 30 0 0 1 160 84 L100 84 A30 30 0 0 1 100 24 Z'/><circle class='c-dolu' cx='100.0' cy='54.0' r='27.0'/><circle class='c-dolu' cx='160.0' cy='54.0' r='27.0'/><line class='s-ince c-cizgi' x1='100.0' y1='24.0' x2='100.0' y2='84.0' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='160.0' y1='24.0' x2='160.0' y2='84.0' stroke-dasharray='4 4'/><circle class='c-dolu2' cx='100.0' cy='54.0' r='2.5'/><circle class='c-dolu2' cx='160.0' cy='54.0' r='2.5'/><text class='c-yazi' x='130' y='16' font-size='13' text-anchor='middle'>düz: 6</text><text class='c-yazi' x='130' y='102' font-size='13' text-anchor='middle'>düz: 6</text><text class='c-yazi' x='64' y='20' font-size='12' text-anchor='end'>yarım</text><text class='c-yazi' x='196' y='20' font-size='12' text-anchor='start'>yarım</text><text class='c-yazi' x='248' y='58' font-size='13' text-anchor='middle'>yarıçap 3 cm</text></svg>"
+    },
+    {
+     "yaz": "İpin boyunu bulalım, π = 3.",
+     "satir": [
+      "iki yarım = bir tam çember: 6 × 3 = 18 cm",
+      "bir düz parça iki merkezin arası: 3 + 3 = 6",
+      "iki düz parça: 12 cm",
+      "ip: 18 + 12 = 30 cm"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Yarıçapı 4 cm olan dairenin çevresi kaç cm’dir? (π yerine 3 alınız.)",
+    "sik": [
+     "12",
+     "24",
+     "48"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Yarıçap ile 3 çarpılmış. Çevre için çap gerekir: 2 × 4.",
+     null,
+     "48, dairenin içini kaplayan alan olur. Çevre: çap × 3."
+    ],
+    "evet": "Evet: çap 8, 8 × 3 = 24."
+   },
+   "yine": [
+    {
+     "yaz": "Bisiklet tekerini düşün. Teker bir tam dönünce yerde çevresi kadar yol alır. Çapı 1 m ise yaklaşık 3 m gider."
+    },
+    {
+     "yaz": "Yarıçap 2 cm için:",
+     "satir": [
+      "önce çap: 2 + 2 = 4",
+      "üç çap boyu: 4 + 4 + 4 = 12 cm"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "**Çapı** 10 cm olan dairenin çevresi kaç cm’dir? (π yerine 3 alınız.)",
+    "sik": [
+     "60",
+     "15",
+     "30"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Çap bir daha ikiyle çarpılmış. 10 zaten çap.",
+     "Yarıçap ile 3 çarpılmış. Çevre çap × 3’tür.",
+     null
+    ],
+    "evet": "Evet: 10 × 3 = 30."
+   }
+  },
+  {
+   "bolum": "Daire",
+   "baslik": "Dairenin alanı",
+   "adim": [
+    {
+     "yaz": "Çevre, kenardaki ipin boyuydu. **Alan** ise dairenin içini kaplayan yer. Pizzanın kenarı çevre, üstündeki malzeme alandır."
+    },
+    {
+     "yaz": "Daireyi ince dilimlere böl, dilimleri bir ters bir düz yan yana diz. Neredeyse bir **dikdörtgen** çıkar.",
+     "sekil": "<svg viewBox='0 0 320 130'><path class='c-dolu2' d='M54 60 L98.0 60.0 A44 44 0 0 1 92.1 82.0 Z'/><path class='c-dolu' d='M54 60 L92.1 82.0 A44 44 0 0 1 76.0 98.1 Z'/><path class='c-dolu2' d='M54 60 L76.0 98.1 A44 44 0 0 1 54.0 104.0 Z'/><path class='c-dolu' d='M54 60 L54.0 104.0 A44 44 0 0 1 32.0 98.1 Z'/><path class='c-dolu2' d='M54 60 L32.0 98.1 A44 44 0 0 1 15.9 82.0 Z'/><path class='c-dolu' d='M54 60 L15.9 82.0 A44 44 0 0 1 10.0 60.0 Z'/><path class='c-dolu2' d='M54 60 L10.0 60.0 A44 44 0 0 1 15.9 38.0 Z'/><path class='c-dolu' d='M54 60 L15.9 38.0 A44 44 0 0 1 32.0 21.9 Z'/><path class='c-dolu2' d='M54 60 L32.0 21.9 A44 44 0 0 1 54.0 16.0 Z'/><path class='c-dolu' d='M54 60 L54.0 16.0 A44 44 0 0 1 76.0 21.9 Z'/><path class='c-dolu2' d='M54 60 L76.0 21.9 A44 44 0 0 1 92.1 38.0 Z'/><path class='c-dolu' d='M54 60 L92.1 38.0 A44 44 0 0 1 98.0 60.0 Z'/><path class='c-cizgi' d='M106.0 60.0 L128.0 60.0 M121.0 56.2 L128.0 60.0 L121.0 63.8'/><path class='c-dolu2' d='M152.0 38.7 L140.6 81.3 A44 44 0 0 0 163.4 81.3 Z'/><path class='c-dolu' d='M163.4 81.3 L152.0 38.7 A44 44 0 0 1 174.8 38.7 Z'/><path class='c-dolu2' d='M174.8 38.7 L163.4 81.3 A44 44 0 0 0 186.2 81.3 Z'/><path class='c-dolu' d='M186.2 81.3 L174.8 38.7 A44 44 0 0 1 197.6 38.7 Z'/><path class='c-dolu2' d='M197.6 38.7 L186.2 81.3 A44 44 0 0 0 208.9 81.3 Z'/><path class='c-dolu' d='M208.9 81.3 L197.6 38.7 A44 44 0 0 1 220.3 38.7 Z'/><path class='c-dolu2' d='M220.3 38.7 L208.9 81.3 A44 44 0 0 0 231.7 81.3 Z'/><path class='c-dolu' d='M231.7 81.3 L220.3 38.7 A44 44 0 0 1 243.1 38.7 Z'/><path class='c-dolu2' d='M243.1 38.7 L231.7 81.3 A44 44 0 0 0 254.5 81.3 Z'/><path class='c-dolu' d='M254.5 81.3 L243.1 38.7 A44 44 0 0 1 265.9 38.7 Z'/><path class='c-dolu2' d='M265.9 38.7 L254.5 81.3 A44 44 0 0 0 277.3 81.3 Z'/><path class='c-dolu' d='M277.3 81.3 L265.9 38.7 A44 44 0 0 1 288.7 38.7 Z'/><text class='c-yazi' x='214.634' y='102' font-size='13' text-anchor='middle'>çevrenin yarısı: π × r</text><text class='c-yazi' x='292.656' y='65' font-size='14' text-anchor='start'>r</text><text class='c-yazi' x='54' y='124' font-size='13' text-anchor='middle'>12 dilim</text></svg>"
+    },
+    {
+     "yaz": "Bu dikdörtgenin alanı, dairenin alanıdır.",
+     "satir": [
+      "boyu: çevrenin yarısı, π × r",
+      "eni: yarıçap, r",
+      "alan: π × r × r"
+     ]
+    },
+    {
+     "yaz": "r × r kısaca r² yazılır, “r’nin karesi” denir. Dairenin alanı: **π × r²**"
+    },
+    {
+     "yaz": "Birlikte: yarıçap 5 cm, π = 3.",
+     "satir": [
+      "önce karesi: 5 × 5 = 25",
+      "3 × 25 = 75 cm^{2}"
+     ]
+    },
+    {
+     "yaz": "r² demek r × 2 demek **değildir**. 5² = 25, 10 değil. Çap verilmişse de önce ikiye böl, sonra karesini al."
+    }
+   ],
+   "soru": {
+    "kok": "Yarıçapı 4 cm olan dairenin alanı kaç cm^{2} olur? (π yerine 3 alınız.)",
+    "sik": [
+     "48",
+     "24",
+     "144"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "4’ün karesi yerine 4 × 2 alınmış. 4 × 4 yap.",
+     "3 de karelenmiş. Yalnız yarıçapın karesi alınır."
+    ],
+    "evet": "Evet: 4 × 4 = 16, 3 × 16 = 48."
+   },
+   "yine": [
+    {
+     "yaz": "Dairenin yanına kenarı r olan bir kare çiz. Bu kareden yaklaşık 3 tane, dairenin içini doldurur.",
+     "sekil": "<svg viewBox='0 0 320 118'><circle class='c-dolu' cx='62.0' cy='60.0' r='44.0'/><line class='c-vurgu' x1='62' y1='60' x2='106' y2='60'/><text class='s-hale2 c-yazi' x='84' y='54' font-size='13' text-anchor='middle'>r</text><rect class='c-dolu2' x='160' y='38' width='44' height='44' rx='0'/><rect class='c-dolu2' x='208' y='38' width='44' height='44' rx='0'/><rect class='c-dolu2' x='256' y='38' width='44' height='44' rx='0'/><text class='c-yazi' x='182' y='30' font-size='13' text-anchor='middle'>r</text><text class='c-yazi' x='150' y='65' font-size='13' text-anchor='middle'>r</text><text class='c-yazi' x='230' y='106' font-size='13' text-anchor='middle'>3 kare: 3 × r × r</text></svg>"
+    },
+    {
+     "yaz": "r = 2 için:",
+     "satir": [
+      "bir kare: 2 × 2 = 4",
+      "üç kare: 12 cm^{2}"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "**Çapı** 6 cm olan dairenin alanı kaç cm^{2} olur? (π yerine 3 alınız.)",
+    "sik": [
+     "108",
+     "27",
+     "18"
+    ],
+    "dogru": 1,
+    "neden": [
+     "6’nın karesi alınmış. 6 çaptır, önce yarıçapı bul.",
+     null,
+     "18, dairenin çevresi. Alan için yarıçapın karesini al."
+    ],
+    "evet": "Evet: r = 3, 3 × 3 × 3 = 27."
+   }
+  },
+  {
+   "bolum": "Silindir",
+   "baslik": "Silindiri tanıyalım",
+   "adim": [
+    {
+     "yaz": "Konserve kutusu, pil, su borusu, mum… Altı ve üstü eş daire, yanı kıvrık olan bu cisme **silindir** denir.",
+     "sekil": "<svg viewBox='0 0 320 166'><path class='c-dolu' d='M68.0 34.0 L68.0 130.0 A52.0 14.6 0 0 0 172.0 130.0 L172.0 34.0 Z'/><path class='s-ince2 c-cizgi' d='M68.0 130.0 A52.0 14.6 0 0 1 172.0 130.0' stroke-dasharray='4 4'/><ellipse class='c-dolu2' cx='120.0' cy='34.0' rx='52.0' ry='14.6'/><line class='c-vurgu' x1='120' y1='34' x2='172' y2='34'/><text class='s-hale2 c-yazi' x='146' y='30' font-size='14' text-anchor='middle'>r</text><text class='c-yazi' x='120' y='14' font-size='13' text-anchor='middle'>üst taban: daire</text><line class='c-cizgi' x1='192' y1='34' x2='192' y2='130'/><line class='c-cizgi' x1='196' y1='34' x2='188' y2='34'/><line class='c-cizgi' x1='196' y1='130' x2='188' y2='130'/><text class='s-hale2 c-yazi' x='204' y='87' font-size='14' text-anchor='middle'>h</text><text class='c-yazi' x='214' y='80' font-size='13' text-anchor='start'>yükseklik</text><text class='s-hale2 c-yazi' x='120' y='92' font-size='13' text-anchor='middle'>yan yüz</text><text class='c-yazi' x='120' y='162' font-size='13' text-anchor='middle'>alt taban: eş daire</text></svg>"
+    },
+    {
+     "yaz": "Alttaki ve üstteki dairelere **taban** denir. İkisi birbirine eştir. Taban dairesinin yarıçapı, silindirin yarıçapıdır."
+    },
+    {
+     "yaz": "İki taban arasındaki dik uzaklık **yüksekliktir**, h ile gösterilir. Yandaki kıvrık yere **yan yüz** denir."
+    },
+    {
+     "yaz": "Bir konserve kutusunun ağzı baştan başa 10 cm, boyu 12 cm. Ölçülerini yazalım.",
+     "satir": [
+      "ağız baştan başa: çap 10",
+      "yarıçap: 10 ÷ 2 = 5",
+      "yükseklik: 12"
+     ]
+    },
+    {
+     "yaz": "Silindir yan yatmış olabilir. Yatan bir boruda yükseklik, borunun **boyudur**. İki daire arasını ölç.",
+     "sekil": "<svg viewBox='0 0 320 94'><path class='c-dolu' d='M70 22 L250 22 A9 26 0 0 1 250 74 L70 74 Z'/><ellipse class='c-dolu2' cx='70' cy='48' rx='9' ry='26'/><path class='c-cizgi' d='M120.0 48.0 L78.0 48.0 M85.0 51.8 L78.0 48.0 L85.0 44.2'/><path class='c-cizgi' d='M200.0 48.0 L256.0 48.0 M249.0 44.2 L256.0 48.0 L249.0 51.8'/><text class='s-hale2 c-yazi' x='160' y='53' font-size='13' text-anchor='middle'>yükseklik</text><line class='c-vurgu' x1='70' y1='48' x2='70' y2='22'/><text class='c-yazi' x='54' y='38' font-size='14' text-anchor='middle'>r</text></svg>"
+    }
+   ],
+   "soru": {
+    "kok": "Bir kutunun ağzı baştan başa 8 cm, boyu 11 cm. Yarıçapı ve yüksekliği kaçtır?",
+    "sik": [
+     "r = 8, h = 11",
+     "r = 11, h = 4",
+     "r = 4, h = 11"
+    ],
+    "dogru": 2,
+    "neden": [
+     "8, ağzın baştan başa ölçüsü, yani çap. Yarıçap onun yarısı.",
+     "Yerler karışmış. Yükseklik, iki taban arasıdır.",
+     null
+    ],
+    "evet": "Evet: çap 8, yarıçap 4, boy 11."
+   },
+   "yine": [
+    {
+     "yaz": "Kutunun üstünden bak, bir daire görürsün: r oradan gelir. Yandan bak, boyunu görürsün: h oradan gelir.",
+     "sekil": "<svg viewBox='0 0 320 120'><circle class='c-dolu2' cx='84.0' cy='50.0' r='36.0'/><line class='c-vurgu' x1='84' y1='50' x2='120' y2='50'/><text class='s-hale2 c-yazi' x='102' y='45' font-size='13' text-anchor='middle'>r</text><text class='c-yazi' x='84' y='112' font-size='13' text-anchor='middle'>üstten</text><rect class='c-dolu' x='200' y='14' width='72' height='76' rx='0'/><line class='c-cizgi' x1='290' y1='14' x2='290' y2='90'/><line class='c-cizgi' x1='294' y1='14' x2='286' y2='14'/><line class='c-cizgi' x1='294' y1='90' x2='286' y2='90'/><text class='s-hale2 c-yazi' x='302' y='57' font-size='14' text-anchor='middle'>h</text><text class='c-yazi' x='236' y='112' font-size='13' text-anchor='middle'>yandan</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Çapı 14 cm, boyu 5 cm olan silindirin yarıçapı ve yüksekliği kaçtır?",
+    "sik": [
+     "r = 7, h = 5",
+     "r = 14, h = 5",
+     "r = 5, h = 7"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "14 çap. Yarıçap onun yarısı.",
+     "Yerler karışmış. Boy, iki taban arasıdır: h."
+    ],
+    "evet": "Evet: 14 ÷ 2 = 7, boy 5."
+   }
+  },
+  {
+   "bolum": "Silindir",
+   "baslik": "Silindirin açınımı",
+   "adim": [
+    {
+     "yaz": "Konserve kutusunun etiketini boydan boya kes ve sök. Kıvrık duran kâğıt düzleşince ne oldu? **Dikdörtgen**.",
+     "sekil": "<svg viewBox='0 0 320 118'><path class='c-dolu' d='M14.0 26.0 L14.0 88.0 A20.0 5.6 0 0 0 54.0 88.0 L54.0 26.0 Z'/><path class='s-ince2 c-cizgi' d='M14.0 88.0 A20.0 5.6 0 0 1 54.0 88.0' stroke-dasharray='4 4'/><ellipse class='c-dolu2' cx='34.0' cy='26.0' rx='20.0' ry='5.6'/><path class='c-dolu3' d='M14 38 L14 76 A20 5.6 0 0 0 54 76 L54 38 A20 5.6 0 0 1 14 38 Z'/><path class='c-dolu' d='M92.0 26.0 L92.0 88.0 A20.0 5.6 0 0 0 132.0 88.0 L132.0 26.0 Z'/><path class='s-ince2 c-cizgi' d='M92.0 88.0 A20.0 5.6 0 0 1 132.0 88.0' stroke-dasharray='4 4'/><ellipse class='c-dolu2' cx='112.0' cy='26.0' rx='20.0' ry='5.6'/><path class='c-dolu3' d='M92 38 L92 76 A20 5.6 0 0 0 112 81.6 L156 81.6 L156 43.6 L112 43.6 A20 5.6 0 0 1 92 38 Z'/><rect class='c-dolu3' x='182' y='40' width='125.664' height='38' rx='0'/><text class='c-yazi' x='34' y='112' font-size='13' text-anchor='middle'>sarılı</text><text class='c-yazi' x='120' y='112' font-size='13' text-anchor='middle'>açılıyor</text><text class='c-yazi' x='245' y='112' font-size='13' text-anchor='middle'>düz dikdörtgen</text></svg>"
+    },
+    {
+     "yaz": "Demek ki yan yüz aslında kıvrılmış bir dikdörtgen. Altını ve üstünü de ayırırsan açınım tamam: 1 dikdörtgen, 2 eş daire.",
+     "sekil": "<svg viewBox='0 0 320 193'><circle class='c-dolu2' cx='224.0' cy='46.0' r='26.0'/><circle class='c-dolu2' cx='224.0' cy='163.0' r='26.0'/><rect class='c-dolu3' x='146' y='72' width='156' height='65' rx='0'/><path class='c-dolu3' d='M12.0 72.0 L12.0 137.0 A26.0 7.3 0 0 0 64.0 137.0 L64.0 72.0 Z'/><path class='s-ince2 c-cizgi' d='M12.0 137.0 A26.0 7.3 0 0 1 64.0 137.0' stroke-dasharray='4 4'/><ellipse class='c-dolu2' cx='38.0' cy='72.0' rx='26.0' ry='7.3'/><path class='c-cizgi' d='M74.0 104.5 L136.0 104.5 M129.0 100.7 L136.0 104.5 L129.0 108.3'/><text class='s-hale2 c-yazi' x='224' y='109.5' font-size='13' text-anchor='middle'>yan yüz</text><text class='c-yazi' x='224' y='50' font-size='13' text-anchor='middle'>taban</text><text class='c-yazi' x='224' y='167' font-size='13' text-anchor='middle'>taban</text></svg>"
+    },
+    {
+     "yaz": "Dikdörtgenin bir kenarı silindirin **yüksekliğidir**. Peki öbür kenarı? O kenar dairenin etrafını tam bir tur sarıyordu."
+    },
+    {
+     "yaz": "Öyleyse öbür kenar **tabanın çevresidir**: 2 × π × r. Çap değil, yarıçap değil, çevre.",
+     "sekil": "<svg viewBox='0 0 320 193'><circle class='c-dolu2' cx='224.0' cy='46.0' r='26.0'/><circle class='c-dolu2' cx='224.0' cy='163.0' r='26.0'/><rect class='c-dolu3' x='146' y='72' width='156' height='65' rx='0'/><path class='c-dolu3' d='M12.0 72.0 L12.0 137.0 A26.0 7.3 0 0 0 64.0 137.0 L64.0 72.0 Z'/><path class='s-ince2 c-cizgi' d='M12.0 137.0 A26.0 7.3 0 0 1 64.0 137.0' stroke-dasharray='4 4'/><ellipse class='c-dolu2' cx='38.0' cy='72.0' rx='26.0' ry='7.3'/><path class='c-cizgi' d='M74.0 104.5 L136.0 104.5 M129.0 100.7 L136.0 104.5 L129.0 108.3'/><text class='s-hale2 c-yazi' x='224' y='129' font-size='13' text-anchor='middle'>tabanın çevresi</text><line class='c-cizgi' x1='158' y1='75' x2='158' y2='134'/><line class='c-cizgi' x1='162' y1='75' x2='154' y2='75'/><line class='c-cizgi' x1='162' y1='134' x2='154' y2='134'/><text class='s-hale2 c-yazi' x='169' y='109.5' font-size='14' text-anchor='middle'>h</text><line class='c-vurgu' x1='224' y1='46' x2='250' y2='46'/><text class='s-hale2 c-yazi' x='237' y='41' font-size='13' text-anchor='middle'>r</text></svg>"
+    },
+    {
+     "yaz": "Birlikte: r = 2, h = 5, π = 3. Yan yüz nasıl bir dikdörtgen?",
+     "satir": [
+      "çevre: 2 × 3 × 2 = 12",
+      "yükseklik: 5",
+      "12 cm’ye 5 cm bir dikdörtgen"
+     ]
+    },
+    {
+     "yaz": "Bir açınımın doğru olup olmadığına bakarken iki şeyi dene: iki daire eş mi, dikdörtgenin sarılan kenarı dairenin çevresi kadar mı?"
+    }
+   ],
+   "soru": {
+    "kok": "r = 3 cm, h = 10 cm olan silindirin yan yüzü açılınca nasıl bir dikdörtgen olur? (π yerine 3 alınız.)",
+    "sik": [
+     "6 cm’ye 10 cm",
+     "18 cm’ye 10 cm",
+     "9 cm’ye 10 cm"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Kenar çap alınmış. Kâğıt daireyi baştan başa geçmiyor, etrafını sarıyor.",
+     null,
+     "Yarım tur alınmış. Kâğıt tam bir tur sarar: 2 × 3 × 3."
+    ],
+    "evet": "Evet: çevre 18, yükseklik 10."
+   },
+   "yine": [
+    {
+     "yaz": "Bileğine bir şerit sar, ucunu işaretle, sonra aç. Şeridin boyu bileğinin kalınlığı değil, **etrafıdır**."
+    },
+    {
+     "yaz": "r = 1, h = 4 için:",
+     "satir": [
+      "etrafı: 2 × 3 × 1 = 6",
+      "boyu: 4",
+      "6’ya 4 bir dikdörtgen"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "**Çapı** 6 cm, yüksekliği 9 cm olan silindirin yan yüzü nasıl bir dikdörtgendir? (π yerine 3 alınız.)",
+    "sik": [
+     "36 cm’ye 9 cm",
+     "6 cm’ye 9 cm",
+     "18 cm’ye 9 cm"
+    ],
+    "dogru": 2,
+    "neden": [
+     "6 yarıçap sanılmış. 6 zaten çap, 3 ile çarp.",
+     "Kenar çap alınmış. Daireyi saran kenar çevredir.",
+     null
+    ],
+    "evet": "Evet: 6 × 3 = 18, yükseklik 9."
+   }
+  },
+  {
+   "bolum": "Silindir",
+   "baslik": "Yan yüzün alanı",
+   "adim": [
+    {
+     "yaz": "Yan yüz açılınca dikdörtgen oluyordu. Dikdörtgenin alanını biliyorsun: iki kenarını çarp."
+    },
+    {
+     "yaz": "r = 2, h = 5, π = 3 için yapalım.",
+     "satir": [
+      "çevre: 2 × 3 × 2 = 12",
+      "12 × 5 = 60 cm^{2}"
+     ],
+     "sekil": "<svg viewBox='0 0 320 108'><rect class='c-dolu3' x='76' y='10' width='168' height='70' rx='0'/><text class='c-yazi' x='160' y='50' font-size='15' text-anchor='middle'>60 cm²</text><text class='c-yazi' x='160' y='100' font-size='13' text-anchor='middle'>çevre: 12</text><text class='c-yazi' x='58' y='50' font-size='13' text-anchor='middle'>h: 5</text></svg>"
+    },
+    {
+     "yaz": "Demek ki yan yüz alanı = **çevre × yükseklik**. Harflerle 2 × π × r × h yazılır. Harfleri ezberleme, etiketi hatırla."
+    },
+    {
+     "yaz": "Etiketin yapışması için bir ucu öbürünün üstüne biner. Soruda “1 cm biniyor” yazıyorsa etiket çevreden **1 cm uzun** kesilir.",
+     "sekil": "<svg viewBox='0 0 320 116'><rect class='c-dolu3' x='30' y='22' width='252' height='67' rx='0'/><rect class='c-dolu2' x='282' y='22' width='8.4' height='67' rx='0'/><text class='c-yazi' x='156' y='60' font-size='13' text-anchor='middle'>çevre: 30</text><text class='c-yazi' x='286' y='16' font-size='13' text-anchor='middle'>1</text><text class='c-yazi' x='20' y='60' font-size='13' text-anchor='middle'>8</text><text class='c-yazi' x='160' y='110' font-size='13' text-anchor='middle'>kesilen boy: 31</text></svg>"
+    },
+    {
+     "yaz": "Birlikte: r = 5, h = 8, uçlar 1 cm biniyor.",
+     "satir": [
+      "çevre: 2 × 3 × 5 = 30",
+      "etiketin boyu: 30 + 1 = 31",
+      "alan: 31 × 8 = 248 cm^{2}"
+     ]
+    },
+    {
+     "yaz": "Biniş yalnız sarılan kenara eklenir. Yüksekliğe ekleme."
+    }
+   ],
+   "soru": {
+    "kok": "r = 4 cm, h = 5 cm olan silindirin yan yüz alanı kaç cm^{2} olur? (π yerine 3 alınız.)",
+    "sik": [
+     "120",
+     "60",
+     "240"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Çevre yerine 3 × 4 alınmış. Tam tur 2 × 3 × 4.",
+     "Çevre yerine taban alanı 48 ile çarpılmış. Sarılan kenar çevredir."
+    ],
+    "evet": "Evet: çevre 24, 24 × 5 = 120."
+   },
+   "yine": [
+    {
+     "yaz": "Etiketi masaya düz yaydığını düşün. Cetvelle iki kenarını ölç: biri kutunun boyu, öbürü kutunun etrafı. İkisini çarp."
+    },
+    {
+     "yaz": "r = 1, h = 10 için:",
+     "satir": [
+      "etrafı: 6",
+      "6 × 10 = 60 cm^{2}"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "r = 3 cm, h = 4 cm olan silindirin yan yüz alanı kaç cm^{2} olur? (π yerine 3 alınız.)",
+    "sik": [
+     "36",
+     "108",
+     "72"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Çevre yerine 3 × 3 alınmış. Tam tur 2 × 3 × 3.",
+     "Çevre yerine taban alanı 27 ile çarpılmış. Sarılan kenar çevredir.",
+     null
+    ],
+    "evet": "Evet: çevre 18, 18 × 4 = 72."
+   }
+  },
+  {
+   "bolum": "Silindir",
+   "baslik": "Kapalı silindirin yüzey alanı",
+   "adim": [
+    {
+     "yaz": "Bütün silindiri kaplayacaksan açınımdaki **üç parçayı** toplarsın: bir dikdörtgen, iki daire.",
+     "sekil": "<svg viewBox='0 0 320 104'><rect class='c-dolu3' x='12' y='20' width='132' height='54' rx='0'/><text class='c-yazi' x='78' y='44' font-size='13' text-anchor='middle'>yan yüz</text><text class='c-yazi' x='78' y='62' font-size='13' text-anchor='middle'>çevre × h</text><text class='c-yazi' x='162' y='54' font-size='20' text-anchor='middle'>+</text><circle class='c-dolu2' cx='204.0' cy='47.0' r='27.0'/><text class='c-yazi' x='204' y='52' font-size='12' text-anchor='middle'>taban</text><text class='c-yazi' x='242' y='54' font-size='20' text-anchor='middle'>+</text><circle class='c-dolu2' cx='284.0' cy='47.0' r='27.0'/><text class='c-yazi' x='284' y='52' font-size='12' text-anchor='middle'>taban</text><text class='c-yazi' x='78' y='96' font-size='13' text-anchor='middle'>dikdörtgen</text><text class='c-yazi' x='244' y='96' font-size='13' text-anchor='middle'>iki eş daire</text></svg>"
+    },
+    {
+     "yaz": "Birlikte: r = 3, h = 10, π = 3. Önce yan yüz.",
+     "satir": [
+      "çevre: 2 × 3 × 3 = 18",
+      "18 × 10 = 180"
+     ]
+    },
+    {
+     "yaz": "Sonra bir taban.",
+     "satir": [
+      "3 × 3 × 3 = 27",
+      "iki taban: 27 + 27 = 54"
+     ]
+    },
+    {
+     "yaz": "Topla.",
+     "satir": [
+      "180 + 54",
+      "234 cm^{2}"
+     ]
+    },
+    {
+     "yaz": "Çevrede 2 × 3 × r, alanda 3 × r × r var. Karışmasın diye yanlarına “çevre” ve “taban” yaz."
+    },
+    {
+     "yaz": "En sık yanlış, tabanı bir kez eklemektir. Kapalı kutunun **altı da üstü de** var."
+    }
+   ],
+   "soru": {
+    "kok": "r = 2 cm, h = 5 cm olan **kapalı** silindirin yüzey alanı kaç cm^{2} olur? (π yerine 3 alınız.)",
+    "sik": [
+     "72",
+     "84",
+     "60"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Bir taban eklenmiş. Kapalı kutuda alt da üst de var.",
+     null,
+     "Yalnız yan yüz. İki tabanı da ekle."
+    ],
+    "evet": "Evet: 60 + 12 + 12 = 84."
+   },
+   "yine": [
+    {
+     "yaz": "Kutuya elbise dikiyorsun. Gövdesine bir kumaş, altına bir yuvarlak, üstüne bir yuvarlak kes. Üç parçanın alanını topla."
+    },
+    {
+     "yaz": "r = 1, h = 4 için:",
+     "satir": [
+      "gövde: 6 × 4 = 24",
+      "bir yuvarlak: 3 × 1 × 1 = 3",
+      "24 + 3 + 3 = 30"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "r = 1 cm, h = 10 cm olan **kapalı** silindirin yüzey alanı kaç cm^{2} olur? (π yerine 3 alınız.)",
+    "sik": [
+     "63",
+     "60",
+     "66"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Bir taban eklenmiş. Altı da üstü de say.",
+     "Yalnız yan yüz. İki tabanı da ekle.",
+     null
+    ],
+    "evet": "Evet: 60 + 3 + 3 = 66."
+   }
+  },
+  {
+   "bolum": "Silindir",
+   "baslik": "Kapağı var mı, açık mı?",
+   "adim": [
+    {
+     "yaz": "Her soruda iki taban toplanmaz. Önce sor: **hangi yüzler kaplanıyor?**",
+     "sekil": "<svg viewBox='0 0 320 144'><path class='c-dolu3' d='M22.0 26.0 L22.0 90.0 A30.0 8.4 0 0 0 82.0 90.0 L82.0 26.0 Z'/><path class='s-ince2 c-cizgi' d='M22.0 90.0 A30.0 8.4 0 0 1 82.0 90.0' stroke-dasharray='4 4'/><ellipse class='c-dolu2' cx='52.0' cy='26.0' rx='30.0' ry='8.4'/><text class='c-yazi' x='52' y='120' font-size='13' text-anchor='middle'>kapaklı</text><text class='c-yazi' x='52' y='137' font-size='12' text-anchor='middle'>yan + 2 taban</text><path class='c-dolu3' d='M130.0 26.0 L130.0 90.0 A30.0 8.4 0 0 0 190.0 90.0 L190.0 26.0 Z'/><path class='s-ince2 c-cizgi' d='M130.0 90.0 A30.0 8.4 0 0 1 190.0 90.0' stroke-dasharray='4 4'/><ellipse class='c-dolu3' cx='160.0' cy='26.0' rx='30.0' ry='8.4'/><ellipse cx='160' cy='26' rx='30' ry='8.4' class='s-yuzey c-cizgi'/><text class='c-yazi' x='160' y='120' font-size='13' text-anchor='middle'>üstü açık</text><text class='c-yazi' x='160' y='137' font-size='12' text-anchor='middle'>yan + 1 taban</text><path class='c-dolu3' d='M238.0 26.0 L238.0 90.0 A30.0 8.4 0 0 0 298.0 90.0 L298.0 26.0 Z'/><ellipse class='c-dolu3' cx='268.0' cy='26.0' rx='30.0' ry='8.4'/><ellipse cx='268' cy='26' rx='30' ry='8.4' class='s-yuzey c-cizgi'/><text class='c-yazi' x='268' y='120' font-size='13' text-anchor='middle'>boru, etiket</text><text class='c-yazi' x='268' y='137' font-size='12' text-anchor='middle'>yalnız yan</text></svg>"
+    },
+    {
+     "yaz": "Saksının, bardağın, kovanın üstü açıktır: yan yüz + **1 taban**. Etikette ve iki ucu açık boruda taban yoktur: yalnız yan yüz."
+    },
+    {
+     "yaz": "Birlikte: üstü açık kova, r = 10, h = 20, π = 3.",
+     "satir": [
+      "yan yüz: 60 × 20 = 1200",
+      "alt taban: 3 × 10 × 10 = 300",
+      "toplam: 1500 cm^{2}"
+     ]
+    },
+    {
+     "yaz": "Cisim **kesilirse** yeni yüzler çıkar. Bir kütüğü ortadan boyuna yar. Kesilen yer düz bir dikdörtgendir: eni çap, boyu yükseklik.",
+     "sekil": "<svg viewBox='0 0 320 148'><path class='c-dolu' d='M20.0 30.0 L20.0 122.0 A28.0 7.8 0 0 0 76.0 122.0 L76.0 30.0 Z'/><path class='s-ince2 c-cizgi' d='M20.0 122.0 A28.0 7.8 0 0 1 76.0 122.0' stroke-dasharray='4 4'/><ellipse class='c-dolu2' cx='48.0' cy='30.0' rx='28.0' ry='7.8'/><line class='s-ince c-cizgi' x1='20.0' y1='30.0' x2='76.0' y2='30.0' stroke-dasharray='4 4'/><path class='c-cizgi' d='M92.0 76.0 L118.0 76.0 M111.0 72.2 L118.0 76.0 L111.0 79.8'/><path class='c-dolu2' d='M136 30 A28 7.8 0 0 1 192 30 Z'/><rect class='c-dolu3' x='136' y='30' width='56' height='92' rx='0'/><text class='s-hale2 c-yazi' x='164' y='76' font-size='12' text-anchor='middle'>kesim</text><text class='s-hale2 c-yazi' x='164' y='91' font-size='12' text-anchor='middle'>yüzü</text><text class='c-yazi' x='208' y='54' font-size='13' text-anchor='start'>eni: çap</text><text class='c-yazi' x='208' y='76' font-size='13' text-anchor='start'>boyu: yükseklik</text><text class='c-yazi' x='208' y='98' font-size='13' text-anchor='start'>iki parçada</text><text class='c-yazi' x='208' y='114' font-size='13' text-anchor='start'>iki tane</text></svg>"
+    },
+    {
+     "yaz": "r = 5, h = 20 kütük boyuna ikiye yarıldı. Boyanacak yer ne kadar arttı?",
+     "satir": [
+      "bir kesim yüzü: 10 × 20 = 200",
+      "iki parçada iki tane: 400 cm^{2}"
+     ]
+    },
+    {
+     "yaz": "Kesilince eski yüzler kaybolmaz, yalnız ikiye bölünür. Toplama eski yüzey alanını da yaz."
+    }
+   ],
+   "soru": {
+    "kok": "Üstü açık bir bardakta r = 5 cm, h = 10 cm. Dış yüzü ve altı boyanıyor. Boyanan alan kaç cm^{2} olur? (π yerine 3 alınız.)",
+    "sik": [
+     "375",
+     "450",
+     "300"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "İki taban eklenmiş. Bardağın üstü açık, orada yüz yok.",
+     "Yalnız yan yüz. Alt taban da boyanıyor."
+    ],
+    "evet": "Evet: 300 + 75 = 375."
+   },
+   "yine": [
+    {
+     "yaz": "Bardağı eline al, boya fırçasını gezdir. Yanı boyadın. Altını çevirip boyadın. Üste gelince fırça boşluğa düştü, orada bir şey yok."
+    }
+   ],
+   "soru2": {
+    "kok": "Üstü açık bir kovada r = 2 cm, h = 10 cm. Dış yüzü ve altı boyanıyor. Boyanan alan kaç cm^{2} olur? (π yerine 3 alınız.)",
+    "sik": [
+     "144",
+     "120",
+     "132"
+    ],
+    "dogru": 2,
+    "neden": [
+     "İki taban eklenmiş. Kovanın üstü açık.",
+     "Yalnız yan yüz. Alt taban da boyanıyor.",
+     null
+    ],
+    "evet": "Evet: 120 + 12 = 132."
+   }
+  },
+  {
+   "bolum": "Silindir",
+   "baslik": "Silindirin hacmi",
+   "adim": [
+    {
+     "yaz": "Bozuk paraları üst üste diz. Paralar eş dairelerdir, yığın bir silindir olur.",
+     "sekil": "<svg viewBox='0 0 320 158'><path class='c-dolu' d='M26.0 108.0 L26.0 122.0 A44.0 12.3 0 0 0 114.0 122.0 L114.0 108.0 Z'/><ellipse class='c-dolu2' cx='70.0' cy='108.0' rx='44.0' ry='12.3'/><path class='c-dolu' d='M26.0 92.0 L26.0 106.0 A44.0 12.3 0 0 0 114.0 106.0 L114.0 92.0 Z'/><ellipse class='c-dolu2' cx='70.0' cy='92.0' rx='44.0' ry='12.3'/><path class='c-dolu' d='M26.0 76.0 L26.0 90.0 A44.0 12.3 0 0 0 114.0 90.0 L114.0 76.0 Z'/><ellipse class='c-dolu2' cx='70.0' cy='76.0' rx='44.0' ry='12.3'/><path class='c-dolu' d='M26.0 60.0 L26.0 74.0 A44.0 12.3 0 0 0 114.0 74.0 L114.0 60.0 Z'/><ellipse class='c-dolu2' cx='70.0' cy='60.0' rx='44.0' ry='12.3'/><path class='c-dolu' d='M26.0 44.0 L26.0 58.0 A44.0 12.3 0 0 0 114.0 58.0 L114.0 44.0 Z'/><ellipse class='c-dolu2' cx='70.0' cy='44.0' rx='44.0' ry='12.3'/><path class='c-dolu' d='M26.0 28.0 L26.0 42.0 A44.0 12.3 0 0 0 114.0 42.0 L114.0 28.0 Z'/><ellipse class='c-dolu2' cx='70.0' cy='28.0' rx='44.0' ry='12.3'/><path class='c-dolu' d='M192.0 28.0 L192.0 122.0 A44.0 12.3 0 0 0 280.0 122.0 L280.0 28.0 Z'/><path class='s-ince2 c-cizgi' d='M192.0 122.0 A44.0 12.3 0 0 1 280.0 122.0' stroke-dasharray='4 4'/><ellipse class='c-dolu2' cx='236.0' cy='28.0' rx='44.0' ry='12.3'/><text class='c-yazi' x='70' y='152' font-size='13' text-anchor='middle'>eş daireler üst üste</text><text class='c-yazi' x='236' y='152' font-size='13' text-anchor='middle'>silindir</text><path class='c-cizgi' d='M130.0 74.0 L176.0 74.0 M169.0 70.2 L176.0 74.0 L169.0 77.8'/><line class='c-vurgu' x1='236' y1='28' x2='280' y2='28'/><text class='s-hale2 c-yazi' x='258' y='24' font-size='13' text-anchor='middle'>r</text><line class='c-cizgi' x1='292' y1='28' x2='292' y2='122'/><line class='c-cizgi' x1='296' y1='28' x2='288' y2='28'/><line class='c-cizgi' x1='296' y1='122' x2='288' y2='122'/><text class='s-hale2 c-yazi' x='302' y='80' font-size='14' text-anchor='middle'>h</text></svg>"
+    },
+    {
+     "yaz": "Prizmada ne yapmıştık? Taban alanını yükseklikle çarpmıştık. Burada da aynı: **taban alanı × yükseklik**. Yalnız taban bu kez daire."
+    },
+    {
+     "yaz": "Birlikte: r = 2, h = 9, π = 3.",
+     "satir": [
+      "taban alanı: 3 × 2 × 2 = 12",
+      "hacim: 12 × 9 = 108 cm^{3}"
+     ]
+    },
+    {
+     "yaz": "Harflerle: π × r² × h. Sırayla git: önce yarıçapın karesi, sonra 3 ile çarp, en son yükseklik."
+    },
+    {
+     "yaz": "Soru çapı vermişse ilk satır hep yarıçap olsun. Çap 20, h 40, π = 3.",
+     "satir": [
+      "r = 20 ÷ 2 = 10",
+      "taban: 3 × 10 × 10 = 300",
+      "300 × 40 = 12 000 cm^{3}",
+      "12 000 ÷ 1000 = 12 litre"
+     ]
+    },
+    {
+     "yaz": "Hacimde **çevre kullanılmaz**. Çevre etiket içindir, taban alanı su içindir."
+    }
+   ],
+   "soru": {
+    "kok": "r = 5 cm, h = 4 cm olan silindirin hacmi kaç cm^{3} olur? (π yerine 3 alınız.)",
+    "sik": [
+     "120",
+     "300",
+     "100"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Çevre ile yükseklik çarpılmış, bu yan yüz alanı. Hacim için taban alanını bul.",
+     null,
+     "3 ile çarpmak unutulmuş. Taban alanı 3 × 5 × 5."
+    ],
+    "evet": "Evet: 75 × 4 = 300."
+   },
+   "yine": [
+    {
+     "yaz": "Yuvarlak bir tepsiye 1 cm kalınlığında su koy. Bir kat su, taban alanı kadar küp yer kaplar. Kaç cm yükselirse o kadar kat olur."
+    },
+    {
+     "yaz": "r = 3, h = 2 için:",
+     "satir": [
+      "bir kat: 3 × 3 × 3 = 27",
+      "2 kat: 27 × 2 = 54 cm^{3}"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "r = 4 cm, h = 10 cm olan silindirin hacmi kaç cm^{3} olur? (π yerine 3 alınız.)",
+    "sik": [
+     "240",
+     "160",
+     "480"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Çevre ile yükseklik çarpılmış. Taban alanı 3 × 4 × 4.",
+     "3 ile çarpmak unutulmuş.",
+     null
+    ],
+    "evet": "Evet: 48 × 10 = 480."
+   }
+  },
+  {
+   "bolum": "Silindir",
+   "baslik": "Yarıçap büyürse hacim ne olur?",
+   "adim": [
+    {
+     "yaz": "Aynı boyda iki bardak: birinin yarıçapı 2 cm, öbürününki 4 cm. Geniş bardak iki kat mı su alır?",
+     "sekil": "<svg viewBox='0 0 320 122'><path class='c-dolu' d='M38.0 40.0 L38.0 84.0 A22.0 6.2 0 0 0 82.0 84.0 L82.0 40.0 Z'/><path class='s-ince2 c-cizgi' d='M38.0 84.0 A22.0 6.2 0 0 1 82.0 84.0' stroke-dasharray='4 4'/><ellipse class='c-dolu2' cx='60.0' cy='40.0' rx='22.0' ry='6.2'/><path class='c-dolu' d='M156.0 40.0 L156.0 84.0 A44.0 12.3 0 0 0 244.0 84.0 L244.0 40.0 Z'/><path class='s-ince2 c-cizgi' d='M156.0 84.0 A44.0 12.3 0 0 1 244.0 84.0' stroke-dasharray='4 4'/><ellipse class='c-dolu2' cx='200.0' cy='40.0' rx='44.0' ry='12.3'/><line class='c-vurgu' x1='60' y1='40' x2='82' y2='40'/><line class='c-vurgu' x1='200' y1='40' x2='244' y2='40'/><text class='s-hale2 c-yazi' x='71' y='28' font-size='13' text-anchor='middle'>2</text><text class='s-hale2 c-yazi' x='222' y='28' font-size='13' text-anchor='middle'>4</text><text class='c-yazi' x='60' y='116' font-size='13' text-anchor='middle'>taban: 12 cm²</text><text class='c-yazi' x='200' y='116' font-size='13' text-anchor='middle'>taban: 48 cm²</text></svg>"
+    },
+    {
+     "yaz": "Hesaplayalım. İkisinin de yüksekliği 5 cm, π = 3.",
+     "satir": [
+      "dar taban: 3 × 2 × 2 = 12",
+      "dar hacim: 12 × 5 = 60",
+      "geniş taban: 3 × 4 × 4 = 48",
+      "geniş hacim: 48 × 5 = 240",
+      "240 ÷ 60 = 4"
+     ]
+    },
+    {
+     "yaz": "Yarıçap 2 katına çıktı ama hacim **4 katına** çıktı. Çünkü yarıçap kendisiyle çarpılıyor: 2 × 2 = 4."
+    },
+    {
+     "yaz": "Yükseklik ise bir kez çarpılır. Yükseklik 2 katına çıkarsa hacim de **2 katına** çıkar."
+    },
+    {
+     "yaz": "İkisi birden değişirse sırayla çarp. Yarıçap 2 katı, yükseklik yarısı olsun.",
+     "satir": [
+      "yarıçaptan: 4 katı",
+      "yükseklikten: yarısı",
+      "4 ÷ 2 = 2 katı"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Yükseklik aynı kalıyor, yarıçap 3 katına çıkıyor. Hacim kaç katına çıkar?",
+    "sik": [
+     "3",
+     "6",
+     "9"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Yarıçap hacimde bir kez değil iki kez çarpılır.",
+     "3 ile 2 çarpılmış. Kare, kendisiyle çarpmaktır: 3 × 3.",
+     null
+    ],
+    "evet": "Evet: 3 × 3 = 9."
+   },
+   "yine": [
+    {
+     "yaz": "Kare bir masa örtüsünün kenarını iki katına çıkar. Eskisinden kaç tane sığar? 4 tane: ikisi yan yana, ikisi altta.",
+     "sekil": "<svg viewBox='0 0 320 118'><rect class='c-dolu2' x='110' y='8' width='48' height='48' rx='0'/><rect class='c-dolu' x='110' y='58' width='48' height='48' rx='0'/><rect class='c-dolu' x='160' y='8' width='48' height='48' rx='0'/><rect class='c-dolu' x='160' y='58' width='48' height='48' rx='0'/></svg>"
+    },
+    {
+     "yaz": "Daire de iki yöne birden büyür. O yüzden sayı iki kez çarpılır."
+    }
+   ],
+   "soru2": {
+    "kok": "Yükseklik aynı kalıyor, yarıçap 5 katına çıkıyor. Hacim kaç katına çıkar?",
+    "sik": [
+     "25",
+     "10",
+     "5"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "5 ile 2 çarpılmış. Kare, kendisiyle çarpmaktır: 5 × 5.",
+     "Yarıçap hacimde iki kez çarpılır."
+    ],
+    "evet": "Evet: 5 × 5 = 25."
+   }
+  },
+  {
+   "bolum": "Silindir",
+   "baslik": "Hacimden geriye gitmek",
+   "adim": [
+    {
+     "yaz": "Bazen hacmi verip yüksekliği sorarlar. Çarpmayı geri almak **bölmektir**."
+    },
+    {
+     "yaz": "Birlikte: hacim 84 cm^{3}, r = 2, π = 3. Yükseklik kaç?",
+     "satir": [
+      "taban alanı: 3 × 2 × 2 = 12",
+      "12 × h = 84",
+      "h = 84 ÷ 12 = 7 cm"
+     ]
+    },
+    {
+     "yaz": "Yarıçap da sorulabilir: hacim 750, h = 10, π = 3.",
+     "satir": [
+      "taban alanı: 750 ÷ 10 = 75",
+      "r × r = 75 ÷ 3 = 25",
+      "hangi sayının karesi 25? r = 5"
+     ]
+    },
+    {
+     "yaz": "Çevre verilmişse yarıçap daha kısa yoldan bulunur. Çevre 24, π = 3.",
+     "satir": [
+      "2 × 3 = 6, yani 6 × r = 24",
+      "r = 24 ÷ 6 = 4"
+     ]
+    },
+    {
+     "yaz": "Önce sana ne verildiğine bak. **Çevre** verilmişse 6’ya böl. **Taban alanı** verilmişse 3’e böl, sonra karesini ara. Birim ipucu verir: çevre cm, alan cm².",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-dolu' x='15' y='6' width='120' height='30' rx='0'/><text class='c-yazi' x='75' y='26.5' font-size='14' text-anchor='middle'>verilen</text><rect class='c-dolu' x='135' y='6' width='95' height='30' rx='0'/><text class='c-yazi' x='182.5' y='26.5' font-size='14' text-anchor='middle'>π = 3 iken</text><rect class='c-dolu' x='230' y='6' width='75' height='30' rx='0'/><text class='c-yazi' x='267.5' y='26.5' font-size='14' text-anchor='middle'>çıkan</text><rect class='c-cizgi' x='15' y='36' width='120' height='30' rx='0'/><text class='c-yazi' x='75' y='56.5' font-size='14' text-anchor='middle'>çevre, cm</text><rect class='c-cizgi' x='135' y='36' width='95' height='30' rx='0'/><text class='c-yazi' x='182.5' y='56.5' font-size='14' text-anchor='middle'>6’ya böl</text><rect class='c-cizgi' x='230' y='36' width='75' height='30' rx='0'/><text class='c-yazi' x='267.5' y='56.5' font-size='14' text-anchor='middle'>r</text><rect class='c-cizgi' x='15' y='66' width='120' height='30' rx='0'/><text class='c-yazi' x='75' y='86.5' font-size='14' text-anchor='middle'>taban alanı, cm²</text><rect class='c-cizgi' x='135' y='66' width='95' height='30' rx='0'/><text class='c-yazi' x='182.5' y='86.5' font-size='14' text-anchor='middle'>3’e böl</text><rect class='c-cizgi' x='230' y='66' width='75' height='30' rx='0'/><text class='c-yazi' x='267.5' y='86.5' font-size='14' text-anchor='middle'>r × r</text></svg>"
+    }
+   ],
+   "soru": {
+    "kok": "Hacmi 300 cm^{3}, yarıçapı 5 cm olan silindirin yüksekliği kaç cm’dir? (π yerine 3 alınız.)",
+    "sik": [
+     "4",
+     "10",
+     "20"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Hacim çevreye (30) bölünmüş. Taban alanına böl: 3 × 5 × 5.",
+     "Hacim 15’e bölünmüş, yarıçapın karesi alınmamış."
+    ],
+    "evet": "Evet: taban 75, 300 ÷ 75 = 4."
+   },
+   "yine": [
+    {
+     "yaz": "Her katında 48 lokum olan bir kutuda toplam 144 lokum var. Kaç kat? 144’ün içinde kaç tane 48 var diye bakarsın: 3. Kat yüksekliktir."
+    }
+   ],
+   "soru2": {
+    "kok": "Hacmi 480 cm^{3}, yarıçapı 4 cm olan silindirin yüksekliği kaç cm’dir? (π yerine 3 alınız.)",
+    "sik": [
+     "20",
+     "10",
+     "40"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Hacim çevreye (24) bölünmüş. Taban alanına böl: 3 × 4 × 4.",
+     null,
+     "Hacim 12’ye bölünmüş, yarıçapın karesi alınmamış."
+    ],
+    "evet": "Evet: taban 48, 480 ÷ 48 = 10."
+   }
+  },
+  {
+   "bolum": "Silindir",
+   "baslik": "Levhayı kıvırıp boru yapmak",
+   "adim": [
+    {
+     "yaz": "30 cm’ye 18 cm bir levhayı iki türlü kıvırabilirsin. 30’u sararsan kısa ve geniş, 18’i sararsan uzun ve ince boru olur.",
+     "sekil": "<svg viewBox='0 0 320 152'><rect class='c-dolu3' x='10' y='20' width='96' height='57.6' rx='0'/><text class='c-yazi' x='58' y='15' font-size='13' text-anchor='middle'>30</text><text class='c-yazi' x='58' y='53.8' font-size='13' text-anchor='middle'>levha</text><text class='c-yazi' x='116' y='53.8' font-size='13' text-anchor='middle'>18</text><path class='c-dolu3' d='M164.0 62.4 L164.0 120.0 A16.0 4.5 0 0 0 196.0 120.0 L196.0 62.4 Z'/><path class='s-ince2 c-cizgi' d='M164.0 120.0 A16.0 4.5 0 0 1 196.0 120.0' stroke-dasharray='4 4'/><ellipse class='c-dolu2' cx='180.0' cy='62.4' rx='16.0' ry='4.5'/><text class='c-yazi' x='180' y='146' font-size='13' text-anchor='middle'>geniş</text><text class='c-yazi' x='202' y='96.2' font-size='13' text-anchor='start'>18</text><path class='c-dolu3' d='M262.4 24.0 L262.4 120.0 A9.6 2.7 0 0 0 281.6 120.0 L281.6 24.0 Z'/><path class='s-ince2 c-cizgi' d='M262.4 120.0 A9.6 2.7 0 0 1 281.6 120.0' stroke-dasharray='4 4'/><ellipse class='c-dolu2' cx='272.0' cy='24.0' rx='9.6' ry='2.7'/><text class='c-yazi' x='272' y='146' font-size='13' text-anchor='middle'>ince</text><text class='c-yazi' x='287.6' y='77' font-size='13' text-anchor='start'>30</text></svg>"
+    },
+    {
+     "yaz": "Kural: **sarılan kenar çevre**, öbür kenar yükseklik olur."
+    },
+    {
+     "yaz": "Geniş boru, π = 3:",
+     "satir": [
+      "çevre 30: r = 30 ÷ 6 = 5",
+      "yükseklik 18",
+      "hacim: 75 × 18 = 1350 cm^{3}"
+     ]
+    },
+    {
+     "yaz": "İnce boru:",
+     "satir": [
+      "çevre 18: r = 18 ÷ 6 = 3",
+      "yükseklik 30",
+      "hacim: 27 × 30 = 810 cm^{3}"
+     ]
+    },
+    {
+     "yaz": "Aynı levha, farklı hacim. Yan yüzleri aynı, 540 cm². Ama içlerine sığan aynı **değil**. Geniş olan daha çok alır, çünkü yarıçapın karesi alınıyor."
+    }
+   ],
+   "soru": {
+    "kok": "24 cm’ye 10 cm levhanın 24 cm’lik kenarı sarılıp boru yapılıyor. Hacmi kaç cm^{3} olur? (π yerine 3 alınız.)",
+    "sik": [
+     "240",
+     "1920",
+     "480"
+    ],
+    "dogru": 2,
+    "neden": [
+     "24 × 10 levhanın alanı. Hacim için önce yarıçapı bul.",
+     "r = 8 alınmış, bu çap. 24’ü 6’ya böl.",
+     null
+    ],
+    "evet": "Evet: r = 4, 48 × 10 = 480."
+   },
+   "yine": [
+    {
+     "yaz": "Kâğıdı gerçekten kıvır. Masaya değen yuvarlak, sardığın kenarın ta kendisi. Ayakta duran kenar yükseklik."
+    },
+    {
+     "yaz": "Sarılan 12, öbürü 5 ise:",
+     "satir": [
+      "çevre 12, r = 12 ÷ 6 = 2",
+      "taban 3 × 2 × 2 = 12",
+      "hacim 12 × 5 = 60"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "36 cm’ye 10 cm levhanın 36 cm’lik kenarı sarılıp boru yapılıyor. Hacmi kaç cm^{3} olur? (π yerine 3 alınız.)",
+    "sik": [
+     "1080",
+     "360",
+     "4320"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "36 × 10 levhanın alanı. Hacim için önce yarıçapı bul.",
+     "r = 12 alınmış, bu çap. 36’yı 6’ya böl."
+    ],
+    "evet": "Evet: r = 6, 108 × 10 = 1080."
+   }
+  },
+  {
+   "bolum": "Silindir",
+   "baslik": "İçi boş boru ve rulo bant",
+   "adim": [
+    {
+     "yaz": "Kalın bir borunun içi boştur. Borunun **kendisi** ne kadar yer kaplar? Önce içi doluymuş gibi hesapla, sonra içteki boşluğu çıkar.",
+     "sekil": "<svg viewBox='0 0 320 140'><circle class='c-dolu2' cx='76.0' cy='64.0' r='50.0'/><circle cx='76' cy='64' r='20' class='s-yuzey c-cizgi'/><line class='c-vurgu' x1='76' y1='64' x2='126' y2='64'/><line class='c-cizgi' x1='76' y1='64' x2='61.9' y2='49.9'/><circle class='c-dolu2' cx='76.0' cy='64.0' r='3.0'/><text class='c-yazi' x='76' y='134' font-size='13' text-anchor='middle'>üstten</text><text class='c-yazi' x='160' y='46' font-size='13' text-anchor='start'>büyük daire</text><text class='c-yazi' x='160' y='66' font-size='13' text-anchor='start'>eksi küçük daire</text><text class='c-yazi' x='160' y='86' font-size='13' text-anchor='start'>= sarı halka</text></svg>"
+    },
+    {
+     "yaz": "Dış yarıçap 5, iç yarıçap 2, boy 10, π = 3.",
+     "satir": [
+      "büyük: 75 × 10 = 750",
+      "içteki boşluk: 12 × 10 = 120",
+      "borunun hacmi: 750 − 120 = 630 cm^{3}"
+     ]
+    },
+    {
+     "yaz": "Dikkat: önce 5 − 2 = 3 yapıp yarıçapı 3 olan silindir hesaplama. Yarıçaplar değil, **hacimler** çıkarılır."
+    },
+    {
+     "yaz": "Rulo bant da kalın bir boru gibidir. Bandı açıp düzlersen upuzun, incecik bir kutu olur. Bant aynı bant, **hacmi değişmez**."
+    },
+    {
+     "yaz": "Dış yarıçap 5, göbeğin yarıçapı 3, bandın eni 5 cm. Bandın hacmi, π = 3:",
+     "satir": [
+      "büyük: 75 × 5 = 375",
+      "göbek: 27 × 5 = 135",
+      "bant: 375 − 135 = 240 cm^{3}"
+     ]
+    },
+    {
+     "yaz": "Bandın kalınlığı 0,1 cm ise boyu kaç?",
+     "satir": [
+      "ince kutu: boy × 5 × 0,1 = 240",
+      "5 × 0,1 = 0,5",
+      "boy: 240 ÷ 0,5 = 480 cm"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Dış yarıçapı 5, iç yarıçapı 3, boyu 10 cm olan borunun kendi hacmi kaç cm^{3} olur? (π yerine 3 alınız.)",
+    "sik": [
+     "750",
+     "480",
+     "120"
+    ],
+    "dogru": 1,
+    "neden": [
+     "İçteki boşluk çıkarılmamış. İç silindiri de hesapla.",
+     null,
+     "Yarıçaplar önce çıkarılmış: 2. Hacimleri ayrı ayrı bul, sonra çıkar."
+    ],
+    "evet": "Evet: 750 − 270 = 480."
+   },
+   "yine": [
+    {
+     "yaz": "Simidi düşün. Ortasındaki delik simit değildir. Önce deliksiz koca bir çörek say, sonra deliği çıkar."
+    },
+    {
+     "yaz": "Dış yarıçap 2, iç yarıçap 1, boy 10:",
+     "satir": [
+      "büyük: 12 × 10 = 120",
+      "delik: 3 × 10 = 30",
+      "kalan: 90"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Dış yarıçapı 4, iç yarıçapı 2, boyu 10 cm olan borunun kendi hacmi kaç cm^{3} olur? (π yerine 3 alınız.)",
+    "sik": [
+     "120",
+     "480",
+     "360"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Yarıçaplar önce çıkarılmış ya da yalnız boşluk bulunmuş. İki hacmi ayrı bul, çıkar.",
+     "İçteki boşluk çıkarılmamış.",
+     null
+    ],
+    "evet": "Evet: 480 − 120 = 360."
+   }
+  },
+  {
+   "bolum": "Silindir",
+   "baslik": "Suya taş atınca",
+   "adim": [
+    {
+     "yaz": "Dolu bir küvete girince su yükselir. Çünkü sen yer kaplarsın, su yukarı çıkar. Kaba taş atınca da öyle olur.",
+     "sekil": "<svg viewBox='0 0 320 152'><path class='c-dolu' d='M34.0 70.0 L34.0 118.0 A42.0 11.8 0 0 0 118.0 118.0 L118.0 70.0 Z'/><path class='s-ince2 c-cizgi' d='M34.0 118.0 A42.0 11.8 0 0 1 118.0 118.0' stroke-dasharray='4 4'/><ellipse class='c-dolu' cx='76.0' cy='70.0' rx='42.0' ry='11.8'/><path class='c-cizgi' d='M34.0 22.0 L34.0 118.0 A42.0 11.8 0 0 0 118.0 118.0 L118.0 22.0'/><ellipse class='c-cizgi' cx='76.0' cy='22.0' rx='42.0' ry='11.8'/><path class='c-dolu' d='M194.0 52.0 L194.0 118.0 A42.0 11.8 0 0 0 278.0 118.0 L278.0 52.0 Z'/><path class='s-ince2 c-cizgi' d='M194.0 118.0 A42.0 11.8 0 0 1 278.0 118.0' stroke-dasharray='4 4'/><ellipse class='c-dolu' cx='236.0' cy='52.0' rx='42.0' ry='11.8'/><path class='c-cizgi' d='M194.0 22.0 L194.0 118.0 A42.0 11.8 0 0 0 278.0 118.0 L278.0 22.0'/><ellipse class='c-cizgi' cx='236.0' cy='22.0' rx='42.0' ry='11.8'/><circle class='c-dolu3' cx='222.0' cy='108.0' r='9.0'/><circle class='c-dolu3' cx='246.0' cy='110.0' r='8.0'/><line class='s-ince c-cizgi' x1='34.0' y1='70.0' x2='278.0' y2='70.0' stroke-dasharray='4 4'/><path class='c-cizgi' d='M292.0 70.0 L292.0 54.0 M288.2 61.0 L292.0 54.0 L295.8 61.0'/><text class='c-yazi' x='300' y='66' font-size='12' text-anchor='middle'></text><text class='c-yazi' x='76' y='146' font-size='13' text-anchor='middle'>taştan önce</text><text class='c-yazi' x='236' y='146' font-size='13' text-anchor='middle'>taştan sonra</text><text class='c-yazi' x='156' y='60' font-size='12' text-anchor='middle'>yükselen</text></svg>"
+    },
+    {
+     "yaz": "Taş tamamen suya batıyorsa taşın hacmi, **yükselen suyun hacmidir**. Yükselen su da ince bir silindirdir."
+    },
+    {
+     "yaz": "Birlikte: kabın yarıçapı 10 cm, su 3 cm yükseldi, π = 3.",
+     "satir": [
+      "taban alanı: 3 × 10 × 10 = 300",
+      "yükselen: 300 × 3 = 900 cm^{3}",
+      "taşın hacmi 900 cm^{3}"
+     ]
+    },
+    {
+     "yaz": "Kapta baştan ne kadar su olduğu önemli değil. Önemli olan **ne kadar yükseldiği**. Taş sorusunda ilk su yüksekliği verilmişse hesaba katma."
+    },
+    {
+     "yaz": "Eş 5 taş birlikte 900 cm^{3} yükselttiyse biri kaç cm^{3}?",
+     "satir": [
+      "900 ÷ 5",
+      "180 cm^{3}"
+     ]
+    },
+    {
+     "yaz": "Yağmurda da böyledir. “30 mm yağdı” demek, düz zeminde 30 mm yüksekliğinde su birikti demektir. Suyun hacmi, **zeminin alanı × 30 mm**."
+    },
+    {
+     "yaz": "5 m’ye 4 m çatıdaki 30 mm yağmur, tabanı 3 m^{2} olan depoya akıyor.",
+     "satir": [
+      "30 mm = 3 cm = 0,03 m",
+      "su: 5 × 4 × 0,03 = 0,6 m^{3}",
+      "yükselme: 0,6 ÷ 3 = 0,2 m = 20 cm"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Yarıçapı 5 cm olan kaba bir taş atılınca su 4 cm yükseliyor. Taşın hacmi kaç cm^{3} olur? (π yerine 3 alınız.)",
+    "sik": [
+     "120",
+     "300",
+     "75"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Çevre ile çarpılmış. Yükselen su bir silindir: taban alanı × 4.",
+     null,
+     "75, taban alanı. Bir de yükselme miktarı var."
+    ],
+    "evet": "Evet: 75 × 4 = 300."
+   },
+   "yine": [
+    {
+     "yaz": "Taş yerine biraz daha su ekleseydin kap yine aynı çizgiye kadar dolabilirdi. Demek ki taş, o eklenen ince su tabakası kadar yer kaplıyor."
+    }
+   ],
+   "soru2": {
+    "kok": "Yarıçapı 4 cm olan kaba bir taş atılınca su 2 cm yükseliyor. Taşın hacmi kaç cm^{3} olur? (π yerine 3 alınız.)",
+    "sik": [
+     "48",
+     "32",
+     "96"
+    ],
+    "dogru": 2,
+    "neden": [
+     "48, taban alanı. Bir de yükselme miktarı var.",
+     "3 ile çarpmak unutulmuş. Taban alanı 3 × 4 × 4.",
+     null
+    ],
+    "evet": "Evet: 48 × 2 = 96."
+   }
+  },
+  {
+   "bolum": "Silindir",
+   "baslik": "Su kap değiştirince",
+   "adim": [
+    {
+     "yaz": "Suyu bardaktan tencereye boşalt. Yüksekliği azalır, ama **su aynı sudur**. Hacmi değişmez.",
+     "sekil": "<svg viewBox='0 0 320 128'><path class='c-dolu3' d='M38.0 24.0 L38.0 87.0 A28.0 7.8 0 0 0 94.0 87.0 L94.0 24.0 Z'/><path class='s-ince2 c-cizgi' d='M38.0 87.0 A28.0 7.8 0 0 1 94.0 87.0' stroke-dasharray='4 4'/><ellipse class='c-dolu3' cx='66.0' cy='24.0' rx='28.0' ry='7.8'/><path class='c-dolu3' d='M168.0 58.0 L168.0 86.0 A42.0 11.8 0 0 0 252.0 86.0 L252.0 58.0 Z'/><path class='s-ince2 c-cizgi' d='M168.0 86.0 A42.0 11.8 0 0 1 252.0 86.0' stroke-dasharray='4 4'/><ellipse class='c-dolu3' cx='210.0' cy='58.0' rx='42.0' ry='11.8'/><path class='c-cizgi' d='M168.0 16.0 L168.0 86.0 A42.0 11.8 0 0 0 252.0 86.0 L252.0 16.0'/><ellipse class='c-cizgi' cx='210.0' cy='16.0' rx='42.0' ry='11.8'/><path class='c-cizgi' d='M112.0 58.0 L150.0 58.0 M143.0 54.2 L150.0 58.0 L143.0 61.8'/><text class='s-hale2 c-yazi' x='66' y='64' font-size='13' text-anchor='middle'>9 cm</text><text class='s-hale2 c-yazi' x='210' y='76' font-size='15' text-anchor='middle'>?</text><text class='c-yazi' x='66' y='122' font-size='13' text-anchor='middle'>yarıçap 4</text><text class='c-yazi' x='210' y='122' font-size='13' text-anchor='middle'>yarıçap 6</text></svg>"
+    },
+    {
+     "yaz": "Birlikte: r = 4, h = 9 dolu kabı r = 6 olan boş kaba dökelim, π = 3.",
+     "satir": [
+      "suyun hacmi: 48 × 9 = 432",
+      "yeni taban: 3 × 6 × 6 = 108",
+      "yeni yükseklik: 432 ÷ 108 = 4 cm"
+     ]
+    },
+    {
+     "yaz": "“Kaç bardak doldurur?” sorusu da bölmedir. Sürahi 1200 cm^{3}, bardak 150 cm^{3} olsun.",
+     "satir": [
+      "1200 ÷ 150",
+      "8 bardak"
+     ]
+    },
+    {
+     "yaz": "Yalnız yarıçapa bakıp “iki kat geniş, yarı yükseklik” deme. Yarıçap 2 katıysa taban 4 katıdır, yükseklik **dörtte bire** iner."
+    }
+   ],
+   "soru": {
+    "kok": "r = 2 cm, h = 12 cm dolu bardak, r = 4 cm olan boş kaba dökülüyor. Su kaç cm yükselir? (π yerine 3 alınız.)",
+    "sik": [
+     "3",
+     "6",
+     "12"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Yarıçap 2 katı diye yükseklik yarıya bölünmüş. Taban kaç katına çıktı?",
+     "Yükseklik aynı kalmaz, yeni kap daha geniş."
+    ],
+    "evet": "Evet: 144 cm^{3}, 144 ÷ 48 = 3."
+   },
+   "yine": [
+    {
+     "yaz": "Hamuru düşün. Dar kalıptan çıkarıp geniş tepsiye yay. Hamur aynı hamur, ama incelir. Tepsi 4 kat genişse kalınlık dörtte bir olur."
+    }
+   ],
+   "soru2": {
+    "kok": "r = 3 cm, h = 8 cm dolu bardak, r = 6 cm olan boş kaba dökülüyor. Su kaç cm yükselir? (π yerine 3 alınız.)",
+    "sik": [
+     "4",
+     "2",
+     "8"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Yükseklik yarıya bölünmüş. Taban alanları 27 ve 108, kaç katı?",
+     null,
+     "Yükseklik aynı kalmaz, yeni kap daha geniş."
+    ],
+    "evet": "Evet: 216 cm^{3}, 216 ÷ 108 = 2."
+   }
+  },
+  {
+   "bolum": "Silindir",
+   "baslik": "Boruyla bağlı iki depo",
+   "adim": [
+    {
+     "yaz": "İki depo yan yana, altlarında ince bir boru var. A’da su var, B boş. Boruyu açınca su A’dan B’ye akar."
+    },
+    {
+     "yaz": "Akış ne zaman durur? İki yanda su **aynı yüksekliğe** gelince. Miktarlar eşit olmaz, yükseklikler eşit olur.",
+     "sekil": "<svg viewBox='0 0 320 140'><path class='c-dolu3' d='M15.2 80.4 L15.2 122.0 A46.8 13.1 0 0 0 108.8 122.0 L108.8 80.4 Z'/><path class='s-ince2 c-cizgi' d='M15.2 122.0 A46.8 13.1 0 0 1 108.8 122.0' stroke-dasharray='4 4'/><ellipse class='c-dolu3' cx='62.0' cy='80.4' rx='46.8' ry='13.1'/><path class='c-cizgi' d='M15.2 44.0 L15.2 122.0 A46.8 13.1 0 0 0 108.8 122.0 L108.8 44.0'/><ellipse class='c-cizgi' cx='62.0' cy='44.0' rx='46.8' ry='13.1'/><text class='c-yazi' x='62' y='24' font-size='14' text-anchor='middle'>A</text><path class='c-dolu3' d='M126.6 80.4 L126.6 122.0 A23.4 6.6 0 0 0 173.4 122.0 L173.4 80.4 Z'/><path class='s-ince2 c-cizgi' d='M126.6 122.0 A23.4 6.6 0 0 1 173.4 122.0' stroke-dasharray='4 4'/><ellipse class='c-dolu3' cx='150.0' cy='80.4' rx='23.4' ry='6.6'/><path class='c-cizgi' d='M126.6 44.0 L126.6 122.0 A23.4 6.6 0 0 0 173.4 122.0 L173.4 44.0'/><ellipse class='c-cizgi' cx='150.0' cy='44.0' rx='23.4' ry='6.6'/><text class='c-yazi' x='150' y='30' font-size='14' text-anchor='middle'>B</text><line class='c-vurgu' x1='110' y1='118' x2='126' y2='118'/><text class='c-yazi' x='196' y='70' font-size='13' text-anchor='start'>su yüzeyleri</text><text class='c-yazi' x='196' y='87' font-size='13' text-anchor='start'>aynı yükseklikte</text></svg>"
+    },
+    {
+     "yaz": "Yükseklik ortak olunca iki depo tek bir büyük kap gibi davranır. Bu büyük kabın tabanı, iki tabanın **toplamıdır**."
+    },
+    {
+     "yaz": "A’nın tabanı 12, B’nin tabanı 3 m^{2}. A’da 2 m yüksekliğinde su vardı.",
+     "satir": [
+      "toplam su: 12 × 2 = 24 m^{3}",
+      "ortak taban: 12 + 3 = 15 m^{2}",
+      "ortak yükseklik: 24 ÷ 15 = 1,6 m"
+     ]
+    },
+    {
+     "yaz": "B’ye geçen su, şimdi B’de duran sudur.",
+     "satir": [
+      "3 × 1,6 = 4,8 m^{3}",
+      "4,8 × 1000 = 4800 litre"
+     ]
+    },
+    {
+     "yaz": "En sık yanlış, yüksekliği hemen ikiye bölmektir. Bu yalnız iki taban **eşse** doğru çıkar."
+    }
+   ],
+   "soru": {
+    "kok": "A’nın tabanı 6 m^{2}, B’nin 2 m^{2}. A’da 4 m su var, B boş. Aradaki boru açılınca su kaç metrede durur?",
+    "sik": [
+     "2",
+     "3",
+     "4"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Yükseklik ikiye bölünmüş. Tabanlar eş değil: önce toplam suyu bul.",
+     null,
+     "A’daki su hiç inmemiş gibi. Suyun bir kısmı B’ye geçer."
+    ],
+    "evet": "Evet: 24 m^{3} su, ortak taban 8, 24 ÷ 8 = 3."
+   },
+   "yine": [
+    {
+     "yaz": "Leğenin ortasına bir bölme koy, bir yanına su doldur. Bölmeyi kaldırınca su bütün leğene yayılır. Boruyu açmak da bölmeyi kaldırmak gibidir."
+    },
+    {
+     "yaz": "Tabanlar 3 ve 1, ilk yükseklik 8 olsun.",
+     "satir": [
+      "su: 3 × 8 = 24",
+      "bütün leğen: 3 + 1 = 4",
+      "yükseklik: 24 ÷ 4 = 6"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "A’nın tabanı 8 m^{2}, B’nin 2 m^{2}. A’da 5 m su var, B boş. Aradaki boru açılınca su kaç metrede durur?",
+    "sik": [
+     "4",
+     "2,5",
+     "20"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Yükseklik ikiye bölünmüş. Bu yalnız eş tabanlarda olur.",
+     "Su yalnız B’nin tabanına bölünmüş. İki tabanı topla."
+    ],
+    "evet": "Evet: 40 m^{3} su, ortak taban 10, 40 ÷ 10 = 4."
+   }
+  },
+  {
+   "bolum": "Silindir",
+   "baslik": "Suya dik çubuk sokunca",
+   "adim": [
+    {
+     "yaz": "Suya dik bir çubuk soktun, dibe değdi, üst ucu dışarıda kaldı. Su artık yalnız çubuğun **etrafında** durabilir. Suyun tabanı daraldı.",
+     "sekil": "<svg viewBox='0 0 320 168'><path class='c-dolu3' d='M26.0 74.0 L26.0 128.0 A48.0 13.4 0 0 0 122.0 128.0 L122.0 74.0 Z'/><path class='s-ince2 c-cizgi' d='M26.0 128.0 A48.0 13.4 0 0 1 122.0 128.0' stroke-dasharray='4 4'/><ellipse class='c-dolu3' cx='74.0' cy='74.0' rx='48.0' ry='13.4'/><path class='c-cizgi' d='M26.0 38.0 L26.0 128.0 A48.0 13.4 0 0 0 122.0 128.0 L122.0 38.0'/><ellipse class='c-cizgi' cx='74.0' cy='38.0' rx='48.0' ry='13.4'/><path class='c-dolu2' d='M50.0 14.0 L50.0 128.0 A24.0 6.7 0 0 0 98.0 128.0 L98.0 14.0 Z'/><ellipse class='c-dolu2' cx='74.0' cy='14.0' rx='24.0' ry='6.7'/><circle class='c-dolu3' cx='226.0' cy='72.0' r='48.0'/><circle class='c-dolu2' cx='226.0' cy='72.0' r='24.0'/><text class='c-yazi' x='226' y='77' font-size='12' text-anchor='middle'>çubuk</text><text class='c-yazi' x='226' y='113' font-size='13' text-anchor='middle'>su</text><text class='c-yazi' x='74' y='162' font-size='13' text-anchor='middle'>yandan</text><text class='c-yazi' x='226' y='162' font-size='13' text-anchor='middle'>üstten</text></svg>"
+    },
+    {
+     "yaz": "Taştan farkı ne? Taş tamamen batar. Çubuğun ise ne kadarının suda kaldığını baştan bilmezsin. O yüzden çubuğa değil, **suya kalan yere** bak."
+    },
+    {
+     "yaz": "Kap tabanı 300, çubuk tabanı 75 cm^{2}. Kapta 9 cm yüksekliğinde su vardı.",
+     "satir": [
+      "suyun hacmi: 300 × 9 = 2700",
+      "suya kalan taban: 300 − 75 = 225",
+      "yeni yükseklik: 2700 ÷ 225 = 12 cm"
+     ]
+    },
+    {
+     "yaz": "Soru “kaç cm **yükselir**” diyorsa bir adım daha var.",
+     "satir": [
+      "yeni yükseklik 12, eskisi 9",
+      "12 − 9 = 3 cm yükseldi"
+     ]
+    },
+    {
+     "yaz": "Sonra denetle: su yüksekliği çubuğun boyundan az mı? Fazla çıkarsa çubuk tamamen batmıştır. O zaman çubuğu taş gibi hesapla."
+    }
+   ],
+   "soru": {
+    "kok": "Tabanı 200 cm^{2} olan kapta 6 cm su var. Tabanı 50 cm^{2} olan uzun bir çubuk dik sokuluyor, ucu dışarıda. Suyun yeni yüksekliği kaç cm’dir?",
+    "sik": [
+     "8",
+     "24",
+     "6"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Su yalnız çubuğun tabanına bölünmüş. Su çubuğun dışında kalan yerde durur.",
+     "Su yer değiştirir. Çubuk yer kaplayınca yükselir."
+    ],
+    "evet": "Evet: 1200 ÷ 150 = 8."
+   },
+   "yine": [
+    {
+     "yaz": "Kalabalık bir asansör düşün. İçeri kocaman bir dolap girerse insanlar dolabın çevresine sıkışır. Su da çubuğun çevresine sıkışır, yer daralınca yukarı çıkar."
+    }
+   ],
+   "soru2": {
+    "kok": "Tabanı 100 cm^{2} olan kapta 12 cm su var. Tabanı 40 cm^{2} olan uzun bir çubuk dik sokuluyor, ucu dışarıda. Suyun yeni yüksekliği kaç cm’dir?",
+    "sik": [
+     "30",
+     "12",
+     "20"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Su çubuğun tabanına bölünmüş. Su çubuğun dışındaki 60 cm^{2}’de durur.",
+     "Çubuk yer kaplar, su yükselir.",
+     null
+    ],
+    "evet": "Evet: 1200 ÷ 60 = 20."
+   }
+  },
+  {
+   "bolum": "Silindir",
+   "baslik": "Eğilen bardaktan dökülen su",
+   "adim": [
+    {
+     "yaz": "Ağzına kadar dolu bardağı yavaşça eğ, biraz su dökülsün. Bardak eğik durur ama kalan suyun yüzeyi masa gibi **düz** kalır.",
+     "sekil": "<svg viewBox='0 0 320 174'><polygon class='c-dolu3' points='114.8,97.6 166.0,136.0 223.6,59.2 143.6,59.2'/><path class='c-cizgi' d='M172.4 20.8 L114.8 97.6 L166.0 136.0 L223.6 59.2'/><line class='c-ince' x1='40' y1='136' x2='290' y2='136'/><line class='s-ince c-cizgi' x1='109.6' y1='59.2' x2='143.6' y2='59.2' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='223.6' y1='59.2' x2='249.6' y2='59.2' stroke-dasharray='4 4'/><text class='c-yazi' x='105.6' y='63.2' font-size='12' text-anchor='end'>su yüzeyi</text><text class='s-hale2 c-yazi' x='183.6' y='89.2' font-size='13' text-anchor='middle'>su</text><text class='c-yazi' x='160' y='162' font-size='13' text-anchor='middle'>eğik bardak, düz su yüzeyi</text></svg>"
+    },
+    {
+     "yaz": "Şimdi bardağı aklında dik çevir, suyu donmuş say. Su yüzeyi eğik görünür: bir yanda ağza değer, öbür yanda aşağıda kalır.",
+     "sekil": "<svg viewBox='0 0 320 168'><polygon class='c-dolu3' points='112.0,134.0 192.0,134.0 192.0,14.0 112.0,74.0'/><path class='c-cizgi' d='M112 14 L112 134 L192 134 L192 14'/><line class='s-ince c-cizgi' x1='112.0' y1='74.0' x2='192.0' y2='74.0' stroke-dasharray='4 4'/><text class='s-hale2 c-yazi' x='134' y='36' font-size='12' text-anchor='middle'>boş</text><text class='s-hale2 c-yazi' x='168' y='60' font-size='12' text-anchor='middle'>dolu</text><text class='s-hale2 c-yazi' x='152' y='108' font-size='12' text-anchor='middle'>hep dolu</text><line class='c-cizgi' x1='96' y1='14' x2='96' y2='74'/><line class='c-cizgi' x1='100' y1='14' x2='92' y2='14'/><line class='c-cizgi' x1='100' y1='74' x2='92' y2='74'/><text class='s-hale2 c-yazi' x='70' y='49' font-size='13' text-anchor='middle'>üst: 6</text><line class='c-cizgi' x1='96' y1='74' x2='96' y2='134'/><line class='c-cizgi' x1='100' y1='74' x2='92' y2='74'/><line class='c-cizgi' x1='100' y1='134' x2='92' y2='134'/><text class='s-hale2 c-yazi' x='70' y='109' font-size='13' text-anchor='middle'>alt: 6</text><line class='c-cizgi' x1='208' y1='14' x2='208' y2='134'/><line class='c-cizgi' x1='212' y1='14' x2='204' y2='14'/><line class='c-cizgi' x1='212' y1='134' x2='204' y2='134'/><text class='s-hale2 c-yazi' x='224' y='79' font-size='13' text-anchor='middle'>12</text><text class='c-yazi' x='152' y='156' font-size='13' text-anchor='middle'>yandan görünüş</text></svg>"
+    },
+    {
+     "yaz": "Suyun en alçak olduğu yerden düz bir çizgi çek. Çizginin **altı** hep doludur. **Üstü** ise boyu kısa bir silindirdir."
+    },
+    {
+     "yaz": "Eğik yüzey bu üst silindiri **iki eş parçaya** böler: biri dolu, biri boş. Boş olan, dökülen sudur."
+    },
+    {
+     "yaz": "Taban 48 cm^{2}, bardak 12 cm. Su alçak yanda 6 cm’de. Ne kadar döküldü?",
+     "satir": [
+      "üst bölümün boyu: 12 − 6 = 6",
+      "üst bölüm: 48 × 6 = 288",
+      "yarısı boş: 144 cm^{3} döküldü"
+     ]
+    },
+    {
+     "yaz": "Kalan suyu istiyorsa bütünden çıkar.",
+     "satir": [
+      "dolu bardak: 48 × 12 = 576",
+      "576 − 144 = 432 cm^{3} kaldı"
+     ]
+    },
+    {
+     "yaz": "Yarılama, su yüzeyi bir yanda **ağza**, öbür yanda **yan duvara** değerken çalışır. Bardak çok eğilir de dibi görünürse bu yolu kullanma."
+    }
+   ],
+   "soru": {
+    "kok": "Tabanı 30 cm^{2}, boyu 10 cm dolu bardak eğildi. Su bir yanda ağza değiyor, öbür yanda 6 cm’de. Kaç cm^{3} döküldü?",
+    "sik": [
+     "120",
+     "60",
+     "90"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Üst bölümün tamamı alınmış. Yarısı hâlâ dolu.",
+     null,
+     "Alttaki 6 cm’nin yarısı alınmış. Alt bölüm hep dolu, üstteki 4 cm’ye bak."
+    ],
+    "evet": "Evet: üst bölüm 30 × 4 = 120, yarısı 60."
+   },
+   "yine": [
+    {
+     "yaz": "Salatalıktan düz bir parça kes. Sonra o parçayı bir kenarından karşı kenarına çapraz kes. Elindeki iki parça eştir. Üst bölümde su ile boşluk da böyle paylaşır."
+    },
+    {
+     "yaz": "Üst bölümün boyu 2, taban 10 olsun.",
+     "satir": [
+      "üst bölüm: 10 × 2 = 20",
+      "dökülen: 20 ÷ 2 = 10"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Tabanı 20 cm^{2}, boyu 15 cm dolu bardak eğildi. Su bir yanda ağza değiyor, öbür yanda 5 cm’de. Kaç cm^{3} döküldü?",
+    "sik": [
+     "200",
+     "50",
+     "100"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Üst bölümün tamamı alınmış. Yarısı hâlâ dolu.",
+     "Alttaki 5 cm’nin yarısı alınmış. Üstte kalan 10 cm’ye bak.",
+     null
+    ],
+    "evet": "Evet: üst bölüm 20 × 10 = 200, yarısı 100."
+   }
+  },
+  {
+   "bolum": "Silindir",
+   "baslik": "Sabit akan musluk ve grafik",
+   "adim": [
+    {
+     "yaz": "Musluğun açıklığı hiç değişmiyorsa her dakika **aynı miktarda** su akar. Soruda “sabit hızla” ya da “hızı değişmeyen” diye geçer."
+    },
+    {
+     "yaz": "Tabanı 300 cm^{2} olan bölümde su 5 dakikada 20 cm yükseldi. Dakikada kaç cm^{3} giriyor?",
+     "satir": [
+      "giren su: 300 × 20 = 6000",
+      "6000 ÷ 5 = 1200 cm^{3}"
+     ]
+    },
+    {
+     "yaz": "Bu depo iki bölümlü: altı geniş, üstü dar. Musluk aynı akar, ama su dar bölümde **daha çabuk** yükselir.",
+     "sekil": "<svg viewBox='0 0 320 170'><path class='c-dolu' d='M38.0 90.0 L38.0 130.0 A20.0 5.6 0 0 0 78.0 130.0 L78.0 90.0 Z'/><path class='s-ince2 c-cizgi' d='M38.0 130.0 A20.0 5.6 0 0 1 78.0 130.0' stroke-dasharray='4 4'/><ellipse class='c-dolu' cx='58.0' cy='90.0' rx='20.0' ry='5.6'/><path class='c-dolu3' d='M48.0 26.0 L48.0 90.0 A10.0 2.8 0 0 0 68.0 90.0 L68.0 26.0 Z'/><ellipse class='c-dolu3' cx='58.0' cy='26.0' rx='10.0' ry='2.8'/><text class='c-yazi' x='58' y='154' font-size='13' text-anchor='middle'>depo</text><text class='c-yazi' x='84' y='62' font-size='12' text-anchor='start'>dar</text><text class='c-yazi' x='84' y='118' font-size='12' text-anchor='start'>geniş</text><path class='c-cizgi' d='M166.0 130.0 L302.0 130.0 M295.0 126.2 L302.0 130.0 L295.0 133.8'/><path class='c-cizgi' d='M166.0 130.0 L166.0 16.0 M162.2 23.0 L166.0 16.0 L169.8 23.0'/><line class='s-ince c-cizgi' x1='251.0' y1='130.0' x2='251.0' y2='90.0' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='166.0' y1='90.0' x2='251.0' y2='90.0' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='285.0' y1='130.0' x2='285.0' y2='26.0' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='166.0' y1='26.0' x2='285.0' y2='26.0' stroke-dasharray='4 4'/><line class='c-vurgu' x1='166' y1='130' x2='251' y2='90'/><line class='c-vurgu' x1='251' y1='90' x2='285' y2='26'/><text class='c-yazi' x='159' y='94' font-size='12' text-anchor='end'>20</text><text class='c-yazi' x='159' y='30' font-size='12' text-anchor='end'>52</text><text class='c-yazi' x='251' y='146' font-size='12' text-anchor='middle'>5</text><text class='c-yazi' x='285' y='146' font-size='12' text-anchor='middle'>7</text><text class='c-yazi' x='227.2' y='162' font-size='12' text-anchor='middle'>dakika</text><text class='c-yazi' x='174' y='14' font-size='12' text-anchor='start'>yükseklik (cm)</text></svg>"
+    },
+    {
+     "yaz": "Grafikte sağa gittikçe zaman geçer, yukarı çıktıkça su yükselir. Çizginin kırıldığı yerde su dar bölüme geçmiştir. Oradan sonra çizgi **dikleşir**."
+    },
+    {
+     "yaz": "Üst bölüm için grafikten iki şey oku.",
+     "satir": [
+      "süre: 7 − 5 = 2 dakika",
+      "boyu: 52 − 20 = 32 cm"
+     ]
+    },
+    {
+     "yaz": "Üst bölümün tabanını bulalım.",
+     "satir": [
+      "giren su: 2 × 1200 = 2400 cm^{3}",
+      "taban: 2400 ÷ 32 = 75 cm^{2}"
+     ]
+    },
+    {
+     "yaz": "Yarıçapı istenirse geri git, π = 3.",
+     "satir": [
+      "r × r = 75 ÷ 3 = 25",
+      "r = 5 cm"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Tabanı 400 cm^{2} olan depoya sabit hızla su akıyor. Su 6 dakikada 30 cm yükseliyor. Dakikada kaç cm^{3} su giriyor?",
+    "sik": [
+     "12 000",
+     "80",
+     "2000"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Bu, 6 dakikada giren su. Bir dakikayı bul.",
+     "400, dakikadaki yükselme olan 5’e bölünmüş. Taban, yükseklikle çarpılır.",
+     null
+    ],
+    "evet": "Evet: 400 × 30 = 12 000, 12 000 ÷ 6 = 2000."
+   },
+   "yine": [
+    {
+     "yaz": "Aynı bardakla önce leğene, sonra şişeye su dök. Leğende su zor yükselir, şişede birden yükselir. Döktüğün su aynı, kapların genişliği farklı."
+    },
+    {
+     "yaz": "Dakikada 60 cm^{3} su aksın.",
+     "satir": [
+      "taban 30 ise: 60 ÷ 30 = 2 cm yükselir",
+      "taban 10 ise: 60 ÷ 10 = 6 cm yükselir"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Dakikada 900 cm^{3} su giriyor. Deponun dar bölümünde taban 100 cm^{2}. Bu bölümde su dakikada kaç cm yükselir?",
+    "sik": [
+     "9",
+     "800",
+     "90"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Çıkarılmış. Bir dakikada giren suyu tabana böl.",
+     "Bir sıfır fazla. 100 ile neyi çarparsan 900 olur?"
+    ],
+    "evet": "Evet: 900 ÷ 100 = 9."
+   }
+  },
+  {
+   "bolum": "Piramit ve koni",
+   "baslik": "Dik piramidi tanıyalım",
+   "adim": [
+    {
+     "yaz": "Prizmada altta da üstte de taban vardı. **Piramitte** taban bir tanedir. Yanlardaki üçgenler yukarıda tek bir noktada, **tepede** birleşir.",
+     "sekil": "<svg viewBox='0 0 320 150'><polygon class='c-dolu' points='32.3,93.8 42.1,116.1 56.0,27.0'/><polygon class='c-dolu' points='42.1,116.1 93.6,102.1 56.0,27.0'/><line class='s-ince c-cizgi' x1='93.6' y1='102.1' x2='32.3' y2='93.8' stroke-dasharray='4 4'/><text class='c-yazi' x='56' y='142' font-size='13' text-anchor='middle'>üçgen</text><polygon class='c-dolu' points='125.5,107.7 172.7,116.5 162.0,27.0'/><polygon class='c-dolu' points='172.7,116.5 198.5,100.3 162.0,27.0'/><line class='s-ince c-cizgi' x1='198.5' y1='100.3' x2='151.3' y2='91.5' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='151.3' y1='91.5' x2='125.5' y2='107.7' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='151.3' y1='91.5' x2='162.0' y2='27.0' stroke-dasharray='4 4'/><text class='c-yazi' x='162' y='142' font-size='13' text-anchor='middle'>kare</text><polygon class='c-dolu' points='228.8,101.4 240.8,113.8 266.0,27.0'/><polygon class='c-dolu' points='240.8,113.8 278.1,116.4 266.0,27.0'/><polygon class='c-dolu' points='278.1,116.4 303.2,106.6 266.0,27.0'/><line class='s-ince c-cizgi' x1='303.2' y1='106.6' x2='291.2' y2='94.2' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='291.2' y1='94.2' x2='253.9' y2='91.6' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='253.9' y1='91.6' x2='228.8' y2='101.4' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='291.2' y1='94.2' x2='266.0' y2='27.0' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='253.9' y1='91.6' x2='266.0' y2='27.0' stroke-dasharray='4 4'/><text class='c-yazi' x='266' y='142' font-size='13' text-anchor='middle'>altıgen</text></svg>"
+    },
+    {
+     "yaz": "Adını yine tabanından alır. Tepe, tabanın ortasının tam üstündeyse **dik piramit** denir. Tabanı kare ise kare dik piramit."
+    },
+    {
+     "yaz": "Kare piramidi sayalım. Tabanın 4 kenarı var.",
+     "satir": [
+      "yüz: 4 üçgen + 1 taban = 5",
+      "köşe: tabanda 4 + tepe 1 = 5",
+      "ayrıt: tabanda 4 + tepeye giden 4 = 8"
+     ]
+    },
+    {
+     "yaz": "Taban n kenarlıysa: yüz n + 1, köşe n + 1, ayrıt 2 × n. Prizmayla karıştırma, burada üst taban yok.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-dolu' x='15' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='55' y='26.5' font-size='14' text-anchor='middle'></text><rect class='c-dolu' x='95' y='6' width='70' height='30' rx='0'/><text class='c-yazi' x='130' y='26.5' font-size='14' text-anchor='middle'>yüz</text><rect class='c-dolu' x='165' y='6' width='70' height='30' rx='0'/><text class='c-yazi' x='200' y='26.5' font-size='14' text-anchor='middle'>köşe</text><rect class='c-dolu' x='235' y='6' width='70' height='30' rx='0'/><text class='c-yazi' x='270' y='26.5' font-size='14' text-anchor='middle'>ayrıt</text><rect class='c-cizgi' x='15' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='55' y='56.5' font-size='14' text-anchor='middle'>prizma</text><rect class='c-cizgi' x='95' y='36' width='70' height='30' rx='0'/><text class='c-yazi' x='130' y='56.5' font-size='14' text-anchor='middle'>n + 2</text><rect class='c-cizgi' x='165' y='36' width='70' height='30' rx='0'/><text class='c-yazi' x='200' y='56.5' font-size='14' text-anchor='middle'>2 × n</text><rect class='c-cizgi' x='235' y='36' width='70' height='30' rx='0'/><text class='c-yazi' x='270' y='56.5' font-size='14' text-anchor='middle'>3 × n</text><rect class='c-cizgi' x='15' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='55' y='86.5' font-size='14' text-anchor='middle'>piramit</text><rect class='c-cizgi' x='95' y='66' width='70' height='30' rx='0'/><text class='c-yazi' x='130' y='86.5' font-size='14' text-anchor='middle'>n + 1</text><rect class='c-cizgi' x='165' y='66' width='70' height='30' rx='0'/><text class='c-yazi' x='200' y='86.5' font-size='14' text-anchor='middle'>n + 1</text><rect class='c-cizgi' x='235' y='66' width='70' height='30' rx='0'/><text class='c-yazi' x='270' y='86.5' font-size='14' text-anchor='middle'>2 × n</text></svg>"
+    },
+    {
+     "yaz": "İskeleti telden yapılıyorsa ayrıtların boyunu topla. Kare piramit: taban kenarı 10, tepeye giden ayrıtlar 15 cm.",
+     "satir": [
+      "tabanda: 4 × 10 = 40",
+      "tepeye: 4 × 15 = 60",
+      "tel: 100 cm"
+     ]
+    },
+    {
+     "yaz": "İki cisim yapıştırılırsa değen yüzün ayrıt ve köşelerini **bir kez** say.",
+     "satir": [
+      "kutu: 12 ayrıt, 8 köşe",
+      "çatıdan eklenen: 4 ayrıt, 1 tepe",
+      "toplam: 16 ayrıt, 9 köşe"
+     ],
+     "sekil": "<svg viewBox='0 0 320 158'><polygon class='c-dolu' points='60.0,84.5 112.7,93.6 141.4,77.0 88.8,68.0'/><polygon class='c-dolu' points='60.0,132.0 112.7,141.0 112.7,93.6 60.0,84.5'/><polygon class='c-dolu' points='112.7,141.0 141.4,124.5 141.4,77.0 112.7,93.6'/><line class='s-ince c-cizgi' x1='141.4' y1='124.5' x2='88.8' y2='115.4' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='60.0' y1='132.0' x2='88.8' y2='115.4' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='88.8' y1='115.4' x2='88.8' y2='68.0' stroke-dasharray='4 4'/><polygon class='c-dolu3' points='60.0,84.5 112.7,93.6 100.7,33.3'/><polygon class='c-dolu3' points='112.7,93.6 141.4,77.0 100.7,33.3'/><line class='s-ince c-cizgi' x1='141.4' y1='77.0' x2='88.8' y2='68.0' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='60.0' y1='84.5' x2='88.8' y2='68.0' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='88.8' y1='68.0' x2='100.7' y2='33.3' stroke-dasharray='4 4'/><circle class='c-dolu2' cx='100.7' cy='33.3' r='4.5'/><path class='c-cizgi' d='M199.0 85.3 L137.0 85.3 M144.1 89.1 L137.0 85.3 L144.1 81.5'/><text class='c-yazi' x='205.038' y='81.3052' font-size='13' text-anchor='start'>ortak yüz:</text><text class='c-yazi' x='205.038' y='98.3052' font-size='13' text-anchor='start'>bir kez say</text></svg>"
+    }
+   ],
+   "soru": {
+    "kok": "Altıgen dik piramidin kaç **köşesi** vardır?",
+    "sik": [
+     "6",
+     "7",
+     "12"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Tabandakiler sayılmış. Bir de tepe var.",
+     null,
+     "12, prizmanın köşe sayısı. Piramitte üst taban yok, tek tepe var."
+    ],
+    "evet": "Evet: tabanda 6, tepede 1."
+   },
+   "yine": [
+    {
+     "yaz": "Çadır direği dikip iplerini yere çaktığını düşün. Yerdeki kazıklar tabanın köşeleri, direğin ucu tepe. Kazıkları say, bir de ucu ekle."
+    }
+   ],
+   "soru2": {
+    "kok": "Sekizgen dik piramidin kaç **köşesi** vardır?",
+    "sik": [
+     "16",
+     "8",
+     "9"
+    ],
+    "dogru": 2,
+    "neden": [
+     "16, prizmanın köşe sayısı. Piramitte üst taban yok.",
+     "Tabandakiler sayılmış. Tepeyi de ekle.",
+     null
+    ],
+    "evet": "Evet: tabanda 8, tepede 1."
+   }
+  },
+  {
+   "bolum": "Piramit ve koni",
+   "baslik": "Dik üçgende eğik kenarı bulmak",
+   "adim": [
+    {
+     "yaz": "Piramidin ve koninin içinde gizli bir **dik üçgen** vardır. Dik üçgenin bir köşesi, duvarla yerin birleştiği köşe gibi diktir, yani 90 derecedir.",
+     "sekil": "<svg viewBox='0 0 320 120'><polygon class='c-dolu' points='108.0,94.0 212.0,94.0 212.0,16.0'/><path class='c-cizgi' d='M200.0 94 L200.0 82 L212.0 82'/><text class='c-yazi' x='160' y='112' font-size='14' text-anchor='middle'>4</text><text class='c-yazi' x='224' y='60' font-size='14' text-anchor='middle'>3</text><text class='s-hale2 c-yazi' x='146' y='49' font-size='14' text-anchor='middle'>?</text></svg>"
+    },
+    {
+     "yaz": "Dik köşeyi yapan iki kenara **dik kenar** denir. Karşılarındaki eğik ve en uzun kenara **hipotenüs** denir."
+    },
+    {
+     "yaz": "Kural: dik kenarların karelerini topla, hipotenüsün karesini bulursun.",
+     "satir": [
+      "3 × 3 = 9 ve 4 × 4 = 16",
+      "9 + 16 = 25",
+      "karesi 25 olan sayı: 5"
+     ]
+    },
+    {
+     "yaz": "“Karesi 25 olan sayı” kısaca √{25} yazılır, “karekök 25” diye okunur. √{25} = 5"
+    },
+    {
+     "yaz": "Bazen hipotenüs verilir, dik kenar sorulur. O zaman **çıkar**. Hipotenüs 13, bir dik kenar 5:",
+     "satir": [
+      "kareleri: 169 ve 25",
+      "169 − 25 = 144",
+      "√{144} = 12"
+     ]
+    },
+    {
+     "yaz": "Şu üçlüler sık çıkar, görünce tanırsın. Son sayı hep hipotenüstür.",
+     "sekil": "<svg viewBox='0 0 320 192'><rect class='c-dolu' x='45' y='6' width='120' height='30' rx='0'/><text class='c-yazi' x='105' y='26.5' font-size='14' text-anchor='middle'>dik kenarlar</text><rect class='c-dolu' x='165' y='6' width='110' height='30' rx='0'/><text class='c-yazi' x='220' y='26.5' font-size='14' text-anchor='middle'>hipotenüs</text><rect class='c-cizgi' x='45' y='36' width='120' height='30' rx='0'/><text class='c-yazi' x='105' y='56.5' font-size='14' text-anchor='middle'>3, 4</text><rect class='c-cizgi' x='165' y='36' width='110' height='30' rx='0'/><text class='c-yazi' x='220' y='56.5' font-size='14' text-anchor='middle'>5</text><rect class='c-cizgi' x='45' y='66' width='120' height='30' rx='0'/><text class='c-yazi' x='105' y='86.5' font-size='14' text-anchor='middle'>6, 8</text><rect class='c-cizgi' x='165' y='66' width='110' height='30' rx='0'/><text class='c-yazi' x='220' y='86.5' font-size='14' text-anchor='middle'>10</text><rect class='c-cizgi' x='45' y='96' width='120' height='30' rx='0'/><text class='c-yazi' x='105' y='116.5' font-size='14' text-anchor='middle'>9, 12</text><rect class='c-cizgi' x='165' y='96' width='110' height='30' rx='0'/><text class='c-yazi' x='220' y='116.5' font-size='14' text-anchor='middle'>15</text><rect class='c-cizgi' x='45' y='126' width='120' height='30' rx='0'/><text class='c-yazi' x='105' y='146.5' font-size='14' text-anchor='middle'>5, 12</text><rect class='c-cizgi' x='165' y='126' width='110' height='30' rx='0'/><text class='c-yazi' x='220' y='146.5' font-size='14' text-anchor='middle'>13</text><rect class='c-cizgi' x='45' y='156' width='120' height='30' rx='0'/><text class='c-yazi' x='105' y='176.5' font-size='14' text-anchor='middle'>8, 15</text><rect class='c-cizgi' x='165' y='156' width='110' height='30' rx='0'/><text class='c-yazi' x='220' y='176.5' font-size='14' text-anchor='middle'>17</text></svg>"
+    }
+   ],
+   "soru": {
+    "kok": "Dik kenarları 9 ve 12 olan dik üçgenin hipotenüsü kaçtır?",
+    "sik": [
+     "21",
+     "15",
+     "3"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Kenarlar toplanmış. Önce karelerini al, sonra topla.",
+     null,
+     "Kenarlar çıkarılmış. Kareleri topla: 81 + 144."
+    ],
+    "evet": "Evet: 81 + 144 = 225, √{225} = 15."
+   },
+   "yine": [
+    {
+     "yaz": "Tarlanın köşesinden köşesine çapraz yürürsen, kenarlardan dolaşmaktan kısa sürer. Ama tek bir kenardan uzundur. Hipotenüs hep bu ikisinin arasındadır."
+    },
+    {
+     "yaz": "Kontrol et: 6 ve 8",
+     "satir": [
+      "6 + 8 = 14, bundan kısa olmalı",
+      "8’den uzun olmalı",
+      "36 + 64 = 100, √{100} = 10"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Dik kenarları 8 ve 15 olan dik üçgenin hipotenüsü kaçtır?",
+    "sik": [
+     "23",
+     "7",
+     "17"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Kenarlar toplanmış. Karelerini topla: 64 + 225.",
+     "Kenarlar çıkarılmış. Karelerini topla.",
+     null
+    ],
+    "evet": "Evet: 64 + 225 = 289, √{289} = 17."
+   }
+  },
+  {
+   "bolum": "Piramit ve koni",
+   "baslik": "Piramidin iki yüksekliği",
+   "adim": [
+    {
+     "yaz": "Piramitte iki ayrı yükseklik vardır. Karışırlarsa sonuç bozulur. Şekilde ikisini de gör.",
+     "sekil": "<svg viewBox='0 0 320 196'><polygon class='c-dolu' points='65.9,149.5 182.2,164.9 150.0,35.1'/><polygon class='c-dolu' points='182.2,164.9 234.1,130.5 150.0,35.1'/><line class='s-ince c-cizgi' x1='234.1' y1='130.5' x2='117.8' y2='115.1' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='65.9' y1='149.5' x2='117.8' y2='115.1' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='117.8' y1='115.1' x2='150.0' y2='35.1' stroke-dasharray='4 4'/><line class='c-vurgu' x1='150' y1='35.1' x2='150' y2='140'/><line class='c-cizgi' x1='150' y1='35.1' x2='208.2' y2='147.7'/><line class='s-ince c-cizgi' x1='150.0' y1='140.0' x2='208.2' y2='147.7' stroke-dasharray='4 4'/><circle class='c-dolu2' cx='150.0' cy='140.0' r='3.5'/><circle class='c-dolu2' cx='208.2' cy='147.7' r='3.5'/><circle class='c-dolu2' cx='150.0' cy='35.1' r='3.5'/><text class='s-hale2 c-yazi' x='138' y='102.057' font-size='14' text-anchor='middle'>h</text><text class='s-hale2 c-yazi' x='192.082' y='89.4091' font-size='14' text-anchor='middle'>y</text><text class='s-hale2 c-yazi' x='176.429' y='137.224' font-size='12' text-anchor='middle'>yarısı</text></svg>"
+    },
+    {
+     "yaz": "**Cisim yüksekliği** (h): tepeden tabanın **ortasına** dimdik iner. Piramidin içindedir, dışarıdan göremezsin."
+    },
+    {
+     "yaz": "**Yan yüz yüksekliği** (y): tepeden taban **kenarının ortasına** iner. Yandaki üçgenin üstünde kayar gibi gider, eğiktir."
+    },
+    {
+     "yaz": "Bu iki çizgi, tabanın ortasından kenara giden kısa çizgiyle birleşince dik üçgen olur. O kısa çizgi, kare tabanda kenarın **yarısıdır**."
+    },
+    {
+     "yaz": "Birlikte: taban kenarı 6, cisim yüksekliği 4. Yan yüz yüksekliği kaç?",
+     "satir": [
+      "kenarın yarısı: 6 ÷ 2 = 3",
+      "karelerin toplamı: 9 + 16 = 25",
+      "√{25} = 5"
+     ],
+     "sekil": "<svg viewBox='0 0 320 172'><polygon class='c-dolu' points='65.9,125.5 182.2,140.9 150.0,34.9'/><polygon class='c-dolu' points='182.2,140.9 234.1,106.5 150.0,34.9'/><line class='s-ince c-cizgi' x1='234.1' y1='106.5' x2='117.8' y2='91.1' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='65.9' y1='125.5' x2='117.8' y2='91.1' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='117.8' y1='91.1' x2='150.0' y2='34.9' stroke-dasharray='4 4'/><line class='c-vurgu' x1='150' y1='34.9' x2='150' y2='116'/><line class='c-cizgi' x1='150' y1='34.9' x2='208.2' y2='123.7'/><line class='s-ince c-cizgi' x1='150.0' y1='116.0' x2='208.2' y2='123.7' stroke-dasharray='4 4'/><circle class='c-dolu2' cx='150.0' cy='116.0' r='3.5'/><circle class='c-dolu2' cx='208.2' cy='123.7' r='3.5'/><circle class='c-dolu2' cx='150.0' cy='34.9' r='3.5'/><text class='s-hale2 c-yazi' x='138' y='87.544' font-size='14' text-anchor='middle'>4</text><text class='s-hale2 c-yazi' x='192.082' y='77.268' font-size='14' text-anchor='middle'>?</text><text class='s-hale2 c-yazi' x='181.99' y='114.222' font-size='13' text-anchor='middle'>3</text></svg>"
+    },
+    {
+     "yaz": "En sık yanlış, 3 yerine 6 yazmaktır. Ortadan kenara giderken kenarın tamamını değil **yarısını** yürürsün. Eğik olan y, h’den hep uzundur."
+    }
+   ],
+   "soru": {
+    "kok": "Kare dik piramidin taban kenarı 16, cisim yüksekliği 6 cm. Yan yüz yüksekliği kaç cm’dir?",
+    "sik": [
+     "14",
+     "22",
+     "10"
+    ],
+    "dogru": 2,
+    "neden": [
+     "8 ile 6 toplanmış. Karelerini topla, sonra karekök al.",
+     "16 ile 6 toplanmış. Kenarın yarısını al, sonra kareleri topla.",
+     null
+    ],
+    "evet": "Evet: 8 × 8 + 6 × 6 = 100, √{100} = 10."
+   },
+   "yine": [
+    {
+     "yaz": "Çadır direği çadırın ortasında dimdik durur: h. Çadırın dışında, kumaşın üstünden kayan yağmur damlası ise eğik yoldan iner: y. Damla daha uzun yol gider."
+    },
+    {
+     "yaz": "Direk 8, ortadan kenara 6 olsun.",
+     "satir": [
+      "8 × 8 + 6 × 6 = 100",
+      "damlanın yolu 10"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Kare dik piramidin taban kenarı 18, cisim yüksekliği 12 cm. Yan yüz yüksekliği kaç cm’dir?",
+    "sik": [
+     "15",
+     "21",
+     "30"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "9 ile 12 toplanmış. Karelerini topla, sonra karekök al.",
+     "18 ile 12 toplanmış. Kenarın yarısını al, sonra kareleri topla."
+    ],
+    "evet": "Evet: 81 + 144 = 225, √{225} = 15."
+   }
+  },
+  {
+   "bolum": "Piramit ve koni",
+   "baslik": "Piramidin açınımı ve geri hesap",
+   "adim": [
+    {
+     "yaz": "Kare piramidi aç: ortada bir kare, dört yanında dört eş üçgen. Üçgenleri yukarı kaldırıp uçlarını birleştirirsen piramit kapanır.",
+     "sekil": "<svg viewBox='0 0 320 199'><polygon class='c-dolu' points='193.6,66.0 126.4,66.0 160.0,10.0'/><polygon class='c-dolu' points='193.6,133.2 193.6,66.0 249.6,99.6'/><polygon class='c-dolu' points='126.4,133.2 193.6,133.2 160.0,189.2'/><polygon class='c-dolu' points='126.4,66.0 126.4,133.2 70.4,99.6'/><rect class='c-dolu2' x='126.4' y='66' width='67.2' height='67.2' rx='0'/><text class='c-yazi' x='160' y='104.6' font-size='14' text-anchor='middle'>12</text><line class='s-ince c-cizgi' x1='160.0' y1='66.0' x2='160.0' y2='10.0' stroke-dasharray='4 4'/><text class='s-hale2 c-yazi' x='172' y='43.6' font-size='13' text-anchor='middle'>10</text><line class='s-ince c-cizgi' x1='70.4' y1='99.6' x2='126.4' y2='99.6' stroke-dasharray='4 4'/><line class='s-ince c-cizgi' x1='193.6' y1='99.6' x2='249.6' y2='99.6' stroke-dasharray='4 4'/><text class='s-hale2 c-yazi' x='104' y='94.6' font-size='13' text-anchor='middle'>10</text><text class='s-hale2 c-yazi' x='216' y='94.6' font-size='13' text-anchor='middle'>10</text></svg>"
+    },
+    {
+     "yaz": "Şekilde üçgenlerin boyu 10. Bu, piramidin **yan yüz yüksekliğidir**. Katlayınca eğik durur, dimdik değil. Cisim yüksekliği ondan kısa olur."
+    },
+    {
+     "yaz": "Bu açınım kare bir kâğıttan kesilse kâğıdın boyu ne olur?",
+     "satir": [
+      "üçgen + kare + üçgen",
+      "10 + 12 + 10 = 32"
+     ]
+    },
+    {
+     "yaz": "Tersi de sorulur: kâğıt 32, ortadaki kare 12. Üçgenin boyu kaç?",
+     "satir": [
+      "32 − 12 = 20",
+      "iki üçgen var: 20 ÷ 2 = 10"
+     ]
+    },
+    {
+     "yaz": "Şimdi cisim yüksekliği. Hipotenüs belli, **çıkaracağız**.",
+     "satir": [
+      "kenarın yarısı: 6",
+      "kareleri çıkar: 100 − 36 = 64",
+      "√{64} = 8"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Kare dik piramidin taban kenarı 8, yan yüz yüksekliği 5 cm. Cisim yüksekliği kaç cm’dir?",
+    "sik": [
+     "13",
+     "3",
+     "9"
+    ],
+    "dogru": 1,
+    "neden": [
+     "8 ile 5 toplanmış. Kenarın yarısını al, sonra kareleri çıkar.",
+     null,
+     "9, yüksekliğin karesi. Bir de karekökünü al."
+    ],
+    "evet": "Evet: 25 − 16 = 9, √{9} = 3."
+   },
+   "yine": [
+    {
+     "yaz": "Merdiveni duvara yasla. Merdiven eğik kenar, yani yan yüz yüksekliği. Merdivenin dibinin duvara uzaklığı, kenarın yarısı. Duvarda ulaştığı yer, cisim yüksekliği."
+    },
+    {
+     "yaz": "Merdiven 10, dibi duvardan 6 uzakta.",
+     "satir": [
+      "100 − 36 = 64",
+      "duvarda 8’e ulaşır"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Kare dik piramidin taban kenarı 24, yan yüz yüksekliği 13 cm. Cisim yüksekliği kaç cm’dir?",
+    "sik": [
+     "5",
+     "25",
+     "1"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "25, yüksekliğin karesi. Bir de karekökünü al.",
+     "13’ten 12 çıkarılmış. Önce kareler: 169 − 144."
+    ],
+    "evet": "Evet: 169 − 144 = 25, √{25} = 5."
+   }
+  },
+  {
+   "bolum": "Piramit ve koni",
+   "baslik": "Dik koni ve ana doğru",
+   "adim": [
+    {
+     "yaz": "Dondurma külahını ters çevir: altı daire, üstü tek bir tepe. Bu cisme **koni** denir. Tepe, dairenin tam ortasının üstündeyse **dik koni** olur.",
+     "sekil": "<svg viewBox='0 0 320 158'><path class='c-dolu' d='M92.0 126.0 A58.0 16.2 0 0 0 208.0 126.0 L150.0 16.0 Z'/><path class='s-ince2 c-cizgi' d='M92.0 126.0 A58.0 16.2 0 0 1 208.0 126.0' stroke-dasharray='4 4'/><line class='c-vurgu' x1='150' y1='16' x2='150' y2='126'/><line class='c-cizgi' x1='150' y1='126' x2='208' y2='126'/><line class='c-cizgi' x1='150' y1='16' x2='208' y2='126'/><circle class='c-dolu2' cx='150.0' cy='126.0' r='3.5'/><circle class='c-dolu2' cx='208.0' cy='126.0' r='3.5'/><circle class='c-dolu2' cx='150.0' cy='16.0' r='3.5'/><text class='s-hale2 c-yazi' x='138' y='84.2' font-size='14' text-anchor='middle'>h</text><text class='s-hale2 c-yazi' x='176.1' y='121' font-size='14' text-anchor='middle'>r</text><text class='c-yazi' x='192.36' y='62.2' font-size='14' text-anchor='start'>ana doğru</text></svg>"
+    },
+    {
+     "yaz": "**Yükseklik** (h) tepeden dairenin merkezine dimdik iner, içeridedir. **Yarıçap** (r) merkezden kenara gider."
+    },
+    {
+     "yaz": "**Ana doğru** tepeden dairenin kenarına, dıştaki yüzeyin üstünden iner. Eğiktir. Külahın kenarında parmağını kaydırırsan ana doğruyu çizersin."
+    },
+    {
+     "yaz": "Bu üçü bir dik üçgendir. Dik kenarlar h ile r, hipotenüs **ana doğru**. Kareyle uğraşırken yarıya bölmek yok, yarıçap zaten hazır."
+    },
+    {
+     "yaz": "Birlikte: r = 6, h = 8. Ana doğru kaç?",
+     "satir": [
+      "karelerin toplamı: 36 + 64 = 100",
+      "√{100} = 10"
+     ],
+     "sekil": "<svg viewBox='0 0 320 153'><path class='c-dolu' d='M75.0 116.0 A75.0 21.0 0 0 0 225.0 116.0 L150.0 16.0 Z'/><path class='s-ince2 c-cizgi' d='M75.0 116.0 A75.0 21.0 0 0 1 225.0 116.0' stroke-dasharray='4 4'/><line class='c-vurgu' x1='150' y1='16' x2='150' y2='116'/><line class='c-cizgi' x1='150' y1='116' x2='225' y2='116'/><line class='c-cizgi' x1='150' y1='16' x2='225' y2='116'/><circle class='c-dolu2' cx='150.0' cy='116.0' r='3.5'/><circle class='c-dolu2' cx='225.0' cy='116.0' r='3.5'/><circle class='c-dolu2' cx='150.0' cy='16.0' r='3.5'/><text class='s-hale2 c-yazi' x='138' y='78' font-size='14' text-anchor='middle'>8</text><text class='s-hale2 c-yazi' x='183.75' y='111' font-size='14' text-anchor='middle'>6</text><text class='c-yazi' x='199.5' y='58' font-size='14' text-anchor='start'>?</text></svg>"
+    },
+    {
+     "yaz": "Ters soru: ana doğru 13, r = 5. Yükseklik kaç?",
+     "satir": [
+      "169 − 25 = 144",
+      "√{144} = 12"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "r = 9 cm, h = 12 cm olan dik koninin ana doğrusu kaç cm’dir?",
+    "sik": [
+     "21",
+     "15",
+     "13"
+    ],
+    "dogru": 1,
+    "neden": [
+     "9 ile 12 toplanmış. Karelerini topla, sonra karekök al.",
+     null,
+     "5 ve 12’nin üçlüsüyle karışmış. Hesapla: 81 + 144."
+    ],
+    "evet": "Evet: 81 + 144 = 225, √{225} = 15."
+   },
+   "yine": [
+    {
+     "yaz": "Kum tepeciğini düşün. Tepesinden batırdığın çubuk yere dik iner: h. Tepeden yuvarlanan taş yamaçtan iner: ana doğru. Taşın yolu daha uzundur."
+    }
+   ],
+   "soru2": {
+    "kok": "r = 3 cm, h = 4 cm olan dik koninin ana doğrusu kaç cm’dir?",
+    "sik": [
+     "7",
+     "25",
+     "5"
+    ],
+    "dogru": 2,
+    "neden": [
+     "3 ile 4 toplanmış. Karelerini topla, sonra karekök al.",
+     "25, ana doğrunun karesi. Karekökünü al.",
+     null
+    ],
+    "evet": "Evet: 9 + 16 = 25, √{25} = 5."
+   }
+  },
+  {
+   "bolum": "Piramit ve koni",
+   "baslik": "Koninin açınımı",
+   "adim": [
+    {
+     "yaz": "Kâğıt külahı yandan kesip aç. Yan yüz bir **daire dilimi** olur. Altındaki taban da tam bir daire.",
+     "sekil": "<svg viewBox='0 0 320 158'><path class='c-dolu3' d='M34.9 83.7 A21.1 5.9 0 0 0 77.1 83.7 L56.0 24.0 Z'/><path class='s-ince2 c-cizgi' d='M34.9 83.7 A21.1 5.9 0 0 1 77.1 83.7' stroke-dasharray='4 4'/><path class='c-cizgi' d='M104.0 60.0 L132.0 60.0 M125.0 56.2 L132.0 60.0 L125.0 63.8'/><path class='c-dolu3' d='M212 16 L143.4 55.6 A79.2 79.2 0 0 0 280.6 55.6 Z'/><path class='c-vurgu' d='M143.4 55.6 A79.2 79.2 0 0 0 280.6 55.6'/><circle class='c-dolu2' cx='212.0' cy='121.6' r='26.4'/><text class='s-hale2 c-yazi' x='212' y='55.6' font-size='13' text-anchor='middle'>yan yüz</text><text class='s-hale2 c-yazi' x='279.724' y='43.72' font-size='12' text-anchor='middle'>ana doğru</text><text class='s-hale2 c-yazi' x='212' y='88.2' font-size='13' text-anchor='middle'>yay</text><text class='s-hale2 c-yazi' x='212' y='126.6' font-size='13' text-anchor='middle'>taban</text></svg>"
+    },
+    {
+     "yaz": "Dilimin iki düz kenarı, külahın tepesinden kenarına iniyordu. Yani dilimin yarıçapı **ana doğrudur**. Koninin yarıçapı değil."
+    },
+    {
+     "yaz": "Dilimin kıvrık kenarına **yay** denir. Kapanınca yay, tabanın etrafını tam sarar. Yani **yay = tabanın çevresi**."
+    },
+    {
+     "yaz": "Dilim, tam dairenin ne kadarı? Tam dönüş 360 derecedir. 180° yarısı, 120° üçte biri, 90° çeyreği.",
+     "sekil": "<svg viewBox='0 0 320 144'><circle class='c-ince' cx='58' cy='58' r='42'/><path class='c-dolu' d='M58 58 L100 58 A42 42 0 0 0 16.0 58.0 Z'/><text class='c-yazi' x='58' y='120' font-size='13' text-anchor='middle'>yarım daire</text><text class='c-yazi' x='58' y='138' font-size='13' text-anchor='middle'>180°</text><circle class='c-ince' cx='160' cy='58' r='42'/><path class='c-dolu' d='M160 58 L202 58 A42 42 0 0 0 139.0 21.6 Z'/><text class='c-yazi' x='160' y='120' font-size='13' text-anchor='middle'>üçte bir</text><text class='c-yazi' x='160' y='138' font-size='13' text-anchor='middle'>120°</text><circle class='c-ince' cx='262' cy='58' r='42'/><path class='c-dolu' d='M262 58 L304 58 A42 42 0 0 0 262.0 16.0 Z'/><text class='c-yazi' x='262' y='120' font-size='13' text-anchor='middle'>çeyrek</text><text class='c-yazi' x='262' y='138' font-size='13' text-anchor='middle'>90°</text></svg>"
+    },
+    {
+     "yaz": "Birlikte: yarıçapı 12 cm olan **yarım daireden** külah yapalım, π = 3.",
+     "satir": [
+      "tam çember: 2 × 3 × 12 = 72",
+      "yay onun yarısı: 36",
+      "taban çevresi 36: r = 36 ÷ 6 = 6 cm"
+     ]
+    },
+    {
+     "yaz": "Açı bildik biri değilse kesir yaz. Dilim 216°, yarıçap 10 olsun.",
+     "satir": [
+      "{{216|360}} = {{3|5}}, ikisini de 72’ye böldük",
+      "tam çember: 2 × 3 × 10 = 60",
+      "yay: 60’ın {{3|5}}’i = 36",
+      "r = 36 ÷ 6 = 6 cm"
+     ]
+    },
+    {
+     "yaz": "Bu külahın yüksekliği kaç? Ana doğru 10, r = 6.",
+     "satir": [
+      "100 − 36 = 64",
+      "√{64} = 8 cm"
+     ]
+    },
+    {
+     "yaz": "Dikkat: soru bazen kesilip **atılan** dilimin açısını verir. Külah kalan parçadan yapılır. Önce 360’tan çıkar: 144° atıldıysa 216° kalır."
+    }
+   ],
+   "soru": {
+    "kok": "Yarıçapı 16 cm olan **çeyrek** daireden külah yapılıyor. Taban yarıçapı kaç cm olur? (π yerine 3 alınız.)",
+    "sik": [
+     "16",
+     "8",
+     "4"
+    ],
+    "dogru": 2,
+    "neden": [
+     "16, ana doğru olur. Tabanın çevresi yaya eşittir, önce yayı bul.",
+     "Yarısı alınmış. Çeyrek, dörtte birdir.",
+     null
+    ],
+    "evet": "Evet: 96 ÷ 4 = 24, 24 ÷ 6 = 4."
+   },
+   "yine": [
+    {
+     "yaz": "Tam daire yarım daireye inince külahın ağzı da yarıya iner. Çeyreğe inince ağız dörtte bire iner. Dilim ne kadarsa taban yarıçapı, dilimin yarıçapının o kadarıdır."
+    },
+    {
+     "yaz": "Çeyrek daire, yarıçap 8:",
+     "satir": [
+      "8’in dörtte biri",
+      "taban yarıçapı 2"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Yarıçapı 10 cm olan **yarım** daireden külah yapılıyor. Taban yarıçapı kaç cm olur? (π yerine 3 alınız.)",
+    "sik": [
+     "5",
+     "10",
+     "20"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "10, ana doğru olur. Yay tam çemberin yarısı: 30 cm.",
+     "İki katı alınmış. Yarım dairenin yayı kısadır, taban küçülür."
+    ],
+    "evet": "Evet: 60 ÷ 2 = 30, 30 ÷ 6 = 5."
+   }
+  },
+  {
+   "bolum": "Piramit ve koni",
+   "baslik": "Yüzeyde en kısa yol",
+   "adim": [
+    {
+     "yaz": "Bir karınca kutunun dışında A’dan B’ye yürüyecek. Kutunun içinden geçemez. En kısa yolu nasıl buluruz?"
+    },
+    {
+     "yaz": "Yan yüzü **aç, düzle**. Düz kâğıtta en kısa yol cetvelle çizilen **düz çizgidir**.",
+     "sekil": "<svg viewBox='0 0 320 98'><path class='c-dolu3' d='M18.0 30.0 L18.0 70.0 A32.0 9.0 0 0 0 82.0 70.0 L82.0 30.0 Z'/><path class='s-ince2 c-cizgi' d='M18.0 70.0 A32.0 9.0 0 0 1 82.0 70.0' stroke-dasharray='4 4'/><ellipse class='c-dolu3' cx='50.0' cy='30.0' rx='32.0' ry='9.0'/><rect class='c-dolu3' x='112' y='30' width='192' height='40' rx='0'/><line class='s-ince c-cizgi' x1='208.0' y1='30.0' x2='208.0' y2='70.0' stroke-dasharray='4 4'/><line class='c-vurgu' x1='112' y1='70' x2='208' y2='30'/><circle class='c-dolu2' cx='112.0' cy='70.0' r='4.5'/><circle class='c-dolu2' cx='208.0' cy='30.0' r='4.5'/><circle class='c-dolu2' cx='18.0' cy='70.0' r='4.5'/><circle class='c-dolu2' cx='82.0' cy='30.0' r='4.5'/><text class='c-yazi' x='17' y='90' font-size='13' text-anchor='middle'>A</text><text class='c-yazi' x='84' y='20' font-size='13' text-anchor='middle'>B</text><text class='c-yazi' x='112' y='90' font-size='13' text-anchor='middle'>A</text><text class='c-yazi' x='208' y='20' font-size='13' text-anchor='middle'>B</text><text class='c-yazi' x='164' y='90' font-size='12' text-anchor='middle'>çevrenin yarısı</text><text class='s-hale2 c-yazi' x='220' y='55' font-size='13' text-anchor='middle'>h</text></svg>"
+    },
+    {
+     "yaz": "B, A’nın tam karşı tarafında ve üst kenardaysa karınca **yarım tur** döner. Yatay yol çevrenin tamamı değil yarısıdır."
+    },
+    {
+     "yaz": "Birlikte: r = 4, h = 5, π = 3.",
+     "satir": [
+      "çevre: 2 × 3 × 4 = 24, yarısı 12",
+      "dik üçgen: 12 ve 5",
+      "144 + 25 = 169, √{169} = 13"
+     ]
+    },
+    {
+     "yaz": "B, A’nın tam üstündeyse ve ip **bir tam tur** dolanıyorsa bu kez yatay yol çevrenin tamamıdır. Kaç tur döndüğüne bak."
+    }
+   ],
+   "soru": {
+    "kok": "r = 3, h = 12 cm. A altta, B üstte ve tam karşı tarafta. Yüzeyden en kısa yol kaç cm’dir? (π yerine 3 alınız.)",
+    "sik": [
+     "15",
+     "21",
+     "12"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Önce yatay sonra dik gidilmiş: 9 + 12. Çapraz yol daha kısa.",
+     "12, dümdüz yukarı çıkış. B karşı tarafta, yarım tur da var."
+    ],
+    "evet": "Evet: yarım çevre 9, 81 + 144 = 225, 15."
+   },
+   "yine": [
+    {
+     "yaz": "Kâğıt rulonun üstüne çapraz bir çizgi çiz, sonra ruloyu aç. Kıvrılarak dolanan çizgi, düz kâğıtta dümdüz görünür."
+    }
+   ],
+   "soru2": {
+    "kok": "r = 2, h = 8 cm. A altta, B üstte ve tam karşı tarafta. Yüzeyden en kısa yol kaç cm’dir? (π yerine 3 alınız.)",
+    "sik": [
+     "14",
+     "10",
+     "8"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Önce yatay sonra dik gidilmiş: 6 + 8. Çapraz yol daha kısa.",
+     null,
+     "8, dümdüz yukarı çıkış. Yarım tur da var."
+    ],
+    "evet": "Evet: yarım çevre 6, 36 + 64 = 100, 10."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi",
+   "baslik": "Soruya nereden başlarım?",
+   "adim": [
+    {
+     "yaz": "Uzun bir hikâye gelince önce tek şeyi sor: **ne isteniyor?** Yüzey mi, içi mi, kenar mı?",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='15' y='6' width='180' height='30' rx='0'/><text class='c-yazi' x='105' y='26.5' font-size='14' text-anchor='middle'>soruda geçen</text><rect class='c-dolu' x='195' y='6' width='110' height='30' rx='0'/><text class='c-yazi' x='250' y='26.5' font-size='14' text-anchor='middle'>aradığın</text><rect class='c-cizgi' x='15' y='36' width='180' height='30' rx='0'/><text class='c-yazi' x='105' y='56.5' font-size='14' text-anchor='middle'>doldurmak, su, litre</text><rect class='c-cizgi' x='195' y='36' width='110' height='30' rx='0'/><text class='c-yazi' x='250' y='56.5' font-size='14' text-anchor='middle'>hacim</text><rect class='c-cizgi' x='15' y='66' width='180' height='30' rx='0'/><text class='c-yazi' x='105' y='86.5' font-size='14' text-anchor='middle'>boya, etiket, kumaş</text><rect class='c-cizgi' x='195' y='66' width='110' height='30' rx='0'/><text class='c-yazi' x='250' y='86.5' font-size='14' text-anchor='middle'>yüzey alanı</text><rect class='c-cizgi' x='15' y='96' width='180' height='30' rx='0'/><text class='c-yazi' x='105' y='116.5' font-size='14' text-anchor='middle'>tel, çubuk, kenar bandı</text><rect class='c-cizgi' x='195' y='96' width='110' height='30' rx='0'/><text class='c-yazi' x='250' y='116.5' font-size='14' text-anchor='middle'>ayrıtlar</text></svg>"
+    },
+    {
+     "yaz": "Sonra verilenleri bu sırayla yokla.",
+     "satir": [
+      "çap mı, yarıçap mı?",
+      "birimler aynı mı?",
+      "kapağı var mı?",
+      "π için ne denmiş?"
+     ]
+    },
+    {
+     "yaz": "Küçük bir şekil çiz, ölçüleri üstüne yaz. Hikâyedeki fiyat, kutu sayısı, renk gibi işe yaramayanları çizme."
+    },
+    {
+     "yaz": "“**En az kaç** sefer, kaç kutu?” sorularında sonuç virgüllü çıkarsa **yukarı** tamamla. 100 kova su, 30 kovalık tankla taşınacak.",
+     "satir": [
+      "100 ÷ 30 = 3,3…",
+      "3 sefer 90 eder, yetmez",
+      "4 sefer gerekir"
+     ]
+    },
+    {
+     "yaz": "“Hacmi %25 artıyor” derse önce artışı bul, sonra ekle. %25, çeyrek demektir.",
+     "satir": [
+      "40’ın çeyreği: 10",
+      "40 + 10 = 50"
+     ]
+    },
+    {
+     "yaz": "Birden çok kutu karşılaştırılıyorsa önce **şartı sağlamayanı ele**, sonra kalanları istenen şeye göre sırala."
+    }
+   ],
+   "soru": {
+    "kok": "“Silindir bir direğin yalnız yanı boyanacak.” Hangisini hesaplarsın?",
+    "sik": [
+     "Hacmini",
+     "Taban alanını",
+     "Yan yüz alanını"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Hacim, içine sığanı söyler. Boya dışarıya sürülür.",
+     "Taban, alttaki ve üstteki dairedir. Soruda yalnız yanı denmiş.",
+     null
+    ],
+    "evet": "Evet: çevre × yükseklik."
+   },
+   "yine": [
+    {
+     "yaz": "Elini cismin neresine koyacağını düşün. İçine mi daldırıyorsun? Hacim. Dışında mı gezdiriyorsun? Alan. Kenarında mı yürütüyorsun? Ayrıt."
+    }
+   ],
+   "soru2": {
+    "kok": "“Silindir bir varile kaç litre yağ sığar?” Hangisini hesaplarsın?",
+    "sik": [
+     "Hacmini",
+     "Yüzey alanını",
+     "Çevresini"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Yüzey, varilin dışını kaplar. Yağ içeride.",
+     "Çevre bir uzunluktur. Litre, içine sığanı ölçer."
+    ],
+    "evet": "Evet: taban alanı × yükseklik, sonra litreye çevir."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi",
+   "baslik": "Hepsi birlikte: boya rulosu",
+   "adim": [
+    {
+     "yaz": "Boya rulosu bir silindirdir. Duvarda **bir tam tur** dönünce yan yüzünü duvara basar. İz, açılmış yan yüz kadar bir dikdörtgendir.",
+     "sekil": "<svg viewBox='0 0 320 112'><path class='c-dolu' d='M28 42 L88 42 A4 12 0 0 1 88 66 L28 66 Z'/><ellipse class='c-dolu2' cx='28' cy='54' rx='4' ry='12'/><line class='c-vurgu' x1='28' y1='42' x2='28' y2='66'/><text class='c-yazi' x='34' y='32' font-size='13' text-anchor='middle'>çap 8 cm</text><text class='c-yazi' x='58' y='86' font-size='13' text-anchor='middle'>20 cm</text><path class='c-cizgi' d='M106.0 54.0 L134.0 54.0 M127.0 50.2 L134.0 54.0 L127.0 57.8'/><rect class='c-dolu3' x='150' y='24' width='72' height='60' rx='0'/><text class='c-yazi' x='186' y='59' font-size='13' text-anchor='middle'>1 tur</text><text class='c-yazi' x='186' y='103' font-size='13' text-anchor='middle'>çevre: 24 cm</text><text class='c-yazi' x='230' y='59' font-size='13' text-anchor='start'>20 cm</text></svg>"
+    },
+    {
+     "yaz": "Rulonun çapı 8, boyu 20 cm, π = 3. Bir turda ne kadar boyar?",
+     "satir": [
+      "çevre: 8 × 3 = 24",
+      "24 × 20 = 480 cm^{2}"
+     ]
+    },
+    {
+     "yaz": "Duvar 3 m eninde, 2 m yüksekliğinde. İçinde 60 cm’ye 200 cm bir kapı var, boyanmayacak. Rulo santimetreyle verildi, duvarı da **santimetreye çevir**."
+    },
+    {
+     "yaz": "Boyanacak alan:",
+     "satir": [
+      "duvar: 300 × 200 = 60 000",
+      "kapı: 60 × 200 = 12 000",
+      "kalan: 60 000 − 12 000 = 48 000 cm^{2}"
+     ]
+    },
+    {
+     "yaz": "Rulo kaç tur döner? Bir batırışta 10 tur boyarsa kaç kez batırılır?",
+     "satir": [
+      "48 000 ÷ 480 = 100 tur",
+      "100 ÷ 10 = 10 kez"
+     ]
+    },
+    {
+     "yaz": "Bak, yeni hiçbir şey yoktu. Yan yüz alanı, dikdörtgenin alanı, birim çevirme, bölme. Uzun soru, kısa işlerin art arda dizilmesidir."
+    }
+   ],
+   "soru": {
+    "kok": "Çapı 10 cm, boyu 20 cm olan rulo bir tam turda kaç cm^{2} boyar? (π yerine 3 alınız.)",
+    "sik": [
+     "200",
+     "600",
+     "1200"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Çap ile boy çarpılmış. Rulo dönünce çevresi kadar yol alır.",
+     null,
+     "10 yarıçap sanılmış. 10 zaten çap, çevre 30."
+    ],
+    "evet": "Evet: çevre 30, 30 × 20 = 600."
+   },
+   "yine": [
+    {
+     "yaz": "Rulonun üstüne kâğıt sar, kâğıdı aç, duvara yapıştır. Bir turun izi işte o kâğıttır."
+    },
+    {
+     "yaz": "Çap 2, boy 5 için:",
+     "satir": [
+      "etrafı: 2 × 3 = 6",
+      "6 × 5 = 30 cm^{2}"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Çapı 5 cm, boyu 10 cm olan rulo bir tam turda kaç cm^{2} boyar? (π yerine 3 alınız.)",
+    "sik": [
+     "300",
+     "50",
+     "150"
+    ],
+    "dogru": 2,
+    "neden": [
+     "5 yarıçap sanılmış. 5 zaten çap, çevre 15.",
+     "Çap ile boy çarpılmış. Çevreyi kullan.",
+     null
+    ],
+    "evet": "Evet: çevre 15, 15 × 10 = 150."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi",
+   "baslik": "Hepsi birlikte: aradaki boşluk",
+   "adim": [
+    {
+     "yaz": "Bir koliye 6 kavanoz diziliyor: yan yana 3, arka arkaya 2. Kavanozların çapı 10, boyu 12 cm. Kavanozlar birbirine ve koliye değiyor. Boş kalan yer ne kadar?",
+     "sekil": "<svg viewBox='0 0 320 156'><rect class='c-dolu' x='20' y='14' width='162' height='108' rx='0'/><circle class='c-dolu2' cx='47.0' cy='41.0' r='27.0'/><circle class='c-dolu2' cx='47.0' cy='95.0' r='27.0'/><circle class='c-dolu2' cx='101.0' cy='41.0' r='27.0'/><circle class='c-dolu2' cx='101.0' cy='95.0' r='27.0'/><circle class='c-dolu2' cx='155.0' cy='41.0' r='27.0'/><circle class='c-dolu2' cx='155.0' cy='95.0' r='27.0'/><line class='c-cizgi' x1='20' y1='134' x2='182' y2='134'/><line class='c-cizgi' x1='20' y1='130' x2='20' y2='138'/><line class='c-cizgi' x1='182' y1='130' x2='182' y2='138'/><text class='s-hale2 c-yazi' x='101' y='152' font-size='13' text-anchor='middle'>3 × 10 = 30 cm</text><line class='c-cizgi' x1='194' y1='14' x2='194' y2='122'/><line class='c-cizgi' x1='198' y1='14' x2='190' y2='14'/><line class='c-cizgi' x1='198' y1='122' x2='190' y2='122'/><text class='s-hale2 c-yazi' x='250' y='73' font-size='13' text-anchor='middle'>2 × 10 = 20 cm</text></svg>"
+    },
+    {
+     "yaz": "Boşluğun şekli tuhaf, doğrudan hesaplanmaz. Ama **bütünden doluyu çıkarabilirsin**."
+    },
+    {
+     "yaz": "Bütün: koli.",
+     "satir": [
+      "3 × 10 = 30, 2 × 10 = 20, yükseklik 12",
+      "30 × 20 × 12 = 7200 cm^{3}"
+     ]
+    },
+    {
+     "yaz": "Dolu: kavanozlar, π = 3.",
+     "satir": [
+      "r = 5, bir kavanoz: 75 × 12 = 900",
+      "6 kavanoz: 6 × 900 = 5400"
+     ]
+    },
+    {
+     "yaz": "Boşluk:",
+     "satir": [
+      "7200 − 5400",
+      "1800 cm^{3}"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Kenarı 10 cm olan küp kutuya, çapı 10 ve boyu 10 cm olan silindir mum tam giriyor. Boş yer kaç cm^{3} olur? (π yerine 3 alınız.)",
+    "sik": [
+     "250",
+     "750",
+     "1000"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "750, mumun hacmi. Kutudan bunu çıkar.",
+     "1000, kutunun hacmi. Mumun kapladığı yeri çıkar."
+    ],
+    "evet": "Evet: 1000 − 75 × 10 = 1000 − 750 = 250."
+   },
+   "yine": [
+    {
+     "yaz": "Kurabiye hamurunu açıp yuvarlaklar kesiyorsun. Arada kalan hamuru parça parça ölçmezsin. Bütün hamurdan kestiğin yuvarlakları çıkarırsın."
+    },
+    {
+     "yaz": "Hamur 100, her yuvarlak 20, 4 tane kestin.",
+     "satir": [
+      "yuvarlaklar: 4 × 20 = 80",
+      "kalan: 100 − 80 = 20"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Eni 8, boyu 4, yüksekliği 10 cm kutuya, çapı 4 ve boyu 10 cm olan 2 kavanoz tam giriyor. Boş yer kaç cm^{3} olur? (π yerine 3 alınız.)",
+    "sik": [
+     "200",
+     "80",
+     "240"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Yalnız bir kavanoz çıkarılmış. Kutuda iki tane var.",
+     null,
+     "240, iki kavanozun hacmi. Kutudan bunu çıkar."
+    ],
+    "evet": "Evet: kutu 320, kavanozlar 2 × 120 = 240, fark 80."
+   }
+  }
+ ]
+}
