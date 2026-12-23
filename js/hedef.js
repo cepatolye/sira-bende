@@ -1,13 +1,21 @@
 // Hedef puan, kalan süre ve sınav tekrarı. Ekrandan bağımsızdır; araclar/test.mjs dener.
 import {GUN,gunNo,net,ADIMLAR,adimNo} from './motor.js';
 // Yeni sınav (YKS) buraya eklenir. `kayip`: bütün netler 0 iken 500'den düşen yaklaşık puan.
-export const SINAVLAR={lgs:{ad:'LGS',tarih:[2027,5,13],enaz:200,encok:500,kayip:305,ders:{matematik:20,turkce:20}}};
+export const SINAVLAR={lgs:{ad:'LGS',tarih:[2027,5,13],enaz:200,encok:500,kayip:305,ders:{matematik:20,turkce:20},
+  // [soru, katsayı]
+  hepsi:{matematik:[20,4],turkce:[20,4],fen:[20,4],inkilap:[10,1],din:[10,1],ingilizce:[10,1]}}};
 export const sinavi=d=>SINAVLAR[d.hedef?.sinav]||SINAVLAR.lgs;
 export const TEKRAR_GUN=21;
 export const kalanGun=(d,t)=>{const n=gunNo(+new Date(...sinavi(d).tarih,12))-gunNo(t);return n>=0?n:null};
 // Resmî puan o yılın ortalamasıyla hesaplanır; bu yalnız kaba bir orandır.
 export const hedefOran=d=>{const s=sinavi(d),p=d.hedef?.puan;return p?Math.max(.1,Math.min(1,1-(500-p)/s.kayip)):null};
 export const hedefNet=(d,ders)=>{const o=hedefOran(d);return o==null?null:Math.round(o*sinavi(d).ders[ders])};
+// Bütün dersler için gereken yaklaşık net. {ders:[{ders,n,net}],toplam,soru}
+export function gerekenNet(puan,s=SINAVLAR.lgs){const o=hedefOran({hedef:{puan}}),ders=Object.entries(s.hepsi).map(([d,[n]])=>({ders:d,n,net:Math.round(o*n)}));return {ders,toplam:ders.reduce((a,x)=>a+x.net,0),soru:ders.reduce((a,x)=>a+x.n,0)}}
+// Altı dersin de girildiği son denemeden yaklaşık puan; eksik ders varsa null.
+export function tahminPuan(d){const s=sinavi(d),x=d.deneme.filter(x=>Object.keys(s.hepsi).every(k=>x.ders?.[k])).at(-1);if(!x)return null;let a=0,b=0;for(const [k,[n,w]] of Object.entries(s.hepsi)){a+=w*Math.max(0,net(x.ders[k].d,x.ders[k].y));b+=w*n}return {puan:Math.round((500-s.kayip*(1-a/b))/5)*5,t:x.t}}
+// 1 netin yaklaşık puan karşılığı
+export const netPuan=(ders,s=SINAVLAR.lgs)=>s.kayip*s.hepsi[ders][1]/Object.values(s.hepsi).reduce((a,[n,w])=>a+n*w,0);
 export const simdiNet=(d,ders)=>{const l=d.deneme.filter(x=>x.ders?.[ders]).slice(-2).map(x=>net(x.ders[ders].d,x.ders[ders].y));return l.length?Math.round(l.reduce((a,b)=>a+b,0)/l.length*10)/10:null};
 // Sınavda ağırlığı yüksek olan önce: Türkçede okuma ve anlam, dil bilgisinden çok soru getirir.
 const AGIR={sozcuk:3,cumle:3,'ana-dusunce':3,yapi:3,mantik:3,gorsel:3,yazim:2,sanat:1,fiilimsi:1,ogeler:1,cati:1,bozukluk:1};
