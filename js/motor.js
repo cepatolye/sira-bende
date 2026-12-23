@@ -2,7 +2,7 @@
 export const GUN=864e5;
 export const gunNo=t=>{const d=new Date(t);return Math.floor((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()))/GUN)};
 export const gunAd=t=>{const d=new Date(t);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
-export const bos=()=>({v:1,ad:'',ilgi:'',neden:'',dakika:10,yazili:false,basla:0,islenen:{},konu:{},aktif:'',gunler:{},tuzak:[],deneme:[],ayar:{tema:'',ses:false,yazi:1}});
+export const bos=()=>({v:1,ad:'',ilgi:'',neden:'',dakika:10,yazili:false,basla:0,islenen:{},konu:{},aktif:'',gunler:{},tuzak:[],deneme:[],yarim:null,ayar:{tema:'',ses:false,yazi:1,gunGizle:false}});
 // Bir konunun yolu. Süreler dakika.
 export const ADIMLAR=[
  {id:'yoklama',ad:'Yoklama',alt:'Nerede olduğunu görelim',dk:5},
@@ -19,13 +19,13 @@ const yeniKonu=()=>({asama:'calis',adim:0,sorular:{},ilk:null,yedi:null,yirmibir
 export const konuDurum=(d,id)=>d.konu[id]||null;
 export function konuBasla(d,id,t){if(!d.konu[id]){d.konu[id]=yeniKonu();d.konu[id].tarih=t}d.aktif=id;return d.konu[id]}
 // Yoklama bitti: 4+ doğru ise konu bekletilip 7. gün yoklanır; değilse ilk kırılan basamağa göre yol açılır.
-export function yoklamaBitti(d,id,sonuc,t){const k=konuBasla(d,id,t);k.ilk={d:sonuc.filter(x=>x.dogru).length,n:sonuc.length,t};
+export function yoklamaBitti(d,id,sonuc,t){if(d.konu[id]?.ilk)return 'tekrar';const k=konuBasla(d,id,t);k.ilk={d:sonuc.filter(x=>x.dogru).length,n:5,t};
   if(k.ilk.d>=4){k.asama='bekle7';k.sonra=t+7*GUN;k.adim=ADIMLAR.length;if(d.aktif===id)d.aktif='';return 'biliyor'}
   k.adim=1;return sonuc.some(x=>x.basamak===1&&!x.dogru)?'temel':'orta'}
 export function adimBitti(d,id,adimId,t){const k=d.konu[id];const n=adimNo(adimId);if(n>=k.adim)k.adim=n+1;
   if(k.adim>=ADIMLAR.length&&k.asama==='calis'){k.asama='bekle7';k.sonra=t+7*GUN;if(d.aktif===id)d.aktif=''}return k}
 // 7. ve 21. gün kanıtı. 5'te 4 geçer.
-export function kanitBitti(d,id,sonuc,t){const k=d.konu[id];const p={d:sonuc.filter(x=>x.dogru).length,n:sonuc.length,t};
+export function kanitBitti(d,id,sonuc,t){const k=d.konu[id];const p={d:sonuc.filter(x=>x.dogru).length,n:5,t};k.zor=0;
   if(k.asama==='bekle7'){k.yedi=p;if(p.d>=4){k.asama='bekle21';k.sonra=t+14*GUN;return 'gecti7'}}
   else{k.yirmibir=p;if(p.d>=4){k.asama='kapandi';k.kapanis=t;k.sonra=0;return 'kapandi'}}
   const kirik=Math.min(...sonuc.filter(x=>!x.dogru).map(x=>x.basamak));k.asama='calis';k.adim=adimNo('b'+Math.max(1,kirik));k.sonra=0;return 'acildi'}
@@ -34,7 +34,7 @@ export const vakti=(d,t)=>Object.entries(d.konu).filter(([,k])=>(k.asama==='bekl
 export function basamakDurum(sonuc,toplam=3){const d=sonuc.filter(x=>x.dogru).length,y=sonuc.length-d;if(d>=2)return 'gecti';if(sonuc.length>=toplam||y>=2)return 'in';return 'devam'}
 // Tuzak defteri: yanlış soru 1, 3, 7 gün sonra geri gelir; üst üste iki kez çözülünce çıkar.
 export function tuzakEkle(d,q,konu,secilen,t,sebep){let x=d.tuzak.find(z=>z.q===q);if(!x){x={q,konu,t,kez:0};d.tuzak.push(x)}Object.assign(x,{secilen,sebep:sebep||x.sebep||'',ok:0,sonra:t+GUN,kez:x.kez+1,bitti:0});return x}
-export function tuzakTekrar(d,q,dogru,t){const x=d.tuzak.find(z=>z.q===q);if(!x)return null;if(dogru){x.ok++;x.sonra=t+(x.ok===1?3:7)*GUN;if(x.ok>=2)x.bitti=t}else{x.ok=0;x.kez++;x.sonra=t+GUN}return x}
+export function tuzakTekrar(d,q,dogru,t){const x=d.tuzak.find(z=>z.q===q);if(!x)return null;if(dogru){if(x.sonOk===gunNo(t))return x;x.sonOk=gunNo(t);x.ok++;x.sonra=t+(x.ok===1?3:7)*GUN;if(x.ok>=2)x.bitti=t}else{x.ok=0;x.kez++;x.sonra=t+GUN}return x}
 export const tuzakVakti=(d,t)=>d.tuzak.filter(x=>!x.bitti&&gunNo(x.sonra)<=gunNo(t)).sort((a,b)=>a.sonra-b.sonra);
 // Sıradaki konu: denemede takılınan konular öne geçer, eksik ön koşul varsa önce o gelir, dersler dönüşümlü gider.
 export function oner(d,konular){
@@ -57,12 +57,26 @@ export function plan(d,konular,t){
   return is}
 export function islendi(d,t,dk,soru=0){const g=d.gunler[gunAd(t)]??={dk:0,soru:0};g.dk+=dk;g.soru+=soru;return g}
 export const haftaBasi=t=>{const x=new Date(t);x.setHours(12,0,0,0);x.setDate(x.getDate()-((x.getDay()+6)%7));return +x};
-export const haftaGunleri=(d,t)=>Array.from({length:7},(_,i)=>{const x=haftaBasi(t)+i*GUN;return {t:x,ad:gunAd(x),is:!!d.gunler[gunAd(x)]?.dk}});
+export const haftaGunleri=(d,t)=>Array.from({length:7},(_,i)=>{const x=haftaBasi(t)+i*GUN;return {t:x,ad:gunAd(x),is:!!(d.gunler[gunAd(x)]?.dk||d.gunler[gunAd(x)]?.soru)}});
 export const net=(d,y)=>Math.round((d-y/3)*100)/100;
 // Veliye giden özet. Net, yanlış sayısı ve kaçan gün YAZILMAZ.
 const AILE=['Bu akşam 20 dakika televizyonun sesini kısın, çalışma saatini birlikte seçin.','“Bugün en çok neye takıldın?” diye sorun, cevabı düzeltmeden dinleyin.','Bir akşam çayını onun masasına götürün; soru sormadan bırakın.','Sizin vazgeçmeyip başardığınız bir işi anlatın. Ders çıkarmadan.','Uyku saatini birlikte konuşun. Dinlenen kafa daha iyi öğrenir.','Hafta sonu bir saat dışarı çıkın. O saat ders konuşmayın.','“Bana şu konuyu anlatsana” deyin. Anlatan daha iyi öğrenir.','Bu hafta kimseyle kıyaslamayın; yalnız geçen haftaki haliyle konuşun.'];
 export function veliOzet(d,konular,t){const ad=d.ad||'Çocuğunuz',bas=haftaBasi(t);const h=haftaGunleri(d,t).filter(x=>x.is).length;const adi=id=>konular.find(k=>k.id===id)?.ad;const s=[];
-  s.push(h?`${ad} bu hafta ${h} gün çalıştı.`:`${ad} bu haftaya yeni başlıyor.`);
+  s.push(d.ayar.gunGizle?`${ad} çalışmasını sürdürüyor.`:h?`${ad} bu hafta ${h} gün çalıştı.`:`${ad} bu haftaya yeni başlıyor.`);
   for(const [id,k] of Object.entries(d.konu)){if(k.kapanis>=bas)s.push(`“${adi(id)}” konusunu kapattı: üç hafta sonra yeni sorularla da çözdü.`);else if(k.yedi?.t>=bas&&k.asama==='bekle21')s.push(`“${adi(id)}” iyiye gidiyor: bir hafta sonra yeni sorularla yeniden çözdü.`)}
   const c=Object.keys(d.konu).find(k=>d.konu[k].asama==='calis');if(c)s.push(`Şu an “${adi(c)}” üzerinde çalışıyor.`);
   const no=Math.floor(gunNo(t)/7);return {metin:s.join(' '),aile:AILE[no%AILE.length],soyleme:'“Netin kaç oldu?”',soyle:h?'“Emek verdiğini görüyorum.”':'“Ne zaman başlamak istersen yanındayım.”'}}
+
+// Kanıt soruları: önce hiç görülmemişler (önce bu yoklamanınkiler), yetmezse en eski görülenler. {sorular, yeni}
+export function kanitSec(sorular,gorulen,rol){const p=q=>q.rol===rol?0:q.rol==='calis'||q.rol==='yoklama'?1:2,istenen=rol==='kanit7'?[2,2,3,3,4]:[2,3,3,4,4];
+  const taze=sorular.filter(q=>!gorulen[q.id]&&(q.rol===rol||q.basamak>1)).sort((a,b)=>p(a)-p(b)),eski=sorular.filter(q=>gorulen[q.id]&&q.basamak>1).sort((a,b)=>gorulen[a.id].t-gorulen[b.id].t),sec=[];
+  for(const havuz of [taze,eski])for(const kati of [true,false])for(const b of istenen){if(sec.length>=5)break;const eksik=istenen.filter(x=>x===b).length-sec.filter(q=>q.basamak===b).length;const q=havuz.find(q=>!sec.includes(q)&&(kati?q.basamak===b&&eksik>0:true));if(q)sec.push(q)}
+  return {sorular:sec.sort((x,y)=>x.basamak-y.basamak),yeni:sec.filter(q=>!gorulen[q.id]).length}}
+// Kaydı okurken bozuk parçaları ayıklar; hiç okunamıyorsa null döner.
+export function onar(x){const b=bos();if(!x||typeof x!=='object'||Array.isArray(x)||x.v!==1)return null;const nes=o=>o&&typeof o==='object'&&!Array.isArray(o),say=n=>Number.isFinite(n);
+  for(const k in b)if(k!=='yarim'&&typeof x[k]===typeof b[k]&&x[k]!==null&&Array.isArray(x[k])===Array.isArray(b[k]))b[k]=x[k];
+  b.ayar={...bos().ayar,...b.ayar};if(![5,10,20].includes(b.dakika))b.dakika=10;if(!say(b.basla))b.basla=0;
+  const ASAMA=['calis','bekle7','bekle21','kapandi'],puan=p=>nes(p)&&say(p.d)&&say(p.n)&&say(p.t)?p:null,konu={};
+  for(const [i,k] of Object.entries(b.konu))if(nes(k)&&ASAMA.includes(k.asama)){const adim=say(k.adim)?Math.max(0,Math.min(ADIMLAR.length,k.adim)):0;konu[i]={...k,adim,sorular:nes(k.sorular)?Object.fromEntries(Object.entries(k.sorular).filter(([,q])=>nes(q)&&say(q.t))):{},ilk:puan(k.ilk),yedi:puan(k.yedi),yirmibir:puan(k.yirmibir),tarih:say(k.tarih)?k.tarih:0,sonra:say(k.sonra)?k.sonra:0};if(k.asama==='calis'&&adim>=ADIMLAR.length)konu[i].adim=ADIMLAR.length-1}b.konu=konu;
+  b.tuzak=b.tuzak.filter(t=>nes(t)&&typeof t.q==='string'&&typeof t.konu==='string'&&say(t.sonra)&&say(t.t));b.deneme=b.deneme.filter(t=>nes(t)&&say(t.t)&&nes(t.ders)&&Array.isArray(t.konular)&&Object.values(t.ders).every(v=>nes(v)&&say(v.d)&&say(v.y)));b.gunler=Object.fromEntries(Object.entries(b.gunler).filter(([,g])=>nes(g)&&say(g.dk)));
+  if(nes(x.yarim)&&nes(x.yarim.is)&&say(x.yarim.t))b.yarim=x.yarim;return b}

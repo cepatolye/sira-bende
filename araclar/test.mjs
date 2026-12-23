@@ -22,4 +22,13 @@ dene('her şey kapanınca plan çökmez',()=>{const d=M.bos();K.forEach(k=>{d.ko
 dene('veli özetinde net, yanlış, kaçan gün yok',()=>{const d=M.bos();d.ad='Elif';M.islendi(d,T,10,5);d.deneme=[{konular:['a'],ders:{matematik:{d:3,y:9}}}];M.konuBasla(d,'a',T);const o=M.veliOzet(d,K,T);assert.match(o.metin,/1 gün çalıştı/);assert.ok(!/net|yanlış|kaçır/i.test(o.metin))});
 dene('hafta Pazartesi başlar',()=>assert.equal(M.haftaGunleri(M.bos(),T)[0].ad,'2026-12-21'));
 dene('net hesabı',()=>assert.equal(M.net(10,5),8.33));
+import fs from 'node:fs';
+const GERCEK=Object.values(JSON.parse(fs.readFileSync('icerik/konular.json','utf8'))).flat().map(k=>JSON.parse(fs.readFileSync(`icerik/${k[0]}.json`,'utf8')));
+dene('kanıt: ilk yoklamalar hiç görülmemiş 5 soru, tekrarında bile en az 3 yeni',()=>{for(const k of GERCEK){const g={};const gor=l=>l.forEach(q=>g[q.id]={d:1,t:T});gor(k.sorular.filter(q=>q.rol==='yoklama'));for(const b of [1,2,3,4])gor(k.sorular.filter(q=>q.rol==='calis'&&q.basamak===b).slice(0,2));
+  let r=M.kanitSec(k.sorular,g,'kanit7');assert.equal(r.yeni,5);assert.ok(r.sorular.every(q=>q.rol==='kanit7'),k.id);gor(r.sorular);const once=r.sorular.map(q=>q.id);r=M.kanitSec(k.sorular,g,'kanit7');assert.ok(r.yeni>=3);assert.ok(!r.sorular.some(q=>once.includes(q.id)),k.id);assert.equal(new Set(r.sorular).size,5)}});
+dene('kanıt: her şey görülmüşse yine 5 soru',()=>{const k=GERCEK[0],g=Object.fromEntries(k.sorular.map((q,i)=>[q.id,{d:1,t:i}]));const r=M.kanitSec(k.sorular,g,'kanit21');assert.equal(r.sorular.length,5);assert.equal(r.yeni,0)});
+dene('yoklama tekrarı kapanmış konuyu bozmaz',()=>{const d=M.bos();M.yoklamaBitti(d,'a',S(1,0,0,0,0),T);Object.assign(d.konu.a,{asama:'kapandi',adim:9});assert.equal(M.yoklamaBitti(d,'a',S(1,1,1,1,1),T+9*M.GUN),'tekrar');assert.equal(d.konu.a.asama,'kapandi');assert.equal(d.konu.a.ilk.d,1)});
+dene('tuzak aynı gün iki kez sayılmaz',()=>{const d=M.bos();M.tuzakEkle(d,'q','a',1,T);M.tuzakTekrar(d,'q',true,T);M.tuzakTekrar(d,'q',true,T+1000);assert.equal(d.tuzak[0].ok,1);assert.ok(!d.tuzak[0].bitti)});
+dene('yarıda bırakanın günü sayılır',()=>{const d=M.bos();M.islendi(d,T,0,1);assert.equal(M.haftaGunleri(d,T).filter(x=>x.is).length,1)});
+dene('bozuk kayıt ayıklanır',()=>{assert.equal(M.onar(null),null);assert.equal(M.onar({v:2}),null);const d=M.onar({v:1,basla:5,dakika:'x',konu:{a:null,b:{asama:'yok'},c:{asama:'calis',adim:99}},tuzak:[null,{q:'x'}],deneme:[{t:1}],gunler:{x:null},aktif:3,yarim:'z'});assert.deepEqual(Object.keys(d.konu),['c']);assert.equal(d.konu.c.adim,8);assert.equal(d.tuzak.length+d.deneme.length,0);assert.doesNotThrow(()=>{M.plan(d,K,T);M.veliOzet(d,K,T)})});
 console.log(n+' test geçti');

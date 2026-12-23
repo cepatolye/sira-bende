@@ -1,0 +1,19 @@
+# Sıra Bende
+
+LGS yolunda Matematik ve Türkçe: basamak basamak, kâğıt üzerinde, kendi hızında. **Sürüm 0.1, deneme. Yayında değil.**
+
+- 24 konu (12 Matematik, 12 Türkçe), 648 özgün soru, hap bilgi, balonlu görsel, satır satır yazılan çözüm
+- Yoklama → hap → kâğıt → 4 basamak → hatayı bul → soruyu soy → 7. ve 21. gün kanıtı
+- Kayıt yalnız telefonda; hesap, reklam, sunucu, dış istek yok; bir kez açılınca internetsiz çalışır
+
+## Dosyalar
+`js/motor.js` öğrenme kuralları · `js/app.js` ekranlar · `js/bicim.js` metin dili · `icerik/` konular · `belgeler/` anayasa ve içerik kuralları
+
+## Denetim
+```
+npm test                       # motor testleri + bütün içerik
+python3 araclar/tara.py        # her parçayı 320 px ekranda tarar
+python3 araclar/uctan.py       # telefonda baştan sona oynatır
+node araclar/paket.mjs         # değişiklikten sonra: çevrimdışı paket (sw.js)
+```
+Soruların hesapları kodla sınandı; tamamı ayrıca cevap anahtarını görmeyen ikinci bir çözümle karşılaştırıldı. İkisi de yapay zekâyla yapıldı; herkese açılmadan önce bir öğretmen gözü önerilir.
