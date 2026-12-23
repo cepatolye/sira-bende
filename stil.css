@@ -93,3 +93,5 @@ details{border-bottom:1.5px solid var(--cizgi)}summary{padding:13px 2px;font:650
 .anla{display:flex;flex-direction:column;gap:12px;background:var(--yuzey);border:1.5px solid var(--cizgi);border-left:5px solid var(--fosfor);border-radius:6px;padding:14px 16px;font-size:1.06rem;animation:gel .28s ease-out both}.anla .sekil{border:0;padding:0;background:none}@keyframes gel{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}.cevapla:empty{display:none}
 
 .anla .kagit{gap:4px;padding:10px 12px 12px 14px}.anla .kagit .satir{font-size:1.32rem;animation:gel .28s ease-out both}.parcasec{display:block;width:100%;text-align:left;margin:6px 0}
+
+.hedefsatir{margin:0}.hedefsatir a{font-weight:600}.hedefsay{font-size:1.15rem}.hedefsay b{font-size:2rem}

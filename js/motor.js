@@ -1,8 +1,9 @@
 // Öğrenme motoru. Ekrandan bağımsızdır; araclar/test.mjs bunu dener.
+import {sira,sinavIsi,acikSinav,hedefOnar,SURELER} from './hedef.js';
 export const GUN=864e5;
 export const gunNo=t=>{const d=new Date(t);return Math.floor((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()))/GUN)};
 export const gunAd=t=>{const d=new Date(t);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
-export const bos=()=>({v:1,ad:'',ilgi:'',neden:'',dakika:10,yazili:false,basla:0,islenen:{},konu:{},aktif:'',gunler:{},gordum:{},hafta:[],tuzak:[],deneme:[],yarim:null,ayar:{tema:'',ses:false,yazi:1,gunGizle:false}});
+export const bos=()=>({v:1,ad:'',ilgi:'',neden:'',dakika:10,yazili:false,basla:0,islenen:{},konu:{},aktif:'',gunler:{},gordum:{},hafta:[],tuzak:[],deneme:[],hedef:{sinav:'lgs',puan:0},sinavlar:[],yarim:null,ayar:{tema:'',ses:false,yazi:1,gunGizle:false}});
 // Bir konunun yolu. Süreler dakika.
 export const ADIMLAR=[
  {id:'yoklama',ad:'Yoklama',alt:'Nerede olduğunu görelim',dk:5},
@@ -41,25 +42,25 @@ export function tuzakTekrar(d,q,dogru,t){const x=d.tuzak.find(z=>z.q===q);if(!x)
 export const tuzakVakti=(d,t)=>d.tuzak.filter(x=>!x.bitti&&gunNo(x.sonra)<=gunNo(t)).sort((a,b)=>a.sonra-b.sonra);
 // Sıradaki konu: denemede takılınan konular öne geçer, eksik ön koşul varsa önce o gelir, dersler dönüşümlü gider.
 export function oner(d,konular){
-  const aday=konular.filter(k=>d.islenen[k.id]!==false&&!d.konu[k.id]);if(!aday.length)return null;
-  const puan={};d.deneme.slice(-4).forEach((x,i,a)=>(x.konular||[]).forEach(k=>puan[k]=(puan[k]||0)+1+(i===a.length-1?1:0)));
-  const son=Object.entries(d.konu).sort((a,b)=>b[1].tarih-a[1].tarih)[0]?.[0];const sonDers=konular.find(k=>k.id===son)?.ders;
-  const sira=[...aday].sort((a,b)=>(puan[b.id]||0)-(puan[a.id]||0)||((a.ders===sonDers)-(b.ders===sonDers))||konular.indexOf(a)-konular.indexOf(b));
-  const ilk=sira[0];for(const o of ilk.onkosul||[]){const y=aday.find(k=>k.id===o);if(y)return {...y,neden:`${ilk.ad} için önce bu lazım.`}}
-  return {...ilk,neden:puan[ilk.id]?'Denemede burada takılmıştın.':''};
+  const {liste:aday,puan}=sira(d,konular);if(!aday.length)return null;const ilk=aday[0];for(const o of ilk.onkosul||[]){const y=aday.find(k=>k.id===o);if(y)return {...y,neden:`${ilk.ad} için önce bu lazım.`}}
+  return {...ilk,neden:puan[ilk.id]?acikSinav(d).some(x=>x.konular.includes(ilk.id))?'Sınavda burada takılmıştın.':'Denemede burada takılmıştın.':''};
 }
 export const sureDk=d=>d.yazili?5:d.dakika;
 // Bugünün planı: önce kanıtı gelenler, sonra birkaç tuzak, sonra aktif konunun sıradaki adımları.
 export function plan(d,konular,t){
   const hedef=sureDk(d),is=[];let dk=0;const v=vakti(d,t);
   if(v.length){is.push({tur:'kanit',konu:v[0],dk:5});dk+=5}
-  const tz=tuzakVakti(d,t);if(tz.length&&(dk<hedef)){is.push({tur:'tuzak',adet:Math.min(3,tz.length),dk:2});dk+=2}
+  const si=!d.yazili&&sinavIsi(d,konular,t);if(si&&dk<hedef){is.push(si);dk+=si.dk}
+  const tz=tuzakVakti(d,t),ta=Math.min(acikSinav(d).length&&hedef>=10?6:3,tz.length);if(ta&&(dk<hedef)){const x=ta>3?5:2;is.push({tur:'tuzak',adet:ta,dk:x});dk+=x}
   let id=d.aktif&&d.konu[d.aktif]?.asama==='calis'?d.aktif:Object.keys(d.konu).find(k=>d.konu[k].asama==='calis');let neden='';
   if(!id){const o=oner(d,konular);if(o){id=o.id;neden=o.neden}}
   const A=d.konu[d.aktif]?.anlat;if(A&&A.i>0&&!A.bitti&&konular.find(k=>k.id===d.aktif)?.anlat)id=d.aktif;
   if(id&&(id===d.aktif&&A?.i>0&&!A.bitti||anlatGerek(d.konu[id],konular.find(k=>k.id===id)))){if(dk<hedef||!is.length)is.push({tur:'anlat',konu:id,dk:6});return is}
   if(id){let n=d.konu[id]?.adim||0;while(n<ADIMLAR.length&&(dk<hedef||!is.some(x=>x.tur==='adim'))){if(is.some(x=>x.tur==='adim')&&dk+ADIMLAR[n].dk>hedef+2)break;if(dk>=hedef&&is.length)break;is.push({tur:'adim',konu:id,adim:ADIMLAR[n].id,dk:ADIMLAR[n].dk,neden});neden='';dk+=ADIMLAR[n].dk;n++;if(n===1)break}}
+  const ac=acikSinav(d)[0];if(!id&&ac&&ac.konular.length&&dk<hedef&&!is.some(x=>x.tur==='sinav'))is.push({tur:'soru',konu:ac.konular[gunNo(t)%ac.konular.length],dk:10,neden:'Tekrar sınavına hazırlık.'});
   return is}
+// Basamak iki turda da geçilemedi: bir alt basamağa dönülür. 1. basamakta hap bilgiye, anlatımı varsa oraya.
+export function basamakKaldi(d,id,b,anlatVar){const k=d.konu[id];if(k.asama!=='calis')return b;k.kaldi=(k.kaldi||0)+1;k.adim=b>1?adimNo('b'+(b-1)):adimNo('hap');if(b===1&&anlatVar)k.anlat={i:0,zor:k.anlat?.zor||[],iste:1};return b-1}
 export function islendi(d,t,dk,soru=0){const g=d.gunler[gunAd(t)]??={dk:0,soru:0};g.dk+=dk;g.soru+=soru;return g}
 export const haftaBasi=t=>{const x=new Date(t);x.setHours(12,0,0,0);x.setDate(x.getDate()-((x.getDay()+6)%7));return +x};
 export const haftaGunleri=(d,t)=>Array.from({length:7},(_,i)=>{const x=haftaBasi(t)+i*GUN;return {t:x,ad:gunAd(x),is:!!(d.gunler[gunAd(x)]?.dk||d.gunler[gunAd(x)]?.soru)}});
@@ -87,8 +88,9 @@ export function kanitSec(sorular,gorulen,rol){const p=q=>q.rol===rol?0:q.rol==='
 // Kaydı okurken bozuk parçaları ayıklar; hiç okunamıyorsa null döner.
 export function onar(x){const b=bos();if(!x||typeof x!=='object'||Array.isArray(x)||x.v!==1)return null;const nes=o=>o&&typeof o==='object'&&!Array.isArray(o),say=n=>Number.isFinite(n);
   for(const k in b)if(k!=='yarim'&&typeof x[k]===typeof b[k]&&x[k]!==null&&Array.isArray(x[k])===Array.isArray(b[k]))b[k]=x[k];
-  b.ayar={...bos().ayar,...b.ayar};if(![5,10,20].includes(b.dakika))b.dakika=10;if(!say(b.basla))b.basla=0;
+  b.ayar={...bos().ayar,...b.ayar};if(!SURELER.includes(b.dakika))b.dakika=10;if(!say(b.basla))b.basla=0;
   const ASAMA=['calis','bekle7','bekle21','kapandi'],puan=p=>nes(p)&&say(p.d)&&say(p.n)&&say(p.t)?p:null,konu={};
   for(const [i,k] of Object.entries(b.konu))if(nes(k)&&ASAMA.includes(k.asama)){const adim=say(k.adim)?Math.max(0,Math.min(ADIMLAR.length,k.adim)):0;konu[i]={...k,anlat:nes(k.anlat)&&say(k.anlat.i)?{...k.anlat,zor:Array.isArray(k.anlat.zor)?k.anlat.zor.filter(say):[]}:undefined,adim,sorular:nes(k.sorular)?Object.fromEntries(Object.entries(k.sorular).filter(([,q])=>nes(q)&&say(q.t))):{},ilk:puan(k.ilk),yedi:puan(k.yedi),yirmibir:puan(k.yirmibir),tarih:say(k.tarih)?k.tarih:0,sonra:say(k.sonra)?k.sonra:0};if(k.asama==='calis'&&adim>=ADIMLAR.length)konu[i].adim=ADIMLAR.length-1}b.konu=konu;
   b.hafta=b.hafta.filter(h=>nes(h)&&say(h.t)&&['iyi','engel','plan'].every(a=>typeof h[a]==='string'));b.gordum=Object.fromEntries(Object.entries(b.gordum).filter(([,n])=>say(n)));b.tuzak=b.tuzak.filter(t=>nes(t)&&typeof t.q==='string'&&typeof t.konu==='string'&&say(t.sonra)&&say(t.t));b.deneme=b.deneme.filter(t=>nes(t)&&say(t.t)&&nes(t.ders)&&Array.isArray(t.konular)&&Object.values(t.ders).every(v=>nes(v)&&say(v.d)&&say(v.y)));b.gunler=Object.fromEntries(Object.entries(b.gunler).filter(([,g])=>nes(g)&&say(g.dk)));
+  hedefOnar(b);
   if(nes(x.yarim)&&nes(x.yarim.is)&&say(x.yarim.t))b.yarim=x.yarim;return b}

@@ -86,3 +86,9 @@ Dört gözlü incelemeden çıkan kurallar:
 - Her parçada kâğıtta satır satır birlikte çözülen örnek (`satir`) olur; satır atlanmaz.
 - Kısa yolun ne zaman çalışmadığı aynı parçada söylenir.
 - Parça sayısı serbesttir (5-32), `bolum` ile kümelenir.
+
+### Geçme kuralı (sürüm 0.7)
+- Basamak: 3 soruda 2 doğru. İki turda olmazsa bir alt basamağa dönülür; geçmeden ilerlenmez.
+- Sınav: çizgi hedef puana göre %50-85. Geçilmezse yeni konu açılmaz; takılınan konular 3. basamaktan, yanlış sorular tuzak defterinden geri gelir; en erken 2 gün sonra tekrar sınavı olur.
+- Kapı sınavı yalnız bitirilmiş konulardan sorar. Konu anlatımı hiçbir zaman kilitlenmez.
+- Dil: sonuç açık söylenir (“geçemedin”, kaç doğru, kaç gerekli, şimdi ne yapılacak). Kişiye değil işe konuşulur.
