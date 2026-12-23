@@ -1,0 +1,442 @@
+{
+ "konu": "ucgen",
+ "sorular": [
+  {
+   "id": "ucgen-h01",
+   "basamak": 4,
+   "metin": "A açısı dik olan ABC üçgeni biçimindeki kâğıtta |AB| = 8 cm ve |AC| = 16 cm'dir (Şekil I). Kâğıt, C köşesi B köşesinin tam üzerine gelecek biçimde katlanıyor. Kat çizgisi [AC] kenarını D noktasında kesiyor. Katlama sonunda kâğıdın ABD bölümü tek katlı kalıyor (Şekil II).",
+   "kok": "Tek katlı kalan ABD üçgeninin alanı kaç santimetrekaredir?",
+   "sekil": "<svg viewBox='0 0 320 165'><polygon class='c-dolu' points='26,112 26,40 170,112'/><line class='c-cizgi' x1='80' y1='112' x2='103' y2='66' stroke-dasharray='5 4'/><polyline class='c-ince' points='35,112 35,103 26,103'/><text class='c-yazi' x='15' y='120' font-size='13' text-anchor='middle'>A</text><text class='c-yazi' x='26' y='33' font-size='13' text-anchor='middle'>B</text><text class='c-yazi' x='180' y='118' font-size='13' text-anchor='middle'>C</text><text class='c-yazi' x='80' y='128' font-size='13' text-anchor='middle'>D</text><text class='c-yazi' x='16' y='81' font-size='13' text-anchor='middle'>8</text><text class='c-yazi' x='130' y='128' font-size='12' text-anchor='middle'>|AC| = 16</text><text class='c-yazi' x='112' y='58' font-size='12' text-anchor='start'>kat çizgisi</text><text class='c-yazi' x='98' y='155' font-size='13' text-anchor='middle'>Şekil I</text><polygon class='c-dolu2' points='218,40 272,112 290,76'/><polygon class='c-dolu' points='218,112 218,40 272,112'/><polyline class='c-ince' points='227,112 227,103 218,103'/><text class='c-yazi' x='207' y='120' font-size='13' text-anchor='middle'>A</text><text class='c-yazi' x='220' y='33' font-size='13' text-anchor='middle'>B, C</text><text class='c-yazi' x='272' y='128' font-size='13' text-anchor='middle'>D</text><text class='c-yazi' x='252' y='155' font-size='13' text-anchor='middle'>Şekil II</text></svg>",
+   "sik": [
+    "32",
+    "40",
+    "24",
+    "64"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "D'yi [AC]'nin orta noktası sandı ve |AD| = 8 aldı; kat çizgisi [BC]'yi ortalar, [AC]'yi değil.",
+    "Dik kenar |AD| yerine hipotenüs |BD| = 10'u kullandı.",
+    null,
+    "Katlanmadan önceki kâğıdın alanını buldu."
+   ],
+   "ipucu": [
+    "C, B'nin üzerine geldiyse |DC| ile |DB| arasında nasıl bir ilişki vardır?",
+    "|AD| = x dersen |BD| = 16 − x olur. ABD dik üçgeninde Pisagor bağıntısını yaz."
+   ],
+   "cozum": [
+    "Katlamada uzunluk korunur: |DB| = |DC|",
+    "|AD| = x ise |DB| = 16 − x",
+    "x² + 8² = (16 − x)²",
+    "x² + 64 = 256 − 32x + x², 32x = 192, x = 6",
+    "Alan = {{6 × 8|2}} = 24 cm²"
+   ],
+   "sure": 140,
+   "kontrol": {
+    "ifade": "8*((16**2-8**2)/(2*16))/2",
+    "sonuc": 24
+   }
+  },
+  {
+   "id": "ucgen-h02",
+   "basamak": 3,
+   "metin": "Birim karelere ayrılmış kâğıda ABC üçgeni çizilmiştir. A köşesinden [BC] kenarına ait kenarortay çiziliyor ve bu kenarortay [BC]'yi K noktasında kesiyor. Yine A köşesinden, [BC]'nin uzantısına inen yükseklik çiziliyor ve bu yükseklik uzantıyı L noktasında kesiyor.",
+   "kok": "AKL üçgeninin alanı kaç birimkaredir?",
+   "sekil": "<svg viewBox='0 0 320 200'><line class='c-ince' x1='10' y1='190' x2='10' y2='6'/><line class='c-ince' x1='33' y1='190' x2='33' y2='6'/><line class='c-ince' x1='56' y1='190' x2='56' y2='6'/><line class='c-ince' x1='79' y1='190' x2='79' y2='6'/><line class='c-ince' x1='102' y1='190' x2='102' y2='6'/><line class='c-ince' x1='125' y1='190' x2='125' y2='6'/><line class='c-ince' x1='148' y1='190' x2='148' y2='6'/><line class='c-ince' x1='171' y1='190' x2='171' y2='6'/><line class='c-ince' x1='194' y1='190' x2='194' y2='6'/><line class='c-ince' x1='217' y1='190' x2='217' y2='6'/><line class='c-ince' x1='240' y1='190' x2='240' y2='6'/><line class='c-ince' x1='263' y1='190' x2='263' y2='6'/><line class='c-ince' x1='286' y1='190' x2='286' y2='6'/><line class='c-ince' x1='309' y1='190' x2='309' y2='6'/><line class='c-ince' x1='10' y1='190' x2='309' y2='190'/><line class='c-ince' x1='10' y1='167' x2='309' y2='167'/><line class='c-ince' x1='10' y1='144' x2='309' y2='144'/><line class='c-ince' x1='10' y1='121' x2='309' y2='121'/><line class='c-ince' x1='10' y1='98' x2='309' y2='98'/><line class='c-ince' x1='10' y1='75' x2='309' y2='75'/><line class='c-ince' x1='10' y1='52' x2='309' y2='52'/><line class='c-ince' x1='10' y1='29' x2='309' y2='29'/><line class='c-ince' x1='10' y1='6' x2='309' y2='6'/><polygon class='c-dolu' points='240,52 56,167 194,167'/><text class='c-yazi' x='249' y='46' font-size='14' text-anchor='middle'>A</text><text class='c-yazi' x='47' y='182' font-size='14' text-anchor='middle'>B</text><text class='c-yazi' x='203' y='182' font-size='14' text-anchor='middle'>C</text></svg>",
+   "sik": [
+    "12,5",
+    "15",
+    "7,5",
+    "25"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "ABC üçgeninin alanını buldu; sorulan üçgenin köşeleri A, K ve L.",
+    "Kenarortayın ayırdığı parçalardan birini (ACK) buldu; L noktası C'nin dışında, ona kadar gitmeli.",
+    "Taban ile yüksekliği çarptı ama 2'ye bölmedi."
+   ],
+   "ipucu": [
+    "K noktası [BC]'nin ortasında. L noktası ise A'nın tam altında.",
+    "|KL|'yi ve |AL|'yi kareleri sayarak bul; L, C'nin sağında kalıyor."
+   ],
+   "cozum": [
+    "|BC| = 6 birim, K orta nokta olduğundan |KC| = 3 birim",
+    "A'nın tam altındaki L, C'nin 2 birim sağındadır: |KL| = 3 + 2 = 5 birim",
+    "|AL| = 5 birim",
+    "Alan = {{5 × 5|2}} = 12,5 birimkare"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "(10-(2+8)/2)*(6-1)/2",
+    "sonuc": 12.5
+   }
+  },
+  {
+   "id": "ucgen-h03",
+   "basamak": 4,
+   "metin": "Bir ahşap atölyesinde 9 dm ve 12 dm uzunluğundaki iki düz kol, B noktasındaki menteşeyle birleştiriliyor. Şekil I'de kolların arasındaki açı 90°'dir. Kollar biraz daha açılıp aralarındaki açı 90°'den büyük, 180°'den küçük bir açıya getiriliyor. Açı bozulmasın diye A ve C uçlarının arasına düz bir gergi çubuğu takılıyor (Şekil II). Gerginin uzunluğu desimetre cinsinden tam sayıdır.",
+   "kok": "Gerginin uzunluğu kaç farklı değer alabilir?",
+   "sekil": "<svg viewBox='0 0 320 165'><line class='c-vurgu' x1='30' y1='118' x2='30' y2='46'/><line class='c-vurgu' x1='30' y1='118' x2='126' y2='118'/><polyline class='c-ince' points='42,118 42,106 30,106'/><circle class='c-yazi' cx='30' cy='118' r='3'/><text class='c-yazi' x='30' y='38' font-size='13' text-anchor='middle'>A</text><text class='c-yazi' x='136' y='123' font-size='13' text-anchor='middle'>C</text><text class='c-yazi' x='20' y='134' font-size='13' text-anchor='middle'>B</text><text class='c-yazi' x='18' y='86' font-size='13' text-anchor='middle'>9</text><text class='c-yazi' x='80' y='136' font-size='13' text-anchor='middle'>12</text><text class='c-yazi' x='80' y='158' font-size='13' text-anchor='middle'>Şekil I</text><line class='c-cizgi' x1='184.7' y1='59' x2='306' y2='118' stroke-dasharray='5 4'/><line class='c-vurgu' x1='210' y1='118' x2='184.7' y2='59'/><line class='c-vurgu' x1='210' y1='118' x2='306' y2='118'/><circle class='c-yazi' cx='210' cy='118' r='3'/><text class='c-yazi' x='181.7' y='51' font-size='13' text-anchor='middle'>A</text><text class='c-yazi' x='311' y='134' font-size='13' text-anchor='middle'>C</text><text class='c-yazi' x='200' y='134' font-size='13' text-anchor='middle'>B</text><text class='c-yazi' x='258' y='136' font-size='13' text-anchor='middle'>12</text><text class='c-yazi' x='258' y='74' font-size='12' text-anchor='middle'>gergi</text><text class='c-yazi' x='178' y='92' font-size='13' text-anchor='middle'>9</text><text class='c-yazi' x='250' y='158' font-size='13' text-anchor='middle'>Şekil II</text></svg>",
+   "sik": [
+    "17",
+    "6",
+    "11",
+    "5"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Yalnız üçgen eşitsizliğini kullandı (3 ile 21 arası); açının 90°'den büyük olması koşulunu atladı.",
+    "Sınır değerlerden birini de saydı; gergi 15 dm iken açı 90°, 21 dm iken 180° olur.",
+    "Açının 90°'den küçük olduğu değerleri (4'ten 14'e) saydı.",
+    null
+   ],
+   "ipucu": [
+    "Şekil I'de A ile C arası kaç desimetredir? Açı büyüyünce bu uzaklık nasıl değişir?",
+    "Gergi 15 dm'den uzun olmalı. Üçgenin kapanması için en çok ne kadar olabileceğine de bak."
+   ],
+   "cozum": [
+    "Açı 90° iken: |AC|² = 9² + 12² = 225, |AC| = 15 dm",
+    "Açı büyüdükçe karşısındaki kenar uzar: |AC| > 15",
+    "Üçgen eşitsizliği: |AC| < 9 + 12 = 21",
+    "|AC| = 16, 17, 18, 19, 20: 5 farklı değer"
+   ],
+   "sure": 120,
+   "kontrol": {
+    "ifade": "aralik(1,40).filter(x=>x>12-9&&x<12+9&&x*x>9*9+12*12).length",
+    "sonuc": 5
+   }
+  },
+  {
+   "id": "ucgen-h04",
+   "basamak": 4,
+   "metin": "Dört öğrenci, bir maket için ABC üçgeni taslağı çiziyor. Taslaklar ölçekli değildir; yalnız üzerlerine yazılan ölçüler önemlidir. Öğretmenleri, taslaklardan üçünün ölçülerinin birbiriyle çeliştiğini, böyle bir üçgenin çizilemeyeceğini söylüyor.",
+   "kok": "Buna göre hangi taslaktaki ölçüler bir üçgene ait olabilir?",
+   "sik": [
+    "|AB| = 5 cm, |AC| = 9 cm, |BC| = 14 cm",
+    "|AB| = 7 cm, |AC| = 8 cm, |BC| = 13 cm, A açısı 120°",
+    "|AB| = 10 cm, |AC| = 8 cm, B açısı 75°, C açısı 65°",
+    "|AB| = 6 cm, |AC| = 8 cm, |BC| = 12 cm, A açısı 90°"
+   ],
+   "sikSekil": [
+    "<svg viewBox='0 0 320 145'><polygon class='c-dolu' points='140,24 60,118 262,118'/><text class='c-yazi' x='140' y='17' font-size='13' text-anchor='middle'>A</text><text class='c-yazi' x='48' y='124' font-size='13' text-anchor='middle'>B</text><text class='c-yazi' x='274' y='124' font-size='13' text-anchor='middle'>C</text><text class='c-yazi' x='86' y='68' font-size='13' text-anchor='end'>5 cm</text><text class='c-yazi' x='212' y='66' font-size='13' text-anchor='start'>9 cm</text><text class='c-yazi' x='161' y='137' font-size='13' text-anchor='middle'>14 cm</text></svg>",
+    "<svg viewBox='0 0 320 145'><polygon class='c-dolu' points='140,24 60,118 262,118'/><text class='c-yazi' x='140' y='17' font-size='13' text-anchor='middle'>A</text><text class='c-yazi' x='48' y='124' font-size='13' text-anchor='middle'>B</text><text class='c-yazi' x='274' y='124' font-size='13' text-anchor='middle'>C</text><text class='c-yazi' x='86' y='68' font-size='13' text-anchor='end'>7 cm</text><text class='c-yazi' x='212' y='66' font-size='13' text-anchor='start'>8 cm</text><text class='c-yazi' x='161' y='137' font-size='13' text-anchor='middle'>13 cm</text><text class='c-yazi' x='142' y='50' font-size='13' text-anchor='middle'>120°</text></svg>",
+    "<svg viewBox='0 0 320 145'><polygon class='c-dolu' points='140,24 60,118 262,118'/><text class='c-yazi' x='140' y='17' font-size='13' text-anchor='middle'>A</text><text class='c-yazi' x='48' y='124' font-size='13' text-anchor='middle'>B</text><text class='c-yazi' x='274' y='124' font-size='13' text-anchor='middle'>C</text><text class='c-yazi' x='86' y='68' font-size='13' text-anchor='end'>10 cm</text><text class='c-yazi' x='212' y='66' font-size='13' text-anchor='start'>8 cm</text><text class='c-yazi' x='161' y='137' font-size='13' text-anchor='middle'></text><text class='c-yazi' x='84' y='112' font-size='13' text-anchor='start'>75°</text><text class='c-yazi' x='228' y='112' font-size='13' text-anchor='end'>65°</text></svg>",
+    "<svg viewBox='0 0 320 145'><polygon class='c-dolu' points='140,24 60,118 262,118'/><text class='c-yazi' x='140' y='17' font-size='13' text-anchor='middle'>A</text><text class='c-yazi' x='48' y='124' font-size='13' text-anchor='middle'>B</text><text class='c-yazi' x='274' y='124' font-size='13' text-anchor='middle'>C</text><text class='c-yazi' x='86' y='68' font-size='13' text-anchor='end'>6 cm</text><text class='c-yazi' x='212' y='66' font-size='13' text-anchor='start'>8 cm</text><text class='c-yazi' x='161' y='137' font-size='13' text-anchor='middle'>12 cm</text><text class='c-yazi' x='142' y='50' font-size='13' text-anchor='middle'>90°</text></svg>"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "5 + 9 = 14 olduğu için yeterli sandı; toplam eşitse kenarlar düz bir çizgiye iner.",
+    null,
+    "Açıları ve kenarları karşılaştırmadı; 75°'nin karşısındaki [AC], 65°'nin karşısındaki [AB]'den uzun olmalıydı.",
+    "Üçgen eşitsizliğine bakıp durdu; A açısı 90° ise 6 ve 8'in karşılığı 10 olmalı, 12 değil."
+   ],
+   "ipucu": [
+    "Her taslakta tek kural yetmez: üçgen eşitsizliği, açı-kenar sıralaması ve Pisagor'u sırayla dene.",
+    "A açısı 90° olsaydı |BC|² iki karenin toplamına eşit olurdu. Açı 90°'den büyükse |BC| daha uzun olur."
+   ],
+   "cozum": [
+    "5, 9, 14: 5 + 9 = 14, üçgen kapanmaz.",
+    "75° > 65° iken karşı kenarlar 8 < 10; büyük açının karşısı uzun olmalıydı, çelişir.",
+    "A = 90° iken 6² + 8² = 100, |BC| = 10 olmalıydı; 12 çelişir.",
+    "7, 8, 13: 7 + 8 = 15 > 13, üçgen kapanır.",
+    "7² + 8² = 113 < 169 = 13², yani A açısı 90°'den büyük; 120° ile çelişmez."
+   ],
+   "sure": 150,
+   "kontrol": {
+    "ifade": "[7,8,13].join('-')+' '+Math.round(Math.acos((7**2+8**2-13**2)/(2*7*8))*180/Math.PI)",
+    "sonuc": "7-8-13 120"
+   }
+  },
+  {
+   "id": "ucgen-h05",
+   "basamak": 3,
+   "metin": "Bir otoparkın girişindeki 5 m uzunluğundaki kol, yerden 1 m yükseklikteki bir mile bağlıdır. Kol yatayken giriş yolunun 5 m'lik genişliğini tam kapatır (Şekil I). Kol arızalanınca Şekil II'deki gibi eğik kalıyor ve ucu yerden 5 m yüksekte duruyor.",
+   "kok": "Kolun hiçbir parçasının üstüne gelmediği yol bölümünün genişliği kaç metredir?",
+   "sekil": "<svg viewBox='0 0 320 192'><line class='c-cizgi' x1='10' y1='140' x2='144' y2='140'/><rect class='c-dolu3' x='17' y='118' width='10' height='22'/><rect class='c-dolu3' x='132' y='118' width='8' height='22'/><line class='c-vurgu' x1='22' y1='118' x2='132' y2='118'/><circle class='c-yazi' cx='22' cy='118' r='3'/><text class='c-yazi' x='77' y='109' font-size='13' text-anchor='middle'>kol 5 m</text><text class='c-yazi' x='34' y='134' font-size='12' text-anchor='start'>1 m</text><line class='c-cizgi' x1='172' y1='140' x2='306' y2='140'/><rect class='c-dolu3' x='179' y='118' width='10' height='22'/><rect class='c-dolu3' x='294' y='118' width='8' height='22'/><line class='c-vurgu' x1='184' y1='118' x2='250' y2='30'/><circle class='c-yazi' cx='184' cy='118' r='3'/><line class='c-ince' x1='250' y1='30' x2='250' y2='140' stroke-dasharray='5 4'/><line class='c-ince' x1='250' y1='152' x2='294' y2='152'/><line class='c-ince' x1='250' y1='148' x2='250' y2='156'/><line class='c-ince' x1='294' y1='148' x2='294' y2='156'/><text class='c-yazi' x='272' y='167' font-size='13' text-anchor='middle'>?</text><line class='c-ince' x1='270' y1='30' x2='270' y2='140'/><line class='c-ince' x1='266' y1='30' x2='274' y2='30'/><line class='c-ince' x1='266' y1='140' x2='274' y2='140'/><text class='c-yazi' x='277' y='89' font-size='13' text-anchor='start'>5 m</text><text class='c-yazi' x='206' y='64' font-size='13' text-anchor='middle'>5 m</text><text class='c-yazi' x='77' y='185' font-size='13' text-anchor='middle'>Şekil I</text><text class='c-yazi' x='239' y='185' font-size='13' text-anchor='middle'>Şekil II</text></svg>",
+   "sik": [
+    "2",
+    "3",
+    "1",
+    "5"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Kolun altında kalan genişliği buldu; açık kalan bölüm bunu 5'ten çıkarınca çıkar.",
+    "Kolun boyundan düşey 4 m'yi çıkardı; eğik ve düşey uzunluğun farkı yatay boşluğu vermez.",
+    "Kol kalkınca bütün yolun açıldığını düşündü; eğik kol yolun bir bölümünün üstünde duruyor."
+   ],
+   "ipucu": [
+    "Mil yerden 1 m yüksekte. Kolun ucu milden kaç metre yukarıda?",
+    "Kol hipotenüs, düşey dik kenar 4 m. Yatay dik kenarı bulup 5'ten çıkar."
+   ],
+   "cozum": [
+    "Kolun ucu milden 5 − 1 = 4 m yukarıdadır.",
+    "Yatay uzaklık: x² = 5² − 4² = 9, x = 3 m",
+    "Yolun 3 m'lik bölümü kolun altında kalır.",
+    "Açık bölüm: 5 − 3 = 2 m"
+   ],
+   "sure": 85,
+   "kontrol": {
+    "ifade": "5-Math.sqrt(5**2-(5-1)**2)",
+    "sonuc": 2
+   }
+  },
+  {
+   "id": "ucgen-h06",
+   "basamak": 3,
+   "metin": "Sayı doğrusunda A noktası −2'ye, B noktası 3'e karşılık gelir. [BC], sayı doğrusuna B noktasında diktir ve 3 birimdir. Pergelin sivri ucu A'ya konup C'ye kadar açılıyor. Bu açıklık bozulmadan çizilen yay, sayı doğrusunu A'nın sağında K noktasında kesiyor.",
+   "kok": "K noktasının yeri hangisinde doğru gösterilmiştir?",
+   "sekil": "<svg viewBox='0 0 320 150'><polygon class='c-dolu' points='50,118 190,118 190,34'/><line class='c-cizgi' x1='8' y1='118' x2='314' y2='118'/><line class='c-cizgi' x1='22' y1='114' x2='22' y2='122'/><text class='c-yazi' x='22' y='137' font-size='12' text-anchor='middle'>−3</text><line class='c-cizgi' x1='50' y1='114' x2='50' y2='122'/><text class='c-yazi' x='50' y='137' font-size='12' text-anchor='middle'>−2</text><line class='c-cizgi' x1='78' y1='114' x2='78' y2='122'/><text class='c-yazi' x='78' y='137' font-size='12' text-anchor='middle'>−1</text><line class='c-cizgi' x1='106' y1='114' x2='106' y2='122'/><text class='c-yazi' x='106' y='137' font-size='12' text-anchor='middle'>0</text><line class='c-cizgi' x1='134' y1='114' x2='134' y2='122'/><text class='c-yazi' x='134' y='137' font-size='12' text-anchor='middle'>1</text><line class='c-cizgi' x1='162' y1='114' x2='162' y2='122'/><text class='c-yazi' x='162' y='137' font-size='12' text-anchor='middle'>2</text><line class='c-cizgi' x1='190' y1='114' x2='190' y2='122'/><text class='c-yazi' x='190' y='137' font-size='12' text-anchor='middle'>3</text><line class='c-cizgi' x1='218' y1='114' x2='218' y2='122'/><text class='c-yazi' x='218' y='137' font-size='12' text-anchor='middle'>4</text><line class='c-cizgi' x1='246' y1='114' x2='246' y2='122'/><text class='c-yazi' x='246' y='137' font-size='12' text-anchor='middle'>5</text><line class='c-cizgi' x1='274' y1='114' x2='274' y2='122'/><text class='c-yazi' x='274' y='137' font-size='12' text-anchor='middle'>6</text><line class='c-cizgi' x1='302' y1='114' x2='302' y2='122'/><text class='c-yazi' x='302' y='137' font-size='12' text-anchor='middle'>7</text><polyline class='c-ince' points='181,118 181,109 190,109'/><text class='c-yazi' x='42' y='109' font-size='13' text-anchor='middle'>A</text><text class='c-yazi' x='201' y='109' font-size='13' text-anchor='middle'>B</text><text class='c-yazi' x='199' y='36' font-size='13' text-anchor='middle'>C</text><text class='c-yazi' x='198' y='78' font-size='13' text-anchor='start'>3 birim</text></svg>",
+   "sik": [
+    "K, 5 ile 6 arasında",
+    "K tam 6'nın üzerinde",
+    "K tam 2'nin üzerinde",
+    "K, 3 ile 4 arasında"
+   ],
+   "sikSekil": [
+    "<svg viewBox='0 0 320 60'><line class='c-cizgi' x1='14' y1='34' x2='306' y2='34'/><line class='c-cizgi' x1='30' y1='30' x2='30' y2='38'/><text class='c-yazi' x='30' y='53' font-size='12' text-anchor='middle'>0</text><line class='c-cizgi' x1='67.1' y1='30' x2='67.1' y2='38'/><text class='c-yazi' x='67.1' y='53' font-size='12' text-anchor='middle'>1</text><line class='c-cizgi' x1='104.3' y1='30' x2='104.3' y2='38'/><text class='c-yazi' x='104.3' y='53' font-size='12' text-anchor='middle'>2</text><line class='c-cizgi' x1='141.4' y1='30' x2='141.4' y2='38'/><text class='c-yazi' x='141.4' y='53' font-size='12' text-anchor='middle'>3</text><line class='c-cizgi' x1='178.6' y1='30' x2='178.6' y2='38'/><text class='c-yazi' x='178.6' y='53' font-size='12' text-anchor='middle'>4</text><line class='c-cizgi' x1='215.7' y1='30' x2='215.7' y2='38'/><text class='c-yazi' x='215.7' y='53' font-size='12' text-anchor='middle'>5</text><line class='c-cizgi' x1='252.9' y1='30' x2='252.9' y2='38'/><text class='c-yazi' x='252.9' y='53' font-size='12' text-anchor='middle'>6</text><line class='c-cizgi' x1='290' y1='30' x2='290' y2='38'/><text class='c-yazi' x='290' y='53' font-size='12' text-anchor='middle'>7</text><circle class='c-dolu2' cx='246.6' cy='34' r='4.5'/><text class='c-yazi' x='246.6' y='22' font-size='14' text-anchor='middle'>K</text></svg>",
+    "<svg viewBox='0 0 320 60'><line class='c-cizgi' x1='14' y1='34' x2='306' y2='34'/><line class='c-cizgi' x1='30' y1='30' x2='30' y2='38'/><text class='c-yazi' x='30' y='53' font-size='12' text-anchor='middle'>0</text><line class='c-cizgi' x1='67.1' y1='30' x2='67.1' y2='38'/><text class='c-yazi' x='67.1' y='53' font-size='12' text-anchor='middle'>1</text><line class='c-cizgi' x1='104.3' y1='30' x2='104.3' y2='38'/><text class='c-yazi' x='104.3' y='53' font-size='12' text-anchor='middle'>2</text><line class='c-cizgi' x1='141.4' y1='30' x2='141.4' y2='38'/><text class='c-yazi' x='141.4' y='53' font-size='12' text-anchor='middle'>3</text><line class='c-cizgi' x1='178.6' y1='30' x2='178.6' y2='38'/><text class='c-yazi' x='178.6' y='53' font-size='12' text-anchor='middle'>4</text><line class='c-cizgi' x1='215.7' y1='30' x2='215.7' y2='38'/><text class='c-yazi' x='215.7' y='53' font-size='12' text-anchor='middle'>5</text><line class='c-cizgi' x1='252.9' y1='30' x2='252.9' y2='38'/><text class='c-yazi' x='252.9' y='53' font-size='12' text-anchor='middle'>6</text><line class='c-cizgi' x1='290' y1='30' x2='290' y2='38'/><text class='c-yazi' x='290' y='53' font-size='12' text-anchor='middle'>7</text><circle class='c-dolu2' cx='252.9' cy='34' r='4.5'/><text class='c-yazi' x='252.9' y='22' font-size='14' text-anchor='middle'>K</text></svg>",
+    "<svg viewBox='0 0 320 60'><line class='c-cizgi' x1='14' y1='34' x2='306' y2='34'/><line class='c-cizgi' x1='30' y1='30' x2='30' y2='38'/><text class='c-yazi' x='30' y='53' font-size='12' text-anchor='middle'>0</text><line class='c-cizgi' x1='67.1' y1='30' x2='67.1' y2='38'/><text class='c-yazi' x='67.1' y='53' font-size='12' text-anchor='middle'>1</text><line class='c-cizgi' x1='104.3' y1='30' x2='104.3' y2='38'/><text class='c-yazi' x='104.3' y='53' font-size='12' text-anchor='middle'>2</text><line class='c-cizgi' x1='141.4' y1='30' x2='141.4' y2='38'/><text class='c-yazi' x='141.4' y='53' font-size='12' text-anchor='middle'>3</text><line class='c-cizgi' x1='178.6' y1='30' x2='178.6' y2='38'/><text class='c-yazi' x='178.6' y='53' font-size='12' text-anchor='middle'>4</text><line class='c-cizgi' x1='215.7' y1='30' x2='215.7' y2='38'/><text class='c-yazi' x='215.7' y='53' font-size='12' text-anchor='middle'>5</text><line class='c-cizgi' x1='252.9' y1='30' x2='252.9' y2='38'/><text class='c-yazi' x='252.9' y='53' font-size='12' text-anchor='middle'>6</text><line class='c-cizgi' x1='290' y1='30' x2='290' y2='38'/><text class='c-yazi' x='290' y='53' font-size='12' text-anchor='middle'>7</text><circle class='c-dolu2' cx='104.3' cy='34' r='4.5'/><text class='c-yazi' x='104.3' y='22' font-size='14' text-anchor='middle'>K</text></svg>",
+    "<svg viewBox='0 0 320 60'><line class='c-cizgi' x1='14' y1='34' x2='306' y2='34'/><line class='c-cizgi' x1='30' y1='30' x2='30' y2='38'/><text class='c-yazi' x='30' y='53' font-size='12' text-anchor='middle'>0</text><line class='c-cizgi' x1='67.1' y1='30' x2='67.1' y2='38'/><text class='c-yazi' x='67.1' y='53' font-size='12' text-anchor='middle'>1</text><line class='c-cizgi' x1='104.3' y1='30' x2='104.3' y2='38'/><text class='c-yazi' x='104.3' y='53' font-size='12' text-anchor='middle'>2</text><line class='c-cizgi' x1='141.4' y1='30' x2='141.4' y2='38'/><text class='c-yazi' x='141.4' y='53' font-size='12' text-anchor='middle'>3</text><line class='c-cizgi' x1='178.6' y1='30' x2='178.6' y2='38'/><text class='c-yazi' x='178.6' y='53' font-size='12' text-anchor='middle'>4</text><line class='c-cizgi' x1='215.7' y1='30' x2='215.7' y2='38'/><text class='c-yazi' x='215.7' y='53' font-size='12' text-anchor='middle'>5</text><line class='c-cizgi' x1='252.9' y1='30' x2='252.9' y2='38'/><text class='c-yazi' x='252.9' y='53' font-size='12' text-anchor='middle'>6</text><line class='c-cizgi' x1='290' y1='30' x2='290' y2='38'/><text class='c-yazi' x='290' y='53' font-size='12' text-anchor='middle'>7</text><circle class='c-dolu2' cx='172.3' cy='34' r='4.5'/><text class='c-yazi' x='172.3' y='22' font-size='14' text-anchor='middle'>K</text></svg>"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "√{34}'ü 0'dan başlayarak yerleştirdi; yay A'dan, yani −2'den başlıyor.",
+    "|AC|'yi 5 + 3 = 8 aldı; hipotenüs dik kenarların toplamı değildir.",
+    "Kareleri toplamak yerine çıkardı (25 − 9 = 16) ve |AC|'yi 4 buldu; [AC] hipotenüstür.",
+    null
+   ],
+   "ipucu": [
+    "|AB| kaç birim? ABC dik üçgeninde |AC|'yi bul.",
+    "|AK| = |AC| = √{34}. Bu uzunluğu −2'den başlayarak sağa götür."
+   ],
+   "cozum": [
+    "|AB| = 3 − (−2) = 5 birim",
+    "|AC|² = 5² + 3² = 34, |AC| = √{34}",
+    "25 < 34 < 36 olduğundan √{34}, 5 ile 6 arasındadır.",
+    "K = −2 + √{34}; bu sayı 3 ile 4 arasındadır."
+   ],
+   "sure": 90,
+   "kontrol": {
+    "ifade": "Math.floor(-2+Math.sqrt((3+2)**2+3**2))",
+    "sonuc": 3
+   }
+  },
+  {
+   "id": "ucgen-h07",
+   "basamak": 4,
+   "metin": "Dik kenarları 15 cm ve 20 cm, hipotenüsü 25 cm olan iki eş tahta gönye var. Gönyeler, eşit uzunluktaki birer kenarları baştan sona çakışacak biçimde yan yana yapıştırılıyor; üst üste gelmiyorlar. Şekilde bunun bir örneği görülüyor. Gönyelerden biri istenirse ters çevrilebiliyor. Oluşan şeklin çevresine ince bir şerit yapıştırılacak.",
+   "kok": "Gereken şeridin en uzun olduğu durum ile en kısa olduğu durum arasındaki fark kaç santimetredir?",
+   "sekil": "<svg viewBox='0 0 320 150'><polygon class='c-dolu' points='30,85 98,85 30,34'/><polyline class='c-ince' points='39,85 39,76 30,76'/><text class='c-yazi' x='14' y='64' font-size='13' text-anchor='middle'>15</text><text class='c-yazi' x='64' y='101' font-size='13' text-anchor='middle'>20</text><text class='c-yazi' x='74' y='52' font-size='13' text-anchor='middle'>25</text><polygon class='c-dolu3' points='122,85 190,85 122,34'/><polyline class='c-ince' points='131,85 131,76 122,76'/><text class='c-yazi' x='156' y='101' font-size='13' text-anchor='middle'>20</text><text class='c-yazi' x='166' y='52' font-size='13' text-anchor='middle'>25</text><text class='c-yazi' x='112' y='125' font-size='13' text-anchor='middle'>iki eş gönye</text><polygon class='c-dolu' points='218,85 286,85 218,34'/><polygon class='c-dolu3' points='218,85 286,85 218,85'/><polygon class='c-dolu3' points='218,85 286,85 218,136'/><text class='c-yazi' x='250' y='23' font-size='12' text-anchor='middle'>örnek birleştirme</text></svg>",
+   "sik": [
+    "10",
+    "20",
+    "30",
+    "90"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Yalnız dik kenarlardan yapıştırmayı denedi (90 − 80); hipotenüsler de çakıştırılabilir.",
+    null,
+    "Kısa kenarın iki katını yazdı; iki durumun çevresini bulup çıkarmak gerekir.",
+    "En uzun şeridi buldu; soru iki durumun farkını istiyor."
+   ],
+   "ipucu": [
+    "Yapıştırılan kenar, iki gönyenin de çevresinden eksilir.",
+    "İki gönyenin çevreleri toplamı 120 cm. Çakışan kenar 15, 20 ya da 25 cm olursa geriye ne kalır?"
+   ],
+   "cozum": [
+    "Bir gönyenin çevresi: 15 + 20 + 25 = 60 cm, ikisi 120 cm",
+    "15 cm'lik kenar çakışırsa: 120 − 2 × 15 = 90 cm",
+    "20 cm'lik kenar çakışırsa: 120 − 2 × 20 = 80 cm",
+    "25 cm'lik kenar çakışırsa: 120 − 2 × 25 = 70 cm",
+    "Fark: 90 − 70 = 20 cm"
+   ],
+   "sure": 120,
+   "kontrol": {
+    "ifade": "(()=>{const k=[15,20,Math.hypot(15,20)],t=k[0]+k[1]+k[2],c=k.map(x=>2*t-2*x);return Math.max(...c)-Math.min(...c)})()",
+    "sonuc": 20
+   }
+  },
+  {
+   "id": "ucgen-h08",
+   "basamak": 4,
+   "metin": "24 cm uzunluğundaki düz telin üzerinde 1'er cm arayla işaretler vardır; işaretler bir uçtan başlayarak 0'dan 24'e kadar numaralanmıştır. Tel önce 7 numaralı işaretten bükülüyor. Sonra 7 ile 24 arasındaki işaretlerin birinden ikinci kez bükülüyor ve telin iki ucu birleştirilerek üçgen yapılıyor.",
+   "kok": "İkinci büküm için kaç farklı işaret kullanılabilir?",
+   "sekil": "<svg viewBox='0 0 320 75'><line class='c-vurgu' x1='16' y1='34' x2='304' y2='34'/><line class='c-cizgi' x1='16' y1='28' x2='16' y2='40'/><line class='c-cizgi' x1='28' y1='28' x2='28' y2='40'/><line class='c-cizgi' x1='40' y1='28' x2='40' y2='40'/><line class='c-cizgi' x1='52' y1='28' x2='52' y2='40'/><line class='c-cizgi' x1='64' y1='28' x2='64' y2='40'/><line class='c-cizgi' x1='76' y1='28' x2='76' y2='40'/><line class='c-cizgi' x1='88' y1='28' x2='88' y2='40'/><line class='c-cizgi' x1='100' y1='28' x2='100' y2='40'/><line class='c-cizgi' x1='112' y1='28' x2='112' y2='40'/><line class='c-cizgi' x1='124' y1='28' x2='124' y2='40'/><line class='c-cizgi' x1='136' y1='28' x2='136' y2='40'/><line class='c-cizgi' x1='148' y1='28' x2='148' y2='40'/><line class='c-cizgi' x1='160' y1='28' x2='160' y2='40'/><line class='c-cizgi' x1='172' y1='28' x2='172' y2='40'/><line class='c-cizgi' x1='184' y1='28' x2='184' y2='40'/><line class='c-cizgi' x1='196' y1='28' x2='196' y2='40'/><line class='c-cizgi' x1='208' y1='28' x2='208' y2='40'/><line class='c-cizgi' x1='220' y1='28' x2='220' y2='40'/><line class='c-cizgi' x1='232' y1='28' x2='232' y2='40'/><line class='c-cizgi' x1='244' y1='28' x2='244' y2='40'/><line class='c-cizgi' x1='256' y1='28' x2='256' y2='40'/><line class='c-cizgi' x1='268' y1='28' x2='268' y2='40'/><line class='c-cizgi' x1='280' y1='28' x2='280' y2='40'/><line class='c-cizgi' x1='292' y1='28' x2='292' y2='40'/><line class='c-cizgi' x1='304' y1='28' x2='304' y2='40'/><text class='c-yazi' x='16' y='57' font-size='12' text-anchor='middle'>0</text><text class='c-yazi' x='100' y='57' font-size='12' text-anchor='middle'>7</text><text class='c-yazi' x='304' y='57' font-size='12' text-anchor='middle'>24</text><path class='c-cizgi' d='M100 10 L100 22 M96 17 L100 23 L104 17'/><text class='c-yazi' x='109' y='16' font-size='12' text-anchor='start'>ilk büküm</text></svg>",
+   "sik": [
+    "16",
+    "8",
+    "6",
+    "3"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "7 ile 24 arasındaki bütün işaretleri saydı; her büküm yerinde uçlar buluşup üçgen oluşturmaz.",
+    "Kenarlardan birinin 12 cm olduğu durumları da saydı; o zaman diğer ikisinin toplamı da 12 olur ve üçgen kapanmaz.",
+    null,
+    "Kenarları yer değiştiren üçgenleri bir kez saydı; oysa 6 ve 11 ile 11 ve 6 farklı işaretlerde bükülür."
+   ],
+   "ipucu": [
+    "Kenarlardan biri 7 cm. Diğer ikisinin toplamı kaç santimetre?",
+    "Çevresi 24 cm olan üçgende hiçbir kenar 12 cm ya da daha uzun olamaz. İkinci kenar hangi değerleri alır?"
+   ],
+   "cozum": [
+    "Kenarlar 7, b ve 17 − b olur.",
+    "Her kenar diğer ikisinin toplamından kısa: b < 12 ve 17 − b < 12",
+    "5 < b < 12, yani b = 6, 7, 8, 9, 10, 11",
+    "İşaretler 7 + b: 13, 14, 15, 16, 17, 18",
+    "6 farklı işaret kullanılabilir."
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "aralik(8,23).filter(n=>{const k=[7,n-7,24-n];return k.every(x=>2*x<24)}).length",
+    "sonuc": 6
+   }
+  },
+  {
+   "id": "ucgen-h09",
+   "basamak": 4,
+   "metin": "Bir marangoz, dikdörtgenler prizması biçimindeki dolapları yerde yatık olarak birleştiriyor. Sonra dolabı bir alt kenarı yerden ayrılmadan çevirerek dikiyor. Şekilde bu sırada dolabın yandan görünüşü verilmiştir; şekil ölçekli değildir. Odanın tavanı yerden 260 cm yüksektedir. Tabloda dört dolabın yan yüzünün ölçüleri vardır.",
+   "kok": "Hangi dolaplar bu yöntemle tavana hiç değmeden dikilebilir?",
+   "sekil": "<svg viewBox='0 0 320 185'><rect class='c-dolu' x='8' y='38' width='180' height='26'/><line class='c-cizgi' x1='8' y1='38' x2='188' y2='38'/><line class='c-cizgi' x1='8' y1='64' x2='188' y2='64'/><line class='c-cizgi' x1='8' y1='90' x2='188' y2='90'/><line class='c-cizgi' x1='8' y1='116' x2='188' y2='116'/><line class='c-cizgi' x1='8' y1='142' x2='188' y2='142'/><line class='c-cizgi' x1='8' y1='168' x2='188' y2='168'/><line class='c-cizgi' x1='8' y1='38' x2='8' y2='168'/><text class='c-yazi' x='34' y='56' font-size='13' text-anchor='middle'>Dolap</text><text class='c-yazi' x='34' y='82' font-size='13' text-anchor='middle'>K</text><text class='c-yazi' x='34' y='108' font-size='13' text-anchor='middle'>L</text><text class='c-yazi' x='34' y='134' font-size='13' text-anchor='middle'>M</text><text class='c-yazi' x='34' y='160' font-size='13' text-anchor='middle'>N</text><line class='c-cizgi' x1='60' y1='38' x2='60' y2='168'/><text class='c-yazi' x='91' y='56' font-size='13' text-anchor='middle'>Boy</text><text class='c-yazi' x='91' y='82' font-size='13' text-anchor='middle'>240</text><text class='c-yazi' x='91' y='108' font-size='13' text-anchor='middle'>250</text><text class='c-yazi' x='91' y='134' font-size='13' text-anchor='middle'>255</text><text class='c-yazi' x='91' y='160' font-size='13' text-anchor='middle'>225</text><line class='c-cizgi' x1='122' y1='38' x2='122' y2='168'/><text class='c-yazi' x='155' y='56' font-size='13' text-anchor='middle'>Derinlik</text><text class='c-yazi' x='155' y='82' font-size='13' text-anchor='middle'>70</text><text class='c-yazi' x='155' y='108' font-size='13' text-anchor='middle'>100</text><text class='c-yazi' x='155' y='134' font-size='13' text-anchor='middle'>60</text><text class='c-yazi' x='155' y='160' font-size='13' text-anchor='middle'>120</text><line class='c-cizgi' x1='188' y1='38' x2='188' y2='168'/><text class='c-yazi' x='98' y='182' font-size='13' text-anchor='middle'>ölçüler cm</text><line class='c-cizgi' x1='196' y1='20' x2='314' y2='20'/><line class='c-cizgi' x1='196' y1='158' x2='314' y2='158'/><polygon class='c-dolu' points='212,158 300.3,89 279.3,62.3 191.1,131.2'/><line class='c-ince' x1='306' y1='24' x2='306' y2='154'/><text class='c-yazi' x='302' y='46' font-size='13' text-anchor='end'>260</text><text class='c-yazi' x='256' y='14' font-size='12' text-anchor='middle'>tavan</text><text class='c-yazi' x='256' y='174' font-size='12' text-anchor='middle'>zemin</text></svg>",
+   "sik": [
+    "K, L, M ve N",
+    "K ve N",
+    "Yalnız K",
+    "K, M ve N"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Boyların hepsi 260'tan kısa diye karar verdi; dönerken en yüksek noktayı köşegen belirler.",
+    null,
+    "Derinliği en büyük olan N'yi hesaplamadan eledi; N'nin köşegeni 255 cm'dir.",
+    "M'nin derinliği küçük diye sığar sandı; M'nin köşegeni 260'tan biraz uzundur."
+   ],
+   "ipucu": [
+    "Dolap çevrilirken yerden en uzakta kalan nokta köşedir. Bu uzaklık en çok ne kadar olur?",
+    "Her dolabın yan yüzünün köşegenini bul. 260² = 67 600 ile karşılaştırmak yeter."
+   ],
+   "cozum": [
+    "Dönerken en yüksek uzaklık yan yüzün köşegenidir; bu, 260 cm'den kısa olmalı. 260² = 67 600",
+    "K: 240² + 70² = 62 500 < 67 600, sığar (250 cm)",
+    "L: 250² + 100² = 72 500 > 67 600, sığmaz",
+    "M: 255² + 60² = 68 625 > 67 600, sığmaz",
+    "N: 225² + 120² = 65 025 < 67 600, sığar (255 cm)"
+   ],
+   "sure": 150,
+   "kontrol": {
+    "ifade": "Object.entries({K:[240,70],L:[250,100],M:[255,60],N:[225,120]}).filter(([a,v])=>Math.hypot(...v)<260).map(e=>e[0]).join(' ve ')",
+    "sonuc": "K ve N"
+   }
+  },
+  {
+   "id": "ucgen-h10",
+   "basamak": 4,
+   "metin": "ABC üçgeni biçimindeki duvar panosunda |BC| = 24 dm ve [BC]'ye ait yükseklik 8 dm'dir. D noktası [BC]'nin, E noktası [AD]'nin, F noktası [EC]'nin orta noktasıdır. ABE ve DEF üçgenleri sarıya boyanacaktır.",
+   "kok": "Sarıya boyanacak bölgenin alanı kaç desimetrekaredir?",
+   "sekil": "<svg viewBox='0 0 320 158'><polygon class='c-dolu' points='90,44 24,132 288,132'/><polygon class='c-dolu2' points='90,44 24,132 123,88'/><polygon class='c-dolu2' points='156,132 123,88 205.5,110'/><line class='c-cizgi' x1='90' y1='44' x2='156' y2='132'/><line class='c-cizgi' x1='123' y1='88' x2='288' y2='132'/><line class='c-cizgi' x1='24' y1='132' x2='123' y2='88'/><line class='c-cizgi' x1='156' y1='132' x2='205.5' y2='110'/><text class='c-yazi' x='90' y='37' font-size='13' text-anchor='middle'>A</text><text class='c-yazi' x='13' y='138' font-size='13' text-anchor='middle'>B</text><text class='c-yazi' x='299' y='138' font-size='13' text-anchor='middle'>C</text><text class='c-yazi' x='156' y='149' font-size='13' text-anchor='middle'>D</text><text class='c-yazi' x='134' y='82' font-size='13' text-anchor='middle'>E</text><text class='c-yazi' x='207.5' y='126' font-size='13' text-anchor='middle'>F</text></svg>",
+   "sik": [
+    "36",
+    "24",
+    "48",
+    "72"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Yalnız ABE üçgenini hesapladı; DEF de boyanıyor.",
+    "DEF yerine DEC üçgeninin tamamını aldı; F, [EC]'yi ortaladığı için yalnız yarısı boyanır.",
+    "Panonun alanını bulurken 24 × 8 çarpımını 2'ye bölmedi."
+   ],
+   "ipucu": [
+    "Kenarortay bir üçgeni alanları eşit iki parçaya ayırır.",
+    "ABD'nin içinde [BE], DEC'nin içinde [DF] birer kenarortaydır. Panonun alanından başlayıp yarılayarak ilerle."
+   ],
+   "cozum": [
+    "Pano: {{24 × 8|2}} = 96 dm²",
+    "[AD] kenarortay: ABD ve ADC'nin alanı 48'er dm²",
+    "[BE], ABD'de kenarortay: ABE = 24 dm²",
+    "[CE], ADC'de kenarortay: DEC = 24 dm²",
+    "[DF], DEC'de kenarortay: DEF = 12 dm²",
+    "Toplam: 24 + 12 = 36 dm²"
+   ],
+   "sure": 120,
+   "kontrol": {
+    "ifade": "24*8/2/2/2+24*8/2/2/2/2",
+    "sonuc": 36
+   }
+  },
+  {
+   "id": "ucgen-h11",
+   "basamak": 4,
+   "metin": "Bir depoda tavandaki P makarasından geçen halat, zemindeki yük arabasının A noktasına bağlıdır. P'nin tam altındaki O noktası A ile aynı yüksekliktedir; |PO| = 12 m ve |AO| = 35 m'dir. Halat makaradan 17 m çekilince araba zeminde düz bir çizgi boyunca O'ya doğru kayıyor ve bağlantı noktası K'ye geliyor. Halat hep gergin kalıyor. Şekil ölçekli değildir.",
+   "kok": "Araba kaç metre ilerlemiştir?",
+   "sekil": "<svg viewBox='0 0 320 160'><line class='c-cizgi' x1='40' y1='14' x2='300' y2='14'/><line class='c-cizgi' x1='262' y1='14' x2='262' y2='34'/><line class='c-cizgi' x1='262' y1='34' x2='87' y2='110'/><line class='c-cizgi' x1='262' y1='34' x2='182' y2='110' stroke-dasharray='5 4'/><line class='c-ince' x1='262' y1='110' x2='87' y2='110' stroke-dasharray='5 4'/><line class='c-ince' x1='262' y1='34' x2='262' y2='110' stroke-dasharray='5 4'/><polyline class='c-ince' points='253,110 253,101 262,101'/><circle class='c-dolu' cx='262' cy='34' r='7'/><rect class='c-dolu3' x='61' y='103' width='26' height='14'/><circle class='c-dolu' cx='67' cy='121' r='4'/><circle class='c-dolu' cx='81' cy='121' r='4'/><rect class='c-ince' x='156' y='103' width='26' height='14'/><line class='c-cizgi' x1='40' y1='126' x2='300' y2='126'/><text class='c-yazi' x='89' y='96' font-size='13' text-anchor='middle'>A</text><text class='c-yazi' x='178' y='96' font-size='13' text-anchor='middle'>K</text><text class='c-yazi' x='273' y='115' font-size='13' text-anchor='middle'>O</text><text class='c-yazi' x='276' y='31' font-size='13' text-anchor='middle'>P</text><text class='c-yazi' x='270' y='78' font-size='13' text-anchor='start'>12 m</text><text class='c-yazi' x='170' y='146' font-size='13' text-anchor='middle'>|AO| = 35 m</text></svg>",
+   "sik": [
+    "17",
+    "16",
+    "20",
+    "19"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Arabanın çekilen halat kadar ilerlediğini sandı; halat eğik, araba yatay hareket ediyor.",
+    "Arabanın O noktasına kalan uzaklığını (|KO|) buldu; ilerlediği yol |AK|'dir.",
+    "Çekme bitince P ile K arasında kalan halatın uzunluğunu yazdı.",
+    null
+   ],
+   "ipucu": [
+    "Önce halatın başlangıçta P ile A arasındaki uzunluğunu bul.",
+    "17 m çekilince P ile K arasında 20 m kalır. PKO dik üçgeninden |KO|'yu bul."
+   ],
+   "cozum": [
+    "|PA|² = 12² + 35² = 144 + 1225 = 1369, |PA| = 37 m",
+    "Çekilince: |PK| = 37 − 17 = 20 m",
+    "|KO|² = 20² − 12² = 256, |KO| = 16 m",
+    "|AK| = 35 − 16 = 19 m"
+   ],
+   "sure": 140,
+   "kontrol": {
+    "ifade": "35-Math.sqrt((Math.hypot(12,35)-17)**2-12**2)",
+    "sonuc": 19
+   }
+  },
+  {
+   "id": "ucgen-h12",
+   "basamak": 4,
+   "kok": "Bir ABC üçgeninde A açısı 50°'dir ve kenarlar arasında |AB| > |AC| > |BC| sıralaması vardır. C açısının derece cinsinden ölçüsü tam sayı olduğuna göre bu ölçü kaç farklı değer alabilir?",
+   "sik": [
+    "15",
+    "29",
+    "14",
+    "64"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "C = 65° değerini de saydı; o zaman B de 65° olur ve |AB| = |AC| çıkar.",
+    "B ve C'nin yalnız 50°'den büyük olmasına baktı; |AB| > |AC| olduğundan C açısı B'den de büyük olmalı.",
+    null,
+    "C'nin 65°'den büyük olmasını kullandı ama B'nin de 50°'den büyük kalması gerektiğini atladı."
+   ],
+   "ipucu": [
+    "Kenar sıralamasını, karşılarındaki açıların sıralamasına çevir.",
+    "C > B > 50° ve B + C = 130°. C en az kaçtan büyük, en çok kaçtan küçük olmalı?"
+   ],
+   "cozum": [
+    "Karşı açılar aynı sırada: C > B > A = 50°",
+    "B + C = 180° − 50° = 130°",
+    "C > B olduğundan C, 130°'nin yarısından büyük: C > 65°",
+    "B > 50° olduğundan C < 130° − 50° = 80°",
+    "C = 66°, 67°, ..., 79°: 14 değer"
+   ],
+   "sure": 110,
+   "kontrol": {
+    "ifade": "aralik(1,129).filter(c=>c>130-c&&130-c>50).length",
+    "sonuc": 14
+   }
+  }
+ ]
+}

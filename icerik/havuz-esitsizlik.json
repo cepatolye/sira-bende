@@ -1,0 +1,433 @@
+{
+ "konu": "esitsizlik",
+ "sorular": [
+  {
+   "id": "esitsizlik-h01",
+   "basamak": 3,
+   "metin": "Bir alt geçidin girişindeki levhada yüksekliği en fazla 2,70 m olan araçların geçebileceği yazıyor. Fatma, kamyonetinin düz kasasına koliler yükleyecektir. Kasanın tabanı yerden 95 cm yüksektedir. Her koli 35 cm yüksekliğindedir ve koliler üst üste, tek sıra konacaktır. Kamyonetin öbür bölümleri 2,70 m'den alçaktır. Şekil ölçekli değildir.",
+   "kok": "Fatma'nın kamyoneti alt geçitten geçebilsin diye üst üste en çok kaç koli konabilir?",
+   "sekil": "<svg viewBox='0 0 320 190'><rect class='c-dolu2' x='208' y='28.6' width='104' height='26'/><rect class='c-dolu' x='24' y='128.1' width='96' height='20'/><polygon class='c-dolu' points='120,104.1 140,104.1 152,132 152,154 120,154'/><rect class='c-dolu3' x='34' y='113.4' width='70' height='14.7'/><rect class='c-dolu3' x='34' y='98.7' width='70' height='14.7'/><line class='c-vurgu' x1='10' y1='168' x2='310' y2='168'/><line class='c-cizgi' x1='214' y1='54.6' x2='214' y2='168'/><line class='c-cizgi' x1='306' y1='54.6' x2='306' y2='168'/><circle class='c-dolu2' cx='46' cy='159' r='9'/><circle class='c-dolu2' cx='130' cy='159' r='9'/><line class='c-cizgi' x1='164' y1='166' x2='164' y2='128.1'/><polyline class='c-cizgi' points='167.4,134.2 164,128.1 160.6,134.2'/><polyline class='c-cizgi' points='160.6,159.9 164,166 167.4,159.9'/><text class='c-yazi' x='260' y='45.6' font-size='12' text-anchor='middle'>en fazla 2,70 m</text><text class='c-yazi' x='69' y='125.1' font-size='12' text-anchor='middle'>35 cm</text><text class='c-yazi' x='69' y='110.4' font-size='12' text-anchor='middle'>35 cm</text><text class='c-yazi' x='69' y='90.7' font-size='14' text-anchor='middle'>...</text><text class='c-yazi' x='169' y='152' font-size='12' text-anchor='start'>95 cm</text></svg>",
+   "sik": [
+    "4",
+    "5",
+    "7",
+    "2"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "5 kolide yükseklik tam 270 cm olur; \"en fazla 2,70 m\" bunu da kabul eder.",
+    null,
+    "Kasanın 95 cm'lik yüksekliğini saymadın: 270 ÷ 35 yaklaşık 7,7.",
+    "Her koliye kasa yüksekliğini de ekledin: 270 ÷ 130. Kasa bir kez sayılır."
+   ],
+   "ipucu": [
+    "2,70 m'yi santimetreye çevir. Kolilere kaç santimetre kalıyor?",
+    "95 + 35k ≤ 270 eşitsizliğini çöz."
+   ],
+   "cozum": [
+    "2,70 m = 270 cm",
+    "95 + 35k ≤ 270",
+    "35k ≤ 175",
+    "k ≤ 5, en çok 5 koli"
+   ],
+   "sure": 75,
+   "kontrol": {
+    "ifade": "Math.max(...aralik(0,50).filter(k=>95+35*k<=270))",
+    "sonuc": 5
+   }
+  },
+  {
+   "id": "esitsizlik-h02",
+   "basamak": 3,
+   "metin": "Bir soğuk hava deposunda ısıtıcı, içerideki sıcaklığa bakarak kendiliğinden açılıp kapanıyor. Sıcaklık t °C iken cihaz 5 − 2t değerini hesaplıyor. Bu değer 11 ya da daha küçükse ısıtıcı kapalı kalıyor.",
+   "kok": "Isıtıcının **kapalı** kaldığı t sıcaklıkları hangi sayı doğrusunda gösterilmiştir?",
+   "sik": [
+    "−3'te içi dolu nokta, ok sola",
+    "−3'te içi boş nokta, ok sağa",
+    "3'te içi dolu nokta, ok sağa",
+    "−3'te içi dolu nokta, ok sağa"
+   ],
+   "sikSekil": [
+    "<svg viewBox='0 0 320 52'><line class='c-cizgi' x1='8.8' y1='20' x2='311.2' y2='20'/><polyline class='c-cizgi' points='14.8,16 8.8,20 14.8,24'/><polyline class='c-cizgi' points='305.2,16 311.2,20 305.2,24'/><line class='c-ince' x1='25' y1='16' x2='25' y2='24'/><line class='c-ince' x1='52' y1='16' x2='52' y2='24'/><line class='c-ince' x1='106' y1='16' x2='106' y2='24'/><line class='c-ince' x1='133' y1='16' x2='133' y2='24'/><line class='c-ince' x1='160' y1='16' x2='160' y2='24'/><line class='c-ince' x1='187' y1='16' x2='187' y2='24'/><line class='c-ince' x1='214' y1='16' x2='214' y2='24'/><line class='c-ince' x1='241' y1='16' x2='241' y2='24'/><line class='c-ince' x1='268' y1='16' x2='268' y2='24'/><line class='c-ince' x1='295' y1='16' x2='295' y2='24'/><line class='c-vurgu' x1='72' y1='20' x2='13.8' y2='20'/><polyline class='c-vurgu' points='19.9,16.6 13.8,20 19.9,23.4'/><circle class='c-dolu' cx='79' cy='20' r='6'/><circle class='c-vurgu' cx='79' cy='20' r='2.4'/><text class='c-yazi' x='25' y='41' font-size='12' text-anchor='middle'>−5</text><text class='c-yazi' x='52' y='41' font-size='12' text-anchor='middle'>−4</text><text class='c-yazi' x='79' y='41' font-size='12' text-anchor='middle'>−3</text><text class='c-yazi' x='106' y='41' font-size='12' text-anchor='middle'>−2</text><text class='c-yazi' x='133' y='41' font-size='12' text-anchor='middle'>−1</text><text class='c-yazi' x='160' y='41' font-size='12' text-anchor='middle'>0</text><text class='c-yazi' x='187' y='41' font-size='12' text-anchor='middle'>1</text><text class='c-yazi' x='214' y='41' font-size='12' text-anchor='middle'>2</text><text class='c-yazi' x='241' y='41' font-size='12' text-anchor='middle'>3</text><text class='c-yazi' x='268' y='41' font-size='12' text-anchor='middle'>4</text><text class='c-yazi' x='295' y='41' font-size='12' text-anchor='middle'>5</text></svg>",
+    "<svg viewBox='0 0 320 52'><line class='c-cizgi' x1='8.8' y1='20' x2='73' y2='20'/><line class='c-cizgi' x1='85' y1='20' x2='311.2' y2='20'/><polyline class='c-cizgi' points='14.8,16 8.8,20 14.8,24'/><polyline class='c-cizgi' points='305.2,16 311.2,20 305.2,24'/><line class='c-ince' x1='25' y1='16' x2='25' y2='24'/><line class='c-ince' x1='52' y1='16' x2='52' y2='24'/><line class='c-ince' x1='106' y1='16' x2='106' y2='24'/><line class='c-ince' x1='133' y1='16' x2='133' y2='24'/><line class='c-ince' x1='160' y1='16' x2='160' y2='24'/><line class='c-ince' x1='187' y1='16' x2='187' y2='24'/><line class='c-ince' x1='214' y1='16' x2='214' y2='24'/><line class='c-ince' x1='241' y1='16' x2='241' y2='24'/><line class='c-ince' x1='268' y1='16' x2='268' y2='24'/><line class='c-ince' x1='295' y1='16' x2='295' y2='24'/><line class='c-vurgu' x1='86' y1='20' x2='306.2' y2='20'/><polyline class='c-vurgu' points='300.1,23.4 306.2,20 300.1,16.6'/><circle class='c-cizgi' cx='79' cy='20' r='6'/><text class='c-yazi' x='25' y='41' font-size='12' text-anchor='middle'>−5</text><text class='c-yazi' x='52' y='41' font-size='12' text-anchor='middle'>−4</text><text class='c-yazi' x='79' y='41' font-size='12' text-anchor='middle'>−3</text><text class='c-yazi' x='106' y='41' font-size='12' text-anchor='middle'>−2</text><text class='c-yazi' x='133' y='41' font-size='12' text-anchor='middle'>−1</text><text class='c-yazi' x='160' y='41' font-size='12' text-anchor='middle'>0</text><text class='c-yazi' x='187' y='41' font-size='12' text-anchor='middle'>1</text><text class='c-yazi' x='214' y='41' font-size='12' text-anchor='middle'>2</text><text class='c-yazi' x='241' y='41' font-size='12' text-anchor='middle'>3</text><text class='c-yazi' x='268' y='41' font-size='12' text-anchor='middle'>4</text><text class='c-yazi' x='295' y='41' font-size='12' text-anchor='middle'>5</text></svg>",
+    "<svg viewBox='0 0 320 52'><line class='c-cizgi' x1='8.8' y1='20' x2='311.2' y2='20'/><polyline class='c-cizgi' points='14.8,16 8.8,20 14.8,24'/><polyline class='c-cizgi' points='305.2,16 311.2,20 305.2,24'/><line class='c-ince' x1='25' y1='16' x2='25' y2='24'/><line class='c-ince' x1='52' y1='16' x2='52' y2='24'/><line class='c-ince' x1='79' y1='16' x2='79' y2='24'/><line class='c-ince' x1='106' y1='16' x2='106' y2='24'/><line class='c-ince' x1='133' y1='16' x2='133' y2='24'/><line class='c-ince' x1='160' y1='16' x2='160' y2='24'/><line class='c-ince' x1='187' y1='16' x2='187' y2='24'/><line class='c-ince' x1='214' y1='16' x2='214' y2='24'/><line class='c-ince' x1='268' y1='16' x2='268' y2='24'/><line class='c-ince' x1='295' y1='16' x2='295' y2='24'/><line class='c-vurgu' x1='248' y1='20' x2='306.2' y2='20'/><polyline class='c-vurgu' points='300.1,23.4 306.2,20 300.1,16.6'/><circle class='c-dolu' cx='241' cy='20' r='6'/><circle class='c-vurgu' cx='241' cy='20' r='2.4'/><text class='c-yazi' x='25' y='41' font-size='12' text-anchor='middle'>−5</text><text class='c-yazi' x='52' y='41' font-size='12' text-anchor='middle'>−4</text><text class='c-yazi' x='79' y='41' font-size='12' text-anchor='middle'>−3</text><text class='c-yazi' x='106' y='41' font-size='12' text-anchor='middle'>−2</text><text class='c-yazi' x='133' y='41' font-size='12' text-anchor='middle'>−1</text><text class='c-yazi' x='160' y='41' font-size='12' text-anchor='middle'>0</text><text class='c-yazi' x='187' y='41' font-size='12' text-anchor='middle'>1</text><text class='c-yazi' x='214' y='41' font-size='12' text-anchor='middle'>2</text><text class='c-yazi' x='241' y='41' font-size='12' text-anchor='middle'>3</text><text class='c-yazi' x='268' y='41' font-size='12' text-anchor='middle'>4</text><text class='c-yazi' x='295' y='41' font-size='12' text-anchor='middle'>5</text></svg>",
+    "<svg viewBox='0 0 320 52'><line class='c-cizgi' x1='8.8' y1='20' x2='311.2' y2='20'/><polyline class='c-cizgi' points='14.8,16 8.8,20 14.8,24'/><polyline class='c-cizgi' points='305.2,16 311.2,20 305.2,24'/><line class='c-ince' x1='25' y1='16' x2='25' y2='24'/><line class='c-ince' x1='52' y1='16' x2='52' y2='24'/><line class='c-ince' x1='106' y1='16' x2='106' y2='24'/><line class='c-ince' x1='133' y1='16' x2='133' y2='24'/><line class='c-ince' x1='160' y1='16' x2='160' y2='24'/><line class='c-ince' x1='187' y1='16' x2='187' y2='24'/><line class='c-ince' x1='214' y1='16' x2='214' y2='24'/><line class='c-ince' x1='241' y1='16' x2='241' y2='24'/><line class='c-ince' x1='268' y1='16' x2='268' y2='24'/><line class='c-ince' x1='295' y1='16' x2='295' y2='24'/><line class='c-vurgu' x1='86' y1='20' x2='306.2' y2='20'/><polyline class='c-vurgu' points='300.1,23.4 306.2,20 300.1,16.6'/><circle class='c-dolu' cx='79' cy='20' r='6'/><circle class='c-vurgu' cx='79' cy='20' r='2.4'/><text class='c-yazi' x='25' y='41' font-size='12' text-anchor='middle'>−5</text><text class='c-yazi' x='52' y='41' font-size='12' text-anchor='middle'>−4</text><text class='c-yazi' x='79' y='41' font-size='12' text-anchor='middle'>−3</text><text class='c-yazi' x='106' y='41' font-size='12' text-anchor='middle'>−2</text><text class='c-yazi' x='133' y='41' font-size='12' text-anchor='middle'>−1</text><text class='c-yazi' x='160' y='41' font-size='12' text-anchor='middle'>0</text><text class='c-yazi' x='187' y='41' font-size='12' text-anchor='middle'>1</text><text class='c-yazi' x='214' y='41' font-size='12' text-anchor='middle'>2</text><text class='c-yazi' x='241' y='41' font-size='12' text-anchor='middle'>3</text><text class='c-yazi' x='268' y='41' font-size='12' text-anchor='middle'>4</text><text class='c-yazi' x='295' y='41' font-size='12' text-anchor='middle'>5</text></svg>"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "−2'ye bölerken yönü çevirmedin. 0 dene: 5 ≤ 11 doğru, 0 çözümde olmalı.",
+    "Yön doğru; ama \"11 ya da daha küçük\" eşitliği de içerir, nokta dolu olmalı.",
+    "6'yı −2'ye bölünce −3 çıkar; eksi işaretini düşürdün.",
+    null
+   ],
+   "ipucu": [
+    "\"11 ya da daha küçük\" hangi işaretle yazılır?",
+    "5 − 2t ≤ 11. −2'ye bölerken yöne dikkat et."
+   ],
+   "cozum": [
+    "5 − 2t ≤ 11",
+    "−2t ≤ 6",
+    "−2'ye böl, yön döner: t ≥ −3",
+    "−3'te dolu nokta, ok sağa"
+   ],
+   "sure": 70,
+   "kontrol": {
+    "ifade": "aralik(-5,5).filter(t=>5-2*t<=11).join()",
+    "sonuc": "-3,-2,-1,0,1,2,3,4,5"
+   }
+  },
+  {
+   "id": "esitsizlik-h03",
+   "basamak": 3,
+   "metin": "Bir parkta eşkenar üçgen ve kare biçiminde iki çiçeklik yapılıyor. Kenar uzunlukları şekilde metre olarak verilmiştir ve x bir tam sayıdır. Üçgen çiçekliğin çevresi, kare çiçekliğin çevresinden uzundur.",
+   "kok": "Kare çiçekliğin alanı en çok kaç metrekare olabilir?",
+   "sekil": "<svg viewBox='0 0 320 150'><polygon class='c-dolu3' points='30,112 130,112 80,25.4'/><rect class='c-dolu' x='200' y='32' width='80' height='80'/><text class='c-yazi' x='80' y='131' font-size='13' text-anchor='middle'>(x + 4) m</text><text class='c-yazi' x='240' y='131' font-size='13' text-anchor='middle'>(x − 1) m</text></svg>",
+   "sik": [
+    "196",
+    "225",
+    "256",
+    "9"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "x'in en büyük değeri olan 15'i kare kenarı sandın; kenar x − 1'dir. (x = 16'yı kabul etmek de buraya çıkar.)",
+    "Sınır olan 16'yı kare kenarı aldın; hem 16 çözüme girmez hem kenar x − 1'dir.",
+    "Parantezleri açarken 3 ve 4 ile sayıları çarpmadın: 3x + 4 > 4x − 1."
+   ],
+   "ipucu": [
+    "İki çevreyi x ile yaz ve aralarına doğru işareti koy.",
+    "3(x + 4) > 4(x − 1). x'i bulunca karenin kenarına dön."
+   ],
+   "cozum": [
+    "3(x + 4) > 4(x − 1)",
+    "3x + 12 > 4x − 4",
+    "16 > x, en büyük tam sayı x = 15",
+    "Karenin kenarı 14 m",
+    "Alan: 14 × 14 = 196 m^{2}"
+   ],
+   "sure": 90,
+   "kontrol": {
+    "ifade": "Math.max(...aralik(2,200).filter(x=>3*(x+4)>4*(x-1)).map(x=>(x-1)**2))",
+    "sonuc": 196
+   }
+  },
+  {
+   "id": "esitsizlik-h04",
+   "basamak": 4,
+   "metin": "Bir kargo merkezinde paketler banttan geçerken kapılar onları kütlesine göre ayırıyor. Kütlesi x kg olan paket için kapıda yazan eşitsizlik doğruysa \"evet\", yanlışsa \"hayır\" yolundan gidiyor. Paketler şekildeki K, L ve M depolarından birine düşüyor. Banda 1 kg'dan 20 kg'a kadar her tam sayı kütleden birer paket konuyor.",
+   "kok": "M deposuna düşen paketlerin toplam kütlesi kaç kilogramdır?",
+   "sekil": "<svg viewBox='0 0 320 196'><rect class='c-dolu2' x='8' y='30' width='44' height='34'/><rect class='c-dolu' x='84' y='22' width='92' height='50'/><rect class='c-dolu' x='222' y='22' width='92' height='50'/><line class='c-cizgi' x1='52' y1='47' x2='82' y2='47'/><polyline class='c-cizgi' points='75.9,50.4 82,47 75.9,43.6'/><line class='c-cizgi' x1='176' y1='47' x2='220' y2='47'/><polyline class='c-cizgi' points='213.9,50.4 220,47 213.9,43.6'/><line class='c-cizgi' x1='130' y1='72' x2='130' y2='140'/><polyline class='c-cizgi' points='126.6,133.9 130,140 133.4,133.9'/><line class='c-cizgi' x1='238' y1='72' x2='238' y2='140'/><polyline class='c-cizgi' points='234.6,133.9 238,140 241.4,133.9'/><line class='c-cizgi' x1='290' y1='72' x2='290' y2='140'/><polyline class='c-cizgi' points='286.6,133.9 290,140 293.4,133.9'/><rect class='c-dolu3' x='98' y='142' width='64' height='32'/><rect class='c-dolu3' x='200' y='142' width='56' height='32'/><rect class='c-dolu3' x='264' y='142' width='50' height='32'/><text class='c-yazi' x='30' y='51' font-size='12' text-anchor='middle'>x kg</text><text class='c-yazi' x='130' y='43' font-size='12' text-anchor='middle'>1. kapı</text><text class='c-yazi' x='130' y='59' font-size='12' text-anchor='middle'>3x − 4 ≥ 14</text><text class='c-yazi' x='268' y='43' font-size='12' text-anchor='middle'>2. kapı</text><text class='c-yazi' x='268' y='59' font-size='12' text-anchor='middle'>40 − 2x > 14</text><text class='c-yazi' x='198' y='40' font-size='12' text-anchor='middle'>evet</text><text class='c-yazi' x='136' y='110' font-size='12' text-anchor='start'>hayır</text><text class='c-yazi' x='232' y='110' font-size='12' text-anchor='end'>hayır</text><text class='c-yazi' x='284' y='110' font-size='12' text-anchor='end'>evet</text><text class='c-yazi' x='130' y='162' font-size='12' text-anchor='middle'>K deposu</text><text class='c-yazi' x='228' y='162' font-size='12' text-anchor='middle'>L</text><text class='c-yazi' x='289' y='162' font-size='12' text-anchor='middle'>M</text></svg>",
+   "sik": [
+    "76",
+    "57",
+    "63",
+    "78"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "13 kg'lık paketi de aldın; 40 − 26 = 14, 14'ten büyük değildir.",
+    "6 kg'lık paketi dışarıda bıraktın; 3 × 6 − 4 = 14, \"≥ 14\" bunu kabul eder.",
+    null,
+    "Yalnız ikinci kapıya baktın; 1-5 kg arası paketler ikinci kapıya hiç ulaşmaz."
+   ],
+   "ipucu": [
+    "M'ye düşmek için iki kapıda da \"evet\" gerekir.",
+    "Birinci kapı x ≥ 6 verir. İkincide −2'ye bölerken yön döner."
+   ],
+   "cozum": [
+    "1. kapı: 3x ≥ 18 → x ≥ 6",
+    "2. kapı: −2x > −26 → x < 13",
+    "M'ye düşenler: 6, 7, 8, 9, 10, 11, 12",
+    "Toplam: 7 × 9 = 63 kg"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "aralik(1,20).filter(x=>3*x-4>=14&&40-2*x>14).reduce((a,b)=>a+b,0)",
+    "sonuc": 63
+   }
+  },
+  {
+   "id": "esitsizlik-h05",
+   "basamak": 4,
+   "metin": "Bir yüzü mavi, öbür yüzü sarı olan 40 cm uzunluğundaki kâğıt şeridin iki ucundan x'er santimetrelik bölümler Şekil I'deki izlerden içe katlanıyor. Şekil II'de sarı görünen katlar üst üste binmiyor, aralarında mavi bir bölüm açıkta kalıyor. Şeridin katlanmış hâlinin boyu 30 cm'den kısa, açıkta kalan mavi bölümün boyu en az 10 cm'dir. x bir tam sayıdır. Şekiller ölçekli değildir.",
+   "kok": "Açıkta kalan mavi bölümün boyu en az kaç santimetre olabilir?",
+   "sekil": "<svg viewBox='0 0 320 170'><rect class='c-dolu' x='32' y='30' width='256' height='34'/><rect class='c-dolu' x='80' y='116' width='160' height='34'/><rect class='c-dolu2' x='80' y='116' width='48' height='34'/><rect class='c-dolu2' x='192' y='116' width='48' height='34'/><line class='c-ince' x1='80' y1='24' x2='80' y2='70'/><line class='c-ince' x1='240' y1='24' x2='240' y2='70'/><line class='c-cizgi' x1='32' y1='84' x2='288' y2='84'/><polyline class='c-cizgi' points='281.9,87.4 288,84 281.9,80.6'/><polyline class='c-cizgi' points='38.1,80.6 32,84 38.1,87.4'/><text class='c-yazi' x='160' y='100' font-size='12' text-anchor='middle'>40 cm</text><text class='c-yazi' x='56' y='51' font-size='12' text-anchor='middle'>x cm</text><text class='c-yazi' x='264' y='51' font-size='12' text-anchor='middle'>x cm</text><text class='c-yazi' x='160' y='51' font-size='12' text-anchor='middle'>Şekil I</text><text class='c-yazi' x='160' y='137' font-size='12' text-anchor='middle'>açıkta</text><text class='c-yazi' x='40' y='137' font-size='12' text-anchor='middle'>Şekil II</text><text class='c-yazi' x='160' y='165' font-size='12' text-anchor='middle'>katlanmış hâl</text></svg>",
+   "sik": [
+    "10",
+    "16",
+    "26",
+    "12"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Sınırı doğrudan cevap aldın; o zaman x = 7,5 olur, x tam sayı değildir.",
+    "x = 6 için bulduğun değer bu; x = 7 de iki koşula uyuyor ve daha küçük sonuç veriyor.",
+    "x = 7 için katlanmış hâlin boyunu buldun; mavi bölüm bundan 14 cm kısadır.",
+    null
+   ],
+   "ipucu": [
+    "Her uçta hem x kadar kısalma hem x kadar örtme var. Açıkta kalan bölümü x ile yaz.",
+    "Katlanmış boy 40 − 2x, açıkta kalan 40 − 4x."
+   ],
+   "cozum": [
+    "Katlanmış boy: 40 − 2x < 30 → x > 5",
+    "Açıkta kalan: 40 − 4x ≥ 10 → x ≤ 7,5",
+    "Tam sayılar: 6 ve 7",
+    "x = 6 → 16 cm, x = 7 → 12 cm",
+    "En az 12 cm"
+   ],
+   "sure": 140,
+   "kontrol": {
+    "ifade": "Math.min(...aralik(1,19).filter(x=>40-2*x<30&&40-4*x>=10).map(x=>40-4*x))",
+    "sonuc": 12
+   }
+  },
+  {
+   "id": "esitsizlik-h06",
+   "basamak": 4,
+   "metin": "Bir sabun atölyesinde lavantalı ve defneli sabunlardan toplam 20 kalıp yapılacaktır. Bir kalıp için gereken yağ ve esans miktarları ile atölyede bulunan miktarlar tabloda verilmiştir. Yeni malzeme alınmayacaktır.",
+   "kok": "Atölyede en az kaç kalıp defneli sabun yapılabilir?",
+   "sekil": "<svg viewBox='0 0 320 140'><rect class='c-dolu' x='15' y='10' width='110' height='30'/><rect class='c-dolu' x='125' y='10' width='90' height='30'/><rect class='c-dolu' x='215' y='10' width='90' height='30'/><rect class='c-dolu' x='15' y='40' width='110' height='30'/><rect class='c-dolu' x='15' y='70' width='110' height='30'/><rect class='c-dolu' x='15' y='100' width='110' height='30'/><rect class='c-cizgi' x='125' y='40' width='90' height='30'/><rect class='c-cizgi' x='215' y='40' width='90' height='30'/><rect class='c-cizgi' x='125' y='70' width='90' height='30'/><rect class='c-cizgi' x='215' y='70' width='90' height='30'/><rect class='c-cizgi' x='125' y='100' width='90' height='30'/><rect class='c-cizgi' x='215' y='100' width='90' height='30'/><text class='c-yazi' x='70' y='29' font-size='12' text-anchor='middle'>1 kalıp için</text><text class='c-yazi' x='170' y='29' font-size='12' text-anchor='middle'>yağ</text><text class='c-yazi' x='260' y='29' font-size='12' text-anchor='middle'>esans</text><text class='c-yazi' x='70' y='59' font-size='12' text-anchor='middle'>lavantalı</text><text class='c-yazi' x='170' y='59' font-size='12' text-anchor='middle'>60 g</text><text class='c-yazi' x='260' y='59' font-size='12' text-anchor='middle'>4 mL</text><text class='c-yazi' x='70' y='89' font-size='12' text-anchor='middle'>defneli</text><text class='c-yazi' x='170' y='89' font-size='12' text-anchor='middle'>90 g</text><text class='c-yazi' x='260' y='89' font-size='12' text-anchor='middle'>1 mL</text><text class='c-yazi' x='70' y='119' font-size='12' text-anchor='middle'>eldeki miktar</text><text class='c-yazi' x='170' y='119' font-size='12' text-anchor='middle'>1500 g</text><text class='c-yazi' x='260' y='119' font-size='12' text-anchor='middle'>56 mL</text></svg>",
+   "sik": [
+    "10",
+    "8",
+    "12",
+    "6"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Lavantalının en az olabildiği duruma baktın; o durumda defneli en çok olur.",
+    null,
+    "Bu, lavantalı sabunun en çok sayısı; defneli 20 − 12'dir.",
+    "Defneli sabunların esansını saymadın: 56 ÷ 4 = 14 lavantalı aldın."
+   ],
+   "ipucu": [
+    "Lavantalı x kalıpsa defneli 20 − x kalıptır. Her malzeme için bir eşitsizlik yaz.",
+    "Defneli en az olsun diye lavantalı en çok olmalı; bunu esans sınırlıyor."
+   ],
+   "cozum": [
+    "Lavantalı x, defneli 20 − x",
+    "Esans: 4x + (20 − x) ≤ 56 → 3x ≤ 36 → x ≤ 12",
+    "Yağ: 60x + 90(20 − x) ≤ 1500 → −30x ≤ −300 → x ≥ 10",
+    "x en çok 12 (yağ da yetiyor)",
+    "Defneli en az 20 − 12 = 8 kalıp"
+   ],
+   "sure": 140,
+   "kontrol": {
+    "ifade": "Math.min(...aralik(0,20).filter(x=>60*x+90*(20-x)<=1500&&4*x+20-x<=56).map(x=>20-x))",
+    "sonuc": 8
+   }
+  },
+  {
+   "id": "esitsizlik-h07",
+   "basamak": 4,
+   "metin": "Bir meteoroloji balonu, 20 m yüksekliğindeki bir binanın çatısından bırakılıyor ve sabit hızla yükseliyor. Grafik ilk saniyeleri gösteriyor. Balondaki kamera, balon bırakıldıktan sonra her tam saniyede yüksekliğe bakıyor; yükseklik 60 m'den fazla ve en çok 130 m ise bir fotoğraf çekiyor.",
+   "kok": "Kamera toplam kaç fotoğraf çeker?",
+   "sekil": "<svg viewBox='0 0 320 196'><line class='c-ince' x1='58' y1='53' x2='210' y2='53'/><line class='c-ince' x1='210' y1='53' x2='210' y2='158'/><line class='c-cizgi' x1='58' y1='158' x2='306' y2='158'/><polyline class='c-cizgi' points='299.9,161.4 306,158 299.9,154.6'/><line class='c-cizgi' x1='58' y1='158' x2='58' y2='14'/><polyline class='c-cizgi' points='61.4,20.1 58,14 54.6,20.1'/><line class='c-vurgu' x1='58' y1='123' x2='267' y2='26.8'/><circle class='c-dolu2' cx='210' cy='53' r='3.5'/><text class='c-yazi' x='53' y='57' font-size='12' text-anchor='end'>60</text><text class='c-yazi' x='53' y='127' font-size='12' text-anchor='end'>20</text><text class='c-yazi' x='53' y='172' font-size='12' text-anchor='end'>0</text><text class='c-yazi' x='210' y='173' font-size='12' text-anchor='middle'>8</text><text class='c-yazi' x='304' y='190' font-size='12' text-anchor='end'>süre (saniye)</text><text class='c-yazi' x='64' y='18' font-size='12' text-anchor='start'>yükseklik (metre)</text></svg>",
+   "sik": [
+    "15",
+    "13",
+    "14",
+    "22"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "8. saniyeyi de saydın; o anda yükseklik tam 60 m, 60'tan fazla değil.",
+    "22. saniyeyi saymadın; o anda yükseklik tam 130 m, \"en çok 130\" bunu kabul eder.",
+    null,
+    "Balon 60 m'yi geçmeden önceki saniyeleri de saydın."
+   ],
+   "ipucu": [
+    "8 saniyede 40 m yükselmiş. Saniyede kaç metre?",
+    "20 + 5t hem 60'tan büyük hem 130'dan büyük olmamalı."
+   ],
+   "cozum": [
+    "Hız: (60 − 20) ÷ 8 = 5 m; yükseklik 20 + 5t",
+    "20 + 5t > 60 → t > 8",
+    "20 + 5t ≤ 130 → t ≤ 22",
+    "t = 9, 10, ..., 22",
+    "22 − 9 + 1 = 14 fotoğraf"
+   ],
+   "sure": 120,
+   "kontrol": {
+    "ifade": "aralik(0,100).filter(t=>20+(60-20)/8*t>60&&20+(60-20)/8*t<=130).length",
+    "sonuc": 14
+   }
+  },
+  {
+   "id": "esitsizlik-h08",
+   "basamak": 4,
+   "metin": "Eylül'ün 245 TL'si vardır. Önce bir kalem kutusu alıyor. Kalan parasıyla tanesi 45 TL olan defterlerden en çok 4 tane alabildiğini görüyor. Kalem kutusunun fiyatı lira olarak bir tam sayıdır.",
+   "kok": "Kalem kutusunun fiyatı en az kaç TL olabilir?",
+   "sik": [
+    "21",
+    "20",
+    "65",
+    "66"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "20 TL olsa 225 TL kalır ve 5 defter alınabilirdi.",
+    "Bu, kutunun en yüksek fiyatı: 245 − 4 × 45.",
+    "66 TL olsa 179 TL kalır, 4 defter bile alınamazdı."
+   ],
+   "ipucu": [
+    "En çok 4 defter alabiliyorsa parası 4 deftere yetiyor, 5 deftere yetmiyor.",
+    "Kutu k TL: 245 − k < 225 olmalı."
+   ],
+   "cozum": [
+    "5 defter 225 TL; kalan para bundan az olmalı.",
+    "245 − k < 225 → −k < −20 → k > 20",
+    "4 defter 180 TL: 245 − k ≥ 180 → k ≤ 65",
+    "En küçük tam sayı: 21 TL"
+   ],
+   "sure": 100,
+   "kontrol": {
+    "ifade": "aralik(0,245).find(k=>Math.floor((245-k)/45)===4)",
+    "sonuc": 21
+   }
+  },
+  {
+   "id": "esitsizlik-h09",
+   "basamak": 4,
+   "metin": "Bir okul bahçesinde birbirine bitişik iki dikdörtgen bölgeden birine çim, öbürüne taş döşenecektir. Ölçüler şekilde verilmiştir. Taş bölgenin alanı, çim bölgenin alanından büyüktür. İki bölgenin toplam alanı en az 50 m^{2}'dir. x bir tam sayıdır. Birleşik alanın yalnız dış kenarına bordür çekilecektir. Şekil ölçekli değildir.",
+   "kok": "Çekilecek bordür en çok kaç metre olabilir?",
+   "sekil": "<svg viewBox='0 0 320 196'><rect class='c-dolu3' x='70' y='20' width='75' height='90'/><rect class='c-dolu' x='70' y='110' width='142' height='60'/><text class='c-yazi' x='107.5' y='14' font-size='12' text-anchor='middle'>x m</text><text class='c-yazi' x='62' y='69' font-size='12' text-anchor='end'>6 m</text><text class='c-yazi' x='62' y='144' font-size='12' text-anchor='end'>4 m</text><text class='c-yazi' x='141' y='187' font-size='12' text-anchor='middle'>(x + 3) m</text><text class='c-yazi' x='107.5' y='69' font-size='13' text-anchor='middle'>çim</text><text class='c-yazi' x='141' y='144' font-size='13' text-anchor='middle'>taş</text></svg>",
+   "sik": [
+    "34",
+    "38",
+    "36",
+    "46"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "x = 4'ü aldın; x = 5 de koşullara uyuyor ve daha uzun bordür veriyor.",
+    "x = 6'yı aldın; o zaman iki alan da 36 m^{2} olur, taş daha büyük olmaz.",
+    null,
+    "İki dikdörtgenin çevresini topladın; ortak kenar dışta değildir."
+   ],
+   "ipucu": [
+    "Alanlar 6x ve 4(x + 3). Hangisi büyük olacak?",
+    "x'in en büyük değerini bul. Sonra dış kenarları tek tek topla."
+   ],
+   "cozum": [
+    "4(x + 3) > 6x → 12 > 2x → x < 6",
+    "6x + 4x + 12 ≥ 50 → x ≥ 3,8",
+    "x en çok 5: taş 8 m × 4 m, çim 5 m × 6 m",
+    "Dış kenarlar: 8 + 4 + 3 + 6 + 5 + 10 = 36 m"
+   ],
+   "sure": 140,
+   "kontrol": {
+    "ifade": "Math.max(...aralik(1,50).filter(x=>4*(x+3)>6*x&&6*x+4*(x+3)>=50).map(x=>(x+3)+4+3+6+x+10))",
+    "sonuc": 36
+   }
+  },
+  {
+   "id": "esitsizlik-h10",
+   "basamak": 4,
+   "metin": "Kütlesi x kg olan eş kutular ve üzerinde kütlesi yazan ağırlıklar, eşit kollu bir teraziye konuyor. Şekil I'de sağ kefe, Şekil II'de sol kefe daha ağır geliyor. x bir tam sayıdır. Aynı kutulardan 12 tanesi, boş kütlesi 3 kg olan bir sandığa konacaktır.",
+   "kok": "Dolu sandığın kütlesi en az kaç kilogram olabilir?",
+   "sekil": "<svg viewBox='0 0 320 286'><line class='c-cizgi' x1='160' y1='18' x2='160' y2='110'/><polygon class='c-dolu' points='132,118 188,118 160,104'/><line class='c-vurgu' x1='75' y1='9' x2='245' y2='27'/><circle class='c-dolu' cx='160' cy='18' r='4'/><line class='c-ince' x1='75' y1='9' x2='13' y2='75'/><line class='c-ince' x1='75' y1='9' x2='137' y2='75'/><line class='c-cizgi' x1='13' y1='75' x2='137' y2='75'/><rect class='c-dolu2' x='31.5' y='50' width='16' height='24'/><rect class='c-dolu2' x='50.5' y='50' width='16' height='24'/><rect class='c-dolu2' x='69.5' y='50' width='16' height='24'/><rect class='c-dolu3' x='88.5' y='50' width='30' height='24'/><line class='c-ince' x1='245' y1='27' x2='183' y2='93'/><line class='c-ince' x1='245' y1='27' x2='307' y2='93'/><line class='c-cizgi' x1='183' y1='93' x2='307' y2='93'/><rect class='c-dolu3' x='219' y='68' width='52' height='24'/><line class='c-cizgi' x1='160' y1='162' x2='160' y2='254'/><polygon class='c-dolu' points='132,262 188,262 160,248'/><line class='c-vurgu' x1='75' y1='171' x2='245' y2='153'/><circle class='c-dolu' cx='160' cy='162' r='4'/><line class='c-ince' x1='75' y1='171' x2='13' y2='237'/><line class='c-ince' x1='75' y1='171' x2='137' y2='237'/><line class='c-cizgi' x1='13' y1='237' x2='137' y2='237'/><rect class='c-dolu2' x='41' y='212' width='16' height='24'/><rect class='c-dolu2' x='60' y='212' width='16' height='24'/><rect class='c-dolu3' x='79' y='212' width='30' height='24'/><line class='c-ince' x1='245' y1='153' x2='183' y2='219'/><line class='c-ince' x1='245' y1='153' x2='307' y2='219'/><line class='c-cizgi' x1='183' y1='219' x2='307' y2='219'/><rect class='c-dolu3' x='225' y='194' width='40' height='24'/><text class='c-yazi' x='39.5' y='66' font-size='12' text-anchor='middle'>x</text><text class='c-yazi' x='58.5' y='66' font-size='12' text-anchor='middle'>x</text><text class='c-yazi' x='77.5' y='66' font-size='12' text-anchor='middle'>x</text><text class='c-yazi' x='103.5' y='66' font-size='12' text-anchor='middle'>2 kg</text><text class='c-yazi' x='245' y='84' font-size='12' text-anchor='middle'>20 kg</text><text class='c-yazi' x='160' y='136' font-size='12' text-anchor='middle'>Şekil I</text><text class='c-yazi' x='49' y='228' font-size='12' text-anchor='middle'>x</text><text class='c-yazi' x='68' y='228' font-size='12' text-anchor='middle'>x</text><text class='c-yazi' x='94' y='228' font-size='12' text-anchor='middle'>1 kg</text><text class='c-yazi' x='245' y='210' font-size='12' text-anchor='middle'>8 kg</text><text class='c-yazi' x='160' y='280' font-size='12' text-anchor='middle'>Şekil II</text></svg>",
+   "sik": [
+    "39",
+    "51",
+    "63",
+    "45"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "x = 3'ü aldın; o zaman Şekil II'de sol kefe 7 kg olur, 8 kg'dan ağır gelmez.",
+    null,
+    "x = 5'i aldın; bu, sandığın en çok olabileceği kütle.",
+    "x = 3,5 sınırını kullandın; x tam sayı ve 3,5'ten büyük olmalı."
+   ],
+   "ipucu": [
+    "Aşağı inen kefe daha ağırdır. Her şekil için bir eşitsizlik yaz.",
+    "3x + 2 < 20 ve 2x + 1 > 8. İkisine de uyan tam sayılar hangileri?"
+   ],
+   "cozum": [
+    "Şekil I: 3x + 2 < 20 → x < 6",
+    "Şekil II: 2x + 1 > 8 → x > 3,5",
+    "x = 4 ya da x = 5",
+    "En az: 12 × 4 + 3 = 51 kg"
+   ],
+   "sure": 120,
+   "kontrol": {
+    "ifade": "Math.min(...aralik(1,50).filter(x=>3*x+2<20&&2*x+1>8).map(x=>12*x+3))",
+    "sonuc": 51
+   }
+  },
+  {
+   "id": "esitsizlik-h11",
+   "basamak": 4,
+   "metin": "Sayı doğrusunda bir eşitsizliğin çözümü gösterilmiştir. Bir oyunda bu gösterime bir eşitsizlik kartı eşleştirilecektir. Kartın kazanması için, hem sayı doğrusundaki çözümde hem de karttaki eşitsizliğin çözümünde bulunan tam sayılar tam **4 tane** olmalıdır.",
+   "kok": "Hangi kart kazanır?",
+   "sekil": "<svg viewBox='0 0 320 52'><line class='c-cizgi' x1='8.8' y1='20' x2='100' y2='20'/><line class='c-cizgi' x1='112' y1='20' x2='311.2' y2='20'/><polyline class='c-cizgi' points='14.8,16 8.8,20 14.8,24'/><polyline class='c-cizgi' points='305.2,16 311.2,20 305.2,24'/><line class='c-ince' x1='25' y1='16' x2='25' y2='24'/><line class='c-ince' x1='52' y1='16' x2='52' y2='24'/><line class='c-ince' x1='79' y1='16' x2='79' y2='24'/><line class='c-ince' x1='133' y1='16' x2='133' y2='24'/><line class='c-ince' x1='160' y1='16' x2='160' y2='24'/><line class='c-ince' x1='187' y1='16' x2='187' y2='24'/><line class='c-ince' x1='214' y1='16' x2='214' y2='24'/><line class='c-ince' x1='241' y1='16' x2='241' y2='24'/><line class='c-ince' x1='268' y1='16' x2='268' y2='24'/><line class='c-ince' x1='295' y1='16' x2='295' y2='24'/><line class='c-vurgu' x1='113' y1='20' x2='306.2' y2='20'/><polyline class='c-vurgu' points='300.1,23.4 306.2,20 300.1,16.6'/><circle class='c-cizgi' cx='106' cy='20' r='6'/><text class='c-yazi' x='25' y='41' font-size='12' text-anchor='middle'>−5</text><text class='c-yazi' x='52' y='41' font-size='12' text-anchor='middle'>−4</text><text class='c-yazi' x='79' y='41' font-size='12' text-anchor='middle'>−3</text><text class='c-yazi' x='106' y='41' font-size='12' text-anchor='middle'>−2</text><text class='c-yazi' x='133' y='41' font-size='12' text-anchor='middle'>−1</text><text class='c-yazi' x='160' y='41' font-size='12' text-anchor='middle'>0</text><text class='c-yazi' x='187' y='41' font-size='12' text-anchor='middle'>1</text><text class='c-yazi' x='214' y='41' font-size='12' text-anchor='middle'>2</text><text class='c-yazi' x='241' y='41' font-size='12' text-anchor='middle'>3</text><text class='c-yazi' x='268' y='41' font-size='12' text-anchor='middle'>4</text><text class='c-yazi' x='295' y='41' font-size='12' text-anchor='middle'>5</text></svg>",
+   "sik": [
+    "5 − 2x > −1",
+    "5 − 2x ≥ −1",
+    "1 − x > −1",
+    "3x + 4 < 13 − 2x"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Bu kartta 3 de çözüme girer; ortak tam sayılar 5 tane olur.",
+    "x < 2 çıkar; ortak tam sayılar −1, 0, 1, yani 3 tanedir.",
+    "x < 1,8 çıkar; ortak tam sayılar −1, 0, 1, yani 3 tanedir."
+   ],
+   "ipucu": [
+    "Boş nokta: −2 dahil değil. Çözümdeki ilk tam sayı kaç?",
+    "−1'den başlayıp 4 tam sayı say. Kart hangi sayıda durmalı?"
+   ],
+   "cozum": [
+    "Sayı doğrusu: x > −2, ilk tam sayı −1",
+    "4 tam sayı: −1, 0, 1, 2. Kart 2'yi almalı, 3'ü almamalı.",
+    "5 − 2x > −1 → −2x > −6 → x < 3",
+    "Bu kart 2'yi alır, 3'ü almaz."
+   ],
+   "sure": 110,
+   "kontrol": {
+    "ifade": "[x=>5-2*x>-1,x=>5-2*x>=-1,x=>1-x>-1,x=>3*x+4<13-2*x].map(f=>aralik(-50,50).filter(x=>x>-2&&f(x)).length).join()",
+    "sonuc": "4,5,3,3"
+   }
+  },
+  {
+   "id": "esitsizlik-h12",
+   "basamak": 4,
+   "metin": "Bir ilçede aylık su faturası tablodaki gibi hesaplanıyor. 10 m^{3}'ten çok su kullananlar ilk 10 m^{3} için düşük, yalnız aşan bölüm için yüksek ücret ödüyor. Sevgi Hanım, bu ayki faturasının 300 TL'yi geçmesini istemiyor. Sayaç yalnız tam metreküpleri gösteriyor.",
+   "kok": "Sevgi Hanım bu ay en çok kaç metreküp su kullanabilir?",
+   "sekil": "<svg viewBox='0 0 320 140'><rect class='c-dolu' x='15' y='10' width='190' height='30'/><rect class='c-dolu' x='205' y='10' width='100' height='30'/><rect class='c-dolu' x='15' y='40' width='190' height='30'/><rect class='c-dolu' x='15' y='70' width='190' height='30'/><rect class='c-dolu' x='15' y='100' width='190' height='30'/><rect class='c-cizgi' x='205' y='40' width='100' height='30'/><rect class='c-cizgi' x='205' y='70' width='100' height='30'/><rect class='c-cizgi' x='205' y='100' width='100' height='30'/><text class='c-yazi' x='110' y='29' font-size='12' text-anchor='middle'>ücret kalemi</text><text class='c-yazi' x='255' y='29' font-size='12' text-anchor='middle'>tutar</text><text class='c-yazi' x='110' y='59' font-size='12' text-anchor='middle'>aylık sabit ücret</text><text class='c-yazi' x='255' y='59' font-size='12' text-anchor='middle'>30 TL</text><text class='c-yazi' x='110' y='89' font-size='12' text-anchor='middle'>ilk 10 m³, her biri</text><text class='c-yazi' x='255' y='89' font-size='12' text-anchor='middle'>12 TL</text><text class='c-yazi' x='110' y='119' font-size='12' text-anchor='middle'>10 m³ üstü, her biri</text><text class='c-yazi' x='255' y='119' font-size='12' text-anchor='middle'>20 TL</text></svg>",
+   "sik": [
+    "22",
+    "13",
+    "19",
+    "17"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Bütün suyu 12 TL'den hesapladın: 270 ÷ 12 = 22,5. 10 m^{3}'ü aşan bölüm 20 TL.",
+    "Bütün suyu 20 TL'den hesapladın: 270 ÷ 20 = 13,5. İlk 10 m^{3} 12 TL.",
+    "Aylık sabit ücreti ayırmadın: (300 − 120) ÷ 20 = 9, 10 + 9.",
+    null
+   ],
+   "ipucu": [
+    "Sabit ücret ve ilk 10 m^{3} toplam kaç TL tutar?",
+    "150 + 20a ≤ 300. Buradaki a, 10 m^{3}'ü aşan miktar."
+   ],
+   "cozum": [
+    "Sabit 30 + ilk 10 m^{3} 120 = 150 TL",
+    "Aşan miktar a: 150 + 20a ≤ 300",
+    "20a ≤ 150 → a ≤ 7,5 → en çok 7",
+    "10 + 7 = 17 m^{3}"
+   ],
+   "sure": 110,
+   "kontrol": {
+    "ifade": "Math.max(...aralik(0,100).filter(m=>30+12*Math.min(m,10)+20*Math.max(0,m-10)<=300))",
+    "sonuc": 17
+   }
+  }
+ ]
+}

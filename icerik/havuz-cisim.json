@@ -1,0 +1,434 @@
+{
+ "konu": "cisim",
+ "sorular": [
+  {
+   "id": "cisim-h01",
+   "basamak": 4,
+   "metin": "Bir koli bandı rulosunda bant, dış yarıçapı 4 cm olan karton göbeğin üzerine hiç boşluk kalmadan sarılmıştır. Göbekle birlikte rulonun yarıçapı 6 cm'dir. Bandın eni 5 cm, kalınlığı 0,02 cm'dir. Bant açılıp düz serilince çok uzun, çok ince bir dikdörtgenler prizması olur ve hacmi değişmez.",
+   "kok": "Rulodaki bandın uzunluğu kaç metredir? (π yerine 3 alınız.)",
+   "sekil": "<svg viewBox='0 0 320 182'><path class='c-dolu2' d='M20 72 A60 60 0 1 1 140 72 A60 60 0 1 1 20 72 Z M40 72 A40 40 0 1 0 120 72 A40 40 0 1 0 40 72 Z'/><circle class='c-yazi' cx='80' cy='72' r='3'/><line class='c-ince' x1='80' y1='72' x2='120' y2='72'/><text class='c-yazi' x='100' y='66' font-size='12' text-anchor='middle'>4 cm</text><line class='c-ince' x1='80' y1='140' x2='140' y2='140'/><line class='c-ince' x1='80' y1='136' x2='80' y2='144'/><line class='c-ince' x1='140' y1='136' x2='140' y2='144'/><text class='c-yazi' x='110' y='155' font-size='13' text-anchor='middle'>6 cm</text><line class='c-ince' x1='80' y1='72' x2='80' y2='140' stroke-dasharray='5 4'/><text class='c-yazi' x='80' y='174' font-size='12' text-anchor='middle'>üstten görünüş</text><polygon class='c-dolu2' points='200,60 300,60 300,95 200,95'/><text class='c-yazi' x='192' y='82' font-size='12' text-anchor='end'>5 cm</text><text class='c-yazi' x='250' y='116' font-size='12' text-anchor='middle'>açılmış bant parçası</text></svg>",
+   "sik": [
+    "30",
+    "54",
+    "6",
+    "300"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Karton göbeğin yerini de bant sandı; 4 cm yarıçaplı orta bölüm çıkarılmalı.",
+    "Yarıçapların farkının karesini aldı (2² = 4); önce kareler alınır, sonra çıkarılır (36 − 16).",
+    "Bandın hacmi olan 300 cm^{3}'ü uzunluk diye yazdı."
+   ],
+   "ipucu": [
+    "Bandın hacmi, büyük silindirin hacminden göbeğin yerini çıkarınca bulunur.",
+    "Hacim 300 cm^{3}. Açılmış bantta hacim = uzunluk × 5 × 0,02. Sonucu metreye çevir."
+   ],
+   "cozum": [
+    "Büyük silindir: 3 × 6^{2} × 5 = 540 cm^{3}",
+    "Göbeğin yeri: 3 × 4^{2} × 5 = 240 cm^{3}",
+    "Bandın hacmi: 540 − 240 = 300 cm^{3}",
+    "Uzunluk: 300 ÷ (5 × 0,02) = 300 ÷ 0,1 = 3000 cm",
+    "3000 cm = 30 m"
+   ],
+   "sure": 140,
+   "kontrol": {
+    "ifade": "Math.round(3*(6**2-4**2)*5/(5*0.02))/100",
+    "sonuc": 30
+   }
+  },
+  {
+   "id": "cisim-h02",
+   "basamak": 4,
+   "metin": "Taban yarıçapı 10 cm, yüksekliği 40 cm olan silindir biçimli bir kütük (Şekil I), tabanlarının birer çapından geçen dik bir kesimle iki eş parçaya ayrılıyor (Şekil II). İki parçanın kesim yüzleri dâhil bütün yüzeyleri cilalanacaktır.",
+   "kok": "Cilalanacak toplam alan kaç cm^{2} olur? (π yerine 3 alınız.)",
+   "sekil": "<svg viewBox='0 0 320 170'><path class='c-dolu' d='M36 32 L36 136 A26 7.3 0 0 0 88 136 L88 32 Z'/><path class='c-ince' d='M36 136 A26 7.3 0 0 1 88 136' stroke-dasharray='5 4'/><ellipse class='c-dolu' cx='62' cy='32' rx='26' ry='7.3'/><line class='c-cizgi' x1='36' y1='32' x2='88' y2='32' stroke-dasharray='5 4'/><path class='c-dolu' d='M156 32 A26 7.3 0 0 1 208 32 Z'/><rect class='c-dolu2' x='156' y='32' width='52' height='104'/><path class='c-dolu' d='M236 32 A26 7.3 0 0 1 288 32 Z'/><rect class='c-dolu2' x='236' y='32' width='52' height='104'/><line class='c-ince' x1='24' y1='32' x2='24' y2='136'/><line class='c-ince' x1='20' y1='32' x2='28' y2='32'/><line class='c-ince' x1='20' y1='136' x2='28' y2='136'/><text class='c-yazi' x='31' y='88' font-size='13' text-anchor='start'></text><text class='c-yazi' x='20' y='88' font-size='13' text-anchor='end'>40</text><text class='c-yazi' x='62' y='162' font-size='13' text-anchor='middle'>Şekil I</text><text class='c-yazi' x='222' y='162' font-size='13' text-anchor='middle'>Şekil II</text></svg>",
+   "sik": [
+    "3000",
+    "3800",
+    "4600",
+    "4000"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Kesilmemiş kütüğün yüzey alanını buldu; kesim iki yeni dikdörtgen yüz oluşturur.",
+    "Kesim yüzünü bir kez ekledi; her parçada bir tane, toplam iki kesim yüzü var.",
+    null,
+    "Yan yüzü ve kesim yüzlerini aldı, taban dairelerini eklemedi."
+   ],
+   "ipucu": [
+    "Kesimden sonra kütüğün eski yüzeyi aynen durur; üzerine yeni yüzler eklenir.",
+    "Kesim yüzü bir dikdörtgendir: bir kenarı tabanın çapı, diğeri kütüğün yüksekliği. Bundan iki tane var."
+   ],
+   "cozum": [
+    "Yan yüz: 2 × 3 × 10 × 40 = 2400 cm^{2}",
+    "İki taban: 2 × 3 × 10^{2} = 600 cm^{2}",
+    "Bir kesim yüzü: 20 × 40 = 800 cm^{2}, ikisi 1600 cm^{2}",
+    "Toplam: 2400 + 600 + 1600 = 4600 cm^{2}"
+   ],
+   "sure": 120,
+   "kontrol": {
+    "ifade": "2*3*10*40+2*3*10**2+2*(2*10*40)",
+    "sonuc": 4600
+   }
+  },
+  {
+   "id": "cisim-h03",
+   "basamak": 3,
+   "metin": "Bir baharat kutusu, tabanının **çapı** 4 cm ve yüksekliği 8 cm olan kapalı bir dik dairesel silindirdir. Kutu düz karton parçaların kıvrılıp yapıştırılmasıyla yapılıyor; yapıştırma payı önemsizdir.",
+   "kok": "Bu kutunun açınımı hangisidir? (π yerine 3 alınız.)",
+   "sik": [
+    "Yan yüz dikdörtgeni 4 cm × 8 cm, dairelerin yarıçapı 2 cm",
+    "Yan yüz dikdörtgeni 12 cm × 8 cm, dairelerin yarıçapı 4 cm",
+    "Yan yüz dikdörtgeni 6 cm × 8 cm, dairelerin yarıçapı 2 cm",
+    "Yan yüz dikdörtgeni 12 cm × 8 cm, dairelerin yarıçapı 2 cm"
+   ],
+   "sikSekil": [
+    "<svg viewBox='0 0 320 212'><rect class='c-dolu' x='144' y='74' width='32' height='64'/><circle class='c-dolu' cx='160' cy='58' r='16'/><circle class='c-dolu' cx='160' cy='154' r='16'/><text class='c-yazi' x='183' y='111' font-size='13' text-anchor='start'>boyu 8 cm</text><text class='c-yazi' x='137' y='111' font-size='13' text-anchor='end'>eni 4 cm</text><text class='c-yazi' x='183' y='63' font-size='12' text-anchor='start'>yarıçap 2 cm</text></svg>",
+    "<svg viewBox='0 0 320 212'><rect class='c-dolu' x='112' y='74' width='96' height='64'/><circle class='c-dolu' cx='160' cy='42' r='32'/><circle class='c-dolu' cx='160' cy='170' r='32'/><text class='c-yazi' x='215' y='111' font-size='13' text-anchor='start'>boyu 8 cm</text><text class='c-yazi' x='105' y='111' font-size='13' text-anchor='end'>eni 12 cm</text><text class='c-yazi' x='199' y='47' font-size='12' text-anchor='start'>yarıçap 4 cm</text></svg>",
+    "<svg viewBox='0 0 320 212'><rect class='c-dolu' x='136' y='74' width='48' height='64'/><circle class='c-dolu' cx='160' cy='58' r='16'/><circle class='c-dolu' cx='160' cy='154' r='16'/><text class='c-yazi' x='191' y='111' font-size='13' text-anchor='start'>boyu 8 cm</text><text class='c-yazi' x='129' y='111' font-size='13' text-anchor='end'>eni 6 cm</text><text class='c-yazi' x='183' y='63' font-size='12' text-anchor='start'>yarıçap 2 cm</text></svg>",
+    "<svg viewBox='0 0 320 212'><rect class='c-dolu' x='112' y='74' width='96' height='64'/><circle class='c-dolu' cx='160' cy='58' r='16'/><circle class='c-dolu' cx='160' cy='154' r='16'/><text class='c-yazi' x='215' y='111' font-size='13' text-anchor='start'>boyu 8 cm</text><text class='c-yazi' x='105' y='111' font-size='13' text-anchor='end'>eni 12 cm</text><text class='c-yazi' x='183' y='63' font-size='12' text-anchor='start'>yarıçap 2 cm</text></svg>"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Dikdörtgenin kenarını tabanın çapı sandı; bu kenar dairenin çevresini tam sarmalı.",
+    "Verilen 4 cm'lik çapı daireyi çizerken yarıçap olarak kullandı.",
+    "Çevreyi π × r ile hesapladı; bu, çemberin yalnız yarısıdır.",
+    null
+   ],
+   "ipucu": [
+    "Çap 4 cm ise yarıçap kaç santimetredir? Önce daireleri ele.",
+    "Dikdörtgenin 8 cm olmayan kenarı, daireyi tam bir tur dolaşan uzunluktur."
+   ],
+   "cozum": [
+    "Yarıçap: 4 ÷ 2 = 2 cm; iki daire de bu yarıçapta olmalı.",
+    "Tabanın çevresi: 2 × 3 × 2 = 12 cm",
+    "Yan yüz: 12 cm × 8 cm'lik dikdörtgen",
+    "Açınım: 12 × 8'lik dikdörtgen ve yarıçapı 2 cm olan iki daire"
+   ],
+   "sure": 75,
+   "kontrol": {
+    "ifade": "[2*3*(4/2),8,4/2].join()",
+    "sonuc": "12,8,2"
+   }
+  },
+  {
+   "id": "cisim-h04",
+   "basamak": 4,
+   "metin": "İç taban çapı 8 cm, iç yüksekliği 12 cm olan silindir biçimli bir bardak ağzına kadar su doludur. Bardak yavaşça yana eğiliyor ve suyun bir kısmı dökülüyor. Durdurulduğunda su yüzeyi, bir yanda bardağın ağzına değiyor; tam karşı yanda ise bardağın iç yüzünde tabandan 4 cm yukarıya kadar geliyor. Şekilde bardağın dolu hâli ve eğik hâlinin yandan görünüşü verilmiştir.",
+   "kok": "Bardaktan kaç cm^{3} su dökülmüştür? (π yerine 3 alınız.)",
+   "sekil": "<svg viewBox='0 0 320 205'><path class='c-dolu' d='M34 38 L34 152 A38 10.6 0 0 0 110 152 L110 38 Z'/><path class='c-ince' d='M34 152 A38 10.6 0 0 1 110 152' stroke-dasharray='5 4'/><ellipse class='c-dolu' cx='72' cy='38' rx='38' ry='10.6'/><text class='c-yazi' x='72' y='100' font-size='12' text-anchor='middle'>dolu</text><line class='c-ince' x1='22' y1='38' x2='22' y2='152'/><line class='c-ince' x1='18' y1='38' x2='26' y2='38'/><line class='c-ince' x1='18' y1='152' x2='26' y2='152'/><text class='c-yazi' x='29' y='99' font-size='13' text-anchor='start'></text><text class='c-yazi' x='17' y='99' font-size='13' text-anchor='end'>12</text><text class='c-yazi' x='72' y='174' font-size='13' text-anchor='middle'>8</text><polygon class='c-dolu' points='151.3,96.3 205,150 285.6,69.4 178.1,69.4'/><polyline class='c-cizgi' points='231.9,15.6 151.3,96.3 205,150 285.6,69.4'/><line class='c-cizgi' x1='231.9' y1='15.6' x2='285.6' y2='69.4' stroke-dasharray='5 4'/><text class='c-yazi' x='156.7' y='79.8' font-size='13' text-anchor='end'>4</text><text class='c-yazi' x='257.3' y='121.7' font-size='13' text-anchor='start'>12</text></svg>",
+   "sik": [
+    "384",
+    "192",
+    "96",
+    "768"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Bardakta kalan suyu buldu; dökülen soruluyor.",
+    null,
+    "Boşalan bölümün yüksekliğini 8 cm yerine 4 cm alıp ikiye böldü; boşluk, ağızdan aşağı 12 − 4 = 8 cm iner.",
+    "Çap olan 8'i yarıçap yerine kullandı."
+   ],
+   "ipucu": [
+    "Boşalan bölüm, 8 cm yüksekliğindeki bir silindirin eğik bir kesimle ayrılan parçasıdır.",
+    "Su yüzeyi bu 8 cm'lik silindiri birbirine eş iki parçaya böler. Biri dökülen su."
+   ],
+   "cozum": [
+    "Yarıçap 4 cm, taban alanı 3 × 4^{2} = 48 cm^{2}",
+    "Tabandan 4 cm'ye kadar olan bölüm doludur; üstte 12 − 4 = 8 cm'lik bir silindir kalır.",
+    "Bu silindir: 48 × 8 = 384 cm^{3}",
+    "Eğik su yüzeyi bu silindiri iki eş parçaya ayırır; biri boşalmıştır.",
+    "Dökülen: 384 ÷ 2 = 192 cm^{3}"
+   ],
+   "sure": 150,
+   "kontrol": {
+    "ifade": "3*(8/2)**2*(12-4)/2",
+    "sonuc": 192
+   }
+  },
+  {
+   "id": "cisim-h05",
+   "basamak": 4,
+   "metin": "İç yarıçapı 10 cm olan, yeterince yüksek silindir biçimli bir kapta 6 cm yüksekliğinde su vardır. Yarıçapı 5 cm, yüksekliği 20 cm olan silindir biçimli metal bir çubuk, tabanı kabın tabanına tam oturacak biçimde dik olarak suya bırakılıyor. Çubuğun üst bölümü suyun dışında kalıyor. Şekil ölçekli değildir.",
+   "kok": "Kaptaki suyun yüksekliği kaç santimetre artar? (π yerine 3 alınız.)",
+   "sekil": "<svg viewBox='0 0 320 175'><ellipse class='c-cizgi' cx='82' cy='30' rx='55' ry='12'/><line class='c-cizgi' x1='27' y1='30' x2='27' y2='112'/><line class='c-cizgi' x1='137' y1='30' x2='137' y2='112'/><path class='c-dolu' d='M27 112 L27 145 A55 12 0 0 0 137 145 L137 112 Z'/><ellipse class='c-dolu' cx='82' cy='112' rx='55' ry='12'/><line class='c-ince' x1='82' y1='145' x2='137' y2='145' stroke-dasharray='5 4'/><text class='c-yazi' x='108' y='141' font-size='12' text-anchor='middle'>10</text><line class='c-ince' x1='146' y1='112' x2='146' y2='145'/><line class='c-ince' x1='142' y1='112' x2='150' y2='112'/><line class='c-ince' x1='142' y1='145' x2='150' y2='145'/><text class='c-yazi' x='153' y='132.5' font-size='13' text-anchor='start'>6</text><path class='c-dolu3' d='M208 36 L208 146 A27 7.6 0 0 0 262 146 L262 36 Z'/><path class='c-ince' d='M208 146 A27 7.6 0 0 1 262 146' stroke-dasharray='5 4'/><ellipse class='c-dolu3' cx='235' cy='36' rx='27' ry='7.6'/><line class='c-ince' x1='235' y1='64' x2='262' y2='64'/><line class='c-ince' x1='235' y1='60' x2='235' y2='68'/><line class='c-ince' x1='262' y1='60' x2='262' y2='68'/><text class='c-yazi' x='248.5' y='79' font-size='13' text-anchor='middle'></text><text class='c-yazi' x='249' y='60' font-size='12' text-anchor='middle'>5</text><line class='c-ince' x1='272' y1='36' x2='272' y2='146'/><line class='c-ince' x1='268' y1='36' x2='276' y2='36'/><line class='c-ince' x1='268' y1='146' x2='276' y2='146'/><text class='c-yazi' x='279' y='95' font-size='13' text-anchor='start'>20</text><text class='c-yazi' x='170' y='18' font-size='12' text-anchor='middle'>ölçüler cm</text></svg>",
+   "sik": [
+    "8",
+    "5",
+    "2",
+    "1,5"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Suyun yeni yüksekliğini buldu; artış soruluyor.",
+    "Çubuğun tamamının suya battığını düşündü (1500 ÷ 300); çubuğun üst bölümü dışarıda kalıyor.",
+    null,
+    "Çubuğun yalnız ilk 6 cm'lik bölümünü hesaba kattı; su yükseldikçe çubuğun daha fazlası suda kalır."
+   ],
+   "ipucu": [
+    "Suyun hacmi değişmez; değişen, suyun yayıldığı taban alanıdır.",
+    "Çubuk konunca su, kap tabanından çubuğun tabanı çıkarılınca kalan halka üzerinde durur."
+   ],
+   "cozum": [
+    "Suyun hacmi: 3 × 10^{2} × 6 = 1800 cm^{3}",
+    "Çubuk varken suyun tabanı: 3 × 10^{2} − 3 × 5^{2} = 300 − 75 = 225 cm^{2}",
+    "Yeni yükseklik: 1800 ÷ 225 = 8 cm (20 cm'den az, çubuk suyun dışına taşıyor)",
+    "Artış: 8 − 6 = 2 cm"
+   ],
+   "sure": 140,
+   "kontrol": {
+    "ifade": "3*10**2*6/(3*10**2-3*5**2)-6",
+    "sonuc": 2
+   }
+  },
+  {
+   "id": "cisim-h06",
+   "basamak": 4,
+   "metin": "Kenarları 24 cm ve 20 cm olan dikdörtgen sacdan, kapaklı silindir bir kutunun parçaları şekildeki gibi kesiliyor. Yan yüz olacak dikdörtgenin bir kenarı 24 cm'dir ve bu kenar kıvrılıp taban çemberini tam sarıyor. Kapak ve taban daireleri, sacın üst kenarına ve bu dikdörtgene değiyor. Ek yerleri için pay bırakılmıyor.",
+   "kok": "Kutunun hacmi kaç cm^{3} olur? (π yerine 3 alınız.)",
+   "sekil": "<svg viewBox='0 0 320 218'><rect class='c-dolu3' x='44' y='18' width='216' height='180'/><rect class='c-dolu' x='44' y='90' width='216' height='108'/><circle class='c-dolu' cx='104' cy='54' r='36'/><circle class='c-dolu' cx='200' cy='54' r='36'/><text class='c-yazi' x='104' y='59' font-size='12' text-anchor='middle'>kapak</text><text class='c-yazi' x='200' y='59' font-size='12' text-anchor='middle'>taban</text><text class='c-yazi' x='152' y='150' font-size='13' text-anchor='middle'>yan yüz</text><text class='c-yazi' x='152' y='215' font-size='13' text-anchor='middle'>24 cm</text><text class='c-yazi' x='266' y='112' font-size='13' text-anchor='start'>20 cm</text></svg>",
+   "sik": [
+    "576",
+    "960",
+    "768",
+    "2304"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Kutunun yüksekliğini sacın kenarı olan 20 cm aldı; üstteki daireler için ayrılan bölümü çıkarmadı.",
+    "20 cm'den dairenin çapı yerine yarıçapını çıkardı ve yüksekliği 16 cm buldu.",
+    "24 = 3 × r diye düşünüp yarıçapı 8 cm aldı; çevre 2 × π × r'dir."
+   ],
+   "ipucu": [
+    "24 cm taban çemberinin uzunluğudur. Buradan yarıçapı bul.",
+    "Dairelerin çapı 8 cm. 20 cm'lik kenardan yan yüze kaç santimetre kalır?"
+   ],
+   "cozum": [
+    "Çevre: 2 × 3 × r = 24, r = 4 cm",
+    "Dairelerin çapı: 8 cm",
+    "Yan yüzün diğer kenarı, yani yükseklik: 20 − 8 = 12 cm",
+    "Hacim: 3 × 4^{2} × 12 = 576 cm^{3}"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "(()=>{const r=24/(2*3);return 3*r*r*(20-2*r)})()",
+    "sonuc": 576
+   }
+  },
+  {
+   "id": "cisim-h07",
+   "basamak": 3,
+   "metin": "Bir matematik kulübü, ahşap çubuk ve hamur toplarla iskelet model yapıyor. Her ayrıt için bir çubuk, her köşe için bir hamur top kullanılıyor. Model, beşgen dik prizmanın üst tabanına beşgen dik piramidin oturtulmasıyla oluşuyor. İki cismin çakışan tabanı için çubuk ve toplar yalnız bir kez konuyor.",
+   "kok": "Bu model için kaç çubuk ve kaç top gerekir?",
+   "sekil": "<svg viewBox='0 0 320 188'><line class='c-cizgi' x1='42.4' y1='83.7' x2='90' y2='74' stroke-dasharray='5 4'/><line class='c-cizgi' x1='90' y1='74' x2='137.6' y2='83.7' stroke-dasharray='5 4'/><line class='c-cizgi' x1='137.6' y1='83.7' x2='119.4' y2='99.3'/><line class='c-cizgi' x1='119.4' y1='99.3' x2='60.6' y2='99.3'/><line class='c-cizgi' x1='60.6' y1='99.3' x2='42.4' y2='83.7'/><line class='c-cizgi' x1='42.4' y1='153.7' x2='90' y2='144' stroke-dasharray='5 4'/><line class='c-cizgi' x1='90' y1='144' x2='137.6' y2='153.7' stroke-dasharray='5 4'/><line class='c-cizgi' x1='137.6' y1='153.7' x2='119.4' y2='169.3'/><line class='c-cizgi' x1='119.4' y1='169.3' x2='60.6' y2='169.3'/><line class='c-cizgi' x1='60.6' y1='169.3' x2='42.4' y2='153.7'/><line class='c-cizgi' x1='42.4' y1='83.7' x2='42.4' y2='153.7'/><line class='c-cizgi' x1='90' y1='74' x2='90' y2='144' stroke-dasharray='5 4'/><line class='c-cizgi' x1='137.6' y1='83.7' x2='137.6' y2='153.7'/><line class='c-cizgi' x1='119.4' y1='99.3' x2='119.4' y2='169.3'/><line class='c-cizgi' x1='60.6' y1='99.3' x2='60.6' y2='169.3'/><line class='c-cizgi' x1='90' y1='22' x2='42.4' y2='83.7'/><line class='c-cizgi' x1='90' y1='22' x2='90' y2='74' stroke-dasharray='5 4'/><line class='c-cizgi' x1='90' y1='22' x2='137.6' y2='83.7'/><line class='c-cizgi' x1='90' y1='22' x2='119.4' y2='99.3'/><line class='c-cizgi' x1='90' y1='22' x2='60.6' y2='99.3'/><circle class='c-dolu2' cx='42.4' cy='83.7' r='4.5'/><circle class='c-dolu2' cx='90' cy='74' r='4.5'/><circle class='c-dolu2' cx='137.6' cy='83.7' r='4.5'/><circle class='c-dolu2' cx='119.4' cy='99.3' r='4.5'/><circle class='c-dolu2' cx='60.6' cy='99.3' r='4.5'/><circle class='c-dolu2' cx='42.4' cy='153.7' r='4.5'/><circle class='c-dolu2' cx='90' cy='144' r='4.5'/><circle class='c-dolu2' cx='137.6' cy='153.7' r='4.5'/><circle class='c-dolu2' cx='119.4' cy='169.3' r='4.5'/><circle class='c-dolu2' cx='60.6' cy='169.3' r='4.5'/><circle class='c-dolu2' cx='90' cy='22' r='4.5'/><text class='c-yazi' x='170' y='60' font-size='12' text-anchor='start'>beşgen dik piramit</text><text class='c-yazi' x='170' y='122' font-size='12' text-anchor='start'>beşgen dik prizma</text></svg>",
+   "sik": [
+    "25 çubuk, 16 top",
+    "25 çubuk, 11 top",
+    "20 çubuk, 10 top",
+    "20 çubuk, 11 top"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "İki cismin ayrıt ve köşelerini ayrı ayrı bulup topladı; çakışan beşgeni iki kez saydı.",
+    "Çakışan köşeleri bir kez saydı ama çakışan 5 ayrıtı iki kez saydı.",
+    "Piramidin tepesindeki topu unuttu.",
+    null
+   ],
+   "ipucu": [
+    "Önce prizmayı tamamla: 3 × 5 ayrıt, 2 × 5 köşe.",
+    "Piramidin tabanı zaten hazır. Üstüne yalnız yan ayrıtlar ve tepe noktası eklenir."
+   ],
+   "cozum": [
+    "Beşgen prizma: 3 × 5 = 15 ayrıt, 2 × 5 = 10 köşe",
+    "Piramidin tabanı prizmanın üst tabanıyla çakışır; yeniden sayılmaz.",
+    "Piramitten eklenen: 5 yan ayrıt, 1 tepe noktası",
+    "Toplam: 20 çubuk, 11 top"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "(3*5+5)+' çubuk, '+(2*5+1)+' top'",
+    "sonuc": "20 çubuk, 11 top"
+   }
+  },
+  {
+   "id": "cisim-h08",
+   "basamak": 4,
+   "metin": "Yarıçapı 15 cm olan daire biçimindeki kartondan, merkez açısı 144° olan bir daire dilimi kesilip atılıyor (Şekil I). Kalan parçanın iki düz kenarı üst üste binmeden uç uca yapıştırılıyor ve bir dik koninin yan yüzü elde ediliyor (Şekil II). Koninin açık olan tabanı masaya konuyor.",
+   "kok": "Koninin tepesi masadan kaç santimetre yüksekte olur?",
+   "sekil": "<svg viewBox='0 0 320 180'><path class='c-dolu' d='M84 82 L25 62.8 A62 62 0 1 0 143 62.8 Z'/><path class='c-ince' d='M143 62.8 A62 62 0 0 0 25 62.8' stroke-dasharray='5 4'/><path class='c-ince' d='M101.1 76.4 A18 18 0 0 0 66.9 76.4'/><text class='c-yazi' x='84' y='56' font-size='13' text-anchor='middle'>144°</text><text class='c-yazi' x='84' y='40' font-size='12' text-anchor='middle'>atılan</text><line class='c-ince' x1='84' y1='82' x2='115' y2='135.7' stroke-dasharray='5 4'/><text class='c-yazi' x='92' y='124' font-size='12' text-anchor='end'>15 cm</text><text class='c-yazi' x='84' y='170' font-size='13' text-anchor='middle'>Şekil I</text><path class='c-dolu' d='M240 40 L197 122 A43 12 0 0 0 283 122 Z'/><path class='c-ince' d='M197 122 A43 12 0 0 1 283 122' stroke-dasharray='5 4'/><line class='c-ince' x1='240' y1='40' x2='240' y2='122' stroke-dasharray='5 4'/><text class='c-yazi' x='240' y='170' font-size='13' text-anchor='middle'>Şekil II</text><text class='c-yazi' x='246' y='95' font-size='14' text-anchor='start'>?</text></svg>",
+   "sik": [
+    "15",
+    "12",
+    "9",
+    "3√{21}"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Koninin ana doğrusunu yazdı; tepe noktasının masaya uzaklığı yüksekliktir.",
+    null,
+    "Koninin taban yarıçapını buldu; yükseklik için Pisagor bağıntısı da gerekir.",
+    "Atılan 144°'lik dilimle hesap yaptı ve yarıçapı 6 cm aldı; koni kalan parçadan yapılıyor."
+   ],
+   "ipucu": [
+    "Kalan parçanın merkez açısı 360° − 144° = 216°. Bu parçanın yayı koninin taban çevresi olur.",
+    "Kalan yay, bütün çemberin {{216|360}} = {{3|5}}'i. Buna göre taban yarıçapı 15 × {{3|5}} cm."
+   ],
+   "cozum": [
+    "Kalan açı: 360° − 144° = 216°, dairenin {{3|5}}'i",
+    "Tabanın çevresi: 2 × π × 15 × {{3|5}} = 2 × π × 9, r = 9 cm",
+    "Ana doğru kartonun yarıçapıdır: 15 cm",
+    "Yükseklik: h^{2} = 15^{2} − 9^{2} = 144, h = 12 cm"
+   ],
+   "sure": 150,
+   "kontrol": {
+    "ifade": "Math.round(Math.sqrt(15**2-(15*(360-144)/360)**2)*1e6)/1e6",
+    "sonuc": 12
+   }
+  },
+  {
+   "id": "cisim-h09",
+   "basamak": 4,
+   "metin": "Kenarı 36 cm olan kare kâğıttan şekildeki parça kesiliyor. Ortadaki sarı karenin kenarı 10 cm'dir ve kenarları kâğıdın kenarlarına paraleldir. Çevresindeki dört eş ikizkenar üçgenin uçları, kâğıdın kenarlarının orta noktalarındadır. Üçgenler yukarı katlanıp uçları tek noktada birleştirilerek kare dik piramit yapılıyor.",
+   "kok": "Piramidin yüksekliği (cisim yüksekliği) kaç santimetredir?",
+   "sekil": "<svg viewBox='0 0 320 215'><rect class='c-ince' x='74' y='14' width='172.8' height='172.8'/><polygon class='c-dolu' points='136.4,76.4 160.4,14 184.4,76.4 246.8,100.4 184.4,124.4 160.4,186.8 136.4,124.4 74,100.4'/><polygon class='c-dolu2' points='136.4,76.4 184.4,76.4 184.4,124.4 136.4,124.4'/><text class='c-yazi' x='160.4' y='105.4' font-size='13' text-anchor='middle'>10 cm</text><line class='c-ince' x1='74' y1='194.8' x2='246.8' y2='194.8'/><line class='c-ince' x1='74' y1='190.8' x2='74' y2='198.8'/><line class='c-ince' x1='246.8' y1='190.8' x2='246.8' y2='198.8'/><text class='c-yazi' x='160.4' y='209.8' font-size='13' text-anchor='middle'>36 cm</text></svg>",
+   "sik": [
+    "13",
+    "26",
+    "√{69}",
+    "12"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Üçgenlerin yüksekliğini buldu; bu, yan yüz yüksekliğidir. Cisim yüksekliği tabanın merkezine iner.",
+    "36'dan 10'u çıkarıp bıraktı; bu uzunluk karşılıklı iki üçgenin yükseklikleri toplamıdır.",
+    "Dik üçgende taban kenarının yarısı yerine tamamını (10 cm) kullandı.",
+    null
+   ],
+   "ipucu": [
+    "36 cm; bir üçgenin yüksekliği, karenin kenarı ve karşı üçgenin yüksekliğinden oluşur.",
+    "Yan yüz yüksekliği 13 cm. Cisim yüksekliği, taban kenarının yarısı ve yan yüz yüksekliği bir dik üçgen oluşturur."
+   ],
+   "cozum": [
+    "Yan yüz yüksekliği: (36 − 10) ÷ 2 = 13 cm",
+    "Taban merkezinin taban kenarına uzaklığı: 10 ÷ 2 = 5 cm",
+    "h^{2} + 5^{2} = 13^{2}",
+    "h^{2} = 169 − 25 = 144, h = 12 cm"
+   ],
+   "sure": 120,
+   "kontrol": {
+    "ifade": "Math.sqrt(((36-10)/2)**2-(10/2)**2)",
+    "sonuc": 12
+   }
+  },
+  {
+   "id": "cisim-h10",
+   "basamak": 4,
+   "metin": "Bir su deposu, üst üste duran ve içleri birbirine açık iki silindirden oluşuyor. Alttaki silindirin iç yarıçapı 20 cm'dir. Boş depoya tabandan, hızı hiç değişmeyen bir pompayla su basılıyor. Grafik, su yüksekliğinin zamana göre değişimini gösteriyor. Depo 16. dakikada tam doluyor. Depo çizimi ölçekli değildir.",
+   "kok": "Üstteki silindirin iç yarıçapı kaç santimetredir? (π yerine 3 alınız.)",
+   "sekil": "<svg viewBox='0 0 320 200'><line class='c-cizgi' x1='44' y1='158' x2='188' y2='158'/><line class='c-cizgi' x1='44' y1='158' x2='44' y2='22'/><line class='c-ince' x1='140' y1='158' x2='140' y2='105.5' stroke-dasharray='5 4'/><line class='c-ince' x1='44' y1='105.5' x2='140' y2='105.5' stroke-dasharray='5 4'/><line class='c-ince' x1='172' y1='158' x2='172' y2='35.5' stroke-dasharray='5 4'/><line class='c-ince' x1='44' y1='35.5' x2='172' y2='35.5' stroke-dasharray='5 4'/><polyline class='c-vurgu' points='44,158 140,105.5 172,35.5'/><text class='c-yazi' x='38' y='109.5' font-size='12' text-anchor='end'>30</text><text class='c-yazi' x='38' y='39.5' font-size='12' text-anchor='end'>70</text><text class='c-yazi' x='38' y='170' font-size='12' text-anchor='end'>0</text><text class='c-yazi' x='140' y='174' font-size='12' text-anchor='middle'>12</text><text class='c-yazi' x='172' y='174' font-size='12' text-anchor='middle'>16</text><text class='c-yazi' x='118' y='192' font-size='12' text-anchor='middle'>süre (dakika)</text><text class='c-yazi' x='8' y='15' font-size='12' text-anchor='start'>su yüksekliği (cm)</text><path class='c-dolu' d='M216 106 L216 158 A40 9 0 0 0 296 158 L296 106 Z'/><path class='c-ince' d='M216 158 A40 9 0 0 1 296 158' stroke-dasharray='5 4'/><ellipse class='c-dolu' cx='256' cy='106' rx='40' ry='9'/><path class='c-dolu' d='M236 40 L236 106 A20 5 0 0 0 276 106 L276 40 Z'/><path class='c-ince' d='M236 106 A20 5 0 0 1 276 106' stroke-dasharray='5 4'/><ellipse class='c-dolu' cx='256' cy='40' rx='20' ry='5'/></svg>",
+   "sik": [
+    "10",
+    "5",
+    "15",
+    "100"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Taban alanlarının oranı olan {{1|4}}'ü yarıçapların oranı sandı; alan, yarıçapın karesiyle değişir.",
+    "Silindirlerin yüksekliklerini oranladı (30 ve 40); dolma sürelerinin farklı olduğunu kullanmadı.",
+    "r^{2} = 100 bulup karekök almadı."
+   ],
+   "ipucu": [
+    "Grafiğin kırıldığı an, alttaki silindirin dolduğu andır. İlk 12 dakikada kaç cm^{3} su girmiş?",
+    "Dakikada 3000 cm^{3} su giriyor. Üstteki silindir 4 dakikada doluyor; yüksekliği 70 − 30 cm."
+   ],
+   "cozum": [
+    "Alttaki silindir: 3 × 20^{2} × 30 = 36 000 cm^{3}, 12 dakikada doluyor.",
+    "Dakikada giren su: 36 000 ÷ 12 = 3000 cm^{3}",
+    "Üstteki silindir 4 dakikada doluyor: 12 000 cm^{3}",
+    "Yüksekliği 70 − 30 = 40 cm: 3 × r^{2} × 40 = 12 000",
+    "r^{2} = 100, r = 10 cm"
+   ],
+   "sure": 150,
+   "kontrol": {
+    "ifade": "Math.sqrt(3*20**2*30/12*(16-12)/(3*(70-30)))",
+    "sonuc": 10
+   }
+  },
+  {
+   "id": "cisim-h11",
+   "basamak": 4,
+   "metin": "Bir çay firması, kapaklı ve silindir biçimli metal kutu seçecek. Tabloda dört kutunun taban yarıçapı ve yüksekliği vardır. Kutunun hacmi **en az 480 cm^{3}** olmalıdır. Bu koşulu sağlayan kutulardan, yapımında en az metal kullanılan seçilecektir. Metalin kalınlığı ve ek yerleri önemsizdir.",
+   "kok": "Hangi kutu seçilmelidir? (π yerine 3 alınız.)",
+   "sekil": "<svg viewBox='0 0 320 150'><rect class='c-dolu' x='20' y='10' width='280' height='26'/><line class='c-cizgi' x1='20' y1='10' x2='300' y2='10'/><line class='c-cizgi' x1='20' y1='36' x2='300' y2='36'/><line class='c-cizgi' x1='20' y1='62' x2='300' y2='62'/><line class='c-cizgi' x1='20' y1='88' x2='300' y2='88'/><line class='c-cizgi' x1='20' y1='114' x2='300' y2='114'/><line class='c-cizgi' x1='20' y1='140' x2='300' y2='140'/><line class='c-cizgi' x1='20' y1='10' x2='20' y2='140'/><text class='c-yazi' x='60' y='28' font-size='13' text-anchor='middle'>Kutu</text><text class='c-yazi' x='60' y='54' font-size='13' text-anchor='middle'>K</text><text class='c-yazi' x='60' y='80' font-size='13' text-anchor='middle'>L</text><text class='c-yazi' x='60' y='106' font-size='13' text-anchor='middle'>M</text><text class='c-yazi' x='60' y='132' font-size='13' text-anchor='middle'>N</text><line class='c-cizgi' x1='100' y1='10' x2='100' y2='140'/><text class='c-yazi' x='150' y='28' font-size='13' text-anchor='middle'>Yarıçap (cm)</text><text class='c-yazi' x='150' y='54' font-size='13' text-anchor='middle'>4</text><text class='c-yazi' x='150' y='80' font-size='13' text-anchor='middle'>5</text><text class='c-yazi' x='150' y='106' font-size='13' text-anchor='middle'>3</text><text class='c-yazi' x='150' y='132' font-size='13' text-anchor='middle'>6</text><line class='c-cizgi' x1='200' y1='10' x2='200' y2='140'/><text class='c-yazi' x='250' y='28' font-size='13' text-anchor='middle'>Yükseklik (cm)</text><text class='c-yazi' x='250' y='54' font-size='13' text-anchor='middle'>10</text><text class='c-yazi' x='250' y='80' font-size='13' text-anchor='middle'>6</text><text class='c-yazi' x='250' y='106' font-size='13' text-anchor='middle'>18</text><text class='c-yazi' x='250' y='132' font-size='13' text-anchor='middle'>5</text><line class='c-cizgi' x1='300' y1='10' x2='300' y2='140'/></svg>",
+   "sik": [
+    "L",
+    "K",
+    "M",
+    "N"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Yalnız yüzey alanlarını karşılaştırdı; L'nin hacmi 450 cm^{3}, istenenden az.",
+    null,
+    "En ince kutunun en az metal istediğini düşündü; M'nin yüksekliği yan yüzünü büyütüyor.",
+    "En kısa kutunun en az metal istediğini düşündü; geniş kutuda iki taban çok yer tutar."
+   ],
+   "ipucu": [
+    "Önce hacimleri bul, 480 cm^{3}'ten küçük olanı ele.",
+    "Kalanların yüzey alanını bul: 2 × π × r × h + 2 × π × r^{2}."
+   ],
+   "cozum": [
+    "Hacimler: K = 480, L = 450, M = 486, N = 540 cm^{3}; L elenir.",
+    "K'nin yüzeyi: 2 × 3 × 4 × 10 + 2 × 3 × 4^{2} = 240 + 96 = 336 cm^{2}",
+    "M'nin yüzeyi: 324 + 54 = 378 cm^{2}",
+    "N'nin yüzeyi: 180 + 216 = 396 cm^{2}",
+    "En az metal K kutusunda kullanılır."
+   ],
+   "sure": 150,
+   "kontrol": {
+    "ifade": "Object.entries({K:[4,10],L:[5,6],M:[3,18],N:[6,5]}).filter(([a,[r,h]])=>3*r*r*h>=480).sort((a,b)=>(a[1][0]*(a[1][0]+a[1][1]))-(b[1][0]*(b[1][0]+b[1][1])))[0][0]",
+    "sonuc": "K"
+   }
+  },
+  {
+   "id": "cisim-h12",
+   "basamak": 3,
+   "metin": "Yarıçapı 5 cm, yüksekliği 12 cm olan üç eş konserve kutusu, birbirine değecek biçimde tek sıra diziliyor. Kutuların çevresine, 12 cm eninde streç film gergin olarak tam bir tur sarılıyor. Film, kutuların yanlarını boydan boya kaplıyor; uçları üst üste binmiyor, üstte ve altta film yok.",
+   "kok": "Kaç cm^{2} film kullanılır? (π yerine 3 alınız.)",
+   "sekil": "<svg viewBox='0 0 320 150'><path class='c-vurgu' d='M84 32 L196 32 A30 30 0 0 1 196 92 L84 92 A30 30 0 0 1 84 32'/><circle class='c-dolu' cx='84' cy='62' r='28'/><circle class='c-dolu' cx='140' cy='62' r='28'/><circle class='c-dolu' cx='196' cy='62' r='28'/><line class='c-ince' x1='84' y1='62' x2='111.5' y2='62'/><text class='c-yazi' x='97' y='57' font-size='12' text-anchor='middle'>5</text><text class='c-yazi' x='140' y='118' font-size='12' text-anchor='middle'>üstten görünüş</text><line class='c-ince' x1='236' y1='46' x2='226' y2='56'/><text class='c-yazi' x='240' y='42' font-size='12' text-anchor='start'>film</text></svg>",
+   "sik": [
+    "1080",
+    "600",
+    "840",
+    "480"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Üç kutunun yan yüz alanlarını topladı; film, kutuların birbirine bakan yanlarına girmez.",
+    "Düz bölümleri bulurken iki kutunun merkezleri arasını aldı (10 cm); üç kutuda ilk ve son merkez arası 20 cm.",
+    null,
+    "Yalnız iki düz bölümü (20 + 20 cm) hesapladı; uçlardaki yayları eklemedi."
+   ],
+   "ipucu": [
+    "Filmin üstten görünüşü iki düz parça ile iki yarım çemberdir.",
+    "İki yarım çember bir tam çember eder. Düz parçaların her biri ilk ve son kutunun merkezleri arası kadardır."
+   ],
+   "cozum": [
+    "Uçlardaki iki yarım çember: 2 × 3 × 5 = 30 cm",
+    "Bir düz parça: 2 × 10 = 20 cm, ikisi 40 cm",
+    "Filmin uzunluğu: 30 + 40 = 70 cm",
+    "Alan: 70 × 12 = 840 cm^{2}"
+   ],
+   "sure": 90,
+   "kontrol": {
+    "ifade": "(2*3*5+2*(2*2*5))*12",
+    "sonuc": 840
+   }
+  }
+ ]
+}

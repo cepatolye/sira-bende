@@ -2,7 +2,7 @@
 export const GUN=864e5;
 export const gunNo=t=>{const d=new Date(t);return Math.floor((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()))/GUN)};
 export const gunAd=t=>{const d=new Date(t);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
-export const bos=()=>({v:1,ad:'',ilgi:'',neden:'',dakika:10,yazili:false,basla:0,islenen:{},konu:{},aktif:'',gunler:{},tuzak:[],deneme:[],yarim:null,ayar:{tema:'',ses:false,yazi:1,gunGizle:false}});
+export const bos=()=>({v:1,ad:'',ilgi:'',neden:'',dakika:10,yazili:false,basla:0,islenen:{},konu:{},aktif:'',gunler:{},gordum:{},hafta:[],tuzak:[],deneme:[],yarim:null,ayar:{tema:'',ses:false,yazi:1,gunGizle:false}});
 // Bir konunun yolu. Süreler dakika.
 export const ADIMLAR=[
  {id:'yoklama',ad:'Yoklama',alt:'Nerede olduğunu görelim',dk:5},
@@ -67,9 +67,16 @@ export function veliOzet(d,konular,t){const ad=d.ad||'Çocuğunuz',bas=haftaBasi
   const c=Object.keys(d.konu).find(k=>d.konu[k].asama==='calis');if(c)s.push(`Şu an “${adi(c)}” üzerinde çalışıyor.`);
   const no=Math.floor(gunNo(t)/7);return {metin:s.join(' '),aile:AILE[no%AILE.length],soyleme:'“Netin kaç oldu?”',soyle:h?'“Emek verdiğini görüyorum.”':'“Ne zaman başlamak istersen yanındayım.”'}}
 
+// Haftalık görüşme kâğıdı. Bunu çocuk kendi isteğiyle, seçtiği kişiye gönderir.
+export function gorusmeOzet(d,konular,t,h){const ad=d.ad||'Öğrenci',adi=id=>konular.find(k=>k.id===id)?.ad||id,son=t-7*GUN,s=[`${ad}, haftalık görüşme kâğıdı`];
+  const g=Array.from({length:7},(_,i)=>d.gunler[gunAd(t-i*GUN)]).filter(x=>x&&(x.dk||x.soru));s.push(`Son 7 günde ${g.length} gün çalıştı, ${g.reduce((a,x)=>a+(x.soru||0),0)} soru çözdü.`);
+  const c=Object.entries(d.konu).filter(([,k])=>k.asama==='calis').map(([i])=>adi(i));if(c.length)s.push(`Üzerinde çalıştığı: ${c.join(', ')}.`);
+  const say={};d.tuzak.filter(x=>!x.bitti&&x.t>=son).forEach(x=>say[x.konu]=(say[x.konu]||0)+1);const z=Object.entries(say).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([i])=>adi(i));if(z.length)s.push(`En çok takıldığı: ${z.join(', ')}.`);
+  if(h.iyi)s.push(`İyi giden: ${h.iyi}`);if(h.engel)s.push(`Zorlayan: ${h.engel}`);if(h.plan)s.push(`Gelecek hafta planı: ${h.plan}`);return s.join('\n')}
+export function haftaYaz(d,t,h){const b=haftaBasi(t);d.hafta=d.hafta.filter(x=>haftaBasi(x.t)!==b);d.hafta.push({t,iyi:h.iyi,engel:h.engel,plan:h.plan});d.hafta=d.hafta.slice(-30);return d.hafta.at(-1)}
 // Kanıt soruları: önce hiç görülmemişler (önce bu yoklamanınkiler), yetmezse en eski görülenler. {sorular, yeni}
-export function kanitSec(sorular,gorulen,rol){const p=q=>q.rol===rol?0:q.rol==='calis'||q.rol==='yoklama'?1:2,istenen=rol==='kanit7'?[2,2,3,3,4]:[2,3,3,4,4];
-  const taze=sorular.filter(q=>!gorulen[q.id]&&(q.rol===rol||q.basamak>1)).sort((a,b)=>p(a)-p(b)),eski=sorular.filter(q=>gorulen[q.id]&&q.basamak>1).sort((a,b)=>gorulen[a.id].t-gorulen[b.id].t),sec=[];
+export function kanitSec(sorular,gorulen,rol){const p=q=>q.rol===rol?0:q.rol==='calis'||q.rol==='yoklama'?1:q.rol==='havuz'?1.5:2,istenen=rol==='kanit7'?[2,2,3,3,4]:[2,3,3,4,4];
+  const taze=sorular.filter(q=>!gorulen[q.id]&&!q.gerek&&(q.rol===rol||q.basamak>1)).sort((a,b)=>p(a)-p(b)),eski=sorular.filter(q=>gorulen[q.id]&&q.basamak>1).sort((a,b)=>gorulen[a.id].t-gorulen[b.id].t),sec=[];
   for(const havuz of [taze,eski])for(const kati of [true,false])for(const b of istenen){if(sec.length>=5)break;const eksik=istenen.filter(x=>x===b).length-sec.filter(q=>q.basamak===b).length;const q=havuz.find(q=>!sec.includes(q)&&(kati?q.basamak===b&&eksik>0:true));if(q)sec.push(q)}
   return {sorular:sec.sort((x,y)=>x.basamak-y.basamak),yeni:sec.filter(q=>!gorulen[q.id]).length}}
 // Kaydı okurken bozuk parçaları ayıklar; hiç okunamıyorsa null döner.
@@ -78,5 +85,5 @@ export function onar(x){const b=bos();if(!x||typeof x!=='object'||Array.isArray(
   b.ayar={...bos().ayar,...b.ayar};if(![5,10,20].includes(b.dakika))b.dakika=10;if(!say(b.basla))b.basla=0;
   const ASAMA=['calis','bekle7','bekle21','kapandi'],puan=p=>nes(p)&&say(p.d)&&say(p.n)&&say(p.t)?p:null,konu={};
   for(const [i,k] of Object.entries(b.konu))if(nes(k)&&ASAMA.includes(k.asama)){const adim=say(k.adim)?Math.max(0,Math.min(ADIMLAR.length,k.adim)):0;konu[i]={...k,adim,sorular:nes(k.sorular)?Object.fromEntries(Object.entries(k.sorular).filter(([,q])=>nes(q)&&say(q.t))):{},ilk:puan(k.ilk),yedi:puan(k.yedi),yirmibir:puan(k.yirmibir),tarih:say(k.tarih)?k.tarih:0,sonra:say(k.sonra)?k.sonra:0};if(k.asama==='calis'&&adim>=ADIMLAR.length)konu[i].adim=ADIMLAR.length-1}b.konu=konu;
-  b.tuzak=b.tuzak.filter(t=>nes(t)&&typeof t.q==='string'&&typeof t.konu==='string'&&say(t.sonra)&&say(t.t));b.deneme=b.deneme.filter(t=>nes(t)&&say(t.t)&&nes(t.ders)&&Array.isArray(t.konular)&&Object.values(t.ders).every(v=>nes(v)&&say(v.d)&&say(v.y)));b.gunler=Object.fromEntries(Object.entries(b.gunler).filter(([,g])=>nes(g)&&say(g.dk)));
+  b.hafta=b.hafta.filter(h=>nes(h)&&say(h.t)&&['iyi','engel','plan'].every(a=>typeof h[a]==='string'));b.gordum=Object.fromEntries(Object.entries(b.gordum).filter(([,n])=>say(n)));b.tuzak=b.tuzak.filter(t=>nes(t)&&typeof t.q==='string'&&typeof t.konu==='string'&&say(t.sonra)&&say(t.t));b.deneme=b.deneme.filter(t=>nes(t)&&say(t.t)&&nes(t.ders)&&Array.isArray(t.konular)&&Object.values(t.ders).every(v=>nes(v)&&say(v.d)&&say(v.y)));b.gunler=Object.fromEntries(Object.entries(b.gunler).filter(([,g])=>nes(g)&&say(g.dk)));
   if(nes(x.yarim)&&nes(x.yarim.is)&&say(x.yarim.t))b.yarim=x.yarim;return b}

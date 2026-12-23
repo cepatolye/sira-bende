@@ -57,3 +57,13 @@ Renk için yalnız sınıf: `c-cizgi` (ana çizgi, dolgusuz), `c-ince` (ince yar
 ## Türkçe konuları için ek
 Okuma parçaları senin yazdığın özgün metinler olsun: basamak 1-2'de 20-60 kelime, 3'te 60-110, 4'te 110-190. Tek ve tartışmasız doğru cevap olsun; çeldiriciler metinde geçen ama soruya cevap olmayan ya da metni aşan yargılar olsun.
 `tuzak` şunu söylesin: "metinde var ama ana düşünce değil", "metinde hiç yok" gibi. `kagit` bölümünde satırlar bir okurun kâğıtta yaptıklarıdır: altını çiz, tablo çiz, ele. `kontrol` yazılmaz. Dil bilgisi kuralları MEB 8. sınıf kabulüyle, yazım TDK ile uyumlu olsun; tartışmalı örnek kullanma. Bütün Türkçe soruları şıklıdır.
+
+## Ek havuz: `icerik/havuz-<id>.json`
+`{"konu":"<id>","sorular":[...]}`. Alanlar üstteki sorularla aynı, `rol` yazılmaz, id `"<id>-h01"` biçiminde. Hepsi 4 şıklı. Basamak 3 (3 adet) ve 4 (9 adet).
+İsteğe bağlı `sikSekil`: 4 svg'lik dizi; şıkkın kendisi şekil/tablo/afiş olduğunda. O zaman `sik` içindeki metin o şeklin kısa sözel betimidir (görmeyen çocuk da çözebilsin), birbirinden farklıdır.
+2025-2026 LGS'de ölçülen ve bizde az olan biçimler (havuz bunları kapatır):
+- Matematik: 12 sorunun en az 9'u ŞEKİLLİ. Katlama, kesme, birleştirme, iki aşamalı şekil (Şekil I / Şekil II), kapı-araç-düzenek, tablo, grafik, sayı doğrulu şık. Metin 50-110 kelime. Birkaç soru kısa ve temiz olsun, hepsi maraton olmasın.
+- Türkçe: metin 40-130 kelime arasında DEĞİŞSİN (sınavda orta değer 50-60). Her konuda en az 3 soruda şıklar uzun olsun: her şık 25-55 kelimelik ayrı bir paragraf/cümle öbeği. Uygun konularda (gorsel, mantik, yapi, cumle) düzenek/yönerge okuma, tabloyu ya da grafiği metne eşleme, `sikSekil` ile tablo/şekil şıkkı.
+- Dolgu cümleyle uzatma: metindeki her cümle sorunun işine yarasın ya da gerçekçi çeldirici olsun.
+Kaynak kuralı aynı: hiçbir gerçek sınav ya da yayınevi sorusunu, kurgusunu, düzeneğini kopyalama ya da uyarlama. Yelken camadanı, silindirli kilit, tahterevalli, lunapark boy sınırı, gözleme, sunum tabağı, toryum, imalathane mumu, yumurta kolisi, robot halkası gibi çıkmış kurgular YASAK.
+Konunun mevcut 27 sorusunu önce oku; aynı kurguyu tekrarlama.

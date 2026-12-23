@@ -1,0 +1,399 @@
+{
+ "konu": "mantik",
+ "sorular": [
+  {
+   "id": "mantik-h01",
+   "basamak": 3,
+   "metin": "Üç katlı bir evin her katında yan yana üç pencere vardır. Akşam eve uzaktan bakan Bahar, şunları not etmiştir:\n• Her katta yalnız bir pencere karanlıktır.\n• 1. kat ile 3. katın karanlık pencereleri aynı sütundadır.\n• Ortadaki sütunda yalnız bir pencere karanlıktır.\nŞekillerde çarpılı pencereler karanlık, ötekiler aydınlıktır.",
+   "kok": "Bahar'ın gördüğü ev aşağıdakilerden hangisi olabilir?",
+   "sik": [
+    "Karanlık pencereler: 3. katta sol, 2. katta orta, 1. katta sağ",
+    "Karanlık pencereler: 3. katta orta, 2. katta sol, 1. katta orta",
+    "Karanlık pencereler: 3. katta sağ, 2. katta sol ve orta, 1. katta sağ",
+    "Karanlık pencereler: 3. katta sağ, 2. katta orta, 1. katta sağ"
+   ],
+   "sikSekil": [
+    "<svg viewBox='0 0 320 144'><rect class='c-cizgi' x='82' y='6' width='156' height='132'/><rect class='c-cizgi' x='94' y='16' width='36' height='28'/><line class='c-cizgi' x1='102' y1='21' x2='122' y2='39'/><line class='c-cizgi' x1='122' y1='21' x2='102' y2='39'/><rect class='c-dolu2' x='142' y='16' width='36' height='28'/><rect class='c-dolu2' x='190' y='16' width='36' height='28'/><text class='c-yazi' x='40' y='35' font-size='13' text-anchor='middle'>3. kat</text><rect class='c-dolu2' x='94' y='56' width='36' height='28'/><rect class='c-cizgi' x='142' y='56' width='36' height='28'/><line class='c-cizgi' x1='150' y1='61' x2='170' y2='79'/><line class='c-cizgi' x1='170' y1='61' x2='150' y2='79'/><rect class='c-dolu2' x='190' y='56' width='36' height='28'/><text class='c-yazi' x='40' y='75' font-size='13' text-anchor='middle'>2. kat</text><rect class='c-dolu2' x='94' y='96' width='36' height='28'/><rect class='c-dolu2' x='142' y='96' width='36' height='28'/><rect class='c-cizgi' x='190' y='96' width='36' height='28'/><line class='c-cizgi' x1='198' y1='101' x2='218' y2='119'/><line class='c-cizgi' x1='218' y1='101' x2='198' y2='119'/><text class='c-yazi' x='40' y='115' font-size='13' text-anchor='middle'>1. kat</text></svg>",
+    "<svg viewBox='0 0 320 144'><rect class='c-cizgi' x='82' y='6' width='156' height='132'/><rect class='c-dolu2' x='94' y='16' width='36' height='28'/><rect class='c-cizgi' x='142' y='16' width='36' height='28'/><line class='c-cizgi' x1='150' y1='21' x2='170' y2='39'/><line class='c-cizgi' x1='170' y1='21' x2='150' y2='39'/><rect class='c-dolu2' x='190' y='16' width='36' height='28'/><text class='c-yazi' x='40' y='35' font-size='13' text-anchor='middle'>3. kat</text><rect class='c-cizgi' x='94' y='56' width='36' height='28'/><line class='c-cizgi' x1='102' y1='61' x2='122' y2='79'/><line class='c-cizgi' x1='122' y1='61' x2='102' y2='79'/><rect class='c-dolu2' x='142' y='56' width='36' height='28'/><rect class='c-dolu2' x='190' y='56' width='36' height='28'/><text class='c-yazi' x='40' y='75' font-size='13' text-anchor='middle'>2. kat</text><rect class='c-dolu2' x='94' y='96' width='36' height='28'/><rect class='c-cizgi' x='142' y='96' width='36' height='28'/><line class='c-cizgi' x1='150' y1='101' x2='170' y2='119'/><line class='c-cizgi' x1='170' y1='101' x2='150' y2='119'/><rect class='c-dolu2' x='190' y='96' width='36' height='28'/><text class='c-yazi' x='40' y='115' font-size='13' text-anchor='middle'>1. kat</text></svg>",
+    "<svg viewBox='0 0 320 144'><rect class='c-cizgi' x='82' y='6' width='156' height='132'/><rect class='c-dolu2' x='94' y='16' width='36' height='28'/><rect class='c-dolu2' x='142' y='16' width='36' height='28'/><rect class='c-cizgi' x='190' y='16' width='36' height='28'/><line class='c-cizgi' x1='198' y1='21' x2='218' y2='39'/><line class='c-cizgi' x1='218' y1='21' x2='198' y2='39'/><text class='c-yazi' x='40' y='35' font-size='13' text-anchor='middle'>3. kat</text><rect class='c-cizgi' x='94' y='56' width='36' height='28'/><line class='c-cizgi' x1='102' y1='61' x2='122' y2='79'/><line class='c-cizgi' x1='122' y1='61' x2='102' y2='79'/><rect class='c-cizgi' x='142' y='56' width='36' height='28'/><line class='c-cizgi' x1='150' y1='61' x2='170' y2='79'/><line class='c-cizgi' x1='170' y1='61' x2='150' y2='79'/><rect class='c-dolu2' x='190' y='56' width='36' height='28'/><text class='c-yazi' x='40' y='75' font-size='13' text-anchor='middle'>2. kat</text><rect class='c-dolu2' x='94' y='96' width='36' height='28'/><rect class='c-dolu2' x='142' y='96' width='36' height='28'/><rect class='c-cizgi' x='190' y='96' width='36' height='28'/><line class='c-cizgi' x1='198' y1='101' x2='218' y2='119'/><line class='c-cizgi' x1='218' y1='101' x2='198' y2='119'/><text class='c-yazi' x='40' y='115' font-size='13' text-anchor='middle'>1. kat</text></svg>",
+    "<svg viewBox='0 0 320 144'><rect class='c-cizgi' x='82' y='6' width='156' height='132'/><rect class='c-dolu2' x='94' y='16' width='36' height='28'/><rect class='c-dolu2' x='142' y='16' width='36' height='28'/><rect class='c-cizgi' x='190' y='16' width='36' height='28'/><line class='c-cizgi' x1='198' y1='21' x2='218' y2='39'/><line class='c-cizgi' x1='218' y1='21' x2='198' y2='39'/><text class='c-yazi' x='40' y='35' font-size='13' text-anchor='middle'>3. kat</text><rect class='c-dolu2' x='94' y='56' width='36' height='28'/><rect class='c-cizgi' x='142' y='56' width='36' height='28'/><line class='c-cizgi' x1='150' y1='61' x2='170' y2='79'/><line class='c-cizgi' x1='170' y1='61' x2='150' y2='79'/><rect class='c-dolu2' x='190' y='56' width='36' height='28'/><text class='c-yazi' x='40' y='75' font-size='13' text-anchor='middle'>2. kat</text><rect class='c-dolu2' x='94' y='96' width='36' height='28'/><rect class='c-dolu2' x='142' y='96' width='36' height='28'/><rect class='c-cizgi' x='190' y='96' width='36' height='28'/><line class='c-cizgi' x1='198' y1='101' x2='218' y2='119'/><line class='c-cizgi' x1='218' y1='101' x2='198' y2='119'/><text class='c-yazi' x='40' y='115' font-size='13' text-anchor='middle'>1. kat</text></svg>"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "1. kat ile 3. katın karanlık pencereleri ayrı sütunlarda; ikinci not bozuluyor.",
+    "Orta sütunda iki karanlık pencere var; üçüncü not bozuluyor.",
+    "2. katta iki pencere karanlık; birinci not bozuluyor.",
+    null
+   ],
+   "ipucu": [
+    "Notları sırayla uygula, uymayan evi hemen ele.",
+    "Son notta “ortadaki sütun” deniyor; ortadaki kat değil. Yukarıdan aşağı say."
+   ],
+   "cozum": [
+    "1. not: 2. katında iki karanlık pencere olan ev elenir.",
+    "2. not: 1. ve 3. katı farklı olan ev elenir.",
+    "3. not: Orta sütununda iki karanlık pencere olan ev elenir.",
+    "Kalan ev: 3. katta sağ, 2. katta orta, 1. katta sağ."
+   ],
+   "sure": 75
+  },
+  {
+   "id": "mantik-h02",
+   "basamak": 3,
+   "metin": "Bir bilim şenliğinde yan yana beş lamba ve altlarında beş düğme vardır. Bir düğmeye basılınca o düğmenin üstündeki lamba ile bu lambanın **hemen yanındaki** lambalar durum değiştirir: Yanan söner, sönük olan yanar. 1 ve 5 numaralı lambaların yalnız birer komşusu vardır. Başlangıçta bütün lambalar sönüktür. Kerim sırayla 2, 3 ve 5 numaralı düğmelere birer kez basmıştır.",
+   "kok": "Son durumda düzenek nasıl görünür?",
+   "sekil": "<svg viewBox='0 0 320 100'><circle class='c-cizgi' cx='40' cy='32' r='19'/><text class='c-yazi' x='40' y='37' font-size='14' text-anchor='middle'>1</text><rect class='c-dolu' x='24' y='74' width='32' height='20' rx='4'/><text class='c-yazi' x='40' y='88.5' font-size='13' text-anchor='middle'>1</text><line class='c-ince' x1='40' y1='51' x2='40' y2='74'/><circle class='c-cizgi' cx='100' cy='32' r='19'/><text class='c-yazi' x='100' y='37' font-size='14' text-anchor='middle'>2</text><rect class='c-dolu' x='84' y='74' width='32' height='20' rx='4'/><text class='c-yazi' x='100' y='88.5' font-size='13' text-anchor='middle'>2</text><line class='c-ince' x1='100' y1='51' x2='100' y2='74'/><circle class='c-cizgi' cx='160' cy='32' r='19'/><text class='c-yazi' x='160' y='37' font-size='14' text-anchor='middle'>3</text><rect class='c-dolu' x='144' y='74' width='32' height='20' rx='4'/><text class='c-yazi' x='160' y='88.5' font-size='13' text-anchor='middle'>3</text><line class='c-ince' x1='160' y1='51' x2='160' y2='74'/><circle class='c-cizgi' cx='220' cy='32' r='19'/><text class='c-yazi' x='220' y='37' font-size='14' text-anchor='middle'>4</text><rect class='c-dolu' x='204' y='74' width='32' height='20' rx='4'/><text class='c-yazi' x='220' y='88.5' font-size='13' text-anchor='middle'>4</text><line class='c-ince' x1='220' y1='51' x2='220' y2='74'/><circle class='c-cizgi' cx='280' cy='32' r='19'/><text class='c-yazi' x='280' y='37' font-size='14' text-anchor='middle'>5</text><rect class='c-dolu' x='264' y='74' width='32' height='20' rx='4'/><text class='c-yazi' x='280' y='88.5' font-size='13' text-anchor='middle'>5</text><line class='c-ince' x1='280' y1='51' x2='280' y2='74'/></svg>",
+   "sik": [
+    "Yalnız 2, 3 ve 5 yanıyor",
+    "Yalnız 1 ve 5 yanıyor",
+    "Beş lambanın beşi de yanıyor",
+    "Yalnız 1, 4 ve 5 yanıyor"
+   ],
+   "sikSekil": [
+    "<svg viewBox='0 0 320 64'><circle class='c-cizgi' cx='40' cy='32' r='19'/><text class='c-yazi' x='40' y='37' font-size='14' text-anchor='middle'>1</text><circle class='c-dolu2' cx='100' cy='32' r='19'/><text class='c-yazi' x='100' y='37' font-size='14' text-anchor='middle'>2</text><line class='c-cizgi' x1='123' y1='32' x2='128' y2='32'/><line class='c-cizgi' x1='116.3' y1='48.3' x2='119.8' y2='51.8'/><line class='c-cizgi' x1='100' y1='55' x2='100' y2='60'/><line class='c-cizgi' x1='83.7' y1='48.3' x2='80.2' y2='51.8'/><line class='c-cizgi' x1='77' y1='32' x2='72' y2='32'/><line class='c-cizgi' x1='83.7' y1='15.7' x2='80.2' y2='12.2'/><line class='c-cizgi' x1='100' y1='9' x2='100' y2='4'/><line class='c-cizgi' x1='116.3' y1='15.7' x2='119.8' y2='12.2'/><circle class='c-dolu2' cx='160' cy='32' r='19'/><text class='c-yazi' x='160' y='37' font-size='14' text-anchor='middle'>3</text><line class='c-cizgi' x1='183' y1='32' x2='188' y2='32'/><line class='c-cizgi' x1='176.3' y1='48.3' x2='179.8' y2='51.8'/><line class='c-cizgi' x1='160' y1='55' x2='160' y2='60'/><line class='c-cizgi' x1='143.7' y1='48.3' x2='140.2' y2='51.8'/><line class='c-cizgi' x1='137' y1='32' x2='132' y2='32'/><line class='c-cizgi' x1='143.7' y1='15.7' x2='140.2' y2='12.2'/><line class='c-cizgi' x1='160' y1='9' x2='160' y2='4'/><line class='c-cizgi' x1='176.3' y1='15.7' x2='179.8' y2='12.2'/><circle class='c-cizgi' cx='220' cy='32' r='19'/><text class='c-yazi' x='220' y='37' font-size='14' text-anchor='middle'>4</text><circle class='c-dolu2' cx='280' cy='32' r='19'/><text class='c-yazi' x='280' y='37' font-size='14' text-anchor='middle'>5</text><line class='c-cizgi' x1='303' y1='32' x2='308' y2='32'/><line class='c-cizgi' x1='296.3' y1='48.3' x2='299.8' y2='51.8'/><line class='c-cizgi' x1='280' y1='55' x2='280' y2='60'/><line class='c-cizgi' x1='263.7' y1='48.3' x2='260.2' y2='51.8'/><line class='c-cizgi' x1='257' y1='32' x2='252' y2='32'/><line class='c-cizgi' x1='263.7' y1='15.7' x2='260.2' y2='12.2'/><line class='c-cizgi' x1='280' y1='9' x2='280' y2='4'/><line class='c-cizgi' x1='296.3' y1='15.7' x2='299.8' y2='12.2'/></svg>",
+    "<svg viewBox='0 0 320 64'><circle class='c-dolu2' cx='40' cy='32' r='19'/><text class='c-yazi' x='40' y='37' font-size='14' text-anchor='middle'>1</text><line class='c-cizgi' x1='63' y1='32' x2='68' y2='32'/><line class='c-cizgi' x1='56.3' y1='48.3' x2='59.8' y2='51.8'/><line class='c-cizgi' x1='40' y1='55' x2='40' y2='60'/><line class='c-cizgi' x1='23.7' y1='48.3' x2='20.2' y2='51.8'/><line class='c-cizgi' x1='17' y1='32' x2='12' y2='32'/><line class='c-cizgi' x1='23.7' y1='15.7' x2='20.2' y2='12.2'/><line class='c-cizgi' x1='39' y1='9' x2='39' y2='4'/><line class='c-cizgi' x1='56.3' y1='15.7' x2='59.8' y2='12.2'/><circle class='c-cizgi' cx='100' cy='32' r='19'/><text class='c-yazi' x='100' y='37' font-size='14' text-anchor='middle'>2</text><circle class='c-cizgi' cx='160' cy='32' r='19'/><text class='c-yazi' x='160' y='37' font-size='14' text-anchor='middle'>3</text><circle class='c-cizgi' cx='220' cy='32' r='19'/><text class='c-yazi' x='220' y='37' font-size='14' text-anchor='middle'>4</text><circle class='c-dolu2' cx='280' cy='32' r='19'/><text class='c-yazi' x='280' y='37' font-size='14' text-anchor='middle'>5</text><line class='c-cizgi' x1='303' y1='32' x2='308' y2='32'/><line class='c-cizgi' x1='296.3' y1='48.3' x2='299.8' y2='51.8'/><line class='c-cizgi' x1='280' y1='55' x2='280' y2='60'/><line class='c-cizgi' x1='263.7' y1='48.3' x2='260.2' y2='51.8'/><line class='c-cizgi' x1='257' y1='32' x2='252' y2='32'/><line class='c-cizgi' x1='263.7' y1='15.7' x2='260.2' y2='12.2'/><line class='c-cizgi' x1='280' y1='9' x2='280' y2='4'/><line class='c-cizgi' x1='296.3' y1='15.7' x2='299.8' y2='12.2'/></svg>",
+    "<svg viewBox='0 0 320 64'><circle class='c-dolu2' cx='40' cy='32' r='19'/><text class='c-yazi' x='40' y='37' font-size='14' text-anchor='middle'>1</text><line class='c-cizgi' x1='63' y1='32' x2='68' y2='32'/><line class='c-cizgi' x1='56.3' y1='48.3' x2='59.8' y2='51.8'/><line class='c-cizgi' x1='40' y1='55' x2='40' y2='60'/><line class='c-cizgi' x1='23.7' y1='48.3' x2='20.2' y2='51.8'/><line class='c-cizgi' x1='17' y1='32' x2='12' y2='32'/><line class='c-cizgi' x1='23.7' y1='15.7' x2='20.2' y2='12.2'/><line class='c-cizgi' x1='39' y1='9' x2='39' y2='4'/><line class='c-cizgi' x1='56.3' y1='15.7' x2='59.8' y2='12.2'/><circle class='c-dolu2' cx='100' cy='32' r='19'/><text class='c-yazi' x='100' y='37' font-size='14' text-anchor='middle'>2</text><line class='c-cizgi' x1='123' y1='32' x2='128' y2='32'/><line class='c-cizgi' x1='116.3' y1='48.3' x2='119.8' y2='51.8'/><line class='c-cizgi' x1='100' y1='55' x2='100' y2='60'/><line class='c-cizgi' x1='83.7' y1='48.3' x2='80.2' y2='51.8'/><line class='c-cizgi' x1='77' y1='32' x2='72' y2='32'/><line class='c-cizgi' x1='83.7' y1='15.7' x2='80.2' y2='12.2'/><line class='c-cizgi' x1='100' y1='9' x2='100' y2='4'/><line class='c-cizgi' x1='116.3' y1='15.7' x2='119.8' y2='12.2'/><circle class='c-dolu2' cx='160' cy='32' r='19'/><text class='c-yazi' x='160' y='37' font-size='14' text-anchor='middle'>3</text><line class='c-cizgi' x1='183' y1='32' x2='188' y2='32'/><line class='c-cizgi' x1='176.3' y1='48.3' x2='179.8' y2='51.8'/><line class='c-cizgi' x1='160' y1='55' x2='160' y2='60'/><line class='c-cizgi' x1='143.7' y1='48.3' x2='140.2' y2='51.8'/><line class='c-cizgi' x1='137' y1='32' x2='132' y2='32'/><line class='c-cizgi' x1='143.7' y1='15.7' x2='140.2' y2='12.2'/><line class='c-cizgi' x1='160' y1='9' x2='160' y2='4'/><line class='c-cizgi' x1='176.3' y1='15.7' x2='179.8' y2='12.2'/><circle class='c-dolu2' cx='220' cy='32' r='19'/><text class='c-yazi' x='220' y='37' font-size='14' text-anchor='middle'>4</text><line class='c-cizgi' x1='243' y1='32' x2='248' y2='32'/><line class='c-cizgi' x1='236.3' y1='48.3' x2='239.8' y2='51.8'/><line class='c-cizgi' x1='220' y1='55' x2='220' y2='60'/><line class='c-cizgi' x1='203.7' y1='48.3' x2='200.2' y2='51.8'/><line class='c-cizgi' x1='197' y1='32' x2='192' y2='32'/><line class='c-cizgi' x1='203.7' y1='15.7' x2='200.2' y2='12.2'/><line class='c-cizgi' x1='220' y1='9' x2='220' y2='4'/><line class='c-cizgi' x1='236.3' y1='15.7' x2='239.8' y2='12.2'/><circle class='c-dolu2' cx='280' cy='32' r='19'/><text class='c-yazi' x='280' y='37' font-size='14' text-anchor='middle'>5</text><line class='c-cizgi' x1='303' y1='32' x2='308' y2='32'/><line class='c-cizgi' x1='296.3' y1='48.3' x2='299.8' y2='51.8'/><line class='c-cizgi' x1='280' y1='55' x2='280' y2='60'/><line class='c-cizgi' x1='263.7' y1='48.3' x2='260.2' y2='51.8'/><line class='c-cizgi' x1='257' y1='32' x2='252' y2='32'/><line class='c-cizgi' x1='263.7' y1='15.7' x2='260.2' y2='12.2'/><line class='c-cizgi' x1='280' y1='9' x2='280' y2='4'/><line class='c-cizgi' x1='296.3' y1='15.7' x2='299.8' y2='12.2'/></svg>",
+    "<svg viewBox='0 0 320 64'><circle class='c-dolu2' cx='40' cy='32' r='19'/><text class='c-yazi' x='40' y='37' font-size='14' text-anchor='middle'>1</text><line class='c-cizgi' x1='63' y1='32' x2='68' y2='32'/><line class='c-cizgi' x1='56.3' y1='48.3' x2='59.8' y2='51.8'/><line class='c-cizgi' x1='40' y1='55' x2='40' y2='60'/><line class='c-cizgi' x1='23.7' y1='48.3' x2='20.2' y2='51.8'/><line class='c-cizgi' x1='17' y1='32' x2='12' y2='32'/><line class='c-cizgi' x1='23.7' y1='15.7' x2='20.2' y2='12.2'/><line class='c-cizgi' x1='39' y1='9' x2='39' y2='4'/><line class='c-cizgi' x1='56.3' y1='15.7' x2='59.8' y2='12.2'/><circle class='c-cizgi' cx='100' cy='32' r='19'/><text class='c-yazi' x='100' y='37' font-size='14' text-anchor='middle'>2</text><circle class='c-cizgi' cx='160' cy='32' r='19'/><text class='c-yazi' x='160' y='37' font-size='14' text-anchor='middle'>3</text><circle class='c-dolu2' cx='220' cy='32' r='19'/><text class='c-yazi' x='220' y='37' font-size='14' text-anchor='middle'>4</text><line class='c-cizgi' x1='243' y1='32' x2='248' y2='32'/><line class='c-cizgi' x1='236.3' y1='48.3' x2='239.8' y2='51.8'/><line class='c-cizgi' x1='220' y1='55' x2='220' y2='60'/><line class='c-cizgi' x1='203.7' y1='48.3' x2='200.2' y2='51.8'/><line class='c-cizgi' x1='197' y1='32' x2='192' y2='32'/><line class='c-cizgi' x1='203.7' y1='15.7' x2='200.2' y2='12.2'/><line class='c-cizgi' x1='220' y1='9' x2='220' y2='4'/><line class='c-cizgi' x1='236.3' y1='15.7' x2='239.8' y2='12.2'/><circle class='c-dolu2' cx='280' cy='32' r='19'/><text class='c-yazi' x='280' y='37' font-size='14' text-anchor='middle'>5</text><line class='c-cizgi' x1='303' y1='32' x2='308' y2='32'/><line class='c-cizgi' x1='296.3' y1='48.3' x2='299.8' y2='51.8'/><line class='c-cizgi' x1='280' y1='55' x2='280' y2='60'/><line class='c-cizgi' x1='263.7' y1='48.3' x2='260.2' y2='51.8'/><line class='c-cizgi' x1='257' y1='32' x2='252' y2='32'/><line class='c-cizgi' x1='263.7' y1='15.7' x2='260.2' y2='12.2'/><line class='c-cizgi' x1='280' y1='9' x2='280' y2='4'/><line class='c-cizgi' x1='296.3' y1='15.7' x2='299.8' y2='12.2'/></svg>"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Yalnız basılan düğmelerin lambalarını yakmış; komşu lambaları unutmuş.",
+    null,
+    "Her basışta yakmış ama yanan lambanın söneceğini hesaba katmamış.",
+    "5 numaralı düğmenin komşusu olan 4 numaralı lambayı söndürmemiş."
+   ],
+   "ipucu": [
+    "Beş kutu çiz, her basıştan sonra yeni durumu alt satıra yaz.",
+    "2'ye basınca 1, 2, 3 yanar. 3'e basınca 2, 3, 4 değişir; ikisi yanıyordu, biri sönüktü."
+   ],
+   "cozum": [
+    "2'ye basılınca 1, 2, 3 yanar.",
+    "3'e basılınca 2 ve 3 söner, 4 yanar: 1 ve 4 yanıyor.",
+    "5'e basılınca 4 söner, 5 yanar: 1 ve 5 yanıyor."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "mantik-h03",
+   "basamak": 3,
+   "metin": "Ece, Murat, Suna ve Veli, pazartesiden perşembeye kadar sınıfın iki işini paylaşacaktır: tahtayı silmek ve çiçekleri sulamak. Her gün her işi bir kişi yapacaktır. Kurallar şunlardır:\n• Herkes bir kez tahtayı silecek, bir kez çiçekleri sulayacaktır.\n• Hiç kimse art arda iki gün görev almayacaktır.\n• Suna'nın pazartesi günü görevi yoktur.",
+   "kok": "Aşağıdaki çizelgelerden hangisi bütün kurallara uygundur? (Adlar pazartesi, salı, çarşamba, perşembe sırasıyla yazılmıştır.)",
+   "sik": [
+    "Tahta: Ece, Suna, Murat, Veli · Çiçek: Murat, Ece, Veli, Suna",
+    "Tahta: Murat, Veli, Murat, Veli · Çiçek: Ece, Suna, Ece, Suna",
+    "Tahta: Ece, Suna, Murat, Veli · Çiçek: Murat, Veli, Ece, Suna",
+    "Tahta: Suna, Ece, Murat, Veli · Çiçek: Murat, Veli, Suna, Ece"
+   ],
+   "sikSekil": [
+    "<svg viewBox='0 0 320 82'><rect class='c-dolu' x='6' y='3' width='60' height='25'/><text class='c-yazi' x='36' y='20' font-size='13' text-anchor='middle'>Görev</text><rect class='c-dolu' x='66' y='3' width='62' height='25'/><text class='c-yazi' x='97' y='20' font-size='13' text-anchor='middle'>Pzt</text><rect class='c-dolu' x='128' y='3' width='62' height='25'/><text class='c-yazi' x='159' y='20' font-size='13' text-anchor='middle'>Salı</text><rect class='c-dolu' x='190' y='3' width='62' height='25'/><text class='c-yazi' x='221' y='20' font-size='13' text-anchor='middle'>Çar</text><rect class='c-dolu' x='252' y='3' width='62' height='25'/><text class='c-yazi' x='283' y='20' font-size='13' text-anchor='middle'>Per</text><rect class='c-dolu2' x='6' y='28' width='60' height='25'/><text class='c-yazi' x='36' y='45' font-size='13' text-anchor='middle'>Tahta</text><rect class='c-cizgi' x='66' y='28' width='62' height='25'/><text class='c-yazi' x='97' y='45' font-size='13' text-anchor='middle'>Ece</text><rect class='c-cizgi' x='128' y='28' width='62' height='25'/><text class='c-yazi' x='159' y='45' font-size='13' text-anchor='middle'>Suna</text><rect class='c-cizgi' x='190' y='28' width='62' height='25'/><text class='c-yazi' x='221' y='45' font-size='13' text-anchor='middle'>Murat</text><rect class='c-cizgi' x='252' y='28' width='62' height='25'/><text class='c-yazi' x='283' y='45' font-size='13' text-anchor='middle'>Veli</text><rect class='c-dolu2' x='6' y='53' width='60' height='25'/><text class='c-yazi' x='36' y='70' font-size='13' text-anchor='middle'>Çiçek</text><rect class='c-cizgi' x='66' y='53' width='62' height='25'/><text class='c-yazi' x='97' y='70' font-size='13' text-anchor='middle'>Murat</text><rect class='c-cizgi' x='128' y='53' width='62' height='25'/><text class='c-yazi' x='159' y='70' font-size='13' text-anchor='middle'>Ece</text><rect class='c-cizgi' x='190' y='53' width='62' height='25'/><text class='c-yazi' x='221' y='70' font-size='13' text-anchor='middle'>Veli</text><rect class='c-cizgi' x='252' y='53' width='62' height='25'/><text class='c-yazi' x='283' y='70' font-size='13' text-anchor='middle'>Suna</text></svg>",
+    "<svg viewBox='0 0 320 82'><rect class='c-dolu' x='6' y='3' width='60' height='25'/><text class='c-yazi' x='36' y='20' font-size='13' text-anchor='middle'>Görev</text><rect class='c-dolu' x='66' y='3' width='62' height='25'/><text class='c-yazi' x='97' y='20' font-size='13' text-anchor='middle'>Pzt</text><rect class='c-dolu' x='128' y='3' width='62' height='25'/><text class='c-yazi' x='159' y='20' font-size='13' text-anchor='middle'>Salı</text><rect class='c-dolu' x='190' y='3' width='62' height='25'/><text class='c-yazi' x='221' y='20' font-size='13' text-anchor='middle'>Çar</text><rect class='c-dolu' x='252' y='3' width='62' height='25'/><text class='c-yazi' x='283' y='20' font-size='13' text-anchor='middle'>Per</text><rect class='c-dolu2' x='6' y='28' width='60' height='25'/><text class='c-yazi' x='36' y='45' font-size='13' text-anchor='middle'>Tahta</text><rect class='c-cizgi' x='66' y='28' width='62' height='25'/><text class='c-yazi' x='97' y='45' font-size='13' text-anchor='middle'>Murat</text><rect class='c-cizgi' x='128' y='28' width='62' height='25'/><text class='c-yazi' x='159' y='45' font-size='13' text-anchor='middle'>Veli</text><rect class='c-cizgi' x='190' y='28' width='62' height='25'/><text class='c-yazi' x='221' y='45' font-size='13' text-anchor='middle'>Murat</text><rect class='c-cizgi' x='252' y='28' width='62' height='25'/><text class='c-yazi' x='283' y='45' font-size='13' text-anchor='middle'>Veli</text><rect class='c-dolu2' x='6' y='53' width='60' height='25'/><text class='c-yazi' x='36' y='70' font-size='13' text-anchor='middle'>Çiçek</text><rect class='c-cizgi' x='66' y='53' width='62' height='25'/><text class='c-yazi' x='97' y='70' font-size='13' text-anchor='middle'>Ece</text><rect class='c-cizgi' x='128' y='53' width='62' height='25'/><text class='c-yazi' x='159' y='70' font-size='13' text-anchor='middle'>Suna</text><rect class='c-cizgi' x='190' y='53' width='62' height='25'/><text class='c-yazi' x='221' y='70' font-size='13' text-anchor='middle'>Ece</text><rect class='c-cizgi' x='252' y='53' width='62' height='25'/><text class='c-yazi' x='283' y='70' font-size='13' text-anchor='middle'>Suna</text></svg>",
+    "<svg viewBox='0 0 320 82'><rect class='c-dolu' x='6' y='3' width='60' height='25'/><text class='c-yazi' x='36' y='20' font-size='13' text-anchor='middle'>Görev</text><rect class='c-dolu' x='66' y='3' width='62' height='25'/><text class='c-yazi' x='97' y='20' font-size='13' text-anchor='middle'>Pzt</text><rect class='c-dolu' x='128' y='3' width='62' height='25'/><text class='c-yazi' x='159' y='20' font-size='13' text-anchor='middle'>Salı</text><rect class='c-dolu' x='190' y='3' width='62' height='25'/><text class='c-yazi' x='221' y='20' font-size='13' text-anchor='middle'>Çar</text><rect class='c-dolu' x='252' y='3' width='62' height='25'/><text class='c-yazi' x='283' y='20' font-size='13' text-anchor='middle'>Per</text><rect class='c-dolu2' x='6' y='28' width='60' height='25'/><text class='c-yazi' x='36' y='45' font-size='13' text-anchor='middle'>Tahta</text><rect class='c-cizgi' x='66' y='28' width='62' height='25'/><text class='c-yazi' x='97' y='45' font-size='13' text-anchor='middle'>Ece</text><rect class='c-cizgi' x='128' y='28' width='62' height='25'/><text class='c-yazi' x='159' y='45' font-size='13' text-anchor='middle'>Suna</text><rect class='c-cizgi' x='190' y='28' width='62' height='25'/><text class='c-yazi' x='221' y='45' font-size='13' text-anchor='middle'>Murat</text><rect class='c-cizgi' x='252' y='28' width='62' height='25'/><text class='c-yazi' x='283' y='45' font-size='13' text-anchor='middle'>Veli</text><rect class='c-dolu2' x='6' y='53' width='60' height='25'/><text class='c-yazi' x='36' y='70' font-size='13' text-anchor='middle'>Çiçek</text><rect class='c-cizgi' x='66' y='53' width='62' height='25'/><text class='c-yazi' x='97' y='70' font-size='13' text-anchor='middle'>Murat</text><rect class='c-cizgi' x='128' y='53' width='62' height='25'/><text class='c-yazi' x='159' y='70' font-size='13' text-anchor='middle'>Veli</text><rect class='c-cizgi' x='190' y='53' width='62' height='25'/><text class='c-yazi' x='221' y='70' font-size='13' text-anchor='middle'>Ece</text><rect class='c-cizgi' x='252' y='53' width='62' height='25'/><text class='c-yazi' x='283' y='70' font-size='13' text-anchor='middle'>Suna</text></svg>",
+    "<svg viewBox='0 0 320 82'><rect class='c-dolu' x='6' y='3' width='60' height='25'/><text class='c-yazi' x='36' y='20' font-size='13' text-anchor='middle'>Görev</text><rect class='c-dolu' x='66' y='3' width='62' height='25'/><text class='c-yazi' x='97' y='20' font-size='13' text-anchor='middle'>Pzt</text><rect class='c-dolu' x='128' y='3' width='62' height='25'/><text class='c-yazi' x='159' y='20' font-size='13' text-anchor='middle'>Salı</text><rect class='c-dolu' x='190' y='3' width='62' height='25'/><text class='c-yazi' x='221' y='20' font-size='13' text-anchor='middle'>Çar</text><rect class='c-dolu' x='252' y='3' width='62' height='25'/><text class='c-yazi' x='283' y='20' font-size='13' text-anchor='middle'>Per</text><rect class='c-dolu2' x='6' y='28' width='60' height='25'/><text class='c-yazi' x='36' y='45' font-size='13' text-anchor='middle'>Tahta</text><rect class='c-cizgi' x='66' y='28' width='62' height='25'/><text class='c-yazi' x='97' y='45' font-size='13' text-anchor='middle'>Suna</text><rect class='c-cizgi' x='128' y='28' width='62' height='25'/><text class='c-yazi' x='159' y='45' font-size='13' text-anchor='middle'>Ece</text><rect class='c-cizgi' x='190' y='28' width='62' height='25'/><text class='c-yazi' x='221' y='45' font-size='13' text-anchor='middle'>Murat</text><rect class='c-cizgi' x='252' y='28' width='62' height='25'/><text class='c-yazi' x='283' y='45' font-size='13' text-anchor='middle'>Veli</text><rect class='c-dolu2' x='6' y='53' width='60' height='25'/><text class='c-yazi' x='36' y='70' font-size='13' text-anchor='middle'>Çiçek</text><rect class='c-cizgi' x='66' y='53' width='62' height='25'/><text class='c-yazi' x='97' y='70' font-size='13' text-anchor='middle'>Murat</text><rect class='c-cizgi' x='128' y='53' width='62' height='25'/><text class='c-yazi' x='159' y='70' font-size='13' text-anchor='middle'>Veli</text><rect class='c-cizgi' x='190' y='53' width='62' height='25'/><text class='c-yazi' x='221' y='70' font-size='13' text-anchor='middle'>Suna</text><rect class='c-cizgi' x='252' y='53' width='62' height='25'/><text class='c-yazi' x='283' y='70' font-size='13' text-anchor='middle'>Ece</text></svg>"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Ece pazartesi ve salı, Veli de çarşamba ve perşembe art arda görevli.",
+    "Murat iki kez tahtayı siliyor, hiç çiçek sulamıyor.",
+    null,
+    "Suna pazartesi günü görevli."
+   ],
+   "ipucu": [
+    "Önce en kolay denetlenen kuralı kullan: Suna pazartesi var mı?",
+    "Sonra her adı iki satırda da ara. İki görev arasında en az bir boş gün olmalı."
+   ],
+   "cozum": [
+    "Suna kuralı bir çizelgeyi eler.",
+    "“Bir kez tahta, bir kez çiçek” kuralı, Murat'ın iki kez tahta sildiği çizelgeyi eler.",
+    "Art arda gün kuralı, Ece'nin pazartesi ve salı yazıldığı çizelgeyi eler.",
+    "Kalanda herkes bir gün arayla iki ayrı iş yapıyor."
+   ],
+   "sure": 85
+  },
+  {
+   "id": "mantik-h04",
+   "basamak": 4,
+   "metin": "Marangoz Cavit, şekildeki dolabın altı gözüne altı malzemeyi birer birer yerleştirmiştir: boya, fırça, çivi, çekiç, testere ve metre. Çırağına yerleri şöyle tarif etmiştir:\n• Boya ile fırça aynı raftadır.\n• Çekiç, çivinin hemen altındaki gözdedir.\n• Testere üst raftadır.\n• Metre, sol gözlerden birindedir.",
+   "kok": "Buna göre aşağıdakilerden hangisi __kesinlikle__ doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 184'><rect class='c-cizgi' x='70' y='6' width='180' height='150'/><line class='c-cizgi' x1='70' y1='56' x2='250' y2='56'/><line class='c-cizgi' x1='70' y1='106' x2='250' y2='106'/><line class='c-cizgi' x1='160' y1='6' x2='160' y2='156'/><text class='c-yazi' x='36' y='35' font-size='13' text-anchor='middle'>Üst raf</text><text class='c-yazi' x='36' y='85' font-size='13' text-anchor='middle'>Orta raf</text><text class='c-yazi' x='36' y='135' font-size='13' text-anchor='middle'>Alt raf</text><text class='c-yazi' x='115' y='170' font-size='13' text-anchor='middle'>sol</text><text class='c-yazi' x='205' y='170' font-size='13' text-anchor='middle'>sağ</text></svg>",
+   "sik": [
+    "Metre, testerenin hemen altındaki gözdedir.",
+    "Boya, alt rafın sol gözündedir.",
+    "Çivi, sol gözlerden birindedir.",
+    "Çekiç ile fırça aynı raftadır."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Olabilir ama kesin değil: Boya ile fırça alt rafta yer değiştirebilir.",
+    "Metre orta rafın soluna gelince çekiç sağda kalır; onun üstündeki çivi de sağdadır.",
+    "Fırçanın rafı boya ile doludur; çekice yer kalmaz."
+   ],
+   "ipucu": [
+    "Boya ile fırça bir rafı bütünüyle doldurur. Çivi ile çekiç üst üste duracaksa bu raf ortada olabilir mi?",
+    "Testere üst raftaysa boya ile fırçaya hangi raf kalır? Sonra metrenin yerini bul."
+   ],
+   "cozum": [
+    "Çivi ile çekiç iki komşu rafta, testere üst raftadır: Boya ile fırça alt raftadır.",
+    "Çivi üst rafta, çekiç orta raftadır.",
+    "Metreye orta rafta yer kalır ve metre soldadır; çekiç ile çivi sağdadır.",
+    "Testere üst rafın solunda, metre onun hemen altındadır.",
+    "Boya ile fırçanın sağı solu belli değildir."
+   ],
+   "sure": 130
+  },
+  {
+   "id": "mantik-h05",
+   "basamak": 4,
+   "metin": "Bir okulun bahçe kulübünde şu iki kural geçerlidir:\n1. Sulama nöbetine gelmeyen herkesin adı panoya yazılır.\n2. Adı panoda olan hiç kimse hafta sonu gezisine katılamaz.\nPanoya başka nedenlerle de ad yazılabilmektedir. Geziye katılmak ise isteğe bağlıdır.",
+   "kok": "Aşağıdaki öğrencilerden hangisinin akıl yürütmesi doğrudur?",
+   "sik": [
+    "Taylan: “Polat geziye katılmamış. Demek ki adı panoda yazılıydı. Adı panoda olduğuna göre sulama nöbetine de gelmemiştir. Çünkü kurala göre nöbete gelmeyen hiç kimse geziye katılamıyor.”",
+    "Rana: “Sevgi sulama nöbetine gelmiş. Nöbete gelenin adı panoya yazılmaz. Adı panoda olmayan da geziye gider. O hâlde Sevgi de hafta sonu gezisine kesinlikle katılmıştır.”",
+    "Gonca: “Okan'ın adını panoda gördüm. Panoda adı olan herkes nöbetini kaçırmış demektir. O hâlde Okan sulama nöbetine gelmedi, bu yüzden hafta sonu gezisine de katılamayacak.”",
+    "İlker: “Zerrin geziye katılmış. Adı panoda olsaydı katılamazdı, demek ki adı panoda yokmuş. Nöbete gelmeseydi adı oraya yazılırdı. O hâlde Zerrin sulama nöbetine de gelmiş.”"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Geziye katılmamanın tek nedeni pano değil; gezi isteğe bağlı. Kural tersinden okunmuş.",
+    "Nöbete gelenin adı başka nedenle yazılmış olabilir; yazılmasa bile geziye gitmek zorunda değil.",
+    "Panoya başka nedenlerle de ad yazılıyor; pano, nöbetin kaçırıldığını kesinleştirmez.",
+    null
+   ],
+   "ipucu": [
+    "Kuralları ok gibi yaz: nöbete gelmedi → adı panoda → geziye katılamaz.",
+    "Okun ucundan geriye “kesin” diye dönülmez. Ama uçtaki şey olmamışsa baştaki de olmamıştır."
+   ],
+   "cozum": [
+    "Zincir: nöbete gelmedi → adı panoda → geziye katılamaz.",
+    "Zerrin katıldığına göre adı panoda değildir (2. kural).",
+    "Adı panoda olmadığına göre nöbete gelmiştir (1. kural).",
+    "Ötekiler okları ters çevirmiş ya da “başka neden” notunu atlamıştır."
+   ],
+   "sure": 140
+  },
+  {
+   "id": "mantik-h06",
+   "basamak": 4,
+   "metin": "Bir çizim uygulamasında ekrandaki kalem, verilen yönergeye göre ilerleyip arkasında çizgi bırakmaktadır. Kalem bir yöne bakar; “sağına dön” ya da “soluna dön” denince **baktığı yöne göre** çeyrek dönüş yapar. Yan yana iki nokta arası bir birimdir. Kalem, sarı daireyle gösterilen yerden sağa bakarak yola çıkmıştır.",
+   "kok": "Şekildeki çizgi, aşağıdaki yönergelerden hangisiyle elde edilir?",
+   "sekil": "<svg viewBox='0 0 320 178'><circle class='c-dolu' cx='60' cy='14' r='2.2'/><circle class='c-dolu' cx='60' cy='62' r='2.2'/><circle class='c-dolu' cx='60' cy='110' r='2.2'/><circle class='c-dolu' cx='60' cy='158' r='2.2'/><circle class='c-dolu' cx='108' cy='14' r='2.2'/><circle class='c-dolu' cx='108' cy='62' r='2.2'/><circle class='c-dolu' cx='108' cy='110' r='2.2'/><circle class='c-dolu' cx='108' cy='158' r='2.2'/><circle class='c-dolu' cx='156' cy='14' r='2.2'/><circle class='c-dolu' cx='156' cy='62' r='2.2'/><circle class='c-dolu' cx='156' cy='110' r='2.2'/><circle class='c-dolu' cx='156' cy='158' r='2.2'/><circle class='c-dolu' cx='204' cy='14' r='2.2'/><circle class='c-dolu' cx='204' cy='62' r='2.2'/><circle class='c-dolu' cx='204' cy='110' r='2.2'/><circle class='c-dolu' cx='204' cy='158' r='2.2'/><circle class='c-dolu' cx='252' cy='14' r='2.2'/><circle class='c-dolu' cx='252' cy='62' r='2.2'/><circle class='c-dolu' cx='252' cy='110' r='2.2'/><circle class='c-dolu' cx='252' cy='158' r='2.2'/><polyline class='c-vurgu' points='60,14 204,14 204,62 108,62 108,158 252,158'/><circle class='c-dolu2' cx='60' cy='14' r='7'/><text class='c-yazi' x='28' y='19' font-size='13' text-anchor='middle'>Baş</text></svg>",
+   "sik": [
+    "Kalem sağa bakarken üç birim ilerle. Sağına dön, iki birim ilerle. Sağına dön, iki birim ilerle. Soluna dön, bir birim ilerle. Soluna dön, üç birim ilerleyip dur.",
+    "Kalem sağa bakarken üç birim ilerle. Sağına dön, bir birim ilerle. Sağına dön, iki birim ilerle. Soluna dön, iki birim ilerle. Soluna dön, üç birim ilerleyip dur.",
+    "Kalem sağa bakarken üç birim ilerle. Sağına dön, bir birim ilerle. Soluna dön, iki birim ilerle. Sağına dön, iki birim ilerle. Soluna dön, üç birim ilerleyip dur.",
+    "Kalem sağa bakarken üç birim ilerle. Sağına dön, bir birim ilerle. Sağına dön, iki birim ilerle. Soluna dön, iki birim ilerle. Sağına dön, üç birim ilerleyip dur."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "İlk dönüşten sonra bir yerine iki birim iniyor; orta basamak yanlış yere geliyor.",
+    null,
+    "İkinci dönüşü sayfaya göre yapmış; aşağı bakan kalemin soluna dönmesi onu sola değil, sağa götürür.",
+    "Son dönüşte kalem aşağı bakıyor; sağına dönerse sayfanın soluna gider."
+   ],
+   "ipucu": [
+    "Kalemin yerine kendini koy: Aşağı bakarken sağın, sayfanın hangi yanında kalır?",
+    "Önce uzunlukları karşılaştır: 3, 1, 2, 2, 3. Sonra her köşede baktığın yöne göre dönüşü bul."
+   ],
+   "cozum": [
+    "Şekildeki uzunluklar sırasıyla 3, 1, 2, 2, 3 birimdir.",
+    "Sağa bakarken aşağı dönmek: sağına.",
+    "Aşağı bakarken sayfanın soluna dönmek: sağına.",
+    "Sayfanın soluna bakarken aşağı dönmek: soluna.",
+    "Aşağı bakarken sayfanın sağına dönmek: soluna."
+   ],
+   "sure": 140
+  },
+  {
+   "id": "mantik-h07",
+   "basamak": 4,
+   "metin": "Şekildeki düzenekte beş çark vardır. 1 ile 2 ve 3 ile 4 numaralı çarklar birbirine değmektedir; ötekiler kayışla bağlıdır. Düzenek şu kurallarla çalışır:\n• Birbirine değen çarklar **ters** yönde döner.\n• Düz kayışla bağlı çarklar **aynı** yönde döner.\n• Çapraz kayışla bağlı çarklar **ters** yönde döner.\n1 numaralı çark saat yönünde çevrilmektedir. Selma, 5 numaralı çarkın da saat yönünde dönmesini istemektedir.",
+   "kok": "Selma bunun için aşağıdakilerden hangisini yapmalıdır?",
+   "sekil": "<svg viewBox='0 0 320 178'><circle class='c-dolu' cx='50' cy='40' r='24'/><circle class='c-cizgi' cx='50' cy='40' r='3'/><text class='c-yazi' x='50' y='32' font-size='14' text-anchor='middle'>1</text><circle class='c-dolu' cx='98' cy='40' r='24'/><circle class='c-cizgi' cx='98' cy='40' r='3'/><text class='c-yazi' x='98' y='32' font-size='14' text-anchor='middle'>2</text><circle class='c-dolu' cx='196' cy='40' r='24'/><circle class='c-cizgi' cx='196' cy='40' r='3'/><text class='c-yazi' x='196' y='32' font-size='14' text-anchor='middle'>3</text><circle class='c-dolu' cx='244' cy='40' r='24'/><circle class='c-cizgi' cx='244' cy='40' r='3'/><text class='c-yazi' x='244' y='32' font-size='14' text-anchor='middle'>4</text><circle class='c-dolu' cx='244' cy='146' r='24'/><circle class='c-cizgi' cx='244' cy='146' r='3'/><text class='c-yazi' x='244' y='138' font-size='14' text-anchor='middle'>5</text><line class='c-cizgi' x1='98' y1='16' x2='196' y2='16'/><line class='c-cizgi' x1='98' y1='64' x2='196' y2='64'/><line class='c-cizgi' x1='222.6' y1='50.9' x2='265.4' y2='135.1'/><line class='c-cizgi' x1='265.4' y1='50.9' x2='222.6' y2='135.1'/><text class='c-yazi' x='147' y='82' font-size='13' text-anchor='middle'>düz kayış</text><text class='c-yazi' x='222' y='110' font-size='13' text-anchor='end'>çapraz kayış</text></svg>",
+   "sik": [
+    "2 ile 3 arasındaki kayışı çapraz takmalı, 4 ile 5 arasındaki kayışı düz takmalıdır.",
+    "Düzeneği olduğu gibi bırakmalıdır.",
+    "Yalnız 2 ile 3 arasındaki kayışı çapraz takmalıdır.",
+    "2 ile 3 arasındaki kayışı çapraz takmalı, 1 numaralı çarkı ters yönde çevirmelidir."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "İki değişiklik birbirini götürür; 5 numaralı çark yine saat yönünün tersine döner.",
+    "Şimdi üç kez yön değişiyor; 5 numaralı çark saat yönünün tersine dönüyor.",
+    null,
+    "Kayış yönü bir kez, 1 numaralı çark bir kez daha çevirir; sonuç değişmez."
+   ],
+   "ipucu": [
+    "Önce şimdiki yönleri sırayla yaz: 1 saat yönü, 2 ters…",
+    "5 numaralı çark ters dönüyorsa yön değişimi sayısını bir artırmak ya da bir azaltmak gerekir. İki değişiklik işe yarar mı?"
+   ],
+   "cozum": [
+    "Şimdi: 1 saat yönü, 2 ters, 3 ters, 4 saat yönü, 5 ters.",
+    "5'in yönü bir kez daha değişmeli: Tek bir değişiklik gerekir.",
+    "2–3 kayışı çapraz olursa: 1 saat yönü, 2 ters, 3 saat yönü, 4 ters, 5 saat yönü.",
+    "İki değişiklik yapılan yollarda yön yine eskisine döner."
+   ],
+   "sure": 140
+  },
+  {
+   "id": "mantik-h08",
+   "basamak": 4,
+   "metin": "Şekildeki düzenekte depodan inen su, 1–6 numaralı vanalardan geçerek P ve R bölmelerine, oradan da A, B ve C kovalarına ulaşmaktadır. Kapalı vana su geçirmez. Vanalardan **yalnız biri** bozuktur ve açılsa da su geçirmemektedir. Bekir bozuk vanayı bulmak için 4 numaralı vanayı kapatmış, ötekilerin hepsini açmıştır. A ve C kovalarına su gelmiş, B kovası boş kalmıştır.",
+   "kok": "Buna göre bütün vanalar kapalıyken Bekir hangi iki vanayı açarsa __yalnız__ B kovasına su gider?",
+   "sekil": "<svg viewBox='0 0 320 214'><rect class='c-dolu' x='110' y='4' width='100' height='26' rx='4'/><text class='c-yazi' x='160' y='22' font-size='13' text-anchor='middle'>Depo</text><line class='c-cizgi' x1='130' y1='30' x2='130' y2='40'/><line class='c-cizgi' x1='190' y1='30' x2='190' y2='40'/><polyline class='c-cizgi' points='130,40 90,40 90,48'/><polyline class='c-cizgi' points='190,40 230,40 230,48'/><polygon class='c-dolu2' points='81,48 99,64 99,48 81,64'/><text class='c-yazi' x='110' y='61' font-size='14' text-anchor='middle'>1</text><polygon class='c-dolu2' points='221,48 239,64 239,48 221,64'/><text class='c-yazi' x='250' y='61' font-size='14' text-anchor='middle'>2</text><line class='c-cizgi' x1='90' y1='64' x2='90' y2='76'/><line class='c-cizgi' x1='230' y1='64' x2='230' y2='76'/><rect class='c-cizgi' x='62' y='76' width='56' height='24' rx='4'/><text class='c-yazi' x='90' y='92.5' font-size='13' text-anchor='middle'>P</text><rect class='c-cizgi' x='202' y='76' width='56' height='24' rx='4'/><text class='c-yazi' x='230' y='92.5' font-size='13' text-anchor='middle'>R</text><polyline class='c-cizgi' points='76,100 76,112 50,112 50,122'/><polyline class='c-cizgi' points='104,100 104,112 130,112 130,122'/><polyline class='c-cizgi' points='216,100 216,112 190,112 190,122'/><polyline class='c-cizgi' points='244,100 244,112 270,112 270,122'/><polygon class='c-dolu2' points='41,122 59,138 59,122 41,138'/><text class='c-yazi' x='70' y='135' font-size='14' text-anchor='middle'>3</text><polygon class='c-dolu2' points='121,122 139,138 139,122 121,138'/><text class='c-yazi' x='150' y='135' font-size='14' text-anchor='middle'>4</text><polygon class='c-dolu2' points='181,122 199,138 199,122 181,138'/><text class='c-yazi' x='210' y='135' font-size='14' text-anchor='middle'>5</text><polygon class='c-dolu2' points='261,122 279,138 279,122 261,138'/><text class='c-yazi' x='290' y='135' font-size='14' text-anchor='middle'>6</text><line class='c-cizgi' x1='50' y1='138' x2='50' y2='170'/><line class='c-cizgi' x1='130' y1='138' x2='130' y2='158'/><line class='c-cizgi' x1='190' y1='138' x2='190' y2='158'/><polyline class='c-cizgi' points='130,158 150,170'/><polyline class='c-cizgi' points='190,158 170,170'/><line class='c-cizgi' x1='270' y1='138' x2='270' y2='170'/><rect class='c-dolu3' x='20' y='172' width='60' height='34' rx='4'/><text class='c-yazi' x='50' y='194' font-size='14' text-anchor='middle'>A</text><rect class='c-dolu3' x='130' y='172' width='60' height='34' rx='4'/><text class='c-yazi' x='160' y='194' font-size='14' text-anchor='middle'>B</text><rect class='c-dolu3' x='240' y='172' width='60' height='34' rx='4'/><text class='c-yazi' x='270' y='194' font-size='14' text-anchor='middle'>C</text></svg>",
+   "sik": [
+    "2 ve 5",
+    "1 ve 3",
+    "1 ve 2",
+    "1 ve 4"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Yol doğru görünüyor ama deneme, 5 numaralı vananın bozuk olduğunu gösteriyor.",
+    "Bu yol suyu B kovasına değil, A kovasına götürür.",
+    "Su yalnızca P ve R bölmelerine iner; kovalara inen vanalar kapalı kalır.",
+    null
+   ],
+   "ipucu": [
+    "B kovasına iki ayrı yoldan su gelebilir. Denemede bu yollardan biri kapalıydı, öteki neden çalışmadı?",
+    "C kovasına su geldiğine göre 2 numaralı vana sağlam. O yolda B'ye giden vanaya bak."
+   ],
+   "cozum": [
+    "4 kapalıyken B'ye tek yol kalır: 2 ve 5.",
+    "C'ye su geldiği için 2 sağlamdır; bozuk olan 5'tir.",
+    "B'ye giden öteki yol: 1 ve 4.",
+    "3, 5, 6 kapalı kaldığı için A ve C'ye su gitmez."
+   ],
+   "sure": 130
+  },
+  {
+   "id": "mantik-h09",
+   "basamak": 4,
+   "metin": "Suat, bahçe kulübesinin anahtarını şekildeki dört çekmeceden birine saklamış ve her çekmecenin üstüne bir not yapıştırmıştır. Kardeşi Lerzan'a “Notların **yalnız biri doğru**, öteki üçü yanlış.” demiştir. Lerzan hiçbir çekmeceyi açmadan anahtarın yerini bulmuştur.",
+   "kok": "Anahtar kaç numaralı çekmecededir?",
+   "sekil": "<svg viewBox='0 0 320 152'><rect class='c-cizgi' x='6' y='4' width='150' height='68' rx='4'/><text class='c-yazi' x='81' y='21' font-size='14' text-anchor='middle'>1</text><rect class='c-dolu2' x='12' y='27' width='138' height='39'/><text class='c-yazi' x='81' y='43' font-size='12' text-anchor='middle'>Anahtar</text><text class='c-yazi' x='81' y='59' font-size='12' text-anchor='middle'>buradadır.</text><rect class='c-cizgi' x='162' y='4' width='150' height='68' rx='4'/><text class='c-yazi' x='237' y='21' font-size='14' text-anchor='middle'>2</text><rect class='c-dolu2' x='168' y='27' width='138' height='39'/><text class='c-yazi' x='237' y='43' font-size='12' text-anchor='middle'>Anahtar 1 numaralı</text><text class='c-yazi' x='237' y='59' font-size='12' text-anchor='middle'>çekmecede değildir.</text><rect class='c-cizgi' x='6' y='78' width='150' height='68' rx='4'/><text class='c-yazi' x='81' y='95' font-size='14' text-anchor='middle'>3</text><rect class='c-dolu2' x='12' y='101' width='138' height='39'/><text class='c-yazi' x='81' y='117' font-size='12' text-anchor='middle'>Anahtar</text><text class='c-yazi' x='81' y='133' font-size='12' text-anchor='middle'>burada değildir.</text><rect class='c-cizgi' x='162' y='78' width='150' height='68' rx='4'/><text class='c-yazi' x='237' y='95' font-size='14' text-anchor='middle'>4</text><rect class='c-dolu2' x='168' y='101' width='138' height='39'/><text class='c-yazi' x='237' y='117' font-size='12' text-anchor='middle'>Anahtar 2 ya da 4</text><text class='c-yazi' x='237' y='133' font-size='12' text-anchor='middle'>numaralı çekmecededir.</text></svg>",
+   "sik": [
+    "1",
+    "3",
+    "2",
+    "4"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Anahtar 1'de olsaydı 1 numaralı not da “burada değildir” diyen 3 numaralı not da doğru olurdu.",
+    null,
+    "Anahtar 2'de olsaydı 2, 3 ve 4 numaralı notların üçü de doğru çıkardı.",
+    "Anahtar 4'te olsaydı 2, 3 ve 4 numaralı notların üçü de doğru çıkardı."
+   ],
+   "ipucu": [
+    "Anahtarı sırayla her çekmeceye koy ve doğru notları say.",
+    "1 ve 2 numaralı notlar birbirinin tersi; biri mutlaka doğru. O zaman 3 ve 4 numaralı notlar için ne söylenebilir?"
+   ],
+   "cozum": [
+    "1 ve 2 numaralı notlardan tam olarak biri doğrudur.",
+    "Tek doğru not bu ikisinden biri olduğu için 3 ve 4 numaralı notlar yanlıştır.",
+    "3 numaralı not “burada değildir” diyor ve yanlış: Anahtar 3'tedir.",
+    "Denetle: 3'te ise yalnız 2 numaralı not doğru çıkar."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "mantik-h10",
+   "basamak": 4,
+   "metin": "Bir kütüphane, bağışlanan kitapları şekildeki akış şemasına göre ayırmaktadır. Görevli, en üstteki sorudan başlar ve her cevapta ilgili oku izler.",
+   "kok": "Aşağıdaki durumların hangisinde görevli şemaya __uygun__ davranmıştır?",
+   "sekil": "<svg viewBox='0 0 320 222'><rect class='c-dolu' x='95' y='4' width='130' height='38' rx='6'/><text class='c-yazi' x='160' y='20' font-size='12' text-anchor='middle'>Eksik sayfası</text><text class='c-yazi' x='160' y='35' font-size='12' text-anchor='middle'>var mı?</text><rect class='c-dolu' x='8' y='84' width='132' height='38' rx='6'/><text class='c-yazi' x='74' y='100' font-size='12' text-anchor='middle'>Kapağı</text><text class='c-yazi' x='74' y='115' font-size='12' text-anchor='middle'>sağlam mı?</text><rect class='c-dolu' x='180' y='84' width='132' height='38' rx='6'/><text class='c-yazi' x='246' y='100' font-size='12' text-anchor='middle'>Kütüphanede</text><text class='c-yazi' x='246' y='115' font-size='12' text-anchor='middle'>aynısı var mı?</text><line class='c-cizgi' x1='130' y1='42' x2='80' y2='82'/><polyline class='c-cizgi' points='82.0,76.4 80,82 86.0,81.3'/><line class='c-cizgi' x1='190' y1='42' x2='240' y2='82'/><polyline class='c-cizgi' points='234.0,81.3 240,82 238.0,76.4'/><text class='c-yazi' x='82' y='62' font-size='13' text-anchor='middle'>evet</text><text class='c-yazi' x='242' y='62' font-size='13' text-anchor='middle'>hayır</text><line class='c-cizgi' x1='50' y1='122' x2='38' y2='170'/><polyline class='c-cizgi' points='36.2,164.3 38,170 42.3,165.8'/><line class='c-cizgi' x1='98' y1='122' x2='118' y2='170'/><polyline class='c-cizgi' points='113.1,166.5 118,170 118.9,164.1'/><line class='c-cizgi' x1='222' y1='122' x2='202' y2='170'/><polyline class='c-cizgi' points='201.1,164.1 202,170 206.9,166.5'/><line class='c-cizgi' x1='270' y1='122' x2='282' y2='170'/><polyline class='c-cizgi' points='277.7,165.8 282,170 283.8,164.3'/><text class='c-yazi' x='24' y='148' font-size='13' text-anchor='middle'>evet</text><text class='c-yazi' x='128' y='148' font-size='13' text-anchor='middle'>hayır</text><text class='c-yazi' x='192' y='148' font-size='13' text-anchor='middle'>evet</text><text class='c-yazi' x='296' y='148' font-size='13' text-anchor='middle'>hayır</text><rect class='c-dolu3' x='3' y='173' width='74' height='40' rx='6'/><text class='c-yazi' x='40' y='190' font-size='12' text-anchor='middle'>Sanat</text><text class='c-yazi' x='40' y='205' font-size='12' text-anchor='middle'>atölyesi</text><rect class='c-dolu3' x='82' y='173' width='74' height='40' rx='6'/><text class='c-yazi' x='119' y='190' font-size='12' text-anchor='middle'>Geri</text><text class='c-yazi' x='119' y='205' font-size='12' text-anchor='middle'>dönüşüm</text><rect class='c-dolu3' x='164' y='173' width='74' height='40' rx='6'/><text class='c-yazi' x='201' y='190' font-size='12' text-anchor='middle'>Köy okulu</text><text class='c-yazi' x='201' y='205' font-size='12' text-anchor='middle'>kolisi</text><rect class='c-dolu3' x='243' y='173' width='74' height='40' rx='6'/><text class='c-yazi' x='280' y='190' font-size='12' text-anchor='middle'>Kütüphane</text><text class='c-yazi' x='280' y='205' font-size='12' text-anchor='middle'>rafı</text></svg>",
+   "sik": [
+    "Kapağı yırtık bir öykü kitabının bütün sayfaları yerindedir. Kütüphanede aynı kitaptan iki tane daha vardır. Görevli, kapağın yırtık olduğunu görünce kitabı geri dönüşüm kutusuna bırakmıştır.",
+    "Kapağı pırıl pırıl bir romanın son on sayfası kopmuştur. Kütüphanede bu romandan bir tane bile yoktur. Görevli, başka örneği bulunmadığı için romanı kütüphane rafına yerleştirmiştir.",
+    "Kapağı yıpranmış bir gezi kitabının bütün sayfaları tamdır. Kütüphanede bu kitabın başka örneği yoktur. Görevli, kapağın eski görünmesine takılmadan bu kitabı kütüphane rafına yerleştirmiştir.",
+    "Sayfaları eksik bir atlasın kapağı da ikiye ayrılmıştır. Kütüphanede aynı atlastan bir tane vardır. Görevli, rafta aynısı bulunduğu için atlası köy okuluna gidecek koliye koymuştur."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Eksik sayfası yok; şema bu kitapta kapağı hiç sormaz. Aynısı bulunduğu için köy okulu kolisine gitmeliydi.",
+    "Eksik sayfası var; şema bu kitapta “aynısı var mı” diye sormaz. Kapağı sağlam olduğu için sanat atölyesine gitmeliydi.",
+    null,
+    "Eksik sayfası var ve kapağı sağlam değil; geri dönüşüme gitmeliydi."
+   ],
+   "ipucu": [
+    "Her kitap için yalnız iki soru sorulur. Hangi iki soru olduğunu ilk cevap belirler.",
+    "Kitabın metinde verilen üç bilgisinden biri şemada işe yaramaz. O bilgiyi çiz, sonra yolu izle."
+   ],
+   "cozum": [
+    "Öykü kitabı: eksik yok → aynısı var → köy okulu kolisi.",
+    "Roman: eksik var → kapak sağlam → sanat atölyesi.",
+    "Atlas: eksik var → kapak sağlam değil → geri dönüşüm.",
+    "Gezi kitabı: eksik yok → aynısı yok → kütüphane rafı. Görevli de öyle yapmıştır."
+   ],
+   "sure": 140
+  },
+  {
+   "id": "mantik-h11",
+   "basamak": 4,
+   "metin": "Beş arkadaş, hafta sonu okudukları sayfaları saymış ve sonuçları sütun grafiğine dökmüştür. Grafiği görmeyen Bora'ya şu ipuçlarını vermişlerdir:\n• Ali, Nil'in iki katı kadar okumuştur.\n• Pelin; Nil'den çok, Ali'den az okumuştur.\n• En az okuyan Cem'dir.\n• Ece'nin okuduğu, Nil ile Cem'in okuduklarının toplamı kadardır.",
+   "kok": "Arkadaşların hazırladığı grafik aşağıdakilerden hangisi olabilir? (Sütunların solundaki sayılar sayfa sayısıdır.)",
+   "sik": [
+    "Nil 20, Ali 40, Cem 10, Pelin 25, Ece 30 sayfa",
+    "Nil 15, Ali 30, Cem 10, Pelin 35, Ece 25 sayfa",
+    "Nil 20, Ali 40, Cem 10, Pelin 25, Ece 35 sayfa",
+    "Nil 15, Ali 30, Cem 20, Pelin 25, Ece 35 sayfa"
+   ],
+   "sikSekil": [
+    "<svg viewBox='0 0 320 172'><line class='c-ince' x1='40' y1='150' x2='308' y2='150'/><text class='c-yazi' x='30' y='154.5' font-size='12' text-anchor='middle'>0</text><line class='c-ince' x1='40' y1='118' x2='308' y2='118'/><text class='c-yazi' x='30' y='122.5' font-size='12' text-anchor='middle'>10</text><line class='c-ince' x1='40' y1='86' x2='308' y2='86'/><text class='c-yazi' x='30' y='90.5' font-size='12' text-anchor='middle'>20</text><line class='c-ince' x1='40' y1='54' x2='308' y2='54'/><text class='c-yazi' x='30' y='58.5' font-size='12' text-anchor='middle'>30</text><line class='c-ince' x1='40' y1='22' x2='308' y2='22'/><text class='c-yazi' x='30' y='26.5' font-size='12' text-anchor='middle'>40</text><rect class='c-dolu' x='56' y='86' width='30' height='64'/><text class='c-yazi' x='71' y='166' font-size='13' text-anchor='middle'>Nil</text><rect class='c-dolu' x='107' y='22' width='30' height='128'/><text class='c-yazi' x='122' y='166' font-size='13' text-anchor='middle'>Ali</text><rect class='c-dolu' x='158' y='118' width='30' height='32'/><text class='c-yazi' x='173' y='166' font-size='13' text-anchor='middle'>Cem</text><rect class='c-dolu' x='209' y='70' width='30' height='80'/><text class='c-yazi' x='224' y='166' font-size='13' text-anchor='middle'>Pelin</text><rect class='c-dolu' x='260' y='54' width='30' height='96'/><text class='c-yazi' x='275' y='166' font-size='13' text-anchor='middle'>Ece</text><line class='c-cizgi' x1='40' y1='150' x2='308' y2='150'/><line class='c-cizgi' x1='40' y1='14' x2='40' y2='150'/></svg>",
+    "<svg viewBox='0 0 320 172'><line class='c-ince' x1='40' y1='150' x2='308' y2='150'/><text class='c-yazi' x='30' y='154.5' font-size='12' text-anchor='middle'>0</text><line class='c-ince' x1='40' y1='118' x2='308' y2='118'/><text class='c-yazi' x='30' y='122.5' font-size='12' text-anchor='middle'>10</text><line class='c-ince' x1='40' y1='86' x2='308' y2='86'/><text class='c-yazi' x='30' y='90.5' font-size='12' text-anchor='middle'>20</text><line class='c-ince' x1='40' y1='54' x2='308' y2='54'/><text class='c-yazi' x='30' y='58.5' font-size='12' text-anchor='middle'>30</text><line class='c-ince' x1='40' y1='22' x2='308' y2='22'/><text class='c-yazi' x='30' y='26.5' font-size='12' text-anchor='middle'>40</text><rect class='c-dolu' x='56' y='102' width='30' height='48'/><text class='c-yazi' x='71' y='166' font-size='13' text-anchor='middle'>Nil</text><rect class='c-dolu' x='107' y='54' width='30' height='96'/><text class='c-yazi' x='122' y='166' font-size='13' text-anchor='middle'>Ali</text><rect class='c-dolu' x='158' y='118' width='30' height='32'/><text class='c-yazi' x='173' y='166' font-size='13' text-anchor='middle'>Cem</text><rect class='c-dolu' x='209' y='38' width='30' height='112'/><text class='c-yazi' x='224' y='166' font-size='13' text-anchor='middle'>Pelin</text><rect class='c-dolu' x='260' y='70' width='30' height='80'/><text class='c-yazi' x='275' y='166' font-size='13' text-anchor='middle'>Ece</text><line class='c-cizgi' x1='40' y1='150' x2='308' y2='150'/><line class='c-cizgi' x1='40' y1='14' x2='40' y2='150'/></svg>",
+    "<svg viewBox='0 0 320 172'><line class='c-ince' x1='40' y1='150' x2='308' y2='150'/><text class='c-yazi' x='30' y='154.5' font-size='12' text-anchor='middle'>0</text><line class='c-ince' x1='40' y1='118' x2='308' y2='118'/><text class='c-yazi' x='30' y='122.5' font-size='12' text-anchor='middle'>10</text><line class='c-ince' x1='40' y1='86' x2='308' y2='86'/><text class='c-yazi' x='30' y='90.5' font-size='12' text-anchor='middle'>20</text><line class='c-ince' x1='40' y1='54' x2='308' y2='54'/><text class='c-yazi' x='30' y='58.5' font-size='12' text-anchor='middle'>30</text><line class='c-ince' x1='40' y1='22' x2='308' y2='22'/><text class='c-yazi' x='30' y='26.5' font-size='12' text-anchor='middle'>40</text><rect class='c-dolu' x='56' y='86' width='30' height='64'/><text class='c-yazi' x='71' y='166' font-size='13' text-anchor='middle'>Nil</text><rect class='c-dolu' x='107' y='22' width='30' height='128'/><text class='c-yazi' x='122' y='166' font-size='13' text-anchor='middle'>Ali</text><rect class='c-dolu' x='158' y='118' width='30' height='32'/><text class='c-yazi' x='173' y='166' font-size='13' text-anchor='middle'>Cem</text><rect class='c-dolu' x='209' y='70' width='30' height='80'/><text class='c-yazi' x='224' y='166' font-size='13' text-anchor='middle'>Pelin</text><rect class='c-dolu' x='260' y='38' width='30' height='112'/><text class='c-yazi' x='275' y='166' font-size='13' text-anchor='middle'>Ece</text><line class='c-cizgi' x1='40' y1='150' x2='308' y2='150'/><line class='c-cizgi' x1='40' y1='14' x2='40' y2='150'/></svg>",
+    "<svg viewBox='0 0 320 172'><line class='c-ince' x1='40' y1='150' x2='308' y2='150'/><text class='c-yazi' x='30' y='154.5' font-size='12' text-anchor='middle'>0</text><line class='c-ince' x1='40' y1='118' x2='308' y2='118'/><text class='c-yazi' x='30' y='122.5' font-size='12' text-anchor='middle'>10</text><line class='c-ince' x1='40' y1='86' x2='308' y2='86'/><text class='c-yazi' x='30' y='90.5' font-size='12' text-anchor='middle'>20</text><line class='c-ince' x1='40' y1='54' x2='308' y2='54'/><text class='c-yazi' x='30' y='58.5' font-size='12' text-anchor='middle'>30</text><line class='c-ince' x1='40' y1='22' x2='308' y2='22'/><text class='c-yazi' x='30' y='26.5' font-size='12' text-anchor='middle'>40</text><rect class='c-dolu' x='56' y='102' width='30' height='48'/><text class='c-yazi' x='71' y='166' font-size='13' text-anchor='middle'>Nil</text><rect class='c-dolu' x='107' y='54' width='30' height='96'/><text class='c-yazi' x='122' y='166' font-size='13' text-anchor='middle'>Ali</text><rect class='c-dolu' x='158' y='86' width='30' height='64'/><text class='c-yazi' x='173' y='166' font-size='13' text-anchor='middle'>Cem</text><rect class='c-dolu' x='209' y='70' width='30' height='80'/><text class='c-yazi' x='224' y='166' font-size='13' text-anchor='middle'>Pelin</text><rect class='c-dolu' x='260' y='38' width='30' height='112'/><text class='c-yazi' x='275' y='166' font-size='13' text-anchor='middle'>Ece</text><line class='c-cizgi' x1='40' y1='150' x2='308' y2='150'/><line class='c-cizgi' x1='40' y1='14' x2='40' y2='150'/></svg>"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Pelin, Ali'den çok okumuş görünüyor; ikinci ipucu bozuluyor.",
+    "Nil ile Cem'in toplamı 30, Ece ise 35; dördüncü ipucu bozuluyor.",
+    "En kısa sütun Cem'in değil, Nil'in; üçüncü ipucu bozuluyor."
+   ],
+   "ipucu": [
+    "Gözle hemen denetlenen ipucuyla başla: En kısa sütun kimin?",
+    "“Toplamı kadar” ipucunu sona bırak; kalan grafiklerde Nil ile Cem'i topla, Ece ile karşılaştır."
+   ],
+   "cozum": [
+    "En kısa sütun Cem'in olmalı: Nil'in en kısa olduğu grafik elenir.",
+    "Pelin, Ali'yi geçmemeli: Bir grafik daha elenir.",
+    "Ece = Nil + Cem: 20 + 10 = 30 sağlanır, 35 sağlanmaz.",
+    "Ali 40, Nil 20: iki katı koşulu da sağlanır."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "mantik-h12",
+   "basamak": 4,
+   "metin": "Bir köy pazarında yan yana beş tezgâh vardır. Fidan, Gökhan, Hale, İsa ve Jülide birer tezgâhta durmakta; her biri peynir, bal, ceviz, üzüm ve biberden yalnız birini satmaktadır. Şunlar bilinmektedir:\n• Hale 3 numaralı tezgâhta bal satmaktadır.\n• İsa 5 numaralı tezgâhtadır.\n• Peynir ile ceviz yan yana tezgâhlardadır.\n• Gökhan, biber satanın **hemen sağındaki** tezgâhtadır.\n• Jülide peynir satmaktadır.",
+   "kok": "Buna göre aşağıdakilerden hangisi doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 92'><rect class='c-cizgi' x='8' y='34' width='56' height='36' rx='3'/><polygon class='c-dolu' points='4,34 12,12 60,12 66,34'/><text class='c-yazi' x='36' y='57.5' font-size='15' text-anchor='middle'>1</text><rect class='c-cizgi' x='70' y='34' width='56' height='36' rx='3'/><polygon class='c-dolu2' points='66,34 74,12 122,12 128,34'/><text class='c-yazi' x='98' y='57.5' font-size='15' text-anchor='middle'>2</text><rect class='c-cizgi' x='132' y='34' width='56' height='36' rx='3'/><polygon class='c-dolu' points='128,34 136,12 184,12 190,34'/><text class='c-yazi' x='160' y='57.5' font-size='15' text-anchor='middle'>3</text><rect class='c-cizgi' x='194' y='34' width='56' height='36' rx='3'/><polygon class='c-dolu2' points='190,34 198,12 246,12 252,34'/><text class='c-yazi' x='222' y='57.5' font-size='15' text-anchor='middle'>4</text><rect class='c-cizgi' x='256' y='34' width='56' height='36' rx='3'/><polygon class='c-dolu' points='252,34 260,12 308,12 314,34'/><text class='c-yazi' x='284' y='57.5' font-size='15' text-anchor='middle'>5</text><text class='c-yazi' x='8' y='87' font-size='13' text-anchor='start'>sol</text><text class='c-yazi' x='312' y='87' font-size='13' text-anchor='end'>sağ</text></svg>",
+   "sik": [
+    "Jülide 1 numaralı tezgâhtadır.",
+    "Biberi Gökhan satmaktadır.",
+    "Fidan ceviz satmaktadır.",
+    "Üzüm 2 numaralı tezgâhtadır."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Peynir ile ceviz 1 ve 2'ye konursa Gökhan'a, biberin sağında boş tezgâh kalmaz.",
+    "Gökhan biberi satmıyor; biber satanın sağında duruyor.",
+    "Ceviz, peynirin yanında olmalı; Fidan ise 1 numarada, peynir 4 numarada.",
+    null
+   ],
+   "ipucu": [
+    "Hale ortada. Peynir–ceviz çifti ya 1–2'ye ya 4–5'e sığar. İki yolu da dene.",
+    "Çift 1–2'deyse biber 4 ya da 5'te olur. O zaman Gökhan nereye geçer?"
+   ],
+   "cozum": [
+    "Bal 3'te; peynir–ceviz çifti 1–2 ya da 4–5'tedir.",
+    "1–2 olursa biber 4'te, Gökhan 5'te olmalı; ama 5'te İsa var. Bu yol kapanır.",
+    "4–5: Jülide 4'te peynir, İsa 5'te ceviz satar.",
+    "Biber 1'de, onun sağındaki Gökhan 2'dedir; Fidan 1'e kalır.",
+    "Gökhan'a üzüm kalır: Üzüm 2 numaralı tezgâhtadır."
+   ],
+   "sure": 150
+  }
+ ]
+}

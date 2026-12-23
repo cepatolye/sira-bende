@@ -1,0 +1,436 @@
+{
+ "konu": "benzerlik",
+ "sorular": [
+  {
+   "id": "benzerlik-h01",
+   "basamak": 4,
+   "metin": "Kısa kenarı 8 cm olan dikdörtgen kâğıt, kısa kenarına paralel iki kesimle birbirine eş üç dikdörtgene ayrılıyor. Küçük dikdörtgenlerin her biri, kesilmeden önceki kâğıda benzer oluyor.",
+   "kok": "Kesilmeden önceki kâğıdın uzun kenarı kaç santimetredir?",
+   "sekil": "<svg viewBox='0 0 320 155'><rect class='c-dolu' x='50' y='20' width='194' height='112'/><line class='c-cizgi' x1='114.7' y1='20' x2='114.7' y2='132' stroke-dasharray='5 4'/><line class='c-cizgi' x1='179.3' y1='20' x2='179.3' y2='132' stroke-dasharray='5 4'/><text class='c-yazi' x='26' y='80' font-size='13' text-anchor='middle'>8 cm</text><text class='c-yazi' x='147' y='149' font-size='13' text-anchor='middle'>uzun kenar: ?</text></svg>",
+   "sik": [
+    "24",
+    "8√{3}",
+    "8√{2}",
+    "16"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Üç parça olduğu için kısa kenarı 3 ile çarptı; parçaların kâğıda benzer olması koşulunu kullanmadı.",
+    null,
+    "Kâğıt iki eş parçaya ayrılmış gibi hesapladı; üç parça var.",
+    "Uzun kenarı kısa kenarın 2 katı saydı; o zaman parçaların kenarları 16/3 ve 8 olur, oran bozulur."
+   ],
+   "ipucu": [
+    "Uzun kenara x de. Küçük dikdörtgenin kenarları 8 ve {{x|3}} olur.",
+    "Küçükte uzun kenar 8, kısa kenar {{x|3}}. Uzunu uzuna, kısayı kısaya oranla."
+   ],
+   "cozum": [
+    "Kâğıdın kenarları 8 ve x; parçanınki {{x|3}} ve 8",
+    "Benzerlik: {{x|8}} = 8 ÷ {{x|3}} = {{24|x}}",
+    "x² = 192",
+    "x = √{192} = 8√{3} cm"
+   ],
+   "sure": 120,
+   "kontrol": {
+    "ifade": "Math.round(Math.sqrt(3*8*8)/Math.sqrt(3))+'√{3}'",
+    "sonuc": "8√{3}"
+   }
+  },
+  {
+   "id": "benzerlik-h02",
+   "basamak": 4,
+   "metin": "İkizkenar ABC üçgeni biçimindeki kâğıtta |AB| = |AC|, |BC| = 18 cm ve [BC]'ye ait yükseklik 12 cm'dir. A köşesinden [DE]'ye olan uzaklık 8 cm olacak biçimde [DE] // [BC] çiziliyor (Şekil I). Kâğıt [DE] boyunca öne katlanınca A köşesi [BC]'nin alt tarafına taşıyor (Şekil II).",
+   "kok": "Şekil II'de kâğıdın iki kat olduğu bölgenin alanı kaç santimetrekaredir?",
+   "sekil": "<svg viewBox='0 0 320 185'><polygon class='c-dolu' points='79,40 16,124 142,124'/><line class='c-cizgi' x1='37' y1='96' x2='121' y2='96' stroke-dasharray='5 4'/><text class='c-yazi' x='79' y='33' font-size='13' text-anchor='middle'>A</text><text class='c-yazi' x='9' y='138' font-size='13' text-anchor='middle'>B</text><text class='c-yazi' x='149' y='138' font-size='13' text-anchor='middle'>C</text><text class='c-yazi' x='28' y='96' font-size='13' text-anchor='middle'>D</text><text class='c-yazi' x='131' y='96' font-size='13' text-anchor='middle'>E</text><text class='c-yazi' x='79' y='141' font-size='13' text-anchor='middle'>18 cm</text><polygon class='c-dolu' points='178,124 304,124 283,96 199,96'/><polygon class='c-dolu2' points='199,96 283,96 241,152'/><line class='c-cizgi' x1='178' y1='124' x2='304' y2='124' stroke-dasharray='5 4'/><text class='c-yazi' x='190' y='96' font-size='13' text-anchor='middle'>D</text><text class='c-yazi' x='293' y='96' font-size='13' text-anchor='middle'>E</text><text class='c-yazi' x='171' y='138' font-size='13' text-anchor='middle'>B</text><text class='c-yazi' x='311' y='138' font-size='13' text-anchor='middle'>C</text><text class='c-yazi' x='253' y='158' font-size='13' text-anchor='middle'>A</text><text class='c-yazi' x='79' y='178' font-size='13' text-anchor='middle'>Şekil I</text><text class='c-yazi' x='241' y='178' font-size='13' text-anchor='middle'>Şekil II</text></svg>",
+   "sik": [
+    "48",
+    "60",
+    "12",
+    "36"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Katlanan üçgenin tamamını iki kat saydı; [BC]'nin altına taşan uç tek katlıdır.",
+    "DBCE yamuğunun tamamını aldı; yamuğun sağ ve sol uçları örtülmüyor.",
+    "[BC]'nin altına taşan tek katlı ucun alanını buldu.",
+    null
+   ],
+   "ipucu": [
+    "Önce ADE ~ ABC benzerliğinden |DE|'yi bul.",
+    "Katlanan üçgenin [BC]'nin altına taşan ucu da ona benzer küçük bir üçgendir; yüksekliği 8 − 4 = 4 cm."
+   ],
+   "cozum": [
+    "ADE ~ ABC: {{8|12}} = {{|DE||18}}, |DE| = 12 cm",
+    "Katlanan üçgenin alanı: {{12 × 8|2}} = 48 cm²",
+    "[DE] ile [BC] arası 12 − 8 = 4 cm; taşan ucun yüksekliği 8 − 4 = 4 cm",
+    "Taşan uç da benzer: tabanı 12 × {{4|8}} = 6 cm, alanı {{6 × 4|2}} = 12 cm²",
+    "İki katlı bölge: 48 − 12 = 36 cm²"
+   ],
+   "sure": 150,
+   "kontrol": {
+    "ifade": "(()=>{const de=18*8/12,t=8-(12-8);return de*8/2-(de*t/8)*t/2})()",
+    "sonuc": 36
+   }
+  },
+  {
+   "id": "benzerlik-h03",
+   "basamak": 3,
+   "metin": "Güneşli bir günde yere dik duran 1 m'lik çubuğun gölgesi 2 m ölçülüyor. Aynı anda bir fidanın gölgesinin 6 m'si düz zemine, kalanı da karşıdaki dik duvara düşüyor. Duvardaki gölgenin boyu 1,2 m'dir. Şekil ölçekli değildir.",
+   "kok": "Fidanın boyu kaç metredir?",
+   "sekil": "<svg viewBox='0 0 320 185'><line class='c-cizgi' x1='14' y1='150' x2='310' y2='150'/><rect class='c-dolu3' x='228' y='40' width='14' height='110'/><line class='c-cizgi' x1='60' y1='150' x2='60' y2='32.4'/><circle class='c-dolu3' cx='60' cy='38.4' r='15'/><line class='c-vurgu' x1='60' y1='150' x2='228' y2='150'/><line class='c-vurgu' x1='228' y1='150' x2='228' y2='116.4'/><line class='c-ince' x1='60' y1='23.4' x2='228' y2='116.4' stroke-dasharray='5 4'/><text class='c-yazi' x='144' y='167' font-size='13' text-anchor='middle'>6 m</text><text class='c-yazi' x='248' y='138' font-size='13' text-anchor='start'>1,2 m</text><text class='c-yazi' x='248' y='60' font-size='12' text-anchor='start'>duvar</text><text class='c-yazi' x='50' y='100' font-size='12' text-anchor='end'>fidan</text></svg>",
+   "sik": [
+    "4,2",
+    "3",
+    "3,6",
+    "13,2"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Yalnız yerdeki 6 m'lik gölgeyi hesapladı; duvardaki 1,2 m'yi atladı.",
+    "Duvardaki gölgeyi yerdekine ekleyip 7,2'yi 2'ye böldü; dik duvardaki gölge, fidanın o kadarlık bölümüyle aynı boydadır.",
+    "Oranı ters kurdu; gölge boyun 2 katıdır, boy gölgenin 2 katı değil."
+   ],
+   "ipucu": [
+    "Duvar olmasaydı gölge yerde ne kadar uzardı? 1,2 m'lik yüksekliğin yerdeki karşılığını düşün.",
+    "Fidanı iki parçaya ayır: duvardaki gölge kadar olan alt parça ve 6 m'lik gölgeyi oluşturan üst parça."
+   ],
+   "cozum": [
+    "Çubukta boy, gölgenin yarısıdır.",
+    "Duvardaki gölgenin üst ucundan yere paralel çizince üstteki dik üçgen çubuğunkine benzer; yatay kenarı 6 m",
+    "Üst parça: 6 ÷ 2 = 3 m",
+    "Fidan: 3 + 1,2 = 4,2 m"
+   ],
+   "sure": 90,
+   "kontrol": {
+    "ifade": "Math.round((6*1/2+1.2)*10)/10",
+    "sonuc": 4.2
+   }
+  },
+  {
+   "id": "benzerlik-h04",
+   "basamak": 4,
+   "kok": "Birim karelere ayrılmış kâğıttaki yeşil üçgene aşağıdaki üçgenlerden hangisi benzerdir?",
+   "sekil": "<svg viewBox='0 0 320 126'><line class='c-ince' x1='28' y1='118' x2='28' y2='8'/><line class='c-ince' x1='50' y1='118' x2='50' y2='8'/><line class='c-ince' x1='72' y1='118' x2='72' y2='8'/><line class='c-ince' x1='94' y1='118' x2='94' y2='8'/><line class='c-ince' x1='116' y1='118' x2='116' y2='8'/><line class='c-ince' x1='138' y1='118' x2='138' y2='8'/><line class='c-ince' x1='160' y1='118' x2='160' y2='8'/><line class='c-ince' x1='182' y1='118' x2='182' y2='8'/><line class='c-ince' x1='204' y1='118' x2='204' y2='8'/><line class='c-ince' x1='226' y1='118' x2='226' y2='8'/><line class='c-ince' x1='248' y1='118' x2='248' y2='8'/><line class='c-ince' x1='270' y1='118' x2='270' y2='8'/><line class='c-ince' x1='292' y1='118' x2='292' y2='8'/><line class='c-ince' x1='28' y1='118' x2='292' y2='118'/><line class='c-ince' x1='28' y1='96' x2='292' y2='96'/><line class='c-ince' x1='28' y1='74' x2='292' y2='74'/><line class='c-ince' x1='28' y1='52' x2='292' y2='52'/><line class='c-ince' x1='28' y1='30' x2='292' y2='30'/><line class='c-ince' x1='28' y1='8' x2='292' y2='8'/><polygon class='c-dolu3' points='116,96 204,96 116,52'/></svg>",
+   "sik": [
+    "Dik kenarları 4 ve 6 birim olan dik üçgen",
+    "Tabanı 4, yüksekliği 2 birim olan ikizkenar üçgen",
+    "Eğik duran dik üçgen: dik köşeden 1 birim sağa ve 2 birim yukarı, 4 birim sağa ve 2 birim aşağı gidilerek çizilmiş",
+    "Eğik duran dik üçgen: dik köşeden 1 birim sağa ve 2 birim yukarı, 6 birim sola ve 3 birim yukarı gidilerek çizilmiş"
+   ],
+   "sikSekil": [
+    "<svg viewBox='0 0 320 126'><line class='c-ince' x1='28' y1='118' x2='28' y2='8'/><line class='c-ince' x1='50' y1='118' x2='50' y2='8'/><line class='c-ince' x1='72' y1='118' x2='72' y2='8'/><line class='c-ince' x1='94' y1='118' x2='94' y2='8'/><line class='c-ince' x1='116' y1='118' x2='116' y2='8'/><line class='c-ince' x1='138' y1='118' x2='138' y2='8'/><line class='c-ince' x1='160' y1='118' x2='160' y2='8'/><line class='c-ince' x1='182' y1='118' x2='182' y2='8'/><line class='c-ince' x1='204' y1='118' x2='204' y2='8'/><line class='c-ince' x1='226' y1='118' x2='226' y2='8'/><line class='c-ince' x1='248' y1='118' x2='248' y2='8'/><line class='c-ince' x1='270' y1='118' x2='270' y2='8'/><line class='c-ince' x1='292' y1='118' x2='292' y2='8'/><line class='c-ince' x1='28' y1='118' x2='292' y2='118'/><line class='c-ince' x1='28' y1='96' x2='292' y2='96'/><line class='c-ince' x1='28' y1='74' x2='292' y2='74'/><line class='c-ince' x1='28' y1='52' x2='292' y2='52'/><line class='c-ince' x1='28' y1='30' x2='292' y2='30'/><line class='c-ince' x1='28' y1='8' x2='292' y2='8'/><polygon class='c-dolu' points='94,118 226,118 94,30'/></svg>",
+    "<svg viewBox='0 0 320 126'><line class='c-ince' x1='28' y1='118' x2='28' y2='8'/><line class='c-ince' x1='50' y1='118' x2='50' y2='8'/><line class='c-ince' x1='72' y1='118' x2='72' y2='8'/><line class='c-ince' x1='94' y1='118' x2='94' y2='8'/><line class='c-ince' x1='116' y1='118' x2='116' y2='8'/><line class='c-ince' x1='138' y1='118' x2='138' y2='8'/><line class='c-ince' x1='160' y1='118' x2='160' y2='8'/><line class='c-ince' x1='182' y1='118' x2='182' y2='8'/><line class='c-ince' x1='204' y1='118' x2='204' y2='8'/><line class='c-ince' x1='226' y1='118' x2='226' y2='8'/><line class='c-ince' x1='248' y1='118' x2='248' y2='8'/><line class='c-ince' x1='270' y1='118' x2='270' y2='8'/><line class='c-ince' x1='292' y1='118' x2='292' y2='8'/><line class='c-ince' x1='28' y1='118' x2='292' y2='118'/><line class='c-ince' x1='28' y1='96' x2='292' y2='96'/><line class='c-ince' x1='28' y1='74' x2='292' y2='74'/><line class='c-ince' x1='28' y1='52' x2='292' y2='52'/><line class='c-ince' x1='28' y1='30' x2='292' y2='30'/><line class='c-ince' x1='28' y1='8' x2='292' y2='8'/><polygon class='c-dolu' points='116,96 204,96 160,52'/></svg>",
+    "<svg viewBox='0 0 320 126'><line class='c-ince' x1='28' y1='118' x2='28' y2='8'/><line class='c-ince' x1='50' y1='118' x2='50' y2='8'/><line class='c-ince' x1='72' y1='118' x2='72' y2='8'/><line class='c-ince' x1='94' y1='118' x2='94' y2='8'/><line class='c-ince' x1='116' y1='118' x2='116' y2='8'/><line class='c-ince' x1='138' y1='118' x2='138' y2='8'/><line class='c-ince' x1='160' y1='118' x2='160' y2='8'/><line class='c-ince' x1='182' y1='118' x2='182' y2='8'/><line class='c-ince' x1='204' y1='118' x2='204' y2='8'/><line class='c-ince' x1='226' y1='118' x2='226' y2='8'/><line class='c-ince' x1='248' y1='118' x2='248' y2='8'/><line class='c-ince' x1='270' y1='118' x2='270' y2='8'/><line class='c-ince' x1='292' y1='118' x2='292' y2='8'/><line class='c-ince' x1='28' y1='118' x2='292' y2='118'/><line class='c-ince' x1='28' y1='96' x2='292' y2='96'/><line class='c-ince' x1='28' y1='74' x2='292' y2='74'/><line class='c-ince' x1='28' y1='52' x2='292' y2='52'/><line class='c-ince' x1='28' y1='30' x2='292' y2='30'/><line class='c-ince' x1='28' y1='8' x2='292' y2='8'/><polygon class='c-dolu' points='116,74 138,30 204,118'/></svg>",
+    "<svg viewBox='0 0 320 126'><line class='c-ince' x1='28' y1='118' x2='28' y2='8'/><line class='c-ince' x1='50' y1='118' x2='50' y2='8'/><line class='c-ince' x1='72' y1='118' x2='72' y2='8'/><line class='c-ince' x1='94' y1='118' x2='94' y2='8'/><line class='c-ince' x1='116' y1='118' x2='116' y2='8'/><line class='c-ince' x1='138' y1='118' x2='138' y2='8'/><line class='c-ince' x1='160' y1='118' x2='160' y2='8'/><line class='c-ince' x1='182' y1='118' x2='182' y2='8'/><line class='c-ince' x1='204' y1='118' x2='204' y2='8'/><line class='c-ince' x1='226' y1='118' x2='226' y2='8'/><line class='c-ince' x1='248' y1='118' x2='248' y2='8'/><line class='c-ince' x1='270' y1='118' x2='270' y2='8'/><line class='c-ince' x1='292' y1='118' x2='292' y2='8'/><line class='c-ince' x1='28' y1='118' x2='292' y2='118'/><line class='c-ince' x1='28' y1='96' x2='292' y2='96'/><line class='c-ince' x1='28' y1='74' x2='292' y2='74'/><line class='c-ince' x1='28' y1='52' x2='292' y2='52'/><line class='c-ince' x1='28' y1='30' x2='292' y2='30'/><line class='c-ince' x1='28' y1='8' x2='292' y2='8'/><polygon class='c-dolu' points='204,96 226,52 72,30'/></svg>"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Yeşil üçgenin iki dik kenarına da 2 birim ekledi; benzerlikte fark değil oran korunur.",
+    "Taban, yükseklik ve alan aynı olduğu için benzer sandı; açıları farklı.",
+    null,
+    "Yalnız dik açıya baktı; burada dik kenarların oranı 3, yeşil üçgende 2."
+   ],
+   "ipucu": [
+    "Yeşil üçgenin dik kenarları 2 ve 4 birim. Dik kenarların oranı kaç?",
+    "Eğik duran üçgenlerde kenarları Pisagor bağıntısıyla bul, sonra uzun dik kenarı kısa dik kenara böl."
+   ],
+   "cozum": [
+    "Yeşil üçgende dik kenarlar 2 ve 4 birim, oranları 2",
+    "Dik kenarları 4 ve 6 olan: oran 1,5; benzer değil. İkizkenar üçgenin iki kenarı eşit; yeşilde eşit kenar yok.",
+    "Eğik üçgenlerden birinde dik kenarlar √{1² + 2²} = √{5} ve √{4² + 2²} = √{20} = 2√{5}, oran 2",
+    "Diğerinde √{5} ve √{6² + 3²} = √{45} = 3√{5}, oran 3",
+    "Dik açılı ve dik kenarlarının oranı 2 olan üçgen yeşile benzer."
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "[[[4,2],[5,4],[8,0]],[[3,0],[9,0],[3,4]],[[4,1],[8,1],[6,3]],[[8,1],[9,3],[2,4]]].map(p=>{const k=[[0,1],[1,2],[0,2]].map(([i,j])=>(p[i][0]-p[j][0])**2+(p[i][1]-p[j][1])**2).sort((a,b)=>a-b);return k[1]===4*k[0]&&k[2]===5*k[0]}).join()",
+    "sonuc": "true,false,false,false"
+   }
+  },
+  {
+   "id": "benzerlik-h05",
+   "basamak": 3,
+   "metin": "Bir belediye, yatayda 12 m yer kaplayan düz bir yaya rampası yapıyor. Rampanın en yüksek yeri yerden 3 m'dir. Rampa, alçak ucundan başlayarak yatayda her 2 m'de bir yere dik demir ayakla destekleniyor. Alçak uçta ayak yoktur, en yüksek yerde vardır.",
+   "kok": "Ayaklar için toplam kaç metre demir gerekir?",
+   "sekil": "<svg viewBox='0 0 320 140'><polygon class='c-dolu' points='24,100 276,100 276,34'/><line class='c-vurgu' x1='66' y1='100' x2='66' y2='89.5'/><line class='c-vurgu' x1='108' y1='100' x2='108' y2='79'/><line class='c-vurgu' x1='150' y1='100' x2='150' y2='68.5'/><line class='c-vurgu' x1='192' y1='100' x2='192' y2='58'/><line class='c-vurgu' x1='234' y1='100' x2='234' y2='47.5'/><line class='c-vurgu' x1='276' y1='100' x2='276' y2='37'/><text class='c-yazi' x='45' y='116' font-size='12' text-anchor='middle'>2 m</text><text class='c-yazi' x='87' y='116' font-size='12' text-anchor='middle'>2 m</text><text class='c-yazi' x='283' y='72' font-size='13' text-anchor='start'>3 m</text><line class='c-ince' x1='24' y1='122' x2='276' y2='122'/><line class='c-ince' x1='24' y1='118' x2='24' y2='126'/><line class='c-ince' x1='276' y1='118' x2='276' y2='126'/><text class='c-yazi' x='150' y='137' font-size='13' text-anchor='middle'>12 m</text></svg>",
+   "sik": [
+    "10,5",
+    "18",
+    "7,5",
+    "9"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Altı ayağın hepsini 3 m aldı; ayaklar alçak uca yaklaştıkça kısalır.",
+    "En yüksek yerdeki 3 m'lik ayağı saymadı.",
+    "Altı ayak yerine ortalama 1,5 m ile hesap yaptı; alçak uçta ayak olmadığı için ortalama 1,5'ten büyüktür."
+   ],
+   "ipucu": [
+    "Her ayak, rampanın alçak ucuyla birlikte büyük üçgene benzer bir dik üçgen oluşturur.",
+    "Alçak uçtan 2 m ötedeki ayak: 3 × {{2|12}} metre. Diğerleri bunun 2, 3, 4, 5, 6 katı."
+   ],
+   "cozum": [
+    "Benzerlikten: ayak boyu = 3 × {{yatay uzaklık|12}}",
+    "2 m'de 0,5 m; 4 m'de 1 m; 6 m'de 1,5 m",
+    "8 m'de 2 m; 10 m'de 2,5 m; 12 m'de 3 m",
+    "Toplam: 0,5 + 1 + 1,5 + 2 + 2,5 + 3 = 10,5 m"
+   ],
+   "sure": 85,
+   "kontrol": {
+    "ifade": "[2,4,6,8,10,12].reduce((t,x)=>t+3*x/12,0)",
+    "sonuc": 10.5
+   }
+  },
+  {
+   "id": "benzerlik-h06",
+   "basamak": 4,
+   "metin": "Bir atölyenin ön duvarının üst bölümü ikizkenar üçgen biçimindedir. Bu üçgenin tabanı 10 m, tabana ait yüksekliği 4 m'dir. Üçgenin içine, bir kenarı taban üzerinde olan dikdörtgen bir pencere yapılıyor. Pencerenin genişliği 4 m'dir ve üst iki köşesi üçgenin eşit kenarları üzerindedir.",
+   "kok": "Pencerenin alanı kaç metrekaredir?",
+   "sekil": "<svg viewBox='0 0 320 165'><polygon class='c-dolu' points='30,124 290,124 160,20'/><rect class='c-dolu2' x='108' y='61.6' width='104' height='62.4'/><text class='c-yazi' x='160' y='98' font-size='12' text-anchor='middle'>pencere</text><line class='c-ince' x1='108' y1='133' x2='212' y2='133'/><line class='c-ince' x1='108' y1='129' x2='108' y2='137'/><line class='c-ince' x1='212' y1='129' x2='212' y2='137'/><text class='c-yazi' x='160' y='148' font-size='13' text-anchor='middle'>4 m</text><text class='c-yazi' x='60' y='149' font-size='12' text-anchor='middle'>taban 10 m</text></svg>",
+   "sik": [
+    "6,4",
+    "16",
+    "9,6",
+    "8"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Pencerenin yüksekliği yerine, üstünde kalan küçük üçgenin yüksekliğini (1,6 m) kullandı.",
+    "Pencerenin yüksekliğini duvarınki kadar, 4 m aldı; üst köşeler üçgenin eğik kenarlarına değiyor.",
+    null,
+    "Pencerenin yüksekliğini 4 m'nin yarısı saydı; genişlik tabanın yarısı olmadığı için yükseklik de yarı değildir."
+   ],
+   "ipucu": [
+    "Pencerenin üstünde kalan küçük üçgen, büyük üçgene benzer.",
+    "Küçük üçgenin tabanı 4 m. Yüksekliğini bul, 4 m'den çıkar."
+   ],
+   "cozum": [
+    "Pencerenin üst kenarı tabana paraleldir; üstteki üçgen büyüğe benzer.",
+    "Benzerlik oranı: {{4|10}}",
+    "Üstteki üçgenin yüksekliği: 4 × {{4|10}} = 1,6 m",
+    "Pencerenin yüksekliği: 4 − 1,6 = 2,4 m",
+    "Alan: 4 × 2,4 = 9,6 m²"
+   ],
+   "sure": 120,
+   "kontrol": {
+    "ifade": "Math.round(4*(4-4*4/10)*10)/10",
+    "sonuc": 9.6
+   }
+  },
+  {
+   "id": "benzerlik-h07",
+   "basamak": 4,
+   "metin": "Yerden göz hizası 1,5 m olan Melis, 9 m yüksekliğindeki direkten 14 m uzakta duruyor. Arkadaşı, Melis ile direğin dibi arasındaki düz zemine küçük bir ayna koyuyor. Melis yerinden kımıldamadan direğin tepesini aynada görüyor. Işığın aynaya geliş ve aynadan ayrılış doğrularının yerle yaptığı açılar eşittir. Şekil ölçekli değildir.",
+   "kok": "Ayna direğin dibinden kaç metre uzaktadır?",
+   "sekil": "<svg viewBox='0 0 320 180'><line class='c-cizgi' x1='14' y1='140' x2='306' y2='140'/><line class='c-vurgu' x1='40' y1='140' x2='40' y2='98'/><line class='c-vurgu' x1='270' y1='140' x2='270' y2='32'/><line class='c-cizgi' x1='40' y1='98' x2='104.4' y2='140'/><line class='c-cizgi' x1='104.4' y1='140' x2='270' y2='32'/><line class='c-vurgu' x1='94.4' y1='143' x2='114.4' y2='143'/><text class='c-yazi' x='40' y='89' font-size='13' text-anchor='middle'>1,5 m</text><text class='c-yazi' x='270' y='23' font-size='13' text-anchor='middle'>9 m</text><text class='c-yazi' x='104.4' y='158' font-size='12' text-anchor='middle'>ayna</text><line class='c-ince' x1='40' y1='164' x2='270' y2='164'/><line class='c-ince' x1='40' y1='160' x2='40' y2='168'/><line class='c-ince' x1='270' y1='160' x2='270' y2='168'/><text class='c-yazi' x='155' y='179' font-size='13' text-anchor='middle'>14 m</text><path class='c-ince' d='M86.4 140 A18 18 0 0 1 89.3 130.2'/><path class='c-ince' d='M122.4 140 A18 18 0 0 0 119.5 130.2'/></svg>",
+   "sik": [
+    "2",
+    "12",
+    "7",
+    "10,75"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Aynanın Melis'e uzaklığını buldu; direğe uzaklığı soruluyor.",
+    null,
+    "Aynayı tam ortada sandı; boylar farklı olduğu için uzaklıklar da farklıdır.",
+    "Boylar arasındaki 7,5 m'lik farkı uzaklıkların farkı saydı; benzerlikte oran korunur, fark değil."
+   ],
+   "ipucu": [
+    "Ayna ile yer arasındaki açılar eşit, iki dik açı da var: iki dik üçgen benzerdir.",
+    "Direğin boyu göz hizasının kaç katı? Uzaklıklar da aynı oranda; toplamları 14 m."
+   ],
+   "cozum": [
+    "İki dik üçgenin ikişer açısı eşit, üçgenler benzerdir.",
+    "Boyların oranı: 9 ÷ 1,5 = 6",
+    "Ayna Melis'e x m uzaktaysa direğe 6x m uzaktadır.",
+    "x + 6x = 14, x = 2 m",
+    "Direğe uzaklık: 6 × 2 = 12 m"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "14*9/(9+1.5)",
+    "sonuc": 12
+   }
+  },
+  {
+   "id": "benzerlik-h08",
+   "basamak": 4,
+   "metin": "Karşılıklı iki dik duvarın arasına, B açısı dik ve |AB| = |BC| olan ABC üçgeni biçiminde bir raf levhası yerleştiriliyor. Levhanın B köşesi yere, A köşesi sol duvara, C köşesi sağ duvara değiyor. A noktası yerden 24 cm, C noktası yerden 10 cm yüksektedir.",
+   "kok": "Levhanın alanı kaç santimetrekaredir?",
+   "sekil": "<svg viewBox='0 0 320 195'><line class='c-cizgi' x1='68' y1='14' x2='68' y2='158'/><line class='c-cizgi' x1='251.6' y1='14' x2='251.6' y2='158'/><line class='c-cizgi' x1='48' y1='158' x2='271.6' y2='158'/><polygon class='c-dolu' points='68,28.4 122,158 251.6,104'/><polyline class='c-ince' points='117.8,147.8 127.9,143.6 132.2,153.8'/><text class='c-yazi' x='58' y='32.4' font-size='13' text-anchor='middle'>A</text><text class='c-yazi' x='122' y='175' font-size='13' text-anchor='middle'>B</text><text class='c-yazi' x='262.6' y='108' font-size='13' text-anchor='middle'>C</text><text class='c-yazi' x='59' y='103.2' font-size='13' text-anchor='end'>24 cm</text><text class='c-yazi' x='259.6' y='141' font-size='13' text-anchor='start'>10 cm</text></svg>",
+   "sik": [
+    "676",
+    "240",
+    "289",
+    "338"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "|AB| × |BC| çarpımını 2'ye bölmedi.",
+    "Levhanın alanı yerine, altında kalan iki eş dik üçgenin alanlarını topladı.",
+    "[AC]'yi duvarlar arasındaki 34 cm kadar sandı; [AC] eğik olduğu için daha uzundur.",
+    null
+   ],
+   "ipucu": [
+    "Levhanın solunda ve sağında, yer ve duvarlarla oluşan iki dik üçgene bak. Açıları nasıl eşleşiyor?",
+    "Hipotenüsleri de eşit (|AB| = |BC|), yani üçgenler eş. Soldaki üçgenin yatay kenarı 10 cm olur."
+   ],
+   "cozum": [
+    "B'deki üç açı 180° eder ve ortadaki 90°'dir; bu yüzden iki yandaki dik üçgenlerin açıları aynıdır.",
+    "|AB| = |BC| olduğundan bu iki dik üçgen eştir.",
+    "Soldaki üçgenin dik kenarları 24 cm ve 10 cm olur.",
+    "|AB|² = 24² + 10² = 676, |AB| = 26 cm",
+    "Levhanın alanı: {{26 × 26|2}} = 338 cm²"
+   ],
+   "sure": 150,
+   "kontrol": {
+    "ifade": "(24**2+10**2)/2",
+    "sonuc": 338
+   }
+  },
+  {
+   "id": "benzerlik-h09",
+   "basamak": 3,
+   "metin": "Okul şenliği için ipe üç flama asılıyor. Flamaların hepsi birbirine benzer ikizkenar üçgendir. Birinci flamanın ipe gelen kenarı 18 cm, diğer iki kenarı 27'şer cm'dir. İkinci flamanın ipe gelen kenarı 12 cm'dir. Üçüncünün ikinciye benzerlik oranı, ikincinin birinciye benzerlik oranına eşittir. Her flamanın bütün çevresine şerit dikilecektir.",
+   "kok": "Üç flama için toplam kaç santimetre şerit gerekir?",
+   "sekil": "<svg viewBox='0 0 320 162'><line class='c-cizgi' x1='8' y1='26' x2='312' y2='26'/><polygon class='c-dolu' points='18.4,26 97.6,26 58,138'/><text class='c-yazi' x='58' y='18' font-size='13' text-anchor='middle'>18 cm</text><polygon class='c-dolu2' points='133.6,26 186.4,26 160,100.7'/><text class='c-yazi' x='160' y='18' font-size='13' text-anchor='middle'>12 cm</text><polygon class='c-dolu3' points='227.4,26 262.6,26 245,75.8'/><text class='c-yazi' x='85' y='96' font-size='13' text-anchor='start'>27 cm</text><text class='c-yazi' x='58' y='152' font-size='12' text-anchor='middle'>1. flama</text><text class='c-yazi' x='160' y='115' font-size='12' text-anchor='middle'>2. flama</text><text class='c-yazi' x='245' y='95' font-size='12' text-anchor='middle'>3. flama</text></svg>",
+   "sik": [
+    "162",
+    "152",
+    "120",
+    "144"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Her flamada kenarları 6'şar cm kısalttı; benzerlikte kenarlar aynı sayıyla çarpılır, aynı sayı çıkarılmaz.",
+    null,
+    "Yalnız ilk iki flamanın çevresini topladı.",
+    "Üç flamayı da ortadaki kadar saydı; küçülme oranla olduğu için çevrelerin ortalaması ikincininki değildir."
+   ],
+   "ipucu": [
+    "İkinci flamanın birinciye benzerlik oranını ipe gelen kenarlardan bul.",
+    "Oran {{2|3}}. Çevreler de aynı oranda küçülür."
+   ],
+   "cozum": [
+    "Oran: {{12|18}} = {{2|3}}",
+    "1. çevre: 18 + 27 + 27 = 72 cm",
+    "2. çevre: 72 × {{2|3}} = 48 cm",
+    "3. çevre: 48 × {{2|3}} = 32 cm",
+    "Toplam: 72 + 48 + 32 = 152 cm"
+   ],
+   "sure": 90,
+   "kontrol": {
+    "ifade": "(18+2*27)*(1+12/18+(12/18)**2)",
+    "sonuc": 152
+   }
+  },
+  {
+   "id": "benzerlik-h10",
+   "basamak": 4,
+   "metin": "Düz bir zeminde aralarında 9 m bulunan iki dik direk vardır. [AB] direği 6 m, [CD] direği 3 m yüksekliğindedir. Her direğin tepesinden diğerinin dibine gergin birer ip bağlanıyor. İplerin kesiştiği K noktasına bir lamba asılacaktır. Lambanın ve ipin kalınlığı önemsizdir.",
+   "kok": "K noktası yerden kaç metre yüksektedir?",
+   "sekil": "<svg viewBox='0 0 320 188'><line class='c-cizgi' x1='30' y1='152' x2='290' y2='152'/><line class='c-vurgu' x1='60' y1='20' x2='60' y2='152'/><line class='c-vurgu' x1='258' y1='86' x2='258' y2='152'/><line class='c-cizgi' x1='60' y1='20' x2='258' y2='152'/><line class='c-cizgi' x1='60' y1='152' x2='258' y2='86'/><line class='c-ince' x1='192' y1='108' x2='192' y2='152' stroke-dasharray='5 4'/><circle class='c-yazi' cx='192' cy='108' r='3'/><text class='c-yazi' x='51' y='86' font-size='13' text-anchor='end'>6 m</text><text class='c-yazi' x='267' y='123' font-size='13' text-anchor='start'>3 m</text><text class='c-yazi' x='60' y='13' font-size='13' text-anchor='middle'>A</text><text class='c-yazi' x='50' y='167' font-size='13' text-anchor='middle'>B</text><text class='c-yazi' x='258' y='78' font-size='13' text-anchor='middle'>C</text><text class='c-yazi' x='268' y='167' font-size='13' text-anchor='middle'>D</text><text class='c-yazi' x='192' y='99' font-size='13' text-anchor='middle'>K</text><line class='c-ince' x1='60' y1='162' x2='258' y2='162'/><line class='c-ince' x1='60' y1='158' x2='60' y2='166'/><line class='c-ince' x1='258' y1='158' x2='258' y2='166'/><text class='c-yazi' x='159' y='177' font-size='13' text-anchor='middle'>9 m</text></svg>",
+   "sik": [
+    "4,5",
+    "4",
+    "2",
+    "1,5"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Direk boylarının ortalamasını aldı; ipler tepeden tepeye değil, tepeden dibe gidiyor.",
+    "K'nin D'ye uzaklığı yerine B'ye uzaklığını (6 m) kullandı; [AD] ipiyle çalışırken yatay uzaklık D'den ölçülür.",
+    null,
+    "K'yi iplerin orta noktası sandı ve kısa direğin yarısını aldı; direkler farklı boyda olunca kesişme ortada olmaz."
+   ],
+   "ipucu": [
+    "Direkler birbirine paralel. ABK ve DCK üçgenleri arasında nasıl bir ilişki var?",
+    "Oran 6 : 3 = 2 : 1. Yatayda K, B'den 6 m, D'den 3 m uzakta kalır. Sonra DAB üçgenine bak."
+   ],
+   "cozum": [
+    "[AB] // [CD] olduğundan ABK ~ DCK, oran {{6|3}} = 2",
+    "Bu yüzden K, uzun direğe yatayda kısa direğin 2 katı uzaklıktadır: 6 m ve 3 m",
+    "K'den yere inen dikme ile D köşesi, DAB üçgenine benzer bir üçgen oluşturur.",
+    "{{h|6}} = {{3|9}}, h = 2 m"
+   ],
+   "sure": 140,
+   "kontrol": {
+    "ifade": "6*(9*3/(6+3))/9",
+    "sonuc": 2
+   }
+  },
+  {
+   "id": "benzerlik-h11",
+   "basamak": 4,
+   "metin": "Karanlık bir odada nokta kabul edilen bir lamba, duvardan 120 cm uzaktadır. Kenarı 20 cm olan kare karton, duvara paralel olarak lambanın 40 cm önünde tutuluyor. Karton duvara kare biçiminde bir gölge düşürüyor. Şekilde düzeneğin yandan görünüşü vardır. Sonra karton, duvara paralel kalarak duvara doğru 20 cm yaklaştırılıyor.",
+   "kok": "Gölgenin alanı kaç santimetrekare azalır?",
+   "sekil": "<svg viewBox='0 0 320 180'><line class='c-cizgi' x1='276' y1='8' x2='276' y2='152'/><line class='c-ince' x1='36' y1='80' x2='276' y2='20' stroke-dasharray='5 4'/><line class='c-ince' x1='36' y1='80' x2='276' y2='140' stroke-dasharray='5 4'/><line class='c-vurgu' x1='276' y1='20' x2='276' y2='140'/><line class='c-cizgi' x1='116' y1='60' x2='116' y2='100'/><circle class='c-dolu2' cx='36' cy='80' r='6'/><text class='c-yazi' x='34' y='66' font-size='12' text-anchor='middle'>lamba</text><text class='c-yazi' x='116' y='50' font-size='12' text-anchor='middle'>karton</text><text class='c-yazi' x='284' y='84' font-size='12' text-anchor='start'>gölge</text><text class='c-yazi' x='262' y='20' font-size='12' text-anchor='end'>duvar</text><line class='c-ince' x1='36' y1='114' x2='116' y2='114'/><line class='c-ince' x1='36' y1='110' x2='36' y2='118'/><line class='c-ince' x1='116' y1='110' x2='116' y2='118'/><text class='c-yazi' x='76' y='129' font-size='13' text-anchor='middle'>40 cm</text><line class='c-ince' x1='36' y1='168' x2='276' y2='168'/><line class='c-ince' x1='36' y1='164' x2='36' y2='172'/><line class='c-ince' x1='276' y1='164' x2='276' y2='172'/><text class='c-yazi' x='156' y='162' font-size='13' text-anchor='middle'>120 cm</text></svg>",
+   "sik": [
+    "2000",
+    "1600",
+    "400",
+    "3600"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Karton yaklaştırıldıktan sonraki gölgenin alanını buldu; azalma soruluyor.",
+    "Gölgenin kenarı 20 cm kısaldı diye 20 × 20 aldı; alanların farkı, kenar farkının karesi değildir.",
+    "Başlangıçtaki gölgenin alanını yazdı; ikinci durumu çıkarmadı."
+   ],
+   "ipucu": [
+    "Yandan bakınca karton ve gölge, tepesi lambada olan iki benzer üçgenin tabanlarıdır.",
+    "Gölge kenarı = 20 × {{120|kartonun lambaya uzaklığı}}. Uzaklık önce 40, sonra 60 cm."
+   ],
+   "cozum": [
+    "İlk durum: gölgenin kenarı 20 × {{120|40}} = 60 cm, alanı 3600 cm²",
+    "Karton 20 cm uzaklaşınca lambaya uzaklığı 60 cm olur.",
+    "İkinci durum: kenar 20 × {{120|60}} = 40 cm, alan 1600 cm²",
+    "Azalma: 3600 − 1600 = 2000 cm²"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "(20*120/40)**2-(20*120/(40+20))**2",
+    "sonuc": 2000
+   }
+  },
+  {
+   "id": "benzerlik-h12",
+   "basamak": 4,
+   "metin": "Yandan görünüşü dik üçgen olan bir kapı kaması 16 cm uzunluğundadır ve kalın ucunun yüksekliği 4 cm'dir. Kama, ince ucundan başlayarak düz zeminde bir kapının altına itiliyor. Kamanın 12 cm'lik bölümü kapının ön yüzünün gerisine geçince kama kapıya sıkışıp duruyor. Aynı kama, altındaki boşluk 0,5 cm daha dar olan ikinci bir kapıda da sıkışana kadar itiliyor.",
+   "kok": "İkinci kapıda kamanın kaç santimetrelik bölümü dışarıda kalır?",
+   "sekil": "<svg viewBox='0 0 320 155'><line class='c-cizgi' x1='8' y1='112' x2='312' y2='112'/><polygon class='c-dolu2' points='244,112 20,112 20,56'/><rect class='c-dolu3' x='76' y='20' width='186' height='50'/><text class='c-yazi' x='166' y='50' font-size='13' text-anchor='middle'>kapı</text><line class='c-ince' x1='76' y1='122' x2='244' y2='122'/><line class='c-ince' x1='76' y1='118' x2='76' y2='126'/><line class='c-ince' x1='244' y1='118' x2='244' y2='126'/><text class='c-yazi' x='160' y='137' font-size='13' text-anchor='middle'>12 cm</text><text class='c-yazi' x='36' y='48' font-size='12' text-anchor='middle'>4 cm</text></svg>",
+   "sik": [
+    "10",
+    "4,5",
+    "4",
+    "6"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Kapının altına giren bölümü buldu; dışarıda kalan bölüm soruluyor.",
+    "Boşluk 0,5 cm daralınca kamanın da 0,5 cm daha az gireceğini düşündü; uzunluk, yüksekliğin 4 katı hızla değişir.",
+    "Birinci kapıda dışarıda kalan bölümü yazdı.",
+    null
+   ],
+   "ipucu": [
+    "Kapının altına giren parça, kamanın tamamına benzer bir dik üçgendir.",
+    "Birinci kapının altındaki boşluk 12 × {{4|16}} cm. İkincide boşluk 0,5 cm daha az."
+   ],
+   "cozum": [
+    "Birinci boşluk: {{b|4}} = {{12|16}}, b = 3 cm",
+    "İkinci boşluk: 3 − 0,5 = 2,5 cm",
+    "Giren bölüm: {{2,5|4}} = {{x|16}}, x = 10 cm",
+    "Dışarıda kalan: 16 − 10 = 6 cm"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "16-(12*4/16-0.5)*16/4",
+    "sonuc": 6
+   }
+  }
+ ]
+}

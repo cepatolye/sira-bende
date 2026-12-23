@@ -1,0 +1,444 @@
+{
+ "konu": "donusum",
+ "sorular": [
+  {
+   "id": "donusum-h01",
+   "basamak": 3,
+   "metin": "Bir bulmaca oyununda sarı parça, alttaki mavi blokların arasındaki boşluğa tam oturtulacaktır. Parça kendiliğinden her saniye 1 birim aşağı öteleniyor. Oyuncu sağ ok tuşuna her bastığında parça 1 birim sağa öteleniyor. Parça döndürülemiyor. Şekil, oyunun başladığı anı gösteriyor.",
+   "kok": "Parçanın boşluğa tam oturması için oyuncu tuşa kaç kez basmalı ve parça başlangıçtan kaç saniye sonra yerine oturur?",
+   "sekil": "<svg viewBox='0 0 320 236'><rect class='c-dolu' x='43' y='192' width='18' height='18'/><rect class='c-dolu' x='43' y='210' width='18' height='18'/><rect class='c-dolu' x='61' y='192' width='18' height='18'/><rect class='c-dolu' x='61' y='210' width='18' height='18'/><rect class='c-dolu' x='79' y='192' width='18' height='18'/><rect class='c-dolu' x='79' y='210' width='18' height='18'/><rect class='c-dolu' x='97' y='192' width='18' height='18'/><rect class='c-dolu' x='97' y='210' width='18' height='18'/><rect class='c-dolu' x='115' y='192' width='18' height='18'/><rect class='c-dolu' x='115' y='210' width='18' height='18'/><rect class='c-dolu' x='133' y='192' width='18' height='18'/><rect class='c-dolu' x='133' y='210' width='18' height='18'/><rect class='c-dolu' x='151' y='192' width='18' height='18'/><rect class='c-dolu' x='151' y='210' width='18' height='18'/><rect class='c-dolu' x='169' y='210' width='18' height='18'/><rect class='c-dolu' x='187' y='210' width='18' height='18'/><rect class='c-dolu' x='223' y='192' width='18' height='18'/><rect class='c-dolu' x='223' y='210' width='18' height='18'/><rect class='c-dolu' x='241' y='192' width='18' height='18'/><rect class='c-dolu' x='241' y='210' width='18' height='18'/><rect class='c-dolu' x='259' y='192' width='18' height='18'/><rect class='c-dolu' x='259' y='210' width='18' height='18'/><rect class='c-dolu2' x='61' y='30' width='18' height='18'/><rect class='c-dolu2' x='79' y='30' width='18' height='18'/><rect class='c-dolu2' x='97' y='30' width='18' height='18'/><rect class='c-dolu2' x='97' y='48' width='18' height='18'/><line class='c-ince' x1='43' y1='12' x2='43' y2='228'/><line class='c-ince' x1='61' y1='12' x2='61' y2='228'/><line class='c-ince' x1='79' y1='12' x2='79' y2='228'/><line class='c-ince' x1='97' y1='12' x2='97' y2='228'/><line class='c-ince' x1='115' y1='12' x2='115' y2='228'/><line class='c-ince' x1='133' y1='12' x2='133' y2='228'/><line class='c-ince' x1='151' y1='12' x2='151' y2='228'/><line class='c-ince' x1='169' y1='12' x2='169' y2='228'/><line class='c-ince' x1='187' y1='12' x2='187' y2='228'/><line class='c-ince' x1='205' y1='12' x2='205' y2='228'/><line class='c-ince' x1='223' y1='12' x2='223' y2='228'/><line class='c-ince' x1='241' y1='12' x2='241' y2='228'/><line class='c-ince' x1='259' y1='12' x2='259' y2='228'/><line class='c-ince' x1='277' y1='12' x2='277' y2='228'/><line class='c-ince' x1='43' y1='12' x2='277' y2='12'/><line class='c-ince' x1='43' y1='30' x2='277' y2='30'/><line class='c-ince' x1='43' y1='48' x2='277' y2='48'/><line class='c-ince' x1='43' y1='66' x2='277' y2='66'/><line class='c-ince' x1='43' y1='84' x2='277' y2='84'/><line class='c-ince' x1='43' y1='102' x2='277' y2='102'/><line class='c-ince' x1='43' y1='120' x2='277' y2='120'/><line class='c-ince' x1='43' y1='138' x2='277' y2='138'/><line class='c-ince' x1='43' y1='156' x2='277' y2='156'/><line class='c-ince' x1='43' y1='174' x2='277' y2='174'/><line class='c-ince' x1='43' y1='192' x2='277' y2='192'/><line class='c-ince' x1='43' y1='210' x2='277' y2='210'/><line class='c-ince' x1='43' y1='228' x2='277' y2='228'/></svg>",
+   "sik": [
+    "3 kez, 7 saniye",
+    "6 kez, 9 saniye",
+    "9 kez, 6 saniye",
+    "6 kez, 8 saniye"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Parça ile boşluk arasındaki kareleri saydın. Öteleme, aynı köşeler arasında ölçülür.",
+    null,
+    "Sağa ve aşağı gidişin yerini karıştırdın.",
+    "Sağa gidiş doğru; aşağı giderken parçanın bir alt satırda durduğunu sandın."
+   ],
+   "ipucu": [
+    "Parçanın bir karesini seç, boşlukta onun yerine gelecek kareyi bul.",
+    "Sol uçtaki kareden boşluğun sol uçtaki karesine kaç sağa, kaç aşağı gidiliyor?"
+   ],
+   "cozum": [
+    "Parçanın sol karesi 2. sütun, 2. satırda",
+    "Boşluğun sol karesi 8. sütun, 11. satırda",
+    "Sağa 8 − 2 = 6 birim: 6 kez basmalı",
+    "Aşağı 11 − 2 = 9 birim: 9 saniye"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "(8-2)+' kez, '+(11-2)+' saniye'",
+    "sonuc": "6 kez, 9 saniye"
+   }
+  },
+  {
+   "id": "donusum-h02",
+   "basamak": 3,
+   "metin": "Eni 24 cm olan dikdörtgen kâğıt, Şekil I'deki kat izinden sol yarısı sağ yarısının üstüne gelecek biçimde ortadan katlanıyor. Katlı kâğıda, iki katı da delen K ve L delikleri açılıyor. Delikler aynı yüksekliktedir. K'nın kat yerine uzaklığı 3 cm, L'nin kat yerine uzaklığı 8 cm'dir. Sonra kâğıt açılıyor. Delikler birer nokta kabul edilecektir.",
+   "kok": "Açılan kâğıtta soldan birinci delik ile soldan üçüncü delik arasındaki uzaklık kaç santimetredir?",
+   "sekil": "<svg viewBox='0 0 320 196'><rect class='c-dolu' x='10' y='30' width='172.8' height='100'/><rect class='c-dolu' x='212' y='30' width='86.4' height='100'/><line class='c-ince' x1='96.4' y1='24' x2='96.4' y2='136'/><line class='c-cizgi' x1='10' y1='146' x2='182.8' y2='146'/><polyline class='c-cizgi' points='176.7,149.4 182.8,146 176.7,142.6'/><polyline class='c-cizgi' points='16.1,142.6 10,146 16.1,149.4'/><line class='c-vurgu' x1='212' y1='30' x2='212' y2='130'/><circle class='c-cizgi' cx='233.6' cy='80' r='4'/><circle class='c-cizgi' cx='269.6' cy='80' r='4'/><text class='c-yazi' x='96.4' y='162' font-size='12' text-anchor='middle'>24 cm</text><text class='c-yazi' x='96.4' y='186' font-size='12' text-anchor='middle'>Şekil I</text><text class='c-yazi' x='96.4' y='19' font-size='12' text-anchor='middle'>kat izi</text><text class='c-yazi' x='216' y='19' font-size='12' text-anchor='middle'>kat yeri</text><text class='c-yazi' x='233.6' y='102' font-size='13' text-anchor='middle'>K</text><text class='c-yazi' x='269.6' y='102' font-size='13' text-anchor='middle'>L</text><text class='c-yazi' x='255.2' y='186' font-size='12' text-anchor='middle'>Şekil II</text></svg>",
+   "sik": [
+    "5",
+    "16",
+    "6",
+    "11"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Kat izinin aynı yanındaki iki deliğe baktın: 8 − 3. Soldan üçüncü delik öbür yanda.",
+    "Birinci ile dördüncü delik arasını buldun: 8 + 8.",
+    "İkinci ile üçüncü delik arasını buldun: 3 + 3.",
+    null
+   ],
+   "ipucu": [
+    "Her delik kat izinin öbür yanında, aynı uzaklıkta bir delik daha bırakır.",
+    "Dört deliği soldan sağa yaz: kat izine uzaklıkları 8, 3, 3, 8."
+   ],
+   "cozum": [
+    "Kat izinin solunda 8 cm ve 3 cm, sağında 3 cm ve 8 cm uzakta delik var.",
+    "Soldan birinci: 8 cm solda. Soldan üçüncü: 3 cm sağda.",
+    "8 + 3 = 11 cm"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "(()=>{const d=[3,8,-3,-8].sort((a,b)=>a-b);return d[2]-d[0]})()",
+    "sonuc": 11
+   }
+  },
+  {
+   "id": "donusum-h03",
+   "basamak": 3,
+   "metin": "Ece, bir çizim programında P noktasını işaretliyor. Program P'yi önce y eksenine göre yansıtıyor, sonra çıkan noktayı 8 birim sağa öteliyor. Ece, noktanın tam başladığı yere, yani P'nin üzerine döndüğünü görüyor. P'nin ordinatı 3'tür.",
+   "kok": "P noktası aşağıdakilerden hangisidir?",
+   "sik": [
+    "(4, 3)",
+    "(−4, 3)",
+    "(8, 3)",
+    "(0, 3)"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "İşareti ters aldın: (−4, 3) → (4, 3) → (12, 3) olur, başa dönmez.",
+    "8 birim, yansımayla öteleme arasındaki yolun tamamı; nokta eksene bunun yarısı kadar uzaktır.",
+    "Bu nokta yansımada yerinde kalır ama öteleme onu (8, 3) noktasına götürür."
+   ],
+   "ipucu": [
+    "P'nin apsisi a olsun. Yansıyınca apsis ne olur?",
+    "−a + 8 = a denklemini çöz."
+   ],
+   "cozum": [
+    "P(a, 3) → yansıma → (−a, 3)",
+    "8 sağa → (−a + 8, 3)",
+    "−a + 8 = a → a = 4",
+    "P(4, 3). Kontrol: (4, 3) → (−4, 3) → (4, 3)"
+   ],
+   "sure": 75,
+   "kontrol": {
+    "ifade": "'('+aralik(-20,20).find(a=>-a+8===a)+', 3)'",
+    "sonuc": "(4, 3)"
+   }
+  },
+  {
+   "id": "donusum-h04",
+   "basamak": 4,
+   "metin": "Kare biçimindeki bir kâğıt önce sağ yarısı sol yarısının üstüne gelecek biçimde, sonra alt yarısı üst yarısının üstüne gelecek biçimde katlanıyor (1 ve 2). Dört kat olan kâğıttan 3 numaralı şekildeki sarı üçgen bölge kesilip çıkarılıyor. Kâğıt bütünüyle açılıyor.",
+   "kok": "Açılan kâğıdın görünümü hangisidir? (Sarı bölgeler kesilen yerlerdir.)",
+   "sekil": "<svg viewBox='0 0 320 162'><rect class='c-dolu' x='8' y='24' width='104' height='104'/><rect class='c-dolu' x='136' y='24' width='52' height='104'/><rect class='c-dolu' x='222' y='24' width='80' height='80'/><line class='c-ince' x1='222' y1='24' x2='222' y2='104'/><line class='c-ince' x1='242' y1='24' x2='242' y2='104'/><line class='c-ince' x1='262' y1='24' x2='262' y2='104'/><line class='c-ince' x1='282' y1='24' x2='282' y2='104'/><line class='c-ince' x1='302' y1='24' x2='302' y2='104'/><line class='c-ince' x1='222' y1='24' x2='302' y2='24'/><line class='c-ince' x1='222' y1='44' x2='302' y2='44'/><line class='c-ince' x1='222' y1='64' x2='302' y2='64'/><line class='c-ince' x1='222' y1='84' x2='302' y2='84'/><line class='c-ince' x1='222' y1='104' x2='302' y2='104'/><line class='c-ince' x1='60' y1='24' x2='60' y2='128'/><line class='c-cizgi' x1='93.8' y1='60' x2='28.8' y2='60'/><polyline class='c-cizgi' points='34.9,56.6 28.8,60 34.9,63.4'/><line class='c-ince' x1='136' y1='76' x2='188' y2='76'/><line class='c-cizgi' x1='162' y1='109.8' x2='162' y2='44.8'/><polyline class='c-cizgi' points='165.4,50.9 162,44.8 158.6,50.9'/><polygon class='c-dolu2' points='242,44 282,44 242,64'/><text class='c-yazi' x='60' y='150' font-size='12' text-anchor='middle'>1</text><text class='c-yazi' x='162' y='150' font-size='12' text-anchor='middle'>2</text><text class='c-yazi' x='262' y='150' font-size='12' text-anchor='middle'>3 (büyütülmüş)</text></svg>",
+   "sik": [
+    "Dört üçgenin dördü de aynı duruşta",
+    "Sağdakiler soldakilerin yansıması, alttakiler üsttekilerle aynı duruşta",
+    "Dört üçgen hem dikey hem yatay kat izine göre birbirinin yansıması",
+    "Alttakiler üsttekilerin yansıması, sağdakiler soldakilerle aynı duruşta"
+   ],
+   "sikSekil": [
+    "<svg viewBox='0 0 320 172'><rect class='c-dolu' x='88' y='14' width='144' height='144'/><line class='c-ince' x1='88' y1='14' x2='88' y2='158'/><line class='c-ince' x1='106' y1='14' x2='106' y2='158'/><line class='c-ince' x1='124' y1='14' x2='124' y2='158'/><line class='c-ince' x1='142' y1='14' x2='142' y2='158'/><line class='c-ince' x1='160' y1='14' x2='160' y2='158'/><line class='c-ince' x1='178' y1='14' x2='178' y2='158'/><line class='c-ince' x1='196' y1='14' x2='196' y2='158'/><line class='c-ince' x1='214' y1='14' x2='214' y2='158'/><line class='c-ince' x1='232' y1='14' x2='232' y2='158'/><line class='c-ince' x1='88' y1='14' x2='232' y2='14'/><line class='c-ince' x1='88' y1='32' x2='232' y2='32'/><line class='c-ince' x1='88' y1='50' x2='232' y2='50'/><line class='c-ince' x1='88' y1='68' x2='232' y2='68'/><line class='c-ince' x1='88' y1='86' x2='232' y2='86'/><line class='c-ince' x1='88' y1='104' x2='232' y2='104'/><line class='c-ince' x1='88' y1='122' x2='232' y2='122'/><line class='c-ince' x1='88' y1='140' x2='232' y2='140'/><line class='c-ince' x1='88' y1='158' x2='232' y2='158'/><polygon class='c-dolu2' points='106,32 142,32 106,50'/><polygon class='c-dolu2' points='178,32 214,32 178,50'/><polygon class='c-dolu2' points='106,104 142,104 106,122'/><polygon class='c-dolu2' points='178,104 214,104 178,122'/><polygon class='c-cizgi' points='88,14 232,14 232,158 88,158'/></svg>",
+    "<svg viewBox='0 0 320 172'><rect class='c-dolu' x='88' y='14' width='144' height='144'/><line class='c-ince' x1='88' y1='14' x2='88' y2='158'/><line class='c-ince' x1='106' y1='14' x2='106' y2='158'/><line class='c-ince' x1='124' y1='14' x2='124' y2='158'/><line class='c-ince' x1='142' y1='14' x2='142' y2='158'/><line class='c-ince' x1='160' y1='14' x2='160' y2='158'/><line class='c-ince' x1='178' y1='14' x2='178' y2='158'/><line class='c-ince' x1='196' y1='14' x2='196' y2='158'/><line class='c-ince' x1='214' y1='14' x2='214' y2='158'/><line class='c-ince' x1='232' y1='14' x2='232' y2='158'/><line class='c-ince' x1='88' y1='14' x2='232' y2='14'/><line class='c-ince' x1='88' y1='32' x2='232' y2='32'/><line class='c-ince' x1='88' y1='50' x2='232' y2='50'/><line class='c-ince' x1='88' y1='68' x2='232' y2='68'/><line class='c-ince' x1='88' y1='86' x2='232' y2='86'/><line class='c-ince' x1='88' y1='104' x2='232' y2='104'/><line class='c-ince' x1='88' y1='122' x2='232' y2='122'/><line class='c-ince' x1='88' y1='140' x2='232' y2='140'/><line class='c-ince' x1='88' y1='158' x2='232' y2='158'/><polygon class='c-dolu2' points='106,32 142,32 106,50'/><polygon class='c-dolu2' points='214,32 178,32 214,50'/><polygon class='c-dolu2' points='106,104 142,104 106,122'/><polygon class='c-dolu2' points='214,104 178,104 214,122'/><polygon class='c-cizgi' points='88,14 232,14 232,158 88,158'/></svg>",
+    "<svg viewBox='0 0 320 172'><rect class='c-dolu' x='88' y='14' width='144' height='144'/><line class='c-ince' x1='88' y1='14' x2='88' y2='158'/><line class='c-ince' x1='106' y1='14' x2='106' y2='158'/><line class='c-ince' x1='124' y1='14' x2='124' y2='158'/><line class='c-ince' x1='142' y1='14' x2='142' y2='158'/><line class='c-ince' x1='160' y1='14' x2='160' y2='158'/><line class='c-ince' x1='178' y1='14' x2='178' y2='158'/><line class='c-ince' x1='196' y1='14' x2='196' y2='158'/><line class='c-ince' x1='214' y1='14' x2='214' y2='158'/><line class='c-ince' x1='232' y1='14' x2='232' y2='158'/><line class='c-ince' x1='88' y1='14' x2='232' y2='14'/><line class='c-ince' x1='88' y1='32' x2='232' y2='32'/><line class='c-ince' x1='88' y1='50' x2='232' y2='50'/><line class='c-ince' x1='88' y1='68' x2='232' y2='68'/><line class='c-ince' x1='88' y1='86' x2='232' y2='86'/><line class='c-ince' x1='88' y1='104' x2='232' y2='104'/><line class='c-ince' x1='88' y1='122' x2='232' y2='122'/><line class='c-ince' x1='88' y1='140' x2='232' y2='140'/><line class='c-ince' x1='88' y1='158' x2='232' y2='158'/><polygon class='c-dolu2' points='106,32 142,32 106,50'/><polygon class='c-dolu2' points='214,32 178,32 214,50'/><polygon class='c-dolu2' points='106,140 142,140 106,122'/><polygon class='c-dolu2' points='214,140 178,140 214,122'/><polygon class='c-cizgi' points='88,14 232,14 232,158 88,158'/></svg>",
+    "<svg viewBox='0 0 320 172'><rect class='c-dolu' x='88' y='14' width='144' height='144'/><line class='c-ince' x1='88' y1='14' x2='88' y2='158'/><line class='c-ince' x1='106' y1='14' x2='106' y2='158'/><line class='c-ince' x1='124' y1='14' x2='124' y2='158'/><line class='c-ince' x1='142' y1='14' x2='142' y2='158'/><line class='c-ince' x1='160' y1='14' x2='160' y2='158'/><line class='c-ince' x1='178' y1='14' x2='178' y2='158'/><line class='c-ince' x1='196' y1='14' x2='196' y2='158'/><line class='c-ince' x1='214' y1='14' x2='214' y2='158'/><line class='c-ince' x1='232' y1='14' x2='232' y2='158'/><line class='c-ince' x1='88' y1='14' x2='232' y2='14'/><line class='c-ince' x1='88' y1='32' x2='232' y2='32'/><line class='c-ince' x1='88' y1='50' x2='232' y2='50'/><line class='c-ince' x1='88' y1='68' x2='232' y2='68'/><line class='c-ince' x1='88' y1='86' x2='232' y2='86'/><line class='c-ince' x1='88' y1='104' x2='232' y2='104'/><line class='c-ince' x1='88' y1='122' x2='232' y2='122'/><line class='c-ince' x1='88' y1='140' x2='232' y2='140'/><line class='c-ince' x1='88' y1='158' x2='232' y2='158'/><polygon class='c-dolu2' points='106,32 142,32 106,50'/><polygon class='c-dolu2' points='178,32 214,32 178,50'/><polygon class='c-dolu2' points='106,140 142,140 106,122'/><polygon class='c-dolu2' points='178,140 214,140 178,122'/><polygon class='c-cizgi' points='88,14 232,14 232,158 88,158'/></svg>"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Üçgeni her bölüme kaydırdın; kat izleri kaydırmaz, aynalar.",
+    "Dikey kat izini aynaladın ama yatay kat izinde üçgeni kaydırdın.",
+    null,
+    "Yatay kat izini aynaladın ama dikey kat izinde üçgeni kaydırdın."
+   ],
+   "ipucu": [
+    "Kâğıdı sondan başlayarak aç: önce alt yarı aşağı iner.",
+    "Her açılışta kat izi ayna olur. Üçgenin dik köşesi kat izine kaç birim uzakta?"
+   ],
+   "cozum": [
+    "Önce alt yarı açılır: üçgen, yatay kat izine göre yansır.",
+    "Sonra sağ yarı açılır: iki üçgen de dikey kat izine göre yansır.",
+    "Dik köşeler kâğıdın dört köşesine yakın, eşit uzaklıkta olur.",
+    "İki kat izi de simetri doğrusudur."
+   ],
+   "sure": 110,
+   "kontrol": {
+    "ifade": "[[1,1],[3,1],[1,2]].map(([a,b])=>[8-a,8-b].join()).join(' ')",
+    "sonuc": "7,7 5,7 7,6"
+   }
+  },
+  {
+   "id": "donusum-h05",
+   "basamak": 4,
+   "metin": "Saydam bir filme ABCD dikdörtgeni basılıyor. Aynı filme, dikdörtgenin d doğrusuna göre yansıması da basılıyor. İki dikdörtgenin bir bölümü üst üste geliyor. Ortaya çıkan şeklin **yalnız dış kenarı** kalemle çiziliyor.",
+   "kok": "Kalemle çizilen çizginin uzunluğu kaç santimetredir?",
+   "sekil": "<svg viewBox='0 0 320 168'><rect class='c-dolu' x='48' y='52' width='160' height='64'/><line class='c-ince' x1='16' y1='20' x2='16' y2='132'/><line class='c-ince' x1='32' y1='20' x2='32' y2='132'/><line class='c-ince' x1='48' y1='20' x2='48' y2='132'/><line class='c-ince' x1='64' y1='20' x2='64' y2='132'/><line class='c-ince' x1='80' y1='20' x2='80' y2='132'/><line class='c-ince' x1='96' y1='20' x2='96' y2='132'/><line class='c-ince' x1='112' y1='20' x2='112' y2='132'/><line class='c-ince' x1='128' y1='20' x2='128' y2='132'/><line class='c-ince' x1='144' y1='20' x2='144' y2='132'/><line class='c-ince' x1='160' y1='20' x2='160' y2='132'/><line class='c-ince' x1='176' y1='20' x2='176' y2='22.6'/><line class='c-ince' x1='176' y1='37.9' x2='176' y2='132'/><line class='c-ince' x1='192' y1='20' x2='192' y2='132'/><line class='c-ince' x1='208' y1='20' x2='208' y2='132'/><line class='c-ince' x1='224' y1='20' x2='224' y2='132'/><line class='c-ince' x1='240' y1='20' x2='240' y2='132'/><line class='c-ince' x1='256' y1='20' x2='256' y2='132'/><line class='c-ince' x1='272' y1='20' x2='272' y2='132'/><line class='c-ince' x1='288' y1='20' x2='288' y2='132'/><line class='c-ince' x1='304' y1='20' x2='304' y2='132'/><line class='c-ince' x1='16' y1='20' x2='304' y2='20'/><line class='c-ince' x1='16' y1='36' x2='168' y2='36'/><line class='c-ince' x1='179.3' y1='36' x2='304' y2='36'/><line class='c-ince' x1='16' y1='52' x2='32.4' y2='52'/><line class='c-ince' x1='43.6' y1='52' x2='212.4' y2='52'/><line class='c-ince' x1='223.6' y1='52' x2='304' y2='52'/><line class='c-ince' x1='16' y1='68' x2='304' y2='68'/><line class='c-ince' x1='16' y1='84' x2='304' y2='84'/><line class='c-ince' x1='16' y1='100' x2='304' y2='100'/><line class='c-ince' x1='16' y1='116' x2='304' y2='116'/><line class='c-ince' x1='16' y1='132' x2='304' y2='132'/><polygon class='c-cizgi' points='48,52 208,52 208,116 48,116'/><line class='c-vurgu' x1='160' y1='20' x2='160' y2='132'/><text class='c-yazi' x='170' y='34' font-size='13' text-anchor='start'>d</text><text class='c-yazi' x='38' y='50' font-size='13' text-anchor='middle'>A</text><text class='c-yazi' x='218' y='50' font-size='13' text-anchor='middle'>B</text><text class='c-yazi' x='218' y='128' font-size='13' text-anchor='middle'>C</text><text class='c-yazi' x='38' y='128' font-size='13' text-anchor='middle'>D</text><text class='c-yazi' x='160' y='154' font-size='12' text-anchor='middle'>her kare 1 cm × 1 cm</text></svg>",
+   "sik": [
+    "56",
+    "48",
+    "20",
+    "36"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "İki dikdörtgenin çevresini topladın; üst üste gelen bölüm iki kez sayıldı.",
+    "Dikdörtgenleri uç uca eklenmiş sandın: 20 × 4. Oysa 6 cm'lik bölüm üst üste.",
+    "Yalnız üst üste gelen bölümün çevresini buldun: 6 × 4.",
+    null
+   ],
+   "ipucu": [
+    "A'nın d'ye uzaklığı 7 cm. Görüntüsü d'nin sağında nerede olur?",
+    "Şekil d'nin iki yanına da 7'şer cm uzanır. Yüksekliği değişmez."
+   ],
+   "cozum": [
+    "AD kenarı d'ye 7 cm, BC kenarı 3 cm uzakta",
+    "Yansıyınca AD'nin görüntüsü d'nin 7 cm sağına gelir.",
+    "Toplam genişlik 7 + 7 = 14 cm, yükseklik 4 cm",
+    "Çevre: 2 × (14 + 4) = 36 cm"
+   ],
+   "sure": 110,
+   "kontrol": {
+    "ifade": "(()=>{const x=[2,12,9*2-2,9*2-12];return 2*(Math.max(...x)-Math.min(...x)+4)})()",
+    "sonuc": 36
+   }
+  },
+  {
+   "id": "donusum-h06",
+   "basamak": 4,
+   "metin": "Bir duvar kare fayanslarla kaplanıyor. Satırlar yukarıdan aşağı, sütunlar soldan sağa numaralanmıştır. 1. satır 1. sütundaki fayans şekilde verilmiştir. Her fayans, solundaki fayansın **ortak kenara göre yansımasıdır**. Bir alt satırdaki fayans da üstündeki fayansın **ortak kenara göre yansımasıdır**. Desen aynı düzenle sürüyor.",
+   "kok": "8. satır 11. sütundaki fayans hangisidir?",
+   "sekil": "<svg viewBox='0 0 320 196'><rect class='c-dolu' x='62' y='28' width='44' height='44'/><rect class='c-cizgi' x='106' y='28' width='44' height='44'/><rect class='c-cizgi' x='150' y='28' width='44' height='44'/><rect class='c-cizgi' x='194' y='28' width='44' height='44'/><rect class='c-cizgi' x='238' y='28' width='44' height='44'/><rect class='c-cizgi' x='62' y='72' width='44' height='44'/><rect class='c-cizgi' x='106' y='72' width='44' height='44'/><rect class='c-cizgi' x='150' y='72' width='44' height='44'/><rect class='c-cizgi' x='194' y='72' width='44' height='44'/><rect class='c-cizgi' x='238' y='72' width='44' height='44'/><rect class='c-cizgi' x='62' y='116' width='44' height='44'/><rect class='c-cizgi' x='106' y='116' width='44' height='44'/><rect class='c-cizgi' x='150' y='116' width='44' height='44'/><rect class='c-cizgi' x='194' y='116' width='44' height='44'/><rect class='c-cizgi' x='238' y='116' width='44' height='44'/><polygon class='c-dolu2' points='69.3,35.3 76.7,35.3 76.7,57.3 91.3,57.3 91.3,64.7 69.3,64.7'/><text class='c-yazi' x='84' y='20' font-size='12' text-anchor='middle'>1</text><text class='c-yazi' x='128' y='20' font-size='12' text-anchor='middle'>2</text><text class='c-yazi' x='172' y='20' font-size='12' text-anchor='middle'>3</text><text class='c-yazi' x='216' y='20' font-size='12' text-anchor='middle'>4</text><text class='c-yazi' x='260' y='20' font-size='12' text-anchor='middle'>5</text><text class='c-yazi' x='50' y='54' font-size='12' text-anchor='middle'>1</text><text class='c-yazi' x='50' y='98' font-size='12' text-anchor='middle'>2</text><text class='c-yazi' x='50' y='142' font-size='12' text-anchor='middle'>3</text><text class='c-yazi' x='300' y='98' font-size='13' text-anchor='middle'>...</text><text class='c-yazi' x='172' y='178' font-size='13' text-anchor='middle'>...</text></svg>",
+   "sik": [
+    "L'nin uzun kolu solda, kısa kolu aşağıda",
+    "L'nin uzun kolu solda, kısa kolu yukarıda",
+    "L'nin uzun kolu sağda, kısa kolu yukarıda",
+    "L'nin uzun kolu sağda, kısa kolu aşağıda"
+   ],
+   "sikSekil": [
+    "<svg viewBox='0 0 320 120'><rect class='c-dolu' x='112' y='12' width='96' height='96'/><polygon class='c-dolu2' points='128,28 144,28 144,76 176,76 176,92 128,92'/><rect class='c-cizgi' x='112' y='12' width='96' height='96'/></svg>",
+    "<svg viewBox='0 0 320 120'><rect class='c-dolu' x='112' y='12' width='96' height='96'/><polygon class='c-dolu2' points='128,92 144,92 144,44 176,44 176,28 128,28'/><rect class='c-cizgi' x='112' y='12' width='96' height='96'/></svg>",
+    "<svg viewBox='0 0 320 120'><rect class='c-dolu' x='112' y='12' width='96' height='96'/><polygon class='c-dolu2' points='192,92 176,92 176,44 144,44 144,28 192,28'/><rect class='c-cizgi' x='112' y='12' width='96' height='96'/></svg>",
+    "<svg viewBox='0 0 320 120'><rect class='c-dolu' x='112' y='12' width='96' height='96'/><polygon class='c-dolu2' points='192,28 176,28 176,76 144,76 144,92 192,92'/><rect class='c-cizgi' x='112' y='12' width='96' height='96'/></svg>"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Sütunu doğru buldun; satırda 7 yansıma var, 7 tek olduğu için alt-üst değişir.",
+    null,
+    "Satır doğru; sütunda 10 yansıma var, 10 çift olduğu için sağ-sol aynı kalır.",
+    "Satır ile sütunun yerini karıştırdın: 10 yansıma sağ-sol, 7 yansıma alt-üst."
+   ],
+   "ipucu": [
+    "Aynı yönde iki kez yansıyan fayans ilk hâline döner.",
+    "1. sütundan 11. sütuna 10, 1. satırdan 8. satıra 7 yansıma var."
+   ],
+   "cozum": [
+    "Sağa giderken 11 − 1 = 10 yansıma: çift, sağ-sol aynı kalır.",
+    "Aşağı inerken 8 − 1 = 7 yansıma: tek, alt-üst değişir.",
+    "İlk fayansta uzun kol solda, kısa kol aşağıda.",
+    "Sonuçta uzun kol solda, kısa kol yukarıda."
+   ],
+   "sure": 120,
+   "kontrol": {
+    "ifade": "((11-1)%2?'sağda':'solda')+' '+((8-1)%2?'yukarıda':'aşağıda')",
+    "sonuc": "solda yukarıda"
+   }
+  },
+  {
+   "id": "donusum-h07",
+   "basamak": 4,
+   "metin": "Koordinat sistemindeki krokide 1 birim 100 metredir ve x ekseni düz bir dereyi gösteriyor. Çoban A noktasından yola çıkacak, dereye uğrayıp B noktasındaki ağıla gidecektir. En kısa yolu bulmak için A'nın dereye göre yansıması A′ alınır. Dereye uğrayan en kısa yolun uzunluğu, A′ ile B arasındaki uzaklığa eşittir.",
+   "kok": "Çobanın dereye uğrayarak yürüyeceği en kısa yol kaç metredir?",
+   "sekil": "<svg viewBox='0 0 320 237'><line class='c-ince' x1='27' y1='16' x2='27' y2='225'/><line class='c-ince' x1='46' y1='16' x2='46' y2='171.4'/><line class='c-ince' x1='46' y1='185.6' x2='46' y2='225'/><line class='c-ince' x1='65' y1='16' x2='65' y2='225'/><line class='c-ince' x1='84' y1='16' x2='84' y2='171.4'/><line class='c-ince' x1='84' y1='185.6' x2='84' y2='225'/><line class='c-ince' x1='103' y1='16' x2='103' y2='199.4'/><line class='c-ince' x1='103' y1='213.6' x2='103' y2='225'/><line class='c-ince' x1='122' y1='16' x2='122' y2='225'/><line class='c-ince' x1='141' y1='16' x2='141' y2='225'/><line class='c-ince' x1='160' y1='16' x2='160' y2='171.4'/><line class='c-ince' x1='160' y1='185.6' x2='160' y2='225'/><line class='c-ince' x1='179' y1='16' x2='179' y2='225'/><line class='c-ince' x1='198' y1='16' x2='198' y2='171.4'/><line class='c-ince' x1='198' y1='185.6' x2='198' y2='225'/><line class='c-ince' x1='217' y1='16' x2='217' y2='225'/><line class='c-ince' x1='236' y1='16' x2='236' y2='171.4'/><line class='c-ince' x1='236' y1='185.6' x2='236' y2='225'/><line class='c-ince' x1='255' y1='16' x2='255' y2='225'/><line class='c-ince' x1='274' y1='16' x2='274' y2='171.4'/><line class='c-ince' x1='274' y1='185.6' x2='274' y2='225'/><line class='c-ince' x1='293' y1='16' x2='293' y2='225'/><line class='c-ince' x1='27' y1='225' x2='293' y2='225'/><line class='c-ince' x1='27' y1='206' x2='101.6' y2='206'/><line class='c-ince' x1='119' y1='206' x2='293' y2='206'/><line class='c-ince' x1='27' y1='187' x2='293' y2='187'/><line class='c-ince' x1='27' y1='168' x2='293' y2='168'/><line class='c-ince' x1='27' y1='149' x2='293' y2='149'/><line class='c-ince' x1='27' y1='130' x2='108.3' y2='130'/><line class='c-ince' x1='119' y1='130' x2='293' y2='130'/><line class='c-ince' x1='27' y1='111' x2='293' y2='111'/><line class='c-ince' x1='27' y1='92' x2='108.3' y2='92'/><line class='c-ince' x1='119' y1='92' x2='293' y2='92'/><line class='c-ince' x1='27' y1='73' x2='293' y2='73'/><line class='c-ince' x1='27' y1='54' x2='108.3' y2='54'/><line class='c-ince' x1='119' y1='54' x2='293' y2='54'/><line class='c-ince' x1='27' y1='35' x2='293' y2='35'/><line class='c-ince' x1='27' y1='16' x2='108.3' y2='16'/><line class='c-ince' x1='119' y1='16' x2='293' y2='16'/><line class='c-cizgi' x1='27' y1='168' x2='302' y2='168'/><polyline class='c-cizgi' points='295.9,171.4 302,168 295.9,164.6'/><line class='c-cizgi' x1='122' y1='225' x2='122' y2='7'/><polyline class='c-cizgi' points='125.4,13.1 122,7 118.6,13.1'/><line class='c-vurgu' x1='27' y1='168' x2='293' y2='168'/><circle class='c-dolu2' cx='46' cy='130' r='4'/><circle class='c-dolu2' cx='274' cy='35' r='4'/><text class='c-yazi' x='309' y='172' font-size='13' text-anchor='middle'>x</text><text class='c-yazi' x='133' y='12' font-size='13' text-anchor='middle'>y</text><text class='c-yazi' x='46' y='182' font-size='12' text-anchor='middle'>−4</text><text class='c-yazi' x='84' y='182' font-size='12' text-anchor='middle'>−2</text><text class='c-yazi' x='160' y='182' font-size='12' text-anchor='middle'>2</text><text class='c-yazi' x='198' y='182' font-size='12' text-anchor='middle'>4</text><text class='c-yazi' x='236' y='182' font-size='12' text-anchor='middle'>6</text><text class='c-yazi' x='274' y='182' font-size='12' text-anchor='middle'>8</text><text class='c-yazi' x='117' y='210' font-size='12' text-anchor='end'>−2</text><text class='c-yazi' x='117' y='134' font-size='12' text-anchor='end'>2</text><text class='c-yazi' x='117' y='96' font-size='12' text-anchor='end'>4</text><text class='c-yazi' x='117' y='58' font-size='12' text-anchor='end'>6</text><text class='c-yazi' x='117' y='20' font-size='12' text-anchor='end'>8</text><text class='c-yazi' x='57' y='123' font-size='13' text-anchor='middle'>A</text><text class='c-yazi' x='263' y='28' font-size='13' text-anchor='middle'>B</text></svg>",
+   "sik": [
+    "1300",
+    "2100",
+    "1500",
+    "1200"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "A ile B arasını doğrudan ölçtün; bu yol dereye uğramıyor.",
+    "Yatay 12 ile dikey 9 birimi topladın; A′ ile B arası düz bir çizgidir.",
+    null,
+    "Yalnız yatay uzaklığı aldın."
+   ],
+   "ipucu": [
+    "x eksenine göre yansımada hangi sayı işaret değiştirir?",
+    "A′(−4, −2) ile B(8, 7) arasında yatay ve dikey uzaklıkları bul, dik üçgen kur."
+   ],
+   "cozum": [
+    "A(−4, 2) → A′(−4, −2)",
+    "Yatay: 8 − (−4) = 12, dikey: 7 − (−2) = 9",
+    "12^{2} + 9^{2} = 225 → A′B = 15 birim",
+    "15 × 100 = 1500 metre"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "100*Math.hypot(8-(-4),7-(-2))",
+    "sonuc": 1500
+   },
+   "gerek": [
+    "ucgen"
+   ]
+  },
+  {
+   "id": "donusum-h08",
+   "basamak": 4,
+   "metin": "Eni 180 cm olan bir dolabın iki sürgülü kapağı var. Kapakların genişliği eşittir ve 92'şer cm'dir. Kapalıyken iki kapak ortada 4 cm üst üste biniyor (Şekil I). Kulplar, dolabın iki yan kenarına 8'er cm uzaktadır. Sağ kapak, sol kapağın arkasına doğru sola ötelenince Şekil II'deki gibi sağda bir açıklık oluşuyor ve iki kulp arasındaki uzaklık 95 cm oluyor. Şekiller ölçekli değildir; kulpların kalınlığı önemsenmeyecektir.",
+   "kok": "Sağda oluşan açıklığın eni kaç santimetredir?",
+   "sekil": "<svg viewBox='0 0 320 214'><rect class='c-dolu3' x='156.9' y='33' width='143.1' height='52'/><rect class='c-dolu' x='20' y='33' width='143.1' height='52'/><rect class='c-dolu3' x='79.1' y='137' width='143.1' height='52'/><rect class='c-dolu' x='20' y='137' width='143.1' height='52'/><rect class='c-cizgi' x='20' y='30' width='280' height='58'/><line class='c-vurgu' x1='32.4' y1='50' x2='32.4' y2='68'/><line class='c-vurgu' x1='287.6' y1='50' x2='287.6' y2='68'/><rect class='c-cizgi' x='20' y='134' width='280' height='58'/><line class='c-vurgu' x1='32.4' y1='154' x2='32.4' y2='172'/><line class='c-vurgu' x1='209.8' y1='154' x2='209.8' y2='172'/><text class='c-yazi' x='160' y='20' font-size='12' text-anchor='middle'>Şekil I (kapalı)</text><text class='c-yazi' x='160' y='124' font-size='12' text-anchor='middle'>Şekil II</text><text class='c-yazi' x='261.1' y='167' font-size='12' text-anchor='middle'>açık</text><text class='c-yazi' x='52.4' y='64' font-size='12' text-anchor='middle'>kulp</text><text class='c-yazi' x='267.6' y='64' font-size='12' text-anchor='middle'>kulp</text><text class='c-yazi' x='160' y='104' font-size='12' text-anchor='middle'>180 cm</text></svg>",
+   "sik": [
+    "69",
+    "73",
+    "85",
+    "77"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "4 cm'lik üst üste binme payını da ekledin; öteleme miktarını bu pay değiştirmez.",
+    "Kulpların kenarlara 8'er cm uzak olduğunu saymadın: 180 − 95.",
+    "Kenar uzaklığını yalnız bir kulp için düştün: 172 − 95."
+   ],
+   "ipucu": [
+    "Kapalıyken kulplar arası kaç cm? İki yandaki 8 cm'leri düş.",
+    "Kapağın her noktası gibi kulp da aynı miktarda ötelenir."
+   ],
+   "cozum": [
+    "Kapalıyken kulplar arası: 180 − 8 − 8 = 164 cm",
+    "Sağ kulp 164 − 95 = 69 cm sola gitmiş.",
+    "Ötelemede her nokta aynı miktarda kayar: sağ kenar da 69 cm sola gider.",
+    "Açıklık 69 cm"
+   ],
+   "sure": 120,
+   "kontrol": {
+    "ifade": "(180-2*8)-95",
+    "sonuc": 69
+   }
+  },
+  {
+   "id": "donusum-h09",
+   "basamak": 4,
+   "metin": "Bir oyunda gizli bir K noktasına sırayla üç işlem uygulanıyor:\n1. y eksenine göre yansıt.\n2. 4 birim sola, 1 birim yukarı ötele.\n3. y eksenine göre yansıt.\nİşlemlerin sonunda (−1, 5) noktası elde ediliyor.",
+   "kok": "K noktası aşağıdakilerden hangisidir?",
+   "sik": [
+    "(5, 4)",
+    "(3, 6)",
+    "(−5, 4)",
+    "(3, 4)"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Sondan geri geldin ama 1. işlemi geri almayı unuttun.",
+    "İşlemleri (−1, 5) noktasına yeniden uyguladın; geri gitmen gerekiyordu.",
+    null,
+    "Yalnız ötelemeyi geri aldın; iki yansımayı atladın."
+   ],
+   "ipucu": [
+    "Sondan başa git, her işlemin tersini yap.",
+    "4 sola, 1 yukarı ötelemenin tersi: 4 sağa, 1 aşağı."
+   ],
+   "cozum": [
+    "3. işlemi geri al: (−1, 5) → (1, 5)",
+    "2. işlemi geri al, 4 sağa ve 1 aşağı: (5, 4)",
+    "1. işlemi geri al: (−5, 4)",
+    "Kontrol: (−5, 4) → (5, 4) → (1, 5) → (−1, 5)"
+   ],
+   "sure": 100,
+   "kontrol": {
+    "ifade": "(()=>{const f=(x,y)=>[-(-x-4),y+1];for(const x of aralik(-9,9))for(const y of aralik(-9,9))if(f(x,y).join()==='-1,5')return '('+x+', '+y+')'})()",
+    "sonuc": "(-5, 4)"
+   }
+  },
+  {
+   "id": "donusum-h10",
+   "basamak": 4,
+   "metin": "Tuna, uçurtmasını koordinat sisteminde tasarlıyor. Önce ABC üçgenini çiziyor. Sonra bu üçgeni y eksenine göre yansıtıyor. Üçgen ile görüntüsü birlikte uçurtmayı oluşturuyor. Çizimde 1 birim, gerçekte 20 cm'dir.",
+   "kok": "Uçurtmanın gerçek alanı kaç santimetrekaredir?",
+   "sekil": "<svg viewBox='0 0 320 188'><polygon class='c-dolu' points='160,36 60,96 160,156'/><line class='c-ince' x1='40' y1='16' x2='40' y2='119.4'/><line class='c-ince' x1='40' y1='133.6' x2='40' y2='176'/><line class='c-ince' x1='60' y1='16' x2='60' y2='75.6'/><line class='c-ince' x1='60' y1='90.9' x2='60' y2='119.4'/><line class='c-ince' x1='60' y1='133.6' x2='60' y2='176'/><line class='c-ince' x1='80' y1='16' x2='80' y2='176'/><line class='c-ince' x1='100' y1='16' x2='100' y2='176'/><line class='c-ince' x1='120' y1='16' x2='120' y2='176'/><line class='c-ince' x1='140' y1='16' x2='140' y2='129.4'/><line class='c-ince' x1='140' y1='143.6' x2='140' y2='169.4'/><line class='c-ince' x1='160' y1='16' x2='160' y2='176'/><line class='c-ince' x1='180' y1='16' x2='180' y2='119.4'/><line class='c-ince' x1='180' y1='133.6' x2='180' y2='176'/><line class='c-ince' x1='200' y1='16' x2='200' y2='119.4'/><line class='c-ince' x1='200' y1='133.6' x2='200' y2='176'/><line class='c-ince' x1='220' y1='16' x2='220' y2='119.4'/><line class='c-ince' x1='220' y1='133.6' x2='220' y2='176'/><line class='c-ince' x1='240' y1='16' x2='240' y2='119.4'/><line class='c-ince' x1='240' y1='133.6' x2='240' y2='176'/><line class='c-ince' x1='260' y1='16' x2='260' y2='119.4'/><line class='c-ince' x1='260' y1='133.6' x2='260' y2='176'/><line class='c-ince' x1='280' y1='16' x2='280' y2='119.4'/><line class='c-ince' x1='280' y1='133.6' x2='280' y2='176'/><line class='c-ince' x1='40' y1='176' x2='139.6' y2='176'/><line class='c-ince' x1='157' y1='176' x2='280' y2='176'/><line class='c-ince' x1='40' y1='156' x2='166.4' y2='156'/><line class='c-ince' x1='177.6' y1='156' x2='280' y2='156'/><line class='c-ince' x1='40' y1='136' x2='139.6' y2='136'/><line class='c-ince' x1='157' y1='136' x2='280' y2='136'/><line class='c-ince' x1='40' y1='116' x2='280' y2='116'/><line class='c-ince' x1='40' y1='96' x2='146.3' y2='96'/><line class='c-ince' x1='157' y1='96' x2='280' y2='96'/><line class='c-ince' x1='40' y1='76' x2='53.4' y2='76'/><line class='c-ince' x1='64.6' y1='76' x2='146.3' y2='76'/><line class='c-ince' x1='157' y1='76' x2='280' y2='76'/><line class='c-ince' x1='40' y1='56' x2='146.3' y2='56'/><line class='c-ince' x1='157' y1='56' x2='280' y2='56'/><line class='c-ince' x1='40' y1='36' x2='166.4' y2='36'/><line class='c-ince' x1='177.6' y1='36' x2='280' y2='36'/><line class='c-ince' x1='40' y1='16' x2='280' y2='16'/><line class='c-cizgi' x1='40' y1='116' x2='289' y2='116'/><polyline class='c-cizgi' points='282.9,119.4 289,116 282.9,112.6'/><line class='c-cizgi' x1='160' y1='176' x2='160' y2='7'/><polyline class='c-cizgi' points='163.4,13.1 160,7 156.6,13.1'/><polygon class='c-cizgi' points='160,36 60,96 160,156'/><text class='c-yazi' x='296' y='120' font-size='13' text-anchor='middle'>x</text><text class='c-yazi' x='171' y='12' font-size='13' text-anchor='middle'>y</text><text class='c-yazi' x='40' y='130' font-size='12' text-anchor='middle'>−6</text><text class='c-yazi' x='60' y='130' font-size='12' text-anchor='middle'>−5</text><text class='c-yazi' x='180' y='130' font-size='12' text-anchor='middle'>1</text><text class='c-yazi' x='200' y='130' font-size='12' text-anchor='middle'>2</text><text class='c-yazi' x='220' y='130' font-size='12' text-anchor='middle'>3</text><text class='c-yazi' x='240' y='130' font-size='12' text-anchor='middle'>4</text><text class='c-yazi' x='260' y='130' font-size='12' text-anchor='middle'>5</text><text class='c-yazi' x='280' y='130' font-size='12' text-anchor='middle'>6</text><text class='c-yazi' x='155' y='180' font-size='12' text-anchor='end'>−3</text><text class='c-yazi' x='155' y='140' font-size='12' text-anchor='end'>−1</text><text class='c-yazi' x='155' y='100' font-size='12' text-anchor='end'>1</text><text class='c-yazi' x='155' y='80' font-size='12' text-anchor='end'>2</text><text class='c-yazi' x='155' y='60' font-size='12' text-anchor='end'>3</text><text class='c-yazi' x='172' y='37' font-size='13' text-anchor='middle'>A</text><text class='c-yazi' x='59' y='87' font-size='13' text-anchor='middle'>B</text><text class='c-yazi' x='172' y='161' font-size='13' text-anchor='middle'>C</text></svg>",
+   "sik": [
+    "6000",
+    "12 000",
+    "600",
+    "24 000"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Yalnız ABC üçgeninin alanını buldun; görüntüsü de aynı büyüklüktedir.",
+    null,
+    "30 birimkareyi 20 ile çarptın; bir birimkarenin kenarları 20 cm, alanı 400 cm^{2}.",
+    "Üçgenin alanını bulurken 2'ye bölmedin: 6 × 5 = 30 yalnız bir üçgen için fazla."
+   ],
+   "ipucu": [
+    "AC kenarı y ekseni üzerinde. Uzunluğu kaç birim, B'nin eksene uzaklığı kaç?",
+    "Bir birimkare gerçekte 20 cm × 20 cm'dir."
+   ],
+   "cozum": [
+    "AC = 4 − (−2) = 6 birim, B'nin eksene uzaklığı 5 birim",
+    "ABC alanı: {{6 × 5|2}} = 15 birimkare",
+    "Görüntü eş: 15 + 15 = 30 birimkare",
+    "1 birimkare = 20 × 20 = 400 cm^{2}",
+    "30 × 400 = 12 000 cm^{2}"
+   ],
+   "sure": 120,
+   "kontrol": {
+    "ifade": "2*((4+2)*5/2)*20*20",
+    "sonuc": 12000
+   }
+  },
+  {
+   "id": "donusum-h11",
+   "basamak": 4,
+   "metin": "Zehra'nın damgasının boyalı yüzü, karşıdan bakıldığında şekildeki gibidir. Zehra damgayı ters çevirip kâğıdın üst yarısına düz biçimde basıyor; damganın üst kenarı kâğıtta da yukarıda kalıyor. Kâğıtta oluşan iz, boyalı yüzün **sağ-sol yansıması** oluyor. Boya kurumadan kâğıt, yatay kat izinden ikiye katlanıp açılıyor ve iz alt yarıya da çıkıyor.",
+   "kok": "Kâğıdın **alt yarısında** oluşan iz hangisidir?",
+   "sekil": "<svg viewBox='0 0 320 194'><rect class='c-dolu' x='20' y='30' width='80' height='96'/><polygon class='c-dolu2' points='36,46 52,46 52,62 84,62 84,78 52,78 52,110 36,110'/><rect class='c-cizgi' x='180' y='12' width='80' height='152'/><line class='c-ince' x1='180' y1='88' x2='260' y2='88'/><text class='c-yazi' x='60' y='146' font-size='12' text-anchor='middle'>damganın</text><text class='c-yazi' x='60' y='161' font-size='12' text-anchor='middle'>boyalı yüzü</text><text class='c-yazi' x='220' y='44' font-size='12' text-anchor='middle'>damga</text><text class='c-yazi' x='220' y='59' font-size='12' text-anchor='middle'>buraya</text><text class='c-yazi' x='220' y='130' font-size='16' text-anchor='middle'>?</text><text class='c-yazi' x='268' y='92' font-size='12' text-anchor='start'>kat izi</text><text class='c-yazi' x='220' y='182' font-size='12' text-anchor='middle'>kâğıt</text></svg>",
+   "sik": [
+    "Uzun kol sağda, yana çıkan kol solda ve alt tarafta",
+    "Uzun kol sağda, yana çıkan kol solda ve üst tarafta",
+    "Uzun kol solda, yana çıkan kol sağda ve alt tarafta",
+    "Uzun kol solda, yana çıkan kol sağda ve üst tarafta"
+   ],
+   "sikSekil": [
+    "<svg viewBox='0 0 320 116'><line class='c-ince' x1='120' y1='10' x2='120' y2='106'/><line class='c-ince' x1='136' y1='10' x2='136' y2='106'/><line class='c-ince' x1='152' y1='10' x2='152' y2='106'/><line class='c-ince' x1='168' y1='10' x2='168' y2='106'/><line class='c-ince' x1='184' y1='10' x2='184' y2='106'/><line class='c-ince' x1='200' y1='10' x2='200' y2='106'/><line class='c-ince' x1='120' y1='10' x2='200' y2='10'/><line class='c-ince' x1='120' y1='26' x2='200' y2='26'/><line class='c-ince' x1='120' y1='42' x2='200' y2='42'/><line class='c-ince' x1='120' y1='58' x2='200' y2='58'/><line class='c-ince' x1='120' y1='74' x2='200' y2='74'/><line class='c-ince' x1='120' y1='90' x2='200' y2='90'/><line class='c-ince' x1='120' y1='106' x2='200' y2='106'/><polygon class='c-dolu2' points='184,90 168,90 168,74 136,74 136,58 168,58 168,26 184,26'/><polygon class='c-cizgi' points='184,90 168,90 168,74 136,74 136,58 168,58 168,26 184,26'/><rect class='c-cizgi' x='120' y='10' width='80' height='96'/></svg>",
+    "<svg viewBox='0 0 320 116'><line class='c-ince' x1='120' y1='10' x2='120' y2='106'/><line class='c-ince' x1='136' y1='10' x2='136' y2='106'/><line class='c-ince' x1='152' y1='10' x2='152' y2='106'/><line class='c-ince' x1='168' y1='10' x2='168' y2='106'/><line class='c-ince' x1='184' y1='10' x2='184' y2='106'/><line class='c-ince' x1='200' y1='10' x2='200' y2='106'/><line class='c-ince' x1='120' y1='10' x2='200' y2='10'/><line class='c-ince' x1='120' y1='26' x2='200' y2='26'/><line class='c-ince' x1='120' y1='42' x2='200' y2='42'/><line class='c-ince' x1='120' y1='58' x2='200' y2='58'/><line class='c-ince' x1='120' y1='74' x2='200' y2='74'/><line class='c-ince' x1='120' y1='90' x2='200' y2='90'/><line class='c-ince' x1='120' y1='106' x2='200' y2='106'/><polygon class='c-dolu2' points='184,26 168,26 168,42 136,42 136,58 168,58 168,90 184,90'/><polygon class='c-cizgi' points='184,26 168,26 168,42 136,42 136,58 168,58 168,90 184,90'/><rect class='c-cizgi' x='120' y='10' width='80' height='96'/></svg>",
+    "<svg viewBox='0 0 320 116'><line class='c-ince' x1='120' y1='10' x2='120' y2='106'/><line class='c-ince' x1='136' y1='10' x2='136' y2='106'/><line class='c-ince' x1='152' y1='10' x2='152' y2='106'/><line class='c-ince' x1='168' y1='10' x2='168' y2='106'/><line class='c-ince' x1='184' y1='10' x2='184' y2='106'/><line class='c-ince' x1='200' y1='10' x2='200' y2='106'/><line class='c-ince' x1='120' y1='10' x2='200' y2='10'/><line class='c-ince' x1='120' y1='26' x2='200' y2='26'/><line class='c-ince' x1='120' y1='42' x2='200' y2='42'/><line class='c-ince' x1='120' y1='58' x2='200' y2='58'/><line class='c-ince' x1='120' y1='74' x2='200' y2='74'/><line class='c-ince' x1='120' y1='90' x2='200' y2='90'/><line class='c-ince' x1='120' y1='106' x2='200' y2='106'/><polygon class='c-dolu2' points='136,90 152,90 152,74 184,74 184,58 152,58 152,26 136,26'/><polygon class='c-cizgi' points='136,90 152,90 152,74 184,74 184,58 152,58 152,26 136,26'/><rect class='c-cizgi' x='120' y='10' width='80' height='96'/></svg>",
+    "<svg viewBox='0 0 320 116'><line class='c-ince' x1='120' y1='10' x2='120' y2='106'/><line class='c-ince' x1='136' y1='10' x2='136' y2='106'/><line class='c-ince' x1='152' y1='10' x2='152' y2='106'/><line class='c-ince' x1='168' y1='10' x2='168' y2='106'/><line class='c-ince' x1='184' y1='10' x2='184' y2='106'/><line class='c-ince' x1='200' y1='10' x2='200' y2='106'/><line class='c-ince' x1='120' y1='10' x2='200' y2='10'/><line class='c-ince' x1='120' y1='26' x2='200' y2='26'/><line class='c-ince' x1='120' y1='42' x2='200' y2='42'/><line class='c-ince' x1='120' y1='58' x2='200' y2='58'/><line class='c-ince' x1='120' y1='74' x2='200' y2='74'/><line class='c-ince' x1='120' y1='90' x2='200' y2='90'/><line class='c-ince' x1='120' y1='106' x2='200' y2='106'/><polygon class='c-dolu2' points='136,26 152,26 152,42 184,42 184,58 152,58 152,90 136,90'/><polygon class='c-cizgi' points='136,26 152,26 152,42 184,42 184,58 152,58 152,90 136,90'/><rect class='c-cizgi' x='120' y='10' width='80' height='96'/></svg>"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Bu, üst yarıdaki iz; katlanınca kat izine göre bir kez daha yansır.",
+    "Katlamayı doğru yaptın ama damgadan kâğıda geçerken olan sağ-sol yansımasını atladın.",
+    "Bu, damganın boyalı yüzü; iki yansımanın ikisini de yapmadın."
+   ],
+   "ipucu": [
+    "Önce üst yarıdaki izi çiz: boyalı yüzün sağı ile solu yer değiştirir.",
+    "Sonra yatay kat izini ayna say: üst ile alt yer değiştirir."
+   ],
+   "cozum": [
+    "Boyalı yüz: uzun kol solda, yan kol sağda ve üstte",
+    "Üst yarıdaki iz (sağ-sol yansıma): uzun kol sağda, yan kol solda ve üstte",
+    "Alt yarıdaki iz (alt-üst yansıma): uzun kol sağda, yan kol solda ve altta"
+   ],
+   "sure": 120,
+   "kontrol": {
+    "ifade": "(()=>{const p=[4,2.5],q=[5-p[0],p[1]],r=[q[0],6-q[1]];return (r[0]<2.5?'solda':'sağda')+' '+(r[1]>3?'altta':'üstte')})()",
+    "sonuc": "solda altta"
+   }
+  },
+  {
+   "id": "donusum-h12",
+   "basamak": 4,
+   "metin": "Koordinat sisteminde K ve M üçgenleri verilmiştir. Bir öğrenci grubu K üçgenini M üçgeninin üzerine tam getirmek için üç yol öneriyor:\nI. x eksenine göre yansıt, sonra 6 birim sola ötele.\nII. y eksenine göre yansıt, sonra 4 birim aşağı ötele.\nIII. 6 birim sola ötele, sonra x eksenine göre yansıt.",
+   "kok": "Önerilen yollardan hangileri doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 208'><polygon class='c-dolu' points='178,88 250,88 178,52'/><polygon class='c-dolu3' points='70,124 142,124 70,160'/><line class='c-ince' x1='34' y1='16' x2='34' y2='109.4'/><line class='c-ince' x1='34' y1='123.6' x2='34' y2='196'/><line class='c-ince' x1='52' y1='16' x2='52' y2='109.4'/><line class='c-ince' x1='52' y1='123.6' x2='52' y2='196'/><line class='c-ince' x1='70' y1='16' x2='70' y2='109.4'/><line class='c-ince' x1='70' y1='123.6' x2='70' y2='196'/><line class='c-ince' x1='88' y1='16' x2='88' y2='109.4'/><line class='c-ince' x1='88' y1='123.6' x2='88' y2='129.7'/><line class='c-ince' x1='88' y1='145' x2='88' y2='196'/><line class='c-ince' x1='106' y1='16' x2='106' y2='109.4'/><line class='c-ince' x1='106' y1='123.6' x2='106' y2='196'/><line class='c-ince' x1='124' y1='16' x2='124' y2='109.4'/><line class='c-ince' x1='124' y1='123.6' x2='124' y2='196'/><line class='c-ince' x1='142' y1='16' x2='142' y2='109.4'/><line class='c-ince' x1='142' y1='123.6' x2='142' y2='135.4'/><line class='c-ince' x1='142' y1='149.6' x2='142' y2='153.4'/><line class='c-ince' x1='142' y1='167.6' x2='142' y2='171.4'/><line class='c-ince' x1='142' y1='185.6' x2='142' y2='196'/><line class='c-ince' x1='160' y1='16' x2='160' y2='196'/><line class='c-ince' x1='178' y1='16' x2='178' y2='109.4'/><line class='c-ince' x1='178' y1='123.6' x2='178' y2='196'/><line class='c-ince' x1='196' y1='16' x2='196' y2='70.3'/><line class='c-ince' x1='196' y1='85.6' x2='196' y2='109.4'/><line class='c-ince' x1='196' y1='123.6' x2='196' y2='196'/><line class='c-ince' x1='214' y1='16' x2='214' y2='109.4'/><line class='c-ince' x1='214' y1='123.6' x2='214' y2='196'/><line class='c-ince' x1='232' y1='16' x2='232' y2='109.4'/><line class='c-ince' x1='232' y1='123.6' x2='232' y2='196'/><line class='c-ince' x1='250' y1='16' x2='250' y2='109.4'/><line class='c-ince' x1='250' y1='123.6' x2='250' y2='196'/><line class='c-ince' x1='268' y1='16' x2='268' y2='109.4'/><line class='c-ince' x1='268' y1='123.6' x2='268' y2='196'/><line class='c-ince' x1='286' y1='16' x2='286' y2='109.4'/><line class='c-ince' x1='286' y1='123.6' x2='286' y2='196'/><line class='c-ince' x1='34' y1='196' x2='286' y2='196'/><line class='c-ince' x1='34' y1='178' x2='139.6' y2='178'/><line class='c-ince' x1='157' y1='178' x2='286' y2='178'/><line class='c-ince' x1='34' y1='160' x2='139.6' y2='160'/><line class='c-ince' x1='157' y1='160' x2='286' y2='160'/><line class='c-ince' x1='34' y1='142' x2='82.4' y2='142'/><line class='c-ince' x1='93.6' y1='142' x2='139.6' y2='142'/><line class='c-ince' x1='157' y1='142' x2='286' y2='142'/><line class='c-ince' x1='34' y1='124' x2='286' y2='124'/><line class='c-ince' x1='34' y1='106' x2='286' y2='106'/><line class='c-ince' x1='34' y1='88' x2='146.3' y2='88'/><line class='c-ince' x1='157' y1='88' x2='286' y2='88'/><line class='c-ince' x1='34' y1='70' x2='146.3' y2='70'/><line class='c-ince' x1='157' y1='70' x2='286' y2='70'/><line class='c-ince' x1='34' y1='52' x2='146.3' y2='52'/><line class='c-ince' x1='157' y1='52' x2='286' y2='52'/><line class='c-ince' x1='34' y1='34' x2='146.3' y2='34'/><line class='c-ince' x1='157' y1='34' x2='286' y2='34'/><line class='c-ince' x1='34' y1='16' x2='286' y2='16'/><line class='c-cizgi' x1='34' y1='106' x2='295' y2='106'/><polyline class='c-cizgi' points='288.9,109.4 295,106 288.9,102.6'/><line class='c-cizgi' x1='160' y1='196' x2='160' y2='7'/><polyline class='c-cizgi' points='163.4,13.1 160,7 156.6,13.1'/><polygon class='c-cizgi' points='178,88 250,88 178,52'/><polygon class='c-cizgi' points='70,124 142,124 70,160'/><text class='c-yazi' x='302' y='110' font-size='13' text-anchor='middle'>x</text><text class='c-yazi' x='171' y='12' font-size='13' text-anchor='middle'>y</text><text class='c-yazi' x='34' y='120' font-size='12' text-anchor='middle'>−7</text><text class='c-yazi' x='52' y='120' font-size='12' text-anchor='middle'>−6</text><text class='c-yazi' x='70' y='120' font-size='12' text-anchor='middle'>−5</text><text class='c-yazi' x='88' y='120' font-size='12' text-anchor='middle'>−4</text><text class='c-yazi' x='106' y='120' font-size='12' text-anchor='middle'>−3</text><text class='c-yazi' x='124' y='120' font-size='12' text-anchor='middle'>−2</text><text class='c-yazi' x='142' y='120' font-size='12' text-anchor='middle'>−1</text><text class='c-yazi' x='178' y='120' font-size='12' text-anchor='middle'>1</text><text class='c-yazi' x='196' y='120' font-size='12' text-anchor='middle'>2</text><text class='c-yazi' x='214' y='120' font-size='12' text-anchor='middle'>3</text><text class='c-yazi' x='232' y='120' font-size='12' text-anchor='middle'>4</text><text class='c-yazi' x='250' y='120' font-size='12' text-anchor='middle'>5</text><text class='c-yazi' x='268' y='120' font-size='12' text-anchor='middle'>6</text><text class='c-yazi' x='286' y='120' font-size='12' text-anchor='middle'>7</text><text class='c-yazi' x='155' y='182' font-size='12' text-anchor='end'>−4</text><text class='c-yazi' x='155' y='164' font-size='12' text-anchor='end'>−3</text><text class='c-yazi' x='155' y='146' font-size='12' text-anchor='end'>−2</text><text class='c-yazi' x='155' y='92' font-size='12' text-anchor='end'>1</text><text class='c-yazi' x='155' y='74' font-size='12' text-anchor='end'>2</text><text class='c-yazi' x='155' y='56' font-size='12' text-anchor='end'>3</text><text class='c-yazi' x='155' y='38' font-size='12' text-anchor='end'>4</text><text class='c-yazi' x='196' y='81.7' font-size='13' text-anchor='middle'>K</text><text class='c-yazi' x='88' y='141.1' font-size='13' text-anchor='middle'>M</text></svg>",
+   "sik": [
+    "Yalnız I",
+    "I ve II",
+    "II ve III",
+    "I ve III"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "III'te sıra farklı ama sonuç aynı: (1, 1) → (−5, 1) → (−5, −1). Bu yolu da denemelisin.",
+    "II'de üçgen aynı yere geliyor ama dik köşe (−1, −3) olur; duruşu farklıdır.",
+    "I'de (1, 1) → (1, −1) → (−5, −1) olur, bu doğru. II'de ise duruş tutmaz.",
+    null
+   ],
+   "ipucu": [
+    "K'nin üç köşesini yaz, her yolu üç köşede de dene.",
+    "Üçgenin kapladığı yere değil, dik köşenin nereye geldiğine bak: M'de (−5, −1)."
+   ],
+   "cozum": [
+    "K: (1, 1), (5, 1), (1, 3) · M: (−5, −1), (−1, −1), (−5, −3)",
+    "I: (1, −1), (5, −1), (1, −3) → 6 sola → M",
+    "II: (−1, 1), (−5, 1), (−1, 3) → 4 aşağı → (−1, −3), (−5, −3), (−1, −1). M değil.",
+    "III: (−5, 1), (−1, 1), (−5, 3) → yansıt → M",
+    "I ve III doğru"
+   ],
+   "sure": 140,
+   "kontrol": {
+    "ifade": "(()=>{const K=[[1,1],[5,1],[1,3]],M='-1,-1;-5,-1;-5,-3';const y=[p=>[p[0]-6,-p[1]],p=>[-p[0],p[1]-4],p=>[p[0]-6,-p[1]]];return y.map((f,i)=>K.map(p=>f(p).join()).sort().join(';')===M?['I','II','III'][i]:0).filter(Boolean).join(' ve ')})()",
+    "sonuc": "I ve III"
+   }
+  }
+ ]
+}

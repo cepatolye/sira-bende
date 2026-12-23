@@ -1,0 +1,375 @@
+{
+ "konu": "yazim",
+ "sorular": [
+  {
+   "id": "yazim-h01",
+   "basamak": 3,
+   "metin": "Okul gazetesinin yazım köşesinde bu hafta şu kural hatırlatılmıştır:\n“Kişi ve yer adlarına gelen çekim ekleri kesme işaretiyle ayrılır. Kurum ve kuruluş adlarına gelen ekler ise kesmeyle ayrılmaz.”\nKöşeyi okuyan Simay, haber panosundaki dört cümleyi bu kurala göre inceledi. Birinde kesme işaretinin fazla olduğunu gördü.",
+   "kok": "Simay'ın fark ettiği cümle hangisidir?",
+   "sik": [
+    "Fidanlar Muş'tan iki kamyonla getirildi.",
+    "Sergiyi Nilgün'ün dedesi açtı.",
+    "Öneriler Türk Dil Kurumu'na gönderildi.",
+    "Belgeler Orman Genel Müdürlüğüne teslim edildi."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Muş bir yer adıdır; “-tan” eki kesmeyle ayrılır, yazım doğru.",
+    "Nilgün bir kişi adıdır; “-ün” eki kesmeyle ayrılır, yazım doğru.",
+    null,
+    "Burada kurum adı var ama kesme zaten konmamış; yazım kurala uygun."
+   ],
+   "ipucu": [
+    "Önce kesme işareti bulunan cümleleri ayır.",
+    "Kesmenin önündeki ad bir kişi mi, bir yer mi, yoksa bir kurum mu?"
+   ],
+   "cozum": [
+    "Kesme işareti “Muş'tan”, “Nilgün'ün” ve “Kurumu'na” sözlerinde var.",
+    "Muş yer adı, Nilgün kişi adıdır; kesme gerekir.",
+    "Türk Dil Kurumu bir kurum adıdır, eki kesmeyle ayrılmaz.",
+    "Doğrusu: “Türk Dil Kurumuna”."
+   ],
+   "sure": 75
+  },
+  {
+   "id": "yazim-h02",
+   "basamak": 3,
+   "metin": "Rojda, minibüste gördüğü bir anı tek cümleyle yazdı:\n“Yaşlı kadına boş koltuğu gösterdi.”\nÖğretmeni sordu: “Yaşlı olan kim? Koltuğu gösteren mi, yoksa kadın mı?” Rojda, “Koltuğu gösteren kişi yaşlıydı, kadın ise gençti.” dedi. Öğretmeni, “Öyleyse cümleye tek bir işaret koyman yeter.” diye karşılık verdi.",
+   "kok": "Rojda cümlesini nasıl yazarsa anlatmak istediği anlam tam olarak ortaya çıkar?",
+   "sik": [
+    "Yaşlı, kadına boş koltuğu gösterdi.",
+    "Yaşlı kadına, boş koltuğu gösterdi.",
+    "Yaşlı kadına boş koltuğu, gösterdi.",
+    "Yaşlı kadına; boş koltuğu gösterdi."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "“Yaşlı” ile “kadına” yine yan yana; yaşlı olan kadın gibi anlaşılıyor.",
+    "Virgül nesneyle yüklemi ayırmış; yaşlı olanın kim olduğu yine belli değil.",
+    "Noktalı virgül iki grubu ayırır. Burada “yaşlı kadın” anlamı da değişmemiş."
+   ],
+   "ipucu": [
+    "“Yaşlı” sözcüğü şu anda hangi sözcüğe yapışıyor?",
+    "“Yaşlı” ile “kadına” arasındaki bağı koparacak yeri bul."
+   ],
+   "cozum": [
+    "İşaretsiz okununca “yaşlı kadın” tek bir öbek gibi anlaşılıyor.",
+    "Oysa “yaşlı” koltuğu gösteren kişidir, yani öznedir.",
+    "Özneden sonra konan virgül onu “kadına” sözünden ayırır: “Yaşlı, kadına…”"
+   ],
+   "sure": 75
+  },
+  {
+   "id": "yazim-h03",
+   "basamak": 3,
+   "metin": "Batuhan, noktanın cümle sonu dışındaki görevlerini çalışırken şekildeki tabloyu hazırladı. Tabloyu inceleyen arkadaşı, satırlardan birinde örnekle görevin uyuşmadığını söyledi.",
+   "kok": "Tablonun hangi satırında örnek ile noktanın görevi uyuşmamaktadır?",
+   "sekil": "<svg viewBox='0 0 320 162'><rect class='c-dolu' x='2' y='6' width='24' height='30'/><text class='c-yazi' x='14.0' y='26.0' font-size='13' text-anchor='middle'></text><rect class='c-dolu' x='26' y='6' width='142' height='30'/><text class='c-yazi' x='97.0' y='26.0' font-size='13' text-anchor='middle'>Örnek</text><rect class='c-dolu' x='168' y='6' width='150' height='30'/><text class='c-yazi' x='243.0' y='26.0' font-size='13' text-anchor='middle'>Noktanın görevi</text><rect class='c-cizgi' x='2' y='36' width='24' height='30'/><text class='c-yazi' x='14.0' y='56.0' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='26' y='36' width='142' height='30'/><text class='c-yazi' x='97.0' y='56.0' font-size='13' text-anchor='middle'>Dr. Selin aradı.</text><rect class='c-cizgi' x='168' y='36' width='150' height='30'/><text class='c-yazi' x='243.0' y='56.0' font-size='13' text-anchor='middle'>kısaltmayı gösterir</text><rect class='c-cizgi' x='2' y='66' width='24' height='30'/><text class='c-yazi' x='14.0' y='86.0' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='26' y='66' width='142' height='30'/><text class='c-yazi' x='97.0' y='86.0' font-size='13' text-anchor='middle'>2. etabı kazandı.</text><rect class='c-cizgi' x='168' y='66' width='150' height='30'/><text class='c-yazi' x='243.0' y='86.0' font-size='13' text-anchor='middle'>sıra bildirir</text><rect class='c-cizgi' x='2' y='96' width='24' height='30'/><text class='c-yazi' x='14.0' y='116.0' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='26' y='96' width='142' height='30'/><text class='c-yazi' x='97.0' y='116.0' font-size='13' text-anchor='middle'>20.45'te bitti.</text><rect class='c-cizgi' x='168' y='96' width='150' height='30'/><text class='c-yazi' x='243.0' y='116.0' font-size='13' text-anchor='middle'>saat, dakika ayırır</text><rect class='c-cizgi' x='2' y='126' width='24' height='30'/><text class='c-yazi' x='14.0' y='146.0' font-size='13' text-anchor='middle'>4</text><rect class='c-cizgi' x='26' y='126' width='142' height='30'/><text class='c-yazi' x='97.0' y='146.0' font-size='13' text-anchor='middle'>12.450 fidan geldi.</text><rect class='c-cizgi' x='168' y='126' width='150' height='30'/><text class='c-yazi' x='243.0' y='146.0' font-size='13' text-anchor='middle'>günle ayı ayırır</text></svg>",
+   "sik": [
+    "1. satır",
+    "2. satır",
+    "3. satır",
+    "4. satır"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "“Dr.” doktor sözcüğünün kısaltmasıdır; eşleştirme doğru.",
+    "“2. etap” ikinci etap demektir; nokta sıra bildiriyor, eşleştirme doğru.",
+    "20 saati, 45 dakikayı gösteriyor; eşleştirme doğru.",
+    null
+   ],
+   "ipucu": [
+    "Her örneği sesli oku: “doktor”, “ikinci”…",
+    "Son örnekteki sayı bir tarih mi, yoksa bir miktar mı?"
+   ],
+   "cozum": [
+    "1: “Dr.” kısaltmadır.",
+    "2: “2.” ikinci diye okunur, sıra bildirir.",
+    "3: 20.45 saat ve dakikadır.",
+    "4: “12.450 fidan” on iki bin dört yüz elli fidandır. Nokta büyük sayının basamaklarını ayırıyor, tarih göstermiyor."
+   ],
+   "sure": 70
+  },
+  {
+   "id": "yazim-h04",
+   "basamak": 4,
+   "metin": "Bir öykü seçkisi için dört kısa metin gönderilmiştir. Seçki kurulu, yazım yanlışı bulunan metinleri düzeltilmesi için yazarlarına geri yollayacak, yanlışı olmayanı doğrudan basacaktır.",
+   "kok": "Buna göre hangi metin doğrudan basılacaktır?",
+   "sik": [
+    "Dedemin bağında üzümler eylül sonunda toplanır. O sabah herkes erkenden kalkar, sepetini alır. Kimi dalları tutar, kimi salkımları keser. Öğle sıcağı bastırınca çardağın altına geçilir, ayran yada soğuk komposto içilir.",
+    "Bizim mahalle, otobüsün son durağıdır. Şoför Nihat Bey yolcuların çoğunu adıyla tanır. Geçen akşam koltukta bir şemsiye unutulmuştu. Sapı öyle renkliydi ki sahibi kolayca bulundu. Nihat Bey de şemsiyeyi sabah ona verdi.",
+    "Kardeşim arka bahçeye küçük bir gözlem kulübesi kurdu. İçinde bir dürbün, bir defter, bir de eski battaniye var. Akşamları oraya saklanıp kirpileri bekliyor. Şuan defterinde tam dokuz kirpi resmi bulunuyor.",
+    "Okulumuzun korosu ilk konserini kasaba meydanında verdi. Rüzgâr nota kâğıtlarını uçurdu ama kimse susmadı. Dünkü yağmurdan kalan su birikintileri ışıkları yansıtıyordu. Alkışlar bitince bizde sahneye çıkıp onları kutladık."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "“Yada” yanlış; “ya da” her zaman ayrı yazılır.",
+    null,
+    "“Şuan” yanlış; “şu an” iki ayrı sözcüktür.",
+    "“Bizde” yanlış; “biz dahi” anlamı var, “biz de” olmalı."
+   ],
+   "ipucu": [
+    "Her metinde de/da, ki ve birleşik yazılan sözleri işaretle.",
+    "Üç metinde yanlış, ayrı yazılması gereken bir sözün bitişik yazılmasından doğuyor."
+   ],
+   "cozum": [
+    "Üzüm metni: “yada” → “ya da”.",
+    "Kirpi metni: “Şuan” → “Şu an”.",
+    "Koro metni: “bizde” → “biz de” (biz dahi).",
+    "Otobüs metni: “Nihat Bey”, “öyle … ki” ve “Nihat Bey de” doğru yazılmış; yanlış yok."
+   ],
+   "sure": 130
+  },
+  {
+   "id": "yazim-h05",
+   "basamak": 4,
+   "metin": "Virgülün görevlerinden ikisi şunlardır:\n• Cümle içindeki ara sözü ayırmak\n• Art arda gelen eş görevli sözcükleri ayırmak",
+   "kok": "Hangi metinde virgül bu iki görevin ikisiyle de kullanılmıştır?",
+   "sik": [
+    "Sabah erkenden pazara indik. Annem tezgâhları tek tek dolaştı, en taze ürünleri seçti. Eve dönerken torbalarımızda ıspanak, pırasa, havuç vardı. Yol boyunca kimse konuşmadı, herkes yorgundu.",
+    "Kaptan iskeledeki çocuğa seslendi: “Evlat, şu halatı bana atar mısın?” Çocuk halatı kaptı, bütün gücüyle fırlattı. Halat suya düştü ama kaptan gülümsedi. İkinci denemede tekne kıyıya bağlandı.",
+    "Kasabanın tek terzisi, alt komşumuz Leman Hanım, dükkânını bu yıl kapatıyor. Makinesini temizledi, iğnelerini kutuya yerleştirdi. Akşamüstü kepengi yavaşça indirdi, anahtarı bize bıraktı. Sokak bir an sessizleşti.",
+    "Okulun en eski ağacı, bahçedeki yaşlı dut, bu yıl da meyve verdi. Dallarında serçeler, sığırcıklar, kumrular dolaşıyor. Teneffüslerde gölgesi hiç boş kalmıyor. Geçen hafta altına yeni bir bank konuldu."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "“Ispanak, pırasa, havuç” eş görevli ama ara söz yok; öteki virgüller cümleleri ayırıyor.",
+    "“Evlat” seslenme sözü; sonraki virgül de iki cümleyi ayırıyor.",
+    "Ara söz var ama öteki virgüller sözcükleri değil, sıralı cümleleri ayırıyor.",
+    null
+   ],
+   "ipucu": [
+    "Ara sözü bulmak için iki virgül arasını çıkarıp cümleyi oku.",
+    "Kalan virgüllerin iki yanına bak: Yüklem mi var, yoksa aynı görevde sözcükler mi?"
+   ],
+   "cozum": [
+    "Pazar metni: sıralı cümle ve eş görevli sözcük; ara söz yok.",
+    "Kaptan metni: seslenme ve sıralı cümle.",
+    "Terzi metni: ara söz ve sıralı cümle.",
+    "Ağaç metni: “bahçedeki yaşlı dut” ara söz; “serçeler, sığırcıklar, kumrular” eş görevli sözcükler."
+   ],
+   "sure": 140
+  },
+  {
+   "id": "yazim-h06",
+   "basamak": 4,
+   "metin": "Seramik atölyesini gezen dört öğrenci, aynı anı aynı sözcüklerle yazmış ama farklı noktalama işaretleri kullanmıştır.",
+   "kok": "Hangi öğrencinin yazısında noktalama işaretlerinin tamamı doğru kullanılmıştır?",
+   "sik": [
+    "Usta bize tek bir soru sordu: “Toprağın sabrını hiç denediniz mi?” Sonra çarkı çevirdi, çamuru ortasına bıraktı. Masada fırça, sünger, tel; rafta boya, cila, vernik duruyordu.",
+    "Usta bize tek bir soru sordu; “Toprağın sabrını hiç denediniz mi?” Sonra çarkı çevirdi, çamuru ortasına bıraktı. Masada fırça, sünger, tel; rafta boya, cila, vernik duruyordu.",
+    "Usta bize tek bir soru sordu: “Toprağın sabrını hiç denediniz mi.” Sonra çarkı çevirdi, çamuru ortasına bıraktı. Masada fırça, sünger, tel; rafta boya, cila, vernik duruyordu.",
+    "Usta bize tek bir soru sordu: “Toprağın sabrını hiç denediniz mi?” Sonra çarkı çevirdi, çamuru ortasına bıraktı. Masada fırça, sünger, tel, rafta boya, cila, vernik duruyordu."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "“Tek bir soru sordu”dan sonra sorunun kendisi geliyor; burada iki nokta gerekir.",
+    "“Denediniz mi” soru bildiriyor; tırnağın içi soru işaretiyle bitmeli.",
+    "Masadakiler ile raftakiler virgüllü iki ayrı grup; aralarına noktalı virgül gerekir."
+   ],
+   "ipucu": [
+    "Yazılar üç yerde ayrılıyor: “sordu”dan sonra, “mi”den sonra, “tel”den sonra.",
+    "Her yer için sor: Alıntı mı geliyor, soru mu var, iki grup mu ayrılıyor?"
+   ],
+   "cozum": [
+    "“Sordu”dan sonra alıntı geliyor: iki nokta.",
+    "“Denediniz mi” sorudur: soru işareti.",
+    "“Fırça, sünger, tel” ile “boya, cila, vernik” iki gruptur: aralarına noktalı virgül.",
+    "Üç yeri de doğru olan tek yazı, “sordu:”, “mi?” ve “tel;” biçiminde olandır."
+   ],
+   "sure": 110
+  },
+  {
+   "id": "yazim-h07",
+   "basamak": 4,
+   "metin": "Kasabanın eski fotoğrafları artık (I) __hiçbir__ çekmecede unutulmayacak. Emekli fotoğrafçı Cavit Bey ile üç öğrenci, kutulardaki kareleri bilgisayara aktarıyor. İlk kutudan (II) __yirmibeş__ fotoğraf çıktı. Öğrenciler her karenin altına çekildiği yeri ve yılı yazıyor. Bazı yüzleri kimse tanımıyor, o zaman (III) __tabii__ mahallenin yaşlılarından yardım isteniyor. (IV) __Orjinal__ fotoğraflar ise zarflara konup sahiplerine geri veriliyor.",
+   "kok": "Numaralanmış sözcüklerden hangilerinin yazımı yanlıştır?",
+   "sik": [
+    "I ve II",
+    "II ve IV",
+    "I ve III",
+    "III ve IV"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "“Hiçbir” bitişik yazılır; I. sözcük doğru.",
+    null,
+    "“Hiçbir” ve “tabii” doğru yazılmış; iki doğruyu yanlış saymışsın.",
+    "“Tabii” iki i ile yazılır; III. sözcük doğru."
+   ],
+   "ipucu": [
+    "Yazıyla yazılan sayılarda sözcükler nasıl durur?",
+    "Son sözcüğü hecele: o-ri-ji-nal. Metinde eksik bir harf var mı?"
+   ],
+   "cozum": [
+    "I: “hiçbir” bitişik, doğru.",
+    "II: Sayılar yazıyla ayrı yazılır: “yirmi beş”.",
+    "III: “tabii” doğru.",
+    "IV: Doğrusu “orijinal”."
+   ],
+   "sure": 90
+  },
+  {
+   "id": "yazim-h08",
+   "basamak": 4,
+   "metin": "Bir öğrenci, “ki”nin yazımına karar vermek için şekildeki şemayı çizmiş, sonra şu cümlelerdeki “ki”leri şemadan geçirmiştir:\n(I) Bahçede( )ki salıncak yeniden boyandı.\n(II) Oda o kadar sessizdi( )ki saatin tıkırtısı duyuluyordu.\n(III) Oysa( )ki bu yolu avucumun içi gibi bilirdim.\n(IV) Bizim( )ki yarışı üçüncü bitirdi.",
+   "kok": "Cümlelerdeki “ki”ler sırasıyla şemanın hangi kutularına ulaşır?",
+   "sekil": "<svg viewBox='0 0 320 206'><rect class='c-dolu' x='60' y='8' width='200' height='32' rx='8'/><text class='c-yazi' x='160' y='29' font-size='13' text-anchor='middle'>Sonuna -ler gelebiliyor mu?</text><line class='c-cizgi' x1='100' y1='40' x2='60' y2='76'/><line class='c-cizgi' x1='210' y1='40' x2='220' y2='76'/><text class='c-yazi' x='56' y='62' font-size='13' text-anchor='middle'>evet</text><text class='c-yazi' x='240' y='62' font-size='13' text-anchor='middle'>hayır</text><rect class='c-dolu3' x='10' y='76' width='100' height='46' rx='8'/><text class='c-yazi' x='60' y='96' font-size='13' text-anchor='middle'>1. kutu</text><text class='c-yazi' x='60' y='113' font-size='13' text-anchor='middle'>bitişik yaz</text><rect class='c-dolu' x='140' y='76' width='160' height='32' rx='8'/><text class='c-yazi' x='220' y='97' font-size='13' text-anchor='middle'>Kalıplaşmış mı?</text><line class='c-cizgi' x1='190' y1='108' x2='165' y2='146'/><line class='c-cizgi' x1='250' y1='108' x2='265' y2='146'/><text class='c-yazi' x='152' y='131' font-size='13' text-anchor='middle'>evet</text><text class='c-yazi' x='284' y='131' font-size='13' text-anchor='middle'>hayır</text><rect class='c-dolu3' x='110' y='146' width='95' height='46' rx='8'/><text class='c-yazi' x='157' y='166' font-size='13' text-anchor='middle'>2. kutu</text><text class='c-yazi' x='157' y='183' font-size='13' text-anchor='middle'>bitişik yaz</text><rect class='c-dolu2' x='217' y='146' width='95' height='46' rx='8'/><text class='c-yazi' x='264' y='166' font-size='13' text-anchor='middle'>3. kutu</text><text class='c-yazi' x='264' y='183' font-size='13' text-anchor='middle'>ayrı yaz</text></svg>",
+   "sik": [
+    "1 – 3 – 3 – 1",
+    "1 – 2 – 3 – 1",
+    "1 – 3 – 2 – 1",
+    "3 – 3 – 2 – 1"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "“Oysaki” kalıplaşmıştır; 3. kutuya değil, 2. kutuya gider.",
+    "“Sessizdi ki” kalıplaşmış değil, iki yargıyı bağlıyor; “oysaki” ise kalıplaşmış. İkisi yer değiştirmiş.",
+    null,
+    "“Bahçedekiler” denebiliyor; ilk “ki” daha birinci soruda 1. kutuya gider."
+   ],
+   "ipucu": [
+    "Her “ki”nin sonuna -ler ekleyip sesli söyle.",
+    "Eklenemeyen iki “ki”den hangisi sanki, belki gibi kalıplaşmış?"
+   ],
+   "cozum": [
+    "I: bahçedekiler → evet, 1. kutu.",
+    "II: -ler gelmez, kalıplaşmış da değil → 3. kutu.",
+    "III: -ler gelmez, “oysaki” kalıplaşmıştır → 2. kutu.",
+    "IV: bizimkiler → evet, 1. kutu."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "yazim-h09",
+   "basamak": 4,
+   "metin": "Kaan, telefonunun klavyesi bozulduğu için ablasına şu mesajı baştan sona küçük harfle göndermiştir:\n“geçen hafta ninemle ağrı dağı'nın eteğindeki bir köye gittik. yolda hatice teyzeyi gördük. o da kuzeye, kars'a gidiyordu.”\nAblası, yazım kurallarına göre büyük harfle başlaması gereken sözcükleri tek tek düzeltmiştir.",
+   "kok": "Kaan'ın ablası mesajda kaç sözcüğün ilk harfini büyütmüştür?",
+   "sik": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "“Dağı'nın” küçük bırakılmış. Oysa “Ağrı Dağı” iki sözcüğüyle birlikte özel addır.",
+    null,
+    "“Teyze” de büyütülmüş. Akrabalık sözü kişi adından sonra küçük kalır.",
+    "“Teyze” ile “kuzey” de büyütülmüş. Akrabalık sözü ve yalnız yön bildiren söz küçük yazılır."
+   ],
+   "ipucu": [
+    "Önce cümle başlarını say, sonra özel adları.",
+    "“Ağrı Dağı”, “Hatice teyze” ve “kuzey” için kuralı ayrı ayrı düşün."
+   ],
+   "cozum": [
+    "Cümle başları: Geçen, Yolda, O → 3.",
+    "Yer adları: Ağrı, Dağı'nın, Kars'a → 3.",
+    "Kişi adı: Hatice → 1.",
+    "“Teyze” akrabalık sözü, “kuzey” yalnız yön bildiriyor; küçük kalır.",
+    "Toplam: 3 + 3 + 1 = 7."
+   ],
+   "sure": 110
+  },
+  {
+   "id": "yazim-h10",
+   "basamak": 4,
+   "metin": "“Etmek” ve “olmak” ile kurulan sözlerde ilk sözcükte ses düşmesi ya da ses türemesi olursa söz bitişik yazılır. İkisi de olmazsa ayrı yazılır. Şekildeki tabloda her durum için ikişer örnek vardır.",
+   "kok": "Bu kurala göre altı çizili sözlerden hangisinin yazımı doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 162'><rect class='c-dolu' x='4' y='6' width='102' height='30'/><text class='c-yazi' x='55.0' y='26.0' font-size='13' text-anchor='middle'>Ses düşer</text><rect class='c-dolu' x='106' y='6' width='102' height='30'/><text class='c-yazi' x='157.0' y='26.0' font-size='13' text-anchor='middle'>Ses türer</text><rect class='c-dolu' x='208' y='6' width='108' height='30'/><text class='c-yazi' x='262.0' y='26.0' font-size='13' text-anchor='middle'>İkisi de yok</text><rect class='c-cizgi' x='4' y='36' width='102' height='30'/><text class='c-yazi' x='55.0' y='56.0' font-size='13' text-anchor='middle'>sabır, etmek</text><rect class='c-cizgi' x='106' y='36' width='102' height='30'/><text class='c-yazi' x='157.0' y='56.0' font-size='13' text-anchor='middle'>his, etmek</text><rect class='c-cizgi' x='208' y='36' width='108' height='30'/><text class='c-yazi' x='262.0' y='56.0' font-size='13' text-anchor='middle'>yardım, etmek</text><rect class='c-cizgi' x='4' y='66' width='102' height='30'/><text class='c-yazi' x='55.0' y='86.0' font-size='13' text-anchor='middle'>sabretmek</text><rect class='c-cizgi' x='106' y='66' width='102' height='30'/><text class='c-yazi' x='157.0' y='86.0' font-size='13' text-anchor='middle'>hissetmek</text><rect class='c-cizgi' x='208' y='66' width='108' height='30'/><text class='c-yazi' x='262.0' y='86.0' font-size='13' text-anchor='middle'>yardım etmek</text><rect class='c-cizgi' x='4' y='96' width='102' height='30'/><text class='c-yazi' x='55.0' y='116.0' font-size='13' text-anchor='middle'>emir, etmek</text><rect class='c-cizgi' x='106' y='96' width='102' height='30'/><text class='c-yazi' x='157.0' y='116.0' font-size='13' text-anchor='middle'>af, etmek</text><rect class='c-cizgi' x='208' y='96' width='108' height='30'/><text class='c-yazi' x='262.0' y='116.0' font-size='13' text-anchor='middle'>söz, etmek</text><rect class='c-cizgi' x='4' y='126' width='102' height='30'/><text class='c-yazi' x='55.0' y='146.0' font-size='13' text-anchor='middle'>emretmek</text><rect class='c-cizgi' x='106' y='126' width='102' height='30'/><text class='c-yazi' x='157.0' y='146.0' font-size='13' text-anchor='middle'>affetmek</text><rect class='c-cizgi' x='208' y='126' width='108' height='30'/><text class='c-yazi' x='262.0' y='146.0' font-size='13' text-anchor='middle'>söz etmek</text></svg>",
+   "sik": [
+    "Adını listeye sabah __kayıt etti__.",
+    "Köyünü üç yıl önce __terketti__.",
+    "Bizi uzaktan akrabası __zannetti__.",
+    "Haberleri radyodan __takibetti__."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "“Kayıt” sözünde ses düşer: kaydetti. Bitişik yazılmalı.",
+    "“Terk” sözünde ses düşmez, türemez: terk etti. Ayrı yazılmalı.",
+    null,
+    "“Takip” sözünde ses düşmez, türemez: takip etti. Ayrı yazılmalı."
+   ],
+   "ipucu": [
+    "Altı çizili sözlerin ilk sözcüğünü tek başına yaz: kayıt, terk, zan, takip.",
+    "“Etti” gelince hangisinde bir ses eksiliyor, hangisine bir ses ekleniyor?"
+   ],
+   "cozum": [
+    "kayıt + etti → kaydetti: ses düşer, bitişik.",
+    "terk + etti: değişiklik yok, ayrı.",
+    "takip + etti: düşme ve türeme yok, ayrı.",
+    "zan + etti → zannetti: “n” türer, bitişik. Yazımı doğru olan budur."
+   ],
+   "sure": 100
+  },
+  {
+   "id": "yazim-h11",
+   "basamak": 4,
+   "metin": "Bir belediyenin kültür evi, dört etkinlik için dört afiş hazırlatmıştır. Afişler basılmadan önce yazım bakımından denetlenmiş, üçünde birer yazım yanlışı bulunmuştur.",
+   "kok": "Yazım yanlışı bulunmayan afiş hangisidir?",
+   "sikSekil": [
+    "<svg viewBox='0 0 320 150'><rect class='c-cizgi' x='6' y='6' width='308' height='138' rx='10'/><rect class='c-dolu2' x='6' y='6' width='308' height='38' rx='10'/><text class='c-yazi' x='160' y='31' font-size='16' text-anchor='middle'>Masal Gecesi</text><text class='c-yazi' x='160' y='72' font-size='15' text-anchor='middle'>Battaniyeni de al, gel.</text><text class='c-yazi' x='160' y='100' font-size='15' text-anchor='middle'>Başlangıç saati: 20.30</text><text class='c-yazi' x='160' y='128' font-size='15' text-anchor='middle'>Yer: Çınar Parkı</text></svg>",
+    "<svg viewBox='0 0 320 150'><rect class='c-cizgi' x='6' y='6' width='308' height='138' rx='10'/><rect class='c-dolu2' x='6' y='6' width='308' height='38' rx='10'/><text class='c-yazi' x='160' y='31' font-size='16' text-anchor='middle'>Uçurtma Şenliği</text><text class='c-yazi' x='160' y='72' font-size='15' text-anchor='middle'>Rüzgârı sakın kaçırma!</text><text class='c-yazi' x='160' y='100' font-size='15' text-anchor='middle'>İpler bizden, renkler senden.</text><text class='c-yazi' x='160' y='128' font-size='15' text-anchor='middle'>Son başvuru: 6 Mayıs'da</text></svg>",
+    "<svg viewBox='0 0 320 150'><rect class='c-cizgi' x='6' y='6' width='308' height='138' rx='10'/><rect class='c-dolu2' x='6' y='6' width='308' height='38' rx='10'/><text class='c-yazi' x='160' y='31' font-size='16' text-anchor='middle'>Fidan Dikimi</text><text class='c-yazi' x='160' y='72' font-size='15' text-anchor='middle'>Küreğini yanında getir.</text><text class='c-yazi' x='160' y='100' font-size='15' text-anchor='middle'>Önceden birşey bilmen gerekmez.</text><text class='c-yazi' x='160' y='128' font-size='15' text-anchor='middle'>Buluşma: Okulun önü, 10.00</text></svg>",
+    "<svg viewBox='0 0 320 150'><rect class='c-cizgi' x='6' y='6' width='308' height='138' rx='10'/><rect class='c-dolu2' x='6' y='6' width='308' height='38' rx='10'/><text class='c-yazi' x='160' y='31' font-size='16' text-anchor='middle'>Kitap Takası</text><text class='c-yazi' x='160' y='72' font-size='15' text-anchor='middle'>Okuduğun kitabı getir.</text><text class='c-yazi' x='160' y='100' font-size='15' text-anchor='middle'>Yenisini almak istermisin?</text><text class='c-yazi' x='160' y='128' font-size='15' text-anchor='middle'>Yer: Halk Kütüphanesi</text></svg>"
+   ],
+   "sik": [
+    "Masal Gecesi: Battaniyeni de al, gel. / Başlangıç saati: 20.30 / Yer: Çınar Parkı",
+    "Uçurtma Şenliği: Rüzgârı sakın kaçırma! / İpler bizden, renkler senden. / Son başvuru: 6 Mayıs'da",
+    "Fidan Dikimi: Küreğini yanında getir. / Önceden birşey bilmen gerekmez. / Buluşma: Okulun önü, 10.00",
+    "Kitap Takası: Okuduğun kitabı getir. / Yenisini almak istermisin? / Yer: Halk Kütüphanesi"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "“Mayıs” sert ünsüzle bitiyor; ek “-ta” olmalı: “6 Mayıs'ta”.",
+    "“Şey” hep ayrı yazılır: “bir şey”.",
+    "Soru eki önündeki sözcükten ayrılır: “ister misin”."
+   ],
+   "ipucu": [
+    "Her afişte ek alan sözcüklere ve “şey, mi, de” sözlerine bak.",
+    "“Battaniyeni de al” sözünde “de”yi çıkarınca cümle bozuluyor mu?"
+   ],
+   "cozum": [
+    "Uçurtma: “Mayıs'da” → “Mayıs'ta”.",
+    "Fidan: “birşey” → “bir şey”.",
+    "Kitap: “istermisin” → “ister misin”.",
+    "Masal: “battaniyeni de” bağlaçtır, ayrı; 20.30 nokta ile yazılmış. Yanlış yok."
+   ],
+   "sure": 100
+  },
+  {
+   "id": "yazim-h12",
+   "basamak": 4,
+   "metin": "Okul dergisinde yazıları denetleyen öğrenciler, yanlışların üstüne kısa kodlar koyuyor:\n• **A**: Ayrı yazılmalı.\n• **B**: Bitişik yazılmalı.\n• **K**: Kesme işareti konmalı.\n• **Y**: Büyük harfle başlamalı.\n\nBu ay denetlenen yazıdan bir bölüm şöyledir:\n“Bu kış Sivasa kar erken yağdı. Yollar kapanınca komşumuz Rıfat bey traktörünü çalıştırdı. Köyde ki herkes küreğini kapıp ona yardım etti. Akşam olunca bizde onu çaya çağırdık.”",
+   "kok": "Bu bölümdeki yazım yanlışlarının kodları, metindeki sırasıyla hangisidir?",
+   "sik": [
+    "K – Y – A – B",
+    "Y – K – B – A",
+    "K – B – Y – A",
+    "K – Y – B – A"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Son iki kod yer değiştirmiş: “köyde ki” birleşmeli, “bizde” ayrılmalı.",
+    "İlk iki kod yer değiştirmiş: önce “Sivasa” sözünde kesme eksiği var.",
+    "“Rıfat bey” metinde “köyde ki”den önce geçiyor; sıra karışmış.",
+    null
+   ],
+   "ipucu": [
+    "Metni cümle cümle oku; her cümlede bir yanlış var.",
+    "Özel ada gelen ek, saygı sözü, “ki” ve “de”: Dördünü sırayla düzelt."
+   ],
+   "cozum": [
+    "“Sivasa” → “Sivas'a”: K.",
+    "“Rıfat bey” → “Rıfat Bey”: Y.",
+    "“Köyde ki” → “Köydeki”: B.",
+    "“Bizde” → “biz de” (biz dahi): A.",
+    "Sıra: K – Y – B – A."
+   ],
+   "sure": 120
+  }
+ ]
+}

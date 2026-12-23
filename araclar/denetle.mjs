@@ -51,5 +51,25 @@ for(const {ders,id} of secili){
   else if(!s.sik)Q('Türkçe sorusu şıklı olmalı')}
  if(sikli&&Math.max(...yer)>sikli*.42)E('doğru şık yeri dengesiz '+yer);
  if(ders==='matematik'&&kisaYaz<kisa/2)E(`basamak 1-2: ${kisa} sorudan ${kisaYaz} şıksız`);
+ // Ek havuz: icerik/havuz-<id>.json (varsa)
+ const hy=path.join(kok,'havuz-'+id+'.json');
+ if(fs.existsSync(hy)){let h;try{h=JSON.parse(fs.readFileSync(hy,'utf8'))}catch(e){E('havuz JSON bozuk: '+e.message);continue}
+ if(h.konu!==id)E('havuz konu uyuşmuyor');const S=h.sorular||[];soru+=S.length;const yer=[0,0,0,0];let sikli=0,kisa=0,kisaYaz=0;
+ (function gez(o,y){if(typeof o==='string'){if(/sekil/i.test(y))return;if(!/ifade/.test(y)&&/<[a-zA-Z\/]|\\frac|\\sqrt|\$/.test(o))E(y+': HTML/LaTeX var');if(/\b[ABCD] şıkkı|yukarıdaki şık|[\u{1F300}-\u{1FAFF}]/u.test(o))E(y+': şık harfi ya da emoji');if(!/ifade/.test(y))for(const t of['__','\\*\\*','=='])if((o.match(new RegExp(t,'g'))||[]).length%2)E(y+': işaret çifti kapanmamış')}else if(o&&typeof o==='object')for(const[a,b]of Object.entries(o))gez(b,y+'.'+a)})(h,'havuz');
+ for(const s of S){const Q=m=>E(`${s.id}: ${m}`);
+  if(!s.id||gorulen.has(s.id))Q('id tekrar');gorulen.add(s.id);if(!s.id?.startsWith(id+'-'))Q('id öneki');if(!/-h\d\d$/.test(s.id))Q('id -hNN olmalı');if(![3,4].includes(s.basamak))Q('basamak 3-4');if(s.sikSekil){if(s.sikSekil.length!==4)Q('sikSekil 4');s.sikSekil.forEach((x,i)=>svg(x,s.id+' sikSekil'+i))}
+  if(!s.kok)Q('kok yok');if(!(s.ipucu?.length===2))Q('2 ipucu');if(!(s.cozum?.length>=1&&s.cozum.length<=6))Q('cozum');if(!(s.sure>=20&&s.sure<=180))Q('sure');
+  if(s.sekil)svg(s.sekil,s.id+' sekil');
+  if(s.sik){sikli++;if(s.sik.length!==4||new Set(s.sik.map(x=>String(x).trim())).size!==4)Q('4 farklı şık');if(!(s.dogru>=0&&s.dogru<4))Q('dogru');else yer[s.dogru]++;
+   if(s.tuzak?.length!==4||s.tuzak[s.dogru]!==null||s.tuzak.some((t,i)=>i!==s.dogru&&!t))Q('tuzak');if(s.sik.some(x=>typeof x!=='string'))Q('şık metin değil');if(s.sik.some(x=>/^(hepsi|hiçbiri)/i.test(x)))Q('hepsi/hiçbiri')}
+  else if(!/^-?\d+$/.test(s.cevap||''))Q('sik ya da tam sayı cevap');
+  if(s.basamak<3){kisa++;if(!s.sik)kisaYaz++}
+  if(ders==='matematik'){if(!s.kontrol)Q('kontrol yok');else{if(/^[\s\d.\-'"]+$/.test(s.kontrol.ifade))Q('kontrol düz sayı');
+    try{const eb=(a,b)=>b?eb(b,a%b):Math.abs(a);const v=vm.runInNewContext('('+s.kontrol.ifade+')',{Math,ebob:eb,ekok:(a,b)=>a*b/eb(a,b),asalMi:n=>{if(n<2)return false;for(let i=2;i*i<=n;i++)if(n%i===0)return false;return true},aralik:(a,b)=>Array.from({length:b-a+1},(_, i)=>a+i)},{timeout:500});
+     const b=s.kontrol.sonuc;const es=typeof b==='number'?Math.abs(v-b)<1e-9*Math.max(1,Math.abs(b)):typeof b==='object'?JSON.stringify(v)===JSON.stringify(b):v===b;if(!es)Q(`kontrol ${JSON.stringify(v)} ≠ ${JSON.stringify(b)}`);
+     if(!s.sik&&Number(s.cevap)!==Number(b))Q('cevap ≠ kontrol')}catch(e){Q('kontrol çalışmadı: '+e.message)}}}
+  else if(!s.sik)Q('Türkçe sorusu şıklı olmalı')}
+  if(S.length>=8&&Math.max(...yer)>S.length*.42)E('havuz doğru yeri dengesiz '+yer)}
+
 }
 console.log(`${secili.length} konu, ${soru} soru, ${hata} hata`);process.exit(hata?1:0);

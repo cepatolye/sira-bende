@@ -1,0 +1,431 @@
+{
+ "konu": "uslu",
+ "sorular": [
+  {
+   "id": "uslu-h01",
+   "basamak": 4,
+   "metin": "Şekildeki iki düzenekte sayı soldan giriyor, her kutuda yazan işlem sırayla uygulanıyor ve sonuç sağdan çıkıyor. İki düzenekte aynı üç işlem, farklı sırayla yer alıyor. **Pozitif** bir ▲ sayısı I. düzeneğe girince 2^{5} çıkıyor.",
+   "kok": "Aynı ▲ sayısı II. düzeneğe girerse hangi sayı çıkar?",
+   "sekil": "<svg viewBox='0 0 320 150'><text class='c-yazi' x='8' y='20' font-size='13' text-anchor='start'>I. düzenek</text><text class='c-yazi' x='18' y='52' font-size='14' text-anchor='middle'>▲</text><line class='c-cizgi' x1='32' y1='47' x2='48' y2='47'/><line class='c-cizgi' x1='48' y1='47' x2='42' y2='50.6'/><line class='c-cizgi' x1='48' y1='47' x2='42' y2='43.4'/><rect class='c-dolu' x='52' y='30' width='68' height='34'/><text class='c-yazi' x='86' y='52' font-size='13' text-anchor='middle'>karesini al</text><line class='c-cizgi' x1='121' y1='47' x2='133' y2='47'/><line class='c-cizgi' x1='133' y1='47' x2='127' y2='50.6'/><line class='c-cizgi' x1='133' y1='47' x2='127' y2='43.4'/><rect class='c-dolu' x='135' y='30' width='68' height='34'/><text class='c-yazi' x='169' y='52' font-size='13' text-anchor='middle'>× 2<tspan font-size='12' dy='-6'>−3</tspan></text><line class='c-cizgi' x1='204' y1='47' x2='216' y2='47'/><line class='c-cizgi' x1='216' y1='47' x2='210' y2='50.6'/><line class='c-cizgi' x1='216' y1='47' x2='210' y2='43.4'/><rect class='c-dolu' x='218' y='30' width='68' height='34'/><text class='c-yazi' x='252' y='52' font-size='13' text-anchor='middle'>÷ 4<tspan font-size='12' dy='-6'>2</tspan></text><line class='c-cizgi' x1='287' y1='47' x2='299' y2='47'/><line class='c-cizgi' x1='299' y1='47' x2='293' y2='50.6'/><line class='c-cizgi' x1='299' y1='47' x2='293' y2='43.4'/><text class='c-yazi' x='309' y='52' font-size='15' text-anchor='middle'>2<tspan font-size='12' dy='-6'>5</tspan></text><text class='c-yazi' x='8' y='90' font-size='13' text-anchor='start'>II. düzenek</text><text class='c-yazi' x='18' y='122' font-size='14' text-anchor='middle'>▲</text><line class='c-cizgi' x1='32' y1='117' x2='48' y2='117'/><line class='c-cizgi' x1='48' y1='117' x2='42' y2='120.6'/><line class='c-cizgi' x1='48' y1='117' x2='42' y2='113.4'/><rect class='c-dolu2' x='52' y='100' width='68' height='34'/><text class='c-yazi' x='86' y='122' font-size='13' text-anchor='middle'>÷ 4<tspan font-size='12' dy='-6'>2</tspan></text><line class='c-cizgi' x1='121' y1='117' x2='133' y2='117'/><line class='c-cizgi' x1='133' y1='117' x2='127' y2='120.6'/><line class='c-cizgi' x1='133' y1='117' x2='127' y2='113.4'/><rect class='c-dolu2' x='135' y='100' width='68' height='34'/><text class='c-yazi' x='169' y='122' font-size='13' text-anchor='middle'>× 2<tspan font-size='12' dy='-6'>−3</tspan></text><line class='c-cizgi' x1='204' y1='117' x2='216' y2='117'/><line class='c-cizgi' x1='216' y1='117' x2='210' y2='120.6'/><line class='c-cizgi' x1='216' y1='117' x2='210' y2='113.4'/><rect class='c-dolu2' x='218' y='100' width='68' height='34'/><text class='c-yazi' x='252' y='122' font-size='13' text-anchor='middle'>karesini al</text><line class='c-cizgi' x1='287' y1='117' x2='299' y2='117'/><line class='c-cizgi' x1='299' y1='117' x2='293' y2='120.6'/><line class='c-cizgi' x1='299' y1='117' x2='293' y2='113.4'/><text class='c-yazi' x='309' y='122' font-size='15' text-anchor='middle'>?</text></svg>",
+   "sik": [
+    "2^{5}",
+    "2^{−2}",
+    "2^{−1}",
+    "2^{1}"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "İşlemlerin sırası değişince sonuç değişmez sandın.",
+    null,
+    "Son kutudaki karesini alma işlemini yapmadın.",
+    "2^{−1}’in karesini alırken üsse 2 ekledin; kuvvetin kuvvetinde üsler çarpılır."
+   ],
+   "ipucu": [
+    "Önce I. düzeneği sondan başa doğru, ters işlemlerle geri sar.",
+    "4^{2} = 2^{4}. Geri sararken 2^{4} ile çarp, 2^{−3}’e böl, sonra karesi bu sayı olan pozitif sayıyı bul."
+   ],
+   "cozum": [
+    "I. düzeneği geri sar: 2^{5} × 2^{4} = 2^{9}",
+    "2^{9} ÷ 2^{−3} = 2^{12}",
+    "Karesi 2^{12} olan pozitif sayı: ▲ = 2^{6}",
+    "II. düzenek: 2^{6} ÷ 2^{4} = 2^{2},  2^{2} × 2^{−3} = 2^{−1}",
+    "(2^{−1})^{2} = 2^{−2}"
+   ],
+   "sure": 120,
+   "kontrol": {
+    "ifade": "(()=>{const x=Math.sqrt(2**5*4**2/2**-3);return Math.log2((x/4**2*2**-3)**2)})()",
+    "sonuc": -2
+   }
+  },
+  {
+   "id": "uslu-h02",
+   "basamak": 3,
+   "metin": "Aşağıdaki sayı doğrusunda 2^{4} ile 2^{6} arası, altı eş parçaya ayrılmıştır.",
+   "kok": "K noktasına karşılık gelen sayı aşağıdakilerden hangisidir?",
+   "sekil": "<svg viewBox='0 0 320 106'><line class='c-cizgi' x1='20' y1='60' x2='300' y2='60'/><line class='c-cizgi' x1='40' y1='53' x2='40' y2='67'/><line class='c-cizgi' x1='80' y1='53' x2='80' y2='67'/><line class='c-cizgi' x1='120' y1='53' x2='120' y2='67'/><line class='c-cizgi' x1='160' y1='53' x2='160' y2='67'/><line class='c-cizgi' x1='200' y1='53' x2='200' y2='67'/><line class='c-cizgi' x1='240' y1='53' x2='240' y2='67'/><line class='c-cizgi' x1='280' y1='53' x2='280' y2='67'/><text class='c-yazi' x='40' y='90' font-size='16' text-anchor='middle'>2<tspan font-size='12' dy='-6'>4</tspan></text><text class='c-yazi' x='280' y='90' font-size='16' text-anchor='middle'>2<tspan font-size='12' dy='-6'>6</tspan></text><circle class='c-dolu2' cx='160' cy='60' r='5'/><text class='c-yazi' x='160' y='42' font-size='15' text-anchor='middle'>K</text></svg>",
+   "sik": [
+    "2^{5}",
+    "3 × 2^{3}",
+    "3 × 2^{4}",
+    "5 × 2^{3}"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Üslerin ortasını aldın; 2^{4} ile 2^{6}’nın tam ortasında 2^{5} bulunmaz.",
+    "Üç parçanın uzunluğunu buldun ama başlangıçtaki 2^{4}’ü eklemedin.",
+    "Parçaları değil çizgileri saydın; K’ye kadar 4 değil 3 parça var.",
+    null
+   ],
+   "ipucu": [
+    "Üslerle değil sayıların değerleriyle çalış: 2^{4} ve 2^{6} kaç eder?",
+    "Aradaki farkı 6’ya böl, K’ye kadar kaç parça olduğunu say, sonra başlangıca ekle."
+   ],
+   "cozum": [
+    "2^{4} = 16, 2^{6} = 64, fark 48",
+    "Bir parça: 48 ÷ 6 = 8",
+    "K = 16 + 3 × 8 = 40",
+    "40 = 5 × 8 = 5 × 2^{3}"
+   ],
+   "sure": 75,
+   "kontrol": {
+    "ifade": "(2**4+3*(2**6-2**4)/6)/2**3",
+    "sonuc": 5
+   }
+  },
+  {
+   "id": "uslu-h03",
+   "basamak": 3,
+   "metin": "Şekildeki boncuklu sayı aracında her çubuğun altında o çubuktaki **bir** boncuğun değeri yazıyor. Aracın gösterdiği sayı, bütün boncukların değerlerinin toplamıdır. Defne, 10^{−1} çubuğundan 2 boncuk alıp 10^{−3} çubuğuna takıyor.",
+   "kok": "Aracın gösterdiği sayı ne kadar azalır?",
+   "sekil": "<svg viewBox='0 0 320 194'><rect class='c-dolu3' x='20' y='150' width='280' height='12'/><line class='c-cizgi' x1='52' y1='30' x2='52' y2='150'/><text class='c-yazi' x='52' y='182' font-size='14' text-anchor='middle'>10<tspan font-size='12' dy='-6'>1</tspan></text><ellipse class='c-dolu2' cx='52' cy='141' rx='15' ry='8.5'/><ellipse class='c-dolu2' cx='52' cy='123' rx='15' ry='8.5'/><line class='c-cizgi' x1='106' y1='30' x2='106' y2='150'/><text class='c-yazi' x='106' y='182' font-size='14' text-anchor='middle'>10<tspan font-size='12' dy='-6'>0</tspan></text><ellipse class='c-dolu2' cx='106' cy='141' rx='15' ry='8.5'/><line class='c-cizgi' x1='160' y1='30' x2='160' y2='150'/><text class='c-yazi' x='160' y='182' font-size='14' text-anchor='middle'>10<tspan font-size='12' dy='-6'>−1</tspan></text><ellipse class='c-dolu2' cx='160' cy='141' rx='15' ry='8.5'/><ellipse class='c-dolu2' cx='160' cy='123' rx='15' ry='8.5'/><ellipse class='c-dolu2' cx='160' cy='105' rx='15' ry='8.5'/><ellipse class='c-dolu2' cx='160' cy='87' rx='15' ry='8.5'/><ellipse class='c-dolu2' cx='160' cy='69' rx='15' ry='8.5'/><line class='c-cizgi' x1='214' y1='30' x2='214' y2='150'/><text class='c-yazi' x='214' y='182' font-size='14' text-anchor='middle'>10<tspan font-size='12' dy='-6'>−2</tspan></text><line class='c-cizgi' x1='268' y1='30' x2='268' y2='150'/><text class='c-yazi' x='268' y='182' font-size='14' text-anchor='middle'>10<tspan font-size='12' dy='-6'>−3</tspan></text><ellipse class='c-dolu2' cx='268' cy='141' rx='15' ry='8.5'/><ellipse class='c-dolu2' cx='268' cy='123' rx='15' ry='8.5'/><ellipse class='c-dolu2' cx='268' cy='105' rx='15' ry='8.5'/></svg>",
+   "sik": [
+    "1,98 × 10^{−1}",
+    "2 × 10^{−1}",
+    "2,02 × 10^{−1}",
+    "1,98 × 10^{−2}"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Alınan boncukları çıkardın ama yeni yerinde de bir değerleri olduğunu unuttun.",
+    "Yeni yerindeki değeri de azalmaya ekledin; oysa o, sayıyı artırıyor.",
+    "0,198’i yazarken virgülü bir basamak fazla kaydırdın."
+   ],
+   "ipucu": [
+    "İki boncuk eski yerinde ne kadar, yeni yerinde ne kadar ediyor?",
+    "Azalma, bu iki değerin farkıdır. Farkı bilimsel gösterimle yaz."
+   ],
+   "cozum": [
+    "Eski değer: 2 × 10^{−1} = 0,2",
+    "Yeni değer: 2 × 10^{−3} = 0,002",
+    "Azalma: 0,2 − 0,002 = 0,198",
+    "0,198 = 1,98 × 10^{−1}"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "(()=>{const f=(a,b)=>2*10+1+a*0.1+b*0.001;return (f(5,3)-f(3,5))*10})()",
+    "sonuc": 1.98
+   }
+  },
+  {
+   "id": "uslu-h04",
+   "basamak": 4,
+   "metin": "Alanı 2^{10} cm² olan kare biçimli bir kâğıt, her seferinde tam ikiye katlanarak 5 kez katlanıyor. Katlanmış kâğıt, bütün katları delinecek biçimde iki yerinden zımbalanıyor. Zımbanın açtığı her deliğin alanı 2^{−2} cm². Delikler birbirine, katlama çizgilerine ve kâğıdın kenarlarına değmiyor. (Şekil ölçekli çizilmemiştir.)",
+   "kok": "Kâğıt tamamen açıldığında kalan kâğıdın alanı kaç santimetrekaredir?",
+   "sekil": "<svg viewBox='0 0 320 162'><rect class='c-dolu' x='14' y='30' width='96' height='96'/><text class='c-yazi' x='62' y='82' font-size='14' text-anchor='middle'>2<tspan font-size='12' dy='-6'>10</tspan><tspan dy='6'> cm²</tspan></text><text class='c-yazi' x='62' y='150' font-size='13' text-anchor='middle'>Başlangıç</text><line class='c-cizgi' x1='118' y1='78' x2='136' y2='78'/><line class='c-cizgi' x1='136' y1='78' x2='130' y2='81.6'/><line class='c-cizgi' x1='136' y1='78' x2='130' y2='74.4'/><rect class='c-dolu' x='146' y='30' width='48' height='96'/><text class='c-yazi' x='170' y='150' font-size='13' text-anchor='middle'>1 katlama</text><line class='c-cizgi' x1='206' y1='78' x2='240' y2='78'/><line class='c-cizgi' x1='240' y1='78' x2='234' y2='81.6'/><line class='c-cizgi' x1='240' y1='78' x2='234' y2='74.4'/><text class='c-yazi' x='223' y='68' font-size='14' text-anchor='middle'>...</text><rect class='c-dolu' x='246' y='62' width='60' height='32'/><circle class='c-dolu2' cx='262' cy='78' r='3.5'/><circle class='c-dolu2' cx='290' cy='78' r='3.5'/><text class='c-yazi' x='276' y='150' font-size='13' text-anchor='middle'>5 katlama</text></svg>",
+   "sik": [
+    "1023,5",
+    "1016",
+    "1008",
+    "1021,5"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Yalnız üstte görünen iki deliği çıkardın; alttaki katlar da delindi.",
+    "Tek zımba deliğinin izlerini çıkardın; iki yerden zımbalandı.",
+    null,
+    "5 katlamada 5 kat oluşur sandın; her katlamada kat sayısı ikiye katlanır."
+   ],
+   "ipucu": [
+    "5 kez ikiye katlanan kâğıtta üst üste kaç kat olur?",
+    "Kâğıt açılınca delik sayısı, kat sayısının iki katı kadar olur. Hepsinin alanını bulup çıkar."
+   ],
+   "cozum": [
+    "Kat sayısı: 2^{5} = 32",
+    "Açılınca delik sayısı: 2 × 2^{5} = 2^{6}",
+    "Deliklerin alanı: 2^{6} × 2^{−2} = 2^{4} = 16 cm²",
+    "2^{10} − 2^{4} = 1024 − 16 = 1008 cm²"
+   ],
+   "sure": 110,
+   "kontrol": {
+    "ifade": "2**10-2*2**5*2**-2",
+    "sonuc": 1008
+   }
+  },
+  {
+   "id": "uslu-h05",
+   "basamak": 4,
+   "metin": "Grafik, bir şehre su veren üç barajın **tam doluyken** kaç metreküp su aldığını gösteriyor. Ölçüm gününde K barajının %50’si, L barajının %25’i, M barajının %30’u doludur. Şehir günde 2,5 × 10^{5} m³ su kullanıyor. Barajlara yeni su gelmediği ve suyun buharlaşmadığı varsayılıyor.",
+   "kok": "Barajlardaki su şehre kaç gün yeter?",
+   "sekil": "<svg viewBox='0 0 320 214'><line class='c-ince' x1='60' y1='170' x2='300' y2='170'/><text class='c-yazi' x='52' y='175' font-size='12' text-anchor='end'>0</text><line class='c-ince' x1='60' y1='149' x2='300' y2='149'/><text class='c-yazi' x='52' y='154' font-size='12' text-anchor='end'>2</text><line class='c-ince' x1='60' y1='128' x2='300' y2='128'/><text class='c-yazi' x='52' y='133' font-size='12' text-anchor='end'>4</text><line class='c-ince' x1='60' y1='107' x2='300' y2='107'/><text class='c-yazi' x='52' y='112' font-size='12' text-anchor='end'>6</text><line class='c-ince' x1='60' y1='86' x2='300' y2='86'/><text class='c-yazi' x='52' y='91' font-size='12' text-anchor='end'>8</text><line class='c-ince' x1='60' y1='65' x2='300' y2='65'/><text class='c-yazi' x='52' y='70' font-size='12' text-anchor='end'>10</text><line class='c-ince' x1='60' y1='44' x2='300' y2='44'/><text class='c-yazi' x='52' y='49' font-size='12' text-anchor='end'>12</text><rect class='c-dolu' x='88' y='86' width='40' height='84'/><text class='c-yazi' x='108' y='188' font-size='14' text-anchor='middle'>K</text><rect class='c-dolu' x='162' y='44' width='40' height='126'/><text class='c-yazi' x='182' y='188' font-size='14' text-anchor='middle'>L</text><rect class='c-dolu' x='236' y='65' width='40' height='105'/><text class='c-yazi' x='256' y='188' font-size='14' text-anchor='middle'>M</text><line class='c-cizgi' x1='60' y1='36' x2='60' y2='170'/><line class='c-cizgi' x1='60' y1='170' x2='300' y2='170'/><text class='c-yazi' x='10' y='20' font-size='13' text-anchor='start'>Hacim (× 10<tspan font-size='12' dy='-6'>7</tspan><tspan dy='6'> m³)</tspan></text><text class='c-yazi' x='180' y='208' font-size='13' text-anchor='middle'>Baraj</text></svg>",
+   "sik": [
+    "1200",
+    "400",
+    "40",
+    "4000"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Barajları tam dolu saydın; doluluk yüzdelerini kullanmadın.",
+    null,
+    "10^{8} ÷ 10^{5} işleminde üs farkını 2 aldın; fark 3’tür.",
+    "10^{8}’i 2,5 × 10^{4}’e böldün; günlük kullanım 10^{5} ile yazılmış."
+   ],
+   "ipucu": [
+    "Önce her barajdaki suyu bul; bar yüksekliği dolu hâlini gösteriyor.",
+    "Üç barajın suyunu toplayıp bilimsel gösterimle yaz, sonra günlük kullanıma böl."
+   ],
+   "cozum": [
+    "K: 8’in yarısı 4 · L: 12’nin çeyreği 3 · M: 10’un %30’u 3",
+    "Toplam: (4 + 3 + 3) × 10^{7} = 10 × 10^{7} = 10^{8} m³",
+    "10^{8} ÷ (2,5 × 10^{5}) = {{1|2,5}} × 10^{3}",
+    "0,4 × 1000 = 400 gün"
+   ],
+   "sure": 120,
+   "kontrol": {
+    "ifade": "Math.round((8*0.5+12*0.25+10*0.3)*1e7/2.5e5)",
+    "sonuc": 400
+   }
+  },
+  {
+   "id": "uslu-h06",
+   "basamak": 4,
+   "metin": "Şekildeki düzeneğe yukarıdan 4^{6} bilye bırakılıyor. Sarı noktalar yol ayrımlarını gösteriyor. Bir ayrıma gelen bilyeler, oradan aşağı inen yollara **eşit sayıda** dağılıyor ve yolların ucundaki kutulara düşüyor.",
+   "kok": "K ve L kutularına düşen bilyelerin toplam sayısı aşağıdakilerden hangisine eşittir?",
+   "sekil": "<svg viewBox='0 0 320 206'><text class='c-yazi' x='160' y='16' font-size='14' text-anchor='middle'>4<tspan font-size='12' dy='-6'>6</tspan><tspan dy='6'> bilye</tspan></text><line class='c-cizgi' x1='160' y1='22' x2='160' y2='38'/><line class='c-cizgi' x1='160' y1='38' x2='156.4' y2='32'/><line class='c-cizgi' x1='160' y1='38' x2='163.6' y2='32'/><circle class='c-dolu2' cx='160' cy='46' r='6'/><line class='c-cizgi' x1='160' y1='46' x2='86' y2='86'/><line class='c-cizgi' x1='86' y1='86' x2='89.6' y2='80'/><line class='c-cizgi' x1='86' y1='86' x2='93' y2='86.3'/><line class='c-cizgi' x1='160' y1='46' x2='214' y2='86'/><line class='c-cizgi' x1='214' y1='86' x2='207' y2='85.3'/><line class='c-cizgi' x1='214' y1='86' x2='211.3' y2='79.5'/><circle class='c-dolu2' cx='80' cy='92' r='6'/><circle class='c-dolu2' cx='220' cy='92' r='6'/><line class='c-cizgi' x1='80' y1='92' x2='26' y2='140'/><line class='c-cizgi' x1='26' y1='140' x2='28.1' y2='133.3'/><line class='c-cizgi' x1='26' y1='140' x2='32.9' y2='138.7'/><rect class='c-dolu3' x='12' y='144' width='28' height='26'/><text class='c-yazi' x='26' y='162' font-size='14' text-anchor='middle'>K</text><line class='c-cizgi' x1='80' y1='92' x2='62' y2='140'/><line class='c-cizgi' x1='62' y1='140' x2='60.7' y2='133.1'/><line class='c-cizgi' x1='62' y1='140' x2='67.5' y2='135.7'/><rect class='c-cizgi' x='48' y='144' width='28' height='26'/><text class='c-yazi' x='62' y='162' font-size='14' text-anchor='middle'></text><line class='c-cizgi' x1='80' y1='92' x2='98' y2='140'/><line class='c-cizgi' x1='98' y1='140' x2='92.5' y2='135.7'/><line class='c-cizgi' x1='98' y1='140' x2='99.3' y2='133.1'/><rect class='c-cizgi' x='84' y='144' width='28' height='26'/><text class='c-yazi' x='98' y='162' font-size='14' text-anchor='middle'></text><line class='c-cizgi' x1='80' y1='92' x2='134' y2='140'/><line class='c-cizgi' x1='134' y1='140' x2='127.1' y2='138.7'/><line class='c-cizgi' x1='134' y1='140' x2='131.9' y2='133.3'/><rect class='c-cizgi' x='120' y='144' width='28' height='26'/><text class='c-yazi' x='134' y='162' font-size='14' text-anchor='middle'></text><line class='c-cizgi' x1='220' y1='92' x2='178' y2='140'/><line class='c-cizgi' x1='178' y1='140' x2='179.2' y2='133.1'/><line class='c-cizgi' x1='178' y1='140' x2='184.7' y2='137.9'/><rect class='c-cizgi' x='164' y='144' width='28' height='26'/><line class='c-cizgi' x1='220' y1='92' x2='250' y2='112'/><line class='c-cizgi' x1='250' y1='112' x2='243' y2='111.7'/><line class='c-cizgi' x1='250' y1='112' x2='247' y2='105.7'/><circle class='c-dolu2' cx='256' cy='118' r='6'/><line class='c-cizgi' x1='256' y1='118' x2='214' y2='170'/><line class='c-cizgi' x1='214' y1='170' x2='215' y2='163.1'/><line class='c-cizgi' x1='214' y1='170' x2='220.6' y2='167.6'/><rect class='c-cizgi' x='202' y='174' width='24' height='26'/><text class='c-yazi' x='214' y='192' font-size='14' text-anchor='middle'></text><line class='c-cizgi' x1='256' y1='118' x2='242' y2='170'/><line class='c-cizgi' x1='242' y1='170' x2='240.1' y2='163.3'/><line class='c-cizgi' x1='242' y1='170' x2='247' y2='165.1'/><rect class='c-cizgi' x='230' y='174' width='24' height='26'/><text class='c-yazi' x='242' y='192' font-size='14' text-anchor='middle'></text><line class='c-cizgi' x1='256' y1='118' x2='270' y2='170'/><line class='c-cizgi' x1='270' y1='170' x2='265' y2='165.1'/><line class='c-cizgi' x1='270' y1='170' x2='271.9' y2='163.3'/><rect class='c-cizgi' x='258' y='174' width='24' height='26'/><text class='c-yazi' x='270' y='192' font-size='14' text-anchor='middle'></text><line class='c-cizgi' x1='256' y1='118' x2='300' y2='170'/><line class='c-cizgi' x1='300' y1='170' x2='293.4' y2='167.8'/><line class='c-cizgi' x1='300' y1='170' x2='298.9' y2='163.1'/><rect class='c-dolu3' x='288' y='174' width='24' height='26'/><text class='c-yazi' x='300' y='192' font-size='14' text-anchor='middle'>L</text></svg>",
+   "sik": [
+    "3 × 2^{8}",
+    "2^{17}",
+    "2^{9}",
+    "3 × 2^{2}"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "2^{9} ile 2^{8}’i toplarken üsleri topladın; bu kural yalnız çarpmada geçerli.",
+    "Yalnız K kutusundaki bilyeleri buldun, L’dekileri eklemedin.",
+    "4^{6}’yı 2^{6} sandın; 4 = 2^{2} olduğundan 4^{6} = 2^{12}’dir."
+   ],
+   "ipucu": [
+    "Yol 2’ye ayrılıyorsa bilye sayısı 2’ye, 4’e ayrılıyorsa 2^{2}’ye bölünür.",
+    "4^{6}’yı 2’nin kuvveti olarak yaz. K’ye ve L’ye giden yoldaki ayrımları tek tek izle."
+   ],
+   "cozum": [
+    "4^{6} = 2^{12}",
+    "K: önce 2’ye, sonra 4’e ayrılıyor → 2^{12} ÷ 2 ÷ 2^{2} = 2^{9}",
+    "L: 2’ye, 2’ye, 4’e ayrılıyor → 2^{12} ÷ 2 ÷ 2 ÷ 2^{2} = 2^{8}",
+    "2^{9} + 2^{8} = 512 + 256 = 768",
+    "768 = 3 × 256 = 3 × 2^{8}"
+   ],
+   "sure": 120,
+   "kontrol": {
+    "ifade": "(4**6/2/4+4**6/2/2/4)/2**8",
+    "sonuc": 3
+   }
+  },
+  {
+   "id": "uslu-h07",
+   "basamak": 4,
+   "metin": "Alanı 6^{4} cm², eni 2^{4} cm olan dikdörtgen biçimli bir kumaş, boyu 3^{2} eş parçaya bölünecek biçimde ene paralel kesiliyor (Şekil I). Elde edilen dikdörtgen şeritler, **kısa kenarlarından** uç uca, üst üste binmeden dikilerek tek ve uzun bir şerit yapılıyor (Şekil II). (Şekiller ölçekli çizilmemiştir.)",
+   "kok": "Şekil II’deki uzun şeridin çevresi kaç santimetredir?",
+   "sekil": "<svg viewBox='0 0 320 174'><rect class='c-dolu' x='64' y='30' width='22' height='38'/><rect class='c-dolu' x='86' y='30' width='22' height='38'/><rect class='c-dolu' x='108' y='30' width='22' height='38'/><rect class='c-dolu' x='130' y='30' width='22' height='38'/><rect class='c-dolu' x='152' y='30' width='22' height='38'/><rect class='c-dolu' x='174' y='30' width='22' height='38'/><rect class='c-dolu' x='196' y='30' width='22' height='38'/><rect class='c-dolu' x='218' y='30' width='22' height='38'/><rect class='c-dolu' x='240' y='30' width='22' height='38'/><line class='c-ince' x1='64' y1='20' x2='262' y2='20'/><line class='c-ince' x1='64' y1='16' x2='64' y2='24'/><line class='c-ince' x1='262' y1='16' x2='262' y2='24'/><text class='c-yazi' x='163' y='14' font-size='13' text-anchor='middle'>boy</text><text class='c-yazi' x='56' y='54' font-size='13' text-anchor='end'>2<tspan font-size='12' dy='-6'>4</tspan><tspan dy='6'> cm</tspan></text><text class='c-yazi' x='160' y='90' font-size='13' text-anchor='middle'>Şekil I</text><rect class='c-dolu' x='30' y='116' width='62' height='24'/><rect class='c-dolu' x='92' y='116' width='62' height='24'/><rect class='c-dolu' x='154' y='116' width='62' height='24'/><text class='c-yazi' x='238' y='133' font-size='16' text-anchor='middle'>...</text><rect class='c-dolu' x='252' y='116' width='56' height='24'/><text class='c-yazi' x='160' y='164' font-size='13' text-anchor='middle'>Şekil II</text></svg>",
+   "sik": [
+    "194",
+    "450",
+    "153",
+    "306"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "İlk kumaşın çevresini buldun; alan aynı kalsa da çevre değişir.",
+    "9 şeridin çevrelerini topladın; dikilen kenarlar artık çevrede değil.",
+    "Uzun şeridin yalnız bir boyu ile bir enini topladın.",
+    null
+   ],
+   "ipucu": [
+    "Önce kumaşın boyunu bul: 6^{4} = (2 × 3)^{4} = 2^{4} × 3^{4}",
+    "Bir şeridin kenarları 2^{4} cm ve boyun dokuzda biri. Kısa kenar hangisi?"
+   ],
+   "cozum": [
+    "Boy: 6^{4} ÷ 2^{4} = 3^{4} = 81 cm",
+    "Bir şerit: 81 ÷ 9 = 9 cm’ye 16 cm; kısa kenar 9 cm",
+    "Uzun şeridin boyu: 9 × 16 = 144 cm, eni 9 cm",
+    "Çevre: 2 × (144 + 9) = 306 cm"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "(()=>{const b=6**4/2**4,k=b/3**2;return 2*(3**2*2**4+k)})()",
+    "sonuc": 306
+   }
+  },
+  {
+   "id": "uslu-h08",
+   "basamak": 4,
+   "kok": "3 × 4^{7} × 5^{12} çarpımının sonucu kaç basamaklı bir sayıdır?",
+   "sik": [
+    "12",
+    "13",
+    "14",
+    "26"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Yalnız sondaki sıfırları saydın; önünde 12 var.",
+    "Baştaki 12’yi tek basamak saydın.",
+    null,
+    "4^{7} = 2^{14} yazıp 14 ile 12’yi topladın; tabanlar farklıyken üsler toplanmaz."
+   ],
+   "ipucu": [
+    "2 ile 5 yan yana gelince 10 oluşur. 4^{7}’yi 2’nin kuvveti olarak yaz.",
+    "2^{14} × 5^{12} = 2^{2} × 2^{12} × 5^{12}. Geriye kalan çarpanları ayrı topla."
+   ],
+   "cozum": [
+    "4^{7} = 2^{14} = 2^{2} × 2^{12}",
+    "2^{12} × 5^{12} = 10^{12}",
+    "3 × 2^{2} × 10^{12} = 12 × 10^{12}",
+    "12’nin yanında 12 sıfır var: 2 + 12 = 14 basamak"
+   ],
+   "sure": 90,
+   "kontrol": {
+    "ifade": "String(3n*4n**7n*5n**12n).length",
+    "sonuc": 14
+   }
+  },
+  {
+   "id": "uslu-h09",
+   "basamak": 4,
+   "metin": "Bir oyunda piyon, sarı kareden 2^{−4} sayısıyla yola çıkıyor ve okları izleyerek yeşil kareye gidiyor. Piyonun sayısı her adımda, gittiği yöne göre şeklin sağındaki kuralla değişiyor.",
+   "kok": "Piyon yeşil kareye geldiğinde sayısı kaç olur?",
+   "sekil": "<svg viewBox='0 0 320 158'><rect class='c-dolu2' x='16' y='14' width='44' height='44'/><rect class='c-ince' x='16' y='58' width='44' height='44'/><rect class='c-ince' x='16' y='102' width='44' height='44'/><rect class='c-ince' x='60' y='14' width='44' height='44'/><rect class='c-ince' x='60' y='58' width='44' height='44'/><rect class='c-ince' x='60' y='102' width='44' height='44'/><rect class='c-ince' x='104' y='14' width='44' height='44'/><rect class='c-ince' x='104' y='58' width='44' height='44'/><rect class='c-ince' x='104' y='102' width='44' height='44'/><rect class='c-ince' x='148' y='14' width='44' height='44'/><rect class='c-dolu3' x='148' y='58' width='44' height='44'/><rect class='c-ince' x='148' y='102' width='44' height='44'/><line class='c-vurgu' x1='43' y1='36' x2='76' y2='36'/><line class='c-vurgu' x1='76' y1='36' x2='70' y2='39.6'/><line class='c-vurgu' x1='76' y1='36' x2='70' y2='32.4'/><line class='c-vurgu' x1='87' y1='36' x2='120' y2='36'/><line class='c-vurgu' x1='120' y1='36' x2='114' y2='39.6'/><line class='c-vurgu' x1='120' y1='36' x2='114' y2='32.4'/><line class='c-vurgu' x1='126' y1='41' x2='126' y2='74'/><line class='c-vurgu' x1='126' y1='74' x2='122.4' y2='68'/><line class='c-vurgu' x1='126' y1='74' x2='129.6' y2='68'/><line class='c-vurgu' x1='121' y1='80' x2='88' y2='80'/><line class='c-vurgu' x1='88' y1='80' x2='94' y2='76.4'/><line class='c-vurgu' x1='88' y1='80' x2='94' y2='83.6'/><line class='c-vurgu' x1='82' y1='85' x2='82' y2='118'/><line class='c-vurgu' x1='82' y1='118' x2='78.4' y2='112'/><line class='c-vurgu' x1='82' y1='118' x2='85.6' y2='112'/><line class='c-vurgu' x1='87' y1='124' x2='120' y2='124'/><line class='c-vurgu' x1='120' y1='124' x2='114' y2='127.6'/><line class='c-vurgu' x1='120' y1='124' x2='114' y2='120.4'/><line class='c-vurgu' x1='131' y1='124' x2='164' y2='124'/><line class='c-vurgu' x1='164' y1='124' x2='158' y2='127.6'/><line class='c-vurgu' x1='164' y1='124' x2='158' y2='120.4'/><line class='c-vurgu' x1='170' y1='119' x2='170' y2='86'/><line class='c-vurgu' x1='170' y1='86' x2='173.6' y2='92'/><line class='c-vurgu' x1='170' y1='86' x2='166.4' y2='92'/><text class='c-yazi' x='32' y='30' font-size='13' text-anchor='middle'>2<tspan font-size='12' dy='-6'>−4</tspan></text><text class='c-yazi' x='170' y='73' font-size='14' text-anchor='middle'>?</text><line class='c-cizgi' x1='210' y1='28' x2='226' y2='28'/><line class='c-cizgi' x1='226' y1='28' x2='220' y2='31.6'/><line class='c-cizgi' x1='226' y1='28' x2='220' y2='24.4'/><text class='c-yazi' x='234' y='33' font-size='12' text-anchor='start'>2<tspan font-size='12' dy='-6'>3</tspan><tspan dy='6'> ile çarp</tspan></text><line class='c-cizgi' x1='226' y1='62' x2='210' y2='62'/><line class='c-cizgi' x1='210' y1='62' x2='216' y2='58.4'/><line class='c-cizgi' x1='210' y1='62' x2='216' y2='65.6'/><text class='c-yazi' x='234' y='67' font-size='12' text-anchor='start'>2<tspan font-size='12' dy='-6'>3</tspan><tspan dy='6'>’e böl</tspan></text><line class='c-cizgi' x1='218' y1='88' x2='218' y2='104'/><line class='c-cizgi' x1='218' y1='104' x2='214.4' y2='98'/><line class='c-cizgi' x1='218' y1='104' x2='221.6' y2='98'/><text class='c-yazi' x='234' y='101' font-size='12' text-anchor='start'>2<tspan font-size='12' dy='-6'>−2</tspan><tspan dy='6'>’ye böl</tspan></text><line class='c-cizgi' x1='218' y1='138' x2='218' y2='122'/><line class='c-cizgi' x1='218' y1='122' x2='221.6' y2='128'/><line class='c-cizgi' x1='218' y1='122' x2='214.4' y2='128'/><text class='c-yazi' x='234' y='135' font-size='12' text-anchor='start'>(2<tspan font-size='12' dy='-6'>−1</tspan><tspan dy='6'>)</tspan><tspan font-size='12' dy='-6'>3</tspan><tspan dy='6'> ile çarp</tspan></text></svg>",
+   "sik": [
+    "2^{−2}",
+    "2^{11}",
+    "2^{6}",
+    "2^{12}"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "2^{−2}’ye bölerken üssü 2 azalttın; eksi üslü sayıya bölünce üs artar.",
+    "(2^{−1})^{3} için üsleri topladın; kuvvetin kuvvetinde üsler çarpılır: −3.",
+    null,
+    "Sola giden adımda da 2^{3} ile çarptın; orada bölmek gerekiyordu."
+   ],
+   "ipucu": [
+    "Her kuralın üssü kaç artırdığını ya da azalttığını yaz.",
+    "2^{−2}’ye bölmek üssü 2 artırır. Yoldaki sağ, sol, aşağı ve yukarı adımları say."
+   ],
+   "cozum": [
+    "Sağa: +3 · Sola: −3 · Aşağı: −(−2) = +2 · Yukarı: −1 × 3 = −3",
+    "Yolda 4 sağ, 1 sol, 2 aşağı, 1 yukarı adım var.",
+    "Üs: −4 + 4 × 3 − 3 + 2 × 2 − 3 = 6",
+    "Sayı 2^{6} olur."
+   ],
+   "sure": 120,
+   "kontrol": {
+    "ifade": "Math.log2(2**-4*(2**3)**4/2**3/(2**-2)**2*(2**-1)**3)",
+    "sonuc": 6
+   }
+  },
+  {
+   "id": "uslu-h10",
+   "basamak": 4,
+   "metin": "Bir mikroskop, bakılan cismin boyunu 4 × 10^{2} katına büyüterek gösteriyor. Melis, bir hücrenin mikroskoptaki görüntüsünü ekrandan ölçmek için cetveli şekildeki gibi yerleştiriyor. Cetvelde her santimetre 10 eş parçaya ayrılmıştır.",
+   "kok": "Hücrenin gerçek boyu kaç metredir?",
+   "sekil": "<svg viewBox='0 0 320 174'><ellipse class='c-dolu3' cx='173.6' cy='52' rx='93.6' ry='26'/><line class='c-ince' x1='80' y1='52' x2='80' y2='104'/><line class='c-ince' x1='267.2' y1='52' x2='267.2' y2='104'/><rect class='c-dolu2' x='18' y='104' width='284' height='46'/><line class='c-cizgi' x1='28' y1='104' x2='28' y2='120'/><line class='c-ince' x1='33.2' y1='104' x2='33.2' y2='112'/><line class='c-ince' x1='38.4' y1='104' x2='38.4' y2='112'/><line class='c-ince' x1='43.6' y1='104' x2='43.6' y2='112'/><line class='c-ince' x1='48.8' y1='104' x2='48.8' y2='112'/><line class='c-cizgi' x1='54' y1='104' x2='54' y2='116'/><line class='c-ince' x1='59.2' y1='104' x2='59.2' y2='112'/><line class='c-ince' x1='64.4' y1='104' x2='64.4' y2='112'/><line class='c-ince' x1='69.6' y1='104' x2='69.6' y2='112'/><line class='c-ince' x1='74.8' y1='104' x2='74.8' y2='112'/><line class='c-cizgi' x1='80' y1='104' x2='80' y2='120'/><line class='c-ince' x1='85.2' y1='104' x2='85.2' y2='112'/><line class='c-ince' x1='90.4' y1='104' x2='90.4' y2='112'/><line class='c-ince' x1='95.6' y1='104' x2='95.6' y2='112'/><line class='c-ince' x1='100.8' y1='104' x2='100.8' y2='112'/><line class='c-cizgi' x1='106' y1='104' x2='106' y2='116'/><line class='c-ince' x1='111.2' y1='104' x2='111.2' y2='112'/><line class='c-ince' x1='116.4' y1='104' x2='116.4' y2='112'/><line class='c-ince' x1='121.6' y1='104' x2='121.6' y2='112'/><line class='c-ince' x1='126.8' y1='104' x2='126.8' y2='112'/><line class='c-cizgi' x1='132' y1='104' x2='132' y2='120'/><line class='c-ince' x1='137.2' y1='104' x2='137.2' y2='112'/><line class='c-ince' x1='142.4' y1='104' x2='142.4' y2='112'/><line class='c-ince' x1='147.6' y1='104' x2='147.6' y2='112'/><line class='c-ince' x1='152.8' y1='104' x2='152.8' y2='112'/><line class='c-cizgi' x1='158' y1='104' x2='158' y2='116'/><line class='c-ince' x1='163.2' y1='104' x2='163.2' y2='112'/><line class='c-ince' x1='168.4' y1='104' x2='168.4' y2='112'/><line class='c-ince' x1='173.6' y1='104' x2='173.6' y2='112'/><line class='c-ince' x1='178.8' y1='104' x2='178.8' y2='112'/><line class='c-cizgi' x1='184' y1='104' x2='184' y2='120'/><line class='c-ince' x1='189.2' y1='104' x2='189.2' y2='112'/><line class='c-ince' x1='194.4' y1='104' x2='194.4' y2='112'/><line class='c-ince' x1='199.6' y1='104' x2='199.6' y2='112'/><line class='c-ince' x1='204.8' y1='104' x2='204.8' y2='112'/><line class='c-cizgi' x1='210' y1='104' x2='210' y2='116'/><line class='c-ince' x1='215.2' y1='104' x2='215.2' y2='112'/><line class='c-ince' x1='220.4' y1='104' x2='220.4' y2='112'/><line class='c-ince' x1='225.6' y1='104' x2='225.6' y2='112'/><line class='c-ince' x1='230.8' y1='104' x2='230.8' y2='112'/><line class='c-cizgi' x1='236' y1='104' x2='236' y2='120'/><line class='c-ince' x1='241.2' y1='104' x2='241.2' y2='112'/><line class='c-ince' x1='246.4' y1='104' x2='246.4' y2='112'/><line class='c-ince' x1='251.6' y1='104' x2='251.6' y2='112'/><line class='c-ince' x1='256.8' y1='104' x2='256.8' y2='112'/><line class='c-cizgi' x1='262' y1='104' x2='262' y2='116'/><line class='c-ince' x1='267.2' y1='104' x2='267.2' y2='112'/><line class='c-ince' x1='272.4' y1='104' x2='272.4' y2='112'/><line class='c-ince' x1='277.6' y1='104' x2='277.6' y2='112'/><line class='c-ince' x1='282.8' y1='104' x2='282.8' y2='112'/><line class='c-cizgi' x1='288' y1='104' x2='288' y2='120'/><text class='c-yazi' x='28' y='138' font-size='13' text-anchor='middle'>0</text><text class='c-yazi' x='80' y='138' font-size='13' text-anchor='middle'>1</text><text class='c-yazi' x='132' y='138' font-size='13' text-anchor='middle'>2</text><text class='c-yazi' x='184' y='138' font-size='13' text-anchor='middle'>3</text><text class='c-yazi' x='236' y='138' font-size='13' text-anchor='middle'>4</text><text class='c-yazi' x='288' y='138' font-size='13' text-anchor='middle'>5</text><text class='c-yazi' x='160' y='20' font-size='13' text-anchor='middle'>hücrenin görüntüsü</text><text class='c-yazi' x='300' y='166' font-size='13' text-anchor='end'>cm</text></svg>",
+   "sik": [
+    "1,15 × 10^{−4}",
+    "9 × 10^{−3}",
+    "1,44 × 10^{1}",
+    "9 × 10^{−5}"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Boyu 4,6 cm okudun; görüntü cetvelin 0’ından değil 1’inden başlıyor.",
+    "Santimetreyi metreye çevirmeyi unuttun.",
+    "400’e bölmek yerine çarptın; gerçek boy görüntüden küçük olmalı.",
+    null
+   ],
+   "ipucu": [
+    "Görüntü cetvelin hangi çizgisinden başlayıp hangisinde bitiyor?",
+    "Görüntünün boyunu 4 × 10^{2}’ye böl, sonra santimetreyi metreye çevir (1 cm = 10^{−2} m)."
+   ],
+   "cozum": [
+    "Görüntü 1’den 4,6’ya kadar: 4,6 − 1 = 3,6 cm",
+    "Gerçek boy: 3,6 ÷ (4 × 10^{2}) = 0,9 × 10^{−2} cm",
+    "0,9 × 10^{−2} = 9 × 10^{−3} cm",
+    "9 × 10^{−3} × 10^{−2} = 9 × 10^{−5} m"
+   ],
+   "sure": 120,
+   "kontrol": {
+    "ifade": "Math.round((4.6-1)/400/100*1e9)/1e4",
+    "sonuc": 9
+   }
+  },
+  {
+   "id": "uslu-h11",
+   "basamak": 3,
+   "metin": "A = −2^{2},   B = (−2)^{3},   C = {{1|2^{−1}}},   D = (−5)^{0}",
+   "kok": "Bu dört sayı, aşağıdaki sayı doğrularının hangisinde doğru gösterilmiştir?",
+   "sik": [
+    "A: −4, B: −8, C: 2, D: 1",
+    "A: 4, B: −8, C: 2, D: 1",
+    "A: −4, B: −8, C: −2, D: 1",
+    "A: −4, B: −6, C: 2, D: 0"
+   ],
+   "sikSekil": [
+    "<svg viewBox='0 0 320 80'><line class='c-cizgi' x1='160' y1='46' x2='304' y2='46'/><line class='c-cizgi' x1='304' y1='46' x2='298' y2='49.6'/><line class='c-cizgi' x1='304' y1='46' x2='298' y2='42.4'/><line class='c-cizgi' x1='160' y1='46' x2='16' y2='46'/><line class='c-cizgi' x1='16' y1='46' x2='22' y2='42.4'/><line class='c-cizgi' x1='16' y1='46' x2='22' y2='49.6'/><line class='c-cizgi' x1='32' y1='42' x2='32' y2='50'/><line class='c-cizgi' x1='48' y1='42' x2='48' y2='50'/><line class='c-cizgi' x1='64' y1='42' x2='64' y2='50'/><line class='c-cizgi' x1='80' y1='42' x2='80' y2='50'/><line class='c-cizgi' x1='96' y1='42' x2='96' y2='50'/><line class='c-cizgi' x1='112' y1='42' x2='112' y2='50'/><line class='c-cizgi' x1='128' y1='42' x2='128' y2='50'/><line class='c-cizgi' x1='144' y1='42' x2='144' y2='50'/><line class='c-cizgi' x1='160' y1='42' x2='160' y2='50'/><line class='c-cizgi' x1='176' y1='42' x2='176' y2='50'/><line class='c-cizgi' x1='192' y1='42' x2='192' y2='50'/><line class='c-cizgi' x1='208' y1='42' x2='208' y2='50'/><line class='c-cizgi' x1='224' y1='42' x2='224' y2='50'/><line class='c-cizgi' x1='240' y1='42' x2='240' y2='50'/><line class='c-cizgi' x1='256' y1='42' x2='256' y2='50'/><line class='c-cizgi' x1='272' y1='42' x2='272' y2='50'/><line class='c-cizgi' x1='288' y1='42' x2='288' y2='50'/><text class='c-yazi' x='32' y='70' font-size='12' text-anchor='middle'>−8</text><text class='c-yazi' x='96' y='70' font-size='12' text-anchor='middle'>−4</text><text class='c-yazi' x='160' y='70' font-size='12' text-anchor='middle'>0</text><text class='c-yazi' x='224' y='70' font-size='12' text-anchor='middle'>4</text><text class='c-yazi' x='288' y='70' font-size='12' text-anchor='middle'>8</text><circle class='c-dolu2' cx='96' cy='46' r='5'/><text class='c-yazi' x='96' y='30' font-size='14' text-anchor='middle'>A</text><circle class='c-dolu2' cx='32' cy='46' r='5'/><text class='c-yazi' x='32' y='30' font-size='14' text-anchor='middle'>B</text><circle class='c-dolu2' cx='192' cy='46' r='5'/><text class='c-yazi' x='192' y='30' font-size='14' text-anchor='middle'>C</text><circle class='c-dolu2' cx='176' cy='46' r='5'/><text class='c-yazi' x='176' y='30' font-size='14' text-anchor='middle'>D</text></svg>",
+    "<svg viewBox='0 0 320 80'><line class='c-cizgi' x1='160' y1='46' x2='304' y2='46'/><line class='c-cizgi' x1='304' y1='46' x2='298' y2='49.6'/><line class='c-cizgi' x1='304' y1='46' x2='298' y2='42.4'/><line class='c-cizgi' x1='160' y1='46' x2='16' y2='46'/><line class='c-cizgi' x1='16' y1='46' x2='22' y2='42.4'/><line class='c-cizgi' x1='16' y1='46' x2='22' y2='49.6'/><line class='c-cizgi' x1='32' y1='42' x2='32' y2='50'/><line class='c-cizgi' x1='48' y1='42' x2='48' y2='50'/><line class='c-cizgi' x1='64' y1='42' x2='64' y2='50'/><line class='c-cizgi' x1='80' y1='42' x2='80' y2='50'/><line class='c-cizgi' x1='96' y1='42' x2='96' y2='50'/><line class='c-cizgi' x1='112' y1='42' x2='112' y2='50'/><line class='c-cizgi' x1='128' y1='42' x2='128' y2='50'/><line class='c-cizgi' x1='144' y1='42' x2='144' y2='50'/><line class='c-cizgi' x1='160' y1='42' x2='160' y2='50'/><line class='c-cizgi' x1='176' y1='42' x2='176' y2='50'/><line class='c-cizgi' x1='192' y1='42' x2='192' y2='50'/><line class='c-cizgi' x1='208' y1='42' x2='208' y2='50'/><line class='c-cizgi' x1='224' y1='42' x2='224' y2='50'/><line class='c-cizgi' x1='240' y1='42' x2='240' y2='50'/><line class='c-cizgi' x1='256' y1='42' x2='256' y2='50'/><line class='c-cizgi' x1='272' y1='42' x2='272' y2='50'/><line class='c-cizgi' x1='288' y1='42' x2='288' y2='50'/><text class='c-yazi' x='32' y='70' font-size='12' text-anchor='middle'>−8</text><text class='c-yazi' x='96' y='70' font-size='12' text-anchor='middle'>−4</text><text class='c-yazi' x='160' y='70' font-size='12' text-anchor='middle'>0</text><text class='c-yazi' x='224' y='70' font-size='12' text-anchor='middle'>4</text><text class='c-yazi' x='288' y='70' font-size='12' text-anchor='middle'>8</text><circle class='c-dolu2' cx='224' cy='46' r='5'/><text class='c-yazi' x='224' y='30' font-size='14' text-anchor='middle'>A</text><circle class='c-dolu2' cx='32' cy='46' r='5'/><text class='c-yazi' x='32' y='30' font-size='14' text-anchor='middle'>B</text><circle class='c-dolu2' cx='192' cy='46' r='5'/><text class='c-yazi' x='192' y='30' font-size='14' text-anchor='middle'>C</text><circle class='c-dolu2' cx='176' cy='46' r='5'/><text class='c-yazi' x='176' y='30' font-size='14' text-anchor='middle'>D</text></svg>",
+    "<svg viewBox='0 0 320 80'><line class='c-cizgi' x1='160' y1='46' x2='304' y2='46'/><line class='c-cizgi' x1='304' y1='46' x2='298' y2='49.6'/><line class='c-cizgi' x1='304' y1='46' x2='298' y2='42.4'/><line class='c-cizgi' x1='160' y1='46' x2='16' y2='46'/><line class='c-cizgi' x1='16' y1='46' x2='22' y2='42.4'/><line class='c-cizgi' x1='16' y1='46' x2='22' y2='49.6'/><line class='c-cizgi' x1='32' y1='42' x2='32' y2='50'/><line class='c-cizgi' x1='48' y1='42' x2='48' y2='50'/><line class='c-cizgi' x1='64' y1='42' x2='64' y2='50'/><line class='c-cizgi' x1='80' y1='42' x2='80' y2='50'/><line class='c-cizgi' x1='96' y1='42' x2='96' y2='50'/><line class='c-cizgi' x1='112' y1='42' x2='112' y2='50'/><line class='c-cizgi' x1='128' y1='42' x2='128' y2='50'/><line class='c-cizgi' x1='144' y1='42' x2='144' y2='50'/><line class='c-cizgi' x1='160' y1='42' x2='160' y2='50'/><line class='c-cizgi' x1='176' y1='42' x2='176' y2='50'/><line class='c-cizgi' x1='192' y1='42' x2='192' y2='50'/><line class='c-cizgi' x1='208' y1='42' x2='208' y2='50'/><line class='c-cizgi' x1='224' y1='42' x2='224' y2='50'/><line class='c-cizgi' x1='240' y1='42' x2='240' y2='50'/><line class='c-cizgi' x1='256' y1='42' x2='256' y2='50'/><line class='c-cizgi' x1='272' y1='42' x2='272' y2='50'/><line class='c-cizgi' x1='288' y1='42' x2='288' y2='50'/><text class='c-yazi' x='32' y='70' font-size='12' text-anchor='middle'>−8</text><text class='c-yazi' x='96' y='70' font-size='12' text-anchor='middle'>−4</text><text class='c-yazi' x='160' y='70' font-size='12' text-anchor='middle'>0</text><text class='c-yazi' x='224' y='70' font-size='12' text-anchor='middle'>4</text><text class='c-yazi' x='288' y='70' font-size='12' text-anchor='middle'>8</text><circle class='c-dolu2' cx='96' cy='46' r='5'/><text class='c-yazi' x='96' y='30' font-size='14' text-anchor='middle'>A</text><circle class='c-dolu2' cx='32' cy='46' r='5'/><text class='c-yazi' x='32' y='30' font-size='14' text-anchor='middle'>B</text><circle class='c-dolu2' cx='128' cy='46' r='5'/><text class='c-yazi' x='128' y='30' font-size='14' text-anchor='middle'>C</text><circle class='c-dolu2' cx='176' cy='46' r='5'/><text class='c-yazi' x='176' y='30' font-size='14' text-anchor='middle'>D</text></svg>",
+    "<svg viewBox='0 0 320 80'><line class='c-cizgi' x1='160' y1='46' x2='304' y2='46'/><line class='c-cizgi' x1='304' y1='46' x2='298' y2='49.6'/><line class='c-cizgi' x1='304' y1='46' x2='298' y2='42.4'/><line class='c-cizgi' x1='160' y1='46' x2='16' y2='46'/><line class='c-cizgi' x1='16' y1='46' x2='22' y2='42.4'/><line class='c-cizgi' x1='16' y1='46' x2='22' y2='49.6'/><line class='c-cizgi' x1='32' y1='42' x2='32' y2='50'/><line class='c-cizgi' x1='48' y1='42' x2='48' y2='50'/><line class='c-cizgi' x1='64' y1='42' x2='64' y2='50'/><line class='c-cizgi' x1='80' y1='42' x2='80' y2='50'/><line class='c-cizgi' x1='96' y1='42' x2='96' y2='50'/><line class='c-cizgi' x1='112' y1='42' x2='112' y2='50'/><line class='c-cizgi' x1='128' y1='42' x2='128' y2='50'/><line class='c-cizgi' x1='144' y1='42' x2='144' y2='50'/><line class='c-cizgi' x1='160' y1='42' x2='160' y2='50'/><line class='c-cizgi' x1='176' y1='42' x2='176' y2='50'/><line class='c-cizgi' x1='192' y1='42' x2='192' y2='50'/><line class='c-cizgi' x1='208' y1='42' x2='208' y2='50'/><line class='c-cizgi' x1='224' y1='42' x2='224' y2='50'/><line class='c-cizgi' x1='240' y1='42' x2='240' y2='50'/><line class='c-cizgi' x1='256' y1='42' x2='256' y2='50'/><line class='c-cizgi' x1='272' y1='42' x2='272' y2='50'/><line class='c-cizgi' x1='288' y1='42' x2='288' y2='50'/><text class='c-yazi' x='32' y='70' font-size='12' text-anchor='middle'>−8</text><text class='c-yazi' x='96' y='70' font-size='12' text-anchor='middle'>−4</text><text class='c-yazi' x='160' y='70' font-size='12' text-anchor='middle'>0</text><text class='c-yazi' x='224' y='70' font-size='12' text-anchor='middle'>4</text><text class='c-yazi' x='288' y='70' font-size='12' text-anchor='middle'>8</text><circle class='c-dolu2' cx='96' cy='46' r='5'/><text class='c-yazi' x='96' y='30' font-size='14' text-anchor='middle'>A</text><circle class='c-dolu2' cx='64' cy='46' r='5'/><text class='c-yazi' x='64' y='30' font-size='14' text-anchor='middle'>B</text><circle class='c-dolu2' cx='192' cy='46' r='5'/><text class='c-yazi' x='192' y='30' font-size='14' text-anchor='middle'>C</text><circle class='c-dolu2' cx='160' cy='46' r='5'/><text class='c-yazi' x='160' y='30' font-size='14' text-anchor='middle'>D</text></svg>"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "−2^{2} ile (−2)^{2}’yi aynı sandın; parantez yoksa eksi en sona kalır.",
+    "Eksi üssün sayıyı eksi yaptığını sandın; {{1|2^{−1}}} = 2’dir.",
+    "Üssü tabanla çarptın: −2 × 3 = −6, −5 × 0 = 0. Üs, tekrarlı çarpmadır."
+   ],
+   "ipucu": [
+    "Her sayının değerini ayrı ayrı bul; parantez olup olmadığına bak.",
+    "Eksi üs ters çevirir; 0’dan farklı her sayının sıfırıncı kuvveti 1’dir."
+   ],
+   "cozum": [
+    "A = −(2 × 2) = −4",
+    "B = (−2) × (−2) × (−2) = −8",
+    "C = 1 ÷ {{1|2}} = 2",
+    "D = 1"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "[-(2**2),(-2)**3,1/2**-1,(-5)**0].join()",
+    "sonuc": "-4,-8,2,1"
+   }
+  },
+  {
+   "id": "uslu-h12",
+   "basamak": 4,
+   "metin": "Bir okulun arşiv bilgisayarındaki dosyalar tabloda gösterilmiştir. Bilgi işlem sorumlusu Okan, bu dosyaların tamamını başka bir bilgisayara taşıyacak. (1 GB = 2^{10} MB)",
+   "kok": "Bu dosyalar toplam kaç GB yer kaplar?",
+   "sekil": "<svg viewBox='0 0 320 156'><rect class='c-dolu' x='16' y='10' width='84' height='34'/><text class='c-yazi' x='58' y='32' font-size='13' text-anchor='middle'>Dosya türü</text><rect class='c-dolu' x='100' y='10' width='92' height='34'/><text class='c-yazi' x='146' y='32' font-size='13' text-anchor='middle'>Dosya sayısı</text><rect class='c-dolu' x='192' y='10' width='112' height='34'/><text class='c-yazi' x='248' y='32' font-size='13' text-anchor='middle'>Bir dosya (MB)</text><rect class='c-cizgi' x='16' y='44' width='84' height='34'/><text class='c-yazi' x='58' y='66' font-size='13' text-anchor='middle'>Fotoğraf</text><rect class='c-cizgi' x='100' y='44' width='92' height='34'/><text class='c-yazi' x='146' y='66' font-size='13' text-anchor='middle'>2<tspan font-size='12' dy='-6'>11</tspan></text><rect class='c-cizgi' x='192' y='44' width='112' height='34'/><text class='c-yazi' x='248' y='66' font-size='13' text-anchor='middle'>2<tspan font-size='12' dy='-6'>2</tspan></text><rect class='c-cizgi' x='16' y='78' width='84' height='34'/><text class='c-yazi' x='58' y='100' font-size='13' text-anchor='middle'>Video</text><rect class='c-cizgi' x='100' y='78' width='92' height='34'/><text class='c-yazi' x='146' y='100' font-size='13' text-anchor='middle'>2<tspan font-size='12' dy='-6'>5</tspan></text><rect class='c-cizgi' x='192' y='78' width='112' height='34'/><text class='c-yazi' x='248' y='100' font-size='13' text-anchor='middle'>2<tspan font-size='12' dy='-6'>8</tspan></text><rect class='c-cizgi' x='16' y='112' width='84' height='34'/><text class='c-yazi' x='58' y='134' font-size='13' text-anchor='middle'>Ses kaydı</text><rect class='c-cizgi' x='100' y='112' width='92' height='34'/><text class='c-yazi' x='146' y='134' font-size='13' text-anchor='middle'>2<tspan font-size='12' dy='-6'>9</tspan></text><rect class='c-cizgi' x='192' y='112' width='112' height='34'/><text class='c-yazi' x='248' y='134' font-size='13' text-anchor='middle'>2<tspan font-size='12' dy='-6'>3</tspan></text></svg>",
+   "sik": [
+    "16",
+    "20",
+    "2^{28}",
+    "5 × 2^{12}"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Yalnız fotoğraf ve videoları topladın; ses dosyaları da taşınacak.",
+    null,
+    "Toplama işleminde üsleri topladın: 13 + 13 + 12. Bu kural yalnız çarpmada geçerli.",
+    "MB cinsinden toplamı buldun; GB’a çevirmek için 2^{10}’a bölmek gerekir."
+   ],
+   "ipucu": [
+    "Her satırda dosya sayısı ile bir dosyanın boyutunu çarp.",
+    "Toplarken üsleri toplama; hepsini 2^{12} cinsinden yaz, sonra 2^{10}’a böl."
+   ],
+   "cozum": [
+    "Fotoğraf: 2^{11} × 2^{2} = 2^{13} MB",
+    "Video: 2^{5} × 2^{8} = 2^{13} MB",
+    "Ses: 2^{9} × 2^{3} = 2^{12} MB",
+    "Toplam: 2 × 2^{12} + 2 × 2^{12} + 2^{12} = 5 × 2^{12} MB",
+    "5 × 2^{12} ÷ 2^{10} = 5 × 2^{2} = 20 GB"
+   ],
+   "sure": 110,
+   "kontrol": {
+    "ifade": "(2**11*2**2+2**5*2**8+2**9*2**3)/2**10",
+    "sonuc": 20
+   }
+  }
+ ]
+}

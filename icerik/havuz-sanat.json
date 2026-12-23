@@ -1,0 +1,362 @@
+{
+ "konu": "sanat",
+ "sorular": [
+  {
+   "id": "sanat-h01",
+   "basamak": 3,
+   "kok": "“Gündüz susar bizim sokak, / ----” dizelerinde karşıtlık oluşturmak için boş bırakılan yere hangisi getirilmelidir?",
+   "sik": [
+    "Bir kedi geçer kaldırımdan.",
+    "Evler de dalar sessizliğe.",
+    "Taşları mermer gibi parlar.",
+    "Gece konuşur durmadan."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Sokağa yeni bir ayrıntı eklenmiş, zıt bir kavram yok.",
+    "“Susar” ile “sessizlik” zıt değil, birbirine yakın anlamda.",
+    "Burada benzetme var; ilk dizedeki sözlerin zıddı kullanılmamış.",
+    null
+   ],
+   "ipucu": [
+    "İlk dizedeki hangi iki sözcüğün zıddı olabilir?",
+    "“Gündüz” ve “susar” sözcüklerinin karşısına zıtlarını yaz."
+   ],
+   "cozum": [
+    "gündüz ↔ gece",
+    "susar ↔ konuşur",
+    "Zıt anlamlar bir araya gelir: karşıtlık."
+   ],
+   "sure": 60
+  },
+  {
+   "id": "sanat-h02",
+   "basamak": 3,
+   "metin": "(I) Sabah altı gibi yola çıktık. (II) Sis, vadinin üstüne tül gibi serilmişti. (III) Rehberimiz geldiği gibi bize yolu gösterdi. (IV) Dik yokuşta dizlerim yaprak gibi titriyordu. Yine de zirveye kadar hiç durmadık.",
+   "kok": "Numaralanmış cümlelerin hangilerinde “gibi” sözcüğü benzetme kurmuştur?",
+   "sik": [
+    "I ve III",
+    "II ve IV",
+    "II ve III",
+    "I ve IV"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Bu iki cümlede “gibi” zaman bildiriyor: altı sularında, gelir gelmez.",
+    null,
+    "III. cümlede “geldiği gibi” sözü “gelir gelmez” demek.",
+    "I. cümlede “altı gibi” sözü “altı sularında” demek."
+   ],
+   "ipucu": [
+    "Her “gibi” için sor: Ne, neye benzetiliyor?",
+    "Yerine “sularında” ya da “gelir gelmez” koyabildiğin cümleleri ele."
+   ],
+   "cozum": [
+    "I: altı gibi → yaklaşık zaman",
+    "II: sis ~ tül → benzetme",
+    "III: geldiği gibi → gelir gelmez",
+    "IV: dizler ~ yaprak → benzetme"
+   ],
+   "sure": 75
+  },
+  {
+   "id": "sanat-h03",
+   "basamak": 3,
+   "kok": "Afişte musluğun söylediği sözde bir söz sanatı vardır. Aynı söz sanatı hangi cümlede yapılmıştır?",
+   "sekil": "<svg viewBox='0 0 320 170'><rect class='c-ince' x='6' y='6' width='308' height='158' rx='10'/><path class='c-dolu' d='M30 60 H92 Q110 60 110 80 V96 H92 V84 Q92 78 86 78 H30 Z'/><rect class='c-dolu' x='52' y='40' width='14' height='20' rx='0'/><rect class='c-dolu' x='38' y='30' width='42' height='10' rx='4'/><path class='c-dolu' d='M101 108 Q92 122 101 126 Q110 122 101 108 Z'/><path class='c-cizgi' d='M150 24 H290 Q300 24 300 34 V92 Q300 102 290 102 H150 Q140 102 140 92 V78 L118 70 L140 62 V34 Q140 24 150 24 Z'/><text class='c-yazi' x='220' y='50' font-size='14' text-anchor='middle'>Beni sıkı kapat,</text><text class='c-yazi' x='220' y='70' font-size='14' text-anchor='middle'>bütün gece</text><text class='c-yazi' x='220' y='90' font-size='14' text-anchor='middle'>ağlamayayım!</text><text class='c-yazi' x='160' y='150' font-size='14' text-anchor='middle'>Su Tasarrufu Haftası</text></svg>",
+   "sik": [
+    "Eski saat, “Acele et, geç kalıyorsun!” diye beni uyardı.",
+    "Musluk bütün gece damla damla ağladı.",
+    "Öğretmenimiz, “Suyu boşa akıtmayın!” dedi.",
+    "Damlalar ışıkta inci taneleri gibi parlıyordu."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Musluk insan gibi ağlıyor ama söz söylemiyor; yalnız kişileştirme.",
+    "Bir konuşma var ama konuşan zaten insan.",
+    "Damlalar inciye benzetilmiş; konuşan bir varlık yok."
+   ],
+   "ipucu": [
+    "Afişte sözü kim söylüyor?",
+    "İnsan olmayan bir varlığın ağzından çıkan sözü ara."
+   ],
+   "cozum": [
+    "Afişte musluk söz söylüyor: konuşturma",
+    "Saat de insan değil ama söz söylüyor: konuşturma"
+   ],
+   "sure": 65
+  },
+  {
+   "id": "sanat-h04",
+   "basamak": 4,
+   "metin": "Okul gazetesinin editörü Elif, köydeki eski çeşmenin onarımını anlatan bir haberi inceledi. Haberin, çeşmenin onarılmasıyla ilgili hangi sorulara cevap verdiğini tabloya işledi.",
+   "kok": "Elif’in tablosuna uyan haber metni hangisidir?",
+   "sekil": "<svg viewBox='0 0 320 190'><rect class='c-dolu' x='4' y='4' width='150' height='26' rx='0'/><text class='c-yazi' x='79.0' y='21.5' font-size='13' text-anchor='middle'>Soru</text><rect class='c-dolu' x='154' y='4' width='162' height='26' rx='0'/><text class='c-yazi' x='235.0' y='21.5' font-size='13' text-anchor='middle'>Haberde cevabı</text><rect class='c-dolu2' x='4' y='30' width='150' height='26' rx='0'/><text class='c-yazi' x='79.0' y='47.5' font-size='13' text-anchor='middle'>Ne oldu?</text><rect class='c-cizgi' x='154' y='30' width='162' height='26' rx='0'/><text class='c-yazi' x='235.0' y='47.5' font-size='13' text-anchor='middle'>var</text><rect class='c-dolu2' x='4' y='56' width='150' height='26' rx='0'/><text class='c-yazi' x='79.0' y='73.5' font-size='13' text-anchor='middle'>Nerede?</text><rect class='c-cizgi' x='154' y='56' width='162' height='26' rx='0'/><text class='c-yazi' x='235.0' y='73.5' font-size='13' text-anchor='middle'>var</text><rect class='c-dolu2' x='4' y='82' width='150' height='26' rx='0'/><text class='c-yazi' x='79.0' y='99.5' font-size='13' text-anchor='middle'>Ne zaman?</text><rect class='c-cizgi' x='154' y='82' width='162' height='26' rx='0'/><text class='c-yazi' x='235.0' y='99.5' font-size='13' text-anchor='middle'>var</text><rect class='c-dolu2' x='4' y='108' width='150' height='26' rx='0'/><text class='c-yazi' x='79.0' y='125.5' font-size='13' text-anchor='middle'>Kim yaptı?</text><rect class='c-cizgi' x='154' y='108' width='162' height='26' rx='0'/><text class='c-yazi' x='235.0' y='125.5' font-size='13' text-anchor='middle'>var</text><rect class='c-dolu2' x='4' y='134' width='150' height='26' rx='0'/><text class='c-yazi' x='79.0' y='151.5' font-size='13' text-anchor='middle'>Nasıl?</text><rect class='c-cizgi' x='154' y='134' width='162' height='26' rx='0'/><text class='c-yazi' x='235.0' y='151.5' font-size='13' text-anchor='middle'>var</text><rect class='c-dolu2' x='4' y='160' width='150' height='26' rx='0'/><text class='c-yazi' x='79.0' y='177.5' font-size='13' text-anchor='middle'>Niçin?</text><rect class='c-cizgi' x='154' y='160' width='162' height='26' rx='0'/><text class='c-yazi' x='235.0' y='177.5' font-size='13' text-anchor='middle'>yok</text></svg>",
+   "sik": [
+    "Çınarlı köyündeki eski çeşme dün sabah yeniden akmaya başladı. Köylülerle belediye ekibi, yaz aylarında su sıkıntısı yaşanmaması için boruları söküp temizledi. İlk testileri köyün çocukları doldurdu.",
+    "Çınarlı köyündeki eski çeşme yeniden akmaya başladı. Köylülerle belediye ekibi, el ele vererek boruları söküp temizledi. Köyün çocukları sıraya girdi, ilk testileri onlar doldurdu.",
+    "Çınarlı köyündeki eski çeşme dün sabah yeniden akmaya başladı. Köylülerle belediye ekibi, boruları söküp temizledi. İlk testileri köyün çocukları doldurdu, meydanda toplananlar uzun süre alkış tuttu.",
+    "Çınarlı köyündeki eski çeşme dün sabah yeniden akmaya başladı. Müjdeyi, çeşmeyi onaran köylülerle belediye ekibi birlikte verdi. İlk testileri köyün çocukları doldurdu, meydanda toplananlar alkış tuttu."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "“Su sıkıntısı yaşanmaması için” sözü “niçin” sorusunu cevaplıyor; tabloda ise “yok” yazıyor.",
+    "Çeşmenin ne zaman akmaya başladığı söylenmemiş.",
+    null,
+    "Onaranlar belli ama işin nasıl yapıldığı söylenmemiş."
+   ],
+   "ipucu": [
+    "Tablodaki soruları her metne sırayla sor, cevabın altını çiz.",
+    "İki soruya özellikle bak: “ne zaman” olmalı, “niçin” olmamalı. Sonra “nasıl”ı ara."
+   ],
+   "cozum": [
+    "Ne: çeşme yeniden aktı · Nerede: Çınarlı köyü",
+    "Ne zaman: dün sabah · Kim: köylülerle belediye ekibi",
+    "Nasıl: boruları söküp temizleyerek",
+    "Boruların hangi amaçla temizlendiği yazmıyor: niçin yok"
+   ],
+   "sure": 150
+  },
+  {
+   "id": "sanat-h05",
+   "basamak": 4,
+   "metin": "Türkçe dersinde aynı olay dört ayrı türde yazıldı: bir köye ilk otobüsün gelişi. Öğretmen, bu metinlerden birinin özelliklerini bir karta yazdı.",
+   "kok": "Kartta özellikleri verilen metin hangisidir?",
+   "sekil": "<svg viewBox='0 0 320 104'><rect class='c-dolu2' x='20' y='8' width='280' height='88' rx='10'/><text class='c-yazi' x='160' y='30' font-size='14' text-anchor='middle'>Metnin özellikleri</text><line class='c-ince' x1='40' y1='40' x2='280' y2='40'/><text class='c-yazi' x='36' y='61' font-size='13' text-anchor='start'>• Olayı yaşayan kişi anlatıyor.</text><text class='c-yazi' x='36' y='83' font-size='13' text-anchor='start'>• Olaydan yıllar sonra yazılmış.</text></svg>",
+   "sik": [
+    "Bugün köyümüze ilk kez otobüs geldi. Şoförün beyaz eldivenleri vardı, gözümü onlardan alamadım. Az önce annem lambayı kısmamı söyledi. Yarın okulda herkes bunu konuşacak, ben de otobüse dokunduğumu anlatacağım.",
+    "Köyümüze ilk otobüsün geldiği gün sekiz yaşındaydım. Şoförün beyaz eldivenlerine hayran kalmıştım. Aradan kırk yıl geçti, o eldivenleri hâlâ unutmadım. Biz o gün yolun bittiğine değil, başladığına inanmıştık.",
+    "Yukarı köye ilk otobüs seferi dün yapıldı. Sabah dokuzda ilçeden kalkan otobüsü köylüler meydanda karşıladı. Yetkililer, seferlerin hafta içi her gün saat dokuzda ve on altıda düzenleneceğini bildirdi.",
+    "Şoför Kâmil Usta, 1931’de ilçede doğdu. Gençliğinde kamyon kullandı. Köye ilk otobüs seferini o yaptı ve bu yolda otuz yıl çalıştı. Beyaz eldivenlerini emekli olduğu gün müzeye bağışladı."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Anlatan olayı yaşamış ama aynı gün yazmış: günlük.",
+    null,
+    "“Ben” diyen biri yok; güncel olay tarafsızca duyurulmuş: haber metni.",
+    "Yıllar sonra yazılmış olabilir ama anlatılan başkasının hayatı: biyografi."
+   ],
+   "ipucu": [
+    "Karttaki iki özelliği ayrı ayrı ara: kim anlatıyor, ne zaman yazmış?",
+    "Önce “ben” diyen metinleri ayır, sonra “bugün” ya da “aradan … geçti” gibi sözlere bak."
+   ],
+   "cozum": [
+    "Yaşayan anlatıyor: “sekiz yaşındaydım” ✓",
+    "Yıllar sonra yazılmış: “aradan kırk yıl geçti” ✓",
+    "Bu özellikler anı türünü gösterir."
+   ],
+   "sure": 140
+  },
+  {
+   "id": "sanat-h06",
+   "basamak": 4,
+   "metin": "**I.** Bulut, yorgun bir anne gibi\nDağın saçlarını tarıyor.\n**II.** Avucumda bir kar tanesi,\nMinik bir yıldız gibi.\n**III.** Bir “ah” çeksem bu akşam\nYedi dağ yıkılır birden.",
+   "kok": "Şiirin bölümlerindeki söz sanatlarını doğru gösteren tablo hangisidir?",
+   "sik": [
+    "I. bölüm: benzetme ve kişileştirme. II. bölüm: benzetme. III. bölüm: abartma.",
+    "I. bölüm: yalnız kişileştirme. II. bölüm: benzetme. III. bölüm: abartma.",
+    "I. bölüm: benzetme ve kişileştirme. II. bölüm: benzetme ve kişileştirme. III. bölüm: abartma.",
+    "I. bölüm: benzetme ve kişileştirme. II. bölüm: benzetme. III. bölüm: kişileştirme."
+   ],
+   "sikSekil": [
+    "<svg viewBox='0 0 320 120'><rect class='c-dolu' x='4' y='4' width='60' height='28' rx='0'/><text class='c-yazi' x='34.0' y='22.5' font-size='12' text-anchor='middle'>Bölüm</text><rect class='c-dolu' x='64' y='4' width='84' height='28' rx='0'/><text class='c-yazi' x='106.0' y='22.5' font-size='12' text-anchor='middle'>Benzetme</text><rect class='c-dolu' x='148' y='4' width='92' height='28' rx='0'/><text class='c-yazi' x='194.0' y='22.5' font-size='12' text-anchor='middle'>Kişileştirme</text><rect class='c-dolu' x='240' y='4' width='76' height='28' rx='0'/><text class='c-yazi' x='278.0' y='22.5' font-size='12' text-anchor='middle'>Abartma</text><rect class='c-dolu2' x='4' y='32' width='60' height='28' rx='0'/><text class='c-yazi' x='34.0' y='50.5' font-size='12' text-anchor='middle'>I</text><rect class='c-cizgi' x='64' y='32' width='84' height='28' rx='0'/><text class='c-yazi' x='106.0' y='50.5' font-size='12' text-anchor='middle'>✓</text><rect class='c-cizgi' x='148' y='32' width='92' height='28' rx='0'/><text class='c-yazi' x='194.0' y='50.5' font-size='12' text-anchor='middle'>✓</text><rect class='c-cizgi' x='240' y='32' width='76' height='28' rx='0'/><text class='c-yazi' x='278.0' y='50.5' font-size='12' text-anchor='middle'></text><rect class='c-dolu2' x='4' y='60' width='60' height='28' rx='0'/><text class='c-yazi' x='34.0' y='78.5' font-size='12' text-anchor='middle'>II</text><rect class='c-cizgi' x='64' y='60' width='84' height='28' rx='0'/><text class='c-yazi' x='106.0' y='78.5' font-size='12' text-anchor='middle'>✓</text><rect class='c-cizgi' x='148' y='60' width='92' height='28' rx='0'/><text class='c-yazi' x='194.0' y='78.5' font-size='12' text-anchor='middle'></text><rect class='c-cizgi' x='240' y='60' width='76' height='28' rx='0'/><text class='c-yazi' x='278.0' y='78.5' font-size='12' text-anchor='middle'></text><rect class='c-dolu2' x='4' y='88' width='60' height='28' rx='0'/><text class='c-yazi' x='34.0' y='106.5' font-size='12' text-anchor='middle'>III</text><rect class='c-cizgi' x='64' y='88' width='84' height='28' rx='0'/><text class='c-yazi' x='106.0' y='106.5' font-size='12' text-anchor='middle'></text><rect class='c-cizgi' x='148' y='88' width='92' height='28' rx='0'/><text class='c-yazi' x='194.0' y='106.5' font-size='12' text-anchor='middle'></text><rect class='c-cizgi' x='240' y='88' width='76' height='28' rx='0'/><text class='c-yazi' x='278.0' y='106.5' font-size='12' text-anchor='middle'>✓</text></svg>",
+    "<svg viewBox='0 0 320 120'><rect class='c-dolu' x='4' y='4' width='60' height='28' rx='0'/><text class='c-yazi' x='34.0' y='22.5' font-size='12' text-anchor='middle'>Bölüm</text><rect class='c-dolu' x='64' y='4' width='84' height='28' rx='0'/><text class='c-yazi' x='106.0' y='22.5' font-size='12' text-anchor='middle'>Benzetme</text><rect class='c-dolu' x='148' y='4' width='92' height='28' rx='0'/><text class='c-yazi' x='194.0' y='22.5' font-size='12' text-anchor='middle'>Kişileştirme</text><rect class='c-dolu' x='240' y='4' width='76' height='28' rx='0'/><text class='c-yazi' x='278.0' y='22.5' font-size='12' text-anchor='middle'>Abartma</text><rect class='c-dolu2' x='4' y='32' width='60' height='28' rx='0'/><text class='c-yazi' x='34.0' y='50.5' font-size='12' text-anchor='middle'>I</text><rect class='c-cizgi' x='64' y='32' width='84' height='28' rx='0'/><text class='c-yazi' x='106.0' y='50.5' font-size='12' text-anchor='middle'></text><rect class='c-cizgi' x='148' y='32' width='92' height='28' rx='0'/><text class='c-yazi' x='194.0' y='50.5' font-size='12' text-anchor='middle'>✓</text><rect class='c-cizgi' x='240' y='32' width='76' height='28' rx='0'/><text class='c-yazi' x='278.0' y='50.5' font-size='12' text-anchor='middle'></text><rect class='c-dolu2' x='4' y='60' width='60' height='28' rx='0'/><text class='c-yazi' x='34.0' y='78.5' font-size='12' text-anchor='middle'>II</text><rect class='c-cizgi' x='64' y='60' width='84' height='28' rx='0'/><text class='c-yazi' x='106.0' y='78.5' font-size='12' text-anchor='middle'>✓</text><rect class='c-cizgi' x='148' y='60' width='92' height='28' rx='0'/><text class='c-yazi' x='194.0' y='78.5' font-size='12' text-anchor='middle'></text><rect class='c-cizgi' x='240' y='60' width='76' height='28' rx='0'/><text class='c-yazi' x='278.0' y='78.5' font-size='12' text-anchor='middle'></text><rect class='c-dolu2' x='4' y='88' width='60' height='28' rx='0'/><text class='c-yazi' x='34.0' y='106.5' font-size='12' text-anchor='middle'>III</text><rect class='c-cizgi' x='64' y='88' width='84' height='28' rx='0'/><text class='c-yazi' x='106.0' y='106.5' font-size='12' text-anchor='middle'></text><rect class='c-cizgi' x='148' y='88' width='92' height='28' rx='0'/><text class='c-yazi' x='194.0' y='106.5' font-size='12' text-anchor='middle'></text><rect class='c-cizgi' x='240' y='88' width='76' height='28' rx='0'/><text class='c-yazi' x='278.0' y='106.5' font-size='12' text-anchor='middle'>✓</text></svg>",
+    "<svg viewBox='0 0 320 120'><rect class='c-dolu' x='4' y='4' width='60' height='28' rx='0'/><text class='c-yazi' x='34.0' y='22.5' font-size='12' text-anchor='middle'>Bölüm</text><rect class='c-dolu' x='64' y='4' width='84' height='28' rx='0'/><text class='c-yazi' x='106.0' y='22.5' font-size='12' text-anchor='middle'>Benzetme</text><rect class='c-dolu' x='148' y='4' width='92' height='28' rx='0'/><text class='c-yazi' x='194.0' y='22.5' font-size='12' text-anchor='middle'>Kişileştirme</text><rect class='c-dolu' x='240' y='4' width='76' height='28' rx='0'/><text class='c-yazi' x='278.0' y='22.5' font-size='12' text-anchor='middle'>Abartma</text><rect class='c-dolu2' x='4' y='32' width='60' height='28' rx='0'/><text class='c-yazi' x='34.0' y='50.5' font-size='12' text-anchor='middle'>I</text><rect class='c-cizgi' x='64' y='32' width='84' height='28' rx='0'/><text class='c-yazi' x='106.0' y='50.5' font-size='12' text-anchor='middle'>✓</text><rect class='c-cizgi' x='148' y='32' width='92' height='28' rx='0'/><text class='c-yazi' x='194.0' y='50.5' font-size='12' text-anchor='middle'>✓</text><rect class='c-cizgi' x='240' y='32' width='76' height='28' rx='0'/><text class='c-yazi' x='278.0' y='50.5' font-size='12' text-anchor='middle'></text><rect class='c-dolu2' x='4' y='60' width='60' height='28' rx='0'/><text class='c-yazi' x='34.0' y='78.5' font-size='12' text-anchor='middle'>II</text><rect class='c-cizgi' x='64' y='60' width='84' height='28' rx='0'/><text class='c-yazi' x='106.0' y='78.5' font-size='12' text-anchor='middle'>✓</text><rect class='c-cizgi' x='148' y='60' width='92' height='28' rx='0'/><text class='c-yazi' x='194.0' y='78.5' font-size='12' text-anchor='middle'>✓</text><rect class='c-cizgi' x='240' y='60' width='76' height='28' rx='0'/><text class='c-yazi' x='278.0' y='78.5' font-size='12' text-anchor='middle'></text><rect class='c-dolu2' x='4' y='88' width='60' height='28' rx='0'/><text class='c-yazi' x='34.0' y='106.5' font-size='12' text-anchor='middle'>III</text><rect class='c-cizgi' x='64' y='88' width='84' height='28' rx='0'/><text class='c-yazi' x='106.0' y='106.5' font-size='12' text-anchor='middle'></text><rect class='c-cizgi' x='148' y='88' width='92' height='28' rx='0'/><text class='c-yazi' x='194.0' y='106.5' font-size='12' text-anchor='middle'></text><rect class='c-cizgi' x='240' y='88' width='76' height='28' rx='0'/><text class='c-yazi' x='278.0' y='106.5' font-size='12' text-anchor='middle'>✓</text></svg>",
+    "<svg viewBox='0 0 320 120'><rect class='c-dolu' x='4' y='4' width='60' height='28' rx='0'/><text class='c-yazi' x='34.0' y='22.5' font-size='12' text-anchor='middle'>Bölüm</text><rect class='c-dolu' x='64' y='4' width='84' height='28' rx='0'/><text class='c-yazi' x='106.0' y='22.5' font-size='12' text-anchor='middle'>Benzetme</text><rect class='c-dolu' x='148' y='4' width='92' height='28' rx='0'/><text class='c-yazi' x='194.0' y='22.5' font-size='12' text-anchor='middle'>Kişileştirme</text><rect class='c-dolu' x='240' y='4' width='76' height='28' rx='0'/><text class='c-yazi' x='278.0' y='22.5' font-size='12' text-anchor='middle'>Abartma</text><rect class='c-dolu2' x='4' y='32' width='60' height='28' rx='0'/><text class='c-yazi' x='34.0' y='50.5' font-size='12' text-anchor='middle'>I</text><rect class='c-cizgi' x='64' y='32' width='84' height='28' rx='0'/><text class='c-yazi' x='106.0' y='50.5' font-size='12' text-anchor='middle'>✓</text><rect class='c-cizgi' x='148' y='32' width='92' height='28' rx='0'/><text class='c-yazi' x='194.0' y='50.5' font-size='12' text-anchor='middle'>✓</text><rect class='c-cizgi' x='240' y='32' width='76' height='28' rx='0'/><text class='c-yazi' x='278.0' y='50.5' font-size='12' text-anchor='middle'></text><rect class='c-dolu2' x='4' y='60' width='60' height='28' rx='0'/><text class='c-yazi' x='34.0' y='78.5' font-size='12' text-anchor='middle'>II</text><rect class='c-cizgi' x='64' y='60' width='84' height='28' rx='0'/><text class='c-yazi' x='106.0' y='78.5' font-size='12' text-anchor='middle'>✓</text><rect class='c-cizgi' x='148' y='60' width='92' height='28' rx='0'/><text class='c-yazi' x='194.0' y='78.5' font-size='12' text-anchor='middle'></text><rect class='c-cizgi' x='240' y='60' width='76' height='28' rx='0'/><text class='c-yazi' x='278.0' y='78.5' font-size='12' text-anchor='middle'></text><rect class='c-dolu2' x='4' y='88' width='60' height='28' rx='0'/><text class='c-yazi' x='34.0' y='106.5' font-size='12' text-anchor='middle'>III</text><rect class='c-cizgi' x='64' y='88' width='84' height='28' rx='0'/><text class='c-yazi' x='106.0' y='106.5' font-size='12' text-anchor='middle'></text><rect class='c-cizgi' x='148' y='88' width='92' height='28' rx='0'/><text class='c-yazi' x='194.0' y='106.5' font-size='12' text-anchor='middle'>✓</text><rect class='c-cizgi' x='240' y='88' width='76' height='28' rx='0'/><text class='c-yazi' x='278.0' y='106.5' font-size='12' text-anchor='middle'></text></svg>"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "“Yorgun bir anne gibi” sözündeki benzetme gözden kaçmış.",
+    "Kar tanesi yıldıza benzetilmiş ama insana özgü bir şey yapmıyor.",
+    "Dağların yıkılması insana özgü bir davranış değil, olamayacak ölçüde büyütülmüş bir sonuç."
+   ],
+   "ipucu": [
+    "Her bölümde üç soruyu da sor; bir bölümde iki sanat olabilir.",
+    "I. bölümde hem “gibi” sözüne hem “tarıyor” fiiline bak."
+   ],
+   "cozum": [
+    "I: bulut ~ anne → benzetme; bulut saç tarıyor → kişileştirme",
+    "II: kar tanesi ~ yıldız → benzetme",
+    "III: bir “ah” ile yedi dağ yıkılmaz → abartma"
+   ],
+   "sure": 120
+  },
+  {
+   "id": "sanat-h07",
+   "basamak": 4,
+   "kok": "Hangi paragrafta hem konuşturma hem abartma vardır?",
+   "sik": [
+    "Dere, yosunlu taşlara “Beni oyalamayın!” diye seslendi. Suyu cam gibi berraktı. Kıyıda iki çocuk paçalarını sıvamış, minik balıkları izliyordu. Yukarıdaki değirmenin çarkı ağır ağır dönüyordu.",
+    "Dedem, “Bu yıl kış sert geçecek.” dedi ve kapının önündeki odunları saydı. Ertesi sabah öyle çok kar yağdı ki koca dağlar karın altında kayboldu. Yollar günlerce açılamadı.",
+    "Sonbahar, bahçedeki ağaçların yapraklarını küskün küskün topladı. Rüzgâr omzuma dokunup geçti. Öyle bir yalnızlık çöktü ki tek iç çekişim bütün vadiyi yerinden söktü. Sonra uzakta bir ışık yandı.",
+    "Kapıyı açınca rüzgâr içeri daldı: “Bu gece misafirinizim!” Perdeler havalandı, kâğıtlar uçuştu. Öyle bir soğuk doldu ki sobadaki alevler bile dondu. Ninem sessizce sobaya bir odun daha attı."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Dere konuşuyor ama olamayacak ölçüde büyütülen bir şey yok; ikinci sanat benzetme.",
+    "Abartma var ama konuşan dede; insanın konuşması söz sanatı değil.",
+    "Abartma var; sonbahar ve rüzgâr insan gibi davranıyor ama söz söylemiyor.",
+    null
+   ],
+   "ipucu": [
+    "Önce tırnak içindeki sözleri bul: Söyleyen insan mı?",
+    "Konuşan varlığı bulduğun paragraflarda “Bu gerçekte olabilir mi?” diye sor."
+   ],
+   "cozum": [
+    "Rüzgâr “Bu gece misafirinizim!” diyor → konuşturma",
+    "Alevin soğuktan donması olanaksız → abartma",
+    "İkisi yalnız bu paragrafta bir arada."
+   ],
+   "sure": 140
+  },
+  {
+   "id": "sanat-h08",
+   "basamak": 4,
+   "metin": "Biyografide bir kişinin hayatını başkası anlatır. Otobiyografide ise kişi kendi hayatını kendisi yazar. Aşağıdaki metin, saat ustası Selim Usta’nın biyografisinden alınmıştır:\n(I) 1948’de bir dağ köyünde doğdu. (II) O yıllarda köyün tek odalı bir okulu vardı. (III) Saat onarmayı babasından öğrendi. (IV) Yirmi yaşında ilçede küçük bir dükkân açtı.",
+   "kok": "Bu metin otobiyografiye dönüştürülürken numaralanmış cümlelerden hangisi **hiç değiştirilmeden** kullanılabilir?",
+   "sik": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Doğan kişi yazarın kendisi olacağı için “doğdum” yazılmalı.",
+    null,
+    "Hem “babamdan” hem “öğrendim” yazılmalı.",
+    "Dükkânı açan yazarın kendisi olacağı için “açtım” yazılmalı."
+   ],
+   "ipucu": [
+    "Otobiyografide “o” yerine “ben” konuşur. Her yüklemin kimi anlattığını bul.",
+    "Hangi cümlenin yüklemi Selim Usta’yı değil, başka bir şeyi anlatıyor?"
+   ],
+   "cozum": [
+    "I: doğdu → doğdum",
+    "III: babasından öğrendi → babamdan öğrendim",
+    "IV: açtı → açtım",
+    "II: Anlatılan okuldur, kişi değişmez; cümle aynı kalır."
+   ],
+   "sure": 100
+  },
+  {
+   "id": "sanat-h09",
+   "basamak": 4,
+   "kok": "Aşağıdaki dizelerin hangisinde ötekilerden **farklı** bir söz sanatı vardır?",
+   "sik": [
+    "Karşıki dağ başını\nOmzuma yasladı bu gece.",
+    "Eski köprü yol gözler,\nKimse geçmeyince üzülür.",
+    "Yapraklar döküldü suya\nKâğıttan kayıklar gibi.",
+    "Erik dalı utandı,\nYanaklarını sakladı benden."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Başını omza yaslamak insana özgü; dağa verilmiş: kişileştirme.",
+    "Yol gözlemek ve üzülmek insana özgü; köprüye verilmiş: kişileştirme.",
+    null,
+    "Utanmak insana özgü; erik dalına verilmiş: kişileştirme."
+   ],
+   "ipucu": [
+    "Her örnekte varlığın yaptığı işi bul: Bunu yalnız insan mı yapar?",
+    "Birinde varlık insana değil, başka bir nesneye yaklaştırılmış."
+   ],
+   "cozum": [
+    "Dağ, köprü ve erik dalı insan gibi davranıyor: kişileştirme",
+    "Yapraklar kayıklara benzetilmiş: benzetme",
+    "Yaprakların suya dökülmesi gerçek bir olaydır."
+   ],
+   "sure": 90
+  },
+  {
+   "id": "sanat-h10",
+   "basamak": 4,
+   "metin": "Şemadaki soldaki kümeye abartma, sağdaki kümeye karşıtlık bulunan cümleler yazılıyor. İki sanatın da bulunduğu cümleler ortadaki bölgeye, ikisinin de bulunmadığı cümleler kümelerin dışına yazılıyor. Örneğin yalnız karşıtlık bulunan bir cümlenin yeri 3 numaralı bölgedir.",
+   "kok": "Hangi cümle 2 numaralı bölgeye yazılmalıdır?",
+   "sekil": "<svg viewBox='0 0 320 180'><ellipse class='c-cizgi' cx='200' cy='92' rx='84' ry='56'/><ellipse class='c-cizgi' cx='120' cy='92' rx='84' ry='56'/><rect class='c-ince' x='6' y='6' width='308' height='168' rx='8'/><text class='c-yazi' x='86' y='28' font-size='14' text-anchor='middle'>Abartma</text><text class='c-yazi' x='234' y='28' font-size='14' text-anchor='middle'>Karşıtlık</text><text class='c-yazi' x='76' y='98' font-size='16' text-anchor='middle'>1</text><text class='c-yazi' x='160' y='98' font-size='16' text-anchor='middle'>2</text><text class='c-yazi' x='244' y='98' font-size='16' text-anchor='middle'>3</text><text class='c-yazi' x='290' y='162' font-size='16' text-anchor='middle'>4</text></svg>",
+   "sik": [
+    "Yazın kalabalık olan kumsal kışın ıssızdı.",
+    "Bir esnedi, ağzına bütün mahalle sığardı.",
+    "Kardeşim o gece iki saat ders çalıştı.",
+    "Ağlayan yüzü bir güldü, bütün gezegen aydınlandı."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Zıt kavramlar var ama olay gerçekte olabilir; 3 numaralı bölge.",
+    "Olamayacak bir büyütme var ama zıt kavram yok; 1 numaralı bölge.",
+    "Ne zıt kavram var ne de olamayacak bir büyütme; 4 numaralı bölge.",
+    null
+   ],
+   "ipucu": [
+    "2 numaralı bölge iki kümenin ortak yeri; iki sanat birden gerekiyor.",
+    "Önce zıt anlamlı sözleri ara, sonra “Bu gerçekte olabilir mi?” diye sor."
+   ],
+   "cozum": [
+    "ağlayan ↔ güldü → karşıtlık",
+    "Bir gülüşle gezegenin aydınlanması olanaksız → abartma",
+    "İki sanat bir arada: 2 numaralı bölge"
+   ],
+   "sure": 100
+  },
+  {
+   "id": "sanat-h11",
+   "basamak": 4,
+   "metin": "Irmak kırk gün kabardı, Akdoğan boyunun yurdunu sular bastı. Boran Alp öne çıktı, dağdan kopardığı kayayı omzunda taşıdı, suyun önüne dikti. Kadın erkek, genç yaşlı bütün boy onun ardına dizildi; taş taşıdı, toprak yığdı. Su kırk birinci gün çekildi. O günden sonra Akdoğan’ın çocukları yurtlarını nasıl kurtardıklarını saz eşliğinde, kuşaktan kuşağa söyledi.",
+   "kok": "Bu metnin masal değil, destan türünde olduğunu gösteren özellik hangisidir?",
+   "sik": [
+    "Kahramanın olağanüstü bir güce sahip olması",
+    "Bir halkı derinden etkileyen olayın anlatılması",
+    "Olayların geçmişte yaşanmış gibi aktarılması",
+    "İyi bir kahramanın zorluklarla karşılaşması"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Metinde var ama ayırt edici değil; masalda da olağanüstü güçler bulunur.",
+    null,
+    "Metinde var ama ayırt edici değil; masallar da geçmişte olmuş gibi anlatılır.",
+    "Metinde var ama ayırt edici değil; masal kahramanı da zorluk yaşar."
+   ],
+   "ipucu": [
+    "Her özellik için sor: Bu, masalda da bulunur mu?",
+    "Destan tek bir kişinin değil, kimin hikâyesidir?"
+   ],
+   "cozum": [
+    "Olağanüstülük, geçmişte geçme, zorluk: masalda da olur.",
+    "Metinde taşkın bütün boyu etkiliyor, halk birlikte direniyor.",
+    "Toplumun ortak hafızasında yaşayan olay destanı gösterir."
+   ],
+   "sure": 115
+  },
+  {
+   "id": "sanat-h12",
+   "basamak": 4,
+   "metin": "Yerel bir gazetenin yazı yarışmasına, aynı konuda dört yazı gönderildi: duraktaki bank. Her yazı ayrı bir türde yazılmıştı: makale, deneme, fıkra ve söyleşi.",
+   "kok": "Seçici kurul, fıkra (köşe yazısı) ödülünü hangi yazıya vermelidir?",
+   "sik": [
+    "Geçen hafta çarşıdaki durağın bankı söküldü. O günden beri yaşlılar duvara yaslanıp otobüs bekliyor. Bana sorarsanız bir bank, bir kentin nezaketidir. Yetkililer okuyorsa söyleyeyim: O bankı yarın yerine koyun.",
+    "Duraklardaki banklar, yaşlıların toplu taşımayı kullanma sıklığını artırmaktadır. On iki durakta yapılan sayımda, bank konulan duraklarda yaşlı yolcu sayısının üçte bir yükseldiği görülmüştür. Bu nedenle bank, durak tasarımının zorunlu bir parçası sayılmalıdır.",
+    "Beklemek, insanın kendisiyle oturmasıdır belki. Bir bankta otobüs beklerken saatin değil, düşüncelerimin geçtiğini fark ederim. Otobüs gelir, bir düşüncem bankta kalır. Galiba en uzun yolculuklar hep duraklarda yapılıyor.",
+    "Siz hiç durakta yanınıza kimin oturduğuna baktınız mı? “Telefonuma bakarım.” dediniz, duydum. İyi de yanınızdaki teyze size bir şey soracaktı, kaçırdınız! Gelin, yarın bir deneyelim, ne dersiniz?"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Görüşünü sayım sonucuyla kanıtlıyor, dili nesnel: makale.",
+    "Güncel bir olay yok; yazar kendiyle konuşur gibi, kesin yargıya varmadan yazıyor: deneme.",
+    "Okura soru soruyor, onun yerine cevap veriyor: söyleşi."
+   ],
+   "ipucu": [
+    "Fıkranın üç işareti: güncel olay, kişisel yorum, kanıtlama kaygısının olmaması.",
+    "Hangi yazı geçen günlerde olmuş belli bir olaydan yola çıkıyor?"
+   ],
+   "cozum": [
+    "Güncel olay: geçen hafta sökülen bank ✓",
+    "Kişisel yorum: “bana sorarsanız …” ✓",
+    "Kanıt yok, kısa ve gazete okuruna dönük ✓",
+    "Bu özellikler fıkranındır."
+   ],
+   "sure": 145
+  }
+ ]
+}

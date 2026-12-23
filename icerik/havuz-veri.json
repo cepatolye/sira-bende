@@ -1,0 +1,442 @@
+{
+ "konu": "veri",
+ "sorular": [
+  {
+   "id": "veri-h01",
+   "basamak": 3,
+   "metin": "Bir seranın su sayacı, takıldığı günden beri kullanılan toplam suyu gösteriyor. Seracı Mehtap, pazartesiden cumaya kadar her akşam aynı saatte sayaçtaki sayıyı okuyup çizgi grafiğine işlemiştir.",
+   "kok": "Bir önceki akşamdan o akşama kadar kullanılan su miktarlarını gösteren sütun grafiği aşağıdakilerden hangisidir?",
+   "sekil": "<svg viewBox='0 0 320 200'><text x='6' y='24' class='c-yazi' font-size='12' text-anchor='start'>Sayaç (m³)</text><line x1='44' y1='170' x2='310' y2='170' class='c-ince'/><text x='38' y='174' class='c-yazi' font-size='12' text-anchor='end'>330</text><line x1='44' y1='147.7' x2='310' y2='147.7' class='c-ince'/><text x='38' y='151.7' class='c-yazi' font-size='12' text-anchor='end'>340</text><line x1='44' y1='125.3' x2='310' y2='125.3' class='c-ince'/><text x='38' y='129.3' class='c-yazi' font-size='12' text-anchor='end'>350</text><line x1='44' y1='103' x2='310' y2='103' class='c-ince'/><text x='38' y='107' class='c-yazi' font-size='12' text-anchor='end'>360</text><line x1='44' y1='80.7' x2='310' y2='80.7' class='c-ince'/><text x='38' y='84.7' class='c-yazi' font-size='12' text-anchor='end'>370</text><line x1='44' y1='58.3' x2='310' y2='58.3' class='c-ince'/><text x='38' y='62.3' class='c-yazi' font-size='12' text-anchor='end'>380</text><line x1='44' y1='36' x2='310' y2='36' class='c-ince'/><text x='38' y='40' class='c-yazi' font-size='12' text-anchor='end'>390</text><line x1='44' y1='170' x2='44' y2='30' class='c-cizgi'/><line x1='44' y1='170' x2='310' y2='170' class='c-cizgi'/><polyline points='66,147.7 122.5,120.9 179,103 235.5,62.8 292,44.9' class='c-vurgu'/><circle cx='66' cy='147.7' r='4' class='c-dolu'/><circle cx='122.5' cy='120.9' r='4' class='c-dolu'/><circle cx='179' cy='103' r='4' class='c-dolu'/><circle cx='235.5' cy='62.8' r='4' class='c-dolu'/><circle cx='292' cy='44.9' r='4' class='c-dolu'/><text x='66' y='138.7' class='c-yazi' font-size='12' text-anchor='middle'>340</text><text x='122.5' y='111.9' class='c-yazi' font-size='12' text-anchor='middle'>352</text><text x='179' y='94' class='c-yazi' font-size='12' text-anchor='middle'>360</text><text x='235.5' y='53.8' class='c-yazi' font-size='12' text-anchor='middle'>378</text><text x='292' y='35.9' class='c-yazi' font-size='12' text-anchor='middle'>386</text><text x='66' y='187' class='c-yazi' font-size='12' text-anchor='middle'>Pzt</text><text x='122.5' y='187' class='c-yazi' font-size='12' text-anchor='middle'>Sal</text><text x='179' y='187' class='c-yazi' font-size='12' text-anchor='middle'>Çar</text><text x='235.5' y='187' class='c-yazi' font-size='12' text-anchor='middle'>Per</text><text x='292' y='187' class='c-yazi' font-size='12' text-anchor='middle'>Cum</text></svg>",
+   "sik": [
+    "salı 12; çarşamba 20; perşembe 38; cuma 46 m³",
+    "salı 12; çarşamba 8; perşembe 18; cuma 8 m³",
+    "salı 34; çarşamba 26; perşembe 8; cuma 0 m³",
+    "salı 8; çarşamba 18; perşembe 8; cuma 12 m³"
+   ],
+   "sikSekil": [
+    "<svg viewBox='0 0 320 190'><text x='6' y='24' class='c-yazi' font-size='12' text-anchor='start'>Su (m³)</text><line x1='40' y1='160' x2='310' y2='160' class='c-ince'/><text x='34' y='164' class='c-yazi' font-size='12' text-anchor='end'>0</text><line x1='40' y1='135.2' x2='310' y2='135.2' class='c-ince'/><text x='34' y='139.2' class='c-yazi' font-size='12' text-anchor='end'>10</text><line x1='40' y1='110.4' x2='310' y2='110.4' class='c-ince'/><text x='34' y='114.4' class='c-yazi' font-size='12' text-anchor='end'>20</text><line x1='40' y1='85.6' x2='310' y2='85.6' class='c-ince'/><text x='34' y='89.6' class='c-yazi' font-size='12' text-anchor='end'>30</text><line x1='40' y1='60.8' x2='310' y2='60.8' class='c-ince'/><text x='34' y='64.8' class='c-yazi' font-size='12' text-anchor='end'>40</text><line x1='40' y1='36' x2='310' y2='36' class='c-ince'/><text x='34' y='40' class='c-yazi' font-size='12' text-anchor='end'>50</text><line x1='40' y1='160' x2='40' y2='30' class='c-cizgi'/><line x1='40' y1='160' x2='310' y2='160' class='c-cizgi'/><rect x='55.8' y='130.2' width='36' height='29.8' class='c-dolu'/><text x='73.8' y='125.2' class='c-yazi' font-size='12' text-anchor='middle'>12</text><text x='73.8' y='177' class='c-yazi' font-size='12' text-anchor='middle'>Salı</text><rect x='123.2' y='110.4' width='36' height='49.6' class='c-dolu'/><text x='141.2' y='105.4' class='c-yazi' font-size='12' text-anchor='middle'>20</text><text x='141.2' y='177' class='c-yazi' font-size='12' text-anchor='middle'>Çarşamba</text><rect x='190.8' y='65.8' width='36' height='94.2' class='c-dolu'/><text x='208.8' y='60.8' class='c-yazi' font-size='12' text-anchor='middle'>38</text><text x='208.8' y='177' class='c-yazi' font-size='12' text-anchor='middle'>Perşembe</text><rect x='258.2' y='45.9' width='36' height='114.1' class='c-dolu'/><text x='276.2' y='40.9' class='c-yazi' font-size='12' text-anchor='middle'>46</text><text x='276.2' y='177' class='c-yazi' font-size='12' text-anchor='middle'>Cuma</text></svg>",
+    "<svg viewBox='0 0 320 190'><text x='6' y='24' class='c-yazi' font-size='12' text-anchor='start'>Su (m³)</text><line x1='40' y1='160' x2='310' y2='160' class='c-ince'/><text x='34' y='164' class='c-yazi' font-size='12' text-anchor='end'>0</text><line x1='40' y1='135.2' x2='310' y2='135.2' class='c-ince'/><text x='34' y='139.2' class='c-yazi' font-size='12' text-anchor='end'>10</text><line x1='40' y1='110.4' x2='310' y2='110.4' class='c-ince'/><text x='34' y='114.4' class='c-yazi' font-size='12' text-anchor='end'>20</text><line x1='40' y1='85.6' x2='310' y2='85.6' class='c-ince'/><text x='34' y='89.6' class='c-yazi' font-size='12' text-anchor='end'>30</text><line x1='40' y1='60.8' x2='310' y2='60.8' class='c-ince'/><text x='34' y='64.8' class='c-yazi' font-size='12' text-anchor='end'>40</text><line x1='40' y1='36' x2='310' y2='36' class='c-ince'/><text x='34' y='40' class='c-yazi' font-size='12' text-anchor='end'>50</text><line x1='40' y1='160' x2='40' y2='30' class='c-cizgi'/><line x1='40' y1='160' x2='310' y2='160' class='c-cizgi'/><rect x='55.8' y='130.2' width='36' height='29.8' class='c-dolu'/><text x='73.8' y='125.2' class='c-yazi' font-size='12' text-anchor='middle'>12</text><text x='73.8' y='177' class='c-yazi' font-size='12' text-anchor='middle'>Salı</text><rect x='123.2' y='140.2' width='36' height='19.8' class='c-dolu'/><text x='141.2' y='135.2' class='c-yazi' font-size='12' text-anchor='middle'>8</text><text x='141.2' y='177' class='c-yazi' font-size='12' text-anchor='middle'>Çarşamba</text><rect x='190.8' y='115.4' width='36' height='44.6' class='c-dolu'/><text x='208.8' y='110.4' class='c-yazi' font-size='12' text-anchor='middle'>18</text><text x='208.8' y='177' class='c-yazi' font-size='12' text-anchor='middle'>Perşembe</text><rect x='258.2' y='140.2' width='36' height='19.8' class='c-dolu'/><text x='276.2' y='135.2' class='c-yazi' font-size='12' text-anchor='middle'>8</text><text x='276.2' y='177' class='c-yazi' font-size='12' text-anchor='middle'>Cuma</text></svg>",
+    "<svg viewBox='0 0 320 190'><text x='6' y='24' class='c-yazi' font-size='12' text-anchor='start'>Su (m³)</text><line x1='40' y1='160' x2='310' y2='160' class='c-ince'/><text x='34' y='164' class='c-yazi' font-size='12' text-anchor='end'>0</text><line x1='40' y1='135.2' x2='310' y2='135.2' class='c-ince'/><text x='34' y='139.2' class='c-yazi' font-size='12' text-anchor='end'>10</text><line x1='40' y1='110.4' x2='310' y2='110.4' class='c-ince'/><text x='34' y='114.4' class='c-yazi' font-size='12' text-anchor='end'>20</text><line x1='40' y1='85.6' x2='310' y2='85.6' class='c-ince'/><text x='34' y='89.6' class='c-yazi' font-size='12' text-anchor='end'>30</text><line x1='40' y1='60.8' x2='310' y2='60.8' class='c-ince'/><text x='34' y='64.8' class='c-yazi' font-size='12' text-anchor='end'>40</text><line x1='40' y1='36' x2='310' y2='36' class='c-ince'/><text x='34' y='40' class='c-yazi' font-size='12' text-anchor='end'>50</text><line x1='40' y1='160' x2='40' y2='30' class='c-cizgi'/><line x1='40' y1='160' x2='310' y2='160' class='c-cizgi'/><rect x='55.8' y='75.7' width='36' height='84.3' class='c-dolu'/><text x='73.8' y='70.7' class='c-yazi' font-size='12' text-anchor='middle'>34</text><text x='73.8' y='177' class='c-yazi' font-size='12' text-anchor='middle'>Salı</text><rect x='123.2' y='95.5' width='36' height='64.5' class='c-dolu'/><text x='141.2' y='90.5' class='c-yazi' font-size='12' text-anchor='middle'>26</text><text x='141.2' y='177' class='c-yazi' font-size='12' text-anchor='middle'>Çarşamba</text><rect x='190.8' y='140.2' width='36' height='19.8' class='c-dolu'/><text x='208.8' y='135.2' class='c-yazi' font-size='12' text-anchor='middle'>8</text><text x='208.8' y='177' class='c-yazi' font-size='12' text-anchor='middle'>Perşembe</text><text x='276.2' y='155' class='c-yazi' font-size='12' text-anchor='middle'>0</text><text x='276.2' y='177' class='c-yazi' font-size='12' text-anchor='middle'>Cuma</text></svg>",
+    "<svg viewBox='0 0 320 190'><text x='6' y='24' class='c-yazi' font-size='12' text-anchor='start'>Su (m³)</text><line x1='40' y1='160' x2='310' y2='160' class='c-ince'/><text x='34' y='164' class='c-yazi' font-size='12' text-anchor='end'>0</text><line x1='40' y1='135.2' x2='310' y2='135.2' class='c-ince'/><text x='34' y='139.2' class='c-yazi' font-size='12' text-anchor='end'>10</text><line x1='40' y1='110.4' x2='310' y2='110.4' class='c-ince'/><text x='34' y='114.4' class='c-yazi' font-size='12' text-anchor='end'>20</text><line x1='40' y1='85.6' x2='310' y2='85.6' class='c-ince'/><text x='34' y='89.6' class='c-yazi' font-size='12' text-anchor='end'>30</text><line x1='40' y1='60.8' x2='310' y2='60.8' class='c-ince'/><text x='34' y='64.8' class='c-yazi' font-size='12' text-anchor='end'>40</text><line x1='40' y1='36' x2='310' y2='36' class='c-ince'/><text x='34' y='40' class='c-yazi' font-size='12' text-anchor='end'>50</text><line x1='40' y1='160' x2='40' y2='30' class='c-cizgi'/><line x1='40' y1='160' x2='310' y2='160' class='c-cizgi'/><rect x='55.8' y='140.2' width='36' height='19.8' class='c-dolu'/><text x='73.8' y='135.2' class='c-yazi' font-size='12' text-anchor='middle'>8</text><text x='73.8' y='177' class='c-yazi' font-size='12' text-anchor='middle'>Salı</text><rect x='123.2' y='115.4' width='36' height='44.6' class='c-dolu'/><text x='141.2' y='110.4' class='c-yazi' font-size='12' text-anchor='middle'>18</text><text x='141.2' y='177' class='c-yazi' font-size='12' text-anchor='middle'>Çarşamba</text><rect x='190.8' y='140.2' width='36' height='19.8' class='c-dolu'/><text x='208.8' y='135.2' class='c-yazi' font-size='12' text-anchor='middle'>8</text><text x='208.8' y='177' class='c-yazi' font-size='12' text-anchor='middle'>Perşembe</text><rect x='258.2' y='130.2' width='36' height='29.8' class='c-dolu'/><text x='276.2' y='125.2' class='c-yazi' font-size='12' text-anchor='middle'>12</text><text x='276.2' y='177' class='c-yazi' font-size='12' text-anchor='middle'>Cuma</text></svg>"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Her günü bir önceki akşamla değil, pazartesi akşamıyla karşılaştırdı; suyu biriktirerek yazdı.",
+    null,
+    "Her okumayı cuma akşamının okumasından çıkardı; oysa bir önceki akşamınki çıkarılmalı.",
+    "Farkları doğru buldu ama bir gün kaydırdı; salının kullanımını sona yazdı."
+   ],
+   "ipucu": [
+    "Sayaç hiç geri gitmez, hep birikir. Bir günün kullanımı iki okumanın farkıdır.",
+    "Salı için 352 − 340 işlemini yap, öteki günlerde de aynısını uygula."
+   ],
+   "cozum": [
+    "Salı: 352 − 340 = 12",
+    "Çarşamba: 360 − 352 = 8",
+    "Perşembe: 378 − 360 = 18",
+    "Cuma: 386 − 378 = 8"
+   ],
+   "sure": 90,
+   "kontrol": {
+    "ifade": "(()=>{const s=[340,352,360,378,386];return s.slice(1).map((x,i)=>x-s[i]).join()})()",
+    "sonuc": "12,8,18,8"
+   }
+  },
+  {
+   "id": "veri-h02",
+   "basamak": 3,
+   "metin": "Bir kursa kayıtlı öğrencilerin sayılarıyla orantılı bölümler, 40 cm uzunluğundaki bir kâğıt şeride Şekil I’deki gibi çizilmiştir. Tiyatro bölümü dans bölümünden 4 cm uzundur. Şerit kıvrılıp uçları üst üste gelmeden birleştirilerek Şekil II’deki halka yapılıyor. Halkadaki bölümlerin sınırları merkeze birleştirilince bir daire grafiği elde ediliyor.",
+   "kok": "Bu daire grafiğinde tiyatro diliminin merkez açısı kaç derecedir?",
+   "sekil": "<svg viewBox='0 0 320 238'><text x='160' y='16' class='c-yazi' font-size='12' text-anchor='middle'>Şekil I</text><rect x='20' y='34' width='84' height='30' class='c-dolu'/><text x='62' y='53' class='c-yazi' font-size='12' text-anchor='middle'>Müzik</text><line x1='20' y1='76' x2='104' y2='76' class='c-ince'/><line x1='20' y1='72' x2='20' y2='80' class='c-ince'/><line x1='104' y1='72' x2='104' y2='80' class='c-ince'/><text x='62' y='92' class='c-yazi' font-size='12' text-anchor='middle'>12 cm</text><rect x='104' y='34' width='70' height='30' class='c-dolu2'/><text x='139' y='53' class='c-yazi' font-size='12' text-anchor='middle'>Resim</text><line x1='104' y1='76' x2='174' y2='76' class='c-ince'/><line x1='104' y1='72' x2='104' y2='80' class='c-ince'/><line x1='174' y1='72' x2='174' y2='80' class='c-ince'/><text x='139' y='92' class='c-yazi' font-size='12' text-anchor='middle'>10 cm</text><rect x='174' y='34' width='49' height='30' class='c-dolu3'/><text x='198.5' y='53' class='c-yazi' font-size='12' text-anchor='middle'>Dans</text><rect x='223' y='34' width='77' height='30' class='c-dolu'/><text x='261.5' y='53' class='c-yazi' font-size='12' text-anchor='middle'>Tiyatro</text><text x='160' y='116' class='c-yazi' font-size='12' text-anchor='middle'>Şekil II</text><circle cx='160' cy='178' r='48' class='c-dolu'/><circle cx='160' cy='178' r='34' class='c-cizgi'/><line x1='160' y1='126' x2='160' y2='147' class='c-vurgu'/><text x='222' y='138' class='c-yazi' font-size='12' text-anchor='start'>birleşme yeri</text><line x1='218' y1='134' x2='164' y2='134' class='c-ince'/></svg>",
+   "sik": [
+    "63",
+    "110",
+    "81",
+    "99"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Tiyatro yerine dans bölümünün (7 cm) açısını buldu.",
+    "1 cm’ye 10° düştüğünü sandı; 360’ı 40’a bölmek gerekir.",
+    "Kalan 18 cm’yi iki eşit parçaya böldü; oysa tiyatro 4 cm daha uzun.",
+    null
+   ],
+   "ipucu": [
+    "Halkanın tamamı 360°, şeridin tamamı 40 cm. Bir santimetreye kaç derece düşer?",
+    "Müzik ile resim çıkınca dans ve tiyatroya 18 cm kalır; aralarındaki fark 4 cm."
+   ],
+   "cozum": [
+    "Dans + tiyatro: 40 − 12 − 10 = 18 cm",
+    "Dans (18 − 4) : 2 = 7 cm, tiyatro 7 + 4 = 11 cm",
+    "1 cm’ye düşen açı: 360° : 40 = 9°",
+    "Tiyatro: 11 × 9° = 99°"
+   ],
+   "sure": 90,
+   "kontrol": {
+    "ifade": "(()=>{const k=40-12-10,d=(k-4)/2;return (d+4)*360/40})()",
+    "sonuc": 99
+   }
+  },
+  {
+   "id": "veri-h03",
+   "basamak": 3,
+   "metin": "Bir iş hanının asansörü zemin kattan (0. kat) harekete başlıyor. Çizgi grafiği, asansörün ilk 48 saniyede bulunduğu katı gösteriyor. Asansör yukarı çıkarken kat başına 5 birim, aşağı inerken kat başına 2 birim enerji harcıyor; durduğu sürede enerji harcamıyor.",
+   "kok": "Asansör bu 48 saniyede toplam kaç birim enerji harcamıştır?",
+   "sekil": "<svg viewBox='0 0 320 232'><text x='6' y='22' class='c-yazi' font-size='12' text-anchor='start'>Kat</text><line x1='34' y1='196' x2='312' y2='196' class='c-ince'/><text x='28' y='200' class='c-yazi' font-size='12' text-anchor='end'>0</text><line x1='34' y1='178' x2='312' y2='178' class='c-ince'/><text x='28' y='182' class='c-yazi' font-size='12' text-anchor='end'>1</text><line x1='34' y1='160' x2='312' y2='160' class='c-ince'/><text x='28' y='164' class='c-yazi' font-size='12' text-anchor='end'>2</text><line x1='34' y1='142' x2='312' y2='142' class='c-ince'/><text x='28' y='146' class='c-yazi' font-size='12' text-anchor='end'>3</text><line x1='34' y1='124' x2='312' y2='124' class='c-ince'/><text x='28' y='128' class='c-yazi' font-size='12' text-anchor='end'>4</text><line x1='34' y1='106' x2='312' y2='106' class='c-ince'/><text x='28' y='110' class='c-yazi' font-size='12' text-anchor='end'>5</text><line x1='34' y1='88' x2='312' y2='88' class='c-ince'/><text x='28' y='92' class='c-yazi' font-size='12' text-anchor='end'>6</text><line x1='34' y1='70' x2='312' y2='70' class='c-ince'/><text x='28' y='74' class='c-yazi' font-size='12' text-anchor='end'>7</text><line x1='34' y1='52' x2='312' y2='52' class='c-ince'/><text x='28' y='56' class='c-yazi' font-size='12' text-anchor='end'>8</text><line x1='34' y1='34' x2='312' y2='34' class='c-ince'/><text x='28' y='38' class='c-yazi' font-size='12' text-anchor='end'>9</text><line x1='34' y1='196' x2='34' y2='28' class='c-cizgi'/><line x1='34' y1='196' x2='312' y2='196' class='c-cizgi'/><line x1='34' y1='196' x2='34' y2='34' class='c-ince'/><text x='34' y='212' class='c-yazi' font-size='12' text-anchor='middle'>0</text><line x1='56.5' y1='196' x2='56.5' y2='34' class='c-ince'/><text x='56.5' y='212' class='c-yazi' font-size='12' text-anchor='middle'>4</text><line x1='79' y1='196' x2='79' y2='34' class='c-ince'/><text x='79' y='212' class='c-yazi' font-size='12' text-anchor='middle'>8</text><line x1='101.5' y1='196' x2='101.5' y2='34' class='c-ince'/><text x='101.5' y='212' class='c-yazi' font-size='12' text-anchor='middle'>12</text><line x1='124' y1='196' x2='124' y2='34' class='c-ince'/><text x='124' y='212' class='c-yazi' font-size='12' text-anchor='middle'>16</text><line x1='146.5' y1='196' x2='146.5' y2='34' class='c-ince'/><text x='146.5' y='212' class='c-yazi' font-size='12' text-anchor='middle'>20</text><line x1='169' y1='196' x2='169' y2='34' class='c-ince'/><text x='169' y='212' class='c-yazi' font-size='12' text-anchor='middle'>24</text><line x1='191.5' y1='196' x2='191.5' y2='34' class='c-ince'/><text x='191.5' y='212' class='c-yazi' font-size='12' text-anchor='middle'>28</text><line x1='214' y1='196' x2='214' y2='34' class='c-ince'/><text x='214' y='212' class='c-yazi' font-size='12' text-anchor='middle'>32</text><line x1='236.5' y1='196' x2='236.5' y2='34' class='c-ince'/><text x='236.5' y='212' class='c-yazi' font-size='12' text-anchor='middle'>36</text><line x1='259' y1='196' x2='259' y2='34' class='c-ince'/><text x='259' y='212' class='c-yazi' font-size='12' text-anchor='middle'>40</text><line x1='281.5' y1='196' x2='281.5' y2='34' class='c-ince'/><text x='281.5' y='212' class='c-yazi' font-size='12' text-anchor='middle'>44</text><line x1='304' y1='196' x2='304' y2='34' class='c-ince'/><text x='304' y='212' class='c-yazi' font-size='12' text-anchor='middle'>48</text><text x='312' y='228' class='c-yazi' font-size='12' text-anchor='end'>Süre (saniye)</text><polyline points='34,196 101.5,88 146.5,88 191.5,160 236.5,160 304,52' class='c-vurgu'/></svg>",
+   "sik": [
+    "68",
+    "40",
+    "80",
+    "44"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Yalnız başlangıç ile bitiş katına baktı: 8 × 5. Aradaki iniş ve yeniden çıkış da enerji harcar.",
+    "İnişte de kat başına 5 birim harcandığını düşündü.",
+    "Çıkış ile inişin birimlerini yer değiştirerek kullandı."
+   ],
+   "ipucu": [
+    "Çizginin yükseldiği, yatay kaldığı ve alçaldığı parçaları ayrı ayrı incele.",
+    "Çıkılan katları kendi arasında, inilen katları kendi arasında topla."
+   ],
+   "cozum": [
+    "Çıkış: 0’dan 6’ya 6 kat, 2’den 8’e 6 kat; toplam 12 kat",
+    "İniş: 6’dan 2’ye 4 kat",
+    "12 × 5 + 4 × 2 = 60 + 8 = 68 birim"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "(()=>{const k=[0,6,6,2,2,8];return k.slice(1).reduce((t,x,i)=>t+(x>k[i]?(x-k[i])*5:(k[i]-x)*2),0)})()",
+    "sonuc": 68
+   }
+  },
+  {
+   "id": "veri-h04",
+   "basamak": 4,
+   "metin": "Bir okulda her öğrenci A, B, C ve D atölyelerinden birini seçmiş, seçimler saydam bir kâğıda daire grafiği olarak çizilmiştir (Şekil I). Kâğıt, A ile D’nin sınırından geçen çap boyunca katlanınca A ve D dilimleri tam üst üste geliyor. Kâğıt açılıp bu kez A ile B’nin sınırından geçen çap boyunca katlanınca A dilimi B’nin içinde kalıyor ve B, A’dan 35° taşıyor. Şekil II’de yalnız A ile B’nin sınırları gösterilmiştir. A’yı 30 öğrenci, B’yi 44 öğrenci seçmiştir.",
+   "kok": "C atölyesini kaç öğrenci seçmiştir?",
+   "sekil": "<svg viewBox='0 0 320 204'><text x='84' y='18' class='c-yazi' font-size='12' text-anchor='middle'>Şekil I</text><path d='M84 104 L18.3 86.4 A68 68 0 0 1 84 36 Z' class='c-dolu'/><path d='M84 104 L84 36 A68 68 0 0 1 147.9 127.3 Z' class='c-dolu2'/><path d='M84 104 L147.9 127.3 A68 68 0 0 1 50 162.9 Z' class='c-dolu3'/><path d='M84 104 L50 162.9 A68 68 0 0 1 18.3 86.4 Z' class='c-cizgi'/><text x='58.1' y='74.9' class='c-yazi' font-size='14' text-anchor='middle'>A</text><text x='118.4' y='83.9' class='c-yazi' font-size='14' text-anchor='middle'>B</text><text x='98.4' y='147.5' class='c-yazi' font-size='14' text-anchor='middle'>C</text><text x='45.3' y='124.4' class='c-yazi' font-size='14' text-anchor='middle'>D</text><text x='250' y='18' class='c-yazi' font-size='12' text-anchor='middle'>Şekil II</text><path d='M232 36 A68 68 0 0 1 232 172 Z' class='c-cizgi'/><path d='M232 104 L232 36 A68 68 0 0 1 295.9 127.3 Z' class='c-dolu2'/><line x1='232' y1='104' x2='297.7' y2='86.4' class='c-cizgi'/><line x1='232' y1='104' x2='295.9' y2='127.3' class='c-cizgi'/><path d='M264.8 95.2 A34 34 0 0 1 263.9 115.6' class='c-vurgu'/><text x='283' y='109.8' class='c-yazi' font-size='14' text-anchor='middle'>35°</text><text x='257.9' y='74.9' class='c-yazi' font-size='14' text-anchor='middle'>A</text><line x1='232' y1='36' x2='232' y2='172' class='c-vurgu'/><text x='232' y='194' class='c-yazi' font-size='12' text-anchor='middle'>katlama çizgisi</text></svg>",
+   "sik": [
+    "70",
+    "26",
+    "40",
+    "35"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "C ile D’nin toplamını buldu; D’yi seçen 30 öğrenciyi çıkarmadı.",
+    "D’yi B ile eş sandı; oysa tam çakışan dilimler A ile D.",
+    null,
+    "35°’lik açıyı öğrenci sayısı olarak okudu."
+   ],
+   "ipucu": [
+    "Tam üst üste gelen iki dilimin öğrenci sayıları için ne söylenebilir?",
+    "B ile A arasındaki öğrenci farkı 35°’ye karşılık geliyor. Buradan 360°’nin kaç öğrenci ettiğini bul."
+   ],
+   "cozum": [
+    "A ile D çakışıyor: D’yi seçen de 30 öğrenci",
+    "35° → 44 − 30 = 14 öğrenci, 1 öğrenci → 35° : 14 = 2,5°",
+    "Toplam: 360 : 2,5 = 144 öğrenci",
+    "C: 144 − 30 − 44 − 30 = 40 öğrenci"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "(()=>{const a=30,b=44,top=360/(35/(b-a));return top-a-b-a})()",
+    "sonuc": 40
+   }
+  },
+  {
+   "id": "veri-h05",
+   "basamak": 4,
+   "metin": "Bir kuruyemişçinin bir günlük satışı hem sütun hem daire grafiğiyle gösterilmiştir. Sütun grafiğinde kestane sütununun üstüne mürekkep dökülmüştür. Daire grafiğinde ise dilimlerin açıları doğru çizilmiş, ancak **iki** dilimin adı yanlışlıkla birbirinin yerine yazılmıştır.",
+   "kok": "O gün kaç kilogram kestane satılmıştır?",
+   "sekil": "<svg viewBox='0 0 320 376'><text x='6' y='22' class='c-yazi' font-size='12' text-anchor='start'>Satış (kg)</text><line x1='40' y1='170' x2='310' y2='170' class='c-ince'/><text x='34' y='174' class='c-yazi' font-size='12' text-anchor='end'>0</text><line x1='40' y1='150.6' x2='310' y2='150.6' class='c-ince'/><text x='34' y='154.6' class='c-yazi' font-size='12' text-anchor='end'>10</text><line x1='40' y1='131.1' x2='310' y2='131.1' class='c-ince'/><text x='34' y='135.1' class='c-yazi' font-size='12' text-anchor='end'>20</text><line x1='40' y1='111.7' x2='310' y2='111.7' class='c-ince'/><text x='34' y='115.7' class='c-yazi' font-size='12' text-anchor='end'>30</text><line x1='40' y1='92.3' x2='310' y2='92.3' class='c-ince'/><text x='34' y='96.3' class='c-yazi' font-size='12' text-anchor='end'>40</text><line x1='40' y1='72.9' x2='310' y2='72.9' class='c-ince'/><text x='34' y='76.9' class='c-yazi' font-size='12' text-anchor='end'>50</text><line x1='40' y1='53.4' x2='310' y2='53.4' class='c-ince'/><text x='34' y='57.4' class='c-yazi' font-size='12' text-anchor='end'>60</text><line x1='40' y1='34' x2='310' y2='34' class='c-ince'/><text x='34' y='38' class='c-yazi' font-size='12' text-anchor='end'>70</text><line x1='40' y1='170' x2='40' y2='28' class='c-cizgi'/><line x1='40' y1='170' x2='310' y2='170' class='c-cizgi'/><rect x='56' y='72.9' width='36' height='97.1' class='c-dolu'/><text x='74' y='187' class='c-yazi' font-size='12' text-anchor='middle'>Ceviz</text><rect x='123' y='111.7' width='36' height='58.3' class='c-dolu'/><text x='141' y='187' class='c-yazi' font-size='12' text-anchor='middle'>Badem</text><rect x='190' y='53.4' width='36' height='116.6' class='c-dolu'/><text x='208' y='187' class='c-yazi' font-size='12' text-anchor='middle'>Fındık</text><path d='M251 166 C241 130 247 100 249 70 C255 44 293 40 299 66 C309 96 301 130 301 166 Z' class='c-dolu2'/><text x='275' y='110' class='c-yazi' font-size='16' text-anchor='middle'>?</text><text x='275' y='187' class='c-yazi' font-size='12' text-anchor='middle'>Kestane</text><path d='M160 290 L160 212 A78 78 0 0 1 236.8 303.5 Z' class='c-dolu'/><text x='196.8' y='257.1' class='c-yazi' font-size='12' text-anchor='middle'>Ceviz</text><text x='196.8' y='272.1' class='c-yazi' font-size='12' text-anchor='middle'>100°</text><path d='M160 290 L236.8 303.5 A78 78 0 0 1 160 368 Z' class='c-dolu2'/><text x='190.9' y='324.8' class='c-yazi' font-size='12' text-anchor='middle'>Badem</text><text x='190.9' y='339.8' class='c-yazi' font-size='12' text-anchor='middle'>80°</text><path d='M160 290 L160 368 A78 78 0 0 1 92.5 251 Z' class='c-dolu3'/><text x='118.4' y='312' class='c-yazi' font-size='12' text-anchor='middle'>Fındık</text><text x='118.4' y='327' class='c-yazi' font-size='12' text-anchor='middle'>120°</text><path d='M160 290 L92.5 251 A78 78 0 0 1 160 212 Z' class='c-cizgi'/><text x='130' y='241.9' class='c-yazi' font-size='12' text-anchor='middle'>Kestane</text><text x='130' y='256.9' class='c-yazi' font-size='12' text-anchor='middle'>60°</text></svg>",
+   "sik": [
+    "30",
+    "80",
+    "50",
+    "40"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Daire grafiğindeki 60° yazan “Kestane” adına güvendi; oysa badem ile kestanenin adları karışmış.",
+    "80°’yi kilogram sandı; 1 kg’a 2° düşüyor.",
+    "Adların ceviz ile karıştığını düşündü; cevizin 50 kg’ı ile fındığın 60 kg’ı 100° ve 120°’ye uyuyor.",
+    null
+   ],
+   "ipucu": [
+    "Sütunları okunan üç ürünün kilogramları ile açılarını karşılaştır. Hangisi ötekilere uymuyor?",
+    "Ceviz ile fındıkta 1 kg’a 2° düşüyor. 30 kg bademin açısı kaç derece olmalıydı?"
+   ],
+   "cozum": [
+    "Ceviz 50 kg → 100°, fındık 60 kg → 120°: 1 kg’a 2° düşüyor.",
+    "Badem 30 kg → 60° olmalı, ama grafikte 80° yazıyor.",
+    "60°’lik dilim badem, 80°’lik dilim kestane; adları karışmış.",
+    "Kestane: 80 : 2 = 40 kg"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "(()=>{const kg={c:50,b:30,f:60},et={c:100,b:80,f:120,k:60};const r=et.f/kg.f;const adlar=Object.keys(et);const bul=[];for(const i of adlar)for(const j of adlar)if(i<j){const e={...et,[i]:et[j],[j]:et[i]};const o=e.c/kg.c;if(e.b/kg.b===o&&e.f/kg.f===o)bul.push(e.k/o)}return bul.join()})()",
+    "sonuc": "40"
+   }
+  },
+  {
+   "id": "veri-h06",
+   "basamak": 4,
+   "metin": "Şekildeki boş kap, içleri birbirine açılan iki dik prizmadan oluşuyor. Alttaki prizmanın taban alanı 60 cm^{2}, üsttekinin taban alanı 20 cm^{2}; ikisinin de yüksekliği 20 cm. Kaba üstten, saniyede 100 cm^{3} su akıtan bir musluktan su dolduruluyor ve kap tam dolunca musluk kapatılıyor. Kabın kalınlığı önemsenmiyor.",
+   "kok": "Kaptaki su yüksekliğinin zamana göre değişimini gösteren çizgi grafiği hangisidir?",
+   "sekil": "<svg viewBox='0 0 320 204'><polygon points='90,120 210,120 210,180 90,180' class='c-dolu'/><polygon points='90,120 114,105.6 234,105.6 210,120' class='c-dolu'/><polygon points='210,120 234,105.6 234,165.6 210,180' class='c-dolu'/><polygon points='136,50 176,50 176,113 136,113' class='c-dolu2'/><polygon points='136,50 152,40.4 192,40.4 176,50' class='c-dolu2'/><polygon points='176,50 192,40.4 192,103.4 176,113' class='c-dolu2'/><line x1='76' y1='120' x2='76' y2='180' class='c-ince'/><line x1='72' y1='120' x2='80' y2='120' class='c-ince'/><line x1='72' y1='180' x2='80' y2='180' class='c-ince'/><text x='70' y='154' class='c-yazi' font-size='12' text-anchor='end'>20 cm</text><line x1='124' y1='50' x2='124' y2='113' class='c-ince'/><line x1='120' y1='50' x2='128' y2='50' class='c-ince'/><line x1='120' y1='113' x2='128' y2='113' class='c-ince'/><text x='118' y='85' class='c-yazi' font-size='12' text-anchor='end'>20 cm</text><text x='150' y='154' class='c-yazi' font-size='12' text-anchor='middle'>Taban: 60 cm²</text><text x='204' y='74' class='c-yazi' font-size='12' text-anchor='start'>Taban: 20 cm²</text><text x='150' y='198' class='c-yazi' font-size='12' text-anchor='middle'>Kap boş ve düz bir zeminde duruyor.</text></svg>",
+   "sik": [
+    "Çizgi (0, 0), (4, 20) ve (16, 40) noktalarından geçiyor; ilk parça daha dik.",
+    "Çizgi (0, 0), (12, 20) ve (16, 40) noktalarından geçiyor; ikinci parça daha dik.",
+    "Çizgi (0, 0) ile (16, 40) arasında tek bir doğru parçası.",
+    "Çizgi (0, 0) ile (24, 40) arasında tek bir doğru parçası."
+   ],
+   "sikSekil": [
+    "<svg viewBox='0 0 320 202'><text x='6' y='22' class='c-yazi' font-size='12' text-anchor='start'>Su yüksekliği (cm)</text><line x1='40' y1='166' x2='300' y2='166' class='c-ince'/><text x='34' y='170' class='c-yazi' font-size='12' text-anchor='end'>0</text><line x1='40' y1='133' x2='300' y2='133' class='c-ince'/><text x='34' y='137' class='c-yazi' font-size='12' text-anchor='end'>10</text><line x1='40' y1='100' x2='300' y2='100' class='c-ince'/><text x='34' y='104' class='c-yazi' font-size='12' text-anchor='end'>20</text><line x1='40' y1='67' x2='300' y2='67' class='c-ince'/><text x='34' y='71' class='c-yazi' font-size='12' text-anchor='end'>30</text><line x1='40' y1='34' x2='300' y2='34' class='c-ince'/><text x='34' y='38' class='c-yazi' font-size='12' text-anchor='end'>40</text><line x1='40' y1='166' x2='40' y2='28' class='c-cizgi'/><line x1='40' y1='166' x2='300' y2='166' class='c-cizgi'/><line x1='40' y1='166' x2='40' y2='34' class='c-ince'/><text x='40' y='182' class='c-yazi' font-size='12' text-anchor='middle'>0</text><line x1='80' y1='166' x2='80' y2='34' class='c-ince'/><text x='80' y='182' class='c-yazi' font-size='12' text-anchor='middle'>4</text><line x1='120' y1='166' x2='120' y2='34' class='c-ince'/><text x='120' y='182' class='c-yazi' font-size='12' text-anchor='middle'>8</text><line x1='160' y1='166' x2='160' y2='34' class='c-ince'/><text x='160' y='182' class='c-yazi' font-size='12' text-anchor='middle'>12</text><line x1='200' y1='166' x2='200' y2='34' class='c-ince'/><text x='200' y='182' class='c-yazi' font-size='12' text-anchor='middle'>16</text><line x1='240' y1='166' x2='240' y2='34' class='c-ince'/><text x='240' y='182' class='c-yazi' font-size='12' text-anchor='middle'>20</text><line x1='280' y1='166' x2='280' y2='34' class='c-ince'/><text x='280' y='182' class='c-yazi' font-size='12' text-anchor='middle'>24</text><text x='310' y='199' class='c-yazi' font-size='12' text-anchor='end'>Süre (saniye)</text><polyline points='40,166 80,100 200,34' class='c-vurgu'/></svg>",
+    "<svg viewBox='0 0 320 202'><text x='6' y='22' class='c-yazi' font-size='12' text-anchor='start'>Su yüksekliği (cm)</text><line x1='40' y1='166' x2='300' y2='166' class='c-ince'/><text x='34' y='170' class='c-yazi' font-size='12' text-anchor='end'>0</text><line x1='40' y1='133' x2='300' y2='133' class='c-ince'/><text x='34' y='137' class='c-yazi' font-size='12' text-anchor='end'>10</text><line x1='40' y1='100' x2='300' y2='100' class='c-ince'/><text x='34' y='104' class='c-yazi' font-size='12' text-anchor='end'>20</text><line x1='40' y1='67' x2='300' y2='67' class='c-ince'/><text x='34' y='71' class='c-yazi' font-size='12' text-anchor='end'>30</text><line x1='40' y1='34' x2='300' y2='34' class='c-ince'/><text x='34' y='38' class='c-yazi' font-size='12' text-anchor='end'>40</text><line x1='40' y1='166' x2='40' y2='28' class='c-cizgi'/><line x1='40' y1='166' x2='300' y2='166' class='c-cizgi'/><line x1='40' y1='166' x2='40' y2='34' class='c-ince'/><text x='40' y='182' class='c-yazi' font-size='12' text-anchor='middle'>0</text><line x1='80' y1='166' x2='80' y2='34' class='c-ince'/><text x='80' y='182' class='c-yazi' font-size='12' text-anchor='middle'>4</text><line x1='120' y1='166' x2='120' y2='34' class='c-ince'/><text x='120' y='182' class='c-yazi' font-size='12' text-anchor='middle'>8</text><line x1='160' y1='166' x2='160' y2='34' class='c-ince'/><text x='160' y='182' class='c-yazi' font-size='12' text-anchor='middle'>12</text><line x1='200' y1='166' x2='200' y2='34' class='c-ince'/><text x='200' y='182' class='c-yazi' font-size='12' text-anchor='middle'>16</text><line x1='240' y1='166' x2='240' y2='34' class='c-ince'/><text x='240' y='182' class='c-yazi' font-size='12' text-anchor='middle'>20</text><line x1='280' y1='166' x2='280' y2='34' class='c-ince'/><text x='280' y='182' class='c-yazi' font-size='12' text-anchor='middle'>24</text><text x='310' y='199' class='c-yazi' font-size='12' text-anchor='end'>Süre (saniye)</text><polyline points='40,166 160,100 200,34' class='c-vurgu'/></svg>",
+    "<svg viewBox='0 0 320 202'><text x='6' y='22' class='c-yazi' font-size='12' text-anchor='start'>Su yüksekliği (cm)</text><line x1='40' y1='166' x2='300' y2='166' class='c-ince'/><text x='34' y='170' class='c-yazi' font-size='12' text-anchor='end'>0</text><line x1='40' y1='133' x2='300' y2='133' class='c-ince'/><text x='34' y='137' class='c-yazi' font-size='12' text-anchor='end'>10</text><line x1='40' y1='100' x2='300' y2='100' class='c-ince'/><text x='34' y='104' class='c-yazi' font-size='12' text-anchor='end'>20</text><line x1='40' y1='67' x2='300' y2='67' class='c-ince'/><text x='34' y='71' class='c-yazi' font-size='12' text-anchor='end'>30</text><line x1='40' y1='34' x2='300' y2='34' class='c-ince'/><text x='34' y='38' class='c-yazi' font-size='12' text-anchor='end'>40</text><line x1='40' y1='166' x2='40' y2='28' class='c-cizgi'/><line x1='40' y1='166' x2='300' y2='166' class='c-cizgi'/><line x1='40' y1='166' x2='40' y2='34' class='c-ince'/><text x='40' y='182' class='c-yazi' font-size='12' text-anchor='middle'>0</text><line x1='80' y1='166' x2='80' y2='34' class='c-ince'/><text x='80' y='182' class='c-yazi' font-size='12' text-anchor='middle'>4</text><line x1='120' y1='166' x2='120' y2='34' class='c-ince'/><text x='120' y='182' class='c-yazi' font-size='12' text-anchor='middle'>8</text><line x1='160' y1='166' x2='160' y2='34' class='c-ince'/><text x='160' y='182' class='c-yazi' font-size='12' text-anchor='middle'>12</text><line x1='200' y1='166' x2='200' y2='34' class='c-ince'/><text x='200' y='182' class='c-yazi' font-size='12' text-anchor='middle'>16</text><line x1='240' y1='166' x2='240' y2='34' class='c-ince'/><text x='240' y='182' class='c-yazi' font-size='12' text-anchor='middle'>20</text><line x1='280' y1='166' x2='280' y2='34' class='c-ince'/><text x='280' y='182' class='c-yazi' font-size='12' text-anchor='middle'>24</text><text x='310' y='199' class='c-yazi' font-size='12' text-anchor='end'>Süre (saniye)</text><polyline points='40,166 200,34' class='c-vurgu'/></svg>",
+    "<svg viewBox='0 0 320 202'><text x='6' y='22' class='c-yazi' font-size='12' text-anchor='start'>Su yüksekliği (cm)</text><line x1='40' y1='166' x2='300' y2='166' class='c-ince'/><text x='34' y='170' class='c-yazi' font-size='12' text-anchor='end'>0</text><line x1='40' y1='133' x2='300' y2='133' class='c-ince'/><text x='34' y='137' class='c-yazi' font-size='12' text-anchor='end'>10</text><line x1='40' y1='100' x2='300' y2='100' class='c-ince'/><text x='34' y='104' class='c-yazi' font-size='12' text-anchor='end'>20</text><line x1='40' y1='67' x2='300' y2='67' class='c-ince'/><text x='34' y='71' class='c-yazi' font-size='12' text-anchor='end'>30</text><line x1='40' y1='34' x2='300' y2='34' class='c-ince'/><text x='34' y='38' class='c-yazi' font-size='12' text-anchor='end'>40</text><line x1='40' y1='166' x2='40' y2='28' class='c-cizgi'/><line x1='40' y1='166' x2='300' y2='166' class='c-cizgi'/><line x1='40' y1='166' x2='40' y2='34' class='c-ince'/><text x='40' y='182' class='c-yazi' font-size='12' text-anchor='middle'>0</text><line x1='80' y1='166' x2='80' y2='34' class='c-ince'/><text x='80' y='182' class='c-yazi' font-size='12' text-anchor='middle'>4</text><line x1='120' y1='166' x2='120' y2='34' class='c-ince'/><text x='120' y='182' class='c-yazi' font-size='12' text-anchor='middle'>8</text><line x1='160' y1='166' x2='160' y2='34' class='c-ince'/><text x='160' y='182' class='c-yazi' font-size='12' text-anchor='middle'>12</text><line x1='200' y1='166' x2='200' y2='34' class='c-ince'/><text x='200' y='182' class='c-yazi' font-size='12' text-anchor='middle'>16</text><line x1='240' y1='166' x2='240' y2='34' class='c-ince'/><text x='240' y='182' class='c-yazi' font-size='12' text-anchor='middle'>20</text><line x1='280' y1='166' x2='280' y2='34' class='c-ince'/><text x='280' y='182' class='c-yazi' font-size='12' text-anchor='middle'>24</text><text x='310' y='199' class='c-yazi' font-size='12' text-anchor='end'>Süre (saniye)</text><polyline points='40,166 280,34' class='c-vurgu'/></svg>"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "İki bölümün sürelerini yer değiştirdi; geniş olan alt bölüm daha yavaş yükselir.",
+    null,
+    "Toplam süreyi doğru buldu ama yüksekliğin hep aynı hızla arttığını sandı.",
+    "Üst bölümün de alttaki kadar, 12 saniyede dolduğunu düşündü."
+   ],
+   "ipucu": [
+    "Önce her bölümün kaç santimetreküp su aldığını bul.",
+    "Alt bölüm 1200 cm^{3}, üst bölüm 400 cm^{3} su alıyor. Her birinin dolma süresini hesapla."
+   ],
+   "cozum": [
+    "Alt bölüm: 60 × 20 = 1200 cm^{3}, 1200 : 100 = 12 saniye",
+    "Üst bölüm: 20 × 20 = 400 cm^{3}, 400 : 100 = 4 saniye",
+    "Yükseklik 12. saniyede 20 cm, 16. saniyede 40 cm",
+    "Üst bölüm dar olduğu için çizgi orada daha dik."
+   ],
+   "sure": 120,
+   "kontrol": {
+    "ifade": "[60*20/100,60*20/100+20*20/100].join()",
+    "sonuc": "12,16"
+   }
+  },
+  {
+   "id": "veri-h07",
+   "basamak": 4,
+   "metin": "Bir köy müzesi saat 10.00’da boş olarak açılıyor. Kapıdaki görevli, her bir saatlik sürede müzeye giren ve müzeden çıkan ziyaretçileri sayıp sütun grafiğine işliyor. Görevli her saat başında (11.00, 12.00, 13.00, 14.00 ve 15.00) içeride bulunan ziyaretçi sayısını da deftere yazıyor.",
+   "kok": "Görevlinin deftere yazdığı **en büyük** sayı kaçtır?",
+   "sekil": "<svg viewBox='0 0 320 214'><text x='6' y='40' class='c-yazi' font-size='12' text-anchor='start'>Kişi sayısı</text><line x1='40' y1='184' x2='312' y2='184' class='c-ince'/><text x='34' y='188' class='c-yazi' font-size='12' text-anchor='end'>0</text><line x1='40' y1='170.8' x2='312' y2='170.8' class='c-ince'/><line x1='40' y1='157.6' x2='312' y2='157.6' class='c-ince'/><text x='34' y='161.6' class='c-yazi' font-size='12' text-anchor='end'>10</text><line x1='40' y1='144.4' x2='312' y2='144.4' class='c-ince'/><line x1='40' y1='131.2' x2='312' y2='131.2' class='c-ince'/><text x='34' y='135.2' class='c-yazi' font-size='12' text-anchor='end'>20</text><line x1='40' y1='118' x2='312' y2='118' class='c-ince'/><line x1='40' y1='104.8' x2='312' y2='104.8' class='c-ince'/><text x='34' y='108.8' class='c-yazi' font-size='12' text-anchor='end'>30</text><line x1='40' y1='91.6' x2='312' y2='91.6' class='c-ince'/><line x1='40' y1='78.4' x2='312' y2='78.4' class='c-ince'/><text x='34' y='82.4' class='c-yazi' font-size='12' text-anchor='end'>40</text><line x1='40' y1='65.2' x2='312' y2='65.2' class='c-ince'/><line x1='40' y1='52' x2='312' y2='52' class='c-ince'/><text x='34' y='56' class='c-yazi' font-size='12' text-anchor='end'>50</text><line x1='40' y1='184' x2='40' y2='46' class='c-cizgi'/><line x1='40' y1='184' x2='312' y2='184' class='c-cizgi'/><rect x='48.2' y='78.4' width='18' height='105.6' class='c-dolu'/><rect x='68.2' y='170.8' width='18' height='13.2' class='c-dolu2'/><text x='67.2' y='201' class='c-yazi' font-size='12' text-anchor='middle'>10–11</text><rect x='102.6' y='52' width='18' height='132' class='c-dolu'/><rect x='122.6' y='131.2' width='18' height='52.8' class='c-dolu2'/><text x='121.6' y='201' class='c-yazi' font-size='12' text-anchor='middle'>11–12</text><rect x='157' y='91.6' width='18' height='92.4' class='c-dolu'/><rect x='177' y='118' width='18' height='66' class='c-dolu2'/><text x='176' y='201' class='c-yazi' font-size='12' text-anchor='middle'>12–13</text><rect x='211.4' y='131.2' width='18' height='52.8' class='c-dolu'/><rect x='231.4' y='104.8' width='18' height='79.2' class='c-dolu2'/><text x='230.4' y='201' class='c-yazi' font-size='12' text-anchor='middle'>13–14</text><rect x='265.8' y='144.4' width='18' height='39.6' class='c-dolu'/><rect x='285.8' y='65.2' width='18' height='118.8' class='c-dolu2'/><text x='284.8' y='201' class='c-yazi' font-size='12' text-anchor='middle'>14–15</text><rect x='150' y='6' width='12' height='12' class='c-dolu'/><text x='167' y='16' class='c-yazi' font-size='12' text-anchor='start'>Giren</text><rect x='236' y='6' width='12' height='12' class='c-dolu2'/><text x='253' y='16' class='c-yazi' font-size='12' text-anchor='start'>Çıkan</text></svg>",
+   "sik": [
+    "75",
+    "50",
+    "35",
+    "65"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "En çok giriş olan saatin giren sayısını aldı; içeride kalanları hesaplamadı.",
+    "Bir saatte giren ile çıkan arasındaki en büyük farkı aldı; önceki saatlerden kalanları eklemedi.",
+    "En çok girişin olduğu saatin sonunda durdu; bir sonraki saatte de giren, çıkandan fazla."
+   ],
+   "ipucu": [
+    "İçerideki kişi sayısı, giren çıkandan fazla olduğu sürece artar.",
+    "Saat 11.00 için 40 − 5 = 35. Bu sayıya sıradaki saatin farkını ekleyerek ilerle."
+   ],
+   "cozum": [
+    "11.00: 40 − 5 = 35",
+    "12.00: 35 + 50 − 20 = 65",
+    "13.00: 65 + 35 − 25 = 75",
+    "14.00: 75 + 20 − 30 = 65; 15.00: 65 + 15 − 45 = 35",
+    "En büyük sayı 75"
+   ],
+   "sure": 120,
+   "kontrol": {
+    "ifade": "(()=>{const g=[40,50,35,20,15],c=[5,20,25,30,45];let t=0,m=0;g.forEach((x,i)=>{t+=x-c[i];m=Math.max(m,t)});return m})()",
+    "sonuc": 75
+   }
+  },
+  {
+   "id": "veri-h08",
+   "basamak": 4,
+   "metin": "Bir okuldaki öğrencilerin tamamı iç içe iki halkalı bir daire grafiğinde gösterilmiştir. İçteki daire öğrencilerin köyden mi, ilçe merkezinden mi geldiğini; dıştaki halka ise bu öğrencilerin okula servisle mi, yaya mı geldiğini gösteriyor. Okul yönetimi yalnız **servisle gelen** öğrenciler için, köyden ve ilçeden gelenleri gösteren yeni bir daire grafiği çizecektir.",
+   "kok": "Yeni grafikte köyden gelenlerin merkez açısı kaç derece olur?",
+   "sekil": "<svg viewBox='0 0 320 232'><path d='M160 16 A100 100 0 0 1 246.6 166 L206.8 143 A54 54 0 0 0 160 62 Z' class='c-dolu'/><path d='M246.6 166 A100 100 0 0 1 210 202.6 L187 162.8 A54 54 0 0 0 206.8 143 Z' class='c-dolu2'/><path d='M210 202.6 A100 100 0 0 1 110 202.6 L133 162.8 A54 54 0 0 0 187 162.8 Z' class='c-dolu'/><path d='M110 202.6 A100 100 0 0 1 160 16 L160 62 A54 54 0 0 0 133 162.8 Z' class='c-dolu2'/><path d='M160 116 L160 62 A54 54 0 0 1 187 162.8 Z' class='c-dolu3'/><path d='M160 116 L187 162.8 A54 54 0 1 1 160 62 Z' class='c-cizgi'/><text x='226.7' y='75.5' class='c-yazi' font-size='12' text-anchor='middle'>Servis</text><text x='226.7' y='89.5' class='c-yazi' font-size='12' text-anchor='middle'>120°</text><text x='214.4' y='168.4' class='c-yazi' font-size='12' text-anchor='middle'>Yaya</text><text x='214.4' y='182.4' class='c-yazi' font-size='12' text-anchor='middle'>30°</text><text x='160' y='191' class='c-yazi' font-size='12' text-anchor='middle'>Servis</text><text x='160' y='205' class='c-yazi' font-size='12' text-anchor='middle'>60°</text><text x='85.6' y='94.1' class='c-yazi' font-size='12' text-anchor='middle'>Yaya</text><text x='85.6' y='108.1' class='c-yazi' font-size='12' text-anchor='middle'>150°</text><text x='189' y='106.2' class='c-yazi' font-size='12' text-anchor='middle'>Köy</text><text x='189' y='120.2' class='c-yazi' font-size='12' text-anchor='middle'>150°</text><text x='131' y='121.8' class='c-yazi' font-size='12' text-anchor='middle'>İlçe</text><text x='131' y='135.8' class='c-yazi' font-size='12' text-anchor='middle'>210°</text></svg>",
+   "sik": [
+    "120",
+    "288",
+    "240",
+    "150"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Eski grafikteki açıyı aynen aldı; bütün artık yalnız servisle gelenler.",
+    "120°’yi köyden gelenlerin tamamına (150°) oranladı; bütün, servisle gelenler olmalı.",
+    null,
+    "Köyden gelenlerin tamamının açısını aldı; yaya gelenler yeni grafikte yok."
+   ],
+   "ipucu": [
+    "Yeni grafiğin bütünü kim? Eski grafikte bu bütün kaç derece tutuyordu?",
+    "Servisle gelenler eski grafikte 120° + 60° = 180° tutuyor. Bu bölüm yeni grafikte 360° olacak."
+   ],
+   "cozum": [
+    "Servisle gelenler: 120° + 60° = 180°",
+    "Bunun köyden gelen bölümü: {{120|180}} = {{2|3}}",
+    "Yeni açı: 360° × {{2|3}} = 240°"
+   ],
+   "sure": 110,
+   "kontrol": {
+    "ifade": "360*120/(120+60)",
+    "sonuc": 240
+   }
+  },
+  {
+   "id": "veri-h09",
+   "basamak": 4,
+   "metin": "Bir belediye suyu şöyle ücretlendiriyor: Bir ay içinde kullanılan ilk 10 m^{3} suyun metreküpü 20 TL, 10 m^{3}’ü aşan bölümün metreküpü 30 TL. Her ay ayrı faturalanıyor. Bir ailenin üç aydaki su kullanımı sütun grafiğinde gösterilmiştir.",
+   "kok": "Aile bu üç ayda toplam aynı miktar suyu, **her ay eşit miktarda** kullansaydı toplam kaç TL daha az öderdi?",
+   "sekil": "<svg viewBox='0 0 320 196'><text x='6' y='24' class='c-yazi' font-size='12' text-anchor='start'>Su kullanımı (m³)</text><line x1='40' y1='166' x2='310' y2='166' class='c-ince'/><text x='34' y='170' class='c-yazi' font-size='12' text-anchor='end'>0</text><line x1='40' y1='140' x2='310' y2='140' class='c-ince'/><text x='34' y='144' class='c-yazi' font-size='12' text-anchor='end'>5</text><line x1='40' y1='114' x2='310' y2='114' class='c-ince'/><text x='34' y='118' class='c-yazi' font-size='12' text-anchor='end'>10</text><line x1='40' y1='88' x2='310' y2='88' class='c-ince'/><text x='34' y='92' class='c-yazi' font-size='12' text-anchor='end'>15</text><line x1='40' y1='62' x2='310' y2='62' class='c-ince'/><text x='34' y='66' class='c-yazi' font-size='12' text-anchor='end'>20</text><line x1='40' y1='36' x2='310' y2='36' class='c-ince'/><text x='34' y='40' class='c-yazi' font-size='12' text-anchor='end'>25</text><line x1='40' y1='166' x2='40' y2='30' class='c-cizgi'/><line x1='40' y1='166' x2='310' y2='166' class='c-cizgi'/><rect x='67' y='145.2' width='36' height='20.8' class='c-dolu'/><text x='85' y='140.2' class='c-yazi' font-size='12' text-anchor='middle'>4</text><text x='85' y='183' class='c-yazi' font-size='12' text-anchor='middle'>Ocak</text><rect x='157' y='62' width='36' height='104' class='c-dolu'/><text x='175' y='57' class='c-yazi' font-size='12' text-anchor='middle'>20</text><text x='175' y='183' class='c-yazi' font-size='12' text-anchor='middle'>Şubat</text><rect x='247' y='56.8' width='36' height='109.2' class='c-dolu'/><text x='265' y='51.8' class='c-yazi' font-size='12' text-anchor='middle'>21</text><text x='265' y='183' class='c-yazi' font-size='12' text-anchor='middle'>Mart</text></svg>",
+   "sik": [
+    "0",
+    "60",
+    "210",
+    "180"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Toplam su aynı olduğu için ücretin değişmeyeceğini düşündü; oysa ocakta ucuz bölümün 6 m^{3}’ü kullanılmadı.",
+    null,
+    "Eşit kullanımda bütün suyun 20 TL’den ücretlendirileceğini sandı; ayda 15 m^{3} de 10’u aşar.",
+    "Ocakta kullanılmayan 6 m^{3}’ü iki ücretin farkı olan 10 TL ile değil, 30 TL ile çarptı."
+   ],
+   "ipucu": [
+    "Önce üç ayın faturasını ayrı ayrı hesapla.",
+    "Toplam su 45 m^{3}; eşit paylaşılırsa her ay 15 m^{3} olur. Bunun 10’u 20 TL’den, 5’i 30 TL’den."
+   ],
+   "cozum": [
+    "Ocak: 4 × 20 = 80 TL",
+    "Şubat: 200 + 10 × 30 = 500 TL; mart: 200 + 11 × 30 = 530 TL",
+    "Toplam ödenen: 80 + 500 + 530 = 1110 TL",
+    "Eşit kullanım: 45 : 3 = 15 m^{3}; bir ay 200 + 5 × 30 = 350 TL, üç ay 1050 TL",
+    "1110 − 1050 = 60 TL"
+   ],
+   "sure": 140,
+   "kontrol": {
+    "ifade": "(()=>{const u=[4,20,21],f=x=>Math.min(x,10)*20+Math.max(x-10,0)*30,o=u.reduce((a,b)=>a+b)/3;return u.reduce((t,x)=>t+f(x),0)-3*f(o)})()",
+    "sonuc": 60
+   }
+  },
+  {
+   "id": "veri-h10",
+   "basamak": 4,
+   "metin": "Bir doğa kulübü, bir gün boyunca iki saatte bir yaylada ve vadide hava sıcaklığını ölçüyor. Sonuçlar aynı çizgi grafiğinde gösterilmiştir. Kulüp, iki yerin aynı saatteki sıcaklıkları arasındaki farkı (büyük olandan küçük olanı çıkararak) yeni bir çizgi grafiğiyle gösterecektir.",
+   "kok": "Yeni grafik aşağıdakilerden hangisi olmalıdır?",
+   "sekil": "<svg viewBox='0 0 320 214'><text x='6' y='40' class='c-yazi' font-size='12' text-anchor='start'>Sıcaklık (°C)</text><line x1='40' y1='184' x2='312' y2='184' class='c-ince'/><text x='34' y='188' class='c-yazi' font-size='12' text-anchor='end'>0</text><line x1='40' y1='165.1' x2='312' y2='165.1' class='c-ince'/><text x='34' y='169.1' class='c-yazi' font-size='12' text-anchor='end'>2</text><line x1='40' y1='146.3' x2='312' y2='146.3' class='c-ince'/><text x='34' y='150.3' class='c-yazi' font-size='12' text-anchor='end'>4</text><line x1='40' y1='127.4' x2='312' y2='127.4' class='c-ince'/><text x='34' y='131.4' class='c-yazi' font-size='12' text-anchor='end'>6</text><line x1='40' y1='108.6' x2='312' y2='108.6' class='c-ince'/><text x='34' y='112.6' class='c-yazi' font-size='12' text-anchor='end'>8</text><line x1='40' y1='89.7' x2='312' y2='89.7' class='c-ince'/><text x='34' y='93.7' class='c-yazi' font-size='12' text-anchor='end'>10</text><line x1='40' y1='70.9' x2='312' y2='70.9' class='c-ince'/><text x='34' y='74.9' class='c-yazi' font-size='12' text-anchor='end'>12</text><line x1='40' y1='52' x2='312' y2='52' class='c-ince'/><text x='34' y='56' class='c-yazi' font-size='12' text-anchor='end'>14</text><line x1='40' y1='184' x2='40' y2='46' class='c-cizgi'/><line x1='40' y1='184' x2='312' y2='184' class='c-cizgi'/><text x='62' y='201' class='c-yazi' font-size='12' text-anchor='middle'>08.00</text><text x='120' y='201' class='c-yazi' font-size='12' text-anchor='middle'>10.00</text><text x='178' y='201' class='c-yazi' font-size='12' text-anchor='middle'>12.00</text><text x='236' y='201' class='c-yazi' font-size='12' text-anchor='middle'>14.00</text><text x='294' y='201' class='c-yazi' font-size='12' text-anchor='middle'>16.00</text><polyline points='62,146.3 120,89.7 178,70.9 236,108.6 294,127.4' class='c-vurgu'/><polyline points='62,108.6 120,127.4 178,89.7 236,108.6 294,174.6' class='c-cizgi'/><circle cx='62' cy='146.3' r='4' class='c-dolu'/><circle cx='120' cy='89.7' r='4' class='c-dolu'/><circle cx='178' cy='70.9' r='4' class='c-dolu'/><circle cx='236' cy='108.6' r='4' class='c-dolu'/><circle cx='294' cy='127.4' r='4' class='c-dolu'/><rect x='58' y='104.6' width='8' height='8' class='c-dolu2'/><rect x='116' y='123.4' width='8' height='8' class='c-dolu2'/><rect x='174' y='85.7' width='8' height='8' class='c-dolu2'/><rect x='232' y='104.6' width='8' height='8' class='c-dolu2'/><rect x='290' y='170.6' width='8' height='8' class='c-dolu2'/><line x1='150' y1='12' x2='172' y2='12' class='c-vurgu'/><circle cx='161' cy='12' r='4' class='c-dolu'/><text x='177' y='16' class='c-yazi' font-size='12' text-anchor='start'>Yayla</text><line x1='236' y1='12' x2='258' y2='12' class='c-cizgi'/><rect x='243' y='8' width='8' height='8' class='c-dolu2'/><text x='263' y='16' class='c-yazi' font-size='12' text-anchor='start'>Vadi</text></svg>",
+   "sik": [
+    "Farklar sırasıyla 4, 4, 2, 0, 5 °C",
+    "Farklar sırasıyla 4, 4, 2, 0, 1 °C",
+    "Farklar sırasıyla 0, 4, 2, 0, 5 °C",
+    "Farklar sırasıyla 4, 4, 2, 4, 5 °C"
+   ],
+   "sikSekil": [
+    "<svg viewBox='0 0 320 178'><text x='6' y='24' class='c-yazi' font-size='12' text-anchor='start'>Fark (°C)</text><line x1='40' y1='150' x2='312' y2='150' class='c-ince'/><text x='34' y='154' class='c-yazi' font-size='12' text-anchor='end'>0</text><line x1='40' y1='131' x2='312' y2='131' class='c-ince'/><text x='34' y='135' class='c-yazi' font-size='12' text-anchor='end'>1</text><line x1='40' y1='112' x2='312' y2='112' class='c-ince'/><text x='34' y='116' class='c-yazi' font-size='12' text-anchor='end'>2</text><line x1='40' y1='93' x2='312' y2='93' class='c-ince'/><text x='34' y='97' class='c-yazi' font-size='12' text-anchor='end'>3</text><line x1='40' y1='74' x2='312' y2='74' class='c-ince'/><text x='34' y='78' class='c-yazi' font-size='12' text-anchor='end'>4</text><line x1='40' y1='55' x2='312' y2='55' class='c-ince'/><text x='34' y='59' class='c-yazi' font-size='12' text-anchor='end'>5</text><line x1='40' y1='36' x2='312' y2='36' class='c-ince'/><text x='34' y='40' class='c-yazi' font-size='12' text-anchor='end'>6</text><line x1='40' y1='150' x2='40' y2='30' class='c-cizgi'/><line x1='40' y1='150' x2='312' y2='150' class='c-cizgi'/><text x='62' y='167' class='c-yazi' font-size='12' text-anchor='middle'>08.00</text><text x='120' y='167' class='c-yazi' font-size='12' text-anchor='middle'>10.00</text><text x='178' y='167' class='c-yazi' font-size='12' text-anchor='middle'>12.00</text><text x='236' y='167' class='c-yazi' font-size='12' text-anchor='middle'>14.00</text><text x='294' y='167' class='c-yazi' font-size='12' text-anchor='middle'>16.00</text><polyline points='62,74 120,74 178,112 236,150 294,55' class='c-vurgu'/><circle cx='62' cy='74' r='4' class='c-dolu'/><circle cx='120' cy='74' r='4' class='c-dolu'/><circle cx='178' cy='112' r='4' class='c-dolu'/><circle cx='236' cy='150' r='4' class='c-dolu'/><circle cx='294' cy='55' r='4' class='c-dolu'/></svg>",
+    "<svg viewBox='0 0 320 178'><text x='6' y='24' class='c-yazi' font-size='12' text-anchor='start'>Fark (°C)</text><line x1='40' y1='150' x2='312' y2='150' class='c-ince'/><text x='34' y='154' class='c-yazi' font-size='12' text-anchor='end'>0</text><line x1='40' y1='131' x2='312' y2='131' class='c-ince'/><text x='34' y='135' class='c-yazi' font-size='12' text-anchor='end'>1</text><line x1='40' y1='112' x2='312' y2='112' class='c-ince'/><text x='34' y='116' class='c-yazi' font-size='12' text-anchor='end'>2</text><line x1='40' y1='93' x2='312' y2='93' class='c-ince'/><text x='34' y='97' class='c-yazi' font-size='12' text-anchor='end'>3</text><line x1='40' y1='74' x2='312' y2='74' class='c-ince'/><text x='34' y='78' class='c-yazi' font-size='12' text-anchor='end'>4</text><line x1='40' y1='55' x2='312' y2='55' class='c-ince'/><text x='34' y='59' class='c-yazi' font-size='12' text-anchor='end'>5</text><line x1='40' y1='36' x2='312' y2='36' class='c-ince'/><text x='34' y='40' class='c-yazi' font-size='12' text-anchor='end'>6</text><line x1='40' y1='150' x2='40' y2='30' class='c-cizgi'/><line x1='40' y1='150' x2='312' y2='150' class='c-cizgi'/><text x='62' y='167' class='c-yazi' font-size='12' text-anchor='middle'>08.00</text><text x='120' y='167' class='c-yazi' font-size='12' text-anchor='middle'>10.00</text><text x='178' y='167' class='c-yazi' font-size='12' text-anchor='middle'>12.00</text><text x='236' y='167' class='c-yazi' font-size='12' text-anchor='middle'>14.00</text><text x='294' y='167' class='c-yazi' font-size='12' text-anchor='middle'>16.00</text><polyline points='62,74 120,74 178,112 236,150 294,131' class='c-vurgu'/><circle cx='62' cy='74' r='4' class='c-dolu'/><circle cx='120' cy='74' r='4' class='c-dolu'/><circle cx='178' cy='112' r='4' class='c-dolu'/><circle cx='236' cy='150' r='4' class='c-dolu'/><circle cx='294' cy='131' r='4' class='c-dolu'/></svg>",
+    "<svg viewBox='0 0 320 178'><text x='6' y='24' class='c-yazi' font-size='12' text-anchor='start'>Fark (°C)</text><line x1='40' y1='150' x2='312' y2='150' class='c-ince'/><text x='34' y='154' class='c-yazi' font-size='12' text-anchor='end'>0</text><line x1='40' y1='131' x2='312' y2='131' class='c-ince'/><text x='34' y='135' class='c-yazi' font-size='12' text-anchor='end'>1</text><line x1='40' y1='112' x2='312' y2='112' class='c-ince'/><text x='34' y='116' class='c-yazi' font-size='12' text-anchor='end'>2</text><line x1='40' y1='93' x2='312' y2='93' class='c-ince'/><text x='34' y='97' class='c-yazi' font-size='12' text-anchor='end'>3</text><line x1='40' y1='74' x2='312' y2='74' class='c-ince'/><text x='34' y='78' class='c-yazi' font-size='12' text-anchor='end'>4</text><line x1='40' y1='55' x2='312' y2='55' class='c-ince'/><text x='34' y='59' class='c-yazi' font-size='12' text-anchor='end'>5</text><line x1='40' y1='36' x2='312' y2='36' class='c-ince'/><text x='34' y='40' class='c-yazi' font-size='12' text-anchor='end'>6</text><line x1='40' y1='150' x2='40' y2='30' class='c-cizgi'/><line x1='40' y1='150' x2='312' y2='150' class='c-cizgi'/><text x='62' y='167' class='c-yazi' font-size='12' text-anchor='middle'>08.00</text><text x='120' y='167' class='c-yazi' font-size='12' text-anchor='middle'>10.00</text><text x='178' y='167' class='c-yazi' font-size='12' text-anchor='middle'>12.00</text><text x='236' y='167' class='c-yazi' font-size='12' text-anchor='middle'>14.00</text><text x='294' y='167' class='c-yazi' font-size='12' text-anchor='middle'>16.00</text><polyline points='62,150 120,74 178,112 236,150 294,55' class='c-vurgu'/><circle cx='62' cy='150' r='4' class='c-dolu'/><circle cx='120' cy='74' r='4' class='c-dolu'/><circle cx='178' cy='112' r='4' class='c-dolu'/><circle cx='236' cy='150' r='4' class='c-dolu'/><circle cx='294' cy='55' r='4' class='c-dolu'/></svg>",
+    "<svg viewBox='0 0 320 178'><text x='6' y='24' class='c-yazi' font-size='12' text-anchor='start'>Fark (°C)</text><line x1='40' y1='150' x2='312' y2='150' class='c-ince'/><text x='34' y='154' class='c-yazi' font-size='12' text-anchor='end'>0</text><line x1='40' y1='131' x2='312' y2='131' class='c-ince'/><text x='34' y='135' class='c-yazi' font-size='12' text-anchor='end'>1</text><line x1='40' y1='112' x2='312' y2='112' class='c-ince'/><text x='34' y='116' class='c-yazi' font-size='12' text-anchor='end'>2</text><line x1='40' y1='93' x2='312' y2='93' class='c-ince'/><text x='34' y='97' class='c-yazi' font-size='12' text-anchor='end'>3</text><line x1='40' y1='74' x2='312' y2='74' class='c-ince'/><text x='34' y='78' class='c-yazi' font-size='12' text-anchor='end'>4</text><line x1='40' y1='55' x2='312' y2='55' class='c-ince'/><text x='34' y='59' class='c-yazi' font-size='12' text-anchor='end'>5</text><line x1='40' y1='36' x2='312' y2='36' class='c-ince'/><text x='34' y='40' class='c-yazi' font-size='12' text-anchor='end'>6</text><line x1='40' y1='150' x2='40' y2='30' class='c-cizgi'/><line x1='40' y1='150' x2='312' y2='150' class='c-cizgi'/><text x='62' y='167' class='c-yazi' font-size='12' text-anchor='middle'>08.00</text><text x='120' y='167' class='c-yazi' font-size='12' text-anchor='middle'>10.00</text><text x='178' y='167' class='c-yazi' font-size='12' text-anchor='middle'>12.00</text><text x='236' y='167' class='c-yazi' font-size='12' text-anchor='middle'>14.00</text><text x='294' y='167' class='c-yazi' font-size='12' text-anchor='middle'>16.00</text><polyline points='62,74 120,74 178,112 236,74 294,55' class='c-vurgu'/><circle cx='62' cy='74' r='4' class='c-dolu'/><circle cx='120' cy='74' r='4' class='c-dolu'/><circle cx='178' cy='112' r='4' class='c-dolu'/><circle cx='236' cy='74' r='4' class='c-dolu'/><circle cx='294' cy='55' r='4' class='c-dolu'/></svg>"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "16.00’da farkı değil, vadinin sıcaklığını (1 °C) işaretledi.",
+    "08.00’de vadi daha sıcak olduğu için farkı 0 saydı; büyükten küçük çıkarılmalı.",
+    "14.00’te iki çizginin aynı noktada buluştuğunu gözden kaçırdı; orada fark 0’dır."
+   ],
+   "ipucu": [
+    "İki çizginin bir saatteki arası ne kadar açıksa fark o kadar büyüktür.",
+    "Çizgilerin buluştuğu saatte fark kaç olur? O saati yeni grafiklerde ara."
+   ],
+   "cozum": [
+    "08.00: 8 − 4 = 4 ve 10.00: 10 − 6 = 4",
+    "12.00: 12 − 10 = 2",
+    "14.00: 8 − 8 = 0",
+    "16.00: 6 − 1 = 5"
+   ],
+   "sure": 100,
+   "kontrol": {
+    "ifade": "(()=>{const k=[4,10,12,8,6],m=[8,6,10,8,1];return k.map((x,i)=>Math.abs(x-m[i])).join()})()",
+    "sonuc": "4,4,2,0,5"
+   }
+  },
+  {
+   "id": "veri-h11",
+   "basamak": 4,
+   "metin": "Bir tahıl silosunun yarım daire biçimindeki göstergesinde ibre, silo boşken soldaki 0’ı, 120 ton ile tam doluyken sağ ucu gösteriyor. İbrenin döndüğü açı, silodaki buğday miktarıyla doğru orantılı. Pazartesi sabahı ibre 0 çizgisiyle 60°’lik açı yapıyor. Üç gün boyunca siloya gelen ve silodan giden buğday miktarları sütun grafiğinde verilmiştir.",
+   "kok": "Çarşamba akşamı ibrenin 0 çizgisiyle yaptığı açı kaç derecedir?",
+   "sekil": "<svg viewBox='0 0 320 346'><text x='160' y='18' class='c-yazi' font-size='12' text-anchor='middle'>Pazartesi sabahı</text><path d='M80 112 A80 80 0 0 1 240 112' class='c-cizgi'/><line x1='80' y1='112' x2='240' y2='112' class='c-cizgi'/><line x1='95.9' y1='75' x2='90.7' y2='72' class='c-cizgi'/><line x1='123' y1='47.9' x2='120' y2='42.7' class='c-cizgi'/><line x1='160' y1='38' x2='160' y2='32' class='c-cizgi'/><line x1='197' y1='47.9' x2='200' y2='42.7' class='c-cizgi'/><line x1='224.1' y1='75' x2='229.3' y2='72' class='c-cizgi'/><text x='74' y='116' class='c-yazi' font-size='12' text-anchor='end'>0</text><text x='246' y='116' class='c-yazi' font-size='12' text-anchor='start'>120 ton</text><path d='M136 112 A24 24 0 0 1 148 91.2' class='c-ince'/><line x1='160' y1='112' x2='127' y2='54.8' class='c-vurgu'/><circle cx='160' cy='112' r='5' class='c-dolu2'/><text x='128.2' y='99.1' class='c-yazi' font-size='12' text-anchor='middle'>60°</text><g transform='translate(0 130)'><text x='6' y='40' class='c-yazi' font-size='12' text-anchor='start'>Ton</text><line x1='40' y1='184' x2='312' y2='184' class='c-ince'/><text x='34' y='188' class='c-yazi' font-size='12' text-anchor='end'>0</text><line x1='40' y1='167.5' x2='312' y2='167.5' class='c-ince'/><line x1='40' y1='151' x2='312' y2='151' class='c-ince'/><text x='34' y='155' class='c-yazi' font-size='12' text-anchor='end'>10</text><line x1='40' y1='134.5' x2='312' y2='134.5' class='c-ince'/><line x1='40' y1='118' x2='312' y2='118' class='c-ince'/><text x='34' y='122' class='c-yazi' font-size='12' text-anchor='end'>20</text><line x1='40' y1='101.5' x2='312' y2='101.5' class='c-ince'/><line x1='40' y1='85' x2='312' y2='85' class='c-ince'/><text x='34' y='89' class='c-yazi' font-size='12' text-anchor='end'>30</text><line x1='40' y1='68.5' x2='312' y2='68.5' class='c-ince'/><line x1='40' y1='52' x2='312' y2='52' class='c-ince'/><text x='34' y='56' class='c-yazi' font-size='12' text-anchor='end'>40</text><line x1='40' y1='184' x2='40' y2='46' class='c-cizgi'/><line x1='40' y1='184' x2='312' y2='184' class='c-cizgi'/><rect x='66.3' y='85' width='18' height='99' class='c-dolu'/><rect x='86.3' y='151' width='18' height='33' class='c-dolu2'/><text x='85.3' y='201' class='c-yazi' font-size='12' text-anchor='middle'>Pzt</text><rect x='157' y='118' width='18' height='66' class='c-dolu'/><rect x='177' y='101.5' width='18' height='82.5' class='c-dolu2'/><text x='176' y='201' class='c-yazi' font-size='12' text-anchor='middle'>Sal</text><rect x='247.7' y='52' width='18' height='132' class='c-dolu'/><rect x='267.7' y='134.5' width='18' height='49.5' class='c-dolu2'/><text x='266.7' y='201' class='c-yazi' font-size='12' text-anchor='middle'>Çar</text><rect x='150' y='6' width='12' height='12' class='c-dolu'/><text x='167' y='16' class='c-yazi' font-size='12' text-anchor='start'>Gelen</text><rect x='236' y='6' width='12' height='12' class='c-dolu2'/><text x='253' y='16' class='c-yazi' font-size='12' text-anchor='start'>Giden</text></g></svg>",
+   "sik": [
+    "60",
+    "100",
+    "180",
+    "120"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Yalnız üç gündeki değişimin açısını buldu; başlangıçtaki 60°’yi eklemedi.",
+    "40 tonluk artışı 40° olarak ekledi; 1 tona 1,5° düşüyor.",
+    "Göstergenin tamamını 360° sayıp 1 tona 3° verdi; yarım daire 180°’dir.",
+    null
+   ],
+   "ipucu": [
+    "Gösterge yarım daire: 120 ton 180°’ye karşılık geliyor.",
+    "Gelenlerin toplamından gidenlerin toplamını çıkar, bulduğun tonu açıya çevir."
+   ],
+   "cozum": [
+    "1 tona düşen açı: 180° : 120 = 1,5°",
+    "Gelen: 30 + 20 + 40 = 90 ton; giden: 10 + 25 + 15 = 50 ton",
+    "Artış: 40 ton → 40 × 1,5° = 60°",
+    "İbrenin açısı: 60° + 60° = 120°"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "(()=>{const b=180/120;return 60+((30+20+40)-(10+25+15))*b})()",
+    "sonuc": 120
+   }
+  },
+  {
+   "id": "veri-h12",
+   "basamak": 4,
+   "metin": "Bir sahafın dört haftada sattığı kitap sayıları sütun grafiğinde gösterilmiştir. Düşey eksen 0’dan başlıyor ve yatay çizgiler eşit aralıklı; ancak çizgilerin yanındaki sayılar silinmiştir. Sahaf, dört haftanın ortalamasının haftada 48 kitap olduğunu hatırlıyor.",
+   "kok": "Beş haftanın ortalamasının 54 kitap olması için beşinci hafta kaç kitap satılmalıdır?",
+   "sekil": "<svg viewBox='0 0 320 196'><text x='6' y='22' class='c-yazi' font-size='12' text-anchor='start'>Satılan kitap</text><line x1='40' y1='166' x2='310' y2='166' class='c-ince'/><line x1='40' y1='147.1' x2='310' y2='147.1' class='c-ince'/><line x1='40' y1='128.3' x2='310' y2='128.3' class='c-ince'/><line x1='40' y1='109.4' x2='310' y2='109.4' class='c-ince'/><line x1='40' y1='90.6' x2='310' y2='90.6' class='c-ince'/><line x1='40' y1='71.7' x2='310' y2='71.7' class='c-ince'/><line x1='40' y1='52.9' x2='310' y2='52.9' class='c-ince'/><line x1='40' y1='34' x2='310' y2='34' class='c-ince'/><line x1='40' y1='166' x2='40' y2='28' class='c-cizgi'/><line x1='40' y1='166' x2='310' y2='166' class='c-cizgi'/><rect x='55.8' y='109.4' width='36' height='56.6' class='c-dolu'/><text x='73.8' y='183' class='c-yazi' font-size='12' text-anchor='middle'>1. hafta</text><rect x='123.2' y='71.7' width='36' height='94.3' class='c-dolu'/><text x='141.2' y='183' class='c-yazi' font-size='12' text-anchor='middle'>2. hafta</text><rect x='190.8' y='128.3' width='36' height='37.7' class='c-dolu'/><text x='208.8' y='183' class='c-yazi' font-size='12' text-anchor='middle'>3. hafta</text><rect x='258.2' y='52.9' width='36' height='113.1' class='c-dolu'/><text x='276.2' y='183' class='c-yazi' font-size='12' text-anchor='middle'>4. hafta</text><text x='34' y='170' class='c-yazi' font-size='12' text-anchor='end'>0</text></svg>",
+   "sik": [
+    "54",
+    "60",
+    "78",
+    "72"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Beşinci haftanın ortalama kadar olmasının yeteceğini sandı; ilk dört hafta ortalamanın altında kalıyor.",
+    "Ortalamaya 48 ile 54 arasındaki 6’yı yalnız bir kez ekledi; eksik dört haftanın her birinde var.",
+    null,
+    "En uzun sütunun değerini aldı; bu kadar satış ortalamayı 54’e çıkarmaz."
+   ],
+   "ipucu": [
+    "Ortalama × hafta sayısı = toplam satış.",
+    "Beş haftanın toplamı 5 × 54, ilk dört haftanın toplamı 4 × 48 olmalı."
+   ],
+   "cozum": [
+    "İlk dört hafta: 4 × 48 = 192 kitap",
+    "Beş hafta için gereken: 5 × 54 = 270 kitap",
+    "Beşinci hafta: 270 − 192 = 78 kitap"
+   ],
+   "sure": 90,
+   "kontrol": {
+    "ifade": "5*54-4*48",
+    "sonuc": 78
+   }
+  }
+ ]
+}

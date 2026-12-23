@@ -1,6 +1,6 @@
 # Uçtan uca deneme: python3 araclar/uctan.py [ekran-klasörü]
 import sys,json,re,time,threading,http.server,functools,os
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright,expect
 kok=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));cik=sys.argv[1] if len(sys.argv)>1 else '/tmp/ekran';os.makedirs(cik,exist_ok=True)
 class S(http.server.SimpleHTTPRequestHandler):
     def log_message(s,*a):pass
@@ -20,7 +20,7 @@ def cek(p,ad,tam=False):tasma(p,ad);p.screenshot(path=f'{cik}/{ad}.png',full_pag
 def bul(p):
     # ekrandaki soruyu metninden bul
     t=p.evaluate("()=>document.querySelector('.kokcumle')?.innerHTML");m=p.evaluate("()=>[...document.querySelectorAll('.sik>button:first-child')].map(e=>e.innerHTML).sort().join('|')")
-    return p.evaluate("""async([t,m])=>{const {bicim}=await import('./js/bicim.js');const l=await(await fetch('icerik/konular.json')).json();for(const [d,a] of Object.entries(l))for(const [id] of a){const r=await fetch('icerik/'+id+'.json');if(!r.ok)continue;const k=await r.json();const T=document.createElement('div');const n=x=>{T.innerHTML=bicim(x);return T.innerHTML};for(const q of k.sorular)if(n(q.kok)===t&&(!q.sik?m==='':q.sik.map(n).sort().join('|')===m))return q}return null}""",[t,m])
+    return p.evaluate("""async([t,m])=>{const {bicim}=await import('./js/bicim.js');const l=await(await fetch('icerik/konular.json')).json();for(const [d,a] of Object.entries(l))for(const [id] of a){const r=await fetch('icerik/'+id+'.json');if(!r.ok)continue;const k=await r.json();const hr=await fetch('icerik/havuz-'+id+'.json');if(hr.ok)k.sorular.push(...(await hr.json()).sorular);const T=document.createElement('div');const n=x=>{T.innerHTML=bicim(x);return T.innerHTML};for(const q of k.sorular)if(n(q.kok)===t&&(!q.sik?m==='':q.sik.map(n).sort().join('|')===m))return q}return null}""",[t,m])
 def cevapla(p,dogru=True):
     q=bul(p)
     if not q:hatalar.append('soru bulunamadı');return None
@@ -92,6 +92,10 @@ with sync_playwright() as pw:
     p.goto(URL+'#/deneme');p.wait_for_selector('.dn')
     p.locator('.dn input').nth(0).fill('25');p.click('#kay');'geçemez' in p.inner_text('#uyari') or hatalar.append('deneme doğrulaması yok');p.locator('.dn input').nth(0).fill('10');p.locator('.dn input').nth(1).fill('6');p.locator('.dn input').nth(2).fill('5');p.locator('.dn input').nth(3).fill('9');p.locator('.cip').nth(3).click();cek(p,'25-deneme',True);p.click('#kay');p.wait_for_selector('h1');cek(p,'26-denemeson')
     p.goto(URL+'#/prova');p.wait_for_selector('.cip');cek(p,'27-prova');p.locator('#ana .dg').first.click();p.wait_for_selector('.numara');cek(p,'28-provasoru',True);p.click('#ile');p.click('#bit');p.click('#bit');p.wait_for_selector('details');cek(p,'29-provason',True)
+    p.goto(URL+'#/gorusme');p.wait_for_selector('#h1');p.fill('#h1','Üslü sayıları anladım');p.fill('#h3','Akşam 7de masaya otururum');p.click('#hk');p.wait_for_selector('#hs .kutu');cek(p,'31-gorusme',True)
+    p.goto(URL+'#/konu/uslu');p.wait_for_selector('.adimlar')
+    if p.locator('#dahaSoru').count():
+        p.click('#dahaSoru');p.wait_for_selector('.numara');cek(p,'32-dahasoru',True);p.click('#bit');p.click('#bit');p.wait_for_selector('details')
     for d in('matematik','turkce'):
         p.goto(URL+'#/prova');p.wait_for_selector('[data-s]');p.click(f'[data-s={d}]');p.wait_for_selector('.numara');n=p.locator('.numara button').count();print('sınav gibi',d,n,p.inner_text('#saat'));cek(p,'30-sinav-'+d,True)
         if not 9<=n<=20:hatalar.append(f'sınav gibi {d}: {n} soru')
@@ -99,7 +103,7 @@ with sync_playwright() as pw:
     for r in('bugun','konular','defter','hap','yol','veli','ayar','zor','dusunce'):
         p.goto(URL+'#/'+r);p.wait_for_timeout(350);cek(p,'30-'+r,True)
     yed=p.evaluate("localStorage.getItem('sira-bende-1')");open('/tmp/yedek.json','w').write(yed)
-    p.goto(URL+'#/ayar');p.set_input_files('#yuk','/tmp/yedek.json');p.wait_for_function("document.querySelector('#yd').textContent.includes('yüklendi')");open('/tmp/kotu.json','w').write('{"v":1,"ad":"<img src=x onerror=alert(1)>"}');p.set_input_files('#yuk','/tmp/kotu.json');p.wait_for_function("document.querySelector('#yd').textContent.includes('değişmedi')")
+    p.goto(URL+'#/ayar');p.set_input_files('#yuk','/tmp/yedek.json');expect(p.locator('#yd')).to_contain_text('yüklendi');open('/tmp/kotu.json','w').write('{"v":1,"ad":"<img src=x onerror=alert(1)>"}');p.set_input_files('#yuk','/tmp/kotu.json');expect(p.locator('#yd')).to_contain_text('değişmedi')
     # koyu + küçük ekran + büyük yazı
     p.evaluate("()=>{const a='sira-bende-1',d=JSON.parse(localStorage.getItem(a));d.ayar.tema='koyu';d.ayar.yazi=1.25;localStorage.setItem(a,JSON.stringify(d))}");p.set_viewport_size({'width':320,'height':640});p.reload()
     for r in('bugun','konu/'+bas,'defter','yol','ayar','deneme'):p.goto(URL+'#/'+r);p.wait_for_timeout(350);cek(p,'40-koyu-'+r.replace('/','-'),True)
@@ -112,7 +116,7 @@ with sync_playwright() as pw:
     p.click('#bilme');p.click('#bilme');p.wait_for_selector('details');p.locator('#ana .dg').last.click();p.wait_for_selector('.isler');p.locator('[data-e=bugunluk]').click();p.wait_for_selector('.sayfa')
     kid=p.evaluate("Object.keys(JSON.parse(localStorage.getItem('sira-bende-1')).konu)[0]")
     p.evaluate("k=>{const a='sira-bende-1',d=JSON.parse(localStorage.getItem(a));d.konu[k].adim=8;localStorage.setItem(a,JSON.stringify(d))}",kid);p.reload();p.goto(URL+'#/konu/'+kid);p.wait_for_selector('.adimlar');p.locator('.adimlar button').nth(8).click()
-    p.click('#bilme');p.wait_for_timeout(500);cek(p,'50-bilmiyorum',True);p.click('#dev');p.click('#bilme');p.click('#dev');p.wait_for_selector('#t');cek(p,'51-in',True);p.click('#t');cevapla(p);p.click('#dev');p.click('#bilme');p.click('#dev');p.click('#bilme');p.click('#dev');p.wait_for_function("document.querySelector('#ana').innerText.includes('dinlendir')");'şimdilik tamam' in metin(p) and hatalar.append('yapamayana tamam dendi');cek(p,'52-dinlendir',True)
+    p.click('#bilme');p.wait_for_timeout(500);cek(p,'50-bilmiyorum',True);p.click('#dev');p.click('#bilme');p.click('#dev');p.wait_for_selector('#t');cek(p,'51-in',True);p.click('#t');cevapla(p);p.click('#dev');p.click('#bilme');p.click('#dev');p.click('#bilme');p.click('#dev');expect(p.locator('#ana')).to_contain_text('dinlendir');'şimdilik tamam' in metin(p) and hatalar.append('yapamayana tamam dendi');cek(p,'52-dinlendir',True)
     for kot in('{yarim','{"v":1,"basla":1,"konu":{"uslu":null,"zzz":{"asama":"calis","adim":1}},"tuzak":[null]}'):
         p.evaluate("k=>localStorage.setItem('sira-bende-1',k)",kot);p.goto(URL+'#/bugun');p.reload();p.wait_for_selector('#hi,.isler');'açılamadı' in metin(p) and hatalar.append('bozuk kayıt çökertti')
     # çevrimdışı

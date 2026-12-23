@@ -88,3 +88,5 @@ details{border-bottom:1.5px solid var(--cizgi)}summary{padding:13px 2px;font:650
 .tik{width:26px;height:26px;vertical-align:-6px;margin-left:8px}.tik path{fill:none;stroke:var(--yesil);stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:30;animation:tik .45s ease-out both}@keyframes tik{from{stroke-dashoffset:30}to{stroke-dashoffset:0}}
 #geri{scroll-margin-top:12px}.dersde main{padding-bottom:0}
 #ipler:empty,#karala:empty,#geri:empty,#zc:empty{display:none}
+
+.sik>button:first-child svg{display:block;width:100%;height:auto}

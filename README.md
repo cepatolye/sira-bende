@@ -1,10 +1,10 @@
 # Sıra Bende
 
-LGS yolunda Matematik ve Türkçe: basamak basamak, kâğıt üzerinde, kendi hızında. **Sürüm 0.3, deneme.**
+LGS yolunda Matematik ve Türkçe: basamak basamak, kâğıt üzerinde, kendi hızında. **Sürüm 0.4, deneme.**
 
 Uygulama: https://cepatolye.github.io/sira-bende/
 
-- 24 konu (12 Matematik, 12 Türkçe), 648 özgün soru, hap bilgi, balonlu görsel, satır satır yazılan çözüm
+- 24 konu (12 Matematik, 12 Türkçe), 936 özgün soru, hap bilgi, balonlu görsel, satır satır yazılan çözüm
 - Yoklama → hap → kâğıt → 4 basamak → hatayı bul → soruyu soy → 7. ve 21. gün kanıtı
 - Kayıt yalnız telefonda; hesap, reklam, sunucu, dış istek yok; bir kez açılınca internetsiz çalışır
 

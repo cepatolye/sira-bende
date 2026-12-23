@@ -1,0 +1,438 @@
+{
+ "konu": "carpanlar",
+ "sorular": [
+  {
+   "id": "carpanlar-h01",
+   "basamak": 3,
+   "metin": "Bora, A ve B sayılarını asal çarpanlarına birlikte ayırdı. Sayılardan ikisini birden bölen asal çarpanların yanına ★ koydu. Bir adımda sayılardan yalnız biri bölünüyorsa ötekini alt satıra aynen yazdı. Sonra defterine su döküldü ve şekilde sarıyla boyanan yerler okunmaz oldu.",
+   "kok": "A + B toplamı kaçtır?",
+   "sekil": "<svg viewBox='0 0 320 214'><text class='c-yazi' x='70' y='28' font-size='15' text-anchor='middle'>A</text><text class='c-yazi' x='130' y='28' font-size='15' text-anchor='middle'>B</text><text class='c-yazi' x='188' y='28' font-size='15' text-anchor='start'>2 ★</text><rect class='c-dolu2' x='50' y='40' width='40' height='22'/><text class='c-yazi' x='130' y='56' font-size='15' text-anchor='middle'>63</text><text class='c-yazi' x='188' y='56' font-size='15' text-anchor='start'>2</text><rect class='c-dolu2' x='50' y='68' width='40' height='22'/><rect class='c-dolu2' x='110' y='68' width='40' height='22'/><text class='c-yazi' x='188' y='84' font-size='15' text-anchor='start'>3 ★</text><text class='c-yazi' x='70' y='112' font-size='15' text-anchor='middle'>5</text><rect class='c-dolu2' x='110' y='96' width='40' height='22'/><text class='c-yazi' x='188' y='112' font-size='15' text-anchor='start'>3</text><text class='c-yazi' x='70' y='140' font-size='15' text-anchor='middle'>5</text><text class='c-yazi' x='130' y='140' font-size='15' text-anchor='middle'>7</text><text class='c-yazi' x='188' y='140' font-size='15' text-anchor='start'>5</text><text class='c-yazi' x='70' y='168' font-size='15' text-anchor='middle'>1</text><text class='c-yazi' x='130' y='168' font-size='15' text-anchor='middle'>7</text><text class='c-yazi' x='188' y='168' font-size='15' text-anchor='start'>7</text><text class='c-yazi' x='70' y='196' font-size='15' text-anchor='middle'>1</text><text class='c-yazi' x='130' y='196' font-size='15' text-anchor='middle'>1</text><text class='c-yazi' x='188' y='196' font-size='15' text-anchor='start'></text><line class='c-cizgi' x1='166' y1='8' x2='166' y2='206'/></svg>",
+   "sik": [
+    "93",
+    "156",
+    "186",
+    "123"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Bir üst satıra çıkmadın; bu, ikinci satırdaki 30 ile 63’ün toplamı.",
+    "B’yi 2 ile çarptın ama ★ olan ilk adımda A tarafını da 2 ile çarpmak gerekiyordu.",
+    null,
+    "A’yı 60 buldun; B tarafını 63’te bıraktın. İlk adımda ikisi de 2’ye bölünmüştü."
+   ],
+   "ipucu": [
+    "En alttan yukarı doğru git: bölmenin tersi çarpmadır.",
+    "★ varsa iki sayıyı da, yoksa yalnız değişen sayıyı sağdaki asal çarpanla çarp. 63 tek sayı olduğuna göre o satırda hangisi 2’ye bölünmüş?"
+   ],
+   "cozum": [
+    "4. satır (3’e bölünüyor, ★ yok): 5 değişmedi, sağdaki 7 × 3 = 21",
+    "3. satır (3 ★): 5 × 3 = 15 ve 21 × 3 = 63",
+    "2. satır (2, ★ yok): 63 değişmedi, soldaki 15 × 2 = 30",
+    "1. satır (2 ★): A = 30 × 2 = 60, B = 63 × 2 = 126",
+    "A + B = 60 + 126 = 186"
+   ],
+   "sure": 90,
+   "kontrol": {
+    "ifade": "(()=>{let a=5,b=7;b*=3;a*=3;b*=3;a*=2;return a*2+b*2})()",
+    "sonuc": 186
+   }
+  },
+  {
+   "id": "carpanlar-h02",
+   "basamak": 3,
+   "metin": "Aşağıdaki tabloda her kutuya, bulunduğu satırın başındaki sayı ile sütunun başındaki sayının **EBOB**’u yazılmıştır. A ve B iki basamaklı doğal sayılardır ve A, 50’den büyüktür.",
+   "kok": "A − B farkı kaçtır?",
+   "sekil": "<svg viewBox='0 0 320 124'><rect class='c-dolu' x='70' y='10' width='60' height='34'/><text class='c-yazi' x='100' y='32' font-size='15' text-anchor='middle'>EBOB</text><rect class='c-dolu' x='130' y='10' width='60' height='34'/><text class='c-yazi' x='160' y='32' font-size='15' text-anchor='middle'>24</text><rect class='c-dolu' x='190' y='10' width='60' height='34'/><text class='c-yazi' x='220' y='32' font-size='15' text-anchor='middle'>45</text><rect class='c-cizgi' x='70' y='44' width='60' height='34'/><text class='c-yazi' x='100' y='66' font-size='15' text-anchor='middle'>A</text><rect class='c-cizgi' x='130' y='44' width='60' height='34'/><text class='c-yazi' x='160' y='66' font-size='15' text-anchor='middle'>8</text><rect class='c-cizgi' x='190' y='44' width='60' height='34'/><text class='c-yazi' x='220' y='66' font-size='15' text-anchor='middle'>5</text><rect class='c-cizgi' x='70' y='78' width='60' height='34'/><text class='c-yazi' x='100' y='100' font-size='15' text-anchor='middle'>B</text><rect class='c-cizgi' x='130' y='78' width='60' height='34'/><text class='c-yazi' x='160' y='100' font-size='15' text-anchor='middle'>12</text><rect class='c-cizgi' x='190' y='78' width='60' height='34'/><text class='c-yazi' x='220' y='100' font-size='15' text-anchor='middle'>9</text></svg>",
+   "sik": [
+    "44",
+    "4",
+    "8",
+    "52"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "A’yı 40 aldın; oysa A, 50’den büyük.",
+    "B’yi 72 aldın; 72 ile 24’ün EBOB’u 12 değil 24’tür.",
+    "A’yı 88 aldın; 88, 5’e bölünmediği için 45 ile EBOB’u 5 olamaz."
+   ],
+   "ipucu": [
+    "A hem 8’e hem 5’e bölünmeli; B hem 12’ye hem 9’a.",
+    "Bulduğun adayları tabloya geri koy: EBOB gerçekten o sayı mı çıkıyor?"
+   ],
+   "cozum": [
+    "A, 8’in ve 5’in katı → 40’ın katı. 50’den büyük, iki basamaklı: 80",
+    "EBOB(80, 24) = 8 ve EBOB(80, 45) = 5, uyuyor.",
+    "B, 12’nin ve 9’un katı → 36’nın katı: 36 ya da 72",
+    "EBOB(72, 24) = 24 olduğundan 72 uymaz; B = 36",
+    "A − B = 80 − 36 = 44"
+   ],
+   "sure": 90,
+   "kontrol": {
+    "ifade": "(()=>{const f=(p,q)=>aralik(10,99).filter(x=>ebob(x,24)===p&&ebob(x,45)===q);const a=f(8,5).filter(x=>x>50),b=f(12,9);return a.length===1&&b.length===1?a[0]-b[0]:-1})()",
+    "sonuc": 44
+   }
+  },
+  {
+   "id": "carpanlar-h03",
+   "basamak": 4,
+   "metin": "Şekildeki kolinin içten ölçüleri verilmiştir: tabanı kenarı 36 cm olan bir kare, yüksekliği 66 cm’dir. Tabana, tabanı tamamen kaplayan 6 cm kalınlığında köpük konuyor. Köpüğün üstünde kalan boşluk, birbirine eş ve olabildiğince büyük küp biçimli kutularla hiç yer kalmadan dolduruluyor. Bu küp kutular yalnız 8’li paketler hâlinde satılıyor.",
+   "kok": "Bir koliyi doldurmak için en az kaç paket küp kutu alınmalıdır?",
+   "sekil": "<svg viewBox='0 0 320 196'><polygon class='c-cizgi' points='90,42 120,21 192,21 162,42'/><rect class='c-cizgi' x='90' y='42' width='72' height='132'/><polygon class='c-cizgi' points='162,42 192,21 192,153 162,174'/><rect class='c-dolu2' x='90' y='162' width='72' height='12'/><polygon class='c-dolu2' points='162,162 192,141 192,153 162,174'/><line class='c-ince' x1='78' y1='42' x2='78' y2='174'/><line class='c-ince' x1='74' y1='42' x2='82' y2='42'/><line class='c-ince' x1='74' y1='174' x2='82' y2='174'/><text class='c-yazi' x='71' y='113' font-size='13' text-anchor='end'>66 cm</text><text class='c-yazi' x='126' y='192' font-size='13' text-anchor='middle'>36 cm</text><text class='c-yazi' x='185' y='178' font-size='13' text-anchor='start'>36 cm</text><line class='c-ince' x1='196' y1='156' x2='222' y2='138'/><text class='c-yazi' x='226' y='136' font-size='13' text-anchor='start'>6 cm köpük</text></svg>",
+   "sik": [
+    "5",
+    "50",
+    "2",
+    "6"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "45’i 8’e bölüp 5’te bıraktın; 40 kutu yetmez, 5 kutu eksik kalır.",
+    "Köpüğü hesaba katmadın; yüksekliği 66 cm alınca küpler 6 cm’ye küçülür.",
+    "Yalnız bir ön sırayı (3 × 5) saydın; kolinin derinliği de var.",
+    null
+   ],
+   "ipucu": [
+    "Küplerin dizileceği yükseklik 66 cm değil; köpük yer kaplıyor.",
+    "Küpün kenarı hem 36’yı hem kalan yüksekliği bölmeli. Küp sayısını bulunca 8’erli gruplara yukarı yuvarla."
+   ],
+   "cozum": [
+    "Kalan yükseklik: 66 − 6 = 60 cm",
+    "Küpün kenarı: EBOB(36, 60) = 12 cm",
+    "Tabanda 3 × 3 = 9 küp, yukarı doğru 60 ÷ 12 = 5 kat",
+    "9 × 5 = 45 küp",
+    "45 ÷ 8 → 5 paket yetmez, 6 paket gerekir."
+   ],
+   "sure": 120,
+   "kontrol": {
+    "ifade": "(()=>{const y=66-6,e=ebob(36,y);return Math.ceil((36/e)*(36/e)*(y/e)/8)})()",
+    "sonuc": 6
+   }
+  },
+  {
+   "id": "carpanlar-h04",
+   "basamak": 4,
+   "metin": "Atölyede 20 cm’lik mavi ve 14 cm’lik sarı çıtalar var. Aynı renkteki çıtalar uç uca, her ek yerinde **2 cm üst üste binecek** biçimde yapıştırılarak uzun çubuklar yapılıyor. Şekilde her renkten iki çıtanın birleştirilmesi gösterilmiştir. Gökçe, yalnız mavi çıtalardan bir çubuk, yalnız sarı çıtalardan bir çubuk yapıyor. İki çubuğun boyu birbirine eşit ve 1 metreden uzun oluyor.",
+   "kok": "Gökçe bu iki çubuk için toplam en az kaç çıta kullanmıştır?",
+   "sekil": "<svg viewBox='0 0 320 172'><rect class='c-dolu' x='30' y='28' width='120' height='14'/><rect class='c-dolu' x='138' y='35' width='120' height='14'/><line class='c-ince' x1='30' y1='18' x2='150' y2='18'/><line class='c-ince' x1='30' y1='14' x2='30' y2='22'/><line class='c-ince' x1='150' y1='14' x2='150' y2='22'/><text class='c-yazi' x='90' y='13' font-size='13' text-anchor='middle'>20 cm</text><line class='c-ince' x1='138' y1='59' x2='150' y2='59'/><line class='c-ince' x1='138' y1='55' x2='138' y2='63'/><line class='c-ince' x1='150' y1='55' x2='150' y2='63'/><text class='c-yazi' x='144' y='75' font-size='13' text-anchor='middle'>2 cm</text><text class='c-yazi' x='26' y='66' font-size='13' text-anchor='start'>Mavi</text><rect class='c-dolu2' x='30' y='114' width='84' height='14'/><rect class='c-dolu2' x='102' y='121' width='84' height='14'/><line class='c-ince' x1='30' y1='104' x2='114' y2='104'/><line class='c-ince' x1='30' y1='100' x2='30' y2='108'/><line class='c-ince' x1='114' y1='100' x2='114' y2='108'/><text class='c-yazi' x='72' y='99' font-size='13' text-anchor='middle'>14 cm</text><line class='c-ince' x1='102' y1='145' x2='114' y2='145'/><line class='c-ince' x1='102' y1='141' x2='102' y2='149'/><line class='c-ince' x1='114' y1='141' x2='114' y2='149'/><text class='c-yazi' x='108' y='161' font-size='13' text-anchor='middle'>2 cm</text><text class='c-yazi' x='26' y='152' font-size='13' text-anchor='start'>Sarı</text></svg>",
+   "sik": [
+    "17",
+    "15",
+    "5",
+    "12"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Üst üste binmeyi hesaba katmadın; 20 ile 14’ün EKOK’unu aldın.",
+    null,
+    "İlk eşit boy olan 38 cm’de durdun; çubuk 1 metreden uzun olmalı.",
+    "110 cm’yi buldun ama 20’ye ve 14’e böldün; ilk çıtadan sonra her çıta 2 cm eksik uzatır."
+   ],
+   "ipucu": [
+    "İkinci çıtadan başlayarak her mavi çıta boyu kaç cm uzatır? Her sarı çıta kaç cm?",
+    "Çubuk boyundan 2 cm çıkarırsan kalan, 18’in de 12’nin de katıdır."
+   ],
+   "cozum": [
+    "n mavi çıta: 18 × n + 2 cm, m sarı çıta: 12 × m + 2 cm",
+    "Boyun 2 cm eksiği, EKOK(18, 12) = 36’nın katı olmalı.",
+    "Olabilecek boylar: 38, 74, 110, ...  → 1 metreden uzun ilk boy 110 cm",
+    "108 ÷ 18 = 6 mavi, 108 ÷ 12 = 9 sarı",
+    "6 + 9 = 15 çıta"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "(()=>{for(let b=101;;b++)if((b-2)%(20-2)===0&&(b-2)%(14-2)===0)return (b-2)/18+(b-2)/12})()",
+    "sonuc": 15
+   }
+  },
+  {
+   "id": "carpanlar-h05",
+   "basamak": 4,
+   "metin": "Alanları 84 cm² ve 126 cm² olan dikdörtgen biçimli iki karton, eşit uzunluktaki birer kenarlarından şekildeki gibi birleştirilerek tek bir dikdörtgen elde ediliyor. Kartonların bütün kenar uzunlukları santimetre cinsinden tam sayıdır. Ortak kenar 10 cm’den uzundur. (Şekil ölçekli çizilmemiştir.)",
+   "kok": "Oluşan büyük dikdörtgenin çevresi en az kaç santimetredir?",
+   "sekil": "<svg viewBox='0 0 320 130'><rect class='c-dolu' x='50' y='20' width='88' height='90'/><rect class='c-dolu3' x='138' y='20' width='132' height='90'/><text class='c-yazi' x='94' y='70' font-size='14' text-anchor='middle'>84 cm²</text><text class='c-yazi' x='204' y='70' font-size='14' text-anchor='middle'>126 cm²</text><line class='c-vurgu' x1='138' y1='20' x2='138' y2='110'/></svg>",
+   "sik": [
+    "94",
+    "62",
+    "58",
+    "86"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Ortak kenarı EBOB olan 42 aldın; en büyük ortak kenar en kısa çevreyi vermiyor.",
+    "Ortak kenarı 21 aldın; 14’ü denemeyi atladın.",
+    null,
+    "İki kartonun çevresini ayrı ayrı topladın; birleşen kenarlar artık çevrede değil."
+   ],
+   "ipucu": [
+    "Ortak kenar hem 84’ü hem 126’yı bölmeli. Bu sayıların hepsini yaz.",
+    "10’dan büyük ortak bölenlerin her biri için öteki kenarı bul ve çevreleri karşılaştır."
+   ],
+   "cozum": [
+    "EBOB(84, 126) = 42; ortak bölenler 42’nin çarpanlarıdır.",
+    "10’dan büyük olanlar: 14, 21, 42",
+    "Büyük dikdörtgenin alanı 84 + 126 = 210 cm²",
+    "14 × 15 → çevre 58 · 21 × 10 → çevre 62 · 42 × 5 → çevre 94",
+    "En kısa çevre 58 cm"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "Math.min(...aralik(11,84).filter(s=>84%s===0&&126%s===0).map(s=>2*(s+84/s+126/s)))",
+    "sonuc": 58
+   }
+  },
+  {
+   "id": "carpanlar-h06",
+   "basamak": 4,
+   "metin": "Bir apartmanın kapı lambası 4 saniye yanıp 2 saniye sönüyor, merdiven lambası 5 saniye yanıp 3 saniye sönüyor ve bu düzen hep böyle sürüyor. Elektrikçi iki lambayı aynı anda çalıştırıyor; ikisi de o anda yanıyor. Şekilde ilk 12 saniye gösterilmiştir.",
+   "kok": "İlk 2 dakika boyunca iki lambanın **birlikte yanık** olduğu süre toplam kaç saniyedir?",
+   "sekil": "<svg viewBox='0 0 320 150'><text class='c-yazi' x='4' y='41' font-size='12' text-anchor='start'>Kapı</text><rect class='c-dolu2' x='62' y='24' width='80' height='24'/><text class='c-yazi' x='102' y='41' font-size='12' text-anchor='middle'>yanık</text><rect class='c-cizgi' x='142' y='24' width='40' height='24'/><text class='c-yazi' x='162' y='41' font-size='12' text-anchor='middle'>sönük</text><rect class='c-dolu2' x='182' y='24' width='80' height='24'/><text class='c-yazi' x='222' y='41' font-size='12' text-anchor='middle'>yanık</text><rect class='c-cizgi' x='262' y='24' width='40' height='24'/><text class='c-yazi' x='282' y='41' font-size='12' text-anchor='middle'>sönük</text><text class='c-yazi' x='4' y='83' font-size='12' text-anchor='start'>Merdiven</text><rect class='c-dolu2' x='62' y='66' width='100' height='24'/><text class='c-yazi' x='112' y='83' font-size='12' text-anchor='middle'>yanık</text><rect class='c-cizgi' x='162' y='66' width='60' height='24'/><text class='c-yazi' x='192' y='83' font-size='12' text-anchor='middle'>sönük</text><rect class='c-dolu2' x='222' y='66' width='80' height='24'/><text class='c-yazi' x='262' y='83' font-size='12' text-anchor='middle'>yanık</text><line class='c-cizgi' x1='62' y1='100' x2='62' y2='106'/><text class='c-yazi' x='62' y='122' font-size='12' text-anchor='middle'>0</text><line class='c-cizgi' x1='82' y1='100' x2='82' y2='106'/><line class='c-cizgi' x1='102' y1='100' x2='102' y2='106'/><text class='c-yazi' x='102' y='122' font-size='12' text-anchor='middle'>2</text><line class='c-cizgi' x1='122' y1='100' x2='122' y2='106'/><line class='c-cizgi' x1='142' y1='100' x2='142' y2='106'/><text class='c-yazi' x='142' y='122' font-size='12' text-anchor='middle'>4</text><line class='c-cizgi' x1='162' y1='100' x2='162' y2='106'/><line class='c-cizgi' x1='182' y1='100' x2='182' y2='106'/><text class='c-yazi' x='182' y='122' font-size='12' text-anchor='middle'>6</text><line class='c-cizgi' x1='202' y1='100' x2='202' y2='106'/><line class='c-cizgi' x1='222' y1='100' x2='222' y2='106'/><text class='c-yazi' x='222' y='122' font-size='12' text-anchor='middle'>8</text><line class='c-cizgi' x1='242' y1='100' x2='242' y2='106'/><line class='c-cizgi' x1='262' y1='100' x2='262' y2='106'/><text class='c-yazi' x='262' y='122' font-size='12' text-anchor='middle'>10</text><line class='c-cizgi' x1='282' y1='100' x2='282' y2='106'/><line class='c-cizgi' x1='302' y1='100' x2='302' y2='106'/><text class='c-yazi' x='302' y='122' font-size='12' text-anchor='middle'>12</text><line class='c-cizgi' x1='62' y1='100' x2='302' y2='100'/><text class='c-yazi' x='182' y='142' font-size='12' text-anchor='middle'>süre (saniye)</text></svg>",
+   "sik": [
+    "50",
+    "10",
+    "20",
+    "80"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Tek bir tekrar süresini (24 saniye) saydın; 2 dakikada bundan 5 tane var.",
+    "Her tekrarda yalnız baştaki 4 saniyeyi saydın; aralarda da birlikte yandıkları anlar var.",
+    "Yalnız kapı lambasının yanık kaldığı süreyi buldun."
+   ],
+   "ipucu": [
+    "Lambaların biri 6, öteki 8 saniyede bir başa dönüyor. İkisinin birden başa döndüğü ilk an hangisi?",
+    "İlk 24 saniyenin çizelgesini tamamla, ortak yanık anları topla; 2 dakikada kaç tane 24 saniye olduğuna bak."
+   ],
+   "cozum": [
+    "Kapı 6, merdiven 8 saniyede bir tekrar ediyor: EKOK(6, 8) = 24 saniye",
+    "Kapı yanık: 0-4, 6-10, 12-16, 18-22 · Merdiven yanık: 0-5, 8-13, 16-21",
+    "Birlikte: 0-4, 8-10, 12-13, 18-21 → 4 + 2 + 1 + 3 = 10 saniye",
+    "2 dakika = 120 saniye = 5 × 24",
+    "5 × 10 = 50 saniye"
+   ],
+   "sure": 150,
+   "kontrol": {
+    "ifade": "aralik(0,119).filter(t=>t%6<4&&t%8<5).length",
+    "sonuc": 50
+   }
+  },
+  {
+   "id": "carpanlar-h07",
+   "basamak": 4,
+   "metin": "Bir matematik atölyesinde kolyeler asal sayılarla yapılıyor: daire 2, üçgen 3, kare 5 demek. Kolyenin sayısı, üzerindeki bütün boncukların gösterdiği sayıların **çarpımıdır**.\nMira, I. kolyeye olabildiğince **az** boncuk ekleyerek sayısını II. kolyenin sayısının bir katı yapıyor. Kerem ise II. kolyeden olabildiğince **az** boncuk çıkararak sayısını, I. kolyenin baştaki sayısını kalansız bölen bir sayı yapıyor.",
+   "kok": "Mira’nın yaptığı kolyenin sayısı, Kerem’in yaptığı kolyenin sayısının kaç katıdır?",
+   "sekil": "<svg viewBox='0 0 320 160'><text class='c-yazi' x='10' y='33' font-size='13' text-anchor='start'>I. kolye</text><line class='c-cizgi' x1='78' y1='28' x2='300' y2='28'/><circle class='c-dolu' cx='122.4' cy='28' r='12'/><circle class='c-dolu' cx='166.8' cy='28' r='12'/><polygon class='c-dolu2' points='211.2,14 225.2,39 197.2,39'/><rect class='c-dolu3' x='244.6' y='17' width='22' height='22'/><text class='c-yazi' x='10' y='83' font-size='13' text-anchor='start'>II. kolye</text><line class='c-cizgi' x1='78' y1='78' x2='300' y2='78'/><circle class='c-dolu' cx='115' cy='78' r='12'/><circle class='c-dolu' cx='152' cy='78' r='12'/><circle class='c-dolu' cx='189' cy='78' r='12'/><polygon class='c-dolu2' points='226,64 240,89 212,89'/><polygon class='c-dolu2' points='263,64 277,89 249,89'/><rect class='c-ince' x='20' y='112' width='280' height='40'/><circle class='c-dolu' cx='60' cy='132' r='12'/><text class='c-yazi' x='80' y='137' font-size='14' text-anchor='start'>= 2</text><polygon class='c-dolu2' points='150,118 164,143 136,143'/><text class='c-yazi' x='170' y='137' font-size='14' text-anchor='start'>= 3</text><rect class='c-dolu3' x='229' y='121' width='22' height='22'/><text class='c-yazi' x='260' y='137' font-size='14' text-anchor='start'>= 5</text></svg>",
+   "sik": [
+    "6",
+    "5",
+    "360",
+    "30"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Mira’nın kolyesindeki kareyi (5) unuttun; 72 ÷ 12 yaptın.",
+    "Mira’nın boncuk eklediğini unuttun; I. kolyeyi 60 olarak bıraktın.",
+    "Yalnız Mira’nın sayısını buldun; Kerem’in 12 olan sayısına bölmedin.",
+    null
+   ],
+   "ipucu": [
+    "Mira’da iki kolyenin de katı olan en küçük sayı, Kerem’de ikisini de bölen en büyük sayı oluşuyor.",
+    "Mira kaç daire ve kaç üçgen eklemeli ki II. kolyedeki bütün boncuklar kendisinde de bulunsun?"
+   ],
+   "cozum": [
+    "I. kolye: 2 × 2 × 3 × 5 = 60, II. kolye: 2 × 2 × 2 × 3 × 3 = 72",
+    "Mira 1 daire, 1 üçgen ekler: EKOK(60, 72) = 360",
+    "Kerem 1 daire, 1 üçgen çıkarır: EBOB(60, 72) = 12",
+    "360 ÷ 12 = 30"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "ekok(2*2*3*5,2*2*2*3*3)/ebob(2*2*3*5,2*2*2*3*3)",
+    "sonuc": 30
+   }
+  },
+  {
+   "id": "carpanlar-h08",
+   "basamak": 4,
+   "metin": "Şekil I’deki 84 cm’ye 60 cm’lik dikdörtgen kartondan, kenarı 60 cm olan bir kare kesilerek ayrılıyor (Şekil II). Sonra elde edilen **iki parça da**, hiç karton artmadan, hepsi birbirine eş ve olabildiğince büyük küçük karelere bölünüyor. Her küçük karenin dört kenarı ayrı ayrı renkli bantla çevriliyor.",
+   "kok": "Bütün küçük kareler için toplam kaç metre bant gerekir?",
+   "sekil": "<svg viewBox='0 0 320 140'><rect class='c-dolu' x='30' y='24' width='117.6' height='84'/><text class='c-yazi' x='88.8' y='18' font-size='13' text-anchor='middle'>84 cm</text><text class='c-yazi' x='24' y='71' font-size='13' text-anchor='end'>60</text><text class='c-yazi' x='88.8' y='130' font-size='13' text-anchor='middle'>Şekil I</text><rect class='c-dolu' x='182' y='24' width='84' height='84'/><rect class='c-dolu2' x='280' y='24' width='33.6' height='84'/><text class='c-yazi' x='224' y='18' font-size='13' text-anchor='middle'>60 cm</text><text class='c-yazi' x='224' y='71' font-size='13' text-anchor='middle'>kare</text><text class='c-yazi' x='242' y='130' font-size='13' text-anchor='middle'>Şekil II</text></svg>",
+   "sik": [
+    "4,8",
+    "16,8",
+    "33,6",
+    "4,2"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Yalnız sarı parçadan çıkan 10 kareyi hesapladın; büyük kare de bölünüyor.",
+    null,
+    "Kenarı 6 cm olan kareler kullandın; 6 ortak bölen ama en büyüğü değil.",
+    "Her küçük karenin yalnız bir kenarına bant koydun."
+   ],
+   "ipucu": [
+    "Sarı parçanın kenarlarını bul. Küçük karenin kenarı bu parçanın iki kenarını da bölmeli; büyük kareyi de böler mi?",
+    "Küçük karenin kenarı 24 ile 60’ın EBOB’u. Kareleri iki parçada ayrı ayrı say."
+   ],
+   "cozum": [
+    "Sarı parça: 84 − 60 = 24 cm’ye 60 cm",
+    "Küçük karenin kenarı: EBOB(24, 60) = 12 cm",
+    "Sarı parça: 2 × 5 = 10 kare, büyük kare: 5 × 5 = 25 kare",
+    "Toplam 35 kare, birinin çevresi 48 cm",
+    "35 × 48 = 1680 cm = 16,8 m"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "(()=>{const e=ebob(84-60,60);return (84*60)/(e*e)*4*e/100})()",
+    "sonuc": 16.8
+   }
+  },
+  {
+   "id": "carpanlar-h09",
+   "basamak": 3,
+   "metin": "a ve b pozitif tam sayılardır. a − 3 ile b + 1 sayıları **aralarında asaldır** ve\n{{a − 3|b + 1}} = {{90|126}} eşitliği sağlanmaktadır.",
+   "kok": "EKOK(a, b) kaçtır?",
+   "sik": [
+    "24",
+    "35",
+    "48",
+    "2"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "a’yı 5, b’yi 7 sandın; bunlar a − 3 ile b + 1’in değerleri.",
+    "a ile b’yi çarptın; 8 ile 6 aralarında asal olmadığından EKOK çarpımdan küçüktür.",
+    "EBOB’u buldun; soru EKOK’u istiyor."
+   ],
+   "ipucu": [
+    "Aralarında asal iki sayının oluşturduğu kesir daha fazla sadeleşmez.",
+    "90 ile 126’yı EBOB’larına böl; çıkan iki sayıyı a − 3 ve b + 1 ile eşleştir."
+   ],
+   "cozum": [
+    "EBOB(90, 126) = 18",
+    "{{90|126}} = {{5|7}}, 5 ile 7 aralarında asal",
+    "a − 3 = 5 → a = 8,  b + 1 = 7 → b = 6",
+    "EKOK(8, 6) = 24"
+   ],
+   "sure": 80,
+   "kontrol": {
+    "ifade": "(()=>{const g=ebob(90,126);return ekok(90/g+3,126/g-1)})()",
+    "sonuc": 24
+   }
+  },
+  {
+   "id": "carpanlar-h10",
+   "basamak": 4,
+   "metin": "İpek, bir çember üzerine eşit aralıklarla çakılmış çiviler arasında ip geriyor. 1 numaralı çividen başlıyor, ipi hep aynı yönde ve **aynı sayıda çivi ileriye** götürüyor; başladığı çiviye dönünce duruyor. Şekilde 12 çivi var ve ip her seferinde 8 çivi ileri gidiyor: 1 → 9 → 5 → 1. Böylece ip yalnız 3 çiviye değiyor.\nİpek aynı işi **36 çivili** bir çemberde, her seferinde **15 çivi ileri** giderek yapıyor.",
+   "kok": "İş bittiğinde ipin hiç değmediği kaç çivi kalır?",
+   "sekil": "<svg viewBox='0 0 320 214'><circle class='c-ince' cx='160' cy='108' r='78'/><text class='c-yazi' x='160' y='19' font-size='13' text-anchor='middle'>1</text><text class='c-yazi' x='207' y='31.6' font-size='13' text-anchor='middle'>2</text><text class='c-yazi' x='241.4' y='66' font-size='13' text-anchor='middle'>3</text><text class='c-yazi' x='254' y='113' font-size='13' text-anchor='middle'>4</text><text class='c-yazi' x='241.4' y='160' font-size='13' text-anchor='middle'>5</text><text class='c-yazi' x='207' y='194.4' font-size='13' text-anchor='middle'>6</text><text class='c-yazi' x='160' y='207' font-size='13' text-anchor='middle'>7</text><text class='c-yazi' x='113' y='194.4' font-size='13' text-anchor='middle'>8</text><text class='c-yazi' x='78.6' y='160' font-size='13' text-anchor='middle'>9</text><text class='c-yazi' x='66' y='113' font-size='13' text-anchor='middle'>10</text><text class='c-yazi' x='78.6' y='66' font-size='13' text-anchor='middle'>11</text><text class='c-yazi' x='113' y='31.6' font-size='13' text-anchor='middle'>12</text><line class='c-vurgu' x1='160' y1='30' x2='95.5' y2='145'/><line class='c-vurgu' x1='95.5' y1='145' x2='95.2' y2='138'/><line class='c-vurgu' x1='95.5' y1='145' x2='101.5' y2='141.5'/><line class='c-vurgu' x1='92.5' y1='147' x2='223.5' y2='147'/><line class='c-vurgu' x1='223.5' y1='147' x2='217.6' y2='150.6'/><line class='c-vurgu' x1='223.5' y1='147' x2='217.6' y2='143.4'/><line class='c-vurgu' x1='227.5' y1='147' x2='163' y2='34'/><line class='c-vurgu' x1='163' y1='34' x2='169.1' y2='37.4'/><line class='c-vurgu' x1='163' y1='34' x2='162.8' y2='41'/><circle class='c-dolu' cx='160' cy='30' r='4'/><circle class='c-dolu' cx='199' cy='40.5' r='4'/><circle class='c-dolu' cx='227.5' cy='69' r='4'/><circle class='c-dolu' cx='238' cy='108' r='4'/><circle class='c-dolu' cx='227.5' cy='147' r='4'/><circle class='c-dolu' cx='199' cy='175.5' r='4'/><circle class='c-dolu' cx='160' cy='186' r='4'/><circle class='c-dolu' cx='121' cy='175.5' r='4'/><circle class='c-dolu' cx='92.5' cy='147' r='4'/><circle class='c-dolu' cx='82' cy='108' r='4'/><circle class='c-dolu' cx='92.5' cy='69' r='4'/><circle class='c-dolu' cx='121' cy='40.5' r='4'/></svg>",
+   "sik": [
+    "12",
+    "33",
+    "24",
+    "31"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "İpin değdiği çivileri saydın; soru değmediklerini istiyor.",
+    "36 ile 15’in EBOB’u olan 3’ü değilen çivi sayısı sandın.",
+    null,
+    "Çember çevresindeki 5 tam turu değilen çivi sayısı sandın."
+   ],
+   "ipucu": [
+    "İp başladığı çiviye, gittiği toplam aralık sayısı 36’nın katı olunca döner.",
+    "Toplam aralık hem 15’in hem 36’nın katı. İlk kez ne zaman olur, o ana kadar kaç kez ip gerilir?"
+   ],
+   "cozum": [
+    "Toplam ilerleme hem 15’in hem 36’nın katı olmalı: EKOK(15, 36) = 180",
+    "180 ÷ 15 = 12 kez ip gerilir; her seferinde yeni bir çiviye değer.",
+    "Değilen çivi: 12",
+    "36 − 12 = 24 çiviye hiç değmez."
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "(()=>{const v=new Set();let p=0;do{v.add(p);p=(p+15)%36}while(p!==0);return 36-v.size})()",
+    "sonuc": 24
+   }
+  },
+  {
+   "id": "carpanlar-h11",
+   "basamak": 4,
+   "metin": "Bir yüzme havuzunun iki bakım işi belirli gün aralıklarıyla yineleniyor. Tabloda her işin kaç günde bir yapıldığı ve **son kez hangi gün** yapıldığı yazıyor. Görevli Suat, iki işin aynı güne geldiği günlerde havuzu kapatıyor. (Mart ayı 31 gündür.)",
+   "kok": "5 Mart’tan sonra havuz **ikinci kez** hangi gün kapatılır?",
+   "sekil": "<svg viewBox='0 0 320 124'><rect class='c-dolu' x='12' y='12' width='106' height='33'/><text class='c-yazi' x='65' y='33.5' font-size='13' text-anchor='middle'>Bakım işi</text><rect class='c-dolu' x='118' y='12' width='90' height='33'/><text class='c-yazi' x='163' y='33.5' font-size='13' text-anchor='middle'>Aralık</text><rect class='c-dolu' x='208' y='12' width='100' height='33'/><text class='c-yazi' x='258' y='33.5' font-size='13' text-anchor='middle'>Son yapılan</text><rect class='c-cizgi' x='12' y='45' width='106' height='33'/><text class='c-yazi' x='65' y='66.5' font-size='13' text-anchor='middle'>Klor ölçümü</text><rect class='c-cizgi' x='118' y='45' width='90' height='33'/><text class='c-yazi' x='163' y='66.5' font-size='13' text-anchor='middle'>6 günde bir</text><rect class='c-cizgi' x='208' y='45' width='100' height='33'/><text class='c-yazi' x='258' y='66.5' font-size='13' text-anchor='middle'>3 Mart</text><rect class='c-cizgi' x='12' y='78' width='106' height='33'/><text class='c-yazi' x='65' y='99.5' font-size='13' text-anchor='middle'>Filtre temizliği</text><rect class='c-cizgi' x='118' y='78' width='90' height='33'/><text class='c-yazi' x='163' y='99.5' font-size='13' text-anchor='middle'>8 günde bir</text><rect class='c-cizgi' x='208' y='78' width='100' height='33'/><text class='c-yazi' x='258' y='99.5' font-size='13' text-anchor='middle'>5 Mart</text></svg>",
+   "sik": [
+    "21 Mart",
+    "14 Nisan",
+    "29 Mart",
+    "15 Nisan"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "İki işin ilk kez aynı güne geldiği gün bu; soru ikincisini istiyor.",
+    null,
+    "5 Mart’a EKOK’u (24) ekledin; ama iki iş 5 Mart’ta birlikte yapılmamıştı.",
+    "21 Mart’a 24 gün eklerken Mart’ı 30 gün saydın; Mart 31 gün çeker."
+   ],
+   "ipucu": [
+    "İki iş aynı gün başlamadığı için önce ilk ortak günü, günleri yazarak bul.",
+    "İlk ortak günden sonra ikisi yeniden kaç gün sonra buluşur? Mart’ın bittiği yere dikkat et."
+   ],
+   "cozum": [
+    "Klor: 9, 15, 21, 27 Mart ...",
+    "Filtre: 13, 21, 29 Mart ...",
+    "İlk ortak gün 21 Mart",
+    "Sonraki ortak gün EKOK(6, 8) = 24 gün sonra",
+    "21 Mart + 24 gün: 10 gün Mart’ta, 14 gün Nisan’da → 14 Nisan"
+   ],
+   "sure": 110,
+   "kontrol": {
+    "ifade": "(()=>{const o=aralik(6,100).filter(g=>g>5&&(g-3)%6===0&&(g-5)%8===0);return (o[1]-31)+\" Nisan\"})()",
+    "sonuc": "14 Nisan"
+   }
+  },
+  {
+   "id": "carpanlar-h12",
+   "basamak": 4,
+   "metin": "Dört dikdörtgen pano var. Her pano; birbirine eş, kenarı santimetre cinsinden tam sayı olan ve **olabildiğince büyük** kare kartlarla, boşluk kalmadan ve kart kesilmeden kaplanacak. Kartların boyu panodan panoya değişebilir.",
+   "kok": "En az sayıda kartla kaplanan pano hangisidir?",
+   "sik": [
+    "75 cm’ye 45 cm’lik pano",
+    "84 cm’ye 60 cm’lik pano",
+    "72 cm’ye 56 cm’lik pano",
+    "78 cm’ye 52 cm’lik pano"
+   ],
+   "sikSekil": [
+    "<svg viewBox='0 0 320 116'><rect class='c-dolu' x='100' y='28' width='120' height='72'/><text class='c-yazi' x='160' y='20' font-size='14' text-anchor='middle'>75 cm</text><text class='c-yazi' x='92' y='69' font-size='14' text-anchor='end'>45 cm</text></svg>",
+    "<svg viewBox='0 0 320 140'><rect class='c-dolu' x='92.8' y='28' width='134.4' height='96'/><text class='c-yazi' x='160' y='20' font-size='14' text-anchor='middle'>84 cm</text><text class='c-yazi' x='84.8' y='81' font-size='14' text-anchor='end'>60 cm</text></svg>",
+    "<svg viewBox='0 0 320 134'><rect class='c-dolu' x='102.4' y='28' width='115.2' height='89.6'/><text class='c-yazi' x='160' y='20' font-size='14' text-anchor='middle'>72 cm</text><text class='c-yazi' x='94.4' y='77.8' font-size='14' text-anchor='end'>56 cm</text></svg>",
+    "<svg viewBox='0 0 320 128'><rect class='c-dolu' x='97.6' y='28' width='124.8' height='83.2'/><text class='c-yazi' x='160' y='20' font-size='14' text-anchor='middle'>78 cm</text><text class='c-yazi' x='89.6' y='74.6' font-size='14' text-anchor='end'>52 cm</text></svg>"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Alanı en küçük panoyu seçtin; ama bu panoya 15 kart gerekir.",
+    "Kenarların ortak böleni çok diye seçtin; en büyüğü 12 ve 35 kart gerekir.",
+    "72 ile 56’nın EBOB’u yalnız 8; kart küçük olunca sayısı 63’e çıkıyor.",
+    null
+   ],
+   "ipucu": [
+    "Her panoda kartın kenarı, iki kenar uzunluğunun EBOB’udur.",
+    "Kısa ve uzun kenara kaçar kart sığdığını bulup çarp; dört panoyu karşılaştır."
+   ],
+   "cozum": [
+    "78 ile 52: EBOB 26 → 3 × 2 = 6 kart",
+    "75 ile 45: EBOB 15 → 5 × 3 = 15 kart",
+    "84 ile 60: EBOB 12 → 7 × 5 = 35 kart",
+    "72 ile 56: EBOB 8 → 9 × 7 = 63 kart",
+    "En az kart 78’e 52’lik panoda"
+   ],
+   "sure": 130,
+   "kontrol": {
+    "ifade": "[[78,52],[75,45],[84,60],[72,56]].map(p=>[p[0]*p[1]/ebob(p[0],p[1])**2,p.join()]).sort((a,b)=>a[0]-b[0])[0][1]",
+    "sonuc": "78,52"
+   }
+  }
+ ]
+}

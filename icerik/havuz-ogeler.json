@@ -1,0 +1,375 @@
+{
+ "konu": "ogeler",
+ "sorular": [
+  {
+   "id": "ogeler-h01",
+   "basamak": 3,
+   "metin": "Okul gazetesinde kısa haberlerin ilk cümlesi, okurun aklındaki soruların çoğunu cevaplamak zorundadır. Selma'nın yazdığı ilk cümle şudur:\n“Tarih kulübünün üyeleri dün öğleden sonra eski hanın avlusunda toprak bir kandil buldu.”\nCümleyi okuyan editör, “Bir soru cevapsız kalmış.” demiştir.",
+   "kok": "Cümlede cevabı bulunmayan soru ve o sorunun buldurduğu öge hangisidir?",
+   "sik": [
+    "Kimler? – özne",
+    "Ne? – belirtisiz nesne",
+    "Nerede? – yer tamlayıcısı",
+    "Nasıl? – zarf tamlayıcısı"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Cevabı var: tarih kulübünün üyeleri.",
+    "Cevabı var: toprak bir kandil.",
+    "Cevabı var: eski hanın avlusunda.",
+    null
+   ],
+   "ipucu": [
+    "Yüklemi bul, dört soruyu sırayla ona sor.",
+    "“Dün öğleden sonra” hangi sorunun cevabı? Nasıl mı, ne zaman mı?"
+   ],
+   "cozum": [
+    "Kimler buldu? → Tarih kulübünün üyeleri.",
+    "Ne buldu? → toprak bir kandil.",
+    "Nerede buldu? → eski hanın avlusunda.",
+    "Nasıl buldu? → Cevabı yok. Cümledeki zarf tamlayıcısı yalnız zaman bildiriyor."
+   ],
+   "sure": 70
+  },
+  {
+   "id": "ogeler-h02",
+   "basamak": 3,
+   "metin": "Sunuculuk kursunda eğitmen şöyle dedi: “Kurallı fiil cümlelerinde yüklemden hemen önceki ögeyi vurgulu okuyun. İsim cümlelerinde ise sesinizi yüklemin kendisinde yükseltin.” Deniz, köy müzesinin tanıtım metnini bu bilgiye göre okudu. Yalnız bir cümlede sesini yüklemde yükseltti.",
+   "kok": "Deniz'in sesini yüklemde yükselttiği cümle hangisidir?",
+   "sik": [
+    "Müzenin kapısını sabahları görevliler açar.",
+    "Müzenin en eski parçası bakır bir ibriktir.",
+    "Ziyaretçiler ibriği cam dolapta görür.",
+    "İbriğin sahibi müzeye geçen yıl geldi."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Yüklem “açar” bir fiil; vurgu “görevliler” sözündedir.",
+    null,
+    "Yüklem “görür” bir fiil; vurgu “cam dolapta” sözündedir.",
+    "Yüklem “geldi” bir fiil; vurgu “geçen yıl” sözündedir."
+   ],
+   "ipucu": [
+    "Dört cümlenin yüklemini bul.",
+    "Yüklemlerden biri iş ya da oluş değil, bir varlık bildiriyor."
+   ],
+   "cozum": [
+    "Açar, görür, geldi: çekimli fiil; vurgu önlerindeki ögededir.",
+    "“Bakır bir ibriktir” isim soylu bir yüklemdir.",
+    "İsim cümlesinde vurgu yüklemdedir."
+   ],
+   "sure": 60
+  },
+  {
+   "id": "ogeler-h03",
+   "basamak": 3,
+   "metin": "Mina, bir cümleyi kâğıt şeride yazdı ve ögelerine ayırmak için şekildeki gibi dört yerden kesti. Kesiklerin numaraları şeridin üstünde gösterilmiştir. Öğretmeni, “Kesiklerden biri bir ögeyi ikiye bölmüş.” dedi.",
+   "kok": "Mina hangi kesiği yapmamalıydı?",
+   "sekil": "<svg viewBox='0 0 320 96'><rect class='c-dolu' x='5' y='34' width='68' height='46' rx='4'/><text class='c-yazi' x='39.0' y='53' font-size='13' text-anchor='middle'>Köprünün</text><text class='c-yazi' x='39.0' y='70' font-size='13' text-anchor='middle'>altında</text><line class='c-vurgu' x1='75.5' y1='26' x2='75.5' y2='88'/><text class='c-yazi' x='75.5' y='19' font-size='14' text-anchor='middle'>1</text><rect class='c-dolu' x='78' y='34' width='64' height='46' rx='4'/><text class='c-yazi' x='110.0' y='53' font-size='13' text-anchor='middle'>yüzen</text><text class='c-yazi' x='110.0' y='70' font-size='13' text-anchor='middle'>ördekler</text><line class='c-vurgu' x1='144.5' y1='26' x2='144.5' y2='88'/><text class='c-yazi' x='144.5' y='19' font-size='14' text-anchor='middle'>2</text><rect class='c-dolu' x='147' y='34' width='68' height='46' rx='4'/><text class='c-yazi' x='181.0' y='62' font-size='13' text-anchor='middle'>akşamları</text><line class='c-vurgu' x1='217.5' y1='26' x2='217.5' y2='88'/><text class='c-yazi' x='217.5' y='19' font-size='14' text-anchor='middle'>3</text><rect class='c-dolu' x='220' y='34' width='48' height='46' rx='4'/><text class='c-yazi' x='244.0' y='62' font-size='13' text-anchor='middle'>kıyıya</text><line class='c-vurgu' x1='270.5' y1='26' x2='270.5' y2='88'/><text class='c-yazi' x='270.5' y='19' font-size='14' text-anchor='middle'>4</text><rect class='c-dolu2' x='273' y='34' width='42' height='46' rx='4'/><text class='c-yazi' x='294.0' y='62' font-size='13' text-anchor='middle'>çıkar</text></svg>",
+   "sik": [
+    "1. kesik",
+    "2. kesik",
+    "3. kesik",
+    "4. kesik"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Bu kesik özne ile zaman bildiren sözü ayırıyor; yerinde.",
+    "Bu kesik zarf tamlayıcısı ile yer tamlayıcısını ayırıyor; yerinde.",
+    "Bu kesik yer tamlayıcısı ile yüklemi ayırıyor; yerinde."
+   ],
+   "ipucu": [
+    "Yüklem “çıkar”. Kıyıya çıkan kim, diye sor.",
+    "“Köprünün altında” sözü “çıkar”a mı, yoksa “yüzen”e mi bağlı?"
+   ],
+   "cozum": [
+    "Çıkan ne? → Köprünün altında yüzen ördekler: özne.",
+    "“Köprünün altında” sözü “yüzen” fiilimsisine bağlıdır; öbek bölünmez.",
+    "Ne zaman? → akşamları. Nereye? → kıyıya. Bu kesikler doğrudur."
+   ],
+   "sure": 70
+  },
+  {
+   "id": "ogeler-h04",
+   "basamak": 4,
+   "metin": "Sözde özne, edilgen fiilin bildirdiği işten etkilenen varlıktır; işi yapan cümlede belli değildir.",
+   "kok": "Hangi metinde sözde öznesi olan bir cümle vardır?",
+   "sik": [
+    "Rüzgâr gece boyunca pencereleri sarstı. Sabah bahçede kırık dallar bulduk. Annem dalları bir köşeye topladı. Kardeşim en düzgün dalı seçti. Ondan kendine uzun bir baston yaptı. Kuşlar bizi çatıdan izledi.",
+    "Kedi sabah güneşinde uzun uzun gerindi. Sonra bahçe duvarına tırmandı. Kuşlar bir anda havalandı. Kedi bu işe biraz sinirlendi. Akşama kadar saksıların arkasına saklandı. Ninem ona bir kap süt verdi.",
+    "Kasabanın çeşmesi yıllardır akmıyordu. Muhtar bu yaz yeni borular getirdi. Borular meydanın altına bir haftada döşendi. Çocuklar her akşam çalışmayı izledi. Sonunda su geldi. O gece herkes sokaktaydı.",
+    "Tiyatro kulübü yeni bir oyun hazırladı. Dekoru son sınıflar boyadı. İlk gece salon erkenden doldu. Perde ağır ağır yükseldi. Işıklar birden söndü ama oyuncular susmadı. Seyirciler bu cesareti uzun uzun alkışladı."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Sarstı, bulduk, topladı, seçti, yaptı, izledi: Hepsinde işi yapan belli.",
+    "Gerinen, tırmanan, saklanan kedinin kendisi. -n sesi burada edilgenlik bildirmiyor.",
+    null,
+    "Salon doldu, perde yükseldi, ışıklar söndü: Bu fiiller edilgen değil, özneler gerçek."
+   ],
+   "ipucu": [
+    "Her yüklem için sor: Bunu özne mi yaptı, yoksa ona mı yapıldı?",
+    "-n ya da -l sesi görünce hemen karar verme. “Biri tarafından” sözünü ekleyebildiğin yüklemi ara."
+   ],
+   "cozum": [
+    "Döşenen ne? → Borular.",
+    "Borular kendini döşemez; döşeyen belli değil, fiil edilgendir.",
+    "“Borular” sözde öznedir.",
+    "Kedi metnindeki gerindi, saklandı gibi fiillerde işi yapan kedidir; özne gerçektir."
+   ],
+   "sure": 140
+  },
+  {
+   "id": "ogeler-h05",
+   "basamak": 4,
+   "metin": "Öğretmen tahtaya şu cümleyi yazmış, dört öğrenciden cümleyi ögeleri bakımından açıklamalarını istemiştir:\n“Limana yanaşan gemiden akşama doğru renkli sandıklar indirildi.”",
+   "kok": "Hangi öğrencinin açıklaması bütünüyle doğrudur?",
+   "sik": [
+    "“Limana” ile “gemiden” iki ayrı yer tamlayıcısıdır. “Akşama doğru” zarf tamlayıcısıdır. İndiren belli olmadığı için “renkli sandıklar” sözde öznedir. Vurgu, yüklemden hemen önceki öge olan öznededir.",
+    "“Limana yanaşan gemiden” yer tamlayıcısı, “akşama doğru” zarf tamlayıcısıdır. “Renkli sandıklar” indirilen şeyi gösterdiği için belirtisiz nesnedir. Vurgu da yüklemden hemen önceki öge olan bu nesnededir.",
+    "“Limana yanaşan gemiden” yer tamlayıcısıdır. “Akşama doğru” da -a eki aldığı için yer tamlayıcısıdır. İndiren belli olmadığından “renkli sandıklar” sözde öznedir. Vurgu, yüklemden hemen önceki öznededir.",
+    "“Limana yanaşan gemiden” yer tamlayıcısı, “akşama doğru” zarf tamlayıcısıdır. İndiren belli olmadığı için “renkli sandıklar” sözde öznedir. Vurgu, yüklemden hemen önceki öge olan bu öznededir."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "“Limana” sözü “yanaşan” fiilimsisine bağlıdır; öbek bölünmez.",
+    "Fiil edilgen; işten etkilenen varlık nesne değil, sözde özne olur.",
+    "“Akşama doğru” yer değil, zaman bildirir; zarf tamlayıcısıdır.",
+    null
+   ],
+   "ipucu": [
+    "Cümleyi önce kendin ögelerine ayır: Yüklem “indirildi”.",
+    "Üç noktayı denetle: fiilimsi öbeği, “akşama doğru” ve “renkli sandıklar”."
+   ],
+   "cozum": [
+    "Nereden? → Limana yanaşan gemiden: yer tamlayıcısı.",
+    "Ne zaman? → akşama doğru: zarf tamlayıcısı.",
+    "İndirilen ne? → renkli sandıklar: sözde özne.",
+    "Kurallı fiil cümlesinde vurgu yüklemden önceki ögededir: özne."
+   ],
+   "sure": 140
+  },
+  {
+   "id": "ogeler-h06",
+   "basamak": 4,
+   "metin": "Bir cümlenin uzun olması, çok ögeli olduğunu göstermez. Fiilimsi öbekleri ve tamlamalar kaç sözcükten oluşursa oluşsun tek öge sayılır.",
+   "kok": "Aşağıdaki cümlelerden hangisi yalnızca özne, belirtili nesne ve yüklemden oluşmaktadır?",
+   "sik": [
+    "Babalarından öğrendikleri marangozluğu sahildeki küçük atölyede büyük bir sabırla sürdüren iki kardeş, kasabadaki çocukların denize duyduğu merakı yıllar önce uyandıran o unutulmuş sandal yarışlarını canlandırdı.",
+    "Dağ köylerini birbirine bağlayan dar yolları karış karış bilen yaşlı postacı, kar altındaki evlere ulaşmak isteyen gençlerin aradığı eski haritayı, günlerdir süren fırtına dinince çantasından çıkardı.",
+    "Yüzyıllık taş değirmenin paslı kapısını uzun uğraşlardan sonra açan genç mühendis, tozlu rafların arasında bulduğu el yazısı defteri, köyün geçmişini araştıran emekli öğretmene teslim etti.",
+    "Ormanın kıyısındaki gözlem kulesinde yaz boyunca tek başına nöbet tutan genç görevli, ağaçların arasından yükselen ince dumanı fark edince ilçe merkezindeki arkadaşlarını hiç zaman yitirmeden aradı."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "“Fırtına dinince” zarf tamlayıcısı, “çantasından” yer tamlayıcısıdır.",
+    "“Emekli öğretmene” sözünü de içine alan öbek “kime?” sorusuna cevap verir: yer tamlayıcısı.",
+    "“… fark edince” ve “hiç zaman yitirmeden” zarf tamlayıcısıdır."
+   ],
+   "ipucu": [
+    "Önce yüklemi, sonra özneyi bul; özneyi oluşturan bütün sözcükleri kutuya al.",
+    "Özne ve “neyi, kimi?” sorusunun cevabı dışında açıkta söz kalmayan cümleyi ara."
+   ],
+   "cozum": [
+    "Yüklem: canlandırdı.",
+    "Kim? → Babalarından … sürdüren iki kardeş: özne.",
+    "Neyi? → kasabadaki … o unutulmuş sandal yarışlarını: belirtili nesne.",
+    "Açıkta söz kalmadı; “yıllar önce” ve “büyük bir sabırla” fiilimsi öbeklerinin içindedir.",
+    "Öteki cümlelerde yer ya da zarf tamlayıcısı da vardır."
+   ],
+   "sure": 150
+  },
+  {
+   "id": "ogeler-h07",
+   "basamak": 4,
+   "metin": "“Köyün en yaşlı ustası kırılan değirmen taşını büyük bir sabırla küçük atölyesinde onardı.”\n\nBir öğrenci bu cümleyi ögelerine ayırmış, her ögenin kaç sözcükten oluştuğunu sayıp bir sütun grafiği çizmiştir. Yüklemi grafiğe almamıştır. Yer tamlayıcısını “yer”, zarf tamlayıcısını “zarf” diye kısaltmıştır.",
+   "kok": "Öğrencinin doğru çizdiği grafik hangisidir?",
+   "sikSekil": [
+    "<svg viewBox='0 0 320 146'><line class='c-ince' x1='40' y1='116' x2='306' y2='116'/><text class='c-yazi' x='28' y='121' font-size='13' text-anchor='middle'>0</text><line class='c-ince' x1='40' y1='92' x2='306' y2='92'/><text class='c-yazi' x='28' y='97' font-size='13' text-anchor='middle'>1</text><line class='c-ince' x1='40' y1='68' x2='306' y2='68'/><text class='c-yazi' x='28' y='73' font-size='13' text-anchor='middle'>2</text><line class='c-ince' x1='40' y1='44' x2='306' y2='44'/><text class='c-yazi' x='28' y='49' font-size='13' text-anchor='middle'>3</text><line class='c-ince' x1='40' y1='20' x2='306' y2='20'/><text class='c-yazi' x='28' y='25' font-size='13' text-anchor='middle'>4</text><rect class='c-dolu3' x='53' y='92' width='40' height='24'/><text class='c-yazi' x='73' y='135' font-size='13' text-anchor='middle'>özne</text><rect class='c-dolu3' x='120' y='44' width='40' height='72'/><text class='c-yazi' x='140' y='135' font-size='13' text-anchor='middle'>nesne</text><rect class='c-dolu3' x='186' y='68' width='40' height='48'/><text class='c-yazi' x='206' y='135' font-size='13' text-anchor='middle'>yer</text><rect class='c-dolu3' x='253' y='44' width='40' height='72'/><text class='c-yazi' x='273' y='135' font-size='13' text-anchor='middle'>zarf</text><line class='c-cizgi' x1='40' y1='10' x2='40' y2='116'/><line class='c-cizgi' x1='40' y1='116' x2='306' y2='116'/></svg>",
+    "<svg viewBox='0 0 320 146'><line class='c-ince' x1='40' y1='116' x2='306' y2='116'/><text class='c-yazi' x='28' y='121' font-size='13' text-anchor='middle'>0</text><line class='c-ince' x1='40' y1='92' x2='306' y2='92'/><text class='c-yazi' x='28' y='97' font-size='13' text-anchor='middle'>1</text><line class='c-ince' x1='40' y1='68' x2='306' y2='68'/><text class='c-yazi' x='28' y='73' font-size='13' text-anchor='middle'>2</text><line class='c-ince' x1='40' y1='44' x2='306' y2='44'/><text class='c-yazi' x='28' y='49' font-size='13' text-anchor='middle'>3</text><line class='c-ince' x1='40' y1='20' x2='306' y2='20'/><text class='c-yazi' x='28' y='25' font-size='13' text-anchor='middle'>4</text><rect class='c-dolu3' x='53' y='20' width='40' height='96'/><text class='c-yazi' x='73' y='135' font-size='13' text-anchor='middle'>özne</text><rect class='c-dolu3' x='120' y='44' width='40' height='72'/><text class='c-yazi' x='140' y='135' font-size='13' text-anchor='middle'>nesne</text><rect class='c-dolu3' x='186' y='68' width='40' height='48'/><text class='c-yazi' x='206' y='135' font-size='13' text-anchor='middle'>yer</text><rect class='c-dolu3' x='253' y='44' width='40' height='72'/><text class='c-yazi' x='273' y='135' font-size='13' text-anchor='middle'>zarf</text><line class='c-cizgi' x1='40' y1='10' x2='40' y2='116'/><line class='c-cizgi' x1='40' y1='116' x2='306' y2='116'/></svg>",
+    "<svg viewBox='0 0 320 146'><line class='c-ince' x1='40' y1='116' x2='306' y2='116'/><text class='c-yazi' x='28' y='121' font-size='13' text-anchor='middle'>0</text><line class='c-ince' x1='40' y1='92' x2='306' y2='92'/><text class='c-yazi' x='28' y='97' font-size='13' text-anchor='middle'>1</text><line class='c-ince' x1='40' y1='68' x2='306' y2='68'/><text class='c-yazi' x='28' y='73' font-size='13' text-anchor='middle'>2</text><line class='c-ince' x1='40' y1='44' x2='306' y2='44'/><text class='c-yazi' x='28' y='49' font-size='13' text-anchor='middle'>3</text><line class='c-ince' x1='40' y1='20' x2='306' y2='20'/><text class='c-yazi' x='28' y='25' font-size='13' text-anchor='middle'>4</text><rect class='c-dolu3' x='53' y='20' width='40' height='96'/><text class='c-yazi' x='73' y='135' font-size='13' text-anchor='middle'>özne</text><rect class='c-dolu3' x='120' y='68' width='40' height='48'/><text class='c-yazi' x='140' y='135' font-size='13' text-anchor='middle'>nesne</text><rect class='c-dolu3' x='186' y='68' width='40' height='48'/><text class='c-yazi' x='206' y='135' font-size='13' text-anchor='middle'>yer</text><rect class='c-dolu3' x='253' y='44' width='40' height='72'/><text class='c-yazi' x='273' y='135' font-size='13' text-anchor='middle'>zarf</text><line class='c-cizgi' x1='40' y1='10' x2='40' y2='116'/><line class='c-cizgi' x1='40' y1='116' x2='306' y2='116'/></svg>",
+    "<svg viewBox='0 0 320 146'><line class='c-ince' x1='40' y1='116' x2='306' y2='116'/><text class='c-yazi' x='28' y='121' font-size='13' text-anchor='middle'>0</text><line class='c-ince' x1='40' y1='92' x2='306' y2='92'/><text class='c-yazi' x='28' y='97' font-size='13' text-anchor='middle'>1</text><line class='c-ince' x1='40' y1='68' x2='306' y2='68'/><text class='c-yazi' x='28' y='73' font-size='13' text-anchor='middle'>2</text><line class='c-ince' x1='40' y1='44' x2='306' y2='44'/><text class='c-yazi' x='28' y='49' font-size='13' text-anchor='middle'>3</text><line class='c-ince' x1='40' y1='20' x2='306' y2='20'/><text class='c-yazi' x='28' y='25' font-size='13' text-anchor='middle'>4</text><rect class='c-dolu3' x='53' y='20' width='40' height='96'/><text class='c-yazi' x='73' y='135' font-size='13' text-anchor='middle'>özne</text><rect class='c-dolu3' x='120' y='44' width='40' height='72'/><text class='c-yazi' x='140' y='135' font-size='13' text-anchor='middle'>nesne</text><rect class='c-dolu3' x='186' y='44' width='40' height='72'/><text class='c-yazi' x='206' y='135' font-size='13' text-anchor='middle'>yer</text><rect class='c-dolu3' x='253' y='68' width='40' height='48'/><text class='c-yazi' x='273' y='135' font-size='13' text-anchor='middle'>zarf</text><line class='c-cizgi' x1='40' y1='10' x2='40' y2='116'/><line class='c-cizgi' x1='40' y1='116' x2='306' y2='116'/></svg>"
+   ],
+   "sik": [
+    "Sütun grafiği: özne 1, nesne 3, yer 2, zarf 3",
+    "Sütun grafiği: özne 4, nesne 3, yer 2, zarf 3",
+    "Sütun grafiği: özne 4, nesne 2, yer 2, zarf 3",
+    "Sütun grafiği: özne 4, nesne 3, yer 3, zarf 2"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Özne yalnız “ustası” sanılmış. Tamlama bölünmez: “köyün en yaşlı ustası”.",
+    null,
+    "“Kırılan” sözcüğü nesnenin dışında bırakılmış. Oysa taşı niteliyor, nesnenin içindedir.",
+    "Yer ve zarf tamlayıcıları karışmış: “büyük bir sabırla” nasıl, “küçük atölyesinde” nerede sorusunun cevabıdır."
+   ],
+   "ipucu": [
+    "Yüklem “onardı”. Kim, neyi, nerede, nasıl diye sor.",
+    "Her cevabı bütünüyle al, sonra sözcüklerini say."
+   ],
+   "cozum": [
+    "Kim? → Köyün en yaşlı ustası: 4 sözcük.",
+    "Neyi? → kırılan değirmen taşını: 3 sözcük.",
+    "Nasıl? → büyük bir sabırla: 3 sözcük (zarf).",
+    "Nerede? → küçük atölyesinde: 2 sözcük (yer)."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "ogeler-h08",
+   "basamak": 4,
+   "metin": "(I) Geçen pazar bisikletlerimizle baraj gölüne gittik. (II) Kıyıda balıkçılar ıslak ağlarını kurutuyordu. Selam verince işlerini bırakıp yanımıza geldiler. (III) Bize sepetten taze bir somun uzattılar. Somunu dört parçaya böldük, taşların üstüne oturduk. Gölün ortasında yaşlı bir kayık ağır ağır dönüyordu. (IV) Dönüşte küçük bir çocuk bize gölgeli bir yol gösterdi.",
+   "kok": "Numaralanmış cümlelerden hangisinde hem gizli özne hem belirtisiz nesne vardır?",
+   "sik": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Özne gizli (biz) ama cümlede nesne yok; “baraj gölüne” yer tamlayıcısıdır.",
+    "Özne yazılmış: balıkçılar. “Islak ağlarını” da belirtili nesnedir.",
+    null,
+    "“Gölgeli bir yol” belirtisiz nesne ama özne yazılmış: küçük bir çocuk."
+   ],
+   "ipucu": [
+    "Önce özneyi cümlede göremediğin cümleleri ayır.",
+    "Kalanlarda yükleme “ne” diye sor; eksiz bir cevap ara."
+   ],
+   "cozum": [
+    "Gizli özne: I (biz) ve III (onlar).",
+    "I'de nesne yok.",
+    "III: Ne uzattılar? → taze bir somun, ek almamış: belirtisiz nesne.",
+    "İki koşul da III. cümlede var."
+   ],
+   "sure": 110
+  },
+  {
+   "id": "ogeler-h09",
+   "basamak": 4,
+   "metin": "Şekildeki tabloda iki cümlenin, işi yapanın belli olduğu biçimi ile fiili edilgen yapılmış biçimi alt alta verilmiştir.",
+   "kok": "Bu tablodan aşağıdaki sonuçlardan hangisi **çıkarılamaz**?",
+   "sekil": "<svg viewBox='0 0 320 158'><rect class='c-cizgi' x='6' y='6' width='308' height='68'/><rect class='c-dolu' x='6' y='6' width='86' height='34'/><rect class='c-dolu2' x='6' y='40' width='86' height='34'/><line class='c-cizgi' x1='6' y1='40' x2='314' y2='40'/><text class='c-yazi' x='49' y='28' font-size='13' text-anchor='middle'>yapan belli</text><text class='c-yazi' x='49' y='62' font-size='13' text-anchor='middle'>edilgen</text><text class='c-yazi' x='203' y='28' font-size='14' text-anchor='middle'>Ustalar çatıyı bir günde onardı.</text><text class='c-yazi' x='203' y='62' font-size='14' text-anchor='middle'>Çatı bir günde onarıldı.</text><rect class='c-cizgi' x='6' y='84' width='308' height='68'/><rect class='c-dolu' x='6' y='84' width='86' height='34'/><rect class='c-dolu2' x='6' y='118' width='86' height='34'/><line class='c-cizgi' x1='6' y1='118' x2='314' y2='118'/><text class='c-yazi' x='49' y='106' font-size='13' text-anchor='middle'>yapan belli</text><text class='c-yazi' x='49' y='140' font-size='13' text-anchor='middle'>edilgen</text><text class='c-yazi' x='203' y='106' font-size='14' text-anchor='middle'>Çocuklar bahçeye fidan dikti.</text><text class='c-yazi' x='203' y='140' font-size='14' text-anchor='middle'>Bahçeye fidan dikildi.</text></svg>",
+   "sik": [
+    "Birinci biçimdeki gerçek özne, ikinci biçimde yer almamıştır.",
+    "Belirtili nesne de belirtisiz nesne de sözde özneye dönüşmüştür.",
+    "Yer tamlayıcısı ve zarf tamlayıcısı görevini korumuştur.",
+    "İşten etkilenen varlık iki biçimde de nesne olarak kalmıştır."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Ustalar ve çocuklar edilgen cümlelerde yok; bu sonuç çıkarılır.",
+    "“Çatıyı” belirtili, “fidan” belirtisiz nesneydi; ikisi de sözde özne oldu. Bu sonuç çıkarılır.",
+    "“Bir günde” zarf, “bahçeye” yer tamlayıcısı olarak kalmış; bu sonuç çıkarılır.",
+    null
+   ],
+   "ipucu": [
+    "Dört cümleyi de ögelerine ayır, alt alta yaz.",
+    "“Çatı onarıldı” cümlesinde “çatı” neyin cevabı: “neyi” mi, “ne” mi?"
+   ],
+   "cozum": [
+    "Ustalar (özne) / çatıyı (belirtili nesne) / bir günde (zarf t.) / onardı.",
+    "Çatı (sözde özne) / bir günde (zarf t.) / onarıldı.",
+    "Çocuklar (özne) / bahçeye (yer t.) / fidan (belirtisiz nesne) / dikti.",
+    "Bahçeye (yer t.) / fidan (sözde özne) / dikildi.",
+    "Etkilenen varlık nesne olarak kalmamış, sözde özne olmuştur."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "ogeler-h10",
+   "basamak": 4,
+   "metin": "Gösteri günü kulis çok kalabalıktı. (I) Ekip __sabahtan__ provaya başladı. Kostümler askılara, şapkalar masaya dizildi. (II) Aylin sahneye çıkınca __heyecandan__ sözlerini unuttu. (III) İlk cümleyi __yanındaki arkadaşından__ duydu. Gerisi kendiliğinden geldi. (IV) Oyun bitince seyirciler onları __yeniden__ sahneye çağırdı.",
+   "kok": "Altı çizili sözlerden hangisi yer tamlayıcısıdır?",
+   "sik": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "-tan eki var ama “ne zaman?” sorusuna cevap veriyor: zarf tamlayıcısı.",
+    "-dan eki var ama “niçin?” sorusuna cevap veriyor: zarf tamlayıcısı.",
+    null,
+    "“Nasıl?” sorusuna cevap veriyor, bir yer ya da kişi bildirmiyor: zarf tamlayıcısı."
+   ],
+   "ipucu": [
+    "Dört söz de -den, -dan sesiyle bitiyor. Eke değil, soruya bak.",
+    "Yer tamlayıcısı yalnız “nereden” sorusuna mı cevap verir? “Kimden” sorusunu da dene."
+   ],
+   "cozum": [
+    "I: Ne zaman başladı? → sabahtan: zarf tamlayıcısı.",
+    "II: Niçin unuttu? → heyecandan: zarf tamlayıcısı.",
+    "III: Kimden duydu? → yanındaki arkadaşından: yer tamlayıcısı.",
+    "IV: Nasıl çağırdı? → yeniden: zarf tamlayıcısı."
+   ],
+   "sure": 100
+  },
+  {
+   "id": "ogeler-h11",
+   "basamak": 4,
+   "metin": "Eren, bir cümleyi adım adım büyütmüştür:\n1. adım: Kuşlar geldi.\n2. adım: Göçmen kuşlar geldi.\n3. adım: Göçmen kuşlar bu bahar geldi.\n4. adım: Göçmen kuşlar bu bahar sazlığa geldi.\n5. adım: Göçmen kuşlar bu bahar gölün kıyısındaki sazlığa geldi.\n\nBazı adımlarda cümleye yeni bir öge katılmış, bazılarında ise var olan bir öge genişlemiştir.",
+   "kok": "Cümleye yeni bir öge hangi adımlarda katılmıştır?",
+   "sik": [
+    "3 ve 4",
+    "2 ve 5",
+    "2, 3 ve 4",
+    "3, 4 ve 5"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Bunlar tam tersine, var olan ögenin genişlediği adımlar.",
+    "2. adımdaki “göçmen” yeni öge değil; “kuşlar” öznesini niteliyor.",
+    "5. adımdaki “gölün kıyısındaki” yeni öge değil; “sazlığa” sözünü niteliyor."
+   ],
+   "ipucu": [
+    "Her adımda cümleyi yeniden ögelerine ayır ve ögeleri say.",
+    "Eklenen söz yükleme mi bağlanıyor, yoksa bir ismi mi niteliyor?"
+   ],
+   "cozum": [
+    "1. adım: özne, yüklem → 2 öge.",
+    "2. adım: “göçmen kuşlar” tek özne → yine 2 öge.",
+    "3. adım: “bu bahar” zarf tamlayıcısı → 3 öge.",
+    "4. adım: “sazlığa” yer tamlayıcısı → 4 öge.",
+    "5. adım: “gölün kıyısındaki sazlığa” tek yer tamlayıcısı → yine 4 öge."
+   ],
+   "sure": 100
+  },
+  {
+   "id": "ogeler-h12",
+   "basamak": 4,
+   "metin": "**1. cümle:** Kütüphaneye her hafta yeni kitaplar gelir.\n**2. cümle:** Görevli yeni kitapları her hafta kütüphanede etiketler.\n\nBu iki cümleyi karşılaştıran bir öğrenci şunları yazmıştır:\nI. “Her hafta” sözü iki cümlede de aynı ögedir.\nII. “Yeni kitaplar” sözü 1. cümlede özne, 2. cümlede nesne görevindedir.\nIII. “Kütüphane” sözcüğü farklı ekler aldığı için iki cümlede farklı ögedir.",
+   "kok": "Öğrencinin yazdıklarından hangileri doğrudur?",
+   "sik": [
+    "Yalnız II",
+    "I ve II",
+    "I ve III",
+    "II ve III"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "II doğru ama eksik: “Her hafta” iki cümlede de “ne zaman?” sorusuna cevap verir.",
+    null,
+    "“Kütüphaneye” ile “kütüphanede” ayrı ek alsa da ikisi de yer tamlayıcısıdır.",
+    "III yanlış, I ise doğru: “her hafta” iki cümlede de zarf tamlayıcısıdır."
+   ],
+   "ipucu": [
+    "İki cümleyi de ögelerine ayırıp alt alta yaz.",
+    "-e ve -de eklerinin ikisi de hangi ögeyi buldurur?"
+   ],
+   "cozum": [
+    "1. cümle: yer tamlayıcısı / zarf tamlayıcısı / özne / yüklem.",
+    "2. cümle: özne / belirtili nesne / zarf tamlayıcısı / yer tamlayıcısı / yüklem.",
+    "“Her hafta” ikisinde de zarf tamlayıcısı: I doğru.",
+    "“Yeni kitaplar” özne, “yeni kitapları” nesne: II doğru.",
+    "“Kütüphaneye” ve “kütüphanede” yer tamlayıcısı: III yanlış."
+   ],
+   "sure": 110
+  }
+ ]
+}

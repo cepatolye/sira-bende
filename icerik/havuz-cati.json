@@ -1,0 +1,369 @@
+{
+ "konu": "cati",
+ "sorular": [
+  {
+   "id": "cati-h01",
+   "basamak": 3,
+   "metin": "Sevgi, okulun enerji nöbetçisi. Sabah okula geldiğinde lambaların hâlâ yandığını gördü. Nöbet defterine şu cümleyi yazacak:\n“Dün gece bahçedeki ışıklar ----.”\nİki isteği var: Cümle, işin yapılmadığını bildirsin. Yüklemi de edilgen olsun, yani bir söndürenin olması gerektiği anlaşılsın ama kim olduğu söylenmesin.",
+   "kok": "Bu cümlede boş bırakılan yere hangisi getirilirse Sevgi’nin iki isteği de karşılanır?",
+   "sik": [
+    "sönmedi",
+    "söndürüldü",
+    "söndürülmedi",
+    "söndürmedi"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Olumsuz ama edilgen değil; “sön-” fiili ışığın kendi durumunu anlatır, söndüren birinden söz etmez.",
+    "Edilgen ama olumlu; iş gerçekleşmiş.",
+    null,
+    "Olumsuz ama edilgen eki yok; “ışıklar” sanki bir şeyi söndürmüyormuş gibi olur."
+   ],
+   "ipucu": [
+    "İki koşulu ayrı ayrı yaz: olumsuz, edilgen.",
+    "“Söndür-” fiiline önce edilgenlik ekini, sonra olumsuzluk ekini getir."
+   ],
+   "cozum": [
+    "Edilgen: söndür-ül-",
+    "Olumsuz: söndür-ül-me-",
+    "söndür-ül-me-di: işi yapacak olan söylenmemiş, iş de yapılmamış."
+   ],
+   "sure": 70
+  },
+  {
+   "id": "cati-h02",
+   "basamak": 3,
+   "metin": "Köy meydanındaki tabelada “Çeşmenin önüne araç bırakılmaz.” yazıyor. Muhtara göre bu yazı okuyana yalnızca neyi yapmayacağını söylüyor. Muhtar, tabelanın anlamını değiştirmeden yenilenmesini istedi: “Cümle olumlu olsun. Fiil yine edilgen kalsın, kimseye ‘sen yap, siz yapın’ demeyelim.”",
+   "kok": "Yeni tabelaya hangi cümle yazılmalıdır?",
+   "sik": [
+    "Çeşmenin önü boş bırakılır.",
+    "Çeşmenin önü dolu bırakılmaz.",
+    "Çeşmenin önünü boş bırakınız.",
+    "Çeşmenin önüne araç bırakılır."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Anlam korunmuş, fiil edilgen ama cümle hâlâ olumsuz.",
+    "Olumlu ama fiil etken; işi yapacak kişi belli: siz.",
+    "Olumlu ve edilgen ama eski tabelanın tam tersini söylüyor."
+   ],
+   "ipucu": [
+    "Üç koşul var: aynı anlam, olumlu cümle, edilgen fiil.",
+    "Önce “-ma” eki alan yüklemi ele, sonra kalanlarda işi yapanı sor."
+   ],
+   "cozum": [
+    "Olumlu olmalı: “bırakılmaz” elenir.",
+    "Edilgen olmalı: “bırakınız” sözünde işi yapan “siz”dir, elenir.",
+    "Anlam korunmalı: “araç bırakılır” elenir.",
+    "Kalan: Çeşmenin önü boş bırakılır."
+   ],
+   "sure": 75
+  },
+  {
+   "id": "cati-h03",
+   "basamak": 3,
+   "metin": "Bilişim kulübü, cümle türünü bulan bir program yazdı. Program yalnız son sözcüğe bakıyor: Sözcük “-dı, -di, -du, -dü, -tı, -ti, -tu, -tü” ile bitiyorsa “fiil cümlesi”, bitmiyorsa “isim cümlesi” diyor. Bu kural bazı cümlelerde yanlış sonuç veriyor. Kulüp, kuralı düzeltmeden önce programın yanıldığı cümleleri topluyor.",
+   "kok": "Program aşağıdaki cümlelerden hangisinde yanılır?",
+   "sik": [
+    "Rüzgâr eski çatıyı uçurdu.",
+    "Ninemin evi dereye çok yakın.",
+    "Kasabanın ışıkları birer birer söndü.",
+    "Dedemin bahçesi eskiden daha genişti."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Program fiil cümlesi der; “uçur-” gerçekten fiildir, yanılmaz.",
+    "Program isim cümlesi der; “yakın” gerçekten isim soyludur, yanılmaz.",
+    "Program fiil cümlesi der; “sön-” gerçekten fiildir, yanılmaz.",
+    null
+   ],
+   "ipucu": [
+    "Önce programın her cümleye ne diyeceğini bul, sonra kendi cevabınla karşılaştır.",
+    "Son sözcükten eki at: Kalan bir iş mi bildiriyor, bir özellik mi?"
+   ],
+   "cozum": [
+    "uçurdu, söndü → program fiil der, doğru.",
+    "yakın → program isim der, doğru.",
+    "genişti → program fiil der; oysa “geniş” isim soyludur.",
+    "Cümle isim cümlesidir, program yanılır."
+   ],
+   "sure": 75
+  },
+  {
+   "id": "cati-h04",
+   "basamak": 4,
+   "metin": "Can, beş cümlelik bir paragraftaki cümleleri önce yüklemin türüne göre saydı. Sonra yüklemi sonda olmayan cümleleri de ayrıca saydı ve sonuçları grafikle gösterdi.",
+   "kok": "Can’ın grafiğini çizdiği paragraf hangisidir?",
+   "sekil": "<svg viewBox='0 0 320 192'><line class='c-cizgi' x1='60' y1='14' x2='60' y2='150'/><line class='c-cizgi' x1='60' y1='150' x2='306' y2='150'/><line class='c-ince' x1='56' y1='120' x2='306' y2='120'/><text class='c-yazi' x='48' y='124' font-size='12' text-anchor='middle'>1</text><line class='c-ince' x1='56' y1='90' x2='306' y2='90'/><text class='c-yazi' x='48' y='94' font-size='12' text-anchor='middle'>2</text><line class='c-ince' x1='56' y1='60' x2='306' y2='60'/><text class='c-yazi' x='48' y='64' font-size='12' text-anchor='middle'>3</text><line class='c-ince' x1='56' y1='30' x2='306' y2='30'/><text class='c-yazi' x='48' y='34' font-size='12' text-anchor='middle'>4</text><text class='c-yazi' x='48' y='154' font-size='12' text-anchor='middle'>0</text><rect class='c-dolu' x='82' y='90' width='44' height='60' rx='0'/><text class='c-yazi' x='104' y='168' font-size='12' text-anchor='middle'>İsim</text><text class='c-yazi' x='104' y='183' font-size='12' text-anchor='middle'>cümlesi</text><rect class='c-dolu3' x='158' y='60' width='44' height='90' rx='0'/><text class='c-yazi' x='180' y='168' font-size='12' text-anchor='middle'>Fiil</text><text class='c-yazi' x='180' y='183' font-size='12' text-anchor='middle'>cümlesi</text><rect class='c-dolu2' x='234' y='120' width='44' height='30' rx='0'/><text class='c-yazi' x='256' y='168' font-size='12' text-anchor='middle'>Devrik</text><text class='c-yazi' x='256' y='183' font-size='12' text-anchor='middle'>cümle</text></svg>",
+   "sik": [
+    "Kasabanın pazarı bugün kalabalıktı. Satıcılar tezgâhlarını gün doğmadan kurdu. Ninem iki kasa domates aldı. Dönüş yolunda hava bulutluydu. Yağmur tam köprünün başında bizi yakaladı.",
+    "Yaylanın sabahı her zamanki gibi serindi. Çobanlar sürüyü erkenden dereye indirdi. Köpekler sürünün iki yanında koştu. Yankılandı dar vadide çan sesleri. Kahvaltıda taze peynir vardı.",
+    "Göl kıyısında küçük bir kulübe vardı. Kapısını yaşlı bir balıkçı açtı. Bize sıcak çorba ikram etti. Anlattı uzun uzun eski kışları. Akşama doğru hep birlikte köye döndük.",
+    "Atölyenin içi fırın yüzünden çok sıcaktı. Raflarda onlarca çömlek vardı. Usta çamura sabırla biçim verdi. Güzeldi ellerinin bu telaşsız dansı. Çırak da onu hayranlıkla izledi."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "İsim ve fiil cümlesi sayısı tutuyor ama devrik cümle yok.",
+    null,
+    "Devrik cümle var ama isim cümlesi yalnız bir tane: “vardı”.",
+    "“Güzeldi” de isim soylu; isim cümlesi üç, fiil cümlesi iki tane."
+   ],
+   "ipucu": [
+    "Her paragrafta beş yüklemin altını çiz, yanına “isim” ya da “fiil” yaz.",
+    "Sayılar tutuyorsa yüklemi sonda olmayan cümleyi ara."
+   ],
+   "cozum": [
+    "Grafik: 2 isim, 3 fiil, 1 devrik.",
+    "Yayla: serindi, vardı → 2 isim",
+    "indirdi, koştu, yankılandı → 3 fiil",
+    "“Yankılandı dar vadide çan sesleri.” → devrik",
+    "Üç sayı da yalnız bu paragrafta tutar."
+   ],
+   "sure": 150
+  },
+  {
+   "id": "cati-h05",
+   "basamak": 4,
+   "metin": "Yazarlık kursunda her öğrenci bir kart çekiyor ve karttaki yapı sırasına uyan üç cümlelik bir paragraf yazıyor. Nehir’in kartında şu sıra var:\n**1. cümle:** sıralı\n**2. cümle:** birleşik\n**3. cümle:** bağlı",
+   "kok": "Karttaki sıraya uyan paragraf hangisidir?",
+   "sik": [
+    "Otobüs meydanda durdu, yolcular sırayla aşağı indi. Şoför, bagajdaki ağır bavulları tek tek kaldırıma dizdi. Bavulumu buldum ve durağın karşısındaki küçük çay bahçesine doğru yürüdüm.",
+    "Yağmur birden dindi ve sokaktaki bütün çocuklar dışarı çıktı. Islanan topu paslı bir tenekenin üstünde kuruttular. Taşlardan iki küçük kale kuruldu, hemen ardından maç başladı.",
+    "Fırıncı erkenden ışığı yaktı, un dolu tezgâhın üstünü güzelce temizledi. Mayalanan hamuru eşit parçalara ayırıp tepsilere dizdi. Dışarıda gün ağardı, mahalleye sıcak ekmek kokusu yayıldı.",
+    "Kapı ardına kadar açıldı, içeri soğuk bir hava doldu. Şapkasını çıkaran yaşlı postacı elindeki zarfı masaya bıraktı. Ninem zarfı aldı ama içindeki mektubu hemen okumadı."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Birinci ve üçüncü cümle uygun; ikinci cümlede fiilimsi yok, basit.",
+    "Üç yapı da var ama sıra ters: bağlı, birleşik, sıralı.",
+    "Son cümlede bağlaç yok; iki yüklem virgülle ayrılmış, yine sıralı.",
+    null
+   ],
+   "ipucu": [
+    "Her paragrafın yanına üç kutu çiz, cümlelerin yapısını sırayla yaz.",
+    "Tek yüklemli cümlede fiilimsi, iki yüklemli cümlede virgül ya da bağlaç ara."
+   ],
+   "cozum": [
+    "açıldı, doldu → virgülle iki yüklem: sıralı",
+    "çıkaran (fiilimsi) + bıraktı → birleşik",
+    "aldı ama okumadı → bağlaçla iki yüklem: bağlı",
+    "Sıra karttakiyle aynıdır."
+   ],
+   "sure": 150
+  },
+  {
+   "id": "cati-h06",
+   "basamak": 4,
+   "metin": "Bir müzenin onarım tutanakları üç cümleden oluşuyor. Kural şöyle: “İlk iki cümlede bütün yüklemler edilgen olacak, işi yapan söylenmeyecek. Son cümlede ise yapılan işten sorumlu kişi belli olacak.”",
+   "kok": "Müzenin kuralına uygun yazılmış tutanak hangisidir?",
+   "sik": [
+    "Sandık, sabah saat onda depodan çıkarıldı. İçindeki çini parçaları yumuşak bir bezle silindi ve tek tek numaralandırıldı. Kırık iki parçayı restoratör Sevda Hanım özel bir yapıştırıcıyla birleştirdi.",
+    "Eski halı, rafından indirildi ve geniş bir masanın üstüne serildi. Tozu ince uçlu bir fırçayla alındı. Yıpranmış kenarları ipek iplikle onarıldı, sonra halı yeniden rafına kaldırıldı.",
+    "Depo görevlisi bakır ibriği dolaptan aldı. İbriğin yüzeyi ılık suyla yıkandı ve pamuklu bir bezle kurutuldu. Kulpundaki ince çatlağı bakır ustası Cemil Bey lehimle kapattı.",
+    "El yazması kitap, kilitli dolaptan çıkarıldı. Stajyer Nermin, sayfaları koruyan özel kâğıdı bu işlemde ilk kez kullandı. Kitabın yıpranan cildini usta Halim Bey deri iplikle dikti."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Bütün fiiller edilgen; son cümlede de işi yapan söylenmemiş.",
+    "Son cümle uygun ama ilk cümlede alan belli: depo görevlisi.",
+    "“Kullandı” sözündeki “-n” edilgenlik eki değil; kullanan belli: stajyer Nermin."
+   ],
+   "ipucu": [
+    "Her yükleme “Kim yaptı?” diye sor; cevabı cümlede bulursan fiil etkendir.",
+    "İlk iki cümlede cevap olmamalı, yalnız son cümlede olmalı."
+   ],
+   "cozum": [
+    "çıkarıldı, silindi, numaralandırıldı → yapan söylenmemiş: edilgen",
+    "birleştirdi → Sevda Hanım: etken",
+    "İşi yapan yalnız son cümlede belli; kurala uyuyor."
+   ],
+   "sure": 145
+  },
+  {
+   "id": "cati-h07",
+   "basamak": 4,
+   "kok": "Bu şemaya göre hangi cümle 3. çıkışa ulaşır?",
+   "sekil": "<svg viewBox='0 0 320 256'><rect class='c-dolu' x='10' y='8' width='170' height='34' rx='6'/><text class='c-yazi' x='95' y='30' font-size='13' text-anchor='middle'>Yüklem fiil mi?</text><rect class='c-dolu' x='10' y='78' width='170' height='34' rx='6'/><text class='c-yazi' x='95' y='100' font-size='13' text-anchor='middle'>İşi yapan belli mi?</text><rect class='c-dolu' x='10' y='148' width='170' height='34' rx='6'/><text class='c-yazi' x='95' y='162' font-size='12' text-anchor='middle'>Fiilin başına “onu”</text><text class='c-yazi' x='95' y='177' font-size='12' text-anchor='middle'>getirilebilir mi?</text><line class='c-cizgi' x1='180' y1='25' x2='244' y2='25'/><polyline class='c-cizgi' points='238,20 244,25 238,30'/><text class='c-yazi' x='210' y='19' font-size='12' text-anchor='middle'>Hayır</text><rect class='c-dolu2' x='246' y='9' width='64' height='32' rx='6'/><text class='c-yazi' x='278' y='30' font-size='13' text-anchor='middle'>1. çıkış</text><line class='c-cizgi' x1='180' y1='95' x2='244' y2='95'/><polyline class='c-cizgi' points='238,90 244,95 238,100'/><text class='c-yazi' x='210' y='89' font-size='12' text-anchor='middle'>Hayır</text><rect class='c-dolu2' x='246' y='79' width='64' height='32' rx='6'/><text class='c-yazi' x='278' y='100' font-size='13' text-anchor='middle'>2. çıkış</text><line class='c-cizgi' x1='180' y1='165' x2='244' y2='165'/><polyline class='c-cizgi' points='238,160 244,165 238,170'/><text class='c-yazi' x='210' y='159' font-size='12' text-anchor='middle'>Evet</text><rect class='c-dolu2' x='246' y='149' width='64' height='32' rx='6'/><text class='c-yazi' x='278' y='170' font-size='13' text-anchor='middle'>3. çıkış</text><line class='c-cizgi' x1='95' y1='42' x2='95' y2='77'/><polyline class='c-cizgi' points='90,71 95,77 100,71'/><text class='c-yazi' x='118' y='64' font-size='12' text-anchor='middle'>Evet</text><line class='c-cizgi' x1='95' y1='112' x2='95' y2='147'/><polyline class='c-cizgi' points='90,141 95,147 100,141'/><text class='c-yazi' x='118' y='134' font-size='12' text-anchor='middle'>Evet</text><line class='c-cizgi' x1='95' y1='182' x2='95' y2='217'/><polyline class='c-cizgi' points='90,211 95,217 100,211'/><text class='c-yazi' x='120' y='204' font-size='12' text-anchor='middle'>Hayır</text><rect class='c-dolu2' x='63' y='218' width='64' height='32' rx='6'/><text class='c-yazi' x='95' y='239' font-size='13' text-anchor='middle'>4. çıkış</text></svg>",
+   "sik": [
+    "Zirvedeki kulübe geçen yıl onarıldı.",
+    "Dağcılar zirveye öğleden önce ulaştı.",
+    "Rehber, zirvede bir saat bekledi.",
+    "Zirvede yazın bile kar vardı."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Onaran belli değil; ikinci soruda ayrılır, 2. çıkışa gider.",
+    "“Onu ulaştı” denmez; 4. çıkışa gider.",
+    null,
+    "Yüklem “vardı” isim soylu; daha ilk soruda 1. çıkışa gider."
+   ],
+   "ipucu": [
+    "Her cümleyi en üstten başlat, sorulara sırayla cevap ver.",
+    "3. çıkış için fiil etken ve geçişli olmalı; nesnenin yazılması gerekmez."
+   ],
+   "cozum": [
+    "bekledi → fiil: evet",
+    "Bekleyen belli: rehber → evet",
+    "“Onu bekledi.” anlamlı → evet: 3. çıkış",
+    "Cümlede nesne yazılmamıştır ama fiil geçişlidir."
+   ],
+   "sure": 110
+  },
+  {
+   "id": "cati-h08",
+   "basamak": 4,
+   "metin": "(I) Dağ köylerine ilk kar kasımda düşer. (II) Sobalar yanınca evlerin önünü odun kokusu sarar. (III) Uzundur bu köylerde kış geceleri. (IV) Büyükler masal anlatır, çocuklar can kulağıyla dinler.\nBerat bu dört cümleyi inceledi ve sonuçları tabloya yazdı. Tablonun yalnız bir satırında yanlışlık var.",
+   "kok": "Berat, tablodaki hangi satırda yanlış yapmıştır?",
+   "sekil": "<svg viewBox='0 0 320 158'><rect class='c-dolu' x='4' y='4' width='52' height='30' rx='0'/><text class='c-yazi' x='30.0' y='23.5' font-size='12' text-anchor='middle'>Cümle</text><rect class='c-dolu' x='56' y='4' width='86' height='30' rx='0'/><text class='c-yazi' x='99.0' y='23.5' font-size='12' text-anchor='middle'>Yüklem türü</text><rect class='c-dolu' x='142' y='4' width='86' height='30' rx='0'/><text class='c-yazi' x='185.0' y='23.5' font-size='12' text-anchor='middle'>Yüklem yeri</text><rect class='c-dolu' x='228' y='4' width='86' height='30' rx='0'/><text class='c-yazi' x='271.0' y='23.5' font-size='12' text-anchor='middle'>Yapısı</text><rect class='c-dolu2' x='4' y='34' width='52' height='30' rx='0'/><text class='c-yazi' x='30.0' y='53.5' font-size='12' text-anchor='middle'>I</text><rect class='c-cizgi' x='56' y='34' width='86' height='30' rx='0'/><text class='c-yazi' x='99.0' y='53.5' font-size='12' text-anchor='middle'>fiil</text><rect class='c-cizgi' x='142' y='34' width='86' height='30' rx='0'/><text class='c-yazi' x='185.0' y='53.5' font-size='12' text-anchor='middle'>kurallı</text><rect class='c-cizgi' x='228' y='34' width='86' height='30' rx='0'/><text class='c-yazi' x='271.0' y='53.5' font-size='12' text-anchor='middle'>basit</text><rect class='c-dolu2' x='4' y='64' width='52' height='30' rx='0'/><text class='c-yazi' x='30.0' y='83.5' font-size='12' text-anchor='middle'>II</text><rect class='c-cizgi' x='56' y='64' width='86' height='30' rx='0'/><text class='c-yazi' x='99.0' y='83.5' font-size='12' text-anchor='middle'>fiil</text><rect class='c-cizgi' x='142' y='64' width='86' height='30' rx='0'/><text class='c-yazi' x='185.0' y='83.5' font-size='12' text-anchor='middle'>kurallı</text><rect class='c-cizgi' x='228' y='64' width='86' height='30' rx='0'/><text class='c-yazi' x='271.0' y='83.5' font-size='12' text-anchor='middle'>basit</text><rect class='c-dolu2' x='4' y='94' width='52' height='30' rx='0'/><text class='c-yazi' x='30.0' y='113.5' font-size='12' text-anchor='middle'>III</text><rect class='c-cizgi' x='56' y='94' width='86' height='30' rx='0'/><text class='c-yazi' x='99.0' y='113.5' font-size='12' text-anchor='middle'>isim</text><rect class='c-cizgi' x='142' y='94' width='86' height='30' rx='0'/><text class='c-yazi' x='185.0' y='113.5' font-size='12' text-anchor='middle'>devrik</text><rect class='c-cizgi' x='228' y='94' width='86' height='30' rx='0'/><text class='c-yazi' x='271.0' y='113.5' font-size='12' text-anchor='middle'>basit</text><rect class='c-dolu2' x='4' y='124' width='52' height='30' rx='0'/><text class='c-yazi' x='30.0' y='143.5' font-size='12' text-anchor='middle'>IV</text><rect class='c-cizgi' x='56' y='124' width='86' height='30' rx='0'/><text class='c-yazi' x='99.0' y='143.5' font-size='12' text-anchor='middle'>fiil</text><rect class='c-cizgi' x='142' y='124' width='86' height='30' rx='0'/><text class='c-yazi' x='185.0' y='143.5' font-size='12' text-anchor='middle'>kurallı</text><rect class='c-cizgi' x='228' y='124' width='86' height='30' rx='0'/><text class='c-yazi' x='271.0' y='143.5' font-size='12' text-anchor='middle'>sıralı</text></svg>",
+   "sik": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Yüklem “düşer” fiil ve sonda, fiilimsi yok; satır doğru.",
+    null,
+    "“Uzundur” isim soylu ve başta, tek yargı var; satır doğru.",
+    "“Anlatır” ve “dinler” virgülle ayrılmış; satır doğru."
+   ],
+   "ipucu": [
+    "Tabloya bakmadan dört cümleyi kendin incele, sonra karşılaştır.",
+    "Tek yüklemli cümlelerde fiilimsi olup olmadığına yeniden bak."
+   ],
+   "cozum": [
+    "I: düşer → fiil, kurallı, basit ✓",
+    "II: yanınca (fiilimsi) + sarar → birleşik olmalı, “basit” yazılmış ✗",
+    "III: uzundur → isim, devrik, basit ✓",
+    "IV: anlatır, dinler → fiil, kurallı, sıralı ✓"
+   ],
+   "sure": 110
+  },
+  {
+   "id": "cati-h09",
+   "basamak": 4,
+   "kok": "“Rüzgâr çok sertti, tekneler limandan çıkmadı.” cümlesiyle ilgili,\nI. Birinci yüklemi isim soyludur.\nII. İkinci yüklemi geçişli bir fiildir.\nIII. Yapısına göre sıralı cümledir.\nyargılarından hangileri doğrudur?",
+   "sik": [
+    "Yalnız I",
+    "I ve III",
+    "II ve III",
+    "I, II ve III"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "I doğru ama iki yüklemin virgülle ayrıldığı gözden kaçmış.",
+    null,
+    "“Onu çıktı” denmez, fiil geçişsiz; “sertti” ise isim soyludur.",
+    "“Limandan” nesne sanılmış; “onu çıktı” denmediği için fiil geçişsizdir."
+   ],
+   "ipucu": [
+    "İki yüklemi bul ve ayrı ayrı incele.",
+    "İkinci fiilin başına “onu” getir; birinci yüklemden eki at."
+   ],
+   "cozum": [
+    "sertti → “sert” isim soylu: I doğru",
+    "çıkmadı → “onu çıktı” olmaz, geçişsiz: II yanlış",
+    "İki yüklem virgülle ayrılmış, sıralı: III doğru"
+   ],
+   "sure": 95
+  },
+  {
+   "id": "cati-h10",
+   "basamak": 4,
+   "metin": "Bir kart oyununda her kartın solunda bir cümle, sağında bir özellik yazıyor. Kartlar yan yana dizilirken tek kural var: Bir kartın sağındaki özellik, **kendisinden sonra gelen** kartın solundaki cümlede bulunmalı. Birinci ve üçüncü kart masada, aradaki kart ise eksik.",
+   "kok": "2. kart aşağıdakilerden hangisi olmalıdır?",
+   "sekil": "<svg viewBox='0 0 320 158'><rect class='c-cizgi' x='6' y='8' width='140' height='44' rx='6'/><rect class='c-dolu' x='6' y='8' width='77.0' height='44' rx='6'/><line class='c-cizgi' x1='83.0' y1='8' x2='83.0' y2='52'/><text class='c-yazi' x='44.5' y='34' font-size='12' text-anchor='middle'>Zil çaldı.</text><text class='c-yazi' x='114.5' y='34' font-size='12' text-anchor='middle'>edilgen</text><rect class='c-cizgi' x='90' y='58' width='140' height='44' rx='6'/><rect class='c-dolu2' x='90' y='58' width='77.0' height='44' rx='6'/><line class='c-cizgi' x1='167.0' y1='58' x2='167.0' y2='102'/><text class='c-yazi' x='128.5' y='84' font-size='16' text-anchor='middle'>?</text><text class='c-yazi' x='198.5' y='84' font-size='16' text-anchor='middle'>?</text><rect class='c-cizgi' x='174' y='108' width='140' height='44' rx='6'/><rect class='c-dolu' x='174' y='108' width='77.0' height='44' rx='6'/><line class='c-cizgi' x1='251.0' y1='108' x2='251.0' y2='152'/><text class='c-yazi' x='212.5' y='127' font-size='12' text-anchor='middle'>Yol</text><text class='c-yazi' x='212.5' y='143' font-size='12' text-anchor='middle'>karanlıktı.</text><text class='c-yazi' x='282.5' y='134' font-size='12' text-anchor='middle'>devrik</text><text class='c-yazi' x='154' y='34' font-size='12' text-anchor='start'>1. kart</text><text class='c-yazi' x='238' y='84' font-size='12' text-anchor='start'>2. kart</text><text class='c-yazi' x='166' y='134' font-size='12' text-anchor='end'>3. kart</text></svg>",
+   "sik": [
+    "Solda “Halı yıkandı.”, sağda “fiil cümlesi” yazan kart",
+    "Solda “Ece oyunu öğrendi.”, sağda “kurallı” yazan kart",
+    "Solda “Ece halıyı yıkadı.”, sağda “isim cümlesi” yazan kart",
+    "Solda “Halı yıkandı.”, sağda “isim cümlesi” yazan kart"
+   ],
+   "sikSekil": [
+    "<svg viewBox='0 0 320 66'><rect class='c-cizgi' x='60' y='10' width='200' height='44' rx='6'/><rect class='c-dolu' x='60' y='10' width='110.00000000000001' height='44' rx='6'/><line class='c-cizgi' x1='170.0' y1='10' x2='170.0' y2='54'/><text class='c-yazi' x='115.0' y='36' font-size='14' text-anchor='middle'>Halı yıkandı.</text><text class='c-yazi' x='215.0' y='29' font-size='14' text-anchor='middle'>fiil</text><text class='c-yazi' x='215.0' y='45' font-size='14' text-anchor='middle'>cümlesi</text></svg>",
+    "<svg viewBox='0 0 320 66'><rect class='c-cizgi' x='60' y='10' width='200' height='44' rx='6'/><rect class='c-dolu' x='60' y='10' width='110.00000000000001' height='44' rx='6'/><line class='c-cizgi' x1='170.0' y1='10' x2='170.0' y2='54'/><text class='c-yazi' x='115.0' y='29' font-size='14' text-anchor='middle'>Ece oyunu</text><text class='c-yazi' x='115.0' y='45' font-size='14' text-anchor='middle'>öğrendi.</text><text class='c-yazi' x='215.0' y='36' font-size='14' text-anchor='middle'>kurallı</text></svg>",
+    "<svg viewBox='0 0 320 66'><rect class='c-cizgi' x='60' y='10' width='200' height='44' rx='6'/><rect class='c-dolu' x='60' y='10' width='110.00000000000001' height='44' rx='6'/><line class='c-cizgi' x1='170.0' y1='10' x2='170.0' y2='54'/><text class='c-yazi' x='115.0' y='29' font-size='14' text-anchor='middle'>Ece halıyı</text><text class='c-yazi' x='115.0' y='45' font-size='14' text-anchor='middle'>yıkadı.</text><text class='c-yazi' x='215.0' y='29' font-size='14' text-anchor='middle'>isim</text><text class='c-yazi' x='215.0' y='45' font-size='14' text-anchor='middle'>cümlesi</text></svg>",
+    "<svg viewBox='0 0 320 66'><rect class='c-cizgi' x='60' y='10' width='200' height='44' rx='6'/><rect class='c-dolu' x='60' y='10' width='110.00000000000001' height='44' rx='6'/><line class='c-cizgi' x1='170.0' y1='10' x2='170.0' y2='54'/><text class='c-yazi' x='115.0' y='36' font-size='14' text-anchor='middle'>Halı yıkandı.</text><text class='c-yazi' x='215.0' y='29' font-size='14' text-anchor='middle'>isim</text><text class='c-yazi' x='215.0' y='45' font-size='14' text-anchor='middle'>cümlesi</text></svg>"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Sol yarı uygun ama “karanlıktı” isim soylu; 3. kart fiil cümlesi değil.",
+    "Sağ yarı uygun ama öğrenen belli: Ece. “Öğren-” fiilindeki “-n” edilgenlik eki değil.",
+    "Sağ yarı uygun ama yıkayan belli: Ece. Fiil edilgen değil.",
+    null
+   ],
+   "ipucu": [
+    "2. kartın iki yarısı iki ayrı koşula bağlı; ikisini de yaz.",
+    "Sol yarı 1. karttaki özelliği taşımalı, sağ yarı 3. karttaki cümleyi anlatmalı."
+   ],
+   "cozum": [
+    "1. kart “edilgen” istiyor: “Halı yıkandı.” uyar, yıkayan belli değil.",
+    "3. karttaki “Yol karanlıktı.” cümlesinin yüklemi isim soylu.",
+    "2. kart: “Halı yıkandı.” | isim cümlesi"
+   ],
+   "sure": 120
+  },
+  {
+   "id": "cati-h11",
+   "basamak": 4,
+   "metin": "Zerrin’in görevi şu: “Fırtına dindi. Balıkçılar ağları topladı.” yargılarını üç ayrı yolla tek cümlede birleştir. Önce **sıralı**, sonra **bağlı**, en son **birleşik** cümle yaz.",
+   "kok": "Zerrin görevi doğru tamamladığına göre defterinde hangisi yazılıdır?",
+   "sik": [
+    "1. Fırtına dindi, balıkçılar ağları topladı.\n2. Fırtına dindi ve balıkçılar ağları topladı.\n3. Fırtına dinince balıkçılar ağları topladı.",
+    "1. Fırtına dindi, balıkçılar ağları topladı.\n2. Fırtına dinince balıkçılar ağları topladı.\n3. Fırtına dindi ve balıkçılar ağları topladı.",
+    "1. Fırtına dindi ve balıkçılar ağları topladı.\n2. Fırtına dindi, balıkçılar ağları topladı.\n3. Fırtına dinince balıkçılar ağları topladı.",
+    "1. Fırtına dindi, balıkçılar ağları topladı.\n2. Fırtına dindi ve balıkçılar ağları topladı.\n3. Fırtına dindi, bu yüzden balıkçılar ağları topladı."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Birleşik cümle ikinci, bağlı cümle üçüncü sıraya yazılmış.",
+    "“Ve” ile kurulan cümle bağlıdır; ilk iki sıranın yeri karışmış.",
+    "Üçüncü cümlede neden-sonuç var ama iki çekimli yüklem duruyor; fiilimsi yok."
+   ],
+   "ipucu": [
+    "Her cümlede yüklemleri say; iki yüklem varsa aralarındaki işarete ya da sözcüğe bak.",
+    "Birleşik cümlede “dindi” sözü çekimli fiil olmaktan çıkmalı."
+   ],
+   "cozum": [
+    "Sıralı: iki yüklem, arada yalnız virgül",
+    "Bağlı: iki yüklem, arada “ve”",
+    "Birleşik: “dinince” fiilimsi, tek yüklem “topladı”"
+   ],
+   "sure": 120
+  },
+  {
+   "id": "cati-h12",
+   "basamak": 4,
+   "metin": "Dedem kasabaya taşınalı otuz yıl oldu. Yeni evinde kalorifer var, sobaya gerek kalmadı. Yine de kış gelince pencerenin önüne oturur, elini boş bir sobaya uzatır gibi yapar. __Unutmadı dedem soba başında anlatılan hikâyeleri.__ Bazen birini bana da anlatır, sonunu hep değiştirir.",
+   "kok": "Hangi cümle, metindeki altı çizili cümleyle yüklemin türü, yüklemin yeri, yapı ve anlam (olumlu-olumsuz) bakımından aynı özellikleri taşır?",
+   "sik": [
+    "İnmedi o akşam sahile hiç kimse.",
+    "Çeşmeden su taşıyan kadınlar hiç yorulmadı.",
+    "Dönmedi o yıl göçen leylekler köye.",
+    "Kapandı kar yağınca bütün yollar."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Fiil, devrik ve olumsuz ama fiilimsi yok; yapısı basit.",
+    "Fiil, birleşik ve olumsuz ama yüklem sonda; cümle kurallı.",
+    null,
+    "Fiil, devrik ve birleşik ama kapanma işi gerçekleşmiş; cümle olumlu."
+   ],
+   "ipucu": [
+    "Önce altı çizili cümlenin dört özelliğini alt alta yaz.",
+    "Yapı için “anlatılan” sözcüğünün görevine bak; şıklarda da fiilimsi ara."
+   ],
+   "cozum": [
+    "Altı çizili: unutmadı → fiil, başta: devrik, olumsuz",
+    "“Anlatılan” fiilimsi → birleşik",
+    "“Dönmedi … göçen …” → fiil, devrik, birleşik, olumsuz",
+    "Dört özellik de aynıdır."
+   ],
+   "sure": 130
+  }
+ ]
+}
