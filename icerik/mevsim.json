@@ -1,0 +1,1029 @@
+{
+ "id": "mevsim",
+ "ders": "fen",
+ "ad": "Mevsimler ve iklim",
+ "soz": "Bu konu bitince mevsimlerin neden oluştuğunu açıklayacak, dört özel tarihi şekilden okuyacak ve hava olayı ile iklimi ayıracaksın.",
+ "nerede": "Güneş panelinin açısı, evin güneşe bakan odası, ekim zamanı ve hava tahmini hep bu konuyla ilgilidir. İklim değişikliği haberlerini de bu bilgiyle okursun.",
+ "onkosul": [],
+ "temel": [
+  {
+   "baslik": "Dönme ve dolanma",
+   "metin": "Dünya kendi çevresinde döner: 1 gün, gece ile gündüz oluşur. Güneş’in çevresinde dolanır: 1 yıl.",
+   "ornek": "Dönme: 1 gün · Dolanma: 1 yıl"
+  },
+  {
+   "baslik": "Yarım küreler",
+   "metin": "Ekvator Dünya’yı ikiye böler. Türkiye Kuzey Yarım Küre’dedir. Kuzeydeki dönence Yengeç, güneydeki Oğlak’tır.",
+   "ornek": "Kuzey: Yengeç · Güney: Oğlak"
+  }
+ ],
+ "hap": [
+  {
+   "baslik": "Mevsimin iki nedeni",
+   "metin": "Dünya’nın dönme ekseni 23° 27' eğiktir ve Dünya bu eğik eksenle Güneş’in çevresinde dolanır. İkisi birlikte mevsimleri oluşturur.",
+   "ornek": "Eksen eğikliği + dolanma = mevsimler",
+   "tuzak": "Yaz, Güneş’e yaklaştığımız için gelmez; en yakın olduğumuz günler ocak başıdır."
+  },
+  {
+   "baslik": "Dik ışık, dar alan",
+   "metin": "Işık dik gelince dar alana toplanır, birim yüzeye çok enerji düşer. Eğik gelince geniş alana yayılır, birim yüzeye az enerji düşer.",
+   "ornek": "Dik: çok ısınır · Eğik: az ısınır",
+   "tuzak": "Geniş alanın daha çok ısındığını sanma; aynı enerji daha çok yere bölünür."
+  },
+  {
+   "baslik": "21 Haziran ve 21 Aralık",
+   "metin": "21 Haziran’da ışınlar Yengeç’e dik gelir: kuzeyde yaz, en uzun gündüz. 21 Aralık’ta Oğlak’a dik gelir: kuzeyde kış, en uzun gece. Güneyde hepsi terstir.",
+   "ornek": "21 Haziran: kuzeyde yaz, güneyde kış",
+   "tuzak": "Soru Güney Yarım Küre’yi sorduğunda mevsimi ters çevirmek unutulur."
+  },
+  {
+   "baslik": "21 Mart ve 23 Eylül",
+   "metin": "Işınlar Ekvator’a dik gelir, her yerde gece ile gündüz eşit olur. 21 Mart’ta kuzeyde ilkbahar, 23 Eylül’de sonbahar başlar.",
+   "ornek": "21 Mart: kuzeyde ilkbahar, güneyde sonbahar",
+   "tuzak": "Eşitlik iki tarihte de var; hangisi olduğunu gündüzün uzayıp kısalması söyler."
+  },
+  {
+   "baslik": "Hava olayı ve iklim",
+   "metin": "Hava olayı dar alanda, kısa sürede yaşanır. İklim geniş bölgede uzun yılların ortalamasıdır. Rüzgâr yüksek basınçtan alçak basınca eser.",
+   "ornek": "“Yarın kar” hava olayı · “Kışlar karlı” iklim",
+   "tuzak": "Tek bir sıcak yaz iklimin değiştiğini kanıtlamaz; uzun yıllara bakılır."
+  },
+  {
+   "baslik": "Küresel iklim değişikliği",
+   "metin": "Fosil yakıtlar yanınca karbondioksit artar, atmosfer daha çok ısı tutar. Ortalama sıcaklık yükselir, buzullar erir, deniz seviyesi yükselir.",
+   "ornek": "Kömür yakmak → karbondioksit → ısınma",
+   "tuzak": "Sera etkisinin kendisi zararlı değildir; sorun güçlenmesidir."
+  }
+ ],
+ "gorsel": [
+  {
+   "baslik": "21 Haziran: kuzey Güneş’e dönük",
+   "svg": "<svg viewBox='0 0 320 176'><path class='c-dolu2' d='M180 26 A60 60 0 0 1 180 146 Z'/><path class='c-dolu' d='M180 26 A60 60 0 0 0 180 146 Z'/><line class='c-cizgi' x1='139' y1='42.2' x2='240' y2='86'/><line class='c-cizgi' x1='120' y1='86' x2='221' y2='129.8'/><line class='c-vurgu' x1='125' y1='62.1' x2='235' y2='109.9'/><line class='c-cizgi' x1='149' y1='157.6' x2='211' y2='14.4'/><path class='c-vurgu' d='M308.0 42.0 L223.8 42.0 M229.9 45.4 L223.8 42.0 L229.9 38.6'/><path class='c-vurgu' d='M308.0 64.0 L238.8 64.0 M245.0 67.4 L238.8 64.0 L245.0 60.6'/><path class='c-vurgu' d='M308.0 86.0 L243.0 86.0 M249.1 89.4 L243.0 86.0 L249.1 82.6'/><path class='c-vurgu' d='M308.0 108.0 L238.8 108.0 M245.0 111.4 L238.8 108.0 L245.0 104.6'/><path class='c-vurgu' d='M308.0 130.0 L223.8 130.0 M229.9 133.4 L223.8 130.0 L229.9 126.6'/><text class='c-yazi' x='133.004' y='46.1903' font-size='12' text-anchor='end'>Yengeç Dönencesi</text><text class='c-yazi' x='118.956' y='66.1231' font-size='12' text-anchor='end'>Ekvator</text><text class='c-yazi' x='114' y='90' font-size='12' text-anchor='end'>Oğlak Dönencesi</text><text class='c-yazi' x='312' y='170' font-size='12' text-anchor='end'>Güneş ışınları</text></svg>",
+   "balon": [
+    {
+     "x": 88,
+     "y": 20,
+     "metin": "Işınlar öğle vakti Yengeç Dönencesi’ne dik gelir."
+    },
+    {
+     "x": 62,
+     "y": 14,
+     "metin": "Eksenin kuzey ucu Güneş’e yatık: kuzeyde yaz."
+    },
+    {
+     "x": 48,
+     "y": 65,
+     "metin": "Mavi yarı gece, sarı yarı gündüz."
+    }
+   ]
+  },
+  {
+   "baslik": "Aynı ışık, iki farklı alan",
+   "svg": "<svg viewBox='0 0 320 144'><line class='c-cizgi' x1='10' y1='112' x2='310' y2='112'/><path class='c-cizgi' d='M50.0 14.0 L50.0 109.0 M52.9 103.7 L50.0 109.0 L47.1 103.7'/><path class='c-cizgi' d='M64.0 14.0 L64.0 109.0 M66.9 103.7 L64.0 109.0 L61.1 103.7'/><path class='c-cizgi' d='M77.0 14.0 L77.0 109.0 M79.9 103.7 L77.0 109.0 L74.1 103.7'/><path class='c-cizgi' d='M90.0 14.0 L90.0 109.0 M92.9 103.7 L90.0 109.0 L87.1 103.7'/><path class='c-cizgi' d='M108.0 54.6 L186.5 109.5 M183.8 104.1 L186.5 109.5 L180.5 108.8'/><path class='c-cizgi' d='M131.3 54.6 L209.8 109.5 M207.1 104.1 L209.8 109.5 L203.8 108.8'/><path class='c-cizgi' d='M154.6 54.6 L233.1 109.5 M230.4 104.1 L233.1 109.5 L227.1 108.8'/><path class='c-cizgi' d='M177.9 54.6 L256.4 109.5 M253.7 104.1 L256.4 109.5 L250.4 108.8'/><line class='c-vurgu' x1='50' y1='116' x2='90' y2='116'/><line class='c-vurgu' x1='190' y1='116' x2='260' y2='116'/><text class='c-yazi' x='70' y='136' font-size='13' text-anchor='middle'>dar alan</text><text class='c-yazi' x='225' y='136' font-size='13' text-anchor='middle'>geniş alan</text><text class='c-yazi' x='100' y='24' font-size='13' text-anchor='start'>dik gelen ışık</text><text class='c-yazi' x='190' y='46' font-size='13' text-anchor='start'>eğik gelen ışık</text></svg>",
+   "balon": [
+    {
+     "x": 22,
+     "y": 82,
+     "metin": "Dik ışık dar alana toplanır: çok ısıtır."
+    },
+    {
+     "x": 70,
+     "y": 82,
+     "metin": "Eğik ışık geniş alana yayılır: az ısıtır."
+    }
+   ]
+  }
+ ],
+ "kagit": [
+  {
+   "soru": "Türkiye’de bir çubuğun öğle gölgesi I. tarihte 30 cm, II. tarihte 200 cm. Tarihler 21 Haziran ve 21 Aralık. II. tarihte Güney Yarım Küre’de hangi mevsim başlar?",
+   "satir": [
+    {
+     "yaz": "II’de gölge en uzun",
+     "balon": "Uzun gölge, Güneş alçakta demek."
+    },
+    {
+     "yaz": "Işınlar Türkiye’ye eğik geliyor",
+     "balon": "Kuzey, Güneş’e dönük değil."
+    },
+    {
+     "yaz": "II = 21 Aralık, kuzeyde kış",
+     "balon": "En uzun gölge bu tarihte olur."
+    },
+    {
+     "yaz": "Güney tersidir: yaz",
+     "balon": "İki yarım kürede mevsimler zıttır."
+    }
+   ],
+   "sonuc": "Yaz"
+  },
+  {
+   "soru": "Komşu iki bölgeden K’nin basıncı 1008, L’nin 1021 milibar. Rüzgâr hangi yöne eser?",
+   "satir": [
+    {
+     "yaz": "K: 1008, L: 1021",
+     "balon": "Önce sayıları yan yana yazdım."
+    },
+    {
+     "yaz": "Yüksek: L, alçak: K",
+     "balon": "1021, 1008’den büyük."
+    },
+    {
+     "yaz": "L → K",
+     "balon": "Hava yüksek basınçtan alçağa gider."
+    }
+   ],
+   "sonuc": "L’den K’ye"
+  }
+ ],
+ "hata": [
+  {
+   "soru": "Ocak ayında Türkiye neden soğuktur?",
+   "satir": [
+    "Ocak ayında Türkiye’de kış yaşanır.",
+    "Çünkü Dünya ocakta Güneş’ten en uzaktadır.",
+    "Uzaklık arttığı için hava soğur."
+   ],
+   "yanlis": 1,
+   "neden": "Dünya, Güneş’e en yakın konumundan ocak ayının başında geçer. Soğuğun nedeni uzaklık değildir.",
+   "dogrusu": "Ocakta ışınlar Türkiye’ye eğik gelir ve gündüzler kısadır; birim yüzeye az enerji düşer."
+  },
+  {
+   "soru": "23 Eylül’de Güney Yarım Küre’de hangi mevsim başlar?",
+   "satir": [
+    "23 Eylül’de ışınlar Ekvator’a dik gelir.",
+    "Gece ile gündüz eşittir.",
+    "Kuzey Yarım Küre’de sonbahar başlar.",
+    "Güney Yarım Küre’de de sonbahar başlar."
+   ],
+   "yanlis": 3,
+   "neden": "İki yarım kürede aynı anda aynı mevsim başlatılmış. Mevsimler zıttır.",
+   "dogrusu": "Güney Yarım Küre’de ilkbahar başlar."
+  },
+  {
+   "soru": "“Bu yaz ilçemiz çok sıcak geçti.” cümlesi iklimin değiştiğini gösterir mi?",
+   "satir": [
+    "Cümle bir yazı anlatıyor.",
+    "Bir yaz, iklimi belirlemeye yeter.",
+    "Öyleyse ilçenin iklimi değişmiştir."
+   ],
+   "yanlis": 1,
+   "neden": "İklim uzun yılların ortalamasıdır; bir yaz bunun için yeterli değildir.",
+   "dogrusu": "30-35 yıllık kayıtlar karşılaştırılmadan iklim değişti denemez."
+  }
+ ],
+ "soy": [
+  {
+   "cumle": [
+    {
+     "t": "Melis, okul panosu için bir gezi yazısı hazırlıyor.",
+     "g": false
+    },
+    {
+     "t": "Yazıda Güney Yarım Küre’deki bir şehirden söz ediyor.",
+     "g": true
+    },
+    {
+     "t": "Şehrin sahili yaklaşık 4 kilometre uzunluğunda.",
+     "g": false
+    },
+    {
+     "t": "Melis’in teyzesi oraya 21 Aralık’ta varmış.",
+     "g": true
+    },
+    {
+     "t": "Uçak yolculuğu çok uzun sürmüş.",
+     "g": false
+    },
+    {
+     "t": "O gün şehirde gece mi, gündüz mü daha uzundur?",
+     "g": true
+    }
+   ],
+   "asil": "21 Aralık’ta Güney Yarım Küre’deki bir şehirde gündüz mü uzundur, gece mi? (Gündüz)"
+  },
+  {
+   "cumle": [
+    {
+     "t": "Fen kulübü salı günleri toplanıyor.",
+     "g": false
+    },
+    {
+     "t": "Öğrenciler ışığın geliş açısının ısınmaya etkisini araştıracak.",
+     "g": true
+    },
+    {
+     "t": "Laboratuvarın perdeleri geçen yıl yenilendi.",
+     "g": false
+    },
+    {
+     "t": "Aynı lambayı, aynı kartonu ve aynı süreyi kullanacaklar.",
+     "g": true
+    },
+    {
+     "t": "Bu deneyde bağımsız değişken ne olmalıdır?",
+     "g": true
+    }
+   ],
+   "asil": "Işık dikleştikçe sıcaklık artışını görmek için hangi değişken değiştirilir? (Geliş açısı)"
+  }
+ ],
+ "sorular": [
+  {
+   "id": "mevsim-01",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "Mevsimlerin oluşmasının nedeni hangisinde doğru verilmiştir?",
+   "sik": [
+    "Dünya’nın Güneş’e yaklaşıp uzaklaşması",
+    "Yalnız Dünya’nın kendi çevresinde dönmesi",
+    "Eksen eğikliği ve Dünya’nın Güneş çevresinde dolanması",
+    "Güneş’in yaydığı ışığın yaz aylarında artması"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Uzaklık değişir ama mevsimi o belirlemez; Dünya, Güneş’e en yakın konumundayken bizde kış yaşanır.",
+    "Bu hareket gece ile gündüzü oluşturur.",
+    null,
+    "Güneş’in yaydığı ışık mevsime göre değişmez; değişen, ışığın bize geliş açısıdır."
+   ],
+   "ipucu": [
+    "Aynı anda bir yarım kürede yaz, ötekinde kış yaşandığını düşün.",
+    "Bir hareket ve bir “yatıklık” birlikte gerekiyor."
+   ],
+   "cozum": [
+    "Dönme ekseni 23° 27' eğiktir.",
+    "Dünya bu eğik eksenle Güneş çevresinde dolanır; ışığın geliş açısı yıl içinde değişir."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "mevsim-02",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "Hangi cümle bir bölgenin iklimiyle ilgilidir?",
+   "sik": [
+    "Ege kıyılarında yazlar sıcak ve kurak geçer.",
+    "Bu sabah Bolu’da yoğun sis vardı.",
+    "Yarın Erzurum’da kar yağışı bekleniyor.",
+    "Dün gece Antalya’da dolu yağdı."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Tek yer ve tek sabah anlatılıyor; bu bir hava olayıdır.",
+    "Yarın için yapılan tahmin kısa sürelidir; hava olayıdır.",
+    "Bir gecede olup biten hava olayıdır."
+   ],
+   "ipucu": [
+    "Kısa süre mi anlatılıyor, uzun yıllar mı?",
+    "“Yazlar” gibi her yıl yinelenen durumu anlatan cümleyi ara."
+   ],
+   "cozum": [
+    "İklim, geniş bölgede uzun yılların ortalamasıdır.",
+    "“Yazlar sıcak ve kurak geçer” her yıl için geçerli genel durumu anlatır."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "mevsim-03",
+   "rol": "yoklama",
+   "basamak": 2,
+   "kok": "21 Aralık’ta Türkiye ve Arjantin’de başlayan mevsimler hangisinde doğru verilmiştir?",
+   "sik": [
+    "Türkiye’de kış, Arjantin’de kış",
+    "Türkiye’de yaz, Arjantin’de kış",
+    "Türkiye’de sonbahar, Arjantin’de ilkbahar",
+    "Türkiye’de kış, Arjantin’de yaz"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "İki ülke farklı yarım kürelerdedir; aynı mevsim başlamaz.",
+    "Bu, 21 Haziran’daki durumdur.",
+    "Bu mevsimler 23 Eylül’de başlar.",
+    null
+   ],
+   "ipucu": [
+    "Türkiye kuzeyde, Arjantin güneydedir.",
+    "Birini bul, ötekini tersine çevir."
+   ],
+   "cozum": [
+    "21 Aralık’ta ışınlar Oğlak Dönencesi’ne dik gelir.",
+    "Kuzeyde kış, güneyde yaz başlar."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "mevsim-04",
+   "rol": "yoklama",
+   "basamak": 3,
+   "metin": "Duru, Türkiye’deki okulunun bahçesinde aynı çubuğun öğle vakti gölgesini K, L ve M tarihlerinde çiziyor. Tarihler 21 Mart, 21 Haziran ve 21 Aralık’tır ancak bu sırayla verilmemiştir.",
+   "kok": "Buna göre hangisi doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 126'><line class='c-cizgi' x1='4' y1='96' x2='316' y2='96'/><line class='c-vurgu' x1='30' y1='96' x2='30' y2='56'/><line class='c-vurgu' x1='30' y1='100' x2='42.2292' y2='100'/><line class='c-ince' x1='23' y1='33' x2='42.2' y2='96'/><text class='c-yazi' x='56' y='120' font-size='12' text-anchor='middle'>K</text><line class='c-vurgu' x1='134' y1='96' x2='134' y2='56'/><line class='c-vurgu' x1='134' y1='100' x2='167.564' y2='100'/><line class='c-ince' x1='118.6' y1='37.6' x2='167.6' y2='96'/><text class='c-yazi' x='160' y='120' font-size='12' text-anchor='middle'>L</text><line class='c-vurgu' x1='238' y1='96' x2='238' y2='56'/><line class='c-vurgu' x1='238' y1='100' x2='316.504' y2='100'/><line class='c-ince' x1='216.6' y1='45.1' x2='316.5' y2='96'/><text class='c-yazi' x='264' y='120' font-size='12' text-anchor='middle'>M</text></svg>",
+   "sik": [
+    "L tarihinde ışınlar en eğik gelir.",
+    "K tarihinde gündüz süresi en uzundur.",
+    "M tarihinde Türkiye’de yaz başlar.",
+    "K tarihinde birim yüzeye en az enerji düşer."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "En eğik ışık en uzun gölgeyi yapar; o da M’dir.",
+    null,
+    "M’de gölge en uzun, Güneş alçakta; kış başlangıcıdır.",
+    "Gölge en kısaysa ışık dike en yakındır; birim yüzeye en çok enerji düşer."
+   ],
+   "ipucu": [
+    "Kısa gölge ne zaman oluşur: Güneş yüksekteyken mi, alçaktayken mi?",
+    "K en kısa, M en uzun gölge. Bunları 21 Haziran ve 21 Aralık’la eşle."
+   ],
+   "cozum": [
+    "K’de gölge en kısa: 21 Haziran.",
+    "M’de gölge en uzun: 21 Aralık.",
+    "21 Haziran’da Türkiye’de en uzun gündüz yaşanır."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "mevsim-05",
+   "rol": "yoklama",
+   "basamak": 4,
+   "metin": "Bir fen öğretmeni üç özdeş siyah kartonu, eşit uzaklıktaki özdeş lambalarla 10’ar dakika aydınlatıyor. Işığın karton yüzeyiyle yaptığı açıyı değiştirip sıcaklıkları tabloya yazıyor.",
+   "kok": "Bu deneye göre,\nI. Bağımsız değişken ışığın geliş açısıdır.\nII. Işık dikleştikçe kartonun sıcaklık artışı büyümüştür.\nIII. Sıcaklık artışı, bu deneyde kontrol edilen değişkendir.\nyargılarından hangileri doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 138'><rect class='c-dolu' x='10' y='5' width='120' height='44' rx='0'/><text class='c-yazi' x='70' y='23.5' font-size='13' text-anchor='middle'>Işığın yüzeyle</text><text class='c-yazi' x='70' y='39.5' font-size='13' text-anchor='middle'>yaptığı açı</text><rect class='c-dolu' x='130' y='5' width='90' height='44' rx='0'/><text class='c-yazi' x='175' y='23.5' font-size='13' text-anchor='middle'>İlk</text><text class='c-yazi' x='175' y='39.5' font-size='13' text-anchor='middle'>sıcaklık</text><rect class='c-dolu' x='220' y='5' width='90' height='44' rx='0'/><text class='c-yazi' x='265' y='23.5' font-size='13' text-anchor='middle'>Son</text><text class='c-yazi' x='265' y='39.5' font-size='13' text-anchor='middle'>sıcaklık</text><rect class='c-cizgi' x='10' y='49' width='120' height='28' rx='0'/><text class='c-yazi' x='70' y='67.5' font-size='13' text-anchor='middle'>30°</text><rect class='c-cizgi' x='130' y='49' width='90' height='28' rx='0'/><text class='c-yazi' x='175' y='67.5' font-size='13' text-anchor='middle'>20 °C</text><rect class='c-cizgi' x='220' y='49' width='90' height='28' rx='0'/><text class='c-yazi' x='265' y='67.5' font-size='13' text-anchor='middle'>24 °C</text><rect class='c-cizgi' x='10' y='77' width='120' height='28' rx='0'/><text class='c-yazi' x='70' y='95.5' font-size='13' text-anchor='middle'>60°</text><rect class='c-cizgi' x='130' y='77' width='90' height='28' rx='0'/><text class='c-yazi' x='175' y='95.5' font-size='13' text-anchor='middle'>20 °C</text><rect class='c-cizgi' x='220' y='77' width='90' height='28' rx='0'/><text class='c-yazi' x='265' y='95.5' font-size='13' text-anchor='middle'>27 °C</text><rect class='c-cizgi' x='10' y='105' width='120' height='28' rx='0'/><text class='c-yazi' x='70' y='123.5' font-size='13' text-anchor='middle'>90° (dik)</text><rect class='c-cizgi' x='130' y='105' width='90' height='28' rx='0'/><text class='c-yazi' x='175' y='123.5' font-size='13' text-anchor='middle'>20 °C</text><rect class='c-cizgi' x='220' y='105' width='90' height='28' rx='0'/><text class='c-yazi' x='265' y='123.5' font-size='13' text-anchor='middle'>31 °C</text></svg>",
+   "sik": [
+    "Yalnız I",
+    "I ve II",
+    "II ve III",
+    "I, II ve III"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "I doğru ama tablodaki artışlar da okunmalı: açı büyüdükçe artış da büyüyor.",
+    null,
+    "Sıcaklık artışı ölçülen sonuçtur, yani bağımlı değişkendir; I ise doğrudur.",
+    "III yanlış: sıcaklık artışı sabit tutulmamış, ölçülmüştür."
+   ],
+   "ipucu": [
+    "Öğretmen neyi bilerek değiştirmiş, neyi ölçmüş?",
+    "Son sütunda ilk sıcaklığı çıkar: artışlar 4, 7 ve 11 °C."
+   ],
+   "cozum": [
+    "Değiştirilen: ışığın karton ile yaptığı açı. I doğru.",
+    "Artışlar: 30°’de 4, 60°’de 7, 90°’de 11 °C. II doğru.",
+    "Sıcaklık artışı bağımlı değişkendir. III yanlış."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "mevsim-06",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Rüzgâr için hangisi doğrudur?",
+   "sik": [
+    "Alçak basınç alanından yüksek basınç alanına doğru eser.",
+    "Yalnız sıcak bölgelerde oluşur.",
+    "Havanın yerden göğe dikey hareketidir.",
+    "Yüksek basınç alanından alçak basınç alanına doğru eser."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Yön ters kurulmuş; hava basıncın büyük olduğu yerden küçük olduğu yere akar.",
+    "Basınç farkı olan her yerde oluşabilir.",
+    "Rüzgâr havanın yatay hareketidir.",
+    null
+   ],
+   "ipucu": [
+    "Ağzı açılan şişkin balonda hava hangi yöne gider?",
+    "Basıncın büyük olduğu yerden başla."
+   ],
+   "cozum": [
+    "Hava, basıncı yüksek yerden alçak yere doğru hareket eder."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "mevsim-07",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "21 Haziran’da Güneş ışınları öğle vakti nereye dik gelir?",
+   "sik": [
+    "Yengeç Dönencesi",
+    "Oğlak Dönencesi",
+    "Ekvator",
+    "Türkiye’nin en kuzeyi"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Oğlak’a dik geldiği tarih 21 Aralık’tır.",
+    "Ekvator’a 21 Mart ve 23 Eylül’de dik gelir.",
+    "Türkiye, Yengeç Dönencesi’nin kuzeyindedir; ışınları hiçbir gün tam dik almaz."
+   ],
+   "ipucu": [
+    "O tarihte Güneş’e dönük olan yarım küre kuzeydir.",
+    "Kuzeydeki dönencenin adını hatırla."
+   ],
+   "cozum": [
+    "21 Haziran’da ışınlar Kuzey Yarım Küre’deki Yengeç Dönencesi’ne dik gelir."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "mevsim-08",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Atmosferdeki karbondioksit miktarını artıran etkinlik hangisidir?",
+   "sik": [
+    "Boş araziye ağaç dikilmesi",
+    "Suyun güneş enerjisiyle ısıtılması",
+    "Isınmak için kömür yakılması",
+    "Kâğıtların geri dönüştürülmesi"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Ağaçlar fotosentezde karbondioksit kullanır; miktarı azaltır.",
+    "Güneş enerjisiyle ısıtırken yakıt yanmaz.",
+    null,
+    "Geri dönüşüm ağaç kesimini ve enerji harcamasını azaltmaya yardım eder."
+   ],
+   "ipucu": [
+    "Fosil yakıtları hatırla.",
+    "Kömür, petrol, doğal gaz yanınca hangi gaz çıkar?"
+   ],
+   "cozum": [
+    "Fosil yakıtlar yanınca karbondioksit açığa çıkar."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "mevsim-09",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "23 Eylül’den hemen sonraki günlerde Türkiye için hangisi doğrudur?",
+   "sik": [
+    "Gündüzler uzamaya başlar.",
+    "Öğle vakti gölgeler kısalır.",
+    "Geceler gündüzlerden uzun olmaya başlar.",
+    "İlkbahar mevsimi yaşanır."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Gündüzler 21 Aralık’tan sonra uzamaya başlar.",
+    "Güneş her gün biraz daha alçalır, gölge uzar.",
+    null,
+    "23 Eylül’de ilkbahar Güney Yarım Küre’de başlar."
+   ],
+   "ipucu": [
+    "23 Eylül’de gece ile gündüz eşittir. Sonra hangisi uzar?",
+    "Kışa doğru gidiyoruz."
+   ],
+   "cozum": [
+    "23 Eylül’de gece ve gündüz eşittir.",
+    "21 Aralık’a doğru geceler uzadığı için geceler gündüzleri geçer."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "mevsim-10",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "Özdeş iki el feneri aynı uzaklıktan zemini aydınlatıyor. Şekle göre hangisi doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 144'><line class='c-cizgi' x1='10' y1='112' x2='310' y2='112'/><path class='c-cizgi' d='M50.0 14.0 L50.0 109.0 M52.9 103.7 L50.0 109.0 L47.1 103.7'/><path class='c-cizgi' d='M64.0 14.0 L64.0 109.0 M66.9 103.7 L64.0 109.0 L61.1 103.7'/><path class='c-cizgi' d='M77.0 14.0 L77.0 109.0 M79.9 103.7 L77.0 109.0 L74.1 103.7'/><path class='c-cizgi' d='M90.0 14.0 L90.0 109.0 M92.9 103.7 L90.0 109.0 L87.1 103.7'/><path class='c-cizgi' d='M108.0 54.6 L186.5 109.5 M183.8 104.1 L186.5 109.5 L180.5 108.8'/><path class='c-cizgi' d='M131.3 54.6 L209.8 109.5 M207.1 104.1 L209.8 109.5 L203.8 108.8'/><path class='c-cizgi' d='M154.6 54.6 L233.1 109.5 M230.4 104.1 L233.1 109.5 L227.1 108.8'/><path class='c-cizgi' d='M177.9 54.6 L256.4 109.5 M253.7 104.1 L256.4 109.5 L250.4 108.8'/><line class='c-vurgu' x1='50' y1='116' x2='90' y2='116'/><line class='c-vurgu' x1='190' y1='116' x2='260' y2='116'/><text class='c-yazi' x='70' y='136' font-size='13' text-anchor='middle'>K bölgesi</text><text class='c-yazi' x='225' y='136' font-size='13' text-anchor='middle'>L bölgesi</text></svg>",
+   "sik": [
+    "K’de birim yüzeye düşen enerji daha fazladır.",
+    "L’de birim yüzeye düşen enerji daha fazladır.",
+    "İki bölgede birim yüzeye düşen enerji eşittir.",
+    "L feneri daha çok ışık yaymaktadır."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Alanın büyük olması enerjinin yayıldığını gösterir; bir kareye düşen azalır.",
+    "Toplam ışık eşit, ama alanlar farklı; bir kareye düşen de farklı olur.",
+    "Fenerler özdeştir; yaydıkları ışık aynıdır."
+   ],
+   "ipucu": [
+    "Aynı enerji hangi bölgede daha dar alana toplanıyor?",
+    "Enerjiyi kareler arasında paylaştırdığını düşün: kare azsa pay büyür."
+   ],
+   "cozum": [
+    "Fenerler özdeş, enerji aynı.",
+    "K’de alan dar, L’de geniş.",
+    "Dar alanda birim yüzeye düşen enerji fazladır."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "mevsim-11",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "Aynı yükseklikte ve birbirine komşu üç bölgede ölçülen hava basınçları tabloda verilmiştir.",
+   "kok": "Tablodaki basınçlara göre rüzgârın hangi yönde esmesi beklenir?",
+   "sekil": "<svg viewBox='0 0 320 122'><rect class='c-dolu' x='40' y='5' width='90' height='28' rx='0'/><text class='c-yazi' x='85' y='23.5' font-size='13' text-anchor='middle'>Bölge</text><rect class='c-dolu' x='130' y='5' width='150' height='28' rx='0'/><text class='c-yazi' x='205' y='23.5' font-size='13' text-anchor='middle'>Basınç (milibar)</text><rect class='c-cizgi' x='40' y='33' width='90' height='28' rx='0'/><text class='c-yazi' x='85' y='51.5' font-size='13' text-anchor='middle'>K</text><rect class='c-cizgi' x='130' y='33' width='150' height='28' rx='0'/><text class='c-yazi' x='205' y='51.5' font-size='13' text-anchor='middle'>1006</text><rect class='c-cizgi' x='40' y='61' width='90' height='28' rx='0'/><text class='c-yazi' x='85' y='79.5' font-size='13' text-anchor='middle'>L</text><rect class='c-cizgi' x='130' y='61' width='150' height='28' rx='0'/><text class='c-yazi' x='205' y='79.5' font-size='13' text-anchor='middle'>1024</text><rect class='c-cizgi' x='40' y='89' width='90' height='28' rx='0'/><text class='c-yazi' x='85' y='107.5' font-size='13' text-anchor='middle'>M</text><rect class='c-cizgi' x='130' y='89' width='150' height='28' rx='0'/><text class='c-yazi' x='205' y='107.5' font-size='13' text-anchor='middle'>1015</text></svg>",
+   "sik": [
+    "K’den L’ye",
+    "K’den M’ye",
+    "M’den L’ye",
+    "L’den K’ye"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "K’nin basıncı en küçük; hava oradan çıkmaz, oraya gelir.",
+    "K alçak, M ondan yüksek; yön ters kurulmuş.",
+    "M’nin basıncı L’ninkinden küçüktür.",
+    null
+   ],
+   "ipucu": [
+    "Önce en büyük ve en küçük basıncı bul.",
+    "Rüzgâr büyükten küçüğe eser."
+   ],
+   "cozum": [
+    "L: 1024 en büyük, K: 1006 en küçük.",
+    "L’den K’ye esen yön yüksekten alçağadır; ötekiler alçaktan yükseğedir."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "mevsim-12",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Edirne’de yaşayan Baran, dört özel tarihte gündüz süresini ölçüyor. Ölçümler, birbirini izleyen tarihlerde ve grafikteki sırayla yapılmıştır.",
+   "kok": "Buna göre IV numaralı tarih hangisidir?",
+   "sekil": "<svg viewBox='0 0 320 184'><text class='c-yazi' x='6' y='16' font-size='12' text-anchor='start'>Gündüz süresi (saat)</text><line class='c-ince' x1='46' y1='160' x2='312' y2='160'/><text class='c-yazi' x='40' y='164' font-size='12' text-anchor='end'>0</text><line class='c-ince' x1='46' y1='129' x2='312' y2='129'/><text class='c-yazi' x='40' y='133' font-size='12' text-anchor='end'>4</text><line class='c-ince' x1='46' y1='98' x2='312' y2='98'/><text class='c-yazi' x='40' y='102' font-size='12' text-anchor='end'>8</text><line class='c-ince' x1='46' y1='67' x2='312' y2='67'/><text class='c-yazi' x='40' y='71' font-size='12' text-anchor='end'>12</text><line class='c-ince' x1='46' y1='36' x2='312' y2='36'/><text class='c-yazi' x='40' y='40' font-size='12' text-anchor='end'>16</text><line class='c-cizgi' x1='46' y1='30' x2='46' y2='160'/><line class='c-cizgi' x1='46' y1='160' x2='312' y2='160'/><text class='c-yazi' x='79.25' y='177' font-size='12' text-anchor='middle'>I</text><rect class='c-dolu' x='62.25' y='90.25' width='34' height='69.75' rx='0'/><text class='c-yazi' x='145.75' y='177' font-size='12' text-anchor='middle'>II</text><rect class='c-dolu' x='128.75' y='67' width='34' height='93' rx='0'/><text class='c-yazi' x='212.25' y='177' font-size='12' text-anchor='middle'>III</text><rect class='c-dolu' x='195.25' y='43.75' width='34' height='116.25' rx='0'/><text class='c-yazi' x='278.75' y='177' font-size='12' text-anchor='middle'>IV</text><rect class='c-dolu' x='261.75' y='67' width='34' height='93' rx='0'/></svg>",
+   "sik": [
+    "21 Mart",
+    "23 Eylül",
+    "21 Haziran",
+    "21 Aralık"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "21 Mart’ta da 12 saat ölçülür ama o, en kısa gündüzden hemen sonraki tarihtir: II.",
+    null,
+    "21 Haziran’da gündüz en uzundur: III.",
+    "21 Aralık’ta gündüz en kısadır: I."
+   ],
+   "ipucu": [
+    "En kısa ve en uzun gündüzü bul, tarihlerini yaz.",
+    "I 21 Aralık ise sırayla ilerle: Aralık, Mart, Haziran, …"
+   ],
+   "cozum": [
+    "I en kısa gündüz: 21 Aralık.",
+    "II: 21 Mart, III en uzun gündüz: 21 Haziran.",
+    "IV: 23 Eylül."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "mevsim-13",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Sivas’ta seracılık yapan Hatice Hanım, güneş panellerini ayarlanabilir ayaklara koyduruyor. Usta ona, “Panelleri yazın yatay konuma yaklaştırın, kışın ise dikleştirin; böylece daha çok enerji alırsınız.” diyor.",
+   "kok": "Bu önerinin bilimsel nedeni hangisidir?",
+   "sik": [
+    "Kışın Dünya Güneş’ten uzaklaştığı için panel Güneş’e yaklaştırılmalıdır.",
+    "Kışın ışınlar daha eğik geldiğinden panel dikleştirilince ışınları dike yakın alır.",
+    "Kışın Güneş daha az ışık yaydığı için panelin alanı büyütülmelidir.",
+    "Kışın Dünya’nın eksen eğikliği arttığı için panel de eğilmelidir."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Kışın Dünya aslında Güneş’e en yakın konumundadır; neden uzaklık değildir.",
+    null,
+    "Güneş’in yaydığı ışık mevsime göre değişmez; panelin alanı da değişmiyor.",
+    "Eksen eğikliği yıl boyunca aynı kalır."
+   ],
+   "ipucu": [
+    "Kışın öğle vakti Güneş gökyüzünde yüksekte mi, alçakta mı?",
+    "Panel yüzeyi ışınlara ne kadar dik olursa birim yüzeye o kadar çok enerji düşer."
+   ],
+   "cozum": [
+    "Kışın Güneş alçaktadır, ışınlar yere eğik gelir.",
+    "Panel dikleşince ışınlar panele daha dik düşer.",
+    "Birim yüzeye düşen enerji artar."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "mevsim-14",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Mersin’deki Aras, Avustralya’nın güneyinde yaşayan kuzeniyle görüntülü konuşuyor. Kuzeni, “Burada kış ortasındayız, hava erkenden kararıyor.” diyor.",
+   "kok": "Konuşma hangi tarihte yapılmış olabilir?",
+   "sik": [
+    "15 Ocak",
+    "15 Nisan",
+    "15 Kasım",
+    "15 Temmuz"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Ocakta güneyde yaz yaşanır; gündüzler uzun, hava sıcaktır.",
+    "Nisanda Avustralya’da sonbahar yaşanır, kış henüz başlamamıştır.",
+    "Kasımda Avustralya’da ilkbahar yaşanır ve gündüzler geceden uzundur.",
+    null
+   ],
+   "ipucu": [
+    "Avustralya hangi yarım kürededir?",
+    "Güneyde kış varsa Türkiye’de hangi mevsim vardır?"
+   ],
+   "cozum": [
+    "Avustralya güneydedir ve orada kış yaşanıyor.",
+    "Güneyde kış 21 Haziran ile 23 Eylül arasındadır.",
+    "Bu aralıktaki tarih 15 Temmuz’dur."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "mevsim-15",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Şekilde Dünya’nın Güneş çevresindeki dört konumu ve dolanma yönü gösterilmiştir. Her konumda eksenin üst ucu kuzeyi gösterir. Uzaklıklar ve büyüklükler gerçek ölçekte değildir.",
+   "kok": "Buna göre Türkiye için,\nI. Dünya K konumundayken en kısa gece yaşanır.\nII. Dünya M konumundayken ışınlar Yengeç Dönencesi’ne dik gelir.\nIII. Dünya L ve N konumlarındayken gece ile gündüz eşittir.\nyargılarından hangileri doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 214'><ellipse class='c-ince' cx='160' cy='104' rx='112' ry='60'/><circle class='c-dolu2' cx='160.0' cy='104.0' r='19'/><text class='c-yazi' x='160' y='108' font-size='12' text-anchor='middle'>Güneş</text><circle class='c-dolu' cx='48.0' cy='104.0' r='16'/><line class='c-cizgi' x1='33.3' y1='97.6' x2='62.7' y2='110.4'/><line class='c-cizgi' x1='39.7' y1='123.1' x2='56.3' y2='84.9'/><text class='c-yazi' x='48' y='142' font-size='12' text-anchor='middle'>K</text><circle class='c-dolu' cx='160.0' cy='164.0' r='16'/><line class='c-cizgi' x1='145.3' y1='157.6' x2='174.7' y2='170.4'/><line class='c-cizgi' x1='151.7' y1='183.1' x2='168.3' y2='144.9'/><text class='c-yazi' x='160' y='202' font-size='12' text-anchor='middle'>L</text><circle class='c-dolu' cx='272.0' cy='104.0' r='16'/><line class='c-cizgi' x1='257.3' y1='97.6' x2='286.7' y2='110.4'/><line class='c-cizgi' x1='263.7' y1='123.1' x2='280.3' y2='84.9'/><text class='c-yazi' x='272' y='142' font-size='12' text-anchor='middle'>M</text><circle class='c-dolu' cx='160.0' cy='44.0' r='16'/><line class='c-cizgi' x1='145.3' y1='37.6' x2='174.7' y2='50.4'/><line class='c-cizgi' x1='151.7' y1='63.1' x2='168.3' y2='24.9'/><text class='c-yazi' x='160' y='18' font-size='12' text-anchor='middle'>N</text><path class='c-vurgu' d='M76.0 146.0 L92.0 153.0 M87.7 147.5 L92.0 153.0 L85.0 153.6'/><path class='c-vurgu' d='M230.0 152.0 L246.0 145.0 M239.0 144.4 L246.0 145.0 L241.7 150.5'/><path class='c-vurgu' d='M245.0 62.0 L229.0 55.0 M233.3 60.5 L229.0 55.0 L236.0 54.4'/><path class='c-vurgu' d='M90.0 55.0 L74.0 62.0 M81.0 62.6 L74.0 62.0 L78.3 56.5'/></svg>",
+   "sik": [
+    "I ve III",
+    "Yalnız III",
+    "I ve II",
+    "II ve III"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "K’de eksenin kuzey ucu Güneş’e yatıktır; 21 Haziran olduğu için I de doğrudur.",
+    "M’de kuzey ucu Güneş’ten uzağa yatıktır; ışınlar Oğlak’a dik gelir.",
+    "M 21 Aralık’tır; II yanlıştır."
+   ],
+   "ipucu": [
+    "Eksenin üst ucu hangi konumda Güneş’e doğru yatık?",
+    "K 21 Haziran, M 21 Aralık. L ile N arada kalan tarihlerdir."
+   ],
+   "cozum": [
+    "K: üst uç Güneş’e yatık, 21 Haziran, en kısa gece. I doğru.",
+    "M: 21 Aralık, ışınlar Oğlak’a dik. II yanlış.",
+    "L ve N: 23 Eylül ve 21 Mart, eşitlik. III doğru."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "mevsim-16",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Selin özdeş lambalarla dört düzenek hazırlıyor. Lambaları eşit süre açık tutup kartonların sıcaklık artışını ölçecek.",
+   "kok": "Selin yalnız ışığın geliş açısının sıcaklık artışına etkisini araştırmak istiyor. Hangi iki düzeneği karşılaştırmalıdır?",
+   "sekil": "<svg viewBox='0 0 320 166'><rect class='c-dolu' x='10' y='5' width='74' height='44' rx='0'/><text class='c-yazi' x='47' y='31.5' font-size='13' text-anchor='middle'>Düzenek</text><rect class='c-dolu' x='84' y='5' width='66' height='44' rx='0'/><text class='c-yazi' x='117' y='23.5' font-size='13' text-anchor='middle'>Işığın</text><text class='c-yazi' x='117' y='39.5' font-size='13' text-anchor='middle'>açısı</text><rect class='c-dolu' x='150' y='5' width='84' height='44' rx='0'/><text class='c-yazi' x='192' y='23.5' font-size='13' text-anchor='middle'>Lambaya</text><text class='c-yazi' x='192' y='39.5' font-size='13' text-anchor='middle'>uzaklık</text><rect class='c-dolu' x='234' y='5' width='76' height='44' rx='0'/><text class='c-yazi' x='272' y='31.5' font-size='13' text-anchor='middle'>Karton</text><rect class='c-cizgi' x='10' y='49' width='74' height='28' rx='0'/><text class='c-yazi' x='47' y='67.5' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='84' y='49' width='66' height='28' rx='0'/><text class='c-yazi' x='117' y='67.5' font-size='13' text-anchor='middle'>90°</text><rect class='c-cizgi' x='150' y='49' width='84' height='28' rx='0'/><text class='c-yazi' x='192' y='67.5' font-size='13' text-anchor='middle'>30 cm</text><rect class='c-cizgi' x='234' y='49' width='76' height='28' rx='0'/><text class='c-yazi' x='272' y='67.5' font-size='13' text-anchor='middle'>siyah</text><rect class='c-cizgi' x='10' y='77' width='74' height='28' rx='0'/><text class='c-yazi' x='47' y='95.5' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='84' y='77' width='66' height='28' rx='0'/><text class='c-yazi' x='117' y='95.5' font-size='13' text-anchor='middle'>45°</text><rect class='c-cizgi' x='150' y='77' width='84' height='28' rx='0'/><text class='c-yazi' x='192' y='95.5' font-size='13' text-anchor='middle'>30 cm</text><rect class='c-cizgi' x='234' y='77' width='76' height='28' rx='0'/><text class='c-yazi' x='272' y='95.5' font-size='13' text-anchor='middle'>siyah</text><rect class='c-cizgi' x='10' y='105' width='74' height='28' rx='0'/><text class='c-yazi' x='47' y='123.5' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='84' y='105' width='66' height='28' rx='0'/><text class='c-yazi' x='117' y='123.5' font-size='13' text-anchor='middle'>90°</text><rect class='c-cizgi' x='150' y='105' width='84' height='28' rx='0'/><text class='c-yazi' x='192' y='123.5' font-size='13' text-anchor='middle'>50 cm</text><rect class='c-cizgi' x='234' y='105' width='76' height='28' rx='0'/><text class='c-yazi' x='272' y='123.5' font-size='13' text-anchor='middle'>siyah</text><rect class='c-cizgi' x='10' y='133' width='74' height='28' rx='0'/><text class='c-yazi' x='47' y='151.5' font-size='13' text-anchor='middle'>4</text><rect class='c-cizgi' x='84' y='133' width='66' height='28' rx='0'/><text class='c-yazi' x='117' y='151.5' font-size='13' text-anchor='middle'>45°</text><rect class='c-cizgi' x='150' y='133' width='84' height='28' rx='0'/><text class='c-yazi' x='192' y='151.5' font-size='13' text-anchor='middle'>30 cm</text><rect class='c-cizgi' x='234' y='133' width='76' height='28' rx='0'/><text class='c-yazi' x='272' y='151.5' font-size='13' text-anchor='middle'>beyaz</text></svg>",
+   "sik": [
+    "1 ve 3",
+    "2 ve 4",
+    "1 ve 2",
+    "3 ve 4"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Bu ikisinde açı aynı, uzaklık farklı; uzaklığın etkisi görülür.",
+    "Bu ikisinde açı aynı, renk farklı; rengin etkisi görülür.",
+    null,
+    "Bu ikisinde açı, uzaklık ve renk birlikte değişiyor; farkın nedeni anlaşılamaz."
+   ],
+   "ipucu": [
+    "Yalnız bir şey farklı, geri kalan her şey aynı olmalı.",
+    "Farklı olması gereken sütun: açı. Uzaklığı ve rengi aynı olan ikiliyi ara."
+   ],
+   "cozum": [
+    "Bağımsız değişken açı olmalı: 90° ve 45°.",
+    "Uzaklık ve renk aynı kalmalı.",
+    "1 ve 2 numaralı düzeneklerde yalnız açı farklıdır."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "mevsim-17",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Bir araştırma grubu, seçtiği dört yıl için atmosferdeki karbondioksit miktarını ve yeryüzünün ortalama sıcaklığını tabloya yazıyor. (Sayılar yuvarlanmıştır; ppm, milyonda bir demektir.)",
+   "kok": "Yalnız tablodaki bilgilere göre hangisi söylenebilir?",
+   "sekil": "<svg viewBox='0 0 320 166'><rect class='c-dolu' x='10' y='5' width='70' height='44' rx='0'/><text class='c-yazi' x='45' y='31.5' font-size='13' text-anchor='middle'>Yıl</text><rect class='c-dolu' x='80' y='5' width='115' height='44' rx='0'/><text class='c-yazi' x='137.5' y='23.5' font-size='13' text-anchor='middle'>Karbondioksit</text><text class='c-yazi' x='137.5' y='39.5' font-size='13' text-anchor='middle'>(ppm)</text><rect class='c-dolu' x='195' y='5' width='115' height='44' rx='0'/><text class='c-yazi' x='252.5' y='23.5' font-size='13' text-anchor='middle'>Ortalama</text><text class='c-yazi' x='252.5' y='39.5' font-size='13' text-anchor='middle'>sıcaklık (°C)</text><rect class='c-cizgi' x='10' y='49' width='70' height='28' rx='0'/><text class='c-yazi' x='45' y='67.5' font-size='13' text-anchor='middle'>1960</text><rect class='c-cizgi' x='80' y='49' width='115' height='28' rx='0'/><text class='c-yazi' x='137.5' y='67.5' font-size='13' text-anchor='middle'>320</text><rect class='c-cizgi' x='195' y='49' width='115' height='28' rx='0'/><text class='c-yazi' x='252.5' y='67.5' font-size='13' text-anchor='middle'>14,1</text><rect class='c-cizgi' x='10' y='77' width='70' height='28' rx='0'/><text class='c-yazi' x='45' y='95.5' font-size='13' text-anchor='middle'>1980</text><rect class='c-cizgi' x='80' y='77' width='115' height='28' rx='0'/><text class='c-yazi' x='137.5' y='95.5' font-size='13' text-anchor='middle'>340</text><rect class='c-cizgi' x='195' y='77' width='115' height='28' rx='0'/><text class='c-yazi' x='252.5' y='95.5' font-size='13' text-anchor='middle'>14,2</text><rect class='c-cizgi' x='10' y='105' width='70' height='28' rx='0'/><text class='c-yazi' x='45' y='123.5' font-size='13' text-anchor='middle'>2000</text><rect class='c-cizgi' x='80' y='105' width='115' height='28' rx='0'/><text class='c-yazi' x='137.5' y='123.5' font-size='13' text-anchor='middle'>370</text><rect class='c-cizgi' x='195' y='105' width='115' height='28' rx='0'/><text class='c-yazi' x='252.5' y='123.5' font-size='13' text-anchor='middle'>14,5</text><rect class='c-cizgi' x='10' y='133' width='70' height='28' rx='0'/><text class='c-yazi' x='45' y='151.5' font-size='13' text-anchor='middle'>2020</text><rect class='c-cizgi' x='80' y='133' width='115' height='28' rx='0'/><text class='c-yazi' x='137.5' y='151.5' font-size='13' text-anchor='middle'>415</text><rect class='c-cizgi' x='195' y='133' width='115' height='28' rx='0'/><text class='c-yazi' x='252.5' y='151.5' font-size='13' text-anchor='middle'>15,0</text></svg>",
+   "sik": [
+    "Her yıl bir önceki yıldan daha sıcak geçmiştir.",
+    "Sıcaklık her yirmi yılda aynı miktarda artmıştır.",
+    "Karbondioksit miktarı artarken ortalama sıcaklık da artmıştır.",
+    "2040 yılında ortalama sıcaklık 15,1 °C olacaktır."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Tabloda yalnız dört yıl var; aradaki yıllar bilinmiyor.",
+    "Artışlar 0,1, 0,3 ve 0,5 °C; eşit değil.",
+    null,
+    "Tablo geleceği vermez; bu bir tahmin olur."
+   ],
+   "ipucu": [
+    "Her cümle için “Tabloda bunu gösteren sayı var mı?” diye sor.",
+    "Aradaki farkları hesapla: 14,1 → 14,2 → 14,5 → 15,0."
+   ],
+   "cozum": [
+    "Karbondioksit: 320, 340, 370, 415; artıyor.",
+    "Sıcaklık: 14,1, 14,2, 14,5, 15,0; artıyor.",
+    "İkisinin aynı dönemde birlikte arttığı söylenebilir."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "mevsim-18",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "Şekilde Dünya’nın bir tarihte Güneş ışınlarını alışı gösterilmiştir. Eksenin üst ucu kuzeyi gösterir. Bu tarih hangisidir?",
+   "sekil": "<svg viewBox='0 0 320 176'><path class='c-dolu2' d='M140 26 A60 60 0 0 0 140 146 Z'/><path class='c-dolu' d='M140 26 A60 60 0 0 1 140 146 Z'/><line class='c-cizgi' x1='99' y1='42.2' x2='200' y2='86'/><line class='c-cizgi' x1='80' y1='86' x2='181' y2='129.8'/><line class='c-vurgu' x1='85' y1='62.1' x2='195' y2='109.9'/><line class='c-cizgi' x1='109' y1='157.6' x2='171' y2='14.4'/><path class='c-vurgu' d='M12.0 42.0 L96.2 42.0 M90.1 38.6 L96.2 42.0 L90.1 45.4'/><path class='c-vurgu' d='M12.0 64.0 L81.2 64.0 M75.0 60.6 L81.2 64.0 L75.0 67.4'/><path class='c-vurgu' d='M12.0 86.0 L77.0 86.0 M70.9 82.6 L77.0 86.0 L70.9 89.4'/><path class='c-vurgu' d='M12.0 108.0 L81.2 108.0 M75.0 104.6 L81.2 108.0 L75.0 111.4'/><path class='c-vurgu' d='M12.0 130.0 L96.2 130.0 M90.1 126.6 L96.2 130.0 L90.1 133.4'/><text class='c-yazi' x='201.044' y='113.877' font-size='12' text-anchor='start'>Ekvator</text><text class='c-yazi' x='8' y='170' font-size='12' text-anchor='start'>Güneş ışınları</text></svg>",
+   "sik": [
+    "21 Aralık",
+    "21 Haziran",
+    "21 Mart",
+    "23 Eylül"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "21 Haziran’da eksenin kuzey ucu Güneş’e doğru yatık olurdu.",
+    "21 Mart’ta ışınlar Ekvator’a dik gelir.",
+    "23 Eylül’de iki yarım küre Güneş’e eşit derecede dönüktür."
+   ],
+   "ipucu": [
+    "Eksenin üst ucu Güneş’e doğru mu, Güneş’ten uzağa mı yatık?",
+    "Üst uç uzağa yatıksa kuzeyde kış başlar."
+   ],
+   "cozum": [
+    "Güneş solda, kuzey ucu sağa yatık: kuzey Güneş’ten uzak.",
+    "Kuzeyde kış, güneyde yaz başlar: 21 Aralık."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "mevsim-19",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "Hangi eşleştirme doğrudur?",
+   "sik": [
+    "Klimatolog: Yarın sabahki don olayını tahmin eder.",
+    "Meteorolog: Bölgenin ikliminin yüz yılda nasıl değiştiğini araştırır.",
+    "Meteorolog: Bir bölgedeki depremleri önceden haber verir.",
+    "Klimatolog: Bir bölgenin 35 yıllık yağış ortalamasını inceler."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Kısa süreli tahminler meteorologların işidir.",
+    "Uzun yılların değişimi iklim bilimcinin alanıdır.",
+    "Deprem hava olayı değildir; meteorolojinin konusu değildir.",
+    null
+   ],
+   "ipucu": [
+    "Klimatolog iklim, meteorolog hava olaylarıyla uğraşır.",
+    "İklim için uzun yıllar gerekir."
+   ],
+   "cozum": [
+    "İklim bilimci (klimatolog) uzun yılların ortalamasıyla çalışır.",
+    "35 yıllık yağış ortalaması iklim bilgisidir."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "mevsim-20",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Şanlıurfa’daki eski bir evin güneye bakan penceresinin üstünde geniş bir saçak var. Yazın öğle vakti saçak pencereyi tamamen gölgeliyor. Kışın öğle vakti ise güneş ışığı odanın içine kadar giriyor.",
+   "kok": "Bu gözlemin nedeni hangisidir?",
+   "sik": [
+    "Yazın Dünya’nın Güneş’e daha yakın olması",
+    "Yazın öğle vakti ışınların kışa göre daha dik gelmesi",
+    "Kışın Dünya’nın dönme hızının azalması",
+    "Yazın gündüzlerin kısa olması"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Dünya yazın Güneş’e yakın değildir; en yakın olduğu günler ocak başıdır.",
+    null,
+    "Dönme hızı mevsime göre değişmez, 1 gün hep yaklaşık 24 saattir.",
+    "Kuzeyde yazın gündüzler uzundur; saçak gölgesini belirleyen ise ışığın açısıdır."
+   ],
+   "ipucu": [
+    "Güneş yüksekteyken saçağın gölgesi nereye düşer?",
+    "Yaz: ışık yukarıdan. Kış: ışık yandan. Hangisi pencereye girer?"
+   ],
+   "cozum": [
+    "Yazın öğle vakti Güneş yüksektedir; saçak ışığı keser.",
+    "Kışın Güneş alçaktadır; eğik ışık saçağın altından geçip içeri girer."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "mevsim-21",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Bir köy okulunun duvar gazetesi için dört not yazılmıştır:\nI. Bugün öğleden sonra fırtına çıktı.\nII. İlçenin yıllık yağışının otuz yıllık ortalaması 600 mm’dir.\nIII. Bu hafta sıcaklık 5 °C düştü.\nIV. Bölgemizde kışlar genellikle ılık ve yağışlı geçer.",
+   "kok": "Bu notlardan kaç tanesi iklimle ilgilidir?",
+   "sik": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "“Yıllık yağışın otuz yıllık ortalaması” ile “kışlar ılık geçer” notlarının ikisi de uzun süreyi anlatır.",
+    null,
+    "“Bu hafta” ile başlayan not kısa sürelidir; iklim sayılmaz.",
+    "Fırtına ve bu haftanın sıcaklığı hava olayıdır."
+   ],
+   "ipucu": [
+    "Her not için sor: günler mi, uzun yıllar mı?",
+    "“Bugün” ve “bu hafta” geçenleri ele."
+   ],
+   "cozum": [
+    "I: bugün, hava olayı. II: otuz yıl, iklim.",
+    "III: bu hafta, hava olayı. IV: kışlar genellikle, iklim.",
+    "İklimle ilgili 2 not vardır."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "mevsim-22",
+   "rol": "kanit7",
+   "basamak": 4,
+   "metin": "K, L ve M şehirlerinde 21 Haziran’da ölçülen yaklaşık gündüz süreleri grafikte verilmiştir.",
+   "kok": "Buna göre,\nI. K şehri Kuzey Yarım Küre’dedir.\nII. M şehrinde bu tarihte kış başlar.\nIII. Altı ay sonra, 21 Aralık’ta L şehrinde gündüz 15 saat sürer.\nyargılarından hangileri doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 184'><text class='c-yazi' x='6' y='16' font-size='12' text-anchor='start'>Gündüz süresi (saat)</text><line class='c-ince' x1='46' y1='160' x2='312' y2='160'/><text class='c-yazi' x='40' y='164' font-size='12' text-anchor='end'>0</text><line class='c-ince' x1='46' y1='129' x2='312' y2='129'/><text class='c-yazi' x='40' y='133' font-size='12' text-anchor='end'>4</text><line class='c-ince' x1='46' y1='98' x2='312' y2='98'/><text class='c-yazi' x='40' y='102' font-size='12' text-anchor='end'>8</text><line class='c-ince' x1='46' y1='67' x2='312' y2='67'/><text class='c-yazi' x='40' y='71' font-size='12' text-anchor='end'>12</text><line class='c-ince' x1='46' y1='36' x2='312' y2='36'/><text class='c-yazi' x='40' y='40' font-size='12' text-anchor='end'>16</text><line class='c-cizgi' x1='46' y1='30' x2='46' y2='160'/><line class='c-cizgi' x1='46' y1='160' x2='312' y2='160'/><text class='c-yazi' x='90.3333' y='177' font-size='12' text-anchor='middle'>K</text><rect class='c-dolu' x='73.3333' y='43.75' width='34' height='116.25' rx='0'/><text class='c-yazi' x='179' y='177' font-size='12' text-anchor='middle'>L</text><rect class='c-dolu' x='162' y='67' width='34' height='93' rx='0'/><text class='c-yazi' x='267.667' y='177' font-size='12' text-anchor='middle'>M</text><rect class='c-dolu' x='250.667' y='90.25' width='34' height='69.75' rx='0'/></svg>",
+   "sik": [
+    "Yalnız I",
+    "I ve III",
+    "II ve III",
+    "I ve II"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "M’de gündüz 9 saat, gece 15 saattir; o yarım kürede kış başlar, II de doğrudur.",
+    "L Ekvator’dadır; orada gündüz yıl boyunca yaklaşık 12 saattir.",
+    "III yanlıştır, I ise doğrudur: 21 Haziran’da kuzeyde gündüz uzundur.",
+    null
+   ],
+   "ipucu": [
+    "21 Haziran’da gündüzün geceden uzun olduğu yarım küre hangisidir?",
+    "L’de gündüz 12 saat. Yılın en uç tarihinde bile eşitse bu yer nerededir?"
+   ],
+   "cozum": [
+    "21 Haziran’da kuzeyde gündüz uzundur: K kuzeydedir. I doğru.",
+    "M’de gündüz kısa: güneydedir, kış başlar. II doğru.",
+    "21 Haziran’da bile 12 saat olan L Ekvator’dadır; gündüz hep 12 saat kadardır. III yanlış."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "mevsim-23",
+   "rol": "kanit21",
+   "basamak": 2,
+   "kok": "Dünya’nın dönme ekseni eğik olmasaydı hangisi gerçekleşirdi?",
+   "sik": [
+    "Işınlar yıl boyunca öğle vakti Ekvator’a dik gelirdi.",
+    "Gece ile gündüz oluşmazdı.",
+    "Dünya’nın her yeri aynı sıcaklıkta olurdu.",
+    "Türkiye’de yıl boyunca yaz yaşanırdı."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Gece ile gündüz dönmeden kaynaklanır; Dünya dönmeye devam ederdi.",
+    "Dünya yuvarlak olduğu için Ekvator yine sıcak, kutuplar yine soğuk olurdu.",
+    "Işığın açısı değişmezdi ama Türkiye’ye yine dik gelmezdi; sürekli yaz olmazdı."
+   ],
+   "ipucu": [
+    "Eksen dik durursa Güneş’e hiçbir yarım küre daha fazla dönük olmaz.",
+    "21 Mart’taki durumun yıl boyu sürdüğünü düşün."
+   ],
+   "cozum": [
+    "Eksen dik olsaydı yıl boyunca 21 Mart’taki gibi olurdu.",
+    "Işınlar hep Ekvator’a dik gelirdi."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "mevsim-24",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Balıkçı Halil Bey, yaz günü kıyıda karanın ve deniz yüzeyinin sıcaklığını ölçüp not ediyor.",
+   "kok": "Buna göre saat 14.00’te rüzgârın yönü ve nedeni hangisidir?",
+   "sekil": "<svg viewBox='0 0 320 94'><rect class='c-dolu' x='20' y='5' width='80' height='28' rx='0'/><text class='c-yazi' x='60' y='23.5' font-size='13' text-anchor='middle'>Saat</text><rect class='c-dolu' x='100' y='5' width='100' height='28' rx='0'/><text class='c-yazi' x='150' y='23.5' font-size='13' text-anchor='middle'>Kara (°C)</text><rect class='c-dolu' x='200' y='5' width='100' height='28' rx='0'/><text class='c-yazi' x='250' y='23.5' font-size='13' text-anchor='middle'>Deniz (°C)</text><rect class='c-cizgi' x='20' y='33' width='80' height='28' rx='0'/><text class='c-yazi' x='60' y='51.5' font-size='13' text-anchor='middle'>06.00</text><rect class='c-cizgi' x='100' y='33' width='100' height='28' rx='0'/><text class='c-yazi' x='150' y='51.5' font-size='13' text-anchor='middle'>19</text><rect class='c-cizgi' x='200' y='33' width='100' height='28' rx='0'/><text class='c-yazi' x='250' y='51.5' font-size='13' text-anchor='middle'>24</text><rect class='c-cizgi' x='20' y='61' width='80' height='28' rx='0'/><text class='c-yazi' x='60' y='79.5' font-size='13' text-anchor='middle'>14.00</text><rect class='c-cizgi' x='100' y='61' width='100' height='28' rx='0'/><text class='c-yazi' x='150' y='79.5' font-size='13' text-anchor='middle'>34</text><rect class='c-cizgi' x='200' y='61' width='100' height='28' rx='0'/><text class='c-yazi' x='250' y='79.5' font-size='13' text-anchor='middle'>25</text></svg>",
+   "sik": [
+    "Karadan denize; karada yüksek basınç oluşur.",
+    "Denizden karaya; denizde alçak basınç oluşur.",
+    "Denizden karaya; karada alçak basınç oluşur.",
+    "Karadan denize; denizde alçak basınç oluşur."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Kara daha sıcak; ısınan hava yükselir, orada basınç alçalır.",
+    "Yön doğru ama serin olan denizde basınç yüksektir.",
+    null,
+    "Deniz karadan serindir; orada hava alçalır, basınç yüksek olur."
+   ],
+   "ipucu": [
+    "14.00 satırında hangisi daha sıcak?",
+    "Sıcak yerde hava yükselir, basınç düşer. Rüzgâr basıncı düşük yere eser."
+   ],
+   "cozum": [
+    "14.00’te kara 34 °C, deniz 25 °C.",
+    "Karada ısınan hava yükselir: alçak basınç.",
+    "Rüzgâr yüksek basınçlı denizden karaya eser."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "mevsim-25",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Denize kıyısı olan bir ilçede yazlar gittikçe sıcak geçiyor, şiddetli yağışlar sıklaşıyor. İlçedeki otobüsler dizel yakıtla çalışıyor.",
+   "kok": "Belediye, küresel iklim değişikliğiyle mücadele için yalnız **bir** projeyi seçecektir. Karbondioksit salımını doğrudan azaltan proje hangisidir?",
+   "sik": [
+    "Kıyıya deniz yükselmesine karşı duvar yapmak",
+    "Yol kenarlarına yağmur suyu kanalı açmak",
+    "Otobüsleri rüzgâr enerjisiyle üretilen elektrikle çalıştırmak",
+    "Durakların çatısını daha geniş yapmak"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Bu, sonucun zararından korur; salınan gazı azaltmaz.",
+    "Sele karşı işe yarar ama karbondioksit salımını etkilemez.",
+    null,
+    "İnsanları güneşten korur; yakılan yakıt aynı kalır."
+   ],
+   "ipucu": [
+    "Karbondioksit nereden çıkıyordu?",
+    "Hangi projede daha az yakıt yakılır?"
+   ],
+   "cozum": [
+    "Dizel otobüsler fosil yakıt yakar.",
+    "Rüzgâr santrali çalışırken yakıt yakmaz; otobüslerin karbondioksit salımı azalır."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "mevsim-26",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Bir şehirde her ayın 21’inde, öğle vakti yatay bir yüzeyin birim alanına düşen enerji ölçülüyor. Hava bütün ölçümlerde açıktır. Yatay eksen ayların numarasını gösterir.",
+   "kok": "Bu şehir için hangisi doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 202'><text class='c-yazi' x='6' y='16' font-size='12' text-anchor='start'>Enerji (birim)</text><line class='c-ince' x1='46' y1='160' x2='312' y2='160'/><text class='c-yazi' x='40' y='164' font-size='12' text-anchor='end'>0</text><line class='c-ince' x1='46' y1='139.333' x2='312' y2='139.333'/><text class='c-yazi' x='40' y='143.333' font-size='12' text-anchor='end'>20</text><line class='c-ince' x1='46' y1='118.667' x2='312' y2='118.667'/><text class='c-yazi' x='40' y='122.667' font-size='12' text-anchor='end'>40</text><line class='c-ince' x1='46' y1='98' x2='312' y2='98'/><text class='c-yazi' x='40' y='102' font-size='12' text-anchor='end'>60</text><line class='c-ince' x1='46' y1='77.3333' x2='312' y2='77.3333'/><text class='c-yazi' x='40' y='81.3333' font-size='12' text-anchor='end'>80</text><line class='c-ince' x1='46' y1='56.6667' x2='312' y2='56.6667'/><text class='c-yazi' x='40' y='60.6667' font-size='12' text-anchor='end'>100</text><line class='c-ince' x1='46' y1='36' x2='312' y2='36'/><text class='c-yazi' x='40' y='40' font-size='12' text-anchor='end'>120</text><line class='c-cizgi' x1='46' y1='30' x2='46' y2='160'/><line class='c-cizgi' x1='46' y1='160' x2='312' y2='160'/><text class='c-yazi' x='57.0833' y='177' font-size='12' text-anchor='middle'>1</text><text class='c-yazi' x='79.25' y='177' font-size='12' text-anchor='middle'>2</text><text class='c-yazi' x='101.417' y='177' font-size='12' text-anchor='middle'>3</text><text class='c-yazi' x='123.583' y='177' font-size='12' text-anchor='middle'>4</text><text class='c-yazi' x='145.75' y='177' font-size='12' text-anchor='middle'>5</text><text class='c-yazi' x='167.917' y='177' font-size='12' text-anchor='middle'>6</text><text class='c-yazi' x='190.083' y='177' font-size='12' text-anchor='middle'>7</text><text class='c-yazi' x='212.25' y='177' font-size='12' text-anchor='middle'>8</text><text class='c-yazi' x='234.417' y='177' font-size='12' text-anchor='middle'>9</text><text class='c-yazi' x='256.583' y='177' font-size='12' text-anchor='middle'>10</text><text class='c-yazi' x='278.75' y='177' font-size='12' text-anchor='middle'>11</text><text class='c-yazi' x='300.917' y='177' font-size='12' text-anchor='middle'>12</text><polyline class='c-vurgu' points='57.1,58.7 79.2,69.1 101.4,82.5 123.6,98.0 145.8,110.4 167.9,116.6 190.1,112.5 212.2,100.1 234.4,84.6 256.6,70.1 278.8,59.8 300.9,54.6'/><circle class='c-dolu' cx='57.1' cy='58.7' r='4'/><circle class='c-dolu' cx='79.2' cy='69.1' r='4'/><circle class='c-dolu' cx='101.4' cy='82.5' r='4'/><circle class='c-dolu' cx='123.6' cy='98.0' r='4'/><circle class='c-dolu' cx='145.8' cy='110.4' r='4'/><circle class='c-dolu' cx='167.9' cy='116.6' r='4'/><circle class='c-dolu' cx='190.1' cy='112.5' r='4'/><circle class='c-dolu' cx='212.2' cy='100.1' r='4'/><circle class='c-dolu' cx='234.4' cy='84.6' r='4'/><circle class='c-dolu' cx='256.6' cy='70.1' r='4'/><circle class='c-dolu' cx='278.8' cy='59.8' r='4'/><circle class='c-dolu' cx='300.9' cy='54.6' r='4'/><text class='c-yazi' x='180' y='195' font-size='12' text-anchor='middle'>Ay</text></svg>",
+   "sik": [
+    "Güney Yarım Küre’dedir ve en uzun gecesi 6. aydadır.",
+    "Kuzey Yarım Küre’dedir ve en uzun gecesi 12. aydadır.",
+    "Güney Yarım Küre’dedir ve en uzun gecesi 12. aydadır.",
+    "Ekvator üzerindedir ve gece ile gündüz hep eşittir."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Kuzeyde enerji 6. ayda en çok olurdu; grafikte tersi görülüyor.",
+    "12. ayda enerji en çok: orada yaz başlar, en uzun gündüz yaşanır.",
+    "Ekvator’da en yüksek değerler 3. ve 9. ay dolayında görülürdü; burada tek tepe 12. aydadır."
+   ],
+   "ipucu": [
+    "Enerji hangi ayda en çok, hangi ayda en az?",
+    "6. ayda en az enerji alan yarım küreyi bul. En uzun gece kışın başladığı gündedir."
+   ],
+   "cozum": [
+    "En çok enerji 12. ayda: ışınlar o sırada güneye dik gelir.",
+    "Şehir Güney Yarım Küre’dedir.",
+    "6. ayda kış başlar: en uzun gece 21 Haziran’dadır."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "mevsim-27",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Kars’ta yaşayan Zeynep, aynı yıl içinde sırayla üç özel tarihte Güneş’in doğuş ve batış saatlerini not ediyor. (Saatler yuvarlanmıştır.)",
+   "kok": "II ile III numaralı tarihler arasındaki dönem için hangisi doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 122'><rect class='c-dolu' x='30' y='5' width='80' height='28' rx='0'/><text class='c-yazi' x='70' y='23.5' font-size='13' text-anchor='middle'>Tarih</text><rect class='c-dolu' x='110' y='5' width='90' height='28' rx='0'/><text class='c-yazi' x='155' y='23.5' font-size='13' text-anchor='middle'>Doğuş</text><rect class='c-dolu' x='200' y='5' width='90' height='28' rx='0'/><text class='c-yazi' x='245' y='23.5' font-size='13' text-anchor='middle'>Batış</text><rect class='c-cizgi' x='30' y='33' width='80' height='28' rx='0'/><text class='c-yazi' x='70' y='51.5' font-size='13' text-anchor='middle'>I</text><rect class='c-cizgi' x='110' y='33' width='90' height='28' rx='0'/><text class='c-yazi' x='155' y='51.5' font-size='13' text-anchor='middle'>05.00</text><rect class='c-cizgi' x='200' y='33' width='90' height='28' rx='0'/><text class='c-yazi' x='245' y='51.5' font-size='13' text-anchor='middle'>20.00</text><rect class='c-cizgi' x='30' y='61' width='80' height='28' rx='0'/><text class='c-yazi' x='70' y='79.5' font-size='13' text-anchor='middle'>II</text><rect class='c-cizgi' x='110' y='61' width='90' height='28' rx='0'/><text class='c-yazi' x='155' y='79.5' font-size='13' text-anchor='middle'>06.00</text><rect class='c-cizgi' x='200' y='61' width='90' height='28' rx='0'/><text class='c-yazi' x='245' y='79.5' font-size='13' text-anchor='middle'>18.00</text><rect class='c-cizgi' x='30' y='89' width='80' height='28' rx='0'/><text class='c-yazi' x='70' y='107.5' font-size='13' text-anchor='middle'>III</text><rect class='c-cizgi' x='110' y='89' width='90' height='28' rx='0'/><text class='c-yazi' x='155' y='107.5' font-size='13' text-anchor='middle'>07.30</text><rect class='c-cizgi' x='200' y='89' width='90' height='28' rx='0'/><text class='c-yazi' x='245' y='107.5' font-size='13' text-anchor='middle'>16.30</text></svg>",
+   "sik": [
+    "Kars’ta gündüzler gecelerden uzundur.",
+    "Kars’ta birim yüzeye düşen enerji artar.",
+    "Güney Yarım Küre’de kış mevsimi yaşanır.",
+    "Öğle vakti ışınlar Kars’a gün geçtikçe daha eğik gelir."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "II’de eşitlik var; sonra geceler uzadığı için geceler gündüzleri geçer.",
+    "Işınlar eğildikçe enerji geniş alana yayılır; birim yüzeye düşen azalır.",
+    "Bu dönemde Kars’ta sonbahar, güneyde ilkbahar yaşanır.",
+    null
+   ],
+   "ipucu": [
+    "Batıştan doğuşu çıkar, üç gündüz süresini bul.",
+    "Süreler 15, 12 ve 9 saat. Kayıtlar aynı yıl içinde sırayla tutulduğuna göre tarihler hangileri?"
+   ],
+   "cozum": [
+    "I: 20.00 − 05.00 = 15 saat, 21 Haziran.",
+    "II: 12 saat ve I’den sonra: 23 Eylül. III: 9 saat, 21 Aralık.",
+    "23 Eylül’den 21 Aralık’a ışınlar gittikçe eğik gelir."
+   ],
+   "sure": 120
+  }
+ ]
+}

@@ -1,0 +1,1249 @@
+{
+ "konu": "mutasyon",
+ "parca": [
+  {
+   "bolum": "Mutasyon",
+   "baslik": "Defteri kopyalarken bir harf kayarsa",
+   "adim": [
+    {
+     "yaz": "Bir defteri elinle kopyaladığını düşün. Yüzlerce sayfada bir harf yanlış yazılabilir: “kaz” yerine “kız”. Anlam değişir."
+    },
+    {
+     "yaz": "DNA da canlının bilgi defteridir. Dört harfi vardı: A, T, G, C. Bilgiyi bu harflerin **sırası** taşır."
+    },
+    {
+     "yaz": "DNA’nın dizilişinde bir harf değişebilir, eksilebilir ya da fazladan eklenebilir.",
+     "sekil": "<svg viewBox='0 0 320 143'><rect class='c-dolu' x='35' y='4' width='110' height='27' rx='0'/><text class='c-yazi' x='90' y='22' font-size='13' text-anchor='middle'>Durum</text><rect class='c-dolu' x='145' y='4' width='140' height='27' rx='0'/><text class='c-yazi' x='215' y='22' font-size='13' text-anchor='middle'>Zincir</text><rect class='c-cizgi' x='35' y='31' width='110' height='27' rx='0'/><text class='c-yazi' x='90' y='49' font-size='13' text-anchor='middle'>başta</text><rect class='c-cizgi' x='145' y='31' width='140' height='27' rx='0'/><text class='c-yazi' x='215' y='49' font-size='13' text-anchor='middle'>A T G C A</text><rect class='c-cizgi' x='35' y='58' width='110' height='27' rx='0'/><text class='c-yazi' x='90' y='76' font-size='13' text-anchor='middle'>harf değişti</text><rect class='c-cizgi' x='145' y='58' width='140' height='27' rx='0'/><text class='c-yazi' x='215' y='76' font-size='13' text-anchor='middle'>A T C C A</text><rect class='c-cizgi' x='35' y='85' width='110' height='27' rx='0'/><text class='c-yazi' x='90' y='103' font-size='13' text-anchor='middle'>harf eksildi</text><rect class='c-cizgi' x='145' y='85' width='140' height='27' rx='0'/><text class='c-yazi' x='215' y='103' font-size='13' text-anchor='middle'>A T C A</text><rect class='c-cizgi' x='35' y='112' width='110' height='27' rx='0'/><text class='c-yazi' x='90' y='130' font-size='13' text-anchor='middle'>harf eklendi</text><rect class='c-cizgi' x='145' y='112' width='140' height='27' rx='0'/><text class='c-yazi' x='215' y='130' font-size='13' text-anchor='middle'>A T G G C A</text></svg>"
+    },
+    {
+     "yaz": "DNA’nın dizilişinde ya da kromozomların sayısında veya yapısında olan bu değişikliklere **mutasyon** denir."
+    },
+    {
+     "yaz": "Birlikte bakalım: eski T G G A, yeni T G C A",
+     "satir": [
+      "harfleri sırayla karşılaştır",
+      "3. harf G iken C olmuş",
+      "diziliş değişmiş: mutasyon"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Mutasyon neyin değişmesidir?",
+    "sik": [
+     "saçın kesilmesi gibi görünüşün",
+     "DNA’nın dizilişinin",
+     "yaşanan yerin"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Saç kesilince DNA aynı kalır.",
+     null,
+     "Taşınmak DNA’nın harflerini değiştirmez."
+    ],
+    "evet": "Evet: değişen, bilginin kendisidir."
+   },
+   "yine": [
+    {
+     "yaz": "Yemek tarifinde “1 kaşık tuz” yerine “1 bardak tuz” yazılmış. Mutfak aynı, aşçı aynı. Değişen, tarifin yazısı."
+    }
+   ],
+   "soru2": {
+    "kok": "Eski zincir A A G T, yeni zincir A A G C. Ne olmuştur?",
+    "sik": [
+     "Son harf değişmiş, bu mutasyondur.",
+     "Hiçbir şey değişmemiş.",
+     "DNA yok olmuştur."
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Harfleri tek tek karşılaştır. Sonuncuya bak.",
+     "Zincir yerinde duruyor. Yalnız bir harfi farklı."
+    ],
+    "evet": "Evet: T yerine C gelmiş."
+   }
+  },
+  {
+   "bolum": "Mutasyon",
+   "baslik": "Mutasyona ne yol açar?",
+   "adim": [
+    {
+     "yaz": "Mutasyon bazen kendiliğinden, DNA kopyalanırken olur. Bazı etkenler ise mutasyon olasılığını artırır."
+    },
+    {
+     "yaz": "En bilinen etken **radyasyondur**. Röntgen ışınları ve Güneş’ten gelen morötesi ışınlar buna örnektir."
+    },
+    {
+     "yaz": "Bazı zararlı **kimyasal maddeler** de DNA’yı bozabilir. Sigara dumanında böyle maddeler vardır.",
+     "sekil": "<svg viewBox='0 0 320 116'><rect class='c-dolu' x='5' y='4' width='130' height='27' rx='0'/><text class='c-yazi' x='70' y='22' font-size='12' text-anchor='middle'>Etken</text><rect class='c-dolu' x='135' y='4' width='180' height='27' rx='0'/><text class='c-yazi' x='225' y='22' font-size='12' text-anchor='middle'>Örnek</text><rect class='c-cizgi' x='5' y='31' width='130' height='27' rx='0'/><text class='c-yazi' x='70' y='49' font-size='12' text-anchor='middle'>ışınlar (radyasyon)</text><rect class='c-cizgi' x='135' y='31' width='180' height='27' rx='0'/><text class='c-yazi' x='225' y='49' font-size='12' text-anchor='middle'>röntgen, morötesi ışın</text><rect class='c-cizgi' x='5' y='58' width='130' height='27' rx='0'/><text class='c-yazi' x='70' y='76' font-size='12' text-anchor='middle'>kimyasallar</text><rect class='c-cizgi' x='135' y='58' width='180' height='27' rx='0'/><text class='c-yazi' x='225' y='76' font-size='12' text-anchor='middle'>sigara dumanındaki maddeler</text><rect class='c-cizgi' x='5' y='85' width='130' height='27' rx='0'/><text class='c-yazi' x='70' y='103' font-size='12' text-anchor='middle'>kopyalama hatası</text><rect class='c-cizgi' x='135' y='85' width='180' height='27' rx='0'/><text class='c-yazi' x='225' y='103' font-size='12' text-anchor='middle'>kendiliğinden olabilir</text></svg>"
+    },
+    {
+     "yaz": "Bu yüzden röntgen çekilirken kurşun önlük kullanılabilir. Yaz öğlesinde uzun süre güneşte kalınmaması istenir."
+    },
+    {
+     "yaz": "“Olasılığı artırır” ne demek?",
+     "satir": [
+      "her güneşe çıkanda mutasyon olur: yanlış",
+      "uzun ve sık kalınca olasılık artar: doğru"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Hangisi mutasyon olasılığını artırır?",
+    "sik": [
+     "yürüyüş yapmak",
+     "su içmek",
+     "uzun süre radyasyon almak"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Yürüyüş DNA’nın dizilişini bozmaz.",
+     "Su DNA’nın dizilişini bozmaz.",
+     null
+    ],
+    "evet": "Evet: radyasyon DNA’yı bozabilir."
+   },
+   "yine": [
+    {
+     "yaz": "Defteri yağmurda taşırsan harflerin bozulma olasılığı artar. Radyasyon da DNA defteri için yağmur gibidir."
+    }
+   ],
+   "soru2": {
+    "kok": "Güneşte uzun süre korunmasız kalmak neden zararlıdır?",
+    "sik": [
+     "Kromozom sayısını hep iki katına çıkarır.",
+     "Morötesi ışınlar DNA’ya zarar verebilir.",
+     "Kan grubunu değiştirir."
+    ],
+    "dogru": 1,
+    "neden": [
+     "Böyle kesin bir etki yoktur.",
+     null,
+     "Kan grubu güneşle değişmez."
+    ],
+    "evet": "Evet: ışın DNA’yı bozabilir."
+   }
+  },
+  {
+   "bolum": "Mutasyon",
+   "baslik": "Her mutasyon kötü müdür?",
+   "adim": [
+    {
+     "yaz": "Bir harf değişince anlam bozulabilir. Bazen de hiç fark edilmez. Çok seyrek olarak işe bile yarar."
+    },
+    {
+     "yaz": "Mutasyonların bir bölümü **zararlıdır**: orak hücreli anemi hastalığı bir gen mutasyonundan doğar."
+    },
+    {
+     "yaz": "Bazıları canlıyı etkilemez. Bazıları da yaşadığı ortamda canlıya **yarar** sağlayabilir.",
+     "sekil": "<svg viewBox='0 0 320 161'><rect class='c-dolu' x='15' y='4' width='150' height='27' rx='0'/><text class='c-yazi' x='90' y='22' font-size='13' text-anchor='middle'>Mutasyon</text><rect class='c-dolu' x='165' y='4' width='140' height='27' rx='0'/><text class='c-yazi' x='235' y='22' font-size='13' text-anchor='middle'>Sonuç</text><rect class='c-cizgi' x='15' y='31' width='150' height='42' rx='0'/><text class='c-yazi' x='90' y='49' font-size='13' text-anchor='middle'>kan hücresinin</text><text class='c-yazi' x='90' y='64' font-size='13' text-anchor='middle'>şeklini bozan</text><rect class='c-cizgi' x='165' y='31' width='140' height='42' rx='0'/><text class='c-yazi' x='235' y='56.5' font-size='13' text-anchor='middle'>zararlı</text><rect class='c-cizgi' x='15' y='73' width='150' height='42' rx='0'/><text class='c-yazi' x='90' y='91' font-size='13' text-anchor='middle'>görünüşü</text><text class='c-yazi' x='90' y='106' font-size='13' text-anchor='middle'>değiştirmeyen</text><rect class='c-cizgi' x='165' y='73' width='140' height='42' rx='0'/><text class='c-yazi' x='235' y='98.5' font-size='13' text-anchor='middle'>etkisiz</text><rect class='c-cizgi' x='15' y='115' width='150' height='42' rx='0'/><text class='c-yazi' x='90' y='133' font-size='13' text-anchor='middle'>böceği ilaca</text><text class='c-yazi' x='90' y='148' font-size='13' text-anchor='middle'>dayanıklı yapan</text><rect class='c-cizgi' x='165' y='115' width='140' height='42' rx='0'/><text class='c-yazi' x='235' y='140.5' font-size='13' text-anchor='middle'>böcek için yararlı</text></svg>"
+    },
+    {
+     "yaz": "Mutasyon canlının “ihtiyacına göre” olmaz. **Rastgele** olur. Yararlı mı zararlı mı olduğu sonra ortaya çıkar."
+    },
+    {
+     "yaz": "Cümleleri tart.",
+     "satir": [
+      "“bütün mutasyonlar zararlıdır”: yanlış",
+      "“bazı mutasyonlar yararlı olabilir”: doğru",
+      "“canlı isteyince mutasyon geçirir”: yanlış"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Mutasyon için hangisi doğrudur?",
+    "sik": [
+     "Yararlı da zararlı da olabilir.",
+     "Hepsi hastalığa yol açar.",
+     "Canlı isterse olur."
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Etkisiz ya da yararlı olanlar da vardır.",
+     "Mutasyon istekle değil, rastgele olur."
+    ],
+    "evet": "Evet: sonuç mutasyondan mutasyona değişir."
+   },
+   "yine": [
+    {
+     "yaz": "“Kar” sözcüğünün bir harfini rastgele değiştir. “Kağ” anlamsız, “kap” anlamlı olur. Rastgele değişim bazen bozar, bazen işe yarar."
+    }
+   ],
+   "soru2": {
+    "kok": "“Bütün mutasyonlar zararlıdır.” cümlesi neden yanlıştır?",
+    "sik": [
+     "Mutasyon diye bir şey yoktur.",
+     "Mutasyonlar yalnız bitkilerde olur.",
+     "Etkisiz ve yararlı olanlar da vardır."
+    ],
+    "dogru": 2,
+    "neden": [
+     "DNA dizilişi gerçekten değişebilir.",
+     "Hayvanlarda ve insanda da olur.",
+     null
+    ],
+    "evet": "Evet: “bütün” sözü cümleyi bozuyor."
+   }
+  },
+  {
+   "bolum": "Mutasyon",
+   "baslik": "Hangi hücrede olduğu önemli",
+   "adim": [
+    {
+     "yaz": "Vücudunda iki tür hücre düşün. Biri **vücut hücreleri**: deri, kas, kemik. Öteki **üreme hücreleri**: yavruyu oluşturanlar."
+    },
+    {
+     "yaz": "Yavruya yalnız üreme hücreleri gider. Deri hücresi yavruya gitmez.",
+     "sekil": "<svg viewBox='0 0 320 134'><rect class='c-dolu' x='10' y='6' width='140' height='34' rx='5'/><text class='c-yazi' x='80' y='28' font-size='13' text-anchor='middle'>deri hücresinde</text><rect class='c-dolu2' x='170' y='6' width='140' height='34' rx='5'/><text class='c-yazi' x='240' y='28' font-size='13' text-anchor='middle'>üreme hücresinde</text><line class='c-cizgi' x1='80' y1='42' x2='80' y2='70'/><polyline class='c-cizgi' points='84.2,63.0 80,70 75.8,63.0'/><line class='c-cizgi' x1='240' y1='42' x2='240' y2='70'/><polyline class='c-cizgi' points='244.2,63.0 240,70 235.8,63.0'/><rect class='c-cizgi' x='10' y='72' width='140' height='48' rx='5'/><text class='c-yazi' x='80' y='92' font-size='13' text-anchor='middle'>kişide kalır,</text><text class='c-yazi' x='80' y='107' font-size='13' text-anchor='middle'>yavruya geçmez</text><rect class='c-cizgi' x='170' y='72' width='140' height='48' rx='5'/><text class='c-yazi' x='240' y='92' font-size='13' text-anchor='middle'>yavruya</text><text class='c-yazi' x='240' y='107' font-size='13' text-anchor='middle'>geçebilir</text></svg>"
+    },
+    {
+     "yaz": "Demek ki: **üreme hücresindeki** mutasyon yavruya geçebilir. **Vücut hücresindeki** mutasyon yavruya geçmez."
+    },
+    {
+     "yaz": "Birlikte karar verelim.",
+     "satir": [
+      "kas hücresinde mutasyon → kişide kalır",
+      "sperm hücresinde mutasyon → yavruya geçebilir",
+      "yumurta hücresinde mutasyon → yavruya geçebilir"
+     ]
+    },
+    {
+     "yaz": "“Geçebilir” dedik, “kesin geçer” demedik. O üreme hücresi yavruyu oluşturmazsa geçmez."
+    }
+   ],
+   "soru": {
+    "kok": "Bir kişinin akciğer hücresinde mutasyon oldu. Bu mutasyon çocuğuna geçer mi?",
+    "sik": [
+     "Geçer, bütün mutasyonlar kalıtsaldır.",
+     "Geçmez, vücut hücresinde olmuş.",
+     "Yalnız kız çocuğuna geçer."
+    ],
+    "dogru": 1,
+    "neden": [
+     "Yavruya giden hücreleri düşün. Akciğer hücresi gider mi?",
+     null,
+     "Cinsiyetin burada önemi yok. Hücrenin türüne bak."
+    ],
+    "evet": "Evet: akciğer hücresi yavruya gitmez."
+   },
+   "yine": [
+    {
+     "yaz": "Kendi kitabına yazdığın not yalnız sende kalır. Kardeşine fotokopi verdiğin sayfada hata varsa ona da geçer. Üreme hücresi o fotokopidir."
+    }
+   ],
+   "soru2": {
+    "kok": "Hangi hücredeki mutasyon yavruya aktarılabilir?",
+    "sik": [
+     "yumurta",
+     "kemik",
+     "deri"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Kemik hücresi vücut hücresidir, yavruya gitmez.",
+     "Deri hücresi vücut hücresidir, yavruya gitmez."
+    ],
+    "evet": "Evet: yumurta bir üreme hücresidir."
+   }
+  },
+  {
+   "bolum": "Mutasyon",
+   "baslik": "Mutasyon örnekleri",
+   "adim": [
+    {
+     "yaz": "Bazı mutasyonlar tek bir geni, bazıları kromozom sayısını etkiler."
+    },
+    {
+     "yaz": "**Gen değişikliği** örnekleri: orak hücreli anemi, altıparmaklılık, albinizm (vücudun renk maddesi yapamaması)."
+    },
+    {
+     "yaz": "**Kromozom sayısı** örneği: Down sendromu. Bu kişilerin hücrelerinde 46 yerine **47** kromozom bulunur.",
+     "sekil": "<svg viewBox='0 0 320 143'><rect class='c-dolu' x='20' y='4' width='150' height='27' rx='0'/><text class='c-yazi' x='95' y='22' font-size='13' text-anchor='middle'>Örnek</text><rect class='c-dolu' x='170' y='4' width='130' height='27' rx='0'/><text class='c-yazi' x='235' y='22' font-size='13' text-anchor='middle'>Değişen</text><rect class='c-cizgi' x='20' y='31' width='150' height='27' rx='0'/><text class='c-yazi' x='95' y='49' font-size='13' text-anchor='middle'>orak hücreli anemi</text><rect class='c-cizgi' x='170' y='31' width='130' height='27' rx='0'/><text class='c-yazi' x='235' y='49' font-size='13' text-anchor='middle'>gen</text><rect class='c-cizgi' x='20' y='58' width='150' height='27' rx='0'/><text class='c-yazi' x='95' y='76' font-size='13' text-anchor='middle'>altıparmaklılık</text><rect class='c-cizgi' x='170' y='58' width='130' height='27' rx='0'/><text class='c-yazi' x='235' y='76' font-size='13' text-anchor='middle'>gen</text><rect class='c-cizgi' x='20' y='85' width='150' height='27' rx='0'/><text class='c-yazi' x='95' y='103' font-size='13' text-anchor='middle'>albinizm</text><rect class='c-cizgi' x='170' y='85' width='130' height='27' rx='0'/><text class='c-yazi' x='235' y='103' font-size='13' text-anchor='middle'>gen</text><rect class='c-cizgi' x='20' y='112' width='150' height='27' rx='0'/><text class='c-yazi' x='95' y='130' font-size='13' text-anchor='middle'>Down sendromu</text><rect class='c-cizgi' x='170' y='112' width='130' height='27' rx='0'/><text class='c-yazi' x='235' y='130' font-size='13' text-anchor='middle'>kromozom sayısı</text></svg>"
+    },
+    {
+     "yaz": "Bu özellikler kişinin seçimi ya da hatası değildir. Genlerinde ya da kromozomlarında olan farktan gelir. Bulaşmaz."
+    },
+    {
+     "yaz": "Örnekte ortak yönü bul.",
+     "satir": [
+      "hepsinde DNA ya da kromozom farklı",
+      "çevre düzelince kaybolmaz",
+      "o hâlde hepsi mutasyon"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Hangisi kromozom sayısındaki değişmeye örnektir?",
+    "sik": [
+     "Down sendromu",
+     "altıparmaklılık",
+     "güneşte bronzlaşma"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Altıparmaklılık gen düzeyinde bir farktır.",
+     "Bronzlaşmada ne gen ne kromozom sayısı değişir."
+    ],
+    "evet": "Evet: 46 yerine 47 kromozom."
+   },
+   "yine": [
+    {
+     "yaz": "Kitapta iki tür hata olabilir. Bir harf yanlış basılır: gen değişikliği. Bir cilt fazladan konur: kromozom sayısı değişikliği."
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisi mutasyon örneğidir?",
+    "sik": [
+     "sporla kasların gelişmesi",
+     "saçın boyanması",
+     "altıparmaklılık"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Spor yapınca DNA’nın dizilişi değişmez.",
+     "Boya DNA’yı değiştirmez.",
+     null
+    ],
+    "evet": "Evet: genlerdeki farktan doğar."
+   }
+  },
+  {
+   "bolum": "Modifikasyon",
+   "baslik": "Aynı çiçek, iki renk",
+   "adim": [
+    {
+     "yaz": "Çuha çiçeği adında bir bitki var. Serin yerde büyütürsen kırmızı, sıcak yerde büyütürsen beyaz çiçek açar.",
+     "sekil": "<svg viewBox='0 0 320 162'><polygon class='c-dolu3' points='60,90 100,90 94,116 66,116'/><line class='c-cizgi' x1='80' y1='90' x2='80' y2='58'/><circle class='c-vurgu s-bos' cx='80' cy='31' r='9'/><circle class='c-vurgu s-bos' cx='92.3637' cy='39.9828' r='9'/><circle class='c-vurgu s-bos' cx='87.6412' cy='54.5172' r='9'/><circle class='c-vurgu s-bos' cx='72.3588' cy='54.5172' r='9'/><circle class='c-vurgu s-bos' cx='67.6363' cy='39.9828' r='9'/><circle class='c-dolu3' cx='80' cy='44' r='5'/><text class='c-yazi' x='80' y='19' font-size='13' text-anchor='middle'></text><text class='c-yazi' x='80' y='134' font-size='13' text-anchor='middle'>15-20 °C</text><text class='c-yazi' x='80' y='149' font-size='13' text-anchor='middle'>kırmızı çiçek</text><polygon class='c-dolu3' points='220,90 260,90 254,116 226,116'/><line class='c-cizgi' x1='240' y1='90' x2='240' y2='58'/><circle class='c-cizgi' cx='240' cy='31' r='9'/><circle class='c-cizgi' cx='252.364' cy='39.9828' r='9'/><circle class='c-cizgi' cx='247.641' cy='54.5172' r='9'/><circle class='c-cizgi' cx='232.359' cy='54.5172' r='9'/><circle class='c-cizgi' cx='227.636' cy='39.9828' r='9'/><circle class='c-dolu3' cx='240' cy='44' r='5'/><text class='c-yazi' x='240' y='19' font-size='13' text-anchor='middle'></text><text class='c-yazi' x='240' y='134' font-size='13' text-anchor='middle'>30-35 °C</text><text class='c-yazi' x='240' y='149' font-size='13' text-anchor='middle'>beyaz çiçek</text></svg>"
+    },
+    {
+     "yaz": "Bitkinin genleri mi değişti? Hayır. Beyaz çiçekli bitkiyi serin yere al: yeni açan çiçekler yine **kırmızı** olur."
+    },
+    {
+     "yaz": "DNA’nın harfleri aynı kaldı. Değişen, genlerin **çalışma biçimi**. Buna genlerin **işleyişi** denir."
+    },
+    {
+     "yaz": "Çevrenin etkisiyle genlerin işleyişi değişir ve görünüş farklılaşırsa buna **modifikasyon** denir. Gen **yapısı** değişmez."
+    },
+    {
+     "yaz": "Birlikte ayıralım.",
+     "satir": [
+      "sıcaklık değişti: çevre",
+      "çiçek rengi değişti: görünüş",
+      "DNA dizilişi aynı kaldı",
+      "adı: modifikasyon"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Çuha çiçeğinin rengi sıcakta değişince hangisi aynı kalır?",
+    "sik": [
+     "çiçeğin görünüşü",
+     "DNA dizilişi",
+     "ortamın sıcaklığı"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Renk değişti, yani görünüş farklı.",
+     null,
+     "Rengi değiştiren zaten sıcaklığın değişmesi."
+    ],
+    "evet": "Evet: harfler aynı, işleyiş farklı."
+   },
+   "yine": [
+    {
+     "yaz": "Radyo düşün. Sesini açıp kıstın: radyo aynı radyo, yalnız çalışması değişti. İçindeki devreyi değiştirseydin o mutasyona benzerdi."
+    }
+   ],
+   "soru2": {
+    "kok": "Modifikasyonda ne değişir?",
+    "sik": [
+     "genlerin yapısı",
+     "kromozom sayısı",
+     "genlerin işleyişi"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Yapı değişirse adı mutasyon olur.",
+     "Kromozom sayısı değişirse adı mutasyon olur.",
+     null
+    ],
+    "evet": "Evet: yapı aynı, işleyiş farklı."
+   }
+  },
+  {
+   "bolum": "Modifikasyon",
+   "baslik": "Modifikasyon örnekleri",
+   "adim": [
+    {
+     "yaz": "Hepsinde aynı soruyu sor: **Hangi çevre koşulu** değişti, görünüşte ne oldu?"
+    },
+    {
+     "yaz": "Koşullar sıcaklık, ışık, besin, nem ya da spor olabilir.",
+     "sekil": "<svg viewBox='0 0 320 215'><rect class='c-dolu' x='3' y='4' width='82' height='27' rx='0'/><text class='c-yazi' x='44' y='22' font-size='12' text-anchor='middle'>Canlı</text><rect class='c-dolu' x='85' y='4' width='108' height='27' rx='0'/><text class='c-yazi' x='139' y='22' font-size='12' text-anchor='middle'>Çevre koşulu</text><rect class='c-dolu' x='193' y='4' width='124' height='27' rx='0'/><text class='c-yazi' x='255' y='22' font-size='12' text-anchor='middle'>Görünen değişim</text><rect class='c-cizgi' x='3' y='31' width='82' height='27' rx='0'/><text class='c-yazi' x='44' y='49' font-size='12' text-anchor='middle'>insan</text><rect class='c-cizgi' x='85' y='31' width='108' height='27' rx='0'/><text class='c-yazi' x='139' y='49' font-size='12' text-anchor='middle'>güneş ışığı</text><rect class='c-cizgi' x='193' y='31' width='124' height='27' rx='0'/><text class='c-yazi' x='255' y='49' font-size='12' text-anchor='middle'>ten koyulaşır</text><rect class='c-cizgi' x='3' y='58' width='82' height='27' rx='0'/><text class='c-yazi' x='44' y='76' font-size='12' text-anchor='middle'>insan</text><rect class='c-cizgi' x='85' y='58' width='108' height='27' rx='0'/><text class='c-yazi' x='139' y='76' font-size='12' text-anchor='middle'>spor</text><rect class='c-cizgi' x='193' y='58' width='124' height='27' rx='0'/><text class='c-yazi' x='255' y='76' font-size='12' text-anchor='middle'>kaslar gelişir</text><rect class='c-cizgi' x='3' y='85' width='82' height='42' rx='0'/><text class='c-yazi' x='44' y='110.5' font-size='12' text-anchor='middle'>bal arısı</text><rect class='c-cizgi' x='85' y='85' width='108' height='42' rx='0'/><text class='c-yazi' x='139' y='110.5' font-size='12' text-anchor='middle'>besin</text><rect class='c-cizgi' x='193' y='85' width='124' height='42' rx='0'/><text class='c-yazi' x='255' y='103' font-size='12' text-anchor='middle'>kraliçe ya da</text><text class='c-yazi' x='255' y='118' font-size='12' text-anchor='middle'>işçi arı olur</text><rect class='c-cizgi' x='3' y='127' width='82' height='42' rx='0'/><text class='c-yazi' x='44' y='152.5' font-size='12' text-anchor='middle'>sirke sineği</text><rect class='c-cizgi' x='85' y='127' width='108' height='42' rx='0'/><text class='c-yazi' x='139' y='152.5' font-size='12' text-anchor='middle'>sıcaklık</text><rect class='c-cizgi' x='193' y='127' width='124' height='42' rx='0'/><text class='c-yazi' x='255' y='145' font-size='12' text-anchor='middle'>kanat düz ya da</text><text class='c-yazi' x='255' y='160' font-size='12' text-anchor='middle'>kıvrık olur</text><rect class='c-cizgi' x='3' y='169' width='82' height='42' rx='0'/><text class='c-yazi' x='44' y='194.5' font-size='12' text-anchor='middle'>ortanca</text><rect class='c-cizgi' x='85' y='169' width='108' height='42' rx='0'/><text class='c-yazi' x='139' y='194.5' font-size='12' text-anchor='middle'>toprağın asitliği</text><rect class='c-cizgi' x='193' y='169' width='124' height='42' rx='0'/><text class='c-yazi' x='255' y='187' font-size='12' text-anchor='middle'>çiçek mavi ya da</text><text class='c-yazi' x='255' y='202' font-size='12' text-anchor='middle'>pembe olur</text></svg>"
+    },
+    {
+     "yaz": "Arıya bakalım. Dişi larvalar aynı kovanda büyür. Sürekli **arı sütüyle** beslenen kraliçe olur, ötekiler işçi olur. Farkı **besin** yaratır."
+    },
+    {
+     "yaz": "Sirke sineğinde deneyi okuyalım.",
+     "satir": [
+      "16 °C’de büyüyen: düz kanat",
+      "25 °C’de büyüyen: kıvrık kanat",
+      "değişen koşul: sıcaklık"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Kraliçe arı ile işçi arının farklı gelişmesinin nedeni nedir?",
+    "sik": [
+     "larvayken farklı beslenmeleri",
+     "kovanda mutasyon olması",
+     "işçi arıların yaşlı olması"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Burada DNA dizilişinin değişmesi gerekmiyor. Neyle beslendiklerini düşün.",
+     "Fark yaştan değil, larvayken başlar."
+    ],
+    "evet": "Evet: besin gen işleyişini etkiler."
+   },
+   "yine": [
+    {
+     "yaz": "Aynı hamurdan iki ekmek yap. Birini az, birini çok pişir. Hamur aynı ama ekmekler farklı görünür. Çevre fırın gibidir."
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisi modifikasyondur?",
+    "sik": [
+     "albino doğmak",
+     "yazın güneşte bronzlaşmak",
+     "47 kromozomlu olmak"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Albinizm genlerdeki farktan gelir.",
+     null,
+     "Kromozom sayısı değişmişse mutasyondur."
+    ],
+    "evet": "Evet: çevre etkisi, güneş ışığı."
+   }
+  },
+  {
+   "bolum": "Modifikasyon",
+   "baslik": "Yavruya geçer mi?",
+   "adim": [
+    {
+     "yaz": "Bir sporcu yıllarca çalıştı, kasları gelişti. Çocuğu kaslı mı doğar? Hayır."
+    },
+    {
+     "yaz": "Yavruya giden şey genlerdir. Sporcunun genlerinin yapısı değişmedi. Bu yüzden modifikasyon **kalıtsal değildir**, yavruya geçmez.",
+     "sekil": "<svg viewBox='0 0 320 140'><rect class='c-cizgi' x='45' y='4' width='230' height='27' rx='5'/><text class='c-yazi' x='160' y='24' font-size='13' text-anchor='middle'>spor → kas gelişir</text><line class='c-cizgi' x1='160' y1='32' x2='160' y2='46'/><polyline class='c-cizgi' points='164.2,39.0 160,46 155.8,39.0'/><rect class='c-cizgi' x='45' y='49' width='230' height='27' rx='5'/><text class='c-yazi' x='160' y='69' font-size='13' text-anchor='middle'>genlerin yapısı aynı kalır</text><line class='c-cizgi' x1='160' y1='77' x2='160' y2='91'/><polyline class='c-cizgi' points='164.2,84.0 160,91 155.8,84.0'/><rect class='c-cizgi' x='45' y='94' width='230' height='42' rx='5'/><text class='c-yazi' x='160' y='114' font-size='13' text-anchor='middle'>çocuğa aynı genler gider:</text><text class='c-yazi' x='160' y='129' font-size='13' text-anchor='middle'>hazır kas gitmez</text></svg>"
+    },
+    {
+     "yaz": "Çevre koşulu ortadan kalkınca modifikasyon **çoğunlukla** geri döner. Kışın tenin açılır, spor bırakılınca kas küçülür."
+    },
+    {
+     "yaz": "Ama bazıları geri dönmez. İşçi arı büyüdükten sonra arı sütü yese de kraliçe olmaz."
+    },
+    {
+     "yaz": "İki soruyla denetle.",
+     "satir": [
+      "DNA değişti mi? hayır",
+      "yavruya geçer mi? hayır",
+      "modifikasyon"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Yazın bronzlaşan annenin bebeği için hangisi doğrudur?",
+    "sik": [
+     "Bronz tenli doğar.",
+     "Mutasyona uğrar.",
+     "Bronzluk bebeğe geçmez."
+    ],
+    "dogru": 2,
+    "neden": [
+     "Bronzluk genlerin yapısını değiştirmedi. Bebeğe genler gider.",
+     "Annenin bronzlaşması bebekte mutasyon demek değildir.",
+     null
+    ],
+    "evet": "Evet: modifikasyon kalıtsal değildir."
+   },
+   "yine": [
+    {
+     "yaz": "Kitabın kapağını kapladın. Fotokopisini çekince kaplama kopyalanmaz, yalnız yazı kopyalanır. Kaplama modifikasyon, yazı gendir."
+    }
+   ],
+   "soru2": {
+    "kok": "Kuyruğu kesilen bir farenin yavruları nasıl doğar?",
+    "sik": [
+     "kuyruksuz",
+     "kuyruklu",
+     "kuyrukları yarım"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Kesmek genleri değiştirmez. Yavruya genler gider.",
+     null,
+     "Kuyruk bilgisi genlerde olduğu gibi duruyor."
+    ],
+    "evet": "Evet: genler aynı kaldı."
+   }
+  },
+  {
+   "bolum": "Modifikasyon",
+   "baslik": "Mutasyon ile modifikasyonu ayıralım",
+   "adim": [
+    {
+     "yaz": "İkisini yan yana koyalım. En çok burada karışır.",
+     "sekil": "<svg viewBox='0 0 320 188'><rect class='c-dolu' x='3' y='4' width='86' height='27' rx='0'/><text class='c-yazi' x='46' y='22' font-size='12' text-anchor='middle'></text><rect class='c-dolu' x='89' y='4' width='116' height='27' rx='0'/><text class='c-yazi' x='147' y='22' font-size='12' text-anchor='middle'>Mutasyon</text><rect class='c-dolu' x='205' y='4' width='112' height='27' rx='0'/><text class='c-yazi' x='261' y='22' font-size='12' text-anchor='middle'>Modifikasyon</text><rect class='c-cizgi' x='3' y='31' width='86' height='42' rx='0'/><text class='c-yazi' x='46' y='56.5' font-size='12' text-anchor='middle'>Ne değişir?</text><rect class='c-cizgi' x='89' y='31' width='116' height='42' rx='0'/><text class='c-yazi' x='147' y='49' font-size='12' text-anchor='middle'>genin yapısı,</text><text class='c-yazi' x='147' y='64' font-size='12' text-anchor='middle'>kromozom</text><rect class='c-cizgi' x='205' y='31' width='112' height='42' rx='0'/><text class='c-yazi' x='261' y='56.5' font-size='12' text-anchor='middle'>genin işleyişi</text><rect class='c-cizgi' x='3' y='73' width='86' height='42' rx='0'/><text class='c-yazi' x='46' y='98.5' font-size='12' text-anchor='middle'>Nedeni</text><rect class='c-cizgi' x='89' y='73' width='116' height='42' rx='0'/><text class='c-yazi' x='147' y='91' font-size='12' text-anchor='middle'>ışın, kimyasal,</text><text class='c-yazi' x='147' y='106' font-size='12' text-anchor='middle'>kopyalama hatası</text><rect class='c-cizgi' x='205' y='73' width='112' height='42' rx='0'/><text class='c-yazi' x='261' y='91' font-size='12' text-anchor='middle'>sıcaklık, ışık,</text><text class='c-yazi' x='261' y='106' font-size='12' text-anchor='middle'>besin, spor</text><rect class='c-cizgi' x='3' y='115' width='86' height='42' rx='0'/><text class='c-yazi' x='46' y='140.5' font-size='12' text-anchor='middle'>Yavruya</text><rect class='c-cizgi' x='89' y='115' width='116' height='42' rx='0'/><text class='c-yazi' x='147' y='133' font-size='12' text-anchor='middle'>üreme hücresinde</text><text class='c-yazi' x='147' y='148' font-size='12' text-anchor='middle'>ise geçebilir</text><rect class='c-cizgi' x='205' y='115' width='112' height='42' rx='0'/><text class='c-yazi' x='261' y='140.5' font-size='12' text-anchor='middle'>geçmez</text><rect class='c-cizgi' x='3' y='157' width='86' height='27' rx='0'/><text class='c-yazi' x='46' y='175' font-size='12' text-anchor='middle'>Geri döner mi?</text><rect class='c-cizgi' x='89' y='157' width='116' height='27' rx='0'/><text class='c-yazi' x='147' y='175' font-size='12' text-anchor='middle'>genellikle dönmez</text><rect class='c-cizgi' x='205' y='157' width='112' height='27' rx='0'/><text class='c-yazi' x='261' y='175' font-size='12' text-anchor='middle'>çoğunlukla döner</text></svg>"
+    },
+    {
+     "yaz": "Kısa bir hatırlatıcı: **Mutasyon yazıyı, modifikasyon okunuşu değiştirir.**"
+    },
+    {
+     "yaz": "Dikkat: Güneş iki yerde de geçer. Güneşte **bronzlaşmak** modifikasyondur. Güneş ışınlarının **DNA’yı bozması** mutasyondur."
+    },
+    {
+     "yaz": "Birlikte: “Bir bitki az ışıkta soluk yapraklı oldu. Işığa konunca yeşerdi.”",
+     "satir": [
+      "değişen koşul: ışık",
+      "koşul düzelince geri döndü",
+      "DNA değişmemiş: modifikasyon"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Radyasyon alan bir böceğin üreme hücrelerinde gen dizilişi değişti. Bu nedir?",
+    "sik": [
+     "modifikasyon",
+     "bronzlaşma",
+     "mutasyon"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Modifikasyonda gen dizilişi aynı kalır.",
+     "Bronzlaşmada dizilişin değişmesi gerekmez.",
+     null
+    ],
+    "evet": "Evet: diziliş değiştiyse mutasyondur."
+   },
+   "yine": [
+    {
+     "yaz": "Tek soru sor: “DNA’nın harfleri değişti mi?” Evetse mutasyon. Hayırsa ve nedeni çevreyse modifikasyon."
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisi yalnız modifikasyon için doğrudur?",
+    "sik": [
+     "Genin yapısı değişmez.",
+     "Kromozom sayısı artar.",
+     "Radyasyonla gen bozulur."
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Kromozom sayısının değişmesi mutasyondur.",
+     "Genin bozulması mutasyondur."
+    ],
+    "evet": "Evet: yalnız işleyiş değişir."
+   }
+  },
+  {
+   "bolum": "Adaptasyon ve seçilim",
+   "baslik": "Yaşadığı yere uygun canlılar",
+   "adim": [
+    {
+     "yaz": "Kutup ayısını düşün. Kürkü kalın, rengi kara uygun, derisinin altı yağlı. Çölde değil, buzda yaşamaya uygun."
+    },
+    {
+     "yaz": "Kaktüs çölde yaşar. Yaprakları diken gibidir, gövdesi kalın ve mumsu bir tabakayla kaplıdır. İkisi de su kaybını azaltır. Gövdesinde su depolar."
+    },
+    {
+     "yaz": "Canlının yaşadığı ortamda yaşama ve üreme şansını artıran **kalıtsal** özelliklere **adaptasyon** (çevreye uyum) denir.",
+     "sekil": "<svg viewBox='0 0 320 143'><rect class='c-dolu' x='2' y='4' width='78' height='27' rx='0'/><text class='c-yazi' x='41' y='22' font-size='12' text-anchor='middle'>Canlı</text><rect class='c-dolu' x='80' y='4' width='118' height='27' rx='0'/><text class='c-yazi' x='139' y='22' font-size='12' text-anchor='middle'>Özelliği</text><rect class='c-dolu' x='198' y='4' width='120' height='27' rx='0'/><text class='c-yazi' x='258' y='22' font-size='12' text-anchor='middle'>Ne işe yarar?</text><rect class='c-cizgi' x='2' y='31' width='78' height='27' rx='0'/><text class='c-yazi' x='41' y='49' font-size='12' text-anchor='middle'>kutup ayısı</text><rect class='c-cizgi' x='80' y='31' width='118' height='27' rx='0'/><text class='c-yazi' x='139' y='49' font-size='12' text-anchor='middle'>kalın yağ tabakası</text><rect class='c-cizgi' x='198' y='31' width='120' height='27' rx='0'/><text class='c-yazi' x='258' y='49' font-size='12' text-anchor='middle'>ısı kaybını azaltır</text><rect class='c-cizgi' x='2' y='58' width='78' height='27' rx='0'/><text class='c-yazi' x='41' y='76' font-size='12' text-anchor='middle'>kaktüs</text><rect class='c-cizgi' x='80' y='58' width='118' height='27' rx='0'/><text class='c-yazi' x='139' y='76' font-size='12' text-anchor='middle'>diken yaprak</text><rect class='c-cizgi' x='198' y='58' width='120' height='27' rx='0'/><text class='c-yazi' x='258' y='76' font-size='12' text-anchor='middle'>su kaybını azaltır</text><rect class='c-cizgi' x='2' y='85' width='78' height='27' rx='0'/><text class='c-yazi' x='41' y='103' font-size='12' text-anchor='middle'>ördek</text><rect class='c-cizgi' x='80' y='85' width='118' height='27' rx='0'/><text class='c-yazi' x='139' y='103' font-size='12' text-anchor='middle'>perdeli ayak</text><rect class='c-cizgi' x='198' y='85' width='120' height='27' rx='0'/><text class='c-yazi' x='258' y='103' font-size='12' text-anchor='middle'>yüzmeyi sağlar</text><rect class='c-cizgi' x='2' y='112' width='78' height='27' rx='0'/><text class='c-yazi' x='41' y='130' font-size='12' text-anchor='middle'>deve</text><rect class='c-cizgi' x='80' y='112' width='118' height='27' rx='0'/><text class='c-yazi' x='139' y='130' font-size='12' text-anchor='middle'>geniş ayak tabanı</text><rect class='c-cizgi' x='198' y='112' width='120' height='27' rx='0'/><text class='c-yazi' x='258' y='130' font-size='12' text-anchor='middle'>kuma batmayı önler</text></svg>"
+    },
+    {
+     "yaz": "“Kalıtsal” sözü önemli. Kaktüsün yavrusu da dikenlidir. Bu özellik genlerde yazılıdır, nesilden nesile geçer."
+    },
+    {
+     "yaz": "Birlikte: devenin kirpikleri uzundur.",
+     "satir": [
+      "nerede yaşar? çölde",
+      "ne işe yarar? gözü kumdan korur",
+      "yavrusunda da var: adaptasyon"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Hangisi adaptasyondur?",
+    "sik": [
+     "sporcunun kaslarının gelişmesi",
+     "ördeğin perdeli ayaklı olması",
+     "evcil kuşun söz öğrenmesi"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Bu özellik yavruya geçmez, sonradan oluşur.",
+     null,
+     "Öğrenmek kalıtsal bir vücut özelliği değildir."
+    ],
+    "evet": "Evet: yüzmeye uygun, kalıtsal özellik."
+   },
+   "yine": [
+    {
+     "yaz": "Her işin uygun ayakkabısı var: karda bot, kumsalda terlik. Canlı ayakkabısını seçmez, uygun özellikle **doğar**."
+    }
+   ],
+   "soru2": {
+    "kok": "Kaktüsün yapraklarının diken biçiminde olması ne sağlar?",
+    "sik": [
+     "daha çok gölge",
+     "daha çok su kaybı",
+     "su kaybının azalması"
+    ],
+    "dogru": 2,
+    "neden": [
+     "İnce dikenler gölge yapmaya yetmez. Çölde az bulunan şeyi düşün.",
+     "Geniş yaprak çok su kaybeder. Diken bunun tersi.",
+     null
+    ],
+    "evet": "Evet: çölde su azdır, bu çok işe yarar."
+   }
+  },
+  {
+   "bolum": "Adaptasyon ve seçilim",
+   "baslik": "Aynı ortama benzer çözümler",
+   "adim": [
+    {
+     "yaz": "İki tilkiye bak. Biri kutupta, biri çölde yaşıyor. En belirgin fark kulaklarında.",
+     "sekil": "<svg viewBox='0 0 320 142'><polygon class='c-dolu2' points='50,56 50,34 76,50'/><polygon class='c-dolu2' points='110,56 110,34 84,50'/><polygon class='c-dolu' points='46,54 114,54 94,86 80,98 66,86'/><circle class='c-cizgi' cx='68' cy='66' r='2.5'/><circle class='c-cizgi' cx='92' cy='66' r='2.5'/><circle class='c-cizgi' cx='80' cy='95' r='3'/><text class='c-yazi' x='80' y='118' font-size='13' text-anchor='middle'>kutup tilkisi</text><text class='c-yazi' x='80' y='133' font-size='13' text-anchor='middle'>kulaklar kısa</text><polygon class='c-dolu2' points='210,56 202,2 236,50'/><polygon class='c-dolu2' points='270,56 278,2 244,50'/><polygon class='c-dolu' points='206,54 274,54 254,86 240,98 226,86'/><circle class='c-cizgi' cx='228' cy='66' r='2.5'/><circle class='c-cizgi' cx='252' cy='66' r='2.5'/><circle class='c-cizgi' cx='240' cy='95' r='3'/><text class='c-yazi' x='240' y='118' font-size='13' text-anchor='middle'>çöl tilkisi</text><text class='c-yazi' x='240' y='133' font-size='13' text-anchor='middle'>kulaklar uzun</text></svg>"
+    },
+    {
+     "yaz": "Vücut ısısının bir bölümü kulak gibi uzantılardan kaybedilir. Kulak **büyükse** çok ısı kaybedilir, **küçükse** az."
+    },
+    {
+     "yaz": "Ortamla özelliği eşleştirelim.",
+     "satir": [
+      "çöl sıcak: ısı kaybetmek iyi → büyük kulak",
+      "kutup soğuk: ısıyı tutmak iyi → küçük kulak"
+     ]
+    },
+    {
+     "yaz": "Farklı türler aynı ortamda yaşıyorsa **benzer** özellikler gösterebilir. Çölde yaşayan tilki de tavşan da çoğunlukla uzun kulaklıdır."
+    },
+    {
+     "yaz": "Kutup ayısı ile kutup tilkisi de ayrı türlerdir. İkisinin de kürkü kalındır, çünkü ortamları benzer."
+    }
+   ],
+   "soru": {
+    "kok": "Kulakları çok küçük, kürkü kalın bir hayvan büyük olasılıkla nerede yaşar?",
+    "sik": [
+     "soğuk bir bölgede",
+     "sıcak bir çölde",
+     "yağmur ormanında"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Çölde ısıyı tutmak değil, kaybetmek işe yarar.",
+     "Yağmur ormanı da sıcaktır. Kalın kürk nerede işe yarar?"
+    ],
+    "evet": "Evet: iki özellik de ısıyı tutar."
+   },
+   "yine": [
+    {
+     "yaz": "Kışın ellerini cebine sokar, büzülürsün. Yazın kollarını açarsın. Küçük kulak büzülmek, büyük kulak kolları açmak gibidir."
+    }
+   ],
+   "soru2": {
+    "kok": "Kutup ayısı ile kutup tilkisinin kalın kürklü olmasının nedeni nedir?",
+    "sik": [
+     "aynı tür olmaları",
+     "benzer ortamda yaşamaları",
+     "spor yapmaları"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Biri ayı, öteki tilki. Ortak olan başka bir şey var.",
+     null,
+     "Kürk sporla kalınlaşmaz, kalıtsaldır."
+    ],
+    "evet": "Evet: ikisi de soğukta yaşar."
+   }
+  },
+  {
+   "bolum": "Adaptasyon ve seçilim",
+   "baslik": "Adaptasyon mu, modifikasyon mu?",
+   "adim": [
+    {
+     "yaz": "İkisinde de çevre geçer, bu yüzden karışır. Ayıran iki soru var."
+    },
+    {
+     "yaz": "**1.** Yavruya geçer mi? **2.** Bütün türde doğuştan mı var, yoksa bir bireyde sonradan mı oldu?",
+     "sekil": "<svg viewBox='0 0 320 131'><rect class='c-dolu' x='3' y='4' width='108' height='27' rx='0'/><text class='c-yazi' x='57' y='22' font-size='12' text-anchor='middle'></text><rect class='c-dolu' x='111' y='4' width='102' height='27' rx='0'/><text class='c-yazi' x='162' y='22' font-size='12' text-anchor='middle'>Adaptasyon</text><rect class='c-dolu' x='213' y='4' width='104' height='27' rx='0'/><text class='c-yazi' x='265' y='22' font-size='12' text-anchor='middle'>Modifikasyon</text><rect class='c-cizgi' x='3' y='31' width='108' height='27' rx='0'/><text class='c-yazi' x='57' y='49' font-size='12' text-anchor='middle'>Yavruya geçer mi?</text><rect class='c-cizgi' x='111' y='31' width='102' height='27' rx='0'/><text class='c-yazi' x='162' y='49' font-size='12' text-anchor='middle'>evet</text><rect class='c-cizgi' x='213' y='31' width='104' height='27' rx='0'/><text class='c-yazi' x='265' y='49' font-size='12' text-anchor='middle'>hayır</text><rect class='c-cizgi' x='3' y='58' width='108' height='27' rx='0'/><text class='c-yazi' x='57' y='76' font-size='12' text-anchor='middle'>Ne zaman?</text><rect class='c-cizgi' x='111' y='58' width='102' height='27' rx='0'/><text class='c-yazi' x='162' y='76' font-size='12' text-anchor='middle'>doğuştan gelir</text><rect class='c-cizgi' x='213' y='58' width='104' height='27' rx='0'/><text class='c-yazi' x='265' y='76' font-size='12' text-anchor='middle'>sonradan oluşur</text><rect class='c-cizgi' x='3' y='85' width='108' height='42' rx='0'/><text class='c-yazi' x='57' y='110.5' font-size='12' text-anchor='middle'>Kimde?</text><rect class='c-cizgi' x='111' y='85' width='102' height='42' rx='0'/><text class='c-yazi' x='162' y='110.5' font-size='12' text-anchor='middle'>türün bireylerinde</text><rect class='c-cizgi' x='213' y='85' width='104' height='42' rx='0'/><text class='c-yazi' x='265' y='103' font-size='12' text-anchor='middle'>koşulu yaşayan</text><text class='c-yazi' x='265' y='118' font-size='12' text-anchor='middle'>bireyde</text></svg>"
+    },
+    {
+     "yaz": "Birlikte: iki cümle.",
+     "satir": [
+      "“Kutup ayısının kürkü beyaz görünür.”",
+      "türde ortak, yavruda da var → adaptasyon",
+      "“Ayşe tatilde bronzlaştı.”",
+      "bir kişi, sonradan → modifikasyon"
+     ]
+    },
+    {
+     "yaz": "Adaptasyon bir günde olmaz. Canlı “soğuk geldi, kürkümü kalınlaştırayım” diye karar vermez. Çok uzun sürede, nesiller boyunca ortaya çıkar."
+    }
+   ],
+   "soru": {
+    "kok": "Hangisi adaptasyon değildir?",
+    "sik": [
+     "nilüferin geniş yapraklı olması",
+     "devenin geniş ayak tabanlı olması",
+     "ağırlık çalışan kişinin kaslanması"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Geniş yaprak suda yaşayan bu bitkide kalıtsaldır.",
+     "Bu özellik deve yavrularında da vardır.",
+     null
+    ],
+    "evet": "Evet: sonradan olur, yavruya geçmez."
+   },
+   "yine": [
+    {
+     "yaz": "Doğuştan gelen göz rengi ile taktığın gözlük gibi düşün. Biri seninle doğdu ve çocuğuna geçebilir, öteki sonradan geldi."
+    }
+   ],
+   "soru2": {
+    "kok": "Aynı bitkiden iki parça alınıyor. Yükseğe dikilen kısa, ovaya dikilen uzun oluyor. Bu boy farkı nedir?",
+    "sik": [
+     "adaptasyon",
+     "modifikasyon",
+     "mutasyon"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Fark doğuştan değil, dikildiği yerden kaynaklanıyor.",
+     null,
+     "DNA değişmedi, yalnız ortam değişti."
+    ],
+    "evet": "Evet: çevre etkisi, kalıtsal değil."
+   }
+  },
+  {
+   "bolum": "Adaptasyon ve seçilim",
+   "baslik": "Varyasyon: aynı tür içindeki farklar",
+   "adim": [
+    {
+     "yaz": "Sınıfına bak. Hepiniz insansınız, aynı türdensiniz. Ama boyunuz, saçınız, göz renginiz farklı."
+    },
+    {
+     "yaz": "Aynı **türün** bireyleri arasındaki farklılıklara **varyasyon** denir. Tür içi çeşitlilik demektir.",
+     "sekil": "<svg viewBox='0 0 320 116'><rect class='c-dolu' x='15' y='4' width='90' height='27' rx='0'/><text class='c-yazi' x='60' y='22' font-size='13' text-anchor='middle'>Tür</text><rect class='c-dolu' x='105' y='4' width='200' height='27' rx='0'/><text class='c-yazi' x='205' y='22' font-size='13' text-anchor='middle'>Bireyler arasındaki fark</text><rect class='c-cizgi' x='15' y='31' width='90' height='27' rx='0'/><text class='c-yazi' x='60' y='49' font-size='13' text-anchor='middle'>insan</text><rect class='c-cizgi' x='105' y='31' width='200' height='27' rx='0'/><text class='c-yazi' x='205' y='49' font-size='13' text-anchor='middle'>göz rengi, kan grubu</text><rect class='c-cizgi' x='15' y='58' width='90' height='27' rx='0'/><text class='c-yazi' x='60' y='76' font-size='13' text-anchor='middle'>kedi</text><rect class='c-cizgi' x='105' y='58' width='200' height='27' rx='0'/><text class='c-yazi' x='205' y='76' font-size='13' text-anchor='middle'>tüy rengi</text><rect class='c-cizgi' x='15' y='85' width='90' height='27' rx='0'/><text class='c-yazi' x='60' y='103' font-size='13' text-anchor='middle'>fasulye</text><rect class='c-cizgi' x='105' y='85' width='200' height='27' rx='0'/><text class='c-yazi' x='205' y='103' font-size='13' text-anchor='middle'>tohum rengi ve büyüklüğü</text></svg>"
+    },
+    {
+     "yaz": "Kedi ile köpek arasındaki fark varyasyon değildir. Çünkü onlar **ayrı türler**."
+    },
+    {
+     "yaz": "Birlikte karar verelim.",
+     "satir": [
+      "siyah kedi, sarı kedi → aynı tür → varyasyon",
+      "kartal, serçe → ayrı tür → değil"
+     ]
+    },
+    {
+     "yaz": "Çeşitliliğin nedenleri arasında mutasyonlar ve anne baba genlerinin yavruda yeni biçimlerde bir araya gelmesi vardır."
+    }
+   ],
+   "soru": {
+    "kok": "Hangisi varyasyondur?",
+    "sik": [
+     "aynı tür güvercinlerin farklı renkte olması",
+     "balık ile kurbağanın farklı olması",
+     "kedi ile köpeğin farklı olması"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Balık ile kurbağa ayrı türlerdir.",
+     "Kedi ile köpek ayrı türlerdir."
+    ],
+    "evet": "Evet: aynı tür içindeki fark."
+   },
+   "yine": [
+    {
+     "yaz": "Aynı kalıptan çıkmış ama farklı boyanmış fincanlar düşün. Hepsi fincan: varyasyon. Fincanla tabak farkı ise başka bir şey."
+    }
+   ],
+   "soru2": {
+    "kok": "Bir tarladaki aynı tür papatyaların farklı boylarda olması neye örnektir?",
+    "sik": [
+     "tür değişmesine",
+     "varyasyona",
+     "kromozom sayısına"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Papatya papatya olarak kalıyor.",
+     null,
+     "Boy farkına bakarak kromozom sayısı söylenemez."
+    ],
+    "evet": "Evet: tür içi çeşitlilik."
+   }
+  },
+  {
+   "bolum": "Adaptasyon ve seçilim",
+   "baslik": "Doğal seçilim",
+   "adim": [
+    {
+     "yaz": "Açık renkli ağaçlarda yaşayan böcekler düşün. Kimisi açık, kimisi koyu renkli. Bu bir varyasyondur."
+    },
+    {
+     "yaz": "Kuşlar hangisini daha çabuk görür? Açık ağaçta **koyu** böcek göze çarpar, avlanır. Açık renkliler saklanır.",
+     "sekil": "<svg viewBox='0 0 320 118'><rect class='c-cizgi' x='20' y='8' width='280' height='70' rx='5'/><circle class='c-cizgi' cx='60' cy='30' r='8'/><circle class='c-cizgi' cx='110' cy='56' r='8'/><circle class='c-cizgi' cx='160' cy='26' r='8'/><circle class='c-cizgi' cx='210' cy='58' r='8'/><circle class='c-dolu' cx='260' cy='34' r='8'/><text class='c-yazi' x='160' y='98' font-size='12' text-anchor='middle'>boş daire: açık böcek, dolu daire: koyu böcek</text><text class='c-yazi' x='160' y='113' font-size='12' text-anchor='middle'>koyu böcekten az kalmış</text></svg>"
+    },
+    {
+     "yaz": "Hayatta kalanlar yavrular. Yavrular da onlara benzer. Zamanla açık renkliler çoğalır."
+    },
+    {
+     "yaz": "Ortama uygun özellikte olanların yaşama ve üreme şansının yüksek olmasına **doğal seçilim** denir."
+    },
+    {
+     "yaz": "Dört adımda düşün.",
+     "satir": [
+      "bireyler farklı",
+      "ortam herkese aynı davranmaz",
+      "uygun olan yaşar, yavrular",
+      "o özellik zamanla çoğalır"
+     ]
+    },
+    {
+     "yaz": "Dikkat: Koyu böcek “açılayım” diye renk değiştirmedi. Tek böcek değil, **topluluktaki sayılar** değişti."
+    }
+   ],
+   "soru": {
+    "kok": "Ağaçlar isle kararırsa hangi böceklerin sayısının artması beklenir?",
+    "sik": [
+     "açık renklilerin",
+     "koyu renklilerin",
+     "ikisi de aynı kalır"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Kara ağaçta açık böcek göze çarpar, avlanır.",
+     null,
+     "Kuşlar gördüğünü avlar. İkisi aynı ölçüde görünmez."
+    ],
+    "evet": "Evet: kara ağaçta koyu olan saklanır."
+   },
+   "yine": [
+    {
+     "yaz": "Saklambaç oynuyorsunuz. Yeşil çalıların arkasında yeşil tişörtlü zor bulunur, kırmızı tişörtlü hemen bulunur. Oyunda yeşiller kalır."
+    }
+   ],
+   "soru2": {
+    "kok": "Doğal seçilimde ne olur?",
+    "sik": [
+     "Her birey isteyerek değişir.",
+     "Bütün bireyler aynı kalır.",
+     "Ortama uygun olanların yaşama şansı artar."
+    ],
+    "dogru": 2,
+    "neden": [
+     "Birey özelliğini istekle değiştirmez.",
+     "Topluluktaki sayılar zamanla değişir.",
+     null
+    ],
+    "evet": "Evet: uygun olan daha çok yavru bırakır."
+   }
+  },
+  {
+   "bolum": "Biyoteknoloji",
+   "baslik": "Canlılardan yararlanan teknoloji",
+   "adim": [
+    {
+     "yaz": "Evde yoğurt yapılırken süte bir kaşık yoğurt katılır. O kaşıktaki bakteriler sütü yoğurda çevirir."
+    },
+    {
+     "yaz": "Canlılardan ya da onların parçalarından yararlanıp insana faydalı ürün elde etmeye **biyoteknoloji** denir. “Biyo” canlı demektir."
+    },
+    {
+     "yaz": "Biyoteknoloji yeni değildir. Yoğurt, peynir ve ekmek mayası yüzyıllardır kullanılır. Bugün ilaç ve aşı da böyle üretilir.",
+     "sekil": "<svg viewBox='0 0 320 143'><rect class='c-dolu' x='10' y='4' width='120' height='27' rx='0'/><text class='c-yazi' x='70' y='22' font-size='13' text-anchor='middle'>Ürün</text><rect class='c-dolu' x='130' y='4' width='180' height='27' rx='0'/><text class='c-yazi' x='220' y='22' font-size='13' text-anchor='middle'>Yararlanılan canlı</text><rect class='c-cizgi' x='10' y='31' width='120' height='27' rx='0'/><text class='c-yazi' x='70' y='49' font-size='13' text-anchor='middle'>yoğurt</text><rect class='c-cizgi' x='130' y='31' width='180' height='27' rx='0'/><text class='c-yazi' x='220' y='49' font-size='13' text-anchor='middle'>bakteri</text><rect class='c-cizgi' x='10' y='58' width='120' height='27' rx='0'/><text class='c-yazi' x='70' y='76' font-size='13' text-anchor='middle'>ekmek hamuru</text><rect class='c-cizgi' x='130' y='58' width='180' height='27' rx='0'/><text class='c-yazi' x='220' y='76' font-size='13' text-anchor='middle'>maya mantarı</text><rect class='c-cizgi' x='10' y='85' width='120' height='27' rx='0'/><text class='c-yazi' x='70' y='103' font-size='13' text-anchor='middle'>bazı ilaçlar</text><rect class='c-cizgi' x='130' y='85' width='180' height='27' rx='0'/><text class='c-yazi' x='220' y='103' font-size='13' text-anchor='middle'>bakteri, mantar</text><rect class='c-cizgi' x='10' y='112' width='120' height='27' rx='0'/><text class='c-yazi' x='70' y='130' font-size='13' text-anchor='middle'>biyolojik temizlik</text><rect class='c-cizgi' x='130' y='112' width='180' height='27' rx='0'/><text class='c-yazi' x='220' y='130' font-size='13' text-anchor='middle'>petrolü parçalayan bakteri</text></svg>"
+    },
+    {
+     "yaz": "Birlikte denetle: hamur mayalamak.",
+     "satir": [
+      "canlı var mı? maya mantarı",
+      "yararlı ürün var mı? ekmek",
+      "biyoteknoloji uygulamasıdır"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Hangisi biyoteknolojiye örnektir?",
+    "sik": [
+     "taştan duvar örmek",
+     "bakteriyle yoğurt yapmak",
+     "camı eritip şişe yapmak"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Taş canlı değil. Bir canlıdan yararlanılan işi ara.",
+     null,
+     "Cam cansız bir maddedir."
+    ],
+    "evet": "Evet: bakteri işe katılıyor."
+   },
+   "yine": [
+    {
+     "yaz": "İki parçalı sözcük: biyo (canlı) + teknoloji (işe yarar yöntem). İkisi birden varsa biyoteknolojidir."
+    }
+   ],
+   "soru2": {
+    "kok": "Ekmek hamurunu kabartan canlı hangisidir?",
+    "sik": [
+     "maya mantarı",
+     "ekmek kırıntısı",
+     "tuz"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Kırıntı canlı değildir.",
+     "Tuz bir mineraldir, canlı değildir."
+    ],
+    "evet": "Evet: maya canlı bir mantardır."
+   }
+  },
+  {
+   "bolum": "Biyoteknoloji",
+   "baslik": "Genlere dokunmak: genetik mühendisliği",
+   "adim": [
+    {
+     "yaz": "Yoğurtta bakterinin genlerine dokunmadık. Bugün genlerin kendisi üzerinde de çalışılabiliyor."
+    },
+    {
+     "yaz": "Genleri ayırma, çoğaltma, değiştirme ya da başka canlıya aktarma işlerine **genetik mühendisliği** denir."
+    },
+    {
+     "yaz": "En bilinen örnek **insülin**. Bazı şeker hastalarının dışarıdan insülin alması gerekir. Bunu bakterilere ürettiriyoruz.",
+     "sekil": "<svg viewBox='0 0 320 170'><rect class='c-cizgi' x='50' y='4' width='220' height='27' rx='5'/><text class='c-yazi' x='160' y='24' font-size='13' text-anchor='middle'>insandan insülin geni alınır</text><line class='c-cizgi' x1='160' y1='32' x2='160' y2='46'/><polyline class='c-cizgi' points='164.2,39.0 160,46 155.8,39.0'/><rect class='c-cizgi' x='50' y='49' width='220' height='27' rx='5'/><text class='c-yazi' x='160' y='69' font-size='13' text-anchor='middle'>gen bakteriye aktarılır</text><line class='c-cizgi' x1='160' y1='77' x2='160' y2='91'/><polyline class='c-cizgi' points='164.2,84.0 160,91 155.8,84.0'/><rect class='c-cizgi' x='50' y='94' width='220' height='27' rx='5'/><text class='c-yazi' x='160' y='114' font-size='13' text-anchor='middle'>bakteri çoğalır</text><line class='c-cizgi' x1='160' y1='122' x2='160' y2='136'/><polyline class='c-cizgi' points='164.2,129.0 160,136 155.8,129.0'/><rect class='c-cizgi' x='50' y='139' width='220' height='27' rx='5'/><text class='c-yazi' x='160' y='159' font-size='13' text-anchor='middle'>bakteriler insülin üretir</text></svg>"
+    },
+    {
+     "yaz": "Neden bakteri?",
+     "satir": [
+      "çok hızlı çoğalır",
+      "her yeni bakteri geni taşır",
+      "kısa sürede çok insülin elde edilir"
+     ]
+    },
+    {
+     "yaz": "Genetik mühendisliği, biyoteknolojinin araçlarından biridir. Yoğurt yapmak biyoteknolojidir, ama genetik mühendisliği **değildir**."
+    }
+   ],
+   "soru": {
+    "kok": "Hangisi genetik mühendisliği uygulamasıdır?",
+    "sik": [
+     "sütü mayalamak",
+     "bitkiyi sulamak",
+     "bakteriye insan geni aktarmak"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Mayalarken bakterinin genlerine dokunulmaz.",
+     "Sulama genleri değiştirmez.",
+     null
+    ],
+    "evet": "Evet: gen aktarılıyor."
+   },
+   "yine": [
+    {
+     "yaz": "Bir yemek kitabından bir tarifi kesip başka kitaba yapıştır. Artık o kitabı kullanan aşçı da o yemeği yapar. Tarif gen, aşçı bakteri."
+    }
+   ],
+   "soru2": {
+    "kok": "İnsülin üretiminde bakteriye ne aktarılır?",
+    "sik": [
+     "insülin geni",
+     "kan",
+     "şeker"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Bakteri insülini genindeki bilgiyle yapar, kanla değil.",
+     "Şeker bilgi taşımaz. Tarifi düşün."
+    ],
+    "evet": "Evet: tarif, yani gen aktarılır."
+   }
+  },
+  {
+   "bolum": "Biyoteknoloji",
+   "baslik": "Neler yapılıyor?",
+   "adim": [
+    {
+     "yaz": "Bu alandaki başlıca uygulamaların adını ve ne işe yaradığını bil."
+    },
+    {
+     "yaz": "Adları tek tek oku, sağdaki açıklamayla eşleştir.",
+     "sekil": "<svg viewBox='0 0 320 230'><rect class='c-dolu' x='7' y='4' width='120' height='27' rx='0'/><text class='c-yazi' x='67' y='22' font-size='12' text-anchor='middle'>Uygulama</text><rect class='c-dolu' x='127' y='4' width='186' height='27' rx='0'/><text class='c-yazi' x='220' y='22' font-size='12' text-anchor='middle'>Ne yapılır?</text><rect class='c-cizgi' x='7' y='31' width='120' height='42' rx='0'/><text class='c-yazi' x='67' y='56.5' font-size='12' text-anchor='middle'>gen aktarımı</text><rect class='c-cizgi' x='127' y='31' width='186' height='42' rx='0'/><text class='c-yazi' x='220' y='49' font-size='12' text-anchor='middle'>bir canlının geni</text><text class='c-yazi' x='220' y='64' font-size='12' text-anchor='middle'>başka canlıya verilir</text><rect class='c-cizgi' x='7' y='73' width='120' height='42' rx='0'/><text class='c-yazi' x='67' y='98.5' font-size='12' text-anchor='middle'>klonlama</text><rect class='c-cizgi' x='127' y='73' width='186' height='42' rx='0'/><text class='c-yazi' x='220' y='91' font-size='12' text-anchor='middle'>canlının genetik</text><text class='c-yazi' x='220' y='106' font-size='12' text-anchor='middle'>kopyası oluşturulur</text><rect class='c-cizgi' x='7' y='115' width='120' height='42' rx='0'/><text class='c-yazi' x='67' y='140.5' font-size='12' text-anchor='middle'>gen tedavisi</text><rect class='c-cizgi' x='127' y='115' width='186' height='42' rx='0'/><text class='c-yazi' x='220' y='133' font-size='12' text-anchor='middle'>hatalı genin yerine</text><text class='c-yazi' x='220' y='148' font-size='12' text-anchor='middle'>sağlamı konmaya çalışılır</text><rect class='c-cizgi' x='7' y='157' width='120' height='27' rx='0'/><text class='c-yazi' x='67' y='175' font-size='12' text-anchor='middle'>DNA parmak izi</text><rect class='c-cizgi' x='127' y='157' width='186' height='27' rx='0'/><text class='c-yazi' x='220' y='175' font-size='12' text-anchor='middle'>kişi DNA’sından tanınır</text><rect class='c-cizgi' x='7' y='184' width='120' height='42' rx='0'/><text class='c-yazi' x='67' y='209.5' font-size='12' text-anchor='middle'>ıslah</text><rect class='c-cizgi' x='127' y='184' width='186' height='42' rx='0'/><text class='c-yazi' x='220' y='202' font-size='12' text-anchor='middle'>istenen özellikteki</text><text class='c-yazi' x='220' y='217' font-size='12' text-anchor='middle'>bitki, hayvan seçilir</text></svg>"
+    },
+    {
+     "yaz": "Gen aktarılmış canlılara kısaca **GDO** denir: genetiği değiştirilmiş organizma. Zararlı böceğe dayanıklı mısır buna örnektir."
+    },
+    {
+     "yaz": "**Islah**, yani yapay seçilim çok eskidir. Çiftçi en verimli koyunu ya da tohumu seçip çoğaltır. Seçimi doğa değil **insan** yapar."
+    },
+    {
+     "yaz": "Ayıralım.",
+     "satir": [
+      "seçen doğa ise: doğal seçilim",
+      "seçen insan ise: yapay seçilim"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Bir çiftçi her yıl yalnız en iri buğdayların tohumunu ekiyor. Bu nedir?",
+    "sik": [
+     "doğal seçilim",
+     "klonlama",
+     "yapay seçilim (ıslah)"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Seçimi burada doğa değil, çiftçi yapıyor.",
+     "Bir canlının birebir genetik kopyası yapılmıyor.",
+     null
+    ],
+    "evet": "Evet: seçen insan."
+   },
+   "yine": [
+    {
+     "yaz": "Her uygulamada “ne yapılıyor” diye sor: gen mi taşınıyor, kopya mı yapılıyor, kişi mi tanınıyor, en iyisi mi seçiliyor?"
+    }
+   ],
+   "soru2": {
+    "kok": "Bir olay yerindeki saç telinden kime ait olduğunu bulmak hangi uygulamadır?",
+    "sik": [
+     "klonlama",
+     "DNA parmak izi",
+     "ıslah"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Burada yeni bir canlı kopyası yapılmıyor.",
+     null,
+     "Tohum ya da hayvan seçilmiyor. Kişi tanınıyor."
+    ],
+    "evet": "Evet: ikizler dışında DNA kişiye özgüdür."
+   }
+  },
+  {
+   "bolum": "Biyoteknoloji",
+   "baslik": "Yararları ve soru işaretleri",
+   "adim": [
+    {
+     "yaz": "Bu yöntemler çok işe yarıyor. Ama bazı kaygılar da var. Sınavda ikisi de sorulur."
+    },
+    {
+     "yaz": "Aynı uygulamanın iki yanını birlikte düşün.",
+     "sekil": "<svg viewBox='0 0 320 203'><rect class='c-dolu' x='7' y='4' width='150' height='27' rx='0'/><text class='c-yazi' x='82' y='22' font-size='12' text-anchor='middle'>Yararı</text><rect class='c-dolu' x='157' y='4' width='156' height='27' rx='0'/><text class='c-yazi' x='235' y='22' font-size='12' text-anchor='middle'>Kaygı</text><rect class='c-cizgi' x='7' y='31' width='150' height='42' rx='0'/><text class='c-yazi' x='82' y='49' font-size='12' text-anchor='middle'>ilaç, aşı, insülin</text><text class='c-yazi' x='82' y='64' font-size='12' text-anchor='middle'>üretilir</text><rect class='c-cizgi' x='157' y='31' width='156' height='42' rx='0'/><text class='c-yazi' x='235' y='49' font-size='12' text-anchor='middle'>bazı yöntemler pahalı,</text><text class='c-yazi' x='235' y='64' font-size='12' text-anchor='middle'>herkes ulaşamayabilir</text><rect class='c-cizgi' x='7' y='73' width='150' height='42' rx='0'/><text class='c-yazi' x='82' y='91' font-size='12' text-anchor='middle'>ürün böceğe, kuraklığa</text><text class='c-yazi' x='82' y='106' font-size='12' text-anchor='middle'>dayanıklı olur</text><rect class='c-cizgi' x='157' y='73' width='156' height='42' rx='0'/><text class='c-yazi' x='235' y='91' font-size='12' text-anchor='middle'>çevredeki öteki</text><text class='c-yazi' x='235' y='106' font-size='12' text-anchor='middle'>canlılar etkilenebilir</text><rect class='c-cizgi' x='7' y='115' width='150' height='42' rx='0'/><text class='c-yazi' x='82' y='140.5' font-size='12' text-anchor='middle'>verim artar</text><rect class='c-cizgi' x='157' y='115' width='156' height='42' rx='0'/><text class='c-yazi' x='235' y='133' font-size='12' text-anchor='middle'>biyolojik çeşitlilik</text><text class='c-yazi' x='235' y='148' font-size='12' text-anchor='middle'>azalabilir</text><rect class='c-cizgi' x='7' y='157' width='150' height='42' rx='0'/><text class='c-yazi' x='82' y='175' font-size='12' text-anchor='middle'>suçlu, akraba</text><text class='c-yazi' x='82' y='190' font-size='12' text-anchor='middle'>belirlenir</text><rect class='c-cizgi' x='157' y='157' width='156' height='42' rx='0'/><text class='c-yazi' x='235' y='175' font-size='12' text-anchor='middle'>kişinin gen bilgisi</text><text class='c-yazi' x='235' y='190' font-size='12' text-anchor='middle'>izinsiz kullanılabilir</text></svg>"
+    },
+    {
+     "yaz": "**Biyolojik çeşitlilik**, bir yerdeki canlı çeşitlerinin zenginliğidir. Herkes tek tip tohum ekerse yerli çeşitler azalabilir."
+    },
+    {
+     "yaz": "Birlikte: “Böceğe dayanıklı mısır ekildi.”",
+     "satir": [
+      "yarar: daha az ilaç kullanılabilir",
+      "kaygı: gen yabani bitkilere geçebilir"
+     ]
+    },
+    {
+     "yaz": "Bir cümlede “olabilir” geçiyorsa bu bir **olasılıktır**. “Kesin zararlıdır” ya da “hiç sorunu yoktur” demek ayrı bir iddiadır, kanıt ister."
+    }
+   ],
+   "soru": {
+    "kok": "Hangisi biyoteknolojiyle ilgili bir kaygıdır?",
+    "sik": [
+     "insülinin bol üretilmesi",
+     "yerli tohum çeşitlerinin azalabilmesi",
+     "aşı geliştirilmesi"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Bu bir yarar. Hastalar ilaca daha rahat ulaşır.",
+     null,
+     "Aşı hastalıktan korur, bu bir yarardır."
+    ],
+    "evet": "Evet: çeşitlilik azalabilir."
+   },
+   "yine": [
+    {
+     "yaz": "Bıçak gibi düşün. Ekmek keser, dikkat edilmezse el de keser. Yararlı aracı kullanırken önlem almak gerekir."
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisi biyoteknolojinin yararıdır?",
+    "sik": [
+     "kuraklığa dayanıklı bitki geliştirilmesi",
+     "gen bilgisinin izinsiz kullanılması",
+     "yabani türlerin etkilenebilmesi"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Bu, kişinin özel bilgisiyle ilgili bir kaygıdır.",
+     "Bu, çevreyle ilgili bir kaygıdır."
+    ],
+    "evet": "Evet: az suyla ürün alınabilir."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi",
+   "baslik": "Deney sorusu: değişkenleri bul",
+   "adim": [
+    {
+     "yaz": "Bu konu çoğunlukla deneyle sorulur. Önce üç sözcük öğrenelim."
+    },
+    {
+     "yaz": "**Bağımsız değişken:** senin bilerek değiştirdiğin. **Bağımlı değişken:** sonucuna baktığın. **Kontrol edilen değişken:** hepsinde aynı tuttuğun."
+    },
+    {
+     "yaz": "Soru: Zeynep aynı bitkiden alınan iki çuha fidesini aynı toprakta, aynı ışıkta, aynı suyla büyütüyor. Yalnız sıcaklık farklı.",
+     "sekil": "<svg viewBox='0 0 320 162'><polygon class='c-dolu3' points='60,90 100,90 94,116 66,116'/><line class='c-cizgi' x1='80' y1='90' x2='80' y2='58'/><circle class='c-vurgu s-bos' cx='80' cy='31' r='9'/><circle class='c-vurgu s-bos' cx='92.3637' cy='39.9828' r='9'/><circle class='c-vurgu s-bos' cx='87.6412' cy='54.5172' r='9'/><circle class='c-vurgu s-bos' cx='72.3588' cy='54.5172' r='9'/><circle class='c-vurgu s-bos' cx='67.6363' cy='39.9828' r='9'/><circle class='c-dolu3' cx='80' cy='44' r='5'/><text class='c-yazi' x='80' y='19' font-size='13' text-anchor='middle'>1. saksı</text><text class='c-yazi' x='80' y='134' font-size='13' text-anchor='middle'>18 °C</text><text class='c-yazi' x='80' y='149' font-size='13' text-anchor='middle'>kırmızı</text><polygon class='c-dolu3' points='220,90 260,90 254,116 226,116'/><line class='c-cizgi' x1='240' y1='90' x2='240' y2='58'/><circle class='c-cizgi' cx='240' cy='31' r='9'/><circle class='c-cizgi' cx='252.364' cy='39.9828' r='9'/><circle class='c-cizgi' cx='247.641' cy='54.5172' r='9'/><circle class='c-cizgi' cx='232.359' cy='54.5172' r='9'/><circle class='c-cizgi' cx='227.636' cy='39.9828' r='9'/><circle class='c-dolu3' cx='240' cy='44' r='5'/><text class='c-yazi' x='240' y='19' font-size='13' text-anchor='middle'>2. saksı</text><text class='c-yazi' x='240' y='134' font-size='13' text-anchor='middle'>32 °C</text><text class='c-yazi' x='240' y='149' font-size='13' text-anchor='middle'>beyaz</text></svg>"
+    },
+    {
+     "yaz": "Değişkenleri yaz.",
+     "satir": [
+      "değiştirdiği: sıcaklık → bağımsız",
+      "baktığı: çiçek rengi → bağımlı",
+      "aynı tuttuğu: toprak, ışık, su → kontrol edilen"
+     ]
+    },
+    {
+     "yaz": "Sonucu yorumla.",
+     "satir": [
+      "renk çevreye göre değişti",
+      "genlerin yapısı değişmedi",
+      "modifikasyon"
+     ]
+    },
+    {
+     "yaz": "Peki bunu nasıl kanıtlar? 2. saksıyı 18 °C’ye alır. Yeni çiçekler kırmızı açarsa değişimin kalıcı olmadığı görülür."
+    }
+   ],
+   "soru": {
+    "kok": "Bir öğrenci sinekleri 16 °C ve 25 °C’de büyütüp kanat şekline bakıyor. Bağımsız değişken hangisidir?",
+    "sik": [
+     "kanat şekli",
+     "sineklerin besini",
+     "sıcaklık"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Kanat şekli sonuçta bakılan şey, yani bağımlı değişken.",
+     "Besin hepsinde aynı tutulur, kontrol edilen değişkendir.",
+     null
+    ],
+    "evet": "Evet: bilerek değiştirilen sıcaklık."
+   },
+   "yine": [
+    {
+     "yaz": "Çayı düşün. Şeker sayısını **sen** değiştirirsin: bağımsız. Tadına **bakarsın**: bağımlı. Bardak ve çay **aynı**: kontrol edilen."
+    }
+   ],
+   "soru2": {
+    "kok": "Aynı deneyde bağımlı değişken hangisidir?",
+    "sik": [
+     "kanat şekli",
+     "sıcaklık",
+     "besin miktarı"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Sıcaklığı öğrenci bilerek değiştiriyor.",
+     "Besin iki grupta da aynı tutuluyor."
+    ],
+    "evet": "Evet: sonuçta kanat şekline bakılıyor."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi",
+   "baslik": "Soruya nereden başlarım?",
+   "adim": [
+    {
+     "yaz": "Bir örnek verilip “bu nedir” diye sorulunca şu yolu izle. Önce DNA’yı sor, sonra çevreyi.",
+     "sekil": "<svg viewBox='0 0 320 236'><rect class='c-dolu' x='60' y='4' width='200' height='46' rx='5'/><text class='c-yazi' x='160' y='24' font-size='12' text-anchor='middle'>DNA dizilişi ya da kromozom</text><text class='c-yazi' x='160' y='39' font-size='12' text-anchor='middle'>sayısı değişti mi?</text><line class='c-cizgi' x1='100' y1='52' x2='72' y2='78'/><polyline class='c-cizgi' points='80.0,76.3 72,78 74.3,70.2'/><text class='c-yazi' x='66' y='68' font-size='12' text-anchor='middle'>evet</text><line class='c-cizgi' x1='220' y1='52' x2='226' y2='78'/><polyline class='c-cizgi' points='228.5,70.2 226,78 220.3,72.1'/><text class='c-yazi' x='252' y='68' font-size='12' text-anchor='middle'>hayır</text><rect class='c-dolu2' x='8' y='80' width='110' height='30' rx='5'/><text class='c-yazi' x='63' y='100' font-size='13' text-anchor='middle'>mutasyon</text><rect class='c-dolu' x='130' y='80' width='184' height='46' rx='5'/><text class='c-yazi' x='222' y='100' font-size='12' text-anchor='middle'>Özellik, çevre etkisiyle</text><text class='c-yazi' x='222' y='115' font-size='12' text-anchor='middle'>sonradan mı oluştu?</text><line class='c-cizgi' x1='180' y1='128' x2='130' y2='158'/><polyline class='c-cizgi' points='138.2,158.0 130,158 133.8,150.8'/><text class='c-yazi' x='134' y='146' font-size='12' text-anchor='middle'>evet</text><line class='c-cizgi' x1='250' y1='128' x2='254' y2='158'/><polyline class='c-cizgi' points='257.2,150.5 254,158 248.9,151.6'/><text class='c-yazi' x='278' y='146' font-size='12' text-anchor='middle'>hayır</text><rect class='c-dolu2' x='40' y='160' width='124' height='30' rx='5'/><text class='c-yazi' x='102' y='180' font-size='13' text-anchor='middle'>modifikasyon</text><rect class='c-dolu3' x='182' y='160' width='134' height='66' rx='5'/><text class='c-yazi' x='249' y='180' font-size='12' text-anchor='middle'>türün doğuştan gelen,</text><text class='c-yazi' x='249' y='195' font-size='12' text-anchor='middle'>yaşamaya yarayan</text><text class='c-yazi' x='249' y='210' font-size='12' text-anchor='middle'>özelliği: adaptasyon</text></svg>"
+    },
+    {
+     "yaz": "Birlikte: “Bir bölgede doğan kelebekler, kanat desenleriyle yapraklara benziyor.”",
+     "satir": [
+      "DNA’da yeni bir değişiklik anlatılmıyor",
+      "sonradan olmamış, doğuştan",
+      "saklanmaya yarıyor: adaptasyon"
+     ]
+    },
+    {
+     "yaz": "Bir tane daha: “Işın verilen tohumdan farklı renkte çiçek çıktı. Yavruları da aynı renkte.”",
+     "satir": [
+      "ışın DNA’yı bozabilir",
+      "yavruya geçmiş: genlerde",
+      "mutasyon"
+     ]
+    },
+    {
+     "yaz": "Son denetim: “bütün”, “kesinlikle”, “ihtiyaç duyduğu için” sözleri geçen yargılar çoğunlukla tuzaktır."
+    }
+   ],
+   "soru": {
+    "kok": "Aynı ağacın gölgedeki yaprakları geniş, güneştekiler dar. Hepsinin DNA’sı aynı. Bu nedir?",
+    "sik": [
+     "modifikasyon",
+     "mutasyon",
+     "doğal seçilim"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "DNA’nın aynı olduğu söyleniyor. Mutasyonda diziliş değişir.",
+     "Tek ağacın yaprakları anlatılıyor, topluluk yok."
+    ],
+    "evet": "Evet: ışık, genlerin işleyişini etkilemiş."
+   },
+   "yine": [
+    {
+     "yaz": "Sırayla sor.",
+     "satir": [
+      "DNA değişmiş mi? hayır, aynı",
+      "çevre farkı var mı? evet, ışık",
+      "sonradan mı oluşmuş? evet"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Yavrularında da görülen uzun kirpikler deveyi kumdan korur. Bu nedir?",
+    "sik": [
+     "modifikasyon",
+     "biyoteknoloji",
+     "adaptasyon"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Modifikasyon yavruya geçmez.",
+     "Burada insanın yaptığı bir uygulama yok.",
+     null
+    ],
+    "evet": "Evet: kalıtsal ve ortamına uygun."
+   }
+  }
+ ]
+}

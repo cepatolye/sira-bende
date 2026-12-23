@@ -1,0 +1,197 @@
+from dna import *
+def cicek(x,y,renk,alt,ust=''):
+    # y: saksının tabanı
+    k={'kırmızı':'c-vurgu s-bos','beyaz':'c-cizgi','mavi':'c-dolu','pembe':'c-vurgu s-bos'}[renk]
+    o=[f"<polygon class='c-dolu3' points='{x-20},{y-26} {x+20},{y-26} {x+14},{y} {x-14},{y}'/>",L(x,y-26,x,y-58)]
+    o+=[C(x+13*math.cos(i*math.pi*2/5-math.pi/2),y-72+13*math.sin(i*math.pi*2/5-math.pi/2),9,k) for i in range(5)]+[C(x,y-72,5,'c-dolu3')]
+    return ''.join(o)+T(x,y-97,ust,13)+coklu(x,y+18,alt,13)
+def ikicicek(l,r):
+    return S(162,cicek(80,116,*l),cicek(240,116,*r))
+def tilki(x,kulak,alt):
+    h=kulak
+    return f"<polygon class='c-dolu2' points='{x-30},56 {x-24-h*.25:.0f},{58-h} {x-4},50'/><polygon class='c-dolu2' points='{x+30},56 {x+24+h*.25:.0f},{58-h} {x+4},50'/>"+f"<polygon class='c-dolu' points='{x-34},54 {x+34},54 {x+14},86 {x},98 {x-14},86'/>"+C(x-12,66,2.5,'c-cizgi')+C(x+12,66,2.5,'c-cizgi')+C(x,95,3,'c-cizgi')+coklu(x,118,alt,13)
+def tilkiler():return S(142,tilki(80,24,'kutup tilkisi\nkulaklar kısa'),tilki(240,56,'çöl tilkisi\nkulaklar uzun'))
+def karar():
+    return S(236,R(60,4,200,46,'c-dolu'),coklu(160,24,'DNA dizilişi ya da kromozom\nsayısı değişti mi?',12),ok(100,52,72,78),T(66,68,'evet',12),ok(220,52,226,78),T(252,68,'hayır',12),
+     R(8,80,110,30,'c-dolu2'),T(63,100,'mutasyon',13),R(130,80,184,46,'c-dolu'),coklu(222,100,'Özellik, çevre etkisiyle\nsonradan mı oluştu?',12),ok(180,128,130,158),T(134,146,'evet',12),ok(250,128,254,158),T(278,146,'hayır',12),
+     R(40,160,124,30,'c-dolu2'),T(102,180,'modifikasyon',13),R(182,160,134,66,'c-dolu3'),coklu(249,180,'türün doğuştan gelen,\nyaşamaya yarayan\nözelliği: adaptasyon',12))
+M1,M2,M3,M4,M5='Mutasyon','Modifikasyon','Adaptasyon ve seçilim','Biyoteknoloji','Sınavdaki gibi'
+parca=[
+P(M1,'Defteri kopyalarken bir harf kayarsa',[
+ a('Bir defteri elinle kopyaladığını düşün. Yüzlerce sayfada bir harf yanlış yazılabilir: “kaz” yerine “kız”. Anlam değişir.'),
+ a('DNA da canlının bilgi defteridir. Dört harfi vardı: A, T, G, C. Bilgiyi bu harflerin **sırası** taşır.'),
+ a('DNA’nın dizilişinde bir harf değişebilir, eksilebilir ya da fazladan eklenebilir.',tb([['Durum','Zincir'],['başta','A T G C A'],['harf değişti','A T C C A'],['harf eksildi','A T C A'],['harf eklendi','A T G G C A']],(110,140),13)),
+ a('DNA’nın dizilişinde ya da kromozomların sayısında veya yapısında olan bu değişikliklere **mutasyon** denir.'),
+ b('Birlikte bakalım: eski T G G A, yeni T G C A','harfleri sırayla karşılaştır','3. harf G iken C olmuş','diziliş değişmiş: mutasyon')],
+ q('Mutasyon neyin değişmesidir?',['saçın kesilmesi gibi görünüşün','DNA’nın dizilişinin','yaşanan yerin'],1,['Saç kesilince DNA aynı kalır.','Taşınmak DNA’nın harflerini değiştirmez.'],'Evet: değişen, bilginin kendisidir.'),
+ [a('Yemek tarifinde “1 kaşık tuz” yerine “1 bardak tuz” yazılmış. Mutfak aynı, aşçı aynı. Değişen, tarifin yazısı.')],
+ q('Eski zincir A A G T, yeni zincir A A G C. Ne olmuştur?',['Son harf değişmiş, bu mutasyondur.','Hiçbir şey değişmemiş.','DNA yok olmuştur.'],0,['Harfleri tek tek karşılaştır. Sonuncuya bak.','Zincir yerinde duruyor. Yalnız bir harfi farklı.'],'Evet: T yerine C gelmiş.')),
+P(M1,'Mutasyona ne yol açar?',[
+ a('Mutasyon bazen kendiliğinden, DNA kopyalanırken olur. Bazı etkenler ise mutasyon olasılığını artırır.'),
+ a('En bilinen etken **radyasyondur**. Röntgen ışınları ve Güneş’ten gelen morötesi ışınlar buna örnektir.'),
+ a('Bazı zararlı **kimyasal maddeler** de DNA’yı bozabilir. Sigara dumanında böyle maddeler vardır.',tb([['Etken','Örnek'],['ışınlar (radyasyon)','röntgen, morötesi ışın'],['kimyasallar','sigara dumanındaki maddeler'],['kopyalama hatası','kendiliğinden olabilir']],(130,180),12)),
+ a('Bu yüzden röntgen çekilirken kurşun önlük kullanılabilir. Yaz öğlesinde uzun süre güneşte kalınmaması istenir.'),
+ b('“Olasılığı artırır” ne demek?','her güneşe çıkanda mutasyon olur: yanlış','uzun ve sık kalınca olasılık artar: doğru')],
+ q('Hangisi mutasyon olasılığını artırır?',['yürüyüş yapmak','su içmek','uzun süre radyasyon almak'],2,['Yürüyüş DNA’nın dizilişini bozmaz.','Su DNA’nın dizilişini bozmaz.'],'Evet: radyasyon DNA’yı bozabilir.'),
+ [a('Defteri yağmurda taşırsan harflerin bozulma olasılığı artar. Radyasyon da DNA defteri için yağmur gibidir.')],
+ q('Güneşte uzun süre korunmasız kalmak neden zararlıdır?',['Kromozom sayısını hep iki katına çıkarır.','Morötesi ışınlar DNA’ya zarar verebilir.','Kan grubunu değiştirir.'],1,['Böyle kesin bir etki yoktur.','Kan grubu güneşle değişmez.'],'Evet: ışın DNA’yı bozabilir.')),
+P(M1,'Her mutasyon kötü müdür?',[
+ a('Bir harf değişince anlam bozulabilir. Bazen de hiç fark edilmez. Çok seyrek olarak işe bile yarar.'),
+ a('Mutasyonların bir bölümü **zararlıdır**: orak hücreli anemi hastalığı bir gen mutasyonundan doğar.'),
+ a('Bazıları canlıyı etkilemez. Bazıları da yaşadığı ortamda canlıya **yarar** sağlayabilir.',tb([['Mutasyon','Sonuç'],['kan hücresinin\nşeklini bozan','zararlı'],['görünüşü\ndeğiştirmeyen','etkisiz'],['böceği ilaca\ndayanıklı yapan','böcek için yararlı']],(150,140),13)),
+ a('Mutasyon canlının “ihtiyacına göre” olmaz. **Rastgele** olur. Yararlı mı zararlı mı olduğu sonra ortaya çıkar.'),
+ b('Cümleleri tart.','“bütün mutasyonlar zararlıdır”: yanlış','“bazı mutasyonlar yararlı olabilir”: doğru','“canlı isteyince mutasyon geçirir”: yanlış')],
+ q('Mutasyon için hangisi doğrudur?',['Yararlı da zararlı da olabilir.','Hepsi hastalığa yol açar.','Canlı isterse olur.'],0,['Etkisiz ya da yararlı olanlar da vardır.','Mutasyon istekle değil, rastgele olur.'],'Evet: sonuç mutasyondan mutasyona değişir.'),
+ [a('“Kar” sözcüğünün bir harfini rastgele değiştir. “Kağ” anlamsız, “kap” anlamlı olur. Rastgele değişim bazen bozar, bazen işe yarar.')],
+ q('“Bütün mutasyonlar zararlıdır.” cümlesi neden yanlıştır?',['Mutasyon diye bir şey yoktur.','Mutasyonlar yalnız bitkilerde olur.','Etkisiz ve yararlı olanlar da vardır.'],2,['DNA dizilişi gerçekten değişebilir.','Hayvanlarda ve insanda da olur.'],'Evet: “bütün” sözü cümleyi bozuyor.')),
+P(M1,'Hangi hücrede olduğu önemli',[
+ a('Vücudunda iki tür hücre düşün. Biri **vücut hücreleri**: deri, kas, kemik. Öteki **üreme hücreleri**: yavruyu oluşturanlar.'),
+ a('Yavruya yalnız üreme hücreleri gider. Deri hücresi yavruya gitmez.',S(134,R(10,6,140,34,'c-dolu'),T(80,28,'deri hücresinde',13),R(170,6,140,34,'c-dolu2'),T(240,28,'üreme hücresinde',13),ok(80,42,80,70),ok(240,42,240,70),R(10,72,140,48,'c-cizgi'),coklu(80,92,'kişide kalır,\nyavruya geçmez',13),R(170,72,140,48,'c-cizgi'),coklu(240,92,'yavruya\ngeçebilir',13))),
+ a('Demek ki: **üreme hücresindeki** mutasyon yavruya geçebilir. **Vücut hücresindeki** mutasyon yavruya geçmez.'),
+ b('Birlikte karar verelim.','kas hücresinde mutasyon → kişide kalır','sperm hücresinde mutasyon → yavruya geçebilir','yumurta hücresinde mutasyon → yavruya geçebilir'),
+ a('“Geçebilir” dedik, “kesin geçer” demedik. O üreme hücresi yavruyu oluşturmazsa geçmez.')],
+ q('Bir kişinin akciğer hücresinde mutasyon oldu. Bu mutasyon çocuğuna geçer mi?',['Geçer, bütün mutasyonlar kalıtsaldır.','Geçmez, vücut hücresinde olmuş.','Yalnız kız çocuğuna geçer.'],1,['Yavruya giden hücreleri düşün. Akciğer hücresi gider mi?','Cinsiyetin burada önemi yok. Hücrenin türüne bak.'],'Evet: akciğer hücresi yavruya gitmez.'),
+ [a('Kendi kitabına yazdığın not yalnız sende kalır. Kardeşine fotokopi verdiğin sayfada hata varsa ona da geçer. Üreme hücresi o fotokopidir.')],
+ q('Hangi hücredeki mutasyon yavruya aktarılabilir?',['yumurta','kemik','deri'],0,['Kemik hücresi vücut hücresidir, yavruya gitmez.','Deri hücresi vücut hücresidir, yavruya gitmez.'],'Evet: yumurta bir üreme hücresidir.')),
+P(M1,'Mutasyon örnekleri',[
+ a('Bazı mutasyonlar tek bir geni, bazıları kromozom sayısını etkiler.'),
+ a('**Gen değişikliği** örnekleri: orak hücreli anemi, altıparmaklılık, albinizm (vücudun renk maddesi yapamaması).'),
+ a('**Kromozom sayısı** örneği: Down sendromu. Bu kişilerin hücrelerinde 46 yerine **47** kromozom bulunur.',tb([['Örnek','Değişen'],['orak hücreli anemi','gen'],['altıparmaklılık','gen'],['albinizm','gen'],['Down sendromu','kromozom sayısı']],(150,130),13)),
+ a('Bu özellikler kişinin seçimi ya da hatası değildir. Genlerinde ya da kromozomlarında olan farktan gelir. Bulaşmaz.'),
+ b('Örnekte ortak yönü bul.','hepsinde DNA ya da kromozom farklı','çevre düzelince kaybolmaz','o hâlde hepsi mutasyon')],
+ q('Hangisi kromozom sayısındaki değişmeye örnektir?',['Down sendromu','altıparmaklılık','güneşte bronzlaşma'],0,['Altıparmaklılık gen düzeyinde bir farktır.','Bronzlaşmada ne gen ne kromozom sayısı değişir.'],'Evet: 46 yerine 47 kromozom.'),
+ [a('Kitapta iki tür hata olabilir. Bir harf yanlış basılır: gen değişikliği. Bir cilt fazladan konur: kromozom sayısı değişikliği.')],
+ q('Hangisi mutasyon örneğidir?',['sporla kasların gelişmesi','saçın boyanması','altıparmaklılık'],2,['Spor yapınca DNA’nın dizilişi değişmez.','Boya DNA’yı değiştirmez.'],'Evet: genlerdeki farktan doğar.')),
+P(M2,'Aynı çiçek, iki renk',[
+ a('Çuha çiçeği adında bir bitki var. Serin yerde büyütürsen kırmızı, sıcak yerde büyütürsen beyaz çiçek açar.',ikicicek(('kırmızı','15-20 °C\nkırmızı çiçek'),('beyaz','30-35 °C\nbeyaz çiçek'))),
+ a('Bitkinin genleri mi değişti? Hayır. Beyaz çiçekli bitkiyi serin yere al: yeni açan çiçekler yine **kırmızı** olur.'),
+ a('DNA’nın harfleri aynı kaldı. Değişen, genlerin **çalışma biçimi**. Buna genlerin **işleyişi** denir.'),
+ a('Çevrenin etkisiyle genlerin işleyişi değişir ve görünüş farklılaşırsa buna **modifikasyon** denir. Gen **yapısı** değişmez.'),
+ b('Birlikte ayıralım.','sıcaklık değişti: çevre','çiçek rengi değişti: görünüş','DNA dizilişi aynı kaldı','adı: modifikasyon')],
+ q('Çuha çiçeğinin rengi sıcakta değişince hangisi aynı kalır?',['çiçeğin görünüşü','DNA dizilişi','ortamın sıcaklığı'],1,['Renk değişti, yani görünüş farklı.','Rengi değiştiren zaten sıcaklığın değişmesi.'],'Evet: harfler aynı, işleyiş farklı.'),
+ [a('Radyo düşün. Sesini açıp kıstın: radyo aynı radyo, yalnız çalışması değişti. İçindeki devreyi değiştirseydin o mutasyona benzerdi.')],
+ q('Modifikasyonda ne değişir?',['genlerin yapısı','kromozom sayısı','genlerin işleyişi'],2,['Yapı değişirse adı mutasyon olur.','Kromozom sayısı değişirse adı mutasyon olur.'],'Evet: yapı aynı, işleyiş farklı.')),
+P(M2,'Modifikasyon örnekleri',[
+ a('Hepsinde aynı soruyu sor: **Hangi çevre koşulu** değişti, görünüşte ne oldu?'),
+ a('Koşullar sıcaklık, ışık, besin, nem ya da spor olabilir.',tb([['Canlı','Çevre koşulu','Görünen değişim'],['insan','güneş ışığı','ten koyulaşır'],['insan','spor','kaslar gelişir'],['bal arısı','besin','kraliçe ya da\nişçi arı olur'],['sirke sineği','sıcaklık','kanat düz ya da\nkıvrık olur'],['ortanca','toprağın asitliği','çiçek mavi ya da\npembe olur']],(82,108,124),12)),
+ a('Arıya bakalım. Dişi larvalar aynı kovanda büyür. Sürekli **arı sütüyle** beslenen kraliçe olur, ötekiler işçi olur. Farkı **besin** yaratır.'),
+ b('Sirke sineğinde deneyi okuyalım.','16 °C’de büyüyen: düz kanat','25 °C’de büyüyen: kıvrık kanat','değişen koşul: sıcaklık')],
+ q('Kraliçe arı ile işçi arının farklı gelişmesinin nedeni nedir?',['larvayken farklı beslenmeleri','kovanda mutasyon olması','işçi arıların yaşlı olması'],0,['Burada DNA dizilişinin değişmesi gerekmiyor. Neyle beslendiklerini düşün.','Fark yaştan değil, larvayken başlar.'],'Evet: besin gen işleyişini etkiler.'),
+ [a('Aynı hamurdan iki ekmek yap. Birini az, birini çok pişir. Hamur aynı ama ekmekler farklı görünür. Çevre fırın gibidir.')],
+ q('Hangisi modifikasyondur?',['albino doğmak','yazın güneşte bronzlaşmak','47 kromozomlu olmak'],1,['Albinizm genlerdeki farktan gelir.','Kromozom sayısı değişmişse mutasyondur.'],'Evet: çevre etkisi, güneş ışığı.')),
+P(M2,'Yavruya geçer mi?',[
+ a('Bir sporcu yıllarca çalıştı, kasları gelişti. Çocuğu kaslı mı doğar? Hayır.'),
+ a('Yavruya giden şey genlerdir. Sporcunun genlerinin yapısı değişmedi. Bu yüzden modifikasyon **kalıtsal değildir**, yavruya geçmez.',akis(['spor → kas gelişir','genlerin yapısı aynı kalır','çocuğa aynı genler gider:\nhazır kas gitmez'],230)),
+ a('Çevre koşulu ortadan kalkınca modifikasyon **çoğunlukla** geri döner. Kışın tenin açılır, spor bırakılınca kas küçülür.'),
+ a('Ama bazıları geri dönmez. İşçi arı büyüdükten sonra arı sütü yese de kraliçe olmaz.'),
+ b('İki soruyla denetle.','DNA değişti mi? hayır','yavruya geçer mi? hayır','modifikasyon')],
+ q('Yazın bronzlaşan annenin bebeği için hangisi doğrudur?',['Bronz tenli doğar.','Mutasyona uğrar.','Bronzluk bebeğe geçmez.'],2,['Bronzluk genlerin yapısını değiştirmedi. Bebeğe genler gider.','Annenin bronzlaşması bebekte mutasyon demek değildir.'],'Evet: modifikasyon kalıtsal değildir.'),
+ [a('Kitabın kapağını kapladın. Fotokopisini çekince kaplama kopyalanmaz, yalnız yazı kopyalanır. Kaplama modifikasyon, yazı gendir.')],
+ q('Kuyruğu kesilen bir farenin yavruları nasıl doğar?',['kuyruksuz','kuyruklu','kuyrukları yarım'],1,['Kesmek genleri değiştirmez. Yavruya genler gider.','Kuyruk bilgisi genlerde olduğu gibi duruyor.'],'Evet: genler aynı kaldı.')),
+P(M2,'Mutasyon ile modifikasyonu ayıralım',[
+ a('İkisini yan yana koyalım. En çok burada karışır.',tb([['','Mutasyon','Modifikasyon'],['Ne değişir?','genin yapısı,\nkromozom','genin işleyişi'],['Nedeni','ışın, kimyasal,\nkopyalama hatası','sıcaklık, ışık,\nbesin, spor'],['Yavruya','üreme hücresinde\nise geçebilir','geçmez'],['Geri döner mi?','genellikle dönmez','çoğunlukla döner']],(86,116,112),12)),
+ a('Kısa bir hatırlatıcı: **Mutasyon yazıyı, modifikasyon okunuşu değiştirir.**'),
+ a('Dikkat: Güneş iki yerde de geçer. Güneşte **bronzlaşmak** modifikasyondur. Güneş ışınlarının **DNA’yı bozması** mutasyondur.'),
+ b('Birlikte: “Bir bitki az ışıkta soluk yapraklı oldu. Işığa konunca yeşerdi.”','değişen koşul: ışık','koşul düzelince geri döndü','DNA değişmemiş: modifikasyon')],
+ q('Radyasyon alan bir böceğin üreme hücrelerinde gen dizilişi değişti. Bu nedir?',['modifikasyon','bronzlaşma','mutasyon'],2,['Modifikasyonda gen dizilişi aynı kalır.','Bronzlaşmada dizilişin değişmesi gerekmez.'],'Evet: diziliş değiştiyse mutasyondur.'),
+ [a('Tek soru sor: “DNA’nın harfleri değişti mi?” Evetse mutasyon. Hayırsa ve nedeni çevreyse modifikasyon.')],
+ q('Hangisi yalnız modifikasyon için doğrudur?',['Genin yapısı değişmez.','Kromozom sayısı artar.','Radyasyonla gen bozulur.'],0,['Kromozom sayısının değişmesi mutasyondur.','Genin bozulması mutasyondur.'],'Evet: yalnız işleyiş değişir.')),
+P(M3,'Yaşadığı yere uygun canlılar',[
+ a('Kutup ayısını düşün. Kürkü kalın, rengi kara uygun, derisinin altı yağlı. Çölde değil, buzda yaşamaya uygun.'),
+ a('Kaktüs çölde yaşar. Yaprakları diken gibidir, gövdesi kalın ve mumsu bir tabakayla kaplıdır. İkisi de su kaybını azaltır. Gövdesinde su depolar.'),
+ a('Canlının yaşadığı ortamda yaşama ve üreme şansını artıran **kalıtsal** özelliklere **adaptasyon** (çevreye uyum) denir.',tb([['Canlı','Özelliği','Ne işe yarar?'],['kutup ayısı','kalın yağ tabakası','ısı kaybını azaltır'],['kaktüs','diken yaprak','su kaybını azaltır'],['ördek','perdeli ayak','yüzmeyi sağlar'],['deve','geniş ayak tabanı','kuma batmayı önler']],(78,118,120),12)),
+ a('“Kalıtsal” sözü önemli. Kaktüsün yavrusu da dikenlidir. Bu özellik genlerde yazılıdır, nesilden nesile geçer.'),
+ b('Birlikte: devenin kirpikleri uzundur.','nerede yaşar? çölde','ne işe yarar? gözü kumdan korur','yavrusunda da var: adaptasyon')],
+ q('Hangisi adaptasyondur?',['sporcunun kaslarının gelişmesi','ördeğin perdeli ayaklı olması','evcil kuşun söz öğrenmesi'],1,['Bu özellik yavruya geçmez, sonradan oluşur.','Öğrenmek kalıtsal bir vücut özelliği değildir.'],'Evet: yüzmeye uygun, kalıtsal özellik.'),
+ [a('Her işin uygun ayakkabısı var: karda bot, kumsalda terlik. Canlı ayakkabısını seçmez, uygun özellikle **doğar**.')],
+ q('Kaktüsün yapraklarının diken biçiminde olması ne sağlar?',['daha çok gölge','daha çok su kaybı','su kaybının azalması'],2,['İnce dikenler gölge yapmaya yetmez. Çölde az bulunan şeyi düşün.','Geniş yaprak çok su kaybeder. Diken bunun tersi.'],'Evet: çölde su azdır, bu çok işe yarar.')),
+P(M3,'Aynı ortama benzer çözümler',[
+ a('İki tilkiye bak. Biri kutupta, biri çölde yaşıyor. En belirgin fark kulaklarında.',tilkiler()),
+ a('Vücut ısısının bir bölümü kulak gibi uzantılardan kaybedilir. Kulak **büyükse** çok ısı kaybedilir, **küçükse** az.'),
+ b('Ortamla özelliği eşleştirelim.','çöl sıcak: ısı kaybetmek iyi → büyük kulak','kutup soğuk: ısıyı tutmak iyi → küçük kulak'),
+ a('Farklı türler aynı ortamda yaşıyorsa **benzer** özellikler gösterebilir. Çölde yaşayan tilki de tavşan da çoğunlukla uzun kulaklıdır.'),
+ a('Kutup ayısı ile kutup tilkisi de ayrı türlerdir. İkisinin de kürkü kalındır, çünkü ortamları benzer.')],
+ q('Kulakları çok küçük, kürkü kalın bir hayvan büyük olasılıkla nerede yaşar?',['soğuk bir bölgede','sıcak bir çölde','yağmur ormanında'],0,['Çölde ısıyı tutmak değil, kaybetmek işe yarar.','Yağmur ormanı da sıcaktır. Kalın kürk nerede işe yarar?'],'Evet: iki özellik de ısıyı tutar.'),
+ [a('Kışın ellerini cebine sokar, büzülürsün. Yazın kollarını açarsın. Küçük kulak büzülmek, büyük kulak kolları açmak gibidir.')],
+ q('Kutup ayısı ile kutup tilkisinin kalın kürklü olmasının nedeni nedir?',['aynı tür olmaları','benzer ortamda yaşamaları','spor yapmaları'],1,['Biri ayı, öteki tilki. Ortak olan başka bir şey var.','Kürk sporla kalınlaşmaz, kalıtsaldır.'],'Evet: ikisi de soğukta yaşar.')),
+P(M3,'Adaptasyon mu, modifikasyon mu?',[
+ a('İkisinde de çevre geçer, bu yüzden karışır. Ayıran iki soru var.'),
+ a('**1.** Yavruya geçer mi? **2.** Bütün türde doğuştan mı var, yoksa bir bireyde sonradan mı oldu?',tb([['','Adaptasyon','Modifikasyon'],['Yavruya geçer mi?','evet','hayır'],['Ne zaman?','doğuştan gelir','sonradan oluşur'],['Kimde?','türün bireylerinde','koşulu yaşayan\nbireyde']],(108,102,104),12)),
+ b('Birlikte: iki cümle.','“Kutup ayısının kürkü beyaz görünür.”','türde ortak, yavruda da var → adaptasyon','“Ayşe tatilde bronzlaştı.”','bir kişi, sonradan → modifikasyon'),
+ a('Adaptasyon bir günde olmaz. Canlı “soğuk geldi, kürkümü kalınlaştırayım” diye karar vermez. Çok uzun sürede, nesiller boyunca ortaya çıkar.')],
+ q('Hangisi adaptasyon değildir?',['nilüferin geniş yapraklı olması','devenin geniş ayak tabanlı olması','ağırlık çalışan kişinin kaslanması'],2,['Geniş yaprak suda yaşayan bu bitkide kalıtsaldır.','Bu özellik deve yavrularında da vardır.'],'Evet: sonradan olur, yavruya geçmez.'),
+ [a('Doğuştan gelen göz rengi ile taktığın gözlük gibi düşün. Biri seninle doğdu ve çocuğuna geçebilir, öteki sonradan geldi.')],
+ q('Aynı bitkiden iki parça alınıyor. Yükseğe dikilen kısa, ovaya dikilen uzun oluyor. Bu boy farkı nedir?',['adaptasyon','modifikasyon','mutasyon'],1,['Fark doğuştan değil, dikildiği yerden kaynaklanıyor.','DNA değişmedi, yalnız ortam değişti.'],'Evet: çevre etkisi, kalıtsal değil.')),
+P(M3,'Varyasyon: aynı tür içindeki farklar',[
+ a('Sınıfına bak. Hepiniz insansınız, aynı türdensiniz. Ama boyunuz, saçınız, göz renginiz farklı.'),
+ a('Aynı **türün** bireyleri arasındaki farklılıklara **varyasyon** denir. Tür içi çeşitlilik demektir.',tb([['Tür','Bireyler arasındaki fark'],['insan','göz rengi, kan grubu'],['kedi','tüy rengi'],['fasulye','tohum rengi ve büyüklüğü']],(90,200),13)),
+ a('Kedi ile köpek arasındaki fark varyasyon değildir. Çünkü onlar **ayrı türler**.'),
+ b('Birlikte karar verelim.','siyah kedi, sarı kedi → aynı tür → varyasyon','kartal, serçe → ayrı tür → değil'),
+ a('Çeşitliliğin nedenleri arasında mutasyonlar ve anne baba genlerinin yavruda yeni biçimlerde bir araya gelmesi vardır.')],
+ q('Hangisi varyasyondur?',['aynı tür güvercinlerin farklı renkte olması','balık ile kurbağanın farklı olması','kedi ile köpeğin farklı olması'],0,['Balık ile kurbağa ayrı türlerdir.','Kedi ile köpek ayrı türlerdir.'],'Evet: aynı tür içindeki fark.'),
+ [a('Aynı kalıptan çıkmış ama farklı boyanmış fincanlar düşün. Hepsi fincan: varyasyon. Fincanla tabak farkı ise başka bir şey.')],
+ q('Bir tarladaki aynı tür papatyaların farklı boylarda olması neye örnektir?',['tür değişmesine','varyasyona','kromozom sayısına'],1,['Papatya papatya olarak kalıyor.','Boy farkına bakarak kromozom sayısı söylenemez.'],'Evet: tür içi çeşitlilik.')),
+P(M3,'Doğal seçilim',[
+ a('Açık renkli ağaçlarda yaşayan böcekler düşün. Kimisi açık, kimisi koyu renkli. Bu bir varyasyondur.'),
+ a('Kuşlar hangisini daha çabuk görür? Açık ağaçta **koyu** böcek göze çarpar, avlanır. Açık renkliler saklanır.',S(118,R(20,8,280,70,'c-cizgi'),*[C(x,y,8,'c-cizgi') for x,y in((60,30),(110,56),(160,26),(210,58))],*[C(x,y,8,'c-dolu') for x,y in((260,34),)],T(160,98,'boş daire: açık böcek, dolu daire: koyu böcek',12),T(160,113,'koyu böcekten az kalmış',12))),
+ a('Hayatta kalanlar yavrular. Yavrular da onlara benzer. Zamanla açık renkliler çoğalır.'),
+ a('Ortama uygun özellikte olanların yaşama ve üreme şansının yüksek olmasına **doğal seçilim** denir.'),
+ b('Dört adımda düşün.','bireyler farklı','ortam herkese aynı davranmaz','uygun olan yaşar, yavrular','o özellik zamanla çoğalır'),
+ a('Dikkat: Koyu böcek “açılayım” diye renk değiştirmedi. Tek böcek değil, **topluluktaki sayılar** değişti.')],
+ q('Ağaçlar isle kararırsa hangi böceklerin sayısının artması beklenir?',['açık renklilerin','koyu renklilerin','ikisi de aynı kalır'],1,['Kara ağaçta açık böcek göze çarpar, avlanır.','Kuşlar gördüğünü avlar. İkisi aynı ölçüde görünmez.'],'Evet: kara ağaçta koyu olan saklanır.'),
+ [a('Saklambaç oynuyorsunuz. Yeşil çalıların arkasında yeşil tişörtlü zor bulunur, kırmızı tişörtlü hemen bulunur. Oyunda yeşiller kalır.')],
+ q('Doğal seçilimde ne olur?',['Her birey isteyerek değişir.','Bütün bireyler aynı kalır.','Ortama uygun olanların yaşama şansı artar.'],2,['Birey özelliğini istekle değiştirmez.','Topluluktaki sayılar zamanla değişir.'],'Evet: uygun olan daha çok yavru bırakır.')),
+P(M4,'Canlılardan yararlanan teknoloji',[
+ a('Evde yoğurt yapılırken süte bir kaşık yoğurt katılır. O kaşıktaki bakteriler sütü yoğurda çevirir.'),
+ a('Canlılardan ya da onların parçalarından yararlanıp insana faydalı ürün elde etmeye **biyoteknoloji** denir. “Biyo” canlı demektir.'),
+ a('Biyoteknoloji yeni değildir. Yoğurt, peynir ve ekmek mayası yüzyıllardır kullanılır. Bugün ilaç ve aşı da böyle üretilir.',tb([['Ürün','Yararlanılan canlı'],['yoğurt','bakteri'],['ekmek hamuru','maya mantarı'],['bazı ilaçlar','bakteri, mantar'],['biyolojik temizlik','petrolü parçalayan bakteri']],(120,180),13)),
+ b('Birlikte denetle: hamur mayalamak.','canlı var mı? maya mantarı','yararlı ürün var mı? ekmek','biyoteknoloji uygulamasıdır')],
+ q('Hangisi biyoteknolojiye örnektir?',['taştan duvar örmek','bakteriyle yoğurt yapmak','camı eritip şişe yapmak'],1,['Taş canlı değil. Bir canlıdan yararlanılan işi ara.','Cam cansız bir maddedir.'],'Evet: bakteri işe katılıyor.'),
+ [a('İki parçalı sözcük: biyo (canlı) + teknoloji (işe yarar yöntem). İkisi birden varsa biyoteknolojidir.')],
+ q('Ekmek hamurunu kabartan canlı hangisidir?',['maya mantarı','ekmek kırıntısı','tuz'],0,['Kırıntı canlı değildir.','Tuz bir mineraldir, canlı değildir.'],'Evet: maya canlı bir mantardır.')),
+P(M4,'Genlere dokunmak: genetik mühendisliği',[
+ a('Yoğurtta bakterinin genlerine dokunmadık. Bugün genlerin kendisi üzerinde de çalışılabiliyor.'),
+ a('Genleri ayırma, çoğaltma, değiştirme ya da başka canlıya aktarma işlerine **genetik mühendisliği** denir.'),
+ a('En bilinen örnek **insülin**. Bazı şeker hastalarının dışarıdan insülin alması gerekir. Bunu bakterilere ürettiriyoruz.',akis(['insandan insülin geni alınır','gen bakteriye aktarılır','bakteri çoğalır','bakteriler insülin üretir'],220)),
+ b('Neden bakteri?','çok hızlı çoğalır','her yeni bakteri geni taşır','kısa sürede çok insülin elde edilir'),
+ a('Genetik mühendisliği, biyoteknolojinin araçlarından biridir. Yoğurt yapmak biyoteknolojidir, ama genetik mühendisliği **değildir**.')],
+ q('Hangisi genetik mühendisliği uygulamasıdır?',['sütü mayalamak','bitkiyi sulamak','bakteriye insan geni aktarmak'],2,['Mayalarken bakterinin genlerine dokunulmaz.','Sulama genleri değiştirmez.'],'Evet: gen aktarılıyor.'),
+ [a('Bir yemek kitabından bir tarifi kesip başka kitaba yapıştır. Artık o kitabı kullanan aşçı da o yemeği yapar. Tarif gen, aşçı bakteri.')],
+ q('İnsülin üretiminde bakteriye ne aktarılır?',['insülin geni','kan','şeker'],0,['Bakteri insülini genindeki bilgiyle yapar, kanla değil.','Şeker bilgi taşımaz. Tarifi düşün.'],'Evet: tarif, yani gen aktarılır.')),
+P(M4,'Neler yapılıyor?',[
+ a('Bu alandaki başlıca uygulamaların adını ve ne işe yaradığını bil.'),
+ a('Adları tek tek oku, sağdaki açıklamayla eşleştir.',tb([['Uygulama','Ne yapılır?'],['gen aktarımı','bir canlının geni\nbaşka canlıya verilir'],['klonlama','canlının genetik\nkopyası oluşturulur'],['gen tedavisi','hatalı genin yerine\nsağlamı konmaya çalışılır'],['DNA parmak izi','kişi DNA’sından tanınır'],['ıslah','istenen özellikteki\nbitki, hayvan seçilir']],(120,186),12)),
+ a('Gen aktarılmış canlılara kısaca **GDO** denir: genetiği değiştirilmiş organizma. Zararlı böceğe dayanıklı mısır buna örnektir.'),
+ a('**Islah**, yani yapay seçilim çok eskidir. Çiftçi en verimli koyunu ya da tohumu seçip çoğaltır. Seçimi doğa değil **insan** yapar.'),
+ b('Ayıralım.','seçen doğa ise: doğal seçilim','seçen insan ise: yapay seçilim')],
+ q('Bir çiftçi her yıl yalnız en iri buğdayların tohumunu ekiyor. Bu nedir?',['doğal seçilim','klonlama','yapay seçilim (ıslah)'],2,['Seçimi burada doğa değil, çiftçi yapıyor.','Bir canlının birebir genetik kopyası yapılmıyor.'],'Evet: seçen insan.'),
+ [a('Her uygulamada “ne yapılıyor” diye sor: gen mi taşınıyor, kopya mı yapılıyor, kişi mi tanınıyor, en iyisi mi seçiliyor?')],
+ q('Bir olay yerindeki saç telinden kime ait olduğunu bulmak hangi uygulamadır?',['klonlama','DNA parmak izi','ıslah'],1,['Burada yeni bir canlı kopyası yapılmıyor.','Tohum ya da hayvan seçilmiyor. Kişi tanınıyor.'],'Evet: ikizler dışında DNA kişiye özgüdür.')),
+P(M4,'Yararları ve soru işaretleri',[
+ a('Bu yöntemler çok işe yarıyor. Ama bazı kaygılar da var. Sınavda ikisi de sorulur.'),
+ a('Aynı uygulamanın iki yanını birlikte düşün.',tb([['Yararı','Kaygı'],['ilaç, aşı, insülin\nüretilir','bazı yöntemler pahalı,\nherkes ulaşamayabilir'],['ürün böceğe, kuraklığa\ndayanıklı olur','çevredeki öteki\ncanlılar etkilenebilir'],['verim artar','biyolojik çeşitlilik\nazalabilir'],['suçlu, akraba\nbelirlenir','kişinin gen bilgisi\nizinsiz kullanılabilir']],(150,156),12)),
+ a('**Biyolojik çeşitlilik**, bir yerdeki canlı çeşitlerinin zenginliğidir. Herkes tek tip tohum ekerse yerli çeşitler azalabilir.'),
+ b('Birlikte: “Böceğe dayanıklı mısır ekildi.”','yarar: daha az ilaç kullanılabilir','kaygı: gen yabani bitkilere geçebilir'),
+ a('Bir cümlede “olabilir” geçiyorsa bu bir **olasılıktır**. “Kesin zararlıdır” ya da “hiç sorunu yoktur” demek ayrı bir iddiadır, kanıt ister.')],
+ q('Hangisi biyoteknolojiyle ilgili bir kaygıdır?',['insülinin bol üretilmesi','yerli tohum çeşitlerinin azalabilmesi','aşı geliştirilmesi'],1,['Bu bir yarar. Hastalar ilaca daha rahat ulaşır.','Aşı hastalıktan korur, bu bir yarardır.'],'Evet: çeşitlilik azalabilir.'),
+ [a('Bıçak gibi düşün. Ekmek keser, dikkat edilmezse el de keser. Yararlı aracı kullanırken önlem almak gerekir.')],
+ q('Hangisi biyoteknolojinin yararıdır?',['kuraklığa dayanıklı bitki geliştirilmesi','gen bilgisinin izinsiz kullanılması','yabani türlerin etkilenebilmesi'],0,['Bu, kişinin özel bilgisiyle ilgili bir kaygıdır.','Bu, çevreyle ilgili bir kaygıdır.'],'Evet: az suyla ürün alınabilir.')),
+P(M5,'Deney sorusu: değişkenleri bul',[
+ a('Bu konu çoğunlukla deneyle sorulur. Önce üç sözcük öğrenelim.'),
+ a('**Bağımsız değişken:** senin bilerek değiştirdiğin. **Bağımlı değişken:** sonucuna baktığın. **Kontrol edilen değişken:** hepsinde aynı tuttuğun.'),
+ a('Soru: Zeynep aynı bitkiden alınan iki çuha fidesini aynı toprakta, aynı ışıkta, aynı suyla büyütüyor. Yalnız sıcaklık farklı.',ikicicek(('kırmızı','18 °C\nkırmızı','1. saksı'),('beyaz','32 °C\nbeyaz','2. saksı'))),
+ b('Değişkenleri yaz.','değiştirdiği: sıcaklık → bağımsız','baktığı: çiçek rengi → bağımlı','aynı tuttuğu: toprak, ışık, su → kontrol edilen'),
+ b('Sonucu yorumla.','renk çevreye göre değişti','genlerin yapısı değişmedi','modifikasyon'),
+ a('Peki bunu nasıl kanıtlar? 2. saksıyı 18 °C’ye alır. Yeni çiçekler kırmızı açarsa değişimin kalıcı olmadığı görülür.')],
+ q('Bir öğrenci sinekleri 16 °C ve 25 °C’de büyütüp kanat şekline bakıyor. Bağımsız değişken hangisidir?',['kanat şekli','sineklerin besini','sıcaklık'],2,['Kanat şekli sonuçta bakılan şey, yani bağımlı değişken.','Besin hepsinde aynı tutulur, kontrol edilen değişkendir.'],'Evet: bilerek değiştirilen sıcaklık.'),
+ [a('Çayı düşün. Şeker sayısını **sen** değiştirirsin: bağımsız. Tadına **bakarsın**: bağımlı. Bardak ve çay **aynı**: kontrol edilen.')],
+ q('Aynı deneyde bağımlı değişken hangisidir?',['kanat şekli','sıcaklık','besin miktarı'],0,['Sıcaklığı öğrenci bilerek değiştiriyor.','Besin iki grupta da aynı tutuluyor.'],'Evet: sonuçta kanat şekline bakılıyor.')),
+P(M5,'Soruya nereden başlarım?',[
+ a('Bir örnek verilip “bu nedir” diye sorulunca şu yolu izle. Önce DNA’yı sor, sonra çevreyi.',karar()),
+ b('Birlikte: “Bir bölgede doğan kelebekler, kanat desenleriyle yapraklara benziyor.”','DNA’da yeni bir değişiklik anlatılmıyor','sonradan olmamış, doğuştan','saklanmaya yarıyor: adaptasyon'),
+ b('Bir tane daha: “Işın verilen tohumdan farklı renkte çiçek çıktı. Yavruları da aynı renkte.”','ışın DNA’yı bozabilir','yavruya geçmiş: genlerde','mutasyon'),
+ a('Son denetim: “bütün”, “kesinlikle”, “ihtiyaç duyduğu için” sözleri geçen yargılar çoğunlukla tuzaktır.')],
+ q('Aynı ağacın gölgedeki yaprakları geniş, güneştekiler dar. Hepsinin DNA’sı aynı. Bu nedir?',['modifikasyon','mutasyon','doğal seçilim'],0,['DNA’nın aynı olduğu söyleniyor. Mutasyonda diziliş değişir.','Tek ağacın yaprakları anlatılıyor, topluluk yok.'],'Evet: ışık, genlerin işleyişini etkilemiş.'),
+ [b('Sırayla sor.','DNA değişmiş mi? hayır, aynı','çevre farkı var mı? evet, ışık','sonradan mı oluşmuş? evet')],
+ q('Yavrularında da görülen uzun kirpikler deveyi kumdan korur. Bu nedir?',['modifikasyon','biyoteknoloji','adaptasyon'],2,['Modifikasyon yavruya geçmez.','Burada insanın yaptığı bir uygulama yok.'],'Evet: kalıtsal ve ortamına uygun.')),
+]

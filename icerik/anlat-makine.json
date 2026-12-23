@@ -1,0 +1,1003 @@
+{
+ "konu": "makine",
+ "parca": [
+  {
+   "bolum": "İş ve kazanç",
+   "baslik": "Aynı iş, daha az zorlanarak",
+   "adim": [
+    {
+     "yaz": "Ağır bir dolabı kamyona kaldırmak zordur. Kamyona bir kalas dayayıp iterek çıkarmak daha rahattır. O kalas bir **basit makinedir**."
+    },
+    {
+     "yaz": "**Basit makine**, bir ya da birkaç parçadan oluşan, iş yapmayı **kolaylaştıran** araçtır. Makas, kalas, kuyu çıkrığı, makara gibi."
+    },
+    {
+     "yaz": "Bir şeyi itmek ya da çekmek için **kuvvet** uygularız. Kuvvetin birimi **newton**’dır, kısaca N."
+    },
+    {
+     "yaz": "Dünya her cismi kendine çeker. Bu çekme kuvvetine **ağırlık** denir; onun birimi de N’dur. Yaklaşık 1 kg’lık bir paketin ağırlığı 10 N’dur.",
+     "sekil": "<svg viewBox='0 0 320 112'><rect class='c-dolu2' x='130' y='10' width='60' height='34' rx='5'/><text class='c-yazi' x='160' y='32' font-size='14' text-anchor='middle'>1 kg</text><line class='c-vurgu' x1='160' y1='46' x2='160' y2='90'/><polyline class='c-vurgu' points='164.8,81.2 160,90 155.2,81.2'/><text class='c-yazi' x='172' y='76' font-size='13' text-anchor='start'>ağırlık: yaklaşık 10 N</text></svg>"
+    },
+    {
+     "yaz": "Basit makinede kaldırdığımız cisme **yük**, bizim uyguladığımıza **kuvvet** diyeceğiz. Şekillerde kuvvet F harfiyle gösterilir."
+    }
+   ],
+   "soru": {
+    "kok": "Basit makinelerin amacı nedir?",
+    "sik": [
+     "Cisimlerin ağırlığını yok etmek",
+     "İşi yapmayı kolaylaştırmak",
+     "Hiç kuvvet uygulamadan iş yapmak"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Ağırlık yerinde durur. Makine onu taşımamızı rahatlatır.",
+     null,
+     "Kuvvet yine gerekir; büyüklüğü ya da yönü değişir."
+    ],
+    "evet": "Evet: basit makine iş yapma kolaylığı sağlar."
+   },
+   "yine": [
+    {
+     "yaz": "Konserveyi elle açamazsın, açacakla açarsın. Konserve aynı konserve, sen aynı sensin. Değişen, kuvvetini kullanma biçimin."
+    }
+   ],
+   "soru2": {
+    "kok": "Kuvvetin birimi hangisidir?",
+    "sik": [
+     "Newton",
+     "Metre",
+     "Kilogram"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Metre uzunluk birimidir.",
+     "Kilogram kütle birimidir; kuvvet N ile ölçülür."
+    ],
+    "evet": "Evet: newton, kısaca N."
+   }
+  },
+  {
+   "bolum": "İş ve kazanç",
+   "baslik": "İş: kuvvet çarpı yol",
+   "adim": [
+    {
+     "yaz": "Fen dilinde **iş**, bir cisme kuvvet uygulayıp onu kuvvet yönünde hareket ettirmektir."
+    },
+    {
+     "yaz": "İşin miktarı şöyle bulunur: **iş = kuvvet × yol**. Yol metre (m) ile ölçülür. İşin birimi **joule**’dür (J)."
+    },
+    {
+     "yaz": "100 N’luk yükü doğrudan 2 m yukarı kaldıralım.",
+     "satir": [
+      "kuvvet: 100 N",
+      "yol: 2 m",
+      "iş = 100 × 2 = 200 J"
+     ]
+    },
+    {
+     "yaz": "Şimdi aynı yükü bir makineyle 50 N kuvvetle kaldıralım. Yapılacak iş yine 200 J.",
+     "satir": [
+      "50 × yol = 200",
+      "yol = 200 ÷ 50",
+      "yol = 4 m"
+     ]
+    },
+    {
+     "yaz": "Kuvvet yarıya indi ama yol iki katına çıktı.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-dolu' x='7.5' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='52.5' y='26.5' font-size='14' text-anchor='middle'></text><rect class='c-dolu' x='97.5' y='6' width='75' height='30' rx='0'/><text class='c-yazi' x='135' y='26.5' font-size='14' text-anchor='middle'>kuvvet</text><rect class='c-dolu' x='172.5' y='6' width='65' height='30' rx='0'/><text class='c-yazi' x='205' y='26.5' font-size='14' text-anchor='middle'>yol</text><rect class='c-dolu' x='237.5' y='6' width='75' height='30' rx='0'/><text class='c-yazi' x='275' y='26.5' font-size='14' text-anchor='middle'>iş</text><rect class='c-cizgi' x='7.5' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='52.5' y='56.5' font-size='14' text-anchor='middle'>elle</text><rect class='c-cizgi' x='97.5' y='36' width='75' height='30' rx='0'/><text class='c-yazi' x='135' y='56.5' font-size='14' text-anchor='middle'>100 N</text><rect class='c-cizgi' x='172.5' y='36' width='65' height='30' rx='0'/><text class='c-yazi' x='205' y='56.5' font-size='14' text-anchor='middle'>2 m</text><rect class='c-cizgi' x='237.5' y='36' width='75' height='30' rx='0'/><text class='c-yazi' x='275' y='56.5' font-size='14' text-anchor='middle'>200 J</text><rect class='c-cizgi' x='7.5' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='52.5' y='86.5' font-size='14' text-anchor='middle'>makineyle</text><rect class='c-cizgi' x='97.5' y='66' width='75' height='30' rx='0'/><text class='c-yazi' x='135' y='86.5' font-size='14' text-anchor='middle'>50 N</text><rect class='c-cizgi' x='172.5' y='66' width='65' height='30' rx='0'/><text class='c-yazi' x='205' y='86.5' font-size='14' text-anchor='middle'>4 m</text><rect class='c-cizgi' x='237.5' y='66' width='75' height='30' rx='0'/><text class='c-yazi' x='275' y='86.5' font-size='14' text-anchor='middle'>200 J</text></svg>"
+    },
+    {
+     "yaz": "**Hiçbir basit makine işten kazanç sağlamaz.** Burada sürtünmeyi yok sayıyoruz. Gerçekte sürtünme yüzünden biraz daha fazla iş yaparız."
+    }
+   ],
+   "soru": {
+    "kok": "20 N kuvvetle bir cisim kuvvet yönünde 3 m çekiliyor. Yapılan iş kaç J’dür?",
+    "sik": [
+     "23",
+     "17",
+     "60"
+    ],
+    "dogru": 2,
+    "neden": [
+     "İki sayı toplanmış. İş, kuvvet ile yolun çarpımıdır.",
+     "İki sayı çıkarılmış. İş için çarpma yapılır.",
+     null
+    ],
+    "evet": "Evet: 20 × 3 = 60 J."
+   },
+   "yine": [
+    {
+     "yaz": "12 kilo elmayı eve taşıyacaksın. Bir seferde 12 kilo ya da iki seferde 6’şar kilo. Yükün hafifler, yolun uzar; taşınan elma aynıdır."
+    }
+   ],
+   "soru2": {
+    "kok": "Bir işte kuvvet 3 kat azalırsa, iş aynı kaldığına göre yol ne olur?",
+    "sik": [
+     "3 kat azalır",
+     "Değişmez",
+     "3 kat artar"
+    ],
+    "dogru": 2,
+    "neden": [
+     "İkisi birden azalırsa iş de azalır. İş aynı kalmalı.",
+     "Kuvvet azalıp yol aynı kalsaydı iş azalırdı.",
+     null
+    ],
+    "evet": "Evet: biri küçülürse öteki aynı oranda büyür."
+   }
+  },
+  {
+   "bolum": "İş ve kazanç",
+   "baslik": "Kuvvetten kazanç, yoldan kazanç",
+   "adim": [
+    {
+     "yaz": "100 N’luk yükü 25 N ile kaldırabiliyorsan **kuvvetten kazancın** var: yükten **küçük** kuvvet uyguluyorsun."
+    },
+    {
+     "yaz": "Bunun bedeli var: ipi ya da kolu daha uzun çekersin. Buna **yoldan kayıp** denir."
+    },
+    {
+     "yaz": "Bazı makineler tersini yapar: yükten **büyük** kuvvet uygularsın ama elin az hareket eder, yük çok yol alır. Bu **yoldan kazançtır**.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='6' y='6' width='96' height='30' rx='0'/><text class='c-yazi' x='54' y='26.5' font-size='14' text-anchor='middle'>kuvvet</text><rect class='c-dolu' x='102' y='6' width='212' height='30' rx='0'/><text class='c-yazi' x='208' y='26.5' font-size='14' text-anchor='middle'>sonuç</text><rect class='c-cizgi' x='6' y='36' width='96' height='30' rx='0'/><text class='c-yazi' x='54' y='56.5' font-size='14' text-anchor='middle'>yükten küçük</text><rect class='c-cizgi' x='102' y='36' width='212' height='30' rx='0'/><text class='c-yazi' x='208' y='56.5' font-size='14' text-anchor='middle'>kuvvetten kazanç, yoldan kayıp</text><rect class='c-cizgi' x='6' y='66' width='96' height='30' rx='0'/><text class='c-yazi' x='54' y='86.5' font-size='14' text-anchor='middle'>yüke eşit</text><rect class='c-cizgi' x='102' y='66' width='212' height='30' rx='0'/><text class='c-yazi' x='208' y='86.5' font-size='14' text-anchor='middle'>kazanç yok, kayıp yok</text><rect class='c-cizgi' x='6' y='96' width='96' height='30' rx='0'/><text class='c-yazi' x='54' y='116.5' font-size='14' text-anchor='middle'>yükten büyük</text><rect class='c-cizgi' x='102' y='96' width='212' height='30' rx='0'/><text class='c-yazi' x='208' y='116.5' font-size='14' text-anchor='middle'>kuvvetten kayıp, yoldan kazanç</text></svg>"
+    },
+    {
+     "yaz": "Kaç kat kazanç? Yük 100 N, kuvvet 25 N.",
+     "satir": [
+      "100 ÷ 25 = 4",
+      "kuvvetten 4 kat kazanç",
+      "yoldan 4 kat kayıp",
+      "yük 1 m yükselir, el 4 m çeker"
+     ]
+    },
+    {
+     "yaz": "Aynı makinede **hem kuvvetten hem yoldan kazanç olmaz**. Bu, sınavda en çok sorulan noktadır."
+    }
+   ],
+   "soru": {
+    "kok": "Yük 60 N, uygulanan kuvvet 20 N. Ne söylenir?",
+    "sik": [
+     "Yoldan 3 kat kazanç var",
+     "Kuvvetten 3 kat kazanç var",
+     "İşten 3 kat kazanç var"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Kuvvet yükten küçük; kazanç kuvvette, kayıp yolda.",
+     null,
+     "İşten kazanç hiçbir basit makinede yoktur."
+    ],
+    "evet": "Evet: 60 ÷ 20 = 3, bedeli yoldan 3 kat kayıp."
+   },
+   "yine": [
+    {
+     "yaz": "Tek soruya bak: Kuvvet yükten küçük mü?",
+     "satir": [
+      "küçükse: kuvvetten kazanç, yoldan kayıp",
+      "eşitse: ikisi de yok",
+      "büyükse: kuvvetten kayıp, yoldan kazanç"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "10 N’luk yükü tutmak için 30 N kuvvet uygulanıyor. Bu araç ne sağlar?",
+    "sik": [
+     "Yoldan kazanç",
+     "Kuvvetten kazanç",
+     "İşten kazanç"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Kuvvet yükten büyük; burada kuvvetten kayıp var.",
+     "İşten kazanç hiçbir basit makinede olmaz."
+    ],
+    "evet": "Evet: kuvvetten kayıp, yoldan kazanç."
+   }
+  },
+  {
+   "bolum": "Makaralar",
+   "baslik": "Sabit makara: yalnız yönü değiştirir",
+   "adim": [
+    {
+     "yaz": "Bayrak direğini düşün. Sen ipi **aşağı** çekersin, bayrak **yukarı** çıkar. Tepede küçük bir tekerlek vardır."
+    },
+    {
+     "yaz": "Çevresinden ip geçen, dönebilen tekerleğe **makara** denir. Yeri değişmeyen, yalnız dönen makara **sabit makaradır**.",
+     "sekil": "<svg viewBox='0 0 320 140'><line class='c-cizgi' x1='118' y1='10' x2='182' y2='10'/><line class='c-ince' x1='121' y1='10' x2='127' y2='3'/><line class='c-ince' x1='131' y1='10' x2='137' y2='3'/><line class='c-ince' x1='141' y1='10' x2='147' y2='3'/><line class='c-ince' x1='151' y1='10' x2='157' y2='3'/><line class='c-ince' x1='161' y1='10' x2='167' y2='3'/><line class='c-ince' x1='171' y1='10' x2='177' y2='3'/><line class='c-cizgi' x1='150' y1='10' x2='150' y2='44'/><circle class='c-dolu' cx='150' cy='44' r='17'/><circle class='c-cizgi' cx='150' cy='44' r='2.5'/><line class='c-cizgi' x1='133' y1='44' x2='133' y2='104'/><rect class='c-dolu2' x='107' y='104' width='52' height='26' rx='3'/><text class='c-yazi' x='133' y='122' font-size='13' text-anchor='middle'>yük</text><line class='c-vurgu' x1='167' y1='44' x2='167' y2='116'/><polyline class='c-vurgu' points='170.4,109.9 167,116 163.6,109.9'/><text class='c-yazi' x='175' y='112' font-size='13' text-anchor='start'>F</text></svg>"
+    },
+    {
+     "yaz": "Yükü tek ip tutuyor. Bu yüzden uyguladığın kuvvet **yüke eşittir**. Kuvvetten kazanç yok."
+    },
+    {
+     "yaz": "50 N’luk yükü 3 m kaldıralım.",
+     "satir": [
+      "kuvvet = yük = 50 N",
+      "ipi 3 m çekersin, yük 3 m yükselir",
+      "kazanç yok, kayıp yok"
+     ]
+    },
+    {
+     "yaz": "O zaman ne işe yarar? **Kuvvetin yönünü değiştirir.** Aşağı çekmek, yukarı kaldırmaktan rahattır; ağırlığınla asılabilirsin."
+    }
+   ],
+   "soru": {
+    "kok": "40 N’luk yükü sabit makarayla dengelemek için kaç N kuvvet gerekir?",
+    "sik": [
+     "20",
+     "40",
+     "80"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Yarıya indiren sabit değil, birazdan göreceğimiz hareketli makaradır.",
+     null,
+     "Sabit makarada kuvvet yükten büyük olmaz; eşittir."
+    ],
+    "evet": "Evet: kuvvet yüke eşit, 40 N."
+   },
+   "yine": [
+    {
+     "yaz": "Sabit makara bir “köşe dönme” aracıdır: çekişin yönünü çevirir, büyüklüğüne dokunmaz. Tek kişi aşağı çeker, yük yukarı gider."
+    }
+   ],
+   "soru2": {
+    "kok": "Sabit makarada ipi 5 m çekersen yük ne kadar yükselir?",
+    "sik": [
+     "5 m",
+     "10 m",
+     "2,5 m"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Yoldan kazanç yok; çekilen ip kadar yükselir.",
+     "Yoldan kayıp da yok. Kuvvet yüke eşitse yollar da eşittir."
+    ],
+    "evet": "Evet: çekilen ip kadar, 5 m."
+   }
+  },
+  {
+   "bolum": "Makaralar",
+   "baslik": "Hareketli makara: yükü iki ip taşır",
+   "adim": [
+    {
+     "yaz": "Bu kez makara tavana değil, **yüke** bağlı. İp çekilince makara da yükle birlikte yükselir. Buna **hareketli makara** denir.",
+     "sekil": "<svg viewBox='0 0 320 140'><line class='c-cizgi' x1='118' y1='10' x2='164' y2='10'/><line class='c-ince' x1='121' y1='10' x2='127' y2='3'/><line class='c-ince' x1='131' y1='10' x2='137' y2='3'/><line class='c-ince' x1='141' y1='10' x2='147' y2='3'/><line class='c-ince' x1='151' y1='10' x2='157' y2='3'/><line class='c-cizgi' x1='143' y1='10' x2='143' y2='78'/><circle class='c-dolu' cx='160' cy='78' r='17'/><circle class='c-cizgi' cx='160' cy='78' r='2.5'/><line class='c-vurgu' x1='177' y1='78' x2='177' y2='16'/><polyline class='c-vurgu' points='173.6,22.1 177,16 180.4,22.1'/><text class='c-yazi' x='185' y='28' font-size='13' text-anchor='start'>30 N</text><line class='c-cizgi' x1='160' y1='78' x2='160' y2='104'/><rect class='c-dolu2' x='134' y='104' width='52' height='26' rx='3'/><text class='c-yazi' x='160' y='122' font-size='13' text-anchor='middle'>60 N</text></svg>"
+    },
+    {
+     "yaz": "Şekilde makaranın iki yanındaki ipleri say: 2 tane. Yükü ikisi **paylaşır**. Birini tavan tutar, ötekini sen."
+    },
+    {
+     "yaz": "Yük 60 N. Makaranın ağırlığını yok sayalım.",
+     "satir": [
+      "yükü taşıyan ip: 2",
+      "60 ÷ 2 = 30",
+      "kuvvet 30 N, 2 kat kazanç"
+     ]
+    },
+    {
+     "yaz": "Bedeli: yük 1 m yükselsin diye **iki ipin ikisi de** 1 m kısalmalı. Sen ipi 2 m çekersin."
+    },
+    {
+     "yaz": "Makaranın kendi ağırlığı verilirse yükle toplanır, sonra ikiye bölünür. Soruda “önemsiz” deniyorsa hiç katılmaz."
+    }
+   ],
+   "soru": {
+    "kok": "Ağırlığı önemsiz hareketli makarayla 100 N’luk yük kaç N kuvvetle dengelenir?",
+    "sik": [
+     "100",
+     "200",
+     "50"
+    ],
+    "dogru": 2,
+    "neden": [
+     "100, sabit makaranın cevabı. Burada yükü iki ip taşıyor.",
+     "Hareketli makara kuvveti büyütmez, yarıya indirir.",
+     null
+    ],
+    "evet": "Evet: iki ip paylaşır, 100 ÷ 2 = 50 N."
+   },
+   "yine": [
+    {
+     "yaz": "Ağır bir poşeti arkadaşınla iki kulpundan tut. Her birinize yarısı düşer. Hareketli makarada arkadaşının yerinde tavan var."
+    }
+   ],
+   "soru2": {
+    "kok": "Hareketli makarayla yükü 3 m yükseltmek için ip kaç m çekilir?",
+    "sik": [
+     "3",
+     "1,5",
+     "6"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Sabit makarada 3 olurdu. Burada iki ip birden kısalmalı.",
+     "Kuvvet yarıya indi; yol ise iki katına çıkar.",
+     null
+    ],
+    "evet": "Evet: 2 × 3 = 6 m."
+   }
+  },
+  {
+   "bolum": "Makaralar",
+   "baslik": "Palanga: ikisi bir arada",
+   "adim": [
+    {
+     "yaz": "Sabit makara yönü değiştirir, hareketli makara kuvveti azaltır. İkisini birlikte kullanırsan **palanga** olur.",
+     "sekil": "<svg viewBox='0 0 320 140'><line class='c-cizgi' x1='108' y1='10' x2='195' y2='10'/><line class='c-ince' x1='111' y1='10' x2='117' y2='3'/><line class='c-ince' x1='121' y1='10' x2='127' y2='3'/><line class='c-ince' x1='131' y1='10' x2='137' y2='3'/><line class='c-ince' x1='141' y1='10' x2='147' y2='3'/><line class='c-ince' x1='151' y1='10' x2='157' y2='3'/><line class='c-ince' x1='161' y1='10' x2='167' y2='3'/><line class='c-ince' x1='171' y1='10' x2='177' y2='3'/><line class='c-ince' x1='181' y1='10' x2='187' y2='3'/><line class='c-cizgi' x1='125' y1='10' x2='125' y2='82'/><circle class='c-dolu' cx='140' cy='82' r='15'/><circle class='c-cizgi' cx='140' cy='82' r='2.5'/><line class='c-cizgi' x1='155' y1='82' x2='155' y2='38'/><line class='c-cizgi' x1='170' y1='10' x2='170' y2='38'/><circle class='c-dolu' cx='170' cy='38' r='15'/><circle class='c-cizgi' cx='170' cy='38' r='2.5'/><line class='c-vurgu' x1='185' y1='38' x2='185' y2='116'/><polyline class='c-vurgu' points='188.4,109.9 185,116 181.6,109.9'/><text class='c-yazi' x='193' y='112' font-size='13' text-anchor='start'>40 N</text><line class='c-cizgi' x1='140' y1='82' x2='140' y2='104'/><rect class='c-dolu2' x='114' y='104' width='52' height='26' rx='3'/><text class='c-yazi' x='140' y='122' font-size='13' text-anchor='middle'>80 N</text></svg>"
+    },
+    {
+     "yaz": "Bu palangada ipi aşağı çekersin: rahat yön. Kuvvet de yarıya iner: hareketli makarayı taşıyan 2 ip var."
+    },
+    {
+     "yaz": "Makara sayısı arttıkça yükü taşıyan ip artar, gereken kuvvet azalır. Vinçlerde bu yüzden çok makara bulunur."
+    },
+    {
+     "yaz": "Yükü 4 ip taşıyan bir palanga düşünelim. Yük 80 N, makaralar önemsiz.",
+     "satir": [
+      "80 ÷ 4 = 20 N kuvvet",
+      "kuvvetten 4 kat kazanç",
+      "yük 1 m yükselir, ip 4 m çekilir"
+     ]
+    },
+    {
+     "yaz": "Dikkat: yalnız **hareketli makaraları taşıyan** ipler sayılır. Sabit makaradan aşağı inip senin çektiğin uç yükü taşımaz."
+    }
+   ],
+   "soru": {
+    "kok": "Palangada hareketli makaraları 4 ip taşıyor. 200 N’luk yük kaç N kuvvetle dengelenir? (Makaralar önemsiz.)",
+    "sik": [
+     "200",
+     "50",
+     "800"
+    ],
+    "dogru": 1,
+    "neden": [
+     "200, yalnız sabit makara olsaydı olurdu.",
+     null,
+     "Kuvvet yükten büyük çıkmaz; palanga kuvvetten kazandırır."
+    ],
+    "evet": "Evet: 200 ÷ 4 = 50 N."
+   },
+   "yine": [
+    {
+     "yaz": "Üçünü yan yana koyalım.",
+     "satir": [
+      "sabit makara: yön değişir, kuvvet = yük",
+      "hareketli makara: kuvvet = yükün yarısı",
+      "palanga: kuvvet azalır, yön de değişebilir"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Palanga hangi makaralardan oluşur?",
+    "sik": [
+     "Sabit ve hareketli makaralardan",
+     "Yalnız sabit makaralardan",
+     "Yalnız dişli çarklardan"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Yalnız sabit makara kuvvetten kazanç sağlamaz.",
+     "Dişli çark ayrı bir basit makinedir."
+    ],
+    "evet": "Evet: ikisi birlikte palangayı oluşturur."
+   }
+  },
+  {
+   "bolum": "Kaldıraç",
+   "baslik": "Kaldıraç: çubuk ve destek",
+   "adim": [
+    {
+     "yaz": "Toprağa gömülü bir taşı elle çıkaramıyorsun. Altına demir bir çubuk sokup öteki ucuna bastırınca taş kalkıyor."
+    },
+    {
+     "yaz": "Bir **destek noktası** etrafında dönebilen çubuğa **kaldıraç** denir. Destek, çubuğun dayandığı ve döndüğü yerdir."
+    },
+    {
+     "yaz": "Üç yeri bul: **yük** nerede, **destek** nerede, **kuvvet** nerede.",
+     "sekil": "<svg viewBox='0 0 320 152'><rect class='c-dolu' x='28' y='68' width='264' height='8' rx='1'/><line class='c-cizgi' x1='28' y1='68' x2='28' y2='76'/><line class='c-cizgi' x1='72' y1='68' x2='72' y2='76'/><line class='c-cizgi' x1='116' y1='68' x2='116' y2='76'/><line class='c-cizgi' x1='160' y1='68' x2='160' y2='76'/><line class='c-cizgi' x1='204' y1='68' x2='204' y2='76'/><line class='c-cizgi' x1='248' y1='68' x2='248' y2='76'/><line class='c-cizgi' x1='292' y1='68' x2='292' y2='76'/><polygon class='c-dolu3' points='116,76 104,98 128,98'/><text class='c-yazi' x='116' y='114' font-size='12' text-anchor='middle'>destek</text><rect class='c-dolu2' x='1' y='41' width='54' height='26' rx='3'/><text class='c-yazi' x='28' y='59' font-size='13' text-anchor='middle'>yük</text><line class='c-vurgu' x1='292' y1='26' x2='292' y2='65'/><polyline class='c-vurgu' points='295.4,58.9 292,65 288.6,58.9'/><text class='c-yazi' x='283' y='38' font-size='13' text-anchor='end'>F</text><line class='c-cizgi' x1='28' y1='128' x2='116' y2='128'/><line class='c-cizgi' x1='28' y1='124' x2='28' y2='132'/><line class='c-cizgi' x1='116' y1='124' x2='116' y2='132'/><text class='c-yazi' x='72' y='145' font-size='12' text-anchor='middle'>yük kolu</text><line class='c-cizgi' x1='116' y1='128' x2='292' y2='128'/><line class='c-cizgi' x1='116' y1='124' x2='116' y2='132'/><line class='c-cizgi' x1='292' y1='124' x2='292' y2='132'/><text class='c-yazi' x='204' y='145' font-size='12' text-anchor='middle'>kuvvet kolu</text></svg>"
+    },
+    {
+     "yaz": "Yük ile destek arasındaki uzaklığa **yük kolu** denir."
+    },
+    {
+     "yaz": "Kuvvet ile destek arasındaki uzaklığa **kuvvet kolu** denir. İkisi de **desteğe kadar** ölçülür."
+    },
+    {
+     "yaz": "Şekilden okuyalım. Çubuk 6 eşit bölme.",
+     "satir": [
+      "yük kolu: yükten desteğe 2 bölme",
+      "kuvvet kolu: destekten kuvvete 4 bölme"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Kuvvet kolu neresidir?",
+    "sik": [
+     "Kuvvet ile yük arası",
+     "Kuvvet ile destek arası",
+     "Yük ile destek arası"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Bu bazen bütün çubuktur. Kollar desteğe kadar ölçülür.",
+     null,
+     "Bu yük koludur."
+    ],
+    "evet": "Evet: iki kol da destekten başlar."
+   },
+   "yine": [
+    {
+     "yaz": "Desteği bir kapının menteşesi gibi düşün. Bütün uzaklıkları menteşeden ölçersin."
+    }
+   ],
+   "soru2": {
+    "kok": "Çubukta yük 0’da, destek 3’te, kuvvet 9’da. Kuvvet kolu kaç bölmedir?",
+    "sik": [
+     "6",
+     "9",
+     "3"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "9, yükten kuvvete kadar. Destekten başla.",
+     "3, yük kolu: 0’dan 3’e."
+    ],
+    "evet": "Evet: 9 − 3 = 6 bölme."
+   }
+  },
+  {
+   "bolum": "Kaldıraç",
+   "baslik": "Uzun kol, küçük kuvvet",
+   "adim": [
+    {
+     "yaz": "Kapıyı menteşenin dibinden itmeyi dene: zorlanırsın. Kolundan itince hemen açılır. Destekten uzaklaştıkça iş rahatlar."
+    },
+    {
+     "yaz": "Kaldıraçta da öyle. **Kuvvet kolu uzadıkça gereken kuvvet azalır.** Dengede bir eşitlik vardır:"
+    },
+    {
+     "yaz": "**kuvvet × kuvvet kolu = yük × yük kolu**. Çubuğun ağırlığını yok sayıyoruz.",
+     "sekil": "<svg viewBox='0 0 320 152'><rect class='c-dolu' x='28' y='68' width='264' height='8' rx='1'/><line class='c-cizgi' x1='28' y1='68' x2='28' y2='76'/><line class='c-cizgi' x1='72' y1='68' x2='72' y2='76'/><line class='c-cizgi' x1='116' y1='68' x2='116' y2='76'/><line class='c-cizgi' x1='160' y1='68' x2='160' y2='76'/><line class='c-cizgi' x1='204' y1='68' x2='204' y2='76'/><line class='c-cizgi' x1='248' y1='68' x2='248' y2='76'/><line class='c-cizgi' x1='292' y1='68' x2='292' y2='76'/><polygon class='c-dolu3' points='116,76 104,98 128,98'/><text class='c-yazi' x='116' y='114' font-size='12' text-anchor='middle'>destek</text><rect class='c-dolu2' x='1' y='41' width='54' height='26' rx='3'/><text class='c-yazi' x='28' y='59' font-size='13' text-anchor='middle'>60 N</text><line class='c-vurgu' x1='292' y1='26' x2='292' y2='65'/><polyline class='c-vurgu' points='295.4,58.9 292,65 288.6,58.9'/><text class='c-yazi' x='283' y='38' font-size='13' text-anchor='end'>F</text><line class='c-cizgi' x1='28' y1='128' x2='116' y2='128'/><line class='c-cizgi' x1='28' y1='124' x2='28' y2='132'/><line class='c-cizgi' x1='116' y1='124' x2='116' y2='132'/><text class='c-yazi' x='72' y='145' font-size='12' text-anchor='middle'>yük kolu</text><line class='c-cizgi' x1='116' y1='128' x2='292' y2='128'/><line class='c-cizgi' x1='116' y1='124' x2='116' y2='132'/><line class='c-cizgi' x1='292' y1='124' x2='292' y2='132'/><text class='c-yazi' x='204' y='145' font-size='12' text-anchor='middle'>kuvvet kolu</text></svg>"
+    },
+    {
+     "yaz": "Şekildeki kuvveti bulalım.",
+     "satir": [
+      "yük tarafı: 60 × 2 = 120",
+      "kuvvet tarafı: F × 4 = 120",
+      "F = 120 ÷ 4 = 30 N"
+     ]
+    },
+    {
+     "yaz": "Desteği yüke **yaklaştırırsan** yük kolu kısalır, kuvvet kolu uzar. Kuvvet daha da azalır."
+    },
+    {
+     "yaz": "Kuvvet kolu yük kolundan uzunsa kuvvetten kazanç, kısaysa yoldan kazanç, eşitse kazanç yoktur."
+    }
+   ],
+   "soru": {
+    "kok": "Yük 40 N, yük kolu 1 m, kuvvet kolu 4 m. Dengeleyen kuvvet kaç N’dur?",
+    "sik": [
+     "160",
+     "40",
+     "10"
+    ],
+    "dogru": 2,
+    "neden": [
+     "40 × 1 = 40. Bunu 4 ile çarpma, 4’e böl.",
+     "Kollar eşit olsaydı 40 olurdu; kuvvet kolu 4 kat uzun.",
+     null
+    ],
+    "evet": "Evet: 40 × 1 = F × 4, F = 10 N."
+   },
+   "yine": [
+    {
+     "yaz": "Terazi gibi iki tarafı eşitle.",
+     "satir": [
+      "bir taraf: yük × kolu",
+      "öteki taraf: kuvvet × kolu",
+      "kol 3 kat uzunsa kuvvet 3 kat küçük"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Yük 30 N, yük kolu 2 m, kuvvet kolu 3 m. Kuvvet kaç N’dur?",
+    "sik": [
+     "45",
+     "60",
+     "20"
+    ],
+    "dogru": 2,
+    "neden": [
+     "30 × 3 yapılıp 2’ye bölünmüş; kollar yer değiştirmiş.",
+     "30 × 2 = 60 doğru. Şimdi bunu kuvvet koluna böl.",
+     null
+    ],
+    "evet": "Evet: 60 ÷ 3 = 20 N."
+   }
+  },
+  {
+   "bolum": "Kaldıraç",
+   "baslik": "Kaldıracın üç çeşidi",
+   "adim": [
+    {
+     "yaz": "Kaldıraçlar, ortada ne olduğuna göre üçe ayrılır. Ortadakini bulursan gerisi kendiliğinden gelir."
+    },
+    {
+     "yaz": "**Destek ortada:** makas, pense, keser ile çivi sökme, eşit kollu terazi. Kuvvetten kazanç kolların uzunluğuna bağlıdır.",
+     "sekil": "<svg viewBox='0 0 320 124'><rect class='c-dolu' x='28' y='68' width='264' height='8' rx='1'/><line class='c-cizgi' x1='28' y1='68' x2='28' y2='76'/><line class='c-cizgi' x1='72' y1='68' x2='72' y2='76'/><line class='c-cizgi' x1='116' y1='68' x2='116' y2='76'/><line class='c-cizgi' x1='160' y1='68' x2='160' y2='76'/><line class='c-cizgi' x1='204' y1='68' x2='204' y2='76'/><line class='c-cizgi' x1='248' y1='68' x2='248' y2='76'/><line class='c-cizgi' x1='292' y1='68' x2='292' y2='76'/><polygon class='c-dolu3' points='116,76 104,98 128,98'/><text class='c-yazi' x='116' y='114' font-size='12' text-anchor='middle'>destek</text><rect class='c-dolu2' x='1' y='41' width='54' height='26' rx='3'/><text class='c-yazi' x='28' y='59' font-size='13' text-anchor='middle'>yük</text><line class='c-vurgu' x1='292' y1='26' x2='292' y2='65'/><polyline class='c-vurgu' points='295.4,58.9 292,65 288.6,58.9'/><text class='c-yazi' x='283' y='38' font-size='13' text-anchor='end'>F</text></svg>"
+    },
+    {
+     "yaz": "**Yük ortada:** el arabası, ceviz kıracağı, gazoz açacağı. Kuvvet kolu hep daha uzundur: **her zaman kuvvetten kazanç** var.",
+     "sekil": "<svg viewBox='0 0 320 176'><rect class='c-dolu' x='28' y='68' width='264' height='8' rx='1'/><line class='c-cizgi' x1='28' y1='68' x2='28' y2='76'/><line class='c-cizgi' x1='72' y1='68' x2='72' y2='76'/><line class='c-cizgi' x1='116' y1='68' x2='116' y2='76'/><line class='c-cizgi' x1='160' y1='68' x2='160' y2='76'/><line class='c-cizgi' x1='204' y1='68' x2='204' y2='76'/><line class='c-cizgi' x1='248' y1='68' x2='248' y2='76'/><line class='c-cizgi' x1='292' y1='68' x2='292' y2='76'/><polygon class='c-dolu3' points='28,76 16,98 40,98'/><text class='c-yazi' x='28' y='114' font-size='12' text-anchor='middle'>destek</text><rect class='c-dolu2' x='89' y='41' width='54' height='26' rx='3'/><text class='c-yazi' x='116' y='59' font-size='13' text-anchor='middle'>yük</text><line class='c-vurgu' x1='292' y1='118' x2='292' y2='80'/><polyline class='c-vurgu' points='288.6,86.1 292,80 295.4,86.1'/><text class='c-yazi' x='283' y='114' font-size='13' text-anchor='end'>F</text><line class='c-cizgi' x1='28' y1='128' x2='116' y2='128'/><line class='c-cizgi' x1='28' y1='124' x2='28' y2='132'/><line class='c-cizgi' x1='116' y1='124' x2='116' y2='132'/><text class='c-yazi' x='72' y='145' font-size='12' text-anchor='middle'>yük kolu</text><line class='c-cizgi' x1='28' y1='152' x2='292' y2='152'/><line class='c-cizgi' x1='28' y1='148' x2='28' y2='156'/><line class='c-cizgi' x1='292' y1='148' x2='292' y2='156'/><text class='c-yazi' x='160' y='169' font-size='12' text-anchor='middle'>kuvvet kolu</text></svg>"
+    },
+    {
+     "yaz": "**Kuvvet ortada:** cımbız, maşa, olta. Kuvvet kolu hep daha kısadır: **kuvvetten kayıp, yoldan kazanç** var.",
+     "sekil": "<svg viewBox='0 0 320 176'><rect class='c-dolu' x='28' y='68' width='264' height='8' rx='1'/><line class='c-cizgi' x1='28' y1='68' x2='28' y2='76'/><line class='c-cizgi' x1='72' y1='68' x2='72' y2='76'/><line class='c-cizgi' x1='116' y1='68' x2='116' y2='76'/><line class='c-cizgi' x1='160' y1='68' x2='160' y2='76'/><line class='c-cizgi' x1='204' y1='68' x2='204' y2='76'/><line class='c-cizgi' x1='248' y1='68' x2='248' y2='76'/><line class='c-cizgi' x1='292' y1='68' x2='292' y2='76'/><polygon class='c-dolu3' points='28,76 16,98 40,98'/><text class='c-yazi' x='28' y='114' font-size='12' text-anchor='middle'>destek</text><rect class='c-dolu2' x='265' y='41' width='54' height='26' rx='3'/><text class='c-yazi' x='292' y='59' font-size='13' text-anchor='middle'>yük</text><line class='c-vurgu' x1='116' y1='118' x2='116' y2='80'/><polyline class='c-vurgu' points='112.6,86.1 116,80 119.4,86.1'/><text class='c-yazi' x='125' y='114' font-size='13' text-anchor='start'>F</text><line class='c-cizgi' x1='28' y1='128' x2='292' y2='128'/><line class='c-cizgi' x1='28' y1='124' x2='28' y2='132'/><line class='c-cizgi' x1='292' y1='124' x2='292' y2='132'/><text class='c-yazi' x='160' y='145' font-size='12' text-anchor='middle'>yük kolu</text><line class='c-cizgi' x1='28' y1='152' x2='116' y2='152'/><line class='c-cizgi' x1='28' y1='148' x2='28' y2='156'/><line class='c-cizgi' x1='116' y1='148' x2='116' y2='156'/><text class='c-yazi' x='72' y='169' font-size='12' text-anchor='middle'>kuvvet kolu</text></svg>"
+    },
+    {
+     "yaz": "El arabasını inceleyelim.",
+     "satir": [
+      "destek: tekerlek, en uçta",
+      "yük: kasa, ortada",
+      "kuvvet: kulplar, öteki uçta",
+      "yük ortada: kuvvetten kazanç"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Cımbızda ortada ne vardır?",
+    "sik": [
+     "Yük",
+     "Kuvvet",
+     "Destek"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Yük, cımbızın ucunda tuttuğun kıldır.",
+     null,
+     "Destek, iki kolun birleştiği arka uçtur."
+    ],
+    "evet": "Evet: parmakların ortaya bastırır, yoldan kazanç olur."
+   },
+   "yine": [
+    {
+     "yaz": "Eline hayalî bir ceviz kıracağı al. Menteşe uçta, ceviz ortada, elin öteki uçta. Ortada **ceviz**, yani yük var."
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisinde her zaman kuvvetten kazanç vardır?",
+    "sik": [
+     "El arabası",
+     "Maşa",
+     "Eşit kollu terazi"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Maşada kuvvet ortada: kuvvetten kayıp vardır.",
+     "Kollar eşit; ne kazanç ne kayıp var."
+    ],
+    "evet": "Evet: yük ortada, kuvvet kolu daha uzun."
+   }
+  },
+  {
+   "bolum": "Eğim ve dönenler",
+   "baslik": "Eğik düzlem: uzun yol, az kuvvet",
+   "adim": [
+    {
+     "yaz": "Dik merdiveni tırmanmak yorar, uzun rampada yürümek daha rahattır. İkisi de seni aynı yüksekliğe çıkarır."
+    },
+    {
+     "yaz": "Bir ucu yukarıda olan düz yüzeye **eğik düzlem** denir. Rampa, kalas, kaydırak böyledir.",
+     "sekil": "<svg viewBox='0 0 320 134'><polygon class='c-dolu' points='50,112 240,112 240,42'/><polygon class='c-dolu2' points='129.8,82.6 154.2,73.6 148.0,56.7 123.6,65.7'/><line class='c-vurgu' x1='151.086' y1='65.1666' x2='182.989' y2='53.4126'/><polyline class='c-vurgu' points='176.1,52.4 182.989,53.4126 178.4,58.7'/><text class='c-yazi' x='173.705' y='43.5353' font-size='13' text-anchor='middle'>F</text><text class='c-yazi' x='246' y='81' font-size='12' text-anchor='start'>yükseklik</text><text class='c-yazi' x='145' y='129' font-size='12' text-anchor='middle'>uzunluk eğik yüzey boyunca ölçülür</text></svg>"
+    },
+    {
+     "yaz": "Denge eşitliği şudur: **kuvvet × rampa uzunluğu = yük × yükseklik**. Sürtünmeyi yok sayıyoruz."
+    },
+    {
+     "yaz": "Yük 300 N, yükseklik 1 m, rampa 3 m olsun.",
+     "satir": [
+      "yük tarafı: 300 × 1 = 300",
+      "kuvvet tarafı: F × 3 = 300",
+      "F = 100 N, 3 kat kazanç"
+     ]
+    },
+    {
+     "yaz": "Aynı yüksekliğe çıkan rampa **uzadıkça eğim azalır, gereken kuvvet küçülür**. Bedeli: yol uzar. İş değişmez."
+    },
+    {
+     "yaz": "Rampayı deneyle sınayalım. Kuvveti **dinamometre** ile, yani kuvvet ölçen araçla okuruz.",
+     "satir": [
+      "değiştirdiğim: rampa uzunluğu (bağımsız değişken)",
+      "ölçtüğüm: gereken kuvvet (bağımlı değişken)",
+      "aynı tuttuğum: yük, yükseklik (kontrol edilen değişken)"
+     ]
+    },
+    {
+     "yaz": "Dağ yollarının kıvrıla kıvrıla çıkması bundandır. Vida da silindire sarılmış bir eğik düzlemdir. Balta ve bıçak ağzı da eğik yüzeylerden oluşur."
+    }
+   ],
+   "soru": {
+    "kok": "Aynı yüksekliğe çıkan 2 m ve 5 m’lik sürtünmesiz iki rampadan hangisinde daha az kuvvet gerekir?",
+    "sik": [
+     "2 m’lik",
+     "5 m’lik",
+     "İkisinde eşit"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Kısa rampa daha diktir, daha çok kuvvet ister.",
+     null,
+     "Eşit olan yapılan iştir. Yol uzunsa kuvvet küçülür."
+    ],
+    "evet": "Evet: uzun rampada kuvvet küçük, yol uzun."
+   },
+   "yine": [
+    {
+     "yaz": "Kâğıttan bir üçgen kes, kaleme sar. Üçgenin eğik kenarı kalemin çevresinde dolanan bir çizgi olur: işte vida. Uzun bir rampayı küçük yere sığdırdın."
+    }
+   ],
+   "soru2": {
+    "kok": "Yük 200 N, yükseklik 2 m, rampa 4 m. Sürtünme yoksa kuvvet kaç N’dur?",
+    "sik": [
+     "100",
+     "400",
+     "200"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "200 × 2 = 400 doğru. Şimdi 4’e böl.",
+     "Yük doğrudan kaldırılsa 200 olurdu; rampa kuvveti azaltır."
+    ],
+    "evet": "Evet: 400 ÷ 4 = 100 N."
+   }
+  },
+  {
+   "bolum": "Eğim ve dönenler",
+   "baslik": "Çıkrık: kolu uzun olan rahat çevirir",
+   "adim": [
+    {
+     "yaz": "Köy kuyusunda bir silindir, ucunda da kol vardır. Kolu çevirirsin, ip silindire sarılır, kova yükselir. Bu **çıkrıktır**."
+    },
+    {
+     "yaz": "Çıkrıkta aynı eksende **birlikte dönen** iki daire var: biri büyük, elinin çizdiği. Öteki küçük, ipin sarıldığı.",
+     "sekil": "<svg viewBox='0 0 320 166'><circle class='c-dolu' cx='150' cy='56' r='46'/><circle class='c-dolu3' cx='150' cy='56' r='18'/><circle class='c-cizgi' cx='150' cy='56' r='2.5'/><line class='c-cizgi' x1='132' y1='56' x2='132' y2='118'/><rect class='c-dolu2' x='106' y='118' width='52' height='26' rx='3'/><text class='c-yazi' x='132' y='136' font-size='13' text-anchor='middle'>yük</text><line class='c-vurgu' x1='196' y1='56' x2='196' y2='114'/><polyline class='c-vurgu' points='199.4,107.9 196,114 192.6,107.9'/><text class='c-yazi' x='204' y='110' font-size='13' text-anchor='start'>F</text></svg>"
+    },
+    {
+     "yaz": "Dairenin merkezinden kenarına kadar olan uzaklığa **yarıçap** denir. Büyük dairenin yarıçapı kuvvet kolu, küçüğünki yük kolu gibidir."
+    },
+    {
+     "yaz": "Yük 120 N, küçük yarıçap 10 cm, kol 40 cm.",
+     "satir": [
+      "120 × 10 = 1200",
+      "F × 40 = 1200",
+      "F = 30 N, 4 kat kazanç"
+     ]
+    },
+    {
+     "yaz": "Kol uzarsa ya da silindir incelirse kuvvet azalır. Elinin aldığı yol ise artar."
+    },
+    {
+     "yaz": "Kapı kolu, direksiyon, tornavida, el matkabı, musluk başı da aynı düşünceyle çalışır. Kuvvet küçük daireye uygulanırsa durum tersine döner: yoldan kazanç olur."
+    }
+   ],
+   "soru": {
+    "kok": "Kuyu çıkrığında kolu daha uzun yaparsak gereken kuvvet ne olur?",
+    "sik": [
+     "Artar",
+     "Değişmez",
+     "Azalır"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Kol uzadıkça kuvvet kolu uzar; kaldıracı hatırla.",
+     "Yük aynı ama kuvvet kolu değişti; kuvvet de değişir.",
+     null
+    ],
+    "evet": "Evet: uzun kol, küçük kuvvet."
+   },
+   "yine": [
+    {
+     "yaz": "Çıkrığı “dönen kaldıraç” gibi düşün. Destek ortadaki eksen. Elin eksenden ne kadar uzaksa o kadar rahat çevirirsin."
+    }
+   ],
+   "soru2": {
+    "kok": "Yük 60 N, küçük yarıçap 5 cm, kol 30 cm. Kuvvet kaç N’dur?",
+    "sik": [
+     "360",
+     "60",
+     "10"
+    ],
+    "dogru": 2,
+    "neden": [
+     "60 × 30 yapılıp 5’e bölünmüş; yarıçaplar yer değiştirmiş.",
+     "Yarıçaplar eşit olsaydı 60 olurdu.",
+     null
+    ],
+    "evet": "Evet: 60 × 5 = 300, 300 ÷ 30 = 10 N."
+   }
+  },
+  {
+   "bolum": "Eğim ve dönenler",
+   "baslik": "Dişli çarklar: komşular ters döner",
+   "adim": [
+    {
+     "yaz": "Çevresinde diş denen çıkıntılar olan tekerleğe **dişli çark** denir. Dişler birbirine geçer, biri dönünce öteki de döner."
+    },
+    {
+     "yaz": "Yan yana iki dişli **birbirine ters yönde** döner. Üçüncüsü yine ilkiyle aynı yöne döner.",
+     "sekil": "<svg viewBox='0 0 320 136'><line class='c-cizgi' x1='143.483' y1='88.5702' x2='148.421' y2='89.3524'/><line class='c-cizgi' x1='139.422' y1='101.068' x2='143.877' y2='103.338'/><line class='c-cizgi' x1='131.698' y1='111.698' x2='135.234' y2='115.234'/><line class='c-cizgi' x1='121.068' y1='119.422' x2='123.338' y2='123.877'/><line class='c-cizgi' x1='108.57' y1='123.483' x2='109.352' y2='128.421'/><line class='c-cizgi' x1='95.4298' y1='123.483' x2='94.6476' y2='128.421'/><line class='c-cizgi' x1='82.9324' y1='119.422' x2='80.6624' y2='123.877'/><line class='c-cizgi' x1='72.3015' y1='111.698' x2='68.766' y2='115.234'/><line class='c-cizgi' x1='64.5777' y1='101.068' x2='60.1227' y2='103.338'/><line class='c-cizgi' x1='60.5171' y1='88.5702' x2='55.5786' y2='89.3524'/><line class='c-cizgi' x1='60.5171' y1='75.4298' x2='55.5786' y2='74.6476'/><line class='c-cizgi' x1='64.5777' y1='62.9324' x2='60.1227' y2='60.6624'/><line class='c-cizgi' x1='72.3015' y1='52.3015' x2='68.766' y2='48.766'/><line class='c-cizgi' x1='82.9324' y1='44.5777' x2='80.6624' y2='40.1227'/><line class='c-cizgi' x1='95.4298' y1='40.5171' x2='94.6476' y2='35.5786'/><line class='c-cizgi' x1='108.57' y1='40.5171' x2='109.352' y2='35.5786'/><line class='c-cizgi' x1='121.068' y1='44.5777' x2='123.338' y2='40.1227'/><line class='c-cizgi' x1='131.698' y1='52.3015' x2='135.234' y2='48.766'/><line class='c-cizgi' x1='139.422' y1='62.9324' x2='143.877' y2='60.6624'/><line class='c-cizgi' x1='143.483' y1='75.4298' x2='148.421' y2='74.6476'/><circle class='c-dolu' cx='102' cy='82' r='42'/><text class='c-yazi' x='102' y='87' font-size='14' text-anchor='middle'>20 diş</text><line class='c-cizgi' x1='193.972' y1='88.4894' x2='198.727' y2='90.0344'/><line class='c-cizgi' x1='186.343' y1='98.9894' x2='189.282' y2='103.034'/><line class='c-cizgi' x1='174' y1='103' x2='174' y2='108'/><line class='c-cizgi' x1='161.657' y1='98.9894' x2='158.718' y2='103.034'/><line class='c-cizgi' x1='154.028' y1='88.4894' x2='149.273' y2='90.0344'/><line class='c-cizgi' x1='154.028' y1='75.5106' x2='149.273' y2='73.9656'/><line class='c-cizgi' x1='161.657' y1='65.0106' x2='158.718' y2='60.9656'/><line class='c-cizgi' x1='174' y1='61' x2='174' y2='56'/><line class='c-cizgi' x1='186.343' y1='65.0106' x2='189.282' y2='60.9656'/><line class='c-cizgi' x1='193.972' y1='75.5106' x2='198.727' y2='73.9656'/><circle class='c-dolu3' cx='174' cy='82' r='21'/><text class='c-yazi' x='174' y='87' font-size='14' text-anchor='middle'>10 diş</text><path class='c-cizgi' d='M76.1 34.6 A54 54 0 0 1 127.9 34.6'/><polyline class='c-cizgi' points='124.1,28.7 127.9,34.6 120.9,34.6'/><path class='c-cizgi' d='M189.8 53.0 A33 33 0 0 0 158.2 53.0'/><polyline class='c-cizgi' points='165.2,53.0 158.2,53.0 162.0,47.1'/></svg>"
+    },
+    {
+     "yaz": "Saat akrebinin döndüğü yöne **saat yönü** denir. Biri saat yönünde dönerse komşusu saat yönünün tersine döner."
+    },
+    {
+     "yaz": "Kaç tur? Her diş, ötekinin bir dişini iter.",
+     "satir": [
+      "büyük 1 tur: 20 diş geçer",
+      "küçükten de 20 diş geçmeli",
+      "20 ÷ 10 = 2 tur döner"
+     ]
+    },
+    {
+     "yaz": "Kural: **diş sayısı az olan daha çok döner**. Bir dişlide diş × tur ne çıkıyorsa ötekinde de o çıkar."
+    },
+    {
+     "yaz": "Dişliler kuvvetin büyüklüğünü, dönme hızını ve yönünü değiştirebilir. Saatte ve mikserde bulunur."
+    }
+   ],
+   "soru": {
+    "kok": "30 dişli çark 2 tur dönerse ona geçmiş 15 dişli çark kaç tur döner?",
+    "sik": [
+     "1",
+     "4",
+     "2"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Diş sayısı az olan daha az değil, daha çok döner.",
+     null,
+     "Diş sayıları farklı; tur sayıları eşit olmaz."
+    ],
+    "evet": "Evet: 30 × 2 = 60, 60 ÷ 15 = 4 tur."
+   },
+   "yine": [
+    {
+     "yaz": "Uzun bacaklı baba ile küçük çocuk yan yana yürüyor. Aynı yolu almak için çocuk daha çok adım atar. Küçük dişli de çocuk gibidir."
+    }
+   ],
+   "soru2": {
+    "kok": "K, L’ye; L de M’ye geçmiş. K saat yönünde dönüyor. M hangi yöne döner?",
+    "sik": [
+     "Saat yönünde",
+     "Saat yönünün tersine",
+     "Dönmez"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Tersine dönen L’dir. M, L’nin de tersine döner.",
+     "Dişler birbirine geçmişse hareket M’ye kadar iletilir."
+    ],
+    "evet": "Evet: iki kez ters, yine aynı yön."
+   }
+  },
+  {
+   "bolum": "Eğim ve dönenler",
+   "baslik": "Kasnaklar: kayışla bağlanan tekerler",
+   "adim": [
+    {
+     "yaz": "Kenarındaki oluktan kayış ya da ip geçen tekerleğe **kasnak** denir. İki kasnak birbirine değmez, **kayışla** bağlanır."
+    },
+    {
+     "yaz": "Kayış düz bağlıysa iki kasnak **aynı yönde** döner.",
+     "sekil": "<svg viewBox='0 0 320 118'><line class='c-cizgi' x1='104.817' y1='36.3429' x2='222.408' y2='53.1715'/><line class='c-cizgi' x1='104.817' y1='103.657' x2='222.408' y2='86.8285'/><circle class='c-dolu' cx='100' cy='70' r='34'/><circle class='c-dolu3' cx='220' cy='70' r='17'/><text class='c-yazi' x='100' y='75' font-size='14' text-anchor='middle'>K</text><text class='c-yazi' x='220' y='75' font-size='14' text-anchor='middle'>L</text><path class='c-cizgi' d='M77.9 29.6 A46 46 0 0 1 122.1 29.6'/><polyline class='c-cizgi' points='118.3,23.7 122.1,29.6 115.1,29.6'/><path class='c-cizgi' d='M206.1 44.6 A29 29 0 0 1 233.9 44.6'/><polyline class='c-cizgi' points='230.1,38.7 233.9,44.6 226.9,44.6'/></svg>"
+    },
+    {
+     "yaz": "Kayış çapraz bağlıysa, yani ortada kesişiyorsa, **ters yönde** dönerler.",
+     "sekil": "<svg viewBox='0 0 320 118'><line class='c-cizgi' x1='114.45' y1='39.2234' x2='212.775' y2='85.3883'/><line class='c-cizgi' x1='114.45' y1='100.777' x2='212.775' y2='54.6117'/><circle class='c-dolu' cx='100' cy='70' r='34'/><circle class='c-dolu3' cx='220' cy='70' r='17'/><text class='c-yazi' x='100' y='75' font-size='14' text-anchor='middle'>K</text><text class='c-yazi' x='220' y='75' font-size='14' text-anchor='middle'>L</text><path class='c-cizgi' d='M77.9 29.6 A46 46 0 0 1 122.1 29.6'/><polyline class='c-cizgi' points='118.3,23.7 122.1,29.6 115.1,29.6'/><path class='c-cizgi' d='M233.9 44.6 A29 29 0 0 0 206.1 44.6'/><polyline class='c-cizgi' points='213.1,44.6 206.1,44.6 209.9,38.7'/></svg>"
+    },
+    {
+     "yaz": "Kaç tur? K’nin yarıçapı 20 cm, L’ninki 10 cm.",
+     "satir": [
+      "K 3 tur dönsün: 20 × 3 = 60",
+      "L: 10 × tur = 60",
+      "L 6 tur döner"
+     ]
+    },
+    {
+     "yaz": "Dişlideki gibi: **küçük kasnak daha çok döner**. Dişlide diş sayısına, kasnakta yarıçapa bakılır."
+    },
+    {
+     "yaz": "Aynı mile takılı, yani birbirine yapışık tekerler farklıdır: boyları ne olursa olsun **aynı yönde ve aynı sayıda** dönerler."
+    }
+   ],
+   "soru": {
+    "kok": "İki kasnak düz kayışla bağlı. Biri saat yönünde dönerse öteki hangi yöne döner?",
+    "sik": [
+     "Saat yönünün tersine",
+     "Saat yönünde",
+     "Önce bir yöne, sonra öteki yöne"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Ters dönen, çapraz bağlı kasnaklardır.",
+     null,
+     "Kayış hep aynı yöne akar; dönme yönü değişmez."
+    ],
+    "evet": "Evet: düz kayış yönü korur."
+   },
+   "yine": [
+    {
+     "yaz": "Yön için üç hatırlatma.",
+     "satir": [
+      "değen dişliler: ters",
+      "düz kayış: aynı",
+      "çapraz kayış: ters"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Yarıçapı 30 cm olan kasnak 1 tur dönünce, ona bağlı 10 cm’lik kasnak kaç tur döner?",
+    "sik": [
+     "3",
+     "1",
+     "Üçte bir"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Yarıçaplar farklıysa tur sayıları da farklıdır.",
+     "Küçük kasnak daha az değil, daha çok döner."
+    ],
+    "evet": "Evet: 30 × 1 = 10 × 3."
+   }
+  },
+  {
+   "bolum": "Son adımlar",
+   "baslik": "Hangisi hangi makine?",
+   "adim": [
+    {
+     "yaz": "Büyük makineler, basit makinelerin birleşmesinden oluşur. Buna **bileşik makine** denir. Bisiklet iyi bir örnektir."
+    },
+    {
+     "yaz": "Bisiklette pedal kolu bir çıkrık gibidir. Zincir dişlileri birbirine bağlar. Fren kolu kaldıraçtır. Vidalar eğik düzlemdir."
+    },
+    {
+     "yaz": "Zincirle bağlı dişliler birbirine değmez. Bu yüzden düz kayışlı kasnak gibi **aynı yönde** dönerler."
+    },
+    {
+     "yaz": "Sık sorulan araçları toplayalım.",
+     "sekil": "<svg viewBox='0 0 320 222'><rect class='c-dolu' x='20' y='6' width='140' height='30' rx='0'/><text class='c-yazi' x='90' y='26.5' font-size='14' text-anchor='middle'>araç</text><rect class='c-dolu' x='160' y='6' width='140' height='30' rx='0'/><text class='c-yazi' x='230' y='26.5' font-size='14' text-anchor='middle'>basit makine</text><rect class='c-cizgi' x='20' y='36' width='140' height='30' rx='0'/><text class='c-yazi' x='90' y='56.5' font-size='14' text-anchor='middle'>bayrak direği</text><rect class='c-cizgi' x='160' y='36' width='140' height='30' rx='0'/><text class='c-yazi' x='230' y='56.5' font-size='14' text-anchor='middle'>sabit makara</text><rect class='c-cizgi' x='20' y='66' width='140' height='30' rx='0'/><text class='c-yazi' x='90' y='86.5' font-size='14' text-anchor='middle'>vinç</text><rect class='c-cizgi' x='160' y='66' width='140' height='30' rx='0'/><text class='c-yazi' x='230' y='86.5' font-size='14' text-anchor='middle'>palanga</text><rect class='c-cizgi' x='20' y='96' width='140' height='30' rx='0'/><text class='c-yazi' x='90' y='116.5' font-size='14' text-anchor='middle'>makas, el arabası</text><rect class='c-cizgi' x='160' y='96' width='140' height='30' rx='0'/><text class='c-yazi' x='230' y='116.5' font-size='14' text-anchor='middle'>kaldıraç</text><rect class='c-cizgi' x='20' y='126' width='140' height='30' rx='0'/><text class='c-yazi' x='90' y='146.5' font-size='14' text-anchor='middle'>rampa, vida</text><rect class='c-cizgi' x='160' y='126' width='140' height='30' rx='0'/><text class='c-yazi' x='230' y='146.5' font-size='14' text-anchor='middle'>eğik düzlem</text><rect class='c-cizgi' x='20' y='156' width='140' height='30' rx='0'/><text class='c-yazi' x='90' y='176.5' font-size='14' text-anchor='middle'>kuyu, direksiyon</text><rect class='c-cizgi' x='160' y='156' width='140' height='30' rx='0'/><text class='c-yazi' x='230' y='176.5' font-size='14' text-anchor='middle'>çıkrık</text><rect class='c-cizgi' x='20' y='186' width='140' height='30' rx='0'/><text class='c-yazi' x='90' y='206.5' font-size='14' text-anchor='middle'>saatin içi</text><rect class='c-cizgi' x='160' y='186' width='140' height='30' rx='0'/><text class='c-yazi' x='230' y='206.5' font-size='14' text-anchor='middle'>dişli çark</text></svg>"
+    },
+    {
+     "yaz": "Tanımadığın bir araçta şunları sor.",
+     "satir": [
+      "Destek etrafında dönen kol mu? Kaldıraç.",
+      "Eğik yüzey mi? Eğik düzlem.",
+      "İp ve teker mi? Makara.",
+      "Birlikte dönen iki daire mi? Çıkrık."
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Tornavidanın sapını çevirince ucu vidayı döndürüyor. Bu hangi makineye benzer?",
+    "sik": [
+     "Palanga",
+     "Eğik düzlem",
+     "Çıkrık"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Palangada ip ve makaralar olur.",
+     "Eğik düzlem olan vidanın kendisidir; tornavida döner.",
+     null
+    ],
+    "evet": "Evet: kalın sap büyük daire, uç küçük dairedir."
+   },
+   "yine": [
+    {
+     "yaz": "Direksiyonu gözünde canlandır: büyük çemberi tutarsın, ortadaki ince mil onunla birlikte döner. Kuyu kolu da, tornavida da aynı düşünce."
+    }
+   ],
+   "soru2": {
+    "kok": "Engelli rampası hangi basit makinedir?",
+    "sik": [
+     "Kaldıraç",
+     "Kasnak",
+     "Eğik düzlem"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Kaldıraçta destek etrafında dönen kol olur. Rampa dönmez.",
+     "Kasnakta kayışla dönen tekerler olur.",
+     null
+    ],
+    "evet": "Evet: yolu uzatır, kuvveti azaltır."
+   }
+  },
+  {
+   "bolum": "Son adımlar",
+   "baslik": "Hepsi birlikte: soruya nereden başlarım?",
+   "adim": [
+    {
+     "yaz": "Önce makineyi tanı. Sonra **kuvvet yükten küçük mü** diye bak. En son yolu bul. İş hep aynı kalır."
+    },
+    {
+     "yaz": "Bir işçi 200 N’luk kutuyu 2 m yukarı çıkaracak. İki yolu var: hareketli makara ya da 5 m’lik rampa.",
+     "sekil": "<svg viewBox='0 0 320 140'><line class='c-cizgi' x1='28' y1='10' x2='74' y2='10'/><line class='c-ince' x1='31' y1='10' x2='37' y2='3'/><line class='c-ince' x1='41' y1='10' x2='47' y2='3'/><line class='c-ince' x1='51' y1='10' x2='57' y2='3'/><line class='c-ince' x1='61' y1='10' x2='67' y2='3'/><line class='c-cizgi' x1='53' y1='10' x2='53' y2='78'/><circle class='c-dolu' cx='70' cy='78' r='17'/><circle class='c-cizgi' cx='70' cy='78' r='2.5'/><line class='c-vurgu' x1='87' y1='78' x2='87' y2='16'/><polyline class='c-vurgu' points='83.6,22.1 87,16 90.4,22.1'/><text class='c-yazi' x='95' y='28' font-size='13' text-anchor='start'>F₁</text><line class='c-cizgi' x1='70' y1='78' x2='70' y2='104'/><rect class='c-dolu2' x='44' y='104' width='52' height='26' rx='3'/><text class='c-yazi' x='70' y='122' font-size='13' text-anchor='middle'>200 N</text><polygon class='c-dolu' points='160,118 268,118 268,72'/><polygon class='c-dolu2' points='205.4,98.7 229.3,88.5 222.2,71.9 198.3,82.1'/><line class='c-vurgu' x1='225.754' y1='80.2114' x2='257.035' y2='66.8881'/><polyline class='c-vurgu' points='250.1,66.2 257.035,66.8881 252.7,72.4'/><text class='c-yazi' x='247.085' y='57.4152' font-size='13' text-anchor='middle'>F₂</text><text class='c-yazi' x='274' y='99' font-size='12' text-anchor='start'>2 m</text><text class='c-yazi' x='214' y='135' font-size='12' text-anchor='middle'>rampa 5 m</text></svg>"
+    },
+    {
+     "yaz": "Hareketli makara ile (makara önemsiz):",
+     "satir": [
+      "kuvvet: 200 ÷ 2 = 100 N",
+      "ip: 2 × 2 = 4 m",
+      "iş: 100 × 4 = 400 J"
+     ]
+    },
+    {
+     "yaz": "Rampa ile (sürtünme yok):",
+     "satir": [
+      "200 × 2 = 400",
+      "F × 5 = 400, F = 80 N",
+      "yol: 5 m",
+      "iş: 80 × 5 = 400 J"
+     ]
+    },
+    {
+     "yaz": "Rampada kuvvet daha küçük, yol daha uzun. **İş ikisinde de 400 J.** Hangi makine olursa olsun bu değişmez."
+    },
+    {
+     "yaz": "Şıklarda “işten kazanç” ya da “hem kuvvetten hem yoldan kazanç” görürsen o yargı yanlıştır."
+    }
+   ],
+   "soru": {
+    "kok": "Bir palangada 300 N’luk yük 100 N ile kaldırılıyor. Yük 2 m yükselirse ip kaç m çekilir? (Kayıp yok.)",
+    "sik": [
+     "2",
+     "6",
+     "3"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Yollar ancak kuvvet yüke eşitse eşit olur.",
+     null,
+     "3, kazanç katıdır. Yükselme 2 m; onu 3 ile çarp."
+    ],
+    "evet": "Evet: 3 kat kazanç, 3 kat yol: 3 × 2 = 6 m."
+   },
+   "yine": [
+    {
+     "yaz": "İşten git.",
+     "satir": [
+      "yükün işi: 300 × 2 = 600 J",
+      "kuvvetin işi: 100 × yol = 600",
+      "yol = 600 ÷ 100 = 6 m"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Sürtünmesiz iki rampayla aynı kutu aynı yüksekliğe çıkarılıyor. Hangisi eşittir?",
+    "sik": [
+     "Yapılan iş",
+     "Uygulanan kuvvet",
+     "Alınan yol"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Uzun rampada kuvvet daha küçüktür.",
+     "Rampaların boyları farklı."
+    ],
+    "evet": "Evet: kuvvet ve yol değişir, iş değişmez."
+   }
+  }
+ ]
+}

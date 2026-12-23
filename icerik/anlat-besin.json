@@ -1,0 +1,1026 @@
+{
+ "konu": "besin",
+ "parca": [
+  {
+   "bolum": "Kim nasıl beslenir?",
+   "baslik": "Üretici: besinini kendi yapan",
+   "adim": [
+    {
+     "yaz": "Sen acıkınca mutfağa gidersin. Bahçedeki domates fidesi bir yere gitmez, ağzı da yoktur. Peki nasıl büyür?"
+    },
+    {
+     "yaz": "Fide **kendi besinini kendisi yapar**. Bunun için Güneş ışığını kullanır. Böyle canlılara **üretici** denir."
+    },
+    {
+     "yaz": "Üreticiler: yeşil bitkiler, su yosunları (algler) ve kendi besinini yapabilen bazı bakteriler.",
+     "sekil": "<svg viewBox='0 0 320 98'><rect class='c-dolu2' x='26' y='15' width='68' height='30' rx='5'/><text class='c-yazi' x='60' y='35' font-size='13' text-anchor='middle'>Güneş</text><line class='c-cizgi' x1='98' y1='30' x2='140' y2='30'/><polyline class='c-cizgi' points='133.9,26.6 140,30 133.9,33.4'/><rect class='c-dolu3' x='143' y='15' width='86' height='30' rx='5'/><text class='c-yazi' x='186' y='35' font-size='13' text-anchor='middle'>üretici</text><text class='c-yazi' x='119' y='20' font-size='12' text-anchor='middle'>ışık</text><text class='c-yazi' x='186' y='64' font-size='13' text-anchor='middle'>bitki, su yosunu,</text><text class='c-yazi' x='186' y='82' font-size='13' text-anchor='middle'>bazı bakteriler</text></svg>"
+    },
+    {
+     "yaz": "**Enerji**, canlının büyümesi, hareket etmesi, ısınması için gerekendir. Besinlerdeki enerjinin ilk kaynağı çoğunlukla **Güneş**’tir."
+    },
+    {
+     "yaz": "Dikkat: mantar bitkiye benzer ama üretici **değildir**. Kendi besinini yapamaz."
+    }
+   ],
+   "soru": {
+    "kok": "Hangisi üreticidir?",
+    "sik": [
+     "Şapkalı mantar",
+     "Su yosunu",
+     "Çekirge"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Bitkiye benzer ama kendi besinini yapamaz.",
+     null,
+     "Çekirge ot yer; besinini hazır alır."
+    ],
+    "evet": "Evet: su yosunu ışıkla kendi besinini yapar."
+   },
+   "yine": [
+    {
+     "yaz": "Evde yemeği pişiren ve hazır yiyen vardır. Üretici, mutfağı içinde olan canlıdır; ocağı da Güneş’tir."
+    }
+   ],
+   "soru2": {
+    "kok": "Yonca neden üreticidir?",
+    "sik": [
+     "Kendi besinini yaptığı için",
+     "Hareket etmediği için",
+     "Topraktan hazır besin aldığı için"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Hareketsizlik yetmez; mantar da yer değiştirmez ama üretici değildir.",
+     "Kök, su ve mineral alır; besini yaprak yapar."
+    ],
+    "evet": "Evet: ışıkla besinini kendi üretir."
+   }
+  },
+  {
+   "bolum": "Kim nasıl beslenir?",
+   "baslik": "Tüketici: hazır besin yiyen",
+   "adim": [
+    {
+     "yaz": "Koyun ot yer, kurt koyun yer. İkisi de besinini kendisi yapamaz, başka canlılardan alır. Bunlara **tüketici** denir."
+    },
+    {
+     "yaz": "Yalnız bitkisel besin yiyenlere **otçul** denir: koyun, tavşan, çekirge."
+    },
+    {
+     "yaz": "Hayvansal besinle beslenenlere **etçil** denir: kurt, yılan, kartal."
+    },
+    {
+     "yaz": "Hem bitkisel hem hayvansal besin yiyenlere **hepçil** denir: insan, ayı, karga.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='10' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='50' y='26.5' font-size='14' text-anchor='middle'>ad</text><rect class='c-dolu' x='90' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='135' y='26.5' font-size='14' text-anchor='middle'>ne yer</text><rect class='c-dolu' x='180' y='6' width='130' height='30' rx='0'/><text class='c-yazi' x='245' y='26.5' font-size='14' text-anchor='middle'>örnek</text><rect class='c-cizgi' x='10' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='50' y='56.5' font-size='14' text-anchor='middle'>otçul</text><rect class='c-cizgi' x='90' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='135' y='56.5' font-size='14' text-anchor='middle'>bitki</text><rect class='c-cizgi' x='180' y='36' width='130' height='30' rx='0'/><text class='c-yazi' x='245' y='56.5' font-size='14' text-anchor='middle'>koyun, tavşan</text><rect class='c-cizgi' x='10' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='50' y='86.5' font-size='14' text-anchor='middle'>etçil</text><rect class='c-cizgi' x='90' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='135' y='86.5' font-size='14' text-anchor='middle'>hayvan</text><rect class='c-cizgi' x='180' y='66' width='130' height='30' rx='0'/><text class='c-yazi' x='245' y='86.5' font-size='14' text-anchor='middle'>kurt, yılan</text><rect class='c-cizgi' x='10' y='96' width='80' height='30' rx='0'/><text class='c-yazi' x='50' y='116.5' font-size='14' text-anchor='middle'>hepçil</text><rect class='c-cizgi' x='90' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='135' y='116.5' font-size='14' text-anchor='middle'>ikisi de</text><rect class='c-cizgi' x='180' y='96' width='130' height='30' rx='0'/><text class='c-yazi' x='245' y='116.5' font-size='14' text-anchor='middle'>insan, ayı</text></svg>"
+    },
+    {
+     "yaz": "Bir canlıyı yerleştirelim: serçe.",
+     "satir": [
+      "tohum yer: bitkisel",
+      "böcek de yer: hayvansal",
+      "ikisi de var: hepçil"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Ayı hem balık hem böğürtlen yer. Ayı nasıl beslenir?",
+    "sik": [
+     "Etçil",
+     "Otçul",
+     "Hepçil"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Yalnız balık yeseydi doğru olurdu. Böğürtlen de yiyor.",
+     "Yalnız böğürtlen yeseydi doğru olurdu.",
+     null
+    ],
+    "evet": "Evet: ikisini de yiyen hepçildir."
+   },
+   "yine": [
+    {
+     "yaz": "Tabağa bak.",
+     "satir": [
+      "tabakta yalnız bitki: otçul",
+      "tabakta yalnız hayvan: etçil",
+      "ikisi birden: hepçil"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Besinini başka canlılardan hazır alan canlılara ne denir?",
+    "sik": [
+     "Üretici",
+     "Klorofil",
+     "Tüketici"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Üretici besinini kendisi yapar.",
+     "Klorofil bir canlı değil, yapraktaki yeşil maddedir.",
+     null
+    ],
+    "evet": "Evet: tüketiciler besini hazır alır."
+   }
+  },
+  {
+   "bolum": "Kim nasıl beslenir?",
+   "baslik": "Ayrıştırıcı: doğanın temizlikçisi",
+   "adim": [
+    {
+     "yaz": "Ormana her yıl binlerce yaprak düşer, hayvanlar ölür. Neden dağ gibi birikmez?"
+    },
+    {
+     "yaz": "Çünkü bazı canlılar ölü bitki ve hayvanları, dışkıları **parçalar**. Bunlara **ayrıştırıcı** (çürükçül) denir."
+    },
+    {
+     "yaz": "Ayrıştırıcılar: **bazı bakteriler** ve **mantarların çoğu**. Çoğunu gözle göremeyiz."
+    },
+    {
+     "yaz": "Parçalanan maddeler toprağa mineral olarak döner. Bitki bu mineralleri kökleriyle alır.",
+     "sekil": "<svg viewBox='0 0 320 134'><rect class='c-dolu2' x='34' y='9' width='92' height='30' rx='5'/><text class='c-yazi' x='80' y='29' font-size='13' text-anchor='middle'>ölü yaprak</text><line class='c-cizgi' x1='128' y1='24' x2='184' y2='24'/><polyline class='c-cizgi' points='177.9,20.6 184,24 177.9,27.4'/><rect class='c-dolu' x='188' y='9' width='96' height='30' rx='5'/><text class='c-yazi' x='236' y='29' font-size='13' text-anchor='middle'>ayrıştırıcı</text><line class='c-cizgi' x1='236' y1='42' x2='236' y2='86'/><polyline class='c-cizgi' points='239.4,79.9 236,86 232.6,79.9'/><rect class='c-dolu2' x='174' y='89' width='124' height='30' rx='5'/><text class='c-yazi' x='236' y='109' font-size='13' text-anchor='middle'>toprakta mineral</text><line class='c-cizgi' x1='172' y1='104' x2='122' y2='104'/><polyline class='c-cizgi' points='128.1,107.4 122,104 128.1,100.6'/><rect class='c-dolu3' x='42' y='89' width='76' height='30' rx='5'/><text class='c-yazi' x='80' y='109' font-size='13' text-anchor='middle'>bitki</text><line class='c-cizgi' x1='80' y1='86' x2='80' y2='42'/><polyline class='c-cizgi' points='76.6,48.1 80,42 83.4,48.1'/></svg>"
+    },
+    {
+     "yaz": "Ayrıştırıcılar her halkadaki ölü canlıyla beslenir. Bu yüzden besin zincirinin **her basamağında** iş görürler."
+    }
+   ],
+   "soru": {
+    "kok": "Bütün ayrıştırıcılar yok olsa ilk ne beklenir?",
+    "sik": [
+     "Toprak minerallerle dolar",
+     "Ölü bitki ve hayvanlar birikir",
+     "Hiçbir şey değişmez"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Mineralleri toprağa geri kazandıran ayrıştırıcılardır; onlar yoksa mineral azalır.",
+     null,
+     "Parçalama işini yapan kalmaz. Yapraklara ne olur?"
+    ],
+    "evet": "Evet: atıklar parçalanamaz, birikir."
+   },
+   "yine": [
+    {
+     "yaz": "Sökülen bir kazağın ipiyle yeni kazak örülür. Ayrıştırıcı kazağı söken, bitki ise ipi yeniden kullanan gibidir."
+    }
+   ],
+   "soru2": {
+    "kok": "Bayat ekmekte üreyen küf ne yapar?",
+    "sik": [
+     "Ekmeği parçalayarak beslenir",
+     "Işıkla kendi besinini yapar",
+     "Ekmeği taze tutar"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Küf bir mantardır; üretici değildir.",
+     "Küf ekmeği bozar, parçalar."
+    ],
+    "evet": "Evet: küf mantarı bir ayrıştırıcıdır."
+   }
+  },
+  {
+   "bolum": "Zincir ve enerji",
+   "baslik": "Besin zinciri ve okun yönü",
+   "adim": [
+    {
+     "yaz": "Çekirge otu yer, kurbağa çekirgeyi, yılan kurbağayı. Canlıların beslenme sırasını gösteren bu dizilişe **besin zinciri** denir.",
+     "sekil": "<svg viewBox='0 0 320 54'><rect class='c-dolu3' x='6' y='10' width='62' height='34' rx='5'/><text class='c-yazi' x='37' y='32' font-size='13' text-anchor='middle'>ot</text><line class='c-cizgi' x1='70' y1='27' x2='86' y2='27'/><polyline class='c-cizgi' points='79.9,23.6 86,27 79.9,30.4'/><rect class='c-dolu' x='88' y='10' width='62' height='34' rx='5'/><text class='c-yazi' x='119' y='32' font-size='13' text-anchor='middle'>çekirge</text><line class='c-cizgi' x1='152' y1='27' x2='168' y2='27'/><polyline class='c-cizgi' points='161.9,23.6 168,27 161.9,30.4'/><rect class='c-dolu' x='170' y='10' width='62' height='34' rx='5'/><text class='c-yazi' x='201' y='32' font-size='13' text-anchor='middle'>kurbağa</text><line class='c-cizgi' x1='234' y1='27' x2='250' y2='27'/><polyline class='c-cizgi' points='243.9,23.6 250,27 243.9,30.4'/><rect class='c-dolu' x='252' y='10' width='62' height='34' rx='5'/><text class='c-yazi' x='283' y='32' font-size='13' text-anchor='middle'>yılan</text></svg>"
+    },
+    {
+     "yaz": "Ok, “yer” demek değildir. Ok **besinin ve enerjinin gittiği yönü** gösterir: ottan çekirgeye."
+    },
+    {
+     "yaz": "Zincir **üreticiyle** başlar. Sonra gelenler tüketicidir ve sırayla adlandırılır.",
+     "sekil": "<svg viewBox='0 0 320 88'><rect class='c-dolu3' x='6' y='10' width='62' height='34' rx='5'/><text class='c-yazi' x='37' y='32' font-size='13' text-anchor='middle'>ot</text><line class='c-cizgi' x1='70' y1='27' x2='86' y2='27'/><polyline class='c-cizgi' points='79.9,23.6 86,27 79.9,30.4'/><text class='c-yazi' x='37' y='62' font-size='12' text-anchor='middle'>üretici</text><rect class='c-dolu' x='88' y='10' width='62' height='34' rx='5'/><text class='c-yazi' x='119' y='32' font-size='13' text-anchor='middle'>çekirge</text><line class='c-cizgi' x1='152' y1='27' x2='168' y2='27'/><polyline class='c-cizgi' points='161.9,23.6 168,27 161.9,30.4'/><text class='c-yazi' x='119' y='62' font-size='12' text-anchor='middle'>birincil</text><text class='c-yazi' x='119' y='77' font-size='12' text-anchor='middle'>tüketici</text><rect class='c-dolu' x='170' y='10' width='62' height='34' rx='5'/><text class='c-yazi' x='201' y='32' font-size='13' text-anchor='middle'>kurbağa</text><line class='c-cizgi' x1='234' y1='27' x2='250' y2='27'/><polyline class='c-cizgi' points='243.9,23.6 250,27 243.9,30.4'/><text class='c-yazi' x='201' y='62' font-size='12' text-anchor='middle'>ikincil</text><text class='c-yazi' x='201' y='77' font-size='12' text-anchor='middle'>tüketici</text><rect class='c-dolu' x='252' y='10' width='62' height='34' rx='5'/><text class='c-yazi' x='283' y='32' font-size='13' text-anchor='middle'>yılan</text><text class='c-yazi' x='283' y='62' font-size='12' text-anchor='middle'>üçüncül</text><text class='c-yazi' x='283' y='77' font-size='12' text-anchor='middle'>tüketici</text></svg>"
+    },
+    {
+     "yaz": "Sırayı karıştırma.",
+     "satir": [
+      "1. halka: üretici",
+      "2. halka: birincil tüketici, otla beslenir",
+      "3. halka: ikincil tüketici, birincil tüketiciyi yer"
+     ]
+    },
+    {
+     "yaz": "Bir canlı birden çok şey yediği için zincirler birbirine karışır. İç içe geçmiş zincirlere **besin ağı** denir."
+    }
+   ],
+   "soru": {
+    "kok": "Buğday → fare → baykuş zincirinde birincil tüketici hangisidir?",
+    "sik": [
+     "Buğday",
+     "Fare",
+     "Baykuş"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Buğday üreticidir; zincir onunla başlar.",
+     null,
+     "Baykuş fareyi yer; ikincil tüketicidir."
+    ],
+    "evet": "Evet: üreticiyi yiyen ilk tüketici fare."
+   },
+   "yine": [
+    {
+     "yaz": "Ok, tabaktaki yemeğin gittiği yeri gösterir. Yemek ottan çekirgenin midesine gider: ot → çekirge."
+    }
+   ],
+   "soru2": {
+    "kok": "“Havuç → tavşan” okunun anlamı nedir?",
+    "sik": [
+     "Besin ve enerji havuçtan tavşana geçer",
+     "Havuç tavşanı yer",
+     "Enerji tavşandan havuca geçer"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Ok “yer” anlamına gelmez; enerjinin gittiği yönü gösterir.",
+     "Okun ucu nereyi gösteriyor? Enerji oraya gider."
+    ],
+    "evet": "Evet: ok enerjinin gittiği canlıyı gösterir."
+   }
+  },
+  {
+   "bolum": "Zincir ve enerji",
+   "baslik": "Bir halka azalırsa ne olur?",
+   "adim": [
+    {
+     "yaz": "Köyde yılanlar azalınca fareler çoğaldı, ambardaki buğday azaldı. Tek değişiklik bütün zinciri etkiledi."
+    },
+    {
+     "yaz": "Bir canlı azalınca iki şeye bak: onu **yiyen** ve onun **yediği**.",
+     "sekil": "<svg viewBox='0 0 320 54'><rect class='c-dolu3' x='6' y='10' width='62' height='34' rx='5'/><text class='c-yazi' x='37' y='32' font-size='13' text-anchor='middle'>buğday</text><line class='c-cizgi' x1='70' y1='27' x2='86' y2='27'/><polyline class='c-cizgi' points='79.9,23.6 86,27 79.9,30.4'/><rect class='c-dolu' x='88' y='10' width='62' height='34' rx='5'/><text class='c-yazi' x='119' y='32' font-size='13' text-anchor='middle'>fare</text><line class='c-cizgi' x1='152' y1='27' x2='168' y2='27'/><polyline class='c-cizgi' points='161.9,23.6 168,27 161.9,30.4'/><rect class='c-dolu' x='170' y='10' width='62' height='34' rx='5'/><text class='c-yazi' x='201' y='32' font-size='13' text-anchor='middle'>yılan</text><line class='c-cizgi' x1='234' y1='27' x2='250' y2='27'/><polyline class='c-cizgi' points='243.9,23.6 250,27 243.9,30.4'/><rect class='c-dolu' x='252' y='10' width='62' height='34' rx='5'/><text class='c-yazi' x='283' y='32' font-size='13' text-anchor='middle'>kartal</text></svg>"
+    },
+    {
+     "yaz": "Yılan azalsın.",
+     "satir": [
+      "fareyi yiyen azaldı: fare artar",
+      "fare çok yer: buğday azalır",
+      "kartalın besini azaldı: kartal azalır"
+     ]
+    },
+    {
+     "yaz": "Kısa kural: bir canlı azalınca **yediği artar**, **onu yiyen azalır**. Artınca tersi olur."
+    },
+    {
+     "yaz": "Bu, ilk anda beklenen sonuçtur. Besin ağında başka besin bulan canlı daha az etkilenebilir. Soruda “öncelikle” yazıyorsa ilk etkiyi ararsın."
+    }
+   ],
+   "soru": {
+    "kok": "Ot → çekirge → kurbağa zincirinde kurbağalar azalırsa çekirge sayısı öncelikle ne olur?",
+    "sik": [
+     "Azalır",
+     "Değişmez",
+     "Artar"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Çekirgeyi yiyen azaldı; çekirge daha rahat çoğalır.",
+     "Zincirdeki canlılar birbirine bağlıdır.",
+     null
+    ],
+    "evet": "Evet: avcısı azalan çekirge çoğalır."
+   },
+   "yine": [
+    {
+     "yaz": "Kedi evden gidince farelere gün doğar. Fare çoğalınca da kilerdeki peynir azalır."
+    }
+   ],
+   "soru2": {
+    "kok": "Aynı zincirde çekirgeler ilaçlanıp azalırsa kurbağalar öncelikle ne olur?",
+    "sik": [
+     "Artar",
+     "Ota dönüşür",
+     "Azalır"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Kurbağanın besini azaldı; besini azalan canlı çoğalamaz.",
+     "Canlı türü böyle değişmez; besini azalan canlının sayısına bak.",
+     null
+    ],
+    "evet": "Evet: besini azalan kurbağa azalır."
+   }
+  },
+  {
+   "bolum": "Zincir ve enerji",
+   "baslik": "Enerji yolda azalır",
+   "adim": [
+    {
+     "yaz": "Bir inek yılda tonlarca ot yer ama o kadar büyümez. Yediği otun enerjisi nereye gider?"
+    },
+    {
+     "yaz": "Enerjinin çoğunu yürürken, ısınırken, yaşarken **harcar**; bir kısmı ısı olarak çevreye yayılır. Yenmeyen, sindirilmeyen kısımlar da kalır."
+    },
+    {
+     "yaz": "Bir sonraki halkaya enerjinin yaklaşık **onda biri**, yani **%10**’u geçer. Onda bir, 10 eşit parçanın 1 tanesidir.",
+     "sekil": "<svg viewBox='0 0 320 70'><rect class='c-dolu3' x='6' y='10' width='62' height='34' rx='5'/><text class='c-yazi' x='37' y='32' font-size='13' text-anchor='middle'>ot</text><line class='c-cizgi' x1='70' y1='27' x2='86' y2='27'/><polyline class='c-cizgi' points='79.9,23.6 86,27 79.9,30.4'/><text class='c-yazi' x='37' y='62' font-size='12' text-anchor='middle'>10.000 J</text><rect class='c-dolu' x='88' y='10' width='62' height='34' rx='5'/><text class='c-yazi' x='119' y='32' font-size='13' text-anchor='middle'>çekirge</text><line class='c-cizgi' x1='152' y1='27' x2='168' y2='27'/><polyline class='c-cizgi' points='161.9,23.6 168,27 161.9,30.4'/><text class='c-yazi' x='119' y='62' font-size='12' text-anchor='middle'>1000 J</text><rect class='c-dolu' x='170' y='10' width='62' height='34' rx='5'/><text class='c-yazi' x='201' y='32' font-size='13' text-anchor='middle'>kurbağa</text><line class='c-cizgi' x1='234' y1='27' x2='250' y2='27'/><polyline class='c-cizgi' points='243.9,23.6 250,27 243.9,30.4'/><text class='c-yazi' x='201' y='62' font-size='12' text-anchor='middle'>100 J</text><rect class='c-dolu' x='252' y='10' width='62' height='34' rx='5'/><text class='c-yazi' x='283' y='32' font-size='13' text-anchor='middle'>yılan</text><text class='c-yazi' x='283' y='62' font-size='12' text-anchor='middle'>10 J</text></svg>"
+    },
+    {
+     "yaz": "Birlikte hesaplayalım. Üreticide 50.000 J enerji var.",
+     "satir": [
+      "birincil tüketici: 50.000 ÷ 10 = 5000 J",
+      "ikincil tüketici: 5000 ÷ 10 = 500 J",
+      "üçüncül tüketici: 500 ÷ 10 = 50 J"
+     ]
+    },
+    {
+     "yaz": "Demek ki enerji **üreticide en çok**, son tüketicide **en azdır**. Enerji zincirde geri dönmez, tek yönde akar."
+    }
+   ],
+   "soru": {
+    "kok": "Üreticide 20.000 J enerji varsa birincil tüketiciye yaklaşık kaç J aktarılır?",
+    "sik": [
+     "20.000",
+     "2000",
+     "200"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Hepsi geçmez; çoğu harcanır ya da ısı olarak yayılır.",
+     null,
+     "İki kez 10’a bölünmüş; bu ikincil tüketiciye geçen miktar."
+    ],
+    "evet": "Evet: 20.000 ÷ 10 = 2000 J."
+   },
+   "yine": [
+    {
+     "yaz": "Kovayla su taşıyorsun ama kova delik. Her elden ele geçişte suyun onda dokuzu dökülüyor, onda biri kalıyor."
+    }
+   ],
+   "soru2": {
+    "kok": "Enerji aktarımı neden her halkada azalır?",
+    "sik": [
+     "Canlılar enerjinin çoğunu yaşarken harcar",
+     "Enerji havada yok olur",
+     "Büyük hayvanlar enerji kullanmaz"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Enerji yok olmaz; harcanır ve ısı olarak yayılır.",
+     "Bütün canlılar enerji kullanır."
+    ],
+    "evet": "Evet: harcanan enerji sonraki halkaya geçmez."
+   }
+  },
+  {
+   "bolum": "Zincir ve enerji",
+   "baslik": "Enerji piramidi",
+   "adim": [
+    {
+     "yaz": "Zinciri dik koy: üreticiler en altta, son tüketici en üstte. Çıkan üçgene **enerji piramidi** (besin piramidi) denir.",
+     "sekil": "<svg viewBox='0 0 320 166'><polygon class='c-dolu3' points='44.0,154 276.0,154 251.4,118 68.6,118'/><text class='c-yazi' x='160' y='141' font-size='13' text-anchor='middle'>üretici</text><polygon class='c-dolu' points='68.6,118 251.4,118 226.9,82 93.1,82'/><text class='c-yazi' x='160' y='105' font-size='13' text-anchor='middle'>birincil tüketici</text><polygon class='c-dolu' points='93.1,82 226.9,82 202.3,46 117.7,46'/><text class='c-yazi' x='160' y='69' font-size='13' text-anchor='middle'>ikincil</text><polygon class='c-dolu' points='117.7,46 202.3,46 177.7,10 142.3,10'/><text class='c-yazi' x='160' y='33' font-size='12' text-anchor='middle'>üçüncül</text></svg>"
+    },
+    {
+     "yaz": "Taban geniştir çünkü enerji en çok üreticidedir. Yukarı çıkıldıkça katlar daralır: **enerji azalır**."
+    },
+    {
+     "yaz": "Yukarı doğru çoğunlukla **birey sayısı** da azalır. Tarlada milyonlarca ot, binlerce çekirge, birkaç kartal vardır."
+    },
+    {
+     "yaz": "**Biyokütle**, bir basamaktaki canlıların toplam kütlesidir. O da yukarı doğru çoğunlukla azalır."
+    },
+    {
+     "yaz": "Yukarı çıkarken ne azalır?",
+     "satir": [
+      "aktarılan enerji",
+      "birey sayısı, çoğunlukla",
+      "biyokütle, çoğunlukla"
+     ]
+    },
+    {
+     "yaz": "Yukarı doğru artan bir şey de var. Bir sonraki parçada onu göreceğiz."
+    }
+   ],
+   "soru": {
+    "kok": "Enerji piramidinin en altında kimler bulunur?",
+    "sik": [
+     "Etçiller",
+     "Üreticiler",
+     "Otçullar"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Etçiller üst katlarda, enerjinin az olduğu yerdedir.",
+     null,
+     "Otçullar ikinci kattadır; onların da yediği bir şey var."
+    ],
+    "evet": "Evet: en çok enerji üreticidedir."
+   },
+   "yine": [
+    {
+     "yaz": "Pazardaki paran gibi: maaş günü çok, her alışverişten sonra biraz daha az. Piramidin tabanı maaş günüdür."
+    }
+   ],
+   "soru2": {
+    "kok": "Piramitte aşağıdan yukarı çıkıldıkça aktarılan enerji ne olur?",
+    "sik": [
+     "Azalır",
+     "Artar",
+     "Aynı kalır"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Canlının büyük olması değil, ona ulaşan enerji önemli; o küçülür.",
+     "Her basamakta yaklaşık onda biri geçer."
+    ],
+    "evet": "Evet: her katta yaklaşık onda bire iner."
+   }
+  },
+  {
+   "bolum": "Zincir ve enerji",
+   "baslik": "Biyolojik birikim: zehir yukarı çıkar",
+   "adim": [
+    {
+     "yaz": "Tarım ilacı ya da cıva gibi bazı zehirli maddeler vücutta **parçalanamaz** ve kolay atılamaz. Canlının dokularında birikir."
+    },
+    {
+     "yaz": "Çekirge ilaçlı otu yer, zehir çekirgede kalır. Kurbağa çok çekirge yer: hepsinin zehri kurbağada toplanır."
+    },
+    {
+     "yaz": "Zararlı maddelerin zincirde yukarı doğru **artarak** birikmesine **biyolojik birikim** denir.",
+     "sekil": "<svg viewBox='0 0 320 166'><polygon class='c-dolu3' points='16.0,154 248.0,154 223.4,118 40.6,118'/><text class='c-yazi' x='132' y='141' font-size='13' text-anchor='middle'>üretici: en az</text><polygon class='c-dolu' points='40.6,118 223.4,118 198.9,82 65.1,82'/><text class='c-yazi' x='132' y='105' font-size='13' text-anchor='middle'>birincil</text><polygon class='c-dolu' points='65.1,82 198.9,82 174.3,46 89.7,46'/><text class='c-yazi' x='132' y='69' font-size='13' text-anchor='middle'>ikincil</text><polygon class='c-dolu' points='89.7,46 174.3,46 149.7,10 114.3,10'/><text class='c-yazi' x='132' y='33' font-size='12' text-anchor='middle'>en çok</text><line class='c-vurgu' x1='262' y1='144' x2='262' y2='20'/><polyline class='c-vurgu' points='258.6,26.1 262,20 265.4,26.1'/><text class='c-yazi' x='272' y='76' font-size='12' text-anchor='start'>zehirli</text><text class='c-yazi' x='272' y='91' font-size='12' text-anchor='start'>madde</text><text class='c-yazi' x='272' y='106' font-size='12' text-anchor='start'>artar</text></svg>"
+    },
+    {
+     "yaz": "Küçük bir hesap.",
+     "satir": [
+      "her çekirgede 1 birim zehir olsun",
+      "kurbağa 10 çekirge yesin: 10 birim",
+      "yılan 5 kurbağa yesin: 50 birim"
+     ]
+    },
+    {
+     "yaz": "Enerji yukarı doğru azalır, biyolojik birikim yukarı doğru **artar**. İkisi ters yöndedir. Sınavda en çok bu ikisi karıştırılır."
+    }
+   ],
+   "soru": {
+    "kok": "Yosun → küçük balık → büyük balık → martı zincirinde cıva en çok nerede birikir?",
+    "sik": [
+     "Yosunda",
+     "Küçük balıkta",
+     "Martıda"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Yosunda enerji en çoktur; zehir ise yukarı doğru artar.",
+     "Büyük balık çok sayıda küçük balık yer; zehir onda daha çok toplanır.",
+     null
+    ],
+    "evet": "Evet: son halkada birikim en çoktur."
+   },
+   "yine": [
+    {
+     "yaz": "Elma kasalarını düşün: her elmada bir etiket. Elmayı yersin ama etiketi atamazsın, cebinde kalır. Çok elma yiyenin cebi etiketle dolar."
+    }
+   ],
+   "soru2": {
+    "kok": "Zincirde yukarı doğru hangisi artar?",
+    "sik": [
+     "Aktarılan enerji",
+     "Biyokütle",
+     "Dokulardaki zehirli madde"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Enerji her halkada yaklaşık onda bire iner.",
+     "Biyokütle yukarı doğru çoğunlukla azalır.",
+     null
+    ],
+    "evet": "Evet: parçalanamayan madde birikerek artar."
+   }
+  },
+  {
+   "bolum": "Fotosentez",
+   "baslik": "Fotosentez: bitkinin mutfağı",
+   "adim": [
+    {
+     "yaz": "Üretici besinini nasıl yapıyor? Bir yemek tarifi gibi bakalım: malzeme, ocak, çıkan yemek."
+    },
+    {
+     "yaz": "Malzeme iki tane: havadan **karbondioksit**, topraktan **su**. Karbondioksit, nefes verirken çıkardığımız gazdır."
+    },
+    {
+     "yaz": "Ocak: **ışık enerjisi**. Bitki bu enerjiyi yaptığı besinin içine depolar."
+    },
+    {
+     "yaz": "Çıkan iki şey var: **besin** (şeker, yani glikoz) ve **oksijen**. Bu olaya **fotosentez** denir.",
+     "sekil": "<svg viewBox='0 0 320 128'><rect class='c-dolu3' x='112' y='36' width='96' height='54' rx='5'/><text class='c-yazi' x='160' y='60' font-size='13' text-anchor='middle'>fotosentez</text><text class='c-yazi' x='160' y='78' font-size='12' text-anchor='middle'>kloroplast</text><line class='c-cizgi' x1='82' y1='46' x2='110' y2='46'/><polyline class='c-cizgi' points='103.9,42.6 110,46 103.9,49.4'/><text class='c-yazi' x='78' y='50' font-size='13' text-anchor='end'>karbondioksit</text><line class='c-cizgi' x1='82' y1='78' x2='110' y2='78'/><polyline class='c-cizgi' points='103.9,74.6 110,78 103.9,81.4'/><text class='c-yazi' x='78' y='82' font-size='13' text-anchor='end'>su</text><line class='c-cizgi' x1='210' y1='46' x2='238' y2='46'/><polyline class='c-cizgi' points='231.9,42.6 238,46 231.9,49.4'/><text class='c-yazi' x='242' y='50' font-size='13' text-anchor='start'>besin</text><line class='c-cizgi' x1='210' y1='78' x2='238' y2='78'/><polyline class='c-cizgi' points='231.9,74.6 238,78 231.9,81.4'/><text class='c-yazi' x='242' y='82' font-size='13' text-anchor='start'>oksijen</text><line class='c-cizgi' x1='160' y1='20' x2='160' y2='34'/><polyline class='c-cizgi' points='163.4,27.9 160,34 156.6,27.9'/><text class='c-yazi' x='160' y='14' font-size='13' text-anchor='middle'>ışık enerjisi</text></svg>"
+    },
+    {
+     "yaz": "Fotosentez **klorofil** denen yeşil maddeyle olur. Bitkide klorofil, hücrenin **kloroplast** adlı parçasındadır."
+    },
+    {
+     "yaz": "Tek satırda yazalım.",
+     "satir": [
+      "karbondioksit + su",
+      "ışık ve klorofil varken",
+      "besin + oksijen"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Fotosentezde bitki dışarıdan hangilerini alır?",
+    "sik": [
+     "Oksijen ve besin",
+     "Karbondioksit ve su",
+     "Oksijen ve su"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Bunlar fotosentezin sonunda oluşur.",
+     null,
+     "Su doğru; alınan gaz oksijen değil, karbondioksittir."
+    ],
+    "evet": "Evet: malzemeler karbondioksit ve su."
+   },
+   "yine": [
+    {
+     "yaz": "Yaprağı bir fırın say. Kapıdan karbondioksit ve su girer, fırını ışık yakar, tepside şeker çıkar, bacadan oksijen çıkar."
+    }
+   ],
+   "soru2": {
+    "kok": "Fotosentezde hangi gaz açığa çıkar?",
+    "sik": [
+     "Oksijen",
+     "Karbondioksit",
+     "Azot"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Karbondioksit kullanılan gazdır.",
+     "Azot havada çok bulunur ama fotosentezde kullanılmaz, çıkmaz."
+    ],
+    "evet": "Evet: soluduğumuz oksijenin kaynağı fotosentezdir."
+   }
+  },
+  {
+   "bolum": "Fotosentez",
+   "baslik": "Işık ve karbondioksit artarsa",
+   "adim": [
+    {
+     "yaz": "Bitkinin bir dakikada yaptığı besin miktarına **fotosentez hızı** diyelim. Bu hız koşullara göre değişir."
+    },
+    {
+     "yaz": "Işık artınca fotosentez hızlanır. Ama bir yerden sonra artık hızlanmaz, **sabit** kalır.",
+     "sekil": "<svg viewBox='0 0 320 176'><line class='c-cizgi' x1='50' y1='20' x2='50' y2='150'/><line class='c-cizgi' x1='50' y1='150' x2='304' y2='150'/><text class='c-yazi' x='6' y='14' font-size='12' text-anchor='start'>fotosentez hızı</text><text class='c-yazi' x='306' y='168' font-size='12' text-anchor='end'>ışık şiddeti</text><path class='c-vurgu' d='M50 150 L130 72 Q148 54 176 54 L290 54'/><text class='c-yazi' x='228' y='44' font-size='13' text-anchor='middle'>artık değişmiyor</text></svg>"
+    },
+    {
+     "yaz": "Neden? Fırın en yüksek hızına ulaşmıştır; ocağı daha da açsan yemek daha çabuk çıkmaz. Başka bir malzeme eksiktir."
+    },
+    {
+     "yaz": "**Karbondioksit miktarı** ve **su** için de benzer: arttıkça hız artar, sonra sabitlenir."
+    },
+    {
+     "yaz": "İki özdeş bitkiden K’ye daha çok karbondioksit verelim. İkisi de sabitlenir ama K daha yüksekte. L’yi sınırlayan ışık değil, **karbondioksidin azlığıdır**.",
+     "sekil": "<svg viewBox='0 0 320 176'><line class='c-cizgi' x1='50' y1='20' x2='50' y2='150'/><line class='c-cizgi' x1='50' y1='150' x2='304' y2='150'/><text class='c-yazi' x='6' y='14' font-size='12' text-anchor='start'>fotosentez hızı</text><text class='c-yazi' x='306' y='168' font-size='12' text-anchor='end'>ışık şiddeti</text><path class='c-vurgu' d='M50 150 L130 72 Q148 54 176 54 L290 54'/><path class='c-cizgi' d='M50 150 L120 100 Q134 90 156 90 L290 90'/><text class='c-yazi' x='278' y='46' font-size='14' text-anchor='middle'>K</text><text class='c-yazi' x='278' y='108' font-size='14' text-anchor='middle'>L</text></svg>"
+    },
+    {
+     "yaz": "Grafiği okuyalım.",
+     "satir": [
+      "çizgi çıkıyor: ışık arttıkça hız artıyor",
+      "çizgi düz: ışık artıyor, hız aynı",
+      "düz olması fotosentez durdu demek değildir"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Işık şiddeti artıyor ama fotosentez hızı artık değişmiyor. Ne söylenir?",
+    "sik": [
+     "Fotosentez durmuştur",
+     "Fotosentez sabit hızla sürüyor",
+     "Hız azalmaktadır"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Durmuş olsaydı hız sıfır olurdu. Çizgi yüksekte ve düz.",
+     null,
+     "Azalsaydı çizgi aşağı inerdi."
+    ],
+    "evet": "Evet: düz çizgi, aynı hız demektir."
+   },
+   "yine": [
+    {
+     "yaz": "Çeşmenin altına kova koydun. Musluğu açtıkça kova çabuk dolar. Musluk sonuna kadar açılınca vanayı zorlasan da akış aynıdır; ama su akmaya devam eder."
+    }
+   ],
+   "soru2": {
+    "kok": "Seraya biraz karbondioksit verilmesi bitkileri neden hızlı büyütebilir?",
+    "sik": [
+     "Fotosentez hızını artırabildiği için",
+     "Bitkiler karbondioksidi besin olarak yediği için",
+     "Karbondioksit bitkiyi suladığı için"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Karbondioksit besin değil, besin yapımının malzemesidir.",
+     "Su ayrı bir malzemedir."
+    ],
+    "evet": "Evet: malzeme artınca üretim, belli bir sınıra kadar artar."
+   }
+  },
+  {
+   "bolum": "Fotosentez",
+   "baslik": "Sıcaklık ve ışığın rengi",
+   "adim": [
+    {
+     "yaz": "Sıcaklık farklı davranır. Çok soğukta fotosentez yavaştır. Isındıkça hızlanır, en uygun sıcaklıkta tepeye çıkar.",
+     "sekil": "<svg viewBox='0 0 320 176'><line class='c-cizgi' x1='50' y1='20' x2='50' y2='150'/><line class='c-cizgi' x1='50' y1='150' x2='304' y2='150'/><text class='c-yazi' x='6' y='14' font-size='12' text-anchor='start'>fotosentez hızı</text><text class='c-yazi' x='306' y='168' font-size='12' text-anchor='end'>sıcaklık</text><path class='c-vurgu' d='M50 140 Q120 118 160 62 Q178 40 196 62 Q222 104 236 150'/><text class='c-yazi' x='176' y='34' font-size='13' text-anchor='middle'>en uygun</text></svg>"
+    },
+    {
+     "yaz": "Daha da ısınırsa hız **düşer**, çünkü bu işi yapan maddeler çok sıcakta bozulur. Çizgi bu yüzden tepe gibidir."
+    },
+    {
+     "yaz": "Beyaz ışık birçok rengin karışımıdır. Bitki en çok **mor** ve **kırmızı** ışığı kullanır."
+    },
+    {
+     "yaz": "**Yeşil** ışığı az kullanır; çoğunu geri yansıtır. Yaprağı yeşil görmemizin nedeni de budur.",
+     "sekil": "<svg viewBox='0 0 320 146'><rect class='c-dolu' x='48' y='50' width='60' height='84' rx='0'/><text class='c-yazi' x='78' y='42' font-size='13' text-anchor='middle'>mor</text><rect class='c-dolu3' x='140' y='112' width='60' height='22' rx='0'/><text class='c-yazi' x='170' y='104' font-size='13' text-anchor='middle'>yeşil</text><rect class='c-dolu2' x='232' y='56' width='60' height='78' rx='0'/><text class='c-yazi' x='262' y='48' font-size='13' text-anchor='middle'>kırmızı</text><line class='c-cizgi' x1='30' y1='134' x2='300' y2='134'/><text class='c-yazi' x='160' y='14' font-size='12' text-anchor='middle'>fotosentez hızı (yaklaşık karşılaştırma)</text></svg>"
+    },
+    {
+     "yaz": "Deneyle sınayalım: üç özdeş bitki, üç renk ışık.",
+     "satir": [
+      "değiştirdiğim: ışığın rengi (bağımsız)",
+      "ölçtüğüm: çıkan oksijen (bağımlı)",
+      "aynı tuttuğum: su, sıcaklık, karbondioksit"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Yeşil bir bitki hangi ışıkta en yavaş fotosentez yapar?",
+    "sik": [
+     "Kırmızı",
+     "Mor",
+     "Yeşil"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Kırmızı ışık iyi kullanılır; hız yüksektir.",
+     "Mor ışık da iyi kullanılır.",
+     null
+    ],
+    "evet": "Evet: yeşil ışığın çoğu geri yansıtılır."
+   },
+   "yine": [
+    {
+     "yaz": "Yemekten kalan tabağa bak: sevilen yenmiş, sevilmeyen tabakta kalmış. Yaprak yeşili “yemez”, geri bırakır; biz de o yeşili görürüz."
+    }
+   ],
+   "soru2": {
+    "kok": "En uygun sıcaklık aşılırsa fotosentez hızı ne olur?",
+    "sik": [
+     "Artmaya devam eder",
+     "Hep aynı kalır",
+     "Azalır"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Çok sıcakta fotosentezi yürüten maddeler bozulur.",
+     "Sabit kalan, ışık şiddeti grafiğiydi. Sıcaklıkta tepe var.",
+     null
+    ],
+    "evet": "Evet: tepeden sonra çizgi aşağı iner."
+   }
+  },
+  {
+   "bolum": "Solunum",
+   "baslik": "Oksijenli solunum: besinden enerji",
+   "adim": [
+    {
+     "yaz": "Ekmek yedin. Ekmekteki enerji kasına nasıl ulaşır? Besin, hücrelerinde parçalanır ve enerjisi açığa çıkar. Buna **solunum** denir."
+    },
+    {
+     "yaz": "Nefes almak ile aynı şey değildir. Nefes, oksijeni içeri taşır; solunum hücrenin **içinde** olur."
+    },
+    {
+     "yaz": "**Oksijenli solunumda** besin oksijenle parçalanır. Karbondioksit, su ve bol **enerji** çıkar.",
+     "sekil": "<svg viewBox='0 0 320 128'><rect class='c-dolu3' x='112' y='36' width='96' height='54' rx='5'/><text class='c-yazi' x='160' y='60' font-size='13' text-anchor='middle'>solunum</text><text class='c-yazi' x='160' y='78' font-size='12' text-anchor='middle'>mitokondri</text><line class='c-cizgi' x1='82' y1='46' x2='110' y2='46'/><polyline class='c-cizgi' points='103.9,42.6 110,46 103.9,49.4'/><text class='c-yazi' x='78' y='50' font-size='13' text-anchor='end'>besin</text><line class='c-cizgi' x1='82' y1='78' x2='110' y2='78'/><polyline class='c-cizgi' points='103.9,74.6 110,78 103.9,81.4'/><text class='c-yazi' x='78' y='82' font-size='13' text-anchor='end'>oksijen</text><line class='c-cizgi' x1='210' y1='46' x2='238' y2='46'/><polyline class='c-cizgi' points='231.9,42.6 238,46 231.9,49.4'/><text class='c-yazi' x='242' y='50' font-size='13' text-anchor='start'>karbondioksit</text><line class='c-cizgi' x1='210' y1='78' x2='238' y2='78'/><polyline class='c-cizgi' points='231.9,74.6 238,78 231.9,81.4'/><text class='c-yazi' x='242' y='82' font-size='13' text-anchor='start'>su</text><line class='c-cizgi' x1='160' y1='92' x2='160' y2='108'/><polyline class='c-cizgi' points='163.4,101.9 160,108 156.6,101.9'/><text class='c-yazi' x='160' y='122' font-size='13' text-anchor='middle'>enerji (ATP)</text></svg>"
+    },
+    {
+     "yaz": "Çıkan enerji, **ATP** denen küçük enerji paketlerinde tutulur. Hücre bu enerjiyi harcar."
+    },
+    {
+     "yaz": "Hayvan ve bitki hücrelerinde oksijenli solunum büyük ölçüde **mitokondri** adlı parçada tamamlanır. Bazı bakterilerin mitokondrisi yoktur ama onlar da oksijenli solunum yapabilir."
+    },
+    {
+     "yaz": "Tek satırda:",
+     "satir": [
+      "besin + oksijen",
+      "karbondioksit + su + enerji"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Oksijenli solunumda hangisi açığa çıkar?",
+    "sik": [
+     "Işık",
+     "Enerji",
+     "Oksijen"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Işık fotosentezde kullanılır; solunumda çıkmaz.",
+     null,
+     "Oksijen burada kullanılan gazdır."
+    ],
+    "evet": "Evet: amaç besindeki enerjiyi açığa çıkarmak."
+   },
+   "yine": [
+    {
+     "yaz": "Odun sobada oksijenle yanar; ısı, karbondioksit ve su buharı çıkar. Hücrede de benzer bir şey olur ama alevsiz ve yavaş yavaş."
+    }
+   ],
+   "soru2": {
+    "kok": "Oksijenli solunumda hangi ikisi kullanılır?",
+    "sik": [
+     "Besin ve oksijen",
+     "Karbondioksit ve su",
+     "Işık ve klorofil"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Bunlar solunumun sonunda oluşur.",
+     "Bunlar fotosentez için gereklidir."
+    ],
+    "evet": "Evet: besin oksijenle parçalanır."
+   }
+  },
+  {
+   "bolum": "Solunum",
+   "baslik": "Oksijensiz solunum: az enerji",
+   "adim": [
+    {
+     "yaz": "Hamuru yoğurup ılık yerde bekletirsin, kabarır. İçindeki **maya** besini oksijen kullanmadan parçalar ve gaz çıkarır."
+    },
+    {
+     "yaz": "Oksijen kullanmadan enerji elde etmeye **oksijensiz solunum** denir. Besin tam parçalanmaz, bu yüzden **az enerji** çıkar."
+    },
+    {
+     "yaz": "Maya hücreleri **etil alkol ve karbondioksit** oluşturur. Hamuru kabartan bu karbondioksittir."
+    },
+    {
+     "yaz": "Çok hızlı koşunca kaslarına yeterince oksijen yetişemez. Kas hücreleri oksijensiz solunuma da başvurur; **laktik asit** oluşur.",
+     "sekil": "<svg viewBox='0 0 320 162'><rect class='c-dolu' x='5' y='6' width='74' height='30' rx='0'/><text class='c-yazi' x='42' y='26.5' font-size='14' text-anchor='middle'></text><rect class='c-dolu' x='79' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='129' y='26.5' font-size='14' text-anchor='middle'>oksijenli</text><rect class='c-dolu' x='179' y='6' width='136' height='30' rx='0'/><text class='c-yazi' x='247' y='26.5' font-size='14' text-anchor='middle'>oksijensiz</text><rect class='c-cizgi' x='5' y='36' width='74' height='30' rx='0'/><text class='c-yazi' x='42' y='56.5' font-size='14' text-anchor='middle'>oksijen</text><rect class='c-cizgi' x='79' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='129' y='56.5' font-size='14' text-anchor='middle'>kullanılır</text><rect class='c-cizgi' x='179' y='36' width='136' height='30' rx='0'/><text class='c-yazi' x='247' y='56.5' font-size='14' text-anchor='middle'>kullanılmaz</text><rect class='c-cizgi' x='5' y='66' width='74' height='30' rx='0'/><text class='c-yazi' x='42' y='86.5' font-size='14' text-anchor='middle'>enerji</text><rect class='c-cizgi' x='79' y='66' width='100' height='30' rx='0'/><text class='c-yazi' x='129' y='86.5' font-size='14' text-anchor='middle'>çok</text><rect class='c-cizgi' x='179' y='66' width='136' height='30' rx='0'/><text class='c-yazi' x='247' y='86.5' font-size='14' text-anchor='middle'>az</text><rect class='c-cizgi' x='5' y='96' width='74' height='30' rx='0'/><text class='c-yazi' x='42' y='116.5' font-size='14' text-anchor='middle'>oluşan</text><rect class='c-cizgi' x='79' y='96' width='100' height='30' rx='0'/><text class='c-yazi' x='129' y='116.5' font-size='14' text-anchor='middle'>CO₂ + su</text><rect class='c-cizgi' x='179' y='96' width='136' height='30' rx='0'/><text class='c-yazi' x='247' y='116.5' font-size='14' text-anchor='middle'>etil alkol + CO₂</text><rect class='c-cizgi' x='5' y='126' width='74' height='30' rx='0'/><text class='c-yazi' x='42' y='146.5' font-size='14' text-anchor='middle'></text><rect class='c-cizgi' x='79' y='126' width='100' height='30' rx='0'/><text class='c-yazi' x='129' y='146.5' font-size='14' text-anchor='middle'></text><rect class='c-cizgi' x='179' y='126' width='136' height='30' rx='0'/><text class='c-yazi' x='247' y='146.5' font-size='14' text-anchor='middle'>ya da laktik asit</text></svg>"
+    },
+    {
+     "yaz": "Hangisi olduğunu nasıl anlarım?",
+     "satir": [
+      "maya, hamur: etil alkol + karbondioksit",
+      "çok yorulan kas: laktik asit",
+      "laktik asitte karbondioksit çıkmaz"
+     ]
+    },
+    {
+     "yaz": "Yoğurt yapan bakteriler de laktik asit oluşturur; yoğurdun ekşiliği bundandır."
+    }
+   ],
+   "soru": {
+    "kok": "Mayalı hamurun kabarmasını sağlayan nedir?",
+    "sik": [
+     "Oksijen gazı",
+     "Karbondioksit gazı",
+     "Laktik asit"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Maya burada oksijen çıkarmaz.",
+     null,
+     "Laktik asit kasta ve yoğurtta oluşur; gaz değildir."
+    ],
+    "evet": "Evet: çıkan karbondioksit hamuru şişirir."
+   },
+   "yine": [
+    {
+     "yaz": "Oksijenli solunum cevizi kırıp içini tamamen yemek gibidir. Oksijensizde cevizin çoğu kabukta kalır; kazandığın enerji azdır."
+    }
+   ],
+   "soru2": {
+    "kok": "Oksijensiz solunum için hangisi doğrudur?",
+    "sik": [
+     "Oksijenliye göre az enerji sağlar",
+     "Oksijenliye göre çok enerji sağlar",
+     "Hiç enerji sağlamaz"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Besin tam parçalanmadığı için enerjinin çoğu içinde kalır.",
+     "Az da olsa enerji çıkar; maya bununla yaşar."
+    ],
+    "evet": "Evet: besin tam parçalanmaz, enerji azdır."
+   }
+  },
+  {
+   "bolum": "Solunum",
+   "baslik": "Bitki gece ne yapar?",
+   "adim": [
+    {
+     "yaz": "“Bitkiler gündüz fotosentez, gece solunum yapar” sözünü duymuşsundur. Bu söz **eksiktir**."
+    },
+    {
+     "yaz": "Bitki de canlıdır, her an enerji ister. Bu yüzden **solunumu gece gündüz sürer**."
+    },
+    {
+     "yaz": "Fotosentez için ise ışık gerekir: **yalnız ışık varken** olur. Lamba ışığı da işe yarar.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-dolu' x='10' y='6' width='110' height='30' rx='0'/><text class='c-yazi' x='65' y='26.5' font-size='14' text-anchor='middle'></text><rect class='c-dolu' x='120' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='165' y='26.5' font-size='14' text-anchor='middle'>ışıkta</text><rect class='c-dolu' x='210' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='260' y='26.5' font-size='14' text-anchor='middle'>karanlıkta</text><rect class='c-cizgi' x='10' y='36' width='110' height='30' rx='0'/><text class='c-yazi' x='65' y='56.5' font-size='14' text-anchor='middle'>fotosentez</text><rect class='c-cizgi' x='120' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='165' y='56.5' font-size='14' text-anchor='middle'>var</text><rect class='c-cizgi' x='210' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='260' y='56.5' font-size='14' text-anchor='middle'>yok</text><rect class='c-cizgi' x='10' y='66' width='110' height='30' rx='0'/><text class='c-yazi' x='65' y='86.5' font-size='14' text-anchor='middle'>solunum</text><rect class='c-cizgi' x='120' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='165' y='86.5' font-size='14' text-anchor='middle'>var</text><rect class='c-cizgi' x='210' y='66' width='100' height='30' rx='0'/><text class='c-yazi' x='260' y='86.5' font-size='14' text-anchor='middle'>var</text></svg>"
+    },
+    {
+     "yaz": "Güçlü ışıkta fotosentez solunumdan hızlıdır. Bitki o zaman dışarıya **oksijen** verir, karbondioksit alır."
+    },
+    {
+     "yaz": "Karanlıkta yalnız solunum vardır: bitki **oksijen alır, karbondioksit verir**."
+    },
+    {
+     "yaz": "Kapalı kavanozda bir bitki düşün.",
+     "satir": [
+      "güçlü ışıkta: karbondioksit azalır, oksijen artar",
+      "karanlıkta: karbondioksit artar, oksijen azalır"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Yeşil bitki ne zaman solunum yapar?",
+    "sik": [
+     "Yalnız gece",
+     "Yalnız gündüz",
+     "Gece ve gündüz"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Gündüz de enerjiye ihtiyacı var.",
+     "Yalnız ışıkta olan fotosentezdir.",
+     null
+    ],
+    "evet": "Evet: solunum hiç durmaz."
+   },
+   "yine": [
+    {
+     "yaz": "Fırıncı düşün. Yalnız elektrik varken ekmek yapar (fotosentez). Ama günün her saatinde karnı acıkır, yer (solunum)."
+    }
+   ],
+   "soru2": {
+    "kok": "Karanlıktaki bitki hangi gazı dışarı verir?",
+    "sik": [
+     "Oksijen",
+     "Azot",
+     "Karbondioksit"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Oksijen fotosentezle çıkar; karanlıkta fotosentez yoktur.",
+     "Fotosentez de solunum da azot çıkarmaz.",
+     null
+    ],
+    "evet": "Evet: karanlıkta yalnız solunum vardır."
+   }
+  },
+  {
+   "bolum": "Solunum",
+   "baslik": "İki olay birbirini tamamlar",
+   "adim": [
+    {
+     "yaz": "Fotosentezin çıkardıklarına bak: besin ve oksijen. Solunumun kullandıklarına bak: besin ve oksijen. Biri ötekinin malzemesini hazırlar.",
+     "sekil": "<svg viewBox='0 0 320 146'><rect class='c-dolu3' x='108' y='8' width='104' height='34' rx='5'/><text class='c-yazi' x='160' y='30' font-size='14' text-anchor='middle'>fotosentez</text><rect class='c-dolu' x='108' y='104' width='104' height='34' rx='5'/><text class='c-yazi' x='160' y='126' font-size='14' text-anchor='middle'>solunum</text><path class='c-cizgi' d='M214 26 Q268 72 218 118'/><line class='c-cizgi' x1='226' y1='111' x2='216' y2='120'/><polyline class='c-cizgi' points='222.8,118.4 216,120 218.3,113.4'/><path class='c-cizgi' d='M106 120 Q52 72 102 28'/><line class='c-cizgi' x1='94' y1='35' x2='104' y2='26'/><polyline class='c-cizgi' points='97.2,27.6 104,26 101.7,32.6'/><text class='c-yazi' x='250' y='68' font-size='13' text-anchor='start'>besin,</text><text class='c-yazi' x='250' y='84' font-size='13' text-anchor='start'>oksijen</text><text class='c-yazi' x='6' y='68' font-size='12' text-anchor='start'>karbon-</text><text class='c-yazi' x='6' y='83' font-size='12' text-anchor='start'>dioksit, su</text></svg>"
+    },
+    {
+     "yaz": "Yan yana koyalım.",
+     "satir": [
+      "fotosentez: enerji depolanır",
+      "solunum: enerji açığa çıkar",
+      "fotosentez: yalnız klorofili olanlar",
+      "solunum: bütün canlılar"
+     ]
+    },
+    {
+     "yaz": "Bütün canlılar solunum yapar ama hepsi **oksijenli** yapmaz. Kimi canlılar oksijensiz solunumla yaşar."
+    },
+    {
+     "yaz": "Enerjinin yolu da belli oldu: ışık enerjisi önce **besindeki kimyasal enerjiye**, solunumla da canlının kullandığı enerjiye dönüşür."
+    }
+   ],
+   "soru": {
+    "kok": "Hangisi hem fotosentezde hem solunumda yer alır?",
+    "sik": [
+     "Klorofil",
+     "Su",
+     "Işık"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Klorofil yalnız fotosentezde görev alır.",
+     null,
+     "Işık yalnız fotosentez için gereklidir."
+    ],
+    "evet": "Evet: fotosentezde kullanılır, oksijenli solunumda oluşur."
+   },
+   "yine": [
+    {
+     "yaz": "Biri paketler, öteki paketi açar. Fotosentez enerjiyi besine koyup kapağı kapatır; solunum kapağı açıp enerjiyi kullanır."
+    }
+   ],
+   "soru2": {
+    "kok": "Besindeki enerji hangi olayla açığa çıkar?",
+    "sik": [
+     "Solunum",
+     "Fotosentez",
+     "Terleme"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Fotosentez enerjiyi besine depolar.",
+     "Terleme, su buharının dışarı verilmesidir."
+    ],
+    "evet": "Evet: solunum enerjiyi açığa çıkarır."
+   }
+  },
+  {
+   "bolum": "Son adımlar",
+   "baslik": "Hepsi birlikte: soruya nereden başlarım?",
+   "adim": [
+    {
+     "yaz": "Göl kenarındaki bir köy düşün. Göle fabrikadan cıva karışıyor. Canlılar şöyle besleniyor:",
+     "sekil": "<svg viewBox='0 0 320 54'><rect class='c-dolu3' x='6' y='10' width='62' height='34' rx='5'/><text class='c-yazi' x='37' y='32' font-size='13' text-anchor='middle'>yosun</text><line class='c-cizgi' x1='70' y1='27' x2='86' y2='27'/><polyline class='c-cizgi' points='79.9,23.6 86,27 79.9,30.4'/><rect class='c-dolu' x='88' y='10' width='62' height='34' rx='5'/><text class='c-yazi' x='119' y='24' font-size='12' text-anchor='middle'>küçük</text><text class='c-yazi' x='119' y='39' font-size='12' text-anchor='middle'>balık</text><line class='c-cizgi' x1='152' y1='27' x2='168' y2='27'/><polyline class='c-cizgi' points='161.9,23.6 168,27 161.9,30.4'/><rect class='c-dolu' x='170' y='10' width='62' height='34' rx='5'/><text class='c-yazi' x='201' y='24' font-size='12' text-anchor='middle'>büyük</text><text class='c-yazi' x='201' y='39' font-size='12' text-anchor='middle'>balık</text><line class='c-cizgi' x1='234' y1='27' x2='250' y2='27'/><polyline class='c-cizgi' points='243.9,23.6 250,27 243.9,30.4'/><rect class='c-dolu' x='252' y='10' width='62' height='34' rx='5'/><text class='c-yazi' x='283' y='32' font-size='13' text-anchor='middle'>balıkçıl</text></svg>"
+    },
+    {
+     "yaz": "Önce herkesi yerine koy.",
+     "satir": [
+      "yosun: üretici",
+      "küçük balık: birincil tüketici",
+      "büyük balık: ikincil tüketici",
+      "balıkçıl kuşu: üçüncül tüketici"
+     ]
+    },
+    {
+     "yaz": "Sonra iki oku çiz.",
+     "satir": [
+      "enerji: sağa doğru azalır",
+      "cıva: sağa doğru artar"
+     ]
+    },
+    {
+     "yaz": "Yosunda 80.000 J enerji varsa balıkçıla ne kalır?",
+     "satir": [
+      "küçük balık: 8000 J",
+      "büyük balık: 800 J",
+      "balıkçıl: 80 J"
+     ]
+    },
+    {
+     "yaz": "Bir de deney gelsin: yosun ışıkta oksijen kabarcığı çıkarır. Karanlıkta kabarcık durur ama yosun **solunuma devam eder**."
+    },
+    {
+     "yaz": "Soruya başlarken sor: Bu soru **beslenme sırasını** mı, **enerjiyi** mi, **birikimi** mi, yoksa **fotosentez ve solunumu** mu anlatıyor?"
+    }
+   ],
+   "soru": {
+    "kok": "Bu göldeki köylülerin en çok hangisini yemekten kaçınması beklenir?",
+    "sik": [
+     "Küçük balık",
+     "Büyük balık",
+     "Yosun"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Onda da cıva olabilir ama yukarı halkada daha çok birikir.",
+     null,
+     "Zincirin başında birikim en azdır."
+    ],
+    "evet": "Evet: yenen canlılardan en üstteki, en çok cıva taşır."
+   },
+   "yine": [
+    {
+     "yaz": "İki listeyi yan yana tut.",
+     "satir": [
+      "yukarı doğru azalan: enerji, sayı, biyokütle",
+      "yukarı doğru artan: zehirli madde"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Aynı zincirde en çok enerji hangi canlı grubundadır?",
+    "sik": [
+     "Yosunlarda",
+     "Balıkçıllarda",
+     "Büyük balıklarda"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Son halkada enerji en azdır.",
+     "Oraya gelene kadar enerji iki kez onda bire iner."
+    ],
+    "evet": "Evet: enerji en çok üreticidedir."
+   }
+  }
+ ]
+}

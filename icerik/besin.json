@@ -1,0 +1,1043 @@
+{
+ "id": "besin",
+ "ders": "fen",
+ "ad": "Besin zinciri ve enerji dönüşümleri",
+ "soz": "Bu konu bitince canlıların beslenme sırasını kuracak, enerjinin yolunu izleyecek, fotosentez ile solunumu birbirinden ayıracaksın.",
+ "nerede": "Hamurun kabarması, seranın ışığı, tarım ilacının balığa geçmesi, koşunca kasın yanması bu konuyla açıklanır.",
+ "onkosul": [],
+ "temel": [
+  {
+   "baslik": "Hücrenin parçaları",
+   "metin": "Kloroplast bitki hücresinde besin yapılan yerdir. Mitokondri, oksijenli solunumla enerji elde edilen yerdir.",
+   "ornek": "Yaprak hücresinde ikisi de vardır."
+  },
+  {
+   "baslik": "Onda bir almak",
+   "metin": "Bir sayının %10’u onda biridir. Sayıyı 10’a bölersin.",
+   "ornek": "5000’in %10’u: 5000 ÷ 10 = 500"
+  }
+ ],
+ "hap": [
+  {
+   "baslik": "Üç grup canlı",
+   "metin": "Üretici besinini kendi yapar: bitki, su yosunu, bazı bakteriler. Tüketici hazır alır: otçul, etçil, hepçil. Ayrıştırıcı ölü canlıları ve atıkları parçalar: bazı bakteriler, mantarların çoğu.",
+   "ornek": "yonca · koyun · küf",
+   "tuzak": "Mantar bitki gibi görünür ama üretici değildir."
+  },
+  {
+   "baslik": "Besin zinciri",
+   "metin": "Üreticiyle başlar. Ok, besinin ve enerjinin gittiği yönü gösterir. Üreticiyi yiyen birincil, onu yiyen ikincil tüketicidir.",
+   "ornek": "ot → çekirge → kurbağa",
+   "tuzak": "İkinci halka ikincil değil, birincil tüketicidir."
+  },
+  {
+   "baslik": "Enerji azalır, zehir birikir",
+   "metin": "Bir üst halkaya enerjinin yaklaşık %10’u geçer. Birey sayısı ve biyokütle de çoğunlukla azalır. Vücutta parçalanamayan zararlı maddeler ise yukarı doğru birikir.",
+   "ornek": "10.000 → 1000 → 100 J",
+   "tuzak": "Enerji ile biyolojik birikimin yönü ters; ikisi karışır."
+  },
+  {
+   "baslik": "Fotosentez",
+   "metin": "Klorofilli canlılar ışık enerjisiyle karbondioksit ve sudan besin yapar, oksijen çıkar. Işık ve karbondioksit arttıkça hız artar, sonra sabitlenir. Sıcaklıkta ise en uygun değerden sonra düşer.",
+   "ornek": "karbondioksit + su → besin + oksijen",
+   "tuzak": "Grafik düzleşince fotosentez durmuş olmaz; sabit hızla sürer."
+  },
+  {
+   "baslik": "Solunum",
+   "metin": "Besindeki enerji açığa çıkar. Oksijenli solunumda karbondioksit, su ve çok enerji oluşur. Oksijensizde enerji azdır; mayada etil alkol ve karbondioksit, kasta laktik asit oluşur.",
+   "ornek": "besin + oksijen → karbondioksit + su + enerji",
+   "tuzak": "Solunum nefes almak değildir; hücre içinde olur."
+  },
+  {
+   "baslik": "Gece ve gündüz",
+   "metin": "Bitki solunumu her an yapar, fotosentezi yalnız ışık varken yapar. Karanlıkta oksijen alıp karbondioksit verir.",
+   "ornek": "ışıkta ikisi birden, karanlıkta yalnız solunum",
+   "tuzak": "“Bitki yalnız gece solunum yapar” yanlıştır."
+  }
+ ],
+ "gorsel": [
+  {
+   "baslik": "Enerji piramidi",
+   "svg": "<svg viewBox='0 0 320 166'><polygon class='c-dolu3' points='16.0,154 248.0,154 223.4,118 40.6,118'/><text class='c-yazi' x='132' y='141' font-size='13' text-anchor='middle'>üretici</text><polygon class='c-dolu' points='40.6,118 223.4,118 198.9,82 65.1,82'/><text class='c-yazi' x='132' y='105' font-size='13' text-anchor='middle'>birincil tüketici</text><polygon class='c-dolu' points='65.1,82 198.9,82 174.3,46 89.7,46'/><text class='c-yazi' x='132' y='69' font-size='13' text-anchor='middle'>ikincil</text><polygon class='c-dolu' points='89.7,46 174.3,46 149.7,10 114.3,10'/><text class='c-yazi' x='132' y='33' font-size='12' text-anchor='middle'>üçüncül</text><line class='c-vurgu' x1='262' y1='144' x2='262' y2='20'/><polyline class='c-vurgu' points='258.6,26.1 262,20 265.4,26.1'/><text class='c-yazi' x='272' y='76' font-size='12' text-anchor='start'>zehirli</text><text class='c-yazi' x='272' y='91' font-size='12' text-anchor='start'>madde</text><text class='c-yazi' x='272' y='106' font-size='12' text-anchor='start'>artar</text></svg>",
+   "balon": [
+    {
+     "x": 41,
+     "y": 72,
+     "metin": "Enerji en çok tabanda, üreticide."
+    },
+    {
+     "x": 41,
+     "y": 12,
+     "metin": "Yukarı çıktıkça enerji ve sayı azalır."
+    },
+    {
+     "x": 90,
+     "y": 30,
+     "metin": "Parçalanamayan zehir yukarı doğru birikir."
+    }
+   ]
+  },
+  {
+   "baslik": "Fotosentezin girdileri ve çıktıları",
+   "svg": "<svg viewBox='0 0 320 128'><rect class='c-dolu3' x='112' y='36' width='96' height='54' rx='5'/><text class='c-yazi' x='160' y='60' font-size='13' text-anchor='middle'>fotosentez</text><text class='c-yazi' x='160' y='78' font-size='12' text-anchor='middle'>kloroplast</text><line class='c-cizgi' x1='82' y1='46' x2='110' y2='46'/><polyline class='c-cizgi' points='103.9,42.6 110,46 103.9,49.4'/><text class='c-yazi' x='78' y='50' font-size='13' text-anchor='end'>karbondioksit</text><line class='c-cizgi' x1='82' y1='78' x2='110' y2='78'/><polyline class='c-cizgi' points='103.9,74.6 110,78 103.9,81.4'/><text class='c-yazi' x='78' y='82' font-size='13' text-anchor='end'>su</text><line class='c-cizgi' x1='210' y1='46' x2='238' y2='46'/><polyline class='c-cizgi' points='231.9,42.6 238,46 231.9,49.4'/><text class='c-yazi' x='242' y='50' font-size='13' text-anchor='start'>besin</text><line class='c-cizgi' x1='210' y1='78' x2='238' y2='78'/><polyline class='c-cizgi' points='231.9,74.6 238,78 231.9,81.4'/><text class='c-yazi' x='242' y='82' font-size='13' text-anchor='start'>oksijen</text><line class='c-cizgi' x1='160' y1='20' x2='160' y2='34'/><polyline class='c-cizgi' points='163.4,27.9 160,34 156.6,27.9'/><text class='c-yazi' x='160' y='14' font-size='13' text-anchor='middle'>ışık enerjisi</text></svg>",
+   "balon": [
+    {
+     "x": 14,
+     "y": 62,
+     "metin": "Girenler: karbondioksit ve su."
+    },
+    {
+     "x": 50,
+     "y": 8,
+     "metin": "Işık enerjisi besine depolanır."
+    },
+    {
+     "x": 86,
+     "y": 62,
+     "metin": "Çıkanlar: besin ve oksijen."
+    }
+   ]
+  }
+ ],
+ "kagit": [
+  {
+   "soru": "ot → çekirge → kurbağa → yılan zincirinde otlarda 200.000 J enerji var. Yılana yaklaşık kaç joule ulaşır?",
+   "satir": [
+    {
+     "yaz": "çekirge: 200.000 ÷ 10 = 20.000",
+     "balon": "Her geçişte onda biri aktarılır."
+    },
+    {
+     "yaz": "kurbağa: 20.000 ÷ 10 = 2000",
+     "balon": "İkinci geçiş."
+    },
+    {
+     "yaz": "yılan: 2000 ÷ 10 = 200",
+     "balon": "Üçüncü geçiş. Üç ok, üç bölme."
+    }
+   ],
+   "sonuc": "200 J"
+  },
+  {
+   "soru": "Kapalı fanusta güçlü ışık alan bir bitki var. Lamba söndürülürse havadaki karbondioksit nasıl değişir?",
+   "satir": [
+    {
+     "yaz": "Işıkta: fotosentez + solunum",
+     "balon": "İki olay birden sürüyor, fotosentez daha hızlı."
+    },
+    {
+     "yaz": "Karanlıkta: yalnız solunum",
+     "balon": "Fotosentez ışık ister, durur."
+    },
+    {
+     "yaz": "Solunum karbondioksit çıkarır",
+     "balon": "Onu kullanacak fotosentez artık yok."
+    },
+    {
+     "yaz": "Karbondioksit artar",
+     "balon": "Fanus kapalı, çıkan gaz içeride birikir."
+    }
+   ],
+   "sonuc": "Artar"
+  }
+ ],
+ "hata": [
+  {
+   "soru": "Üreticide 9000 J enerji var. İkincil tüketiciye yaklaşık kaç joule geçer?",
+   "satir": [
+    "Her halkada yaklaşık %10 aktarılır.",
+    "İkincil tüketici, üreticiden sonraki ilk halkadır.",
+    "9000 ÷ 10 = 900 J"
+   ],
+   "yanlis": 1,
+   "neden": "Üreticiden sonraki ilk halka birincil tüketicidir; ikincil tüketici bir sonrakidir.",
+   "dogrusu": "Birincil 900 J, ikincil 900 ÷ 10 = 90 J."
+  },
+  {
+   "soru": "Göldeki cıva hangi canlıda en çok birikir: yosun, küçük balık, martı?",
+   "satir": [
+    "Zincir: yosun → küçük balık → martı",
+    "Enerji en çok yosundadır.",
+    "Enerjinin çok olduğu yerde cıva da en çoktur.",
+    "Cıva en çok yosunda birikir."
+   ],
+   "yanlis": 2,
+   "neden": "Enerji ile birikim ters yöndedir. Parçalanamayan madde yukarı doğru toplanır.",
+   "dogrusu": "Cıva en çok son halkada, martıda birikir."
+  },
+  {
+   "soru": "Yeşil bitki gündüz hangi olayları yapar?",
+   "satir": [
+    "Gündüz ışık vardır.",
+    "Işık varken fotosentez yapar.",
+    "Solunumu yalnız gece yapar.",
+    "Gündüz yalnız fotosentez olur."
+   ],
+   "yanlis": 2,
+   "neden": "Solunum her an sürer; ışık onu durdurmaz.",
+   "dogrusu": "Gündüz hem fotosentez hem solunum yapar."
+  }
+ ],
+ "soy": [
+  {
+   "cumle": [
+    {
+     "t": "Derin, yazın dayısının çiftliğinde kaldı.",
+     "g": false
+    },
+    {
+     "t": "Çiftliğin girişinde iki ceviz ağacı vardı.",
+     "g": false
+    },
+    {
+     "t": "Tarlada buğday, fare, yılan ve kartaldan oluşan bir zincir vardı.",
+     "g": true
+    },
+    {
+     "t": "O yıl yılanların çoğu göç etti.",
+     "g": true
+    },
+    {
+     "t": "Dayısı akşamları saz çalıyordu.",
+     "g": false
+    },
+    {
+     "t": "Fare sayısı öncelikle nasıl değişir?",
+     "g": true
+    }
+   ],
+   "asil": "Fareyi yiyen yılanlar azalırsa fare sayısı öncelikle ne olur?"
+  },
+  {
+   "cumle": [
+    {
+     "t": "Okulun bilim şenliği cumartesi günüydü.",
+     "g": false
+    },
+    {
+     "t": "Bir öğrenci, içinde yeşil bitki olan hava geçirmez bir fanus hazırladı.",
+     "g": true
+    },
+    {
+     "t": "Fanusun altına mavi bir örtü serdi.",
+     "g": false
+    },
+    {
+     "t": "Fanusu bütün gece karanlık odada bıraktı.",
+     "g": true
+    },
+    {
+     "t": "Sabah arkadaşları erkenden geldi.",
+     "g": false
+    },
+    {
+     "t": "Fanustaki oksijen miktarı nasıl değişmiştir?",
+     "g": true
+    }
+   ],
+   "asil": "Karanlıkta kalan bitkinin bulunduğu kapalı kapta oksijen artar mı, azalır mı?"
+  }
+ ],
+ "sorular": [
+  {
+   "id": "besin-01",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "Aşağıdaki canlılardan hangisi kendi besinini üretir?",
+   "sik": [
+    "Şapkalı mantar",
+    "Su yosunu",
+    "Çekirge",
+    "Toprak solucanı"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Bitkiye benzer ama üretici değildir; ayrıştırıcıdır.",
+    null,
+    "Çekirge ot yer, besinini hazır alır.",
+    "Solucan, topraktaki bitki artıklarıyla beslenir; üretici değildir."
+   ],
+   "ipucu": [
+    "Işık kullanarak besin yapan canlıyı ara.",
+    "Yerinde duran her canlı üretici değildir; klorofili olanı seç."
+   ],
+   "cozum": [
+    "Su yosununda klorofil vardır, fotosentez yapar.",
+    "Ötekiler besinlerini dışarıdan alır."
+   ],
+   "sure": 30
+  },
+  {
+   "id": "besin-02",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "Oksijenli solunumda hangi maddeler kullanılır?",
+   "sik": [
+    "Karbondioksit ve su",
+    "Besin ve karbondioksit",
+    "Su ve oksijen",
+    "Besin ve oksijen"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Bunlar oksijenli solunumun sonunda oluşur.",
+    "Besin doğru; kullanılan gaz ise oksijendir.",
+    "Oksijen doğru; su burada oluşan maddedir.",
+    null
+   ],
+   "ipucu": [
+    "Solunum, besindeki enerjiyi açığa çıkarır.",
+    "Adında kullanılan gaz yazıyor."
+   ],
+   "cozum": [
+    "besin + oksijen → karbondioksit + su + enerji"
+   ],
+   "sure": 30
+  },
+  {
+   "id": "besin-03",
+   "rol": "yoklama",
+   "basamak": 2,
+   "kok": "Bu besin zincirinde ikincil tüketici hangisidir?",
+   "sekil": "<svg viewBox='0 0 320 54'><rect class='c-dolu3' x='6' y='10' width='62' height='34' rx='5'/><text class='c-yazi' x='37' y='32' font-size='13' text-anchor='middle'>buğday</text><line class='c-cizgi' x1='70' y1='27' x2='86' y2='27'/><polyline class='c-cizgi' points='79.9,23.6 86,27 79.9,30.4'/><rect class='c-dolu' x='88' y='10' width='62' height='34' rx='5'/><text class='c-yazi' x='119' y='32' font-size='13' text-anchor='middle'>çekirge</text><line class='c-cizgi' x1='152' y1='27' x2='168' y2='27'/><polyline class='c-cizgi' points='161.9,23.6 168,27 161.9,30.4'/><rect class='c-dolu' x='170' y='10' width='62' height='34' rx='5'/><text class='c-yazi' x='201' y='32' font-size='13' text-anchor='middle'>kurbağa</text><line class='c-cizgi' x1='234' y1='27' x2='250' y2='27'/><polyline class='c-cizgi' points='243.9,23.6 250,27 243.9,30.4'/><rect class='c-dolu' x='252' y='10' width='62' height='34' rx='5'/><text class='c-yazi' x='283' y='32' font-size='13' text-anchor='middle'>yılan</text></svg>",
+   "sik": [
+    "Kurbağa",
+    "Çekirge",
+    "Buğday",
+    "Yılan"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Çekirge birincil tüketicidir: üreticiyi yer.",
+    "Buğday üreticidir.",
+    "Yılan üçüncül tüketicidir."
+   ],
+   "ipucu": [
+    "Zincirin ilk halkası tüketici sayılmaz.",
+    "Tüketicileri çekirgeden başlayarak say."
+   ],
+   "cozum": [
+    "buğday: üretici",
+    "çekirge: birincil tüketici",
+    "kurbağa: ikincil tüketici"
+   ],
+   "sure": 40
+  },
+  {
+   "id": "besin-04",
+   "rol": "yoklama",
+   "basamak": 3,
+   "metin": "Sera işleten Gülten Hanım, kışın marullarını beyaz lambalarla aydınlatıyor. Görüntüsü güzel olsun diye lambaları aynı güçte yeşil lambalarla değiştiriyor. Su, sıcaklık ve gübre aynı kaldığı hâlde marulların büyümesi yavaşlıyor.",
+   "kok": "Büyümenin yavaşlamasının en uygun açıklaması hangisidir?",
+   "sik": [
+    "Yeşil ışık yaprağın rengine uyduğundan fotosentez hızlanmıştır.",
+    "Yeşil ışıkta bitkiler solunum yapamadığından büyüyememiştir.",
+    "Bitkiler yeşil ışığı az kullandığından fotosentez yavaşlamıştır.",
+    "Lambalar Güneş olmadığından fotosentez hiç yapılamamıştır."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Yaprak yeşil ışığın çoğunu yansıtır; az kullanır.",
+    "Solunum için ışık gerekmez, her an sürer.",
+    null,
+    "Beyaz lambayla iyi büyüyorlardı; lamba ışığında da fotosentez olur."
+   ],
+   "ipucu": [
+    "Değişen tek şey ışığın rengi.",
+    "Yaprağı neden yeşil görüyoruz?"
+   ],
+   "cozum": [
+    "Yaprak yeşil ışığın çoğunu yansıtır.",
+    "Kullanılan ışık azalınca fotosentez yavaşlar.",
+    "Üretilen besin azalır, büyüme yavaşlar."
+   ],
+   "sure": 70
+  },
+  {
+   "id": "besin-05",
+   "rol": "yoklama",
+   "basamak": 4,
+   "metin": "Bir tarlanın enerji piramidi şekildeki gibi numaralandırılmıştır.",
+   "kok": "Tarlaya, vücutta parçalanamayan bir tarım ilacı atılmıştır. Buna göre,\nI. Canlıların dokularında biriken ilaç miktarı 1’den 4’e doğru artar.\nII. Aktarılan enerji 1’den 4’e doğru azalır.\nIII. 3 numaralı basamaktaki canlılar üreticilerle beslenir.\nyargılarından hangileri doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 166'><polygon class='c-dolu3' points='44.0,154 276.0,154 251.4,118 68.6,118'/><text class='c-yazi' x='160' y='141' font-size='13' text-anchor='middle'>1</text><polygon class='c-dolu' points='68.6,118 251.4,118 226.9,82 93.1,82'/><text class='c-yazi' x='160' y='105' font-size='13' text-anchor='middle'>2</text><polygon class='c-dolu' points='93.1,82 226.9,82 202.3,46 117.7,46'/><text class='c-yazi' x='160' y='69' font-size='13' text-anchor='middle'>3</text><polygon class='c-dolu' points='117.7,46 202.3,46 177.7,10 142.3,10'/><text class='c-yazi' x='160' y='33' font-size='12' text-anchor='middle'>4</text></svg>",
+   "sik": [
+    "Yalnız II",
+    "I ve III",
+    "I ve II",
+    "II ve III"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "I de doğru: parçalanamayan ilaç yukarı doğru birikir.",
+    "III yanlış: üreticilerle beslenen 2 numaralı basamaktır.",
+    null,
+    "III yanlış; I ise doğru."
+   ],
+   "ipucu": [
+    "Enerji ile zehirli maddenin yönleri birbirinin tersidir.",
+    "1 numara üretici. Onu yiyen kaç numara?"
+   ],
+   "cozum": [
+    "İlaç parçalanamıyor: üst basamaklarda birikir, I doğru.",
+    "Her basamakta enerjinin çoğu harcanır: II doğru.",
+    "Üreticiyi yiyen 2 numara; 3 numara 2’yi yer: III yanlış."
+   ],
+   "sure": 110
+  },
+  {
+   "id": "besin-06",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Ayrıştırıcıların doğadaki görevi hangisidir?",
+   "sik": [
+    "Ölü canlıları ve atıkları parçalamak",
+    "Işık enerjisiyle besin üretmek",
+    "Otçul hayvanları avlamak",
+    "Havadaki karbondioksidi kullanıp oksijen vermek"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Bu, üreticilerin işidir.",
+    "Bu, etçillerin beslenme biçimidir.",
+    "Bu, fotosentez yapan canlıların işidir."
+   ],
+   "ipucu": [
+    "Yere düşen yaprağa zamanla ne olduğunu düşün.",
+    "Küf ve bazı bakteriler bu gruptadır."
+   ],
+   "cozum": [
+    "Ayrıştırıcılar ölü canlıları ve atıkları parçalar.",
+    "Böylece mineraller toprağa döner."
+   ],
+   "sure": 30
+  },
+  {
+   "id": "besin-07",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Fotosentez sonucunda aşağıdakilerden hangisi açığa çıkar?",
+   "sik": [
+    "Karbondioksit",
+    "Laktik asit",
+    "Klorofil",
+    "Oksijen"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Karbondioksit fotosentezde kullanılır.",
+    "Laktik asit bazı oksijensiz solunum olaylarında oluşur.",
+    "Klorofil fotosentezin ürünü değil, ışığı tutan maddedir.",
+    null
+   ],
+   "ipucu": [
+    "Fotosentezin iki ürünü var: biri besin.",
+    "Öteki, soluduğumuz gaz."
+   ],
+   "cozum": [
+    "karbondioksit + su → besin + oksijen (ışık ve klorofil varken)"
+   ],
+   "sure": 25
+  },
+  {
+   "id": "besin-08",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Aşağıdakilerden hangisi oksijensiz solunuma örnektir?",
+   "sik": [
+    "Yaprağın ışıkta besin yapması",
+    "Mayanın hamuru kabartması",
+    "İp üstündeki çamaşırın kuruması",
+    "Üreticinin otçul tarafından yenmesi"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Bu fotosentezdir.",
+    null,
+    "Bu buharlaşmadır, canlılıkla ilgisi yoktur.",
+    "Bu beslenmedir."
+   ],
+   "ipucu": [
+    "Besini oksijen kullanmadan parçalayan canlıyı ara.",
+    "Çıkan karbondioksit bir şeyi şişiriyor."
+   ],
+   "cozum": [
+    "Maya besini oksijensiz parçalar.",
+    "Etil alkol ve karbondioksit oluşur; gaz hamuru kabartır."
+   ],
+   "sure": 35
+  },
+  {
+   "id": "besin-09",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "Üreticilerde 60.000 J enerji bulunan bir zincirde ikincil tüketicilere yaklaşık kaç joule aktarılır?",
+   "sik": [
+    "6000",
+    "60",
+    "30.000",
+    "600"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "6000 J birincil tüketicilere geçer; bir basamak daha var.",
+    "Üç kez 10’a bölünmüş; bu üçüncül tüketiciye geçen miktar.",
+    "Yarısı alınmış; her halkada yaklaşık onda biri geçer.",
+    null
+   ],
+   "ipucu": [
+    "Her halkaya bir öncekinin yaklaşık %10’u geçer.",
+    "Üreticiden ikincil tüketiciye kaç geçiş var?"
+   ],
+   "cozum": [
+    "Birincil tüketici: 60.000 ÷ 10 = 6000 J",
+    "İkincil tüketici: 6000 ÷ 10 = 600 J"
+   ],
+   "sure": 50
+  },
+  {
+   "id": "besin-10",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "Bir bitkinin fotosentez hızının ışık şiddetine göre değişimi grafikteki gibidir.",
+   "kok": "Grafiğin K ile L noktaları arası için hangisi doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 176'><line class='c-cizgi' x1='50' y1='20' x2='50' y2='150'/><line class='c-cizgi' x1='50' y1='150' x2='304' y2='150'/><text class='c-yazi' x='6' y='14' font-size='12' text-anchor='start'>fotosentez hızı</text><text class='c-yazi' x='306' y='168' font-size='12' text-anchor='end'>ışık şiddeti</text><path class='c-vurgu' d='M50 150 L130 72 Q148 54 176 54 L290 54'/><text class='c-yazi' x='176' y='46' font-size='14' text-anchor='middle'>K</text><text class='c-yazi' x='286' y='46' font-size='14' text-anchor='middle'>L</text></svg>",
+   "sik": [
+    "Fotosentez durmuştur.",
+    "Işık şiddeti artarken fotosentez hızı aynı kalmıştır.",
+    "Işık şiddeti artmayı bırakmıştır.",
+    "Işık şiddeti arttıkça fotosentez hızı artmıştır."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Dursaydı hız sıfır olurdu; çizgi en yüksek değerde.",
+    null,
+    "Yatay eksende sağa gidiliyor; ışık artıyor.",
+    "Bu, K noktasından önceki bölüm için doğrudur."
+   ],
+   "ipucu": [
+    "Yatay eksende ne, dikey eksende ne var?",
+    "Düz çizgide dikey değer değişiyor mu?"
+   ],
+   "cozum": [
+    "K’den L’ye giderken ışık şiddeti artıyor.",
+    "Çizgi yatay: hız değişmiyor, fotosentez en yüksek hızda sürüyor."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "besin-11",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "Yeşil bir bitkide gerçekleşen iki olay karşılaştırılıyor.",
+   "kok": "Tabloda ★ ile gösterilen yere hangisi yazılmalıdır?",
+   "sekil": "<svg viewBox='0 0 320 102'><rect class='c-dolu' x='7' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='52' y='26.5' font-size='14' text-anchor='middle'>olay</text><rect class='c-dolu' x='97' y='6' width='120' height='30' rx='0'/><text class='c-yazi' x='157' y='26.5' font-size='14' text-anchor='middle'>oluşan</text><rect class='c-dolu' x='217' y='6' width='96' height='30' rx='0'/><text class='c-yazi' x='265' y='26.5' font-size='14' text-anchor='middle'>ne zaman</text><rect class='c-cizgi' x='7' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='52' y='56.5' font-size='14' text-anchor='middle'>fotosentez</text><rect class='c-cizgi' x='97' y='36' width='120' height='30' rx='0'/><text class='c-yazi' x='157' y='56.5' font-size='14' text-anchor='middle'>besin, oksijen</text><rect class='c-cizgi' x='217' y='36' width='96' height='30' rx='0'/><text class='c-yazi' x='265' y='56.5' font-size='14' text-anchor='middle'>ışık varken</text><rect class='c-cizgi' x='7' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='52' y='86.5' font-size='14' text-anchor='middle'>solunum</text><rect class='c-cizgi' x='97' y='66' width='120' height='30' rx='0'/><text class='c-yazi' x='157' y='86.5' font-size='14' text-anchor='middle'>enerji, CO₂, su</text><rect class='c-cizgi' x='217' y='66' width='96' height='30' rx='0'/><text class='c-yazi' x='265' y='86.5' font-size='14' text-anchor='middle'>★</text></svg>",
+   "sik": [
+    "Yalnız ışık varken",
+    "Yalnız ışık yokken",
+    "Işık varken de yokken de",
+    "Yalnız sıcak havada"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Bu, fotosentezin satırı için doğrudur.",
+    "“Bitki yalnız gece solunum yapar” yanlış bir bilgidir.",
+    null,
+    "Canlı hücre her mevsim enerjiye ihtiyaç duyar."
+   ],
+   "ipucu": [
+    "Bitki gündüz de enerji harcar mı?",
+    "Solunum için ışık gerekli değildir ama ışık onu durdurmaz da."
+   ],
+   "cozum": [
+    "Solunum canlılığın sürmesi için her an gerekir.",
+    "Işık olsun olmasın sürer."
+   ],
+   "sure": 45
+  },
+  {
+   "id": "besin-12",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Bir köyde yılanlardan korkanlar gördükleri yılanları öldürdü. Ertesi yıl tarlada fareler çoğaldı, buğdayın verimi düştü. Ziraat teknisyeni Bora Bey, “İki olay birbirine bağlı.” dedi.",
+   "kok": "Bu değişikliğin en olası nedeni hangisidir?",
+   "sik": [
+    "Fareleri avlayan canlıların azalması",
+    "Buğdayın azalması",
+    "Farelerin üretici hâline gelmesi",
+    "Zincirde enerjinin yukarı doğru artması"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Buğdayın azalması sonuçtur; besini azalan fare de çoğalmazdı.",
+    "Fare kendi besinini yapamaz, tüketicidir.",
+    "Enerji yukarı doğru azalır; ayrıca bu yıl değişen bir şey değildir."
+   ],
+   "ipucu": [
+    "Zinciri yaz: buğday → fare → yılan.",
+    "Yılan azalınca onun yediği canlıya ne olur?"
+   ],
+   "cozum": [
+    "Yılanlar öldürüldü: farelerin avcısı azaldı.",
+    "Fareler çoğaldı, daha çok buğday yediler."
+   ],
+   "sure": 65
+  },
+  {
+   "id": "besin-13",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Yağmur, okul koşusunda son 200 metreyi bütün gücüyle koştu. Nefes nefese kaldı, bacak kaslarında yanma ve yorgunluk hissetti. Beden eğitimi öğretmeni, kaslarına yeterince oksijen yetişemediğini söyledi.",
+   "kok": "Buna göre Yağmur’un kaslarında gerçekleşen olayla ilgili hangisi doğrudur?",
+   "sik": [
+    "Oksijensiz solunum da yapılmış, laktik asit oluşmuştur.",
+    "Oksijensiz solunum da yapılmış, etil alkol oluşmuştur.",
+    "Yalnız oksijenli solunum yapılmış, laktik asit oluşmuştur.",
+    "Fotosentez yapılmış, oksijen oluşmuştur."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Etil alkol mayada oluşur; kasta laktik asit oluşur.",
+    "Laktik asit oksijensiz solunumun ürünüdür.",
+    "Kas hücresinde klorofil yoktur, fotosentez olmaz."
+   ],
+   "ipucu": [
+    "Çok hızlı koşarken kasa gelen oksijen yetiyor mu?",
+    "Kasta oluşan madde ile mayada oluşan maddeyi ayır."
+   ],
+   "cozum": [
+    "Yoğun harekette oksijen yetersiz kalır.",
+    "Kas hücreleri oksijensiz solunuma da başvurur.",
+    "Kasta bunun ürünü laktik asittir."
+   ],
+   "sure": 65
+  },
+  {
+   "id": "besin-14",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Öğrenciler, öğretmenleriyle özdeş üç şişeye eşit miktarda ılık su ve maya koyuyor. Birine 1, ötekine 2, sonuncusuna 3 çay kaşığı şeker ekleyip ağızlarına özdeş balonlar takıyor. Bir süre sonra balonların çevresini ölçüyorlar.",
+   "kok": "Bu deneyde bağımsız ve bağımlı değişkenler hangisinde doğru verilmiştir?",
+   "sik": [
+    "Bağımsız: balonun şişme miktarı · Bağımlı: şeker miktarı",
+    "Bağımsız: suyun sıcaklığı · Bağımlı: şeker miktarı",
+    "Bağımsız: şeker miktarı · Bağımlı: balonun şişme miktarı",
+    "Bağımsız: maya miktarı · Bağımlı: balonun şişme miktarı"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Yer değiştirmiş: şekeri biz seçtik, balonu ölçtük.",
+    "Su sıcaklığı hepsinde aynı; kontrol edilen değişken.",
+    null,
+    "Maya hepsinde eşit; kontrol edilen değişken."
+   ],
+   "ipucu": [
+    "Şişeler arasında bilerek farklı yapılan tek şey ne?",
+    "Deneyin sonunda ne karşılaştırılıyor?"
+   ],
+   "cozum": [
+    "Değiştirilen: şeker (bağımsız).",
+    "Ölçülen: balonun şişmesi (bağımlı).",
+    "Maya, su miktarı ve sıcaklık aynı (kontrol edilen)."
+   ],
+   "sure": 70
+  },
+  {
+   "id": "besin-15",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Laboratuvarda, su dolu kaptaki yeşil su bitkisine bir lamba farklı uzaklıklardan tutuluyor. Suyun sıcaklığı ve karbondioksit miktarı aynı tutuluyor. Her uzaklıkta bitkiden bir dakikada çıkan oksijen kabarcıkları sayılıyor.",
+   "kok": "Bu sonuçlardan hangisi çıkarılır?",
+   "sekil": "<svg viewBox='0 0 320 162'><rect class='c-dolu' x='30' y='6' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='26.5' font-size='14' text-anchor='middle'>uzaklık (cm)</text><rect class='c-dolu' x='160' y='6' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='26.5' font-size='14' text-anchor='middle'>kabarcık / dk</text><rect class='c-cizgi' x='30' y='36' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='56.5' font-size='14' text-anchor='middle'>10</text><rect class='c-cizgi' x='160' y='36' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='56.5' font-size='14' text-anchor='middle'>48</text><rect class='c-cizgi' x='30' y='66' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='86.5' font-size='14' text-anchor='middle'>20</text><rect class='c-cizgi' x='160' y='66' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='86.5' font-size='14' text-anchor='middle'>27</text><rect class='c-cizgi' x='30' y='96' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='116.5' font-size='14' text-anchor='middle'>30</text><rect class='c-cizgi' x='160' y='96' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='116.5' font-size='14' text-anchor='middle'>13</text><rect class='c-cizgi' x='30' y='126' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='146.5' font-size='14' text-anchor='middle'>40</text><rect class='c-cizgi' x='160' y='126' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='146.5' font-size='14' text-anchor='middle'>6</text></svg>",
+   "sik": [
+    "Lamba uzaklaştıkça bitkinin fotosentez hızı artmıştır.",
+    "Lamba yaklaştıkça bitkinin fotosentez hızı artmıştır.",
+    "Bitki, lamba 40 cm uzaktayken solunum yapmamıştır.",
+    "Kabarcıklar solunumla çıkan karbondioksittir."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Uzaklık artınca kabarcık sayısı düşüyor.",
+    null,
+    "Solunum her an sürer; tablo solunumu ölçmüyor.",
+    "Işık arttıkça artan kabarcıklar fotosentezle çıkan oksijendir."
+   ],
+   "ipucu": [
+    "Lamba uzaklaşınca bitkiye gelen ışık artar mı, azalır mı?",
+    "Kabarcık sayısı neyin göstergesi olarak kullanılmış?"
+   ],
+   "cozum": [
+    "Kabarcıklar fotosentezle çıkan oksijen.",
+    "40 cm’den 10 cm’ye gelince sayı 6’dan 48’e çıkıyor.",
+    "Yakın lamba, daha çok ışık, daha hızlı fotosentez."
+   ],
+   "sure": 110
+  },
+  {
+   "id": "besin-16",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Bir bozkırdaki besin ağı şekildeki gibidir. Oklar, besinin geçtiği yönü gösterir.",
+   "kok": "Buna göre,\nI. Çekirge ve fare birincil tüketicidir.\nII. Kurbağalar yok olursa çekirge sayısı öncelikle azalır.\nIII. Vücutta parçalanamayan zehirli maddenin en çok kartalda birikmesi beklenir.\nyargılarından hangileri doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 214'><rect class='c-dolu3' x='130' y='179' width='60' height='30' rx='5'/><text class='c-yazi' x='160' y='199' font-size='13' text-anchor='middle'>ot</text><rect class='c-dolu' x='38' y='121' width='76' height='30' rx='5'/><text class='c-yazi' x='76' y='141' font-size='13' text-anchor='middle'>çekirge</text><rect class='c-dolu' x='214' y='121' width='60' height='30' rx='5'/><text class='c-yazi' x='244' y='141' font-size='13' text-anchor='middle'>fare</text><rect class='c-dolu' x='38' y='61' width='76' height='30' rx='5'/><text class='c-yazi' x='76' y='81' font-size='13' text-anchor='middle'>kurbağa</text><rect class='c-dolu' x='140' y='33' width='60' height='30' rx='5'/><text class='c-yazi' x='170' y='53' font-size='13' text-anchor='middle'>yılan</text><rect class='c-dolu' x='233' y='5' width='70' height='30' rx='5'/><text class='c-yazi' x='268' y='25' font-size='13' text-anchor='middle'>kartal</text><line class='c-cizgi' x1='134' y1='182' x2='98' y2='153'/><polyline class='c-cizgi' points='100.7,159.5 98,153 104.9,154.2'/><line class='c-cizgi' x1='186' y1='182' x2='226' y2='153'/><polyline class='c-cizgi' points='219.1,153.9 226,153 223.0,159.3'/><line class='c-cizgi' x1='76' y1='119' x2='76' y2='93'/><polyline class='c-cizgi' points='72.6,99.1 76,93 79.4,99.1'/><line class='c-cizgi' x1='112' y1='66' x2='138' y2='55'/><polyline class='c-cizgi' points='131.0,54.3 138,55 133.7,60.5'/><line class='c-cizgi' x1='228' y1='119' x2='184' y2='66'/><polyline class='c-cizgi' points='185.3,72.9 184,66 190.5,68.6'/><line class='c-cizgi' x1='200' y1='40' x2='232' y2='28'/><polyline class='c-cizgi' points='225.1,27.0 232,28 227.4,33.3'/><line class='c-cizgi' x1='252' y1='119' x2='266' y2='37'/><polyline class='c-cizgi' points='261.7,42.5 266,37 268.3,43.6'/></svg>",
+   "sik": [
+    "Yalnız I",
+    "I ve II",
+    "II ve III",
+    "I ve III"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "III de doğru: kartal ağın en üstündedir.",
+    "II yanlış: çekirgenin avcısı kalmayınca çekirge öncelikle artar.",
+    "II yanlış; I ise doğru: ikisi de ot yiyor.",
+    null
+   ],
+   "ipucu": [
+    "Ottan çıkan okların ucunda kimler var?",
+    "Bir canlının avcısı yok olursa o canlının sayısı öncelikle ne olur?"
+   ],
+   "cozum": [
+    "Ottan çıkan oklar çekirgeye ve fareye gidiyor: I doğru.",
+    "Kurbağa yok olursa çekirgeyi yiyen kalmaz, çekirge artar: II yanlış.",
+    "Kartalı yiyen yok, en üst halkada: birikim onda en çok, III doğru."
+   ],
+   "sure": 130
+  },
+  {
+   "id": "besin-17",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Hava geçirmeyen özdeş fanuslara özdeş iki yeşil bitki ile bir mantar konuyor. 1 ve 3 numaralı fanuslar güçlü beyaz ışıkta, 2 numaralı fanus karanlıkta bekletiliyor.",
+   "kok": "Birkaç saat sonra fanuslardaki karbondioksit miktarı başlangıca göre nasıl değişir?",
+   "sekil": "<svg viewBox='0 0 320 140'><path class='c-cizgi' d='M10 112 L10 60 Q10 26 54 26 Q98 26 98 60 L98 112 Z'/><rect class='c-dolu3' x='26' y='78' width='56' height='28' rx='5'/><text class='c-yazi' x='54' y='97' font-size='13' text-anchor='middle'>bitki</text><text class='c-yazi' x='54' y='56' font-size='12' text-anchor='middle'>ışıkta</text><text class='c-yazi' x='54' y='130' font-size='13' text-anchor='middle'>1</text><path class='c-cizgi' d='M116 112 L116 60 Q116 26 160 26 Q204 26 204 60 L204 112 Z'/><rect class='c-dolu3' x='132' y='78' width='56' height='28' rx='5'/><text class='c-yazi' x='160' y='97' font-size='13' text-anchor='middle'>bitki</text><text class='c-yazi' x='160' y='56' font-size='12' text-anchor='middle'>karanlıkta</text><text class='c-yazi' x='160' y='130' font-size='13' text-anchor='middle'>2</text><path class='c-cizgi' d='M222 112 L222 60 Q222 26 266 26 Q310 26 310 60 L310 112 Z'/><rect class='c-dolu3' x='238' y='78' width='56' height='28' rx='5'/><text class='c-yazi' x='266' y='97' font-size='13' text-anchor='middle'>mantar</text><text class='c-yazi' x='266' y='56' font-size='12' text-anchor='middle'>ışıkta</text><text class='c-yazi' x='266' y='130' font-size='13' text-anchor='middle'>3</text></svg>",
+   "sik": [
+    "1’de ve 3’te azalır, 2’de artar.",
+    "1’de azalır, 2’de ve 3’te artar.",
+    "1’de artar, 2’de ve 3’te azalır.",
+    "1’de azalır, 2’de değişmez, 3’te artar."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Mantar ışıkta da fotosentez yapamaz; yalnız solunum yapar.",
+    null,
+    "Tam tersi: güçlü ışıkta bitki karbondioksidi kullanır.",
+    "Karanlıktaki bitki solunumunu sürdürür, karbondioksit verir."
+   ],
+   "ipucu": [
+    "Her fanus için sor: fotosentez var mı, solunum var mı?",
+    "Mantarın klorofili var mı?"
+   ],
+   "cozum": [
+    "1: güçlü ışıkta fotosentez solunumdan hızlı; karbondioksit azalır.",
+    "2: karanlıkta yalnız solunum; karbondioksit artar.",
+    "3: mantar fotosentez yapmaz, solunum yapar; karbondioksit artar."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "besin-18",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "Bir besin zincirinde üreticiden son tüketiciye doğru hangisi artar?",
+   "sik": [
+    "Biyolojik birikim",
+    "Aktarılan enerji",
+    "Biyokütle",
+    "Birey sayısı"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Enerji her halkada yaklaşık onda bire iner.",
+    "Biyokütle yukarı doğru çoğunlukla azalır.",
+    "Birey sayısı yukarı doğru çoğunlukla azalır."
+   ],
+   "ipucu": [
+    "Üçü birlikte azalır, biri ters yönde gider.",
+    "Vücuttan atılamayan maddeleri düşün."
+   ],
+   "cozum": [
+    "Enerji, birey sayısı ve biyokütle yukarı doğru azalır.",
+    "Parçalanamayan zararlı maddeler ise birikerek artar."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "besin-19",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "Karanlık bir odadaki yeşil bitki için hangisi doğrudur?",
+   "sik": [
+    "Karbondioksit alır, oksijen verir.",
+    "Hiçbir gaz alışverişi yapmaz.",
+    "Oksijen alır, oksijen verir.",
+    "Oksijen alır, karbondioksit verir."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Bu, güçlü ışıkta görülen durumdur.",
+    "Solunum karanlıkta da sürer.",
+    "Alınan oksijen solunumda kullanılır; çıkan gaz karbondioksittir.",
+    null
+   ],
+   "ipucu": [
+    "Karanlıkta iki olaydan hangisi durur?",
+    "Kalan olay solunum. Hangi gazı kullanır, hangisini çıkarır?"
+   ],
+   "cozum": [
+    "Işık yok: fotosentez yok.",
+    "Solunum sürer: oksijen kullanılır, karbondioksit çıkar."
+   ],
+   "sure": 45
+  },
+  {
+   "id": "besin-20",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Bir liman kentinde düzenlenen sağlık seminerinde uzman, cıva kirliliği olan bölgelerde avlanan balıklar için şunu söyledi: “Uzun yaşayan büyük avcı balıklar yerine, zincirin alt halkalarındaki küçük balıkları tercih edin.”",
+   "kok": "Uzmanın bu öneriyi yapmasının nedeni hangisidir?",
+   "sik": [
+    "Büyük balıklara daha çok enerji aktarılması",
+    "Küçük balıkların kendi besinini üretmesi",
+    "Cıvanın üst halkalardaki balıklarda daha çok birikmesi",
+    "Cıvanın büyük balıkların vücudunda parçalanması"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Enerji üst halkalara doğru azalır; ayrıca öneri enerjiyle ilgili değil.",
+    "Balıklar tüketicidir.",
+    null,
+    "Parçalansaydı birikmezdi; sorun parçalanamaması."
+   ],
+   "ipucu": [
+    "Büyük avcı balık, ömrü boyunca ne kadar küçük balık yer?",
+    "Cıva vücuttan kolayca atılamaz."
+   ],
+   "cozum": [
+    "Cıva vücutta parçalanamaz, dokularda kalır.",
+    "Avcı balık, yediği bütün balıklardaki cıvayı toplar.",
+    "Bu yüzden üst halkada cıva daha çoktur: biyolojik birikim."
+   ],
+   "sure": 70
+  },
+  {
+   "id": "besin-21",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Öğretmen, iki gün karanlıkta bekletilmiş bir sardunyanın bir yaprağının ortasını ışık geçirmeyen bantla kapatıyor. Bitkiyi sulayıp bir gün güneşte bırakıyor. Sonra yaprakta nişasta olup olmadığını inceliyor. Nişasta, bitkinin yaptığı besini depoladığı maddedir.",
+   "kok": "Işık alan bölümlerde nişasta bulunurken bantla kapatılan bölümde bulunmaması neyi gösterir?",
+   "sik": [
+    "Fotosentez için suyun gerekli olmadığını",
+    "Yaprağın kapatılan bölümünün solunum yapmadığını",
+    "Fotosentezle besin yapımı için ışığın gerekli olduğunu",
+    "Fotosentezin yalnız karanlıkta gerçekleştiğini"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Bitki sulanmış; suyun etkisi araştırılmamış.",
+    "Orada da canlı hücreler var; solunum sürer. Deney bunu ölçmüyor.",
+    null,
+    "Tam tersi: nişasta ışık alan yerde bulundu."
+   ],
+   "ipucu": [
+    "Yaprağın iki bölümü arasında tek fark ne?",
+    "Nişasta, bitkinin yaptığı besinin depolanmış hâlidir."
+   ],
+   "cozum": [
+    "Aynı yaprak, aynı su, aynı hava; fark yalnız ışık.",
+    "Işık alan yerde besin yapılmış, almayan yerde yapılmamış.",
+    "Besin yapımı için ışık gereklidir."
+   ],
+   "sure": 75
+  },
+  {
+   "id": "besin-22",
+   "rol": "kanit7",
+   "basamak": 4,
+   "metin": "Özdeş iki bitki aynı sıcaklıkta, eşit miktarda sulanarak yetiştiriliyor. K bitkisinin bulunduğu ortamda karbondioksit L’ninkinden daha fazladır. Işık şiddeti artırılarak fotosentez hızları ölçülüyor.",
+   "kok": "Grafiğe göre hangisi doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 176'><line class='c-cizgi' x1='50' y1='20' x2='50' y2='150'/><line class='c-cizgi' x1='50' y1='150' x2='304' y2='150'/><text class='c-yazi' x='6' y='14' font-size='12' text-anchor='start'>fotosentez hızı</text><text class='c-yazi' x='306' y='168' font-size='12' text-anchor='end'>ışık şiddeti</text><path class='c-vurgu' d='M50 150 L130 72 Q148 54 176 54 L290 54'/><path class='c-cizgi' d='M50 150 L120 100 Q134 90 156 90 L290 90'/><text class='c-yazi' x='278' y='46' font-size='14' text-anchor='middle'>K</text><text class='c-yazi' x='278' y='108' font-size='14' text-anchor='middle'>L</text></svg>",
+   "sik": [
+    "Işık şiddeti arttıkça K ve L’nin hızı hep artmıştır.",
+    "L, yatay bölümde fotosentez yapmayı bırakmıştır.",
+    "K ile L arasındaki farkın nedeni sıcaklıktır.",
+    "Yüksek ışık şiddetinde, karbondioksit miktarı L’nin hızını sınırlamıştır."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "İki çizgi de bir yerden sonra yatay; hız sabitleniyor.",
+    "Yatay çizgi sıfırda değil; fotosentez sabit hızla sürüyor.",
+    "Sıcaklık iki bitkide de aynı tutulmuş; fark karbondioksit.",
+    null
+   ],
+   "ipucu": [
+    "Metinde iki bitki arasında farklı olan tek şey ne?",
+    "Yatay bölümlerde ışık daha da artıyor ama hız artmıyor. Demek ki eksik olan ışık değil."
+   ],
+   "cozum": [
+    "Bitkiler özdeş, sıcaklık ve su aynı; yalnız karbondioksit farklı.",
+    "Yatay bölümde ışık artsa da L’nin hızı artmıyor.",
+    "Daha çok karbondioksit alan K daha yüksek hıza çıkıyor.",
+    "L’yi sınırlayan karbondioksit miktarıdır."
+   ],
+   "sure": 130
+  },
+  {
+   "id": "besin-23",
+   "rol": "kanit21",
+   "basamak": 2,
+   "kok": "Bitki hücresinde fotosentezin gerçekleştiği yer ile oksijenli solunumun tamamlandığı yer hangisinde sırasıyla verilmiştir?",
+   "sik": [
+    "Kloroplast, mitokondri",
+    "Mitokondri, kloroplast",
+    "Kloroplast, çekirdek",
+    "Çekirdek, mitokondri"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Sıra ters: yeşil kloroplast fotosentezin yeridir.",
+    "Çekirdek hücreyi yönetir; oksijenli solunumun yeri değildir.",
+    "İkincisi doğru; fotosentez çekirdekte olmaz."
+   ],
+   "ipucu": [
+    "Klorofil hangi yapının içindedir?",
+    "Hücrenin enerji santrali diye anılan yapıyı hatırla."
+   ],
+   "cozum": [
+    "Klorofil kloroplasttadır: fotosentez orada olur.",
+    "Oksijenli solunum mitokondride tamamlanır."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "besin-24",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Okul bahçesindeki kompost kutusuna yemekhaneden çıkan sebze kabukları ve kuru yapraklar atılıyor. Yığın ara sıra karıştırılıp nemli tutuluyor. Aylar sonra oluşan koyu renkli madde, fidanların dibine gübre olarak seriliyor.",
+   "kok": "Yığının zamanla koyu renkli, toprağa benzer bir maddeye dönüşmesini en çok hangi canlılar sağlar?",
+   "sik": [
+    "Yeşil bitkiler ve su yosunları",
+    "Bazı bakteriler ve mantarlar",
+    "Otçul hayvanlar",
+    "Etçil hayvanlar"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Bunlar üreticidir; atıkları parçalamaz.",
+    null,
+    "Otçullar canlı bitkileri yer; yığındaki çürümeyi yapan onlar değildir.",
+    "Etçiller hayvansal besinle beslenir."
+   ],
+   "ipucu": [
+    "Atıkları parçalayan canlı grubunun adı ne?",
+    "Bu grubun çoğu gözle görülemeyecek kadar küçüktür."
+   ],
+   "cozum": [
+    "Sebze artıklarını ayrıştırıcılar parçalar.",
+    "Bazı bakteriler ve mantarlar ayrıştırıcıdır.",
+    "Mineraller toprağa karışır, bitkiler yararlanır."
+   ],
+   "sure": 60
+  },
+  {
+   "id": "besin-25",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Özdeş üç su bitkisi; aynı sıcaklıkta, eşit miktarda karbondioksit bulunan sularda, eşit şiddette ama farklı renkte ışık altında bir saat bekletiliyor. Çıkan oksijen ölçülüyor.",
+   "kok": "Bu sonuçlara göre hangi yargıya ulaşılır?",
+   "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='30' y='6' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='26.5' font-size='14' text-anchor='middle'>ışığın rengi</text><rect class='c-dolu' x='160' y='6' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='26.5' font-size='14' text-anchor='middle'>oksijen (mL)</text><rect class='c-cizgi' x='30' y='36' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='56.5' font-size='14' text-anchor='middle'>kırmızı</text><rect class='c-cizgi' x='160' y='36' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='56.5' font-size='14' text-anchor='middle'>30</text><rect class='c-cizgi' x='30' y='66' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='86.5' font-size='14' text-anchor='middle'>yeşil</text><rect class='c-cizgi' x='160' y='66' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='86.5' font-size='14' text-anchor='middle'>4</text><rect class='c-cizgi' x='30' y='96' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='116.5' font-size='14' text-anchor='middle'>mor</text><rect class='c-cizgi' x='160' y='96' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='116.5' font-size='14' text-anchor='middle'>26</text></svg>",
+   "sik": [
+    "Işığın rengi değişse de fotosentez hızı aynı kalır.",
+    "Yeşil ışıkta fotosentez en hızlıdır.",
+    "Bitki yalnız kırmızı ışıkta fotosentez yapar.",
+    "Işığın rengi fotosentez hızını etkiler."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Tablodaki değerler farklı: 30, 26 ve 4.",
+    "En az oksijen yeşil ışıkta çıkmış.",
+    "Mor ve yeşil ışıkta da oksijen çıkmış.",
+    null
+   ],
+   "ipucu": [
+    "Deneyde yalnız ne değiştirilmiş?",
+    "Çıkan oksijen çoksa fotosentez hızlıdır."
+   ],
+   "cozum": [
+    "Bağımsız değişken ışığın rengi.",
+    "Çıkan oksijen renge göre değişiyor: 30, 4, 26 mL.",
+    "Demek ki renk fotosentez hızını etkiliyor."
+   ],
+   "sure": 65
+  },
+  {
+   "id": "besin-26",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Dört canlı grubundan oluşan bir besin zincirinde, her grubun sahip olduğu enerji tabloda verilmiştir.",
+   "kok": "Zincirdeki besin K, L, M ve N arasında tek sıra hâlinde aktarıldığına göre hangisi doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 162'><rect class='c-dolu' x='30' y='6' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='26.5' font-size='14' text-anchor='middle'>canlı grubu</text><rect class='c-dolu' x='160' y='6' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='26.5' font-size='14' text-anchor='middle'>enerji (J)</text><rect class='c-cizgi' x='30' y='36' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='56.5' font-size='14' text-anchor='middle'>K</text><rect class='c-cizgi' x='160' y='36' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='56.5' font-size='14' text-anchor='middle'>800</text><rect class='c-cizgi' x='30' y='66' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='86.5' font-size='14' text-anchor='middle'>L</text><rect class='c-cizgi' x='160' y='66' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='86.5' font-size='14' text-anchor='middle'>80.000</text><rect class='c-cizgi' x='30' y='96' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='116.5' font-size='14' text-anchor='middle'>M</text><rect class='c-cizgi' x='160' y='96' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='116.5' font-size='14' text-anchor='middle'>80</text><rect class='c-cizgi' x='30' y='126' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='146.5' font-size='14' text-anchor='middle'>N</text><rect class='c-cizgi' x='160' y='126' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='146.5' font-size='14' text-anchor='middle'>8000</text></svg>",
+   "sik": [
+    "Zehirli madde birikiminin en çok M’de olması beklenir.",
+    "Zincirin üreticisi M’dir.",
+    "K, L ile beslenir.",
+    "N, ikincil tüketicidir."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "M’de enerji en az; üreticide en çok olur.",
+    "L’den sonra 8000 J ile N gelir; L ile beslenen N’dir.",
+    "N ikinci halkadadır; üreticiyi yediği için birincil tüketicidir."
+   ],
+   "ipucu": [
+    "Enerjisi en çok olandan en az olana doğru sırala.",
+    "Sıralamanın başı üretici, sonu birikimin en çok olduğu canlıdır."
+   ],
+   "cozum": [
+    "Büyükten küçüğe: L 80.000, N 8000, K 800, M 80",
+    "Zincir: L → N → K → M",
+    "L üretici, N birincil, K ikincil, M üçüncül tüketici.",
+    "Birikim son halkada en çoktur: M."
+   ],
+   "sure": 130
+  },
+  {
+   "id": "besin-27",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Şekilde oklar, bir olayda oluşan maddelerin öteki olayda kullanıldığını gösteriyor.",
+   "kok": "Yeşil bir bitki hücresinde gerçekleşen 1 ve 2 numaralı olaylarla ilgili hangisi doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 150'><rect class='c-dolu3' x='108' y='8' width='104' height='36' rx='5'/><text class='c-yazi' x='160' y='31' font-size='14' text-anchor='middle'>1. olay</text><rect class='c-dolu' x='108' y='106' width='104' height='36' rx='5'/><text class='c-yazi' x='160' y='129' font-size='14' text-anchor='middle'>2. olay</text><path class='c-cizgi' d='M214 26 Q268 74 218 120'/><line class='c-cizgi' x1='226' y1='113' x2='216' y2='122'/><polyline class='c-cizgi' points='222.8,120.4 216,122 218.3,115.4'/><path class='c-cizgi' d='M106 122 Q52 74 102 28'/><line class='c-cizgi' x1='94' y1='35' x2='104' y2='26'/><polyline class='c-cizgi' points='97.2,27.6 104,26 101.7,32.6'/><text class='c-yazi' x='250' y='70' font-size='12' text-anchor='start'>besin,</text><text class='c-yazi' x='250' y='86' font-size='12' text-anchor='start'>oksijen</text><text class='c-yazi' x='6' y='62' font-size='12' text-anchor='start'>karbon-</text><text class='c-yazi' x='6' y='77' font-size='12' text-anchor='start'>dioksit,</text><text class='c-yazi' x='6' y='92' font-size='12' text-anchor='start'>su</text></svg>",
+   "sik": [
+    "Karanlıkta 2. olay durur, 1. olay sürer.",
+    "1. olay bütün canlılarda gerçekleşir.",
+    "Karanlıkta 1. olay durur, 2. olay sürer.",
+    "2. olayda enerji besine depolanır."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Işık isteyen 1. olaydır; karanlıkta o durur.",
+    "1. olay fotosentez; insan ve hayvan hücresinde olmaz.",
+    null,
+    "2. olay besini parçalar; enerji açığa çıkar."
+   ],
+   "ipucu": [
+    "Hangi olay besin oluşturuyor, hangisi besin kullanıyor?",
+    "Olayların adını koy, sonra hangisi için ışık gerektiğini düşün."
+   ],
+   "cozum": [
+    "1. olay besin ve oksijen oluşturuyor: fotosentez.",
+    "2. olay besin ve oksijen kullanıyor: oksijenli solunum.",
+    "Fotosentez ışık ister, solunum istemez.",
+    "Karanlıkta 1 durur, 2 sürer."
+   ],
+   "sure": 110
+  }
+ ]
+}

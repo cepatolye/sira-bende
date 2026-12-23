@@ -1,0 +1,1105 @@
+{
+ "konu": "periyodik",
+ "parca": [
+  {
+   "bolum": "Tablo nasıl dizildi?",
+   "baslik": "Element ve sembol ne demek?",
+   "adim": [
+    {
+     "yaz": "Mutfaktaki alüminyum folyoyu düşün. İçinde yalnız **bir tür atom** var: alüminyum atomu."
+    },
+    {
+     "yaz": "Tek tür atomdan oluşan böyle saf maddeye **element** denir. Demir, altın, oksijen birer elementtir."
+    },
+    {
+     "yaz": "Her elementin adını uzun uzun yazmak yerine kısa bir işareti var. Buna **sembol** denir.",
+     "sekil": "<svg viewBox='0 0 320 96'><rect class='c-dolu' x='74' y='6' width='80' height='84' rx='5'/><text class='c-yazi' x='82' y='24' font-size='14' text-anchor='start'>8</text><text class='c-yazi' x='114' y='56' font-size='26' text-anchor='middle'>O</text><text class='c-yazi' x='114' y='80' font-size='13' text-anchor='middle'>oksijen</text><rect class='c-dolu' x='166' y='6' width='80' height='84' rx='5'/><text class='c-yazi' x='174' y='24' font-size='14' text-anchor='start'>13</text><text class='c-yazi' x='206' y='56' font-size='26' text-anchor='middle'>Al</text><text class='c-yazi' x='206' y='80' font-size='13' text-anchor='middle'>alüminyum</text></svg>"
+    },
+    {
+     "yaz": "Sembolün ilk harfi **büyük**, varsa ikinci harfi **küçük** yazılır: Al doğru, AL ya da al yanlış."
+    },
+    {
+     "yaz": "Birlikte bakalım: Mg ve MG aynı şey mi?",
+     "satir": [
+      "Mg: ilk harf büyük, ikinci küçük",
+      "bu magnezyumun sembolü",
+      "MG: ikinci harf büyük, yazım yanlış"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Hangisi bir element sembolü olarak doğru yazılmıştır?",
+    "sik": [
+     "NA",
+     "na",
+     "Na"
+    ],
+    "dogru": 2,
+    "neden": [
+     "İkinci harf büyük yazılmış. İkinci harf hep küçük olur.",
+     "İlk harf küçük yazılmış. İlk harf hep büyük olur.",
+     null
+    ],
+    "evet": "Evet: ilk harf büyük, ikinci harf küçük."
+   },
+   "yine": [
+    {
+     "yaz": "İnsan adı gibi düşün: “Ali” yazarken yalnız ilk harf büyüktür. Semboller de öyle yazılır.",
+     "sekil": "<svg viewBox='0 0 320 96'><rect class='c-dolu' x='120' y='6' width='80' height='84' rx='5'/><text class='c-yazi' x='128' y='24' font-size='14' text-anchor='start'>11</text><text class='c-yazi' x='160' y='56' font-size='26' text-anchor='middle'>Na</text><text class='c-yazi' x='160' y='80' font-size='13' text-anchor='middle'>sodyum</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Klorun sembolü nasıl yazılır?",
+    "sik": [
+     "Cl",
+     "CL",
+     "cl"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "İkinci harfin küçük olması gerekir.",
+     "İlk harfin büyük olması gerekir."
+    ],
+    "evet": "Evet: C büyük, l küçük."
+   }
+  },
+  {
+   "bolum": "Tablo nasıl dizildi?",
+   "baslik": "Adına benzemeyen semboller",
+   "adim": [
+    {
+     "yaz": "Bazı semboller Türkçe ada benzemez. Semboller bütün dünyada ortaktır; böylelerinin çoğu elementin Latince adından gelir."
+    },
+    {
+     "yaz": "Sodyumun sembolü **Na**, potasyumun sembolü **K**. Bu ikisi en çok şaşırtanlar.",
+     "sekil": "<svg viewBox='0 0 320 192'><rect class='c-dolu' x='55' y='6' width='120' height='30' rx='0'/><text class='c-yazi' x='115' y='26.5' font-size='14' text-anchor='middle'>element</text><rect class='c-dolu' x='175' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='220' y='26.5' font-size='14' text-anchor='middle'>sembol</text><rect class='c-cizgi' x='55' y='36' width='120' height='30' rx='0'/><text class='c-yazi' x='115' y='56.5' font-size='14' text-anchor='middle'>sodyum</text><rect class='c-cizgi' x='175' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='220' y='56.5' font-size='14' text-anchor='middle'>Na</text><rect class='c-cizgi' x='55' y='66' width='120' height='30' rx='0'/><text class='c-yazi' x='115' y='86.5' font-size='14' text-anchor='middle'>potasyum</text><rect class='c-cizgi' x='175' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='220' y='86.5' font-size='14' text-anchor='middle'>K</text><rect class='c-cizgi' x='55' y='96' width='120' height='30' rx='0'/><text class='c-yazi' x='115' y='116.5' font-size='14' text-anchor='middle'>fosfor</text><rect class='c-cizgi' x='175' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='220' y='116.5' font-size='14' text-anchor='middle'>P</text><rect class='c-cizgi' x='55' y='126' width='120' height='30' rx='0'/><text class='c-yazi' x='115' y='146.5' font-size='14' text-anchor='middle'>kalsiyum</text><rect class='c-cizgi' x='175' y='126' width='90' height='30' rx='0'/><text class='c-yazi' x='220' y='146.5' font-size='14' text-anchor='middle'>Ca</text><rect class='c-cizgi' x='55' y='156' width='120' height='30' rx='0'/><text class='c-yazi' x='115' y='176.5' font-size='14' text-anchor='middle'>karbon</text><rect class='c-cizgi' x='175' y='156' width='90' height='30' rx='0'/><text class='c-yazi' x='220' y='176.5' font-size='14' text-anchor='middle'>C</text></svg>"
+    },
+    {
+     "yaz": "Çevremizde çok gördüğümüz bazı metaller de böyledir. Bunları kartlara yazıp ezberlemek işini görür.",
+     "sekil": "<svg viewBox='0 0 320 252'><rect class='c-dolu' x='55' y='6' width='120' height='30' rx='0'/><text class='c-yazi' x='115' y='26.5' font-size='14' text-anchor='middle'>element</text><rect class='c-dolu' x='175' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='220' y='26.5' font-size='14' text-anchor='middle'>sembol</text><rect class='c-cizgi' x='55' y='36' width='120' height='30' rx='0'/><text class='c-yazi' x='115' y='56.5' font-size='14' text-anchor='middle'>demir</text><rect class='c-cizgi' x='175' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='220' y='56.5' font-size='14' text-anchor='middle'>Fe</text><rect class='c-cizgi' x='55' y='66' width='120' height='30' rx='0'/><text class='c-yazi' x='115' y='86.5' font-size='14' text-anchor='middle'>bakır</text><rect class='c-cizgi' x='175' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='220' y='86.5' font-size='14' text-anchor='middle'>Cu</text><rect class='c-cizgi' x='55' y='96' width='120' height='30' rx='0'/><text class='c-yazi' x='115' y='116.5' font-size='14' text-anchor='middle'>çinko</text><rect class='c-cizgi' x='175' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='220' y='116.5' font-size='14' text-anchor='middle'>Zn</text><rect class='c-cizgi' x='55' y='126' width='120' height='30' rx='0'/><text class='c-yazi' x='115' y='146.5' font-size='14' text-anchor='middle'>gümüş</text><rect class='c-cizgi' x='175' y='126' width='90' height='30' rx='0'/><text class='c-yazi' x='220' y='146.5' font-size='14' text-anchor='middle'>Ag</text><rect class='c-cizgi' x='55' y='156' width='120' height='30' rx='0'/><text class='c-yazi' x='115' y='176.5' font-size='14' text-anchor='middle'>altın</text><rect class='c-cizgi' x='175' y='156' width='90' height='30' rx='0'/><text class='c-yazi' x='220' y='176.5' font-size='14' text-anchor='middle'>Au</text><rect class='c-cizgi' x='55' y='186' width='120' height='30' rx='0'/><text class='c-yazi' x='115' y='206.5' font-size='14' text-anchor='middle'>cıva</text><rect class='c-cizgi' x='175' y='186' width='90' height='30' rx='0'/><text class='c-yazi' x='220' y='206.5' font-size='14' text-anchor='middle'>Hg</text><rect class='c-cizgi' x='55' y='216' width='120' height='30' rx='0'/><text class='c-yazi' x='115' y='236.5' font-size='14' text-anchor='middle'>kurşun</text><rect class='c-cizgi' x='175' y='216' width='90' height='30' rx='0'/><text class='c-yazi' x='220' y='236.5' font-size='14' text-anchor='middle'>Pb</text></svg>"
+    },
+    {
+     "yaz": "Karışanları yan yana koyalım.",
+     "satir": [
+      "K: potasyum (kalsiyum değil)",
+      "Ca: kalsiyum (karbon değil)",
+      "P: fosfor (potasyum değil)"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Potasyumun sembolü hangisidir?",
+    "sik": [
+     "P",
+     "K",
+     "Ca"
+    ],
+    "dogru": 1,
+    "neden": [
+     "P harfi fosforun sembolüdür.",
+     null,
+     "Ca kalsiyumun sembolüdür."
+    ],
+    "evet": "Evet: potasyum K ile gösterilir."
+   },
+   "yine": [
+    {
+     "yaz": "Kendi ipucunu bul. Örneğin “Altın pahalıdır, görünce **Au** diye şaşırırım.” Komik olan akılda kalır."
+    },
+    {
+     "yaz": "Tek harflileri say.",
+     "satir": [
+      "H, B, C, N, O, F",
+      "P, S, K, I"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Fe hangi elementin sembolüdür?",
+    "sik": [
+     "Flor",
+     "Fosfor",
+     "Demir"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Florun sembolü tek harftir: F.",
+     "Fosforun sembolü P harfidir.",
+     null
+    ],
+    "evet": "Evet: Fe demirdir."
+   }
+  },
+  {
+   "bolum": "Tablo nasıl dizildi?",
+   "baslik": "Atom numarası",
+   "adim": [
+    {
+     "yaz": "Her atomun ortasında çekirdek var. Çekirdekte **proton** adı verilen artı yüklü tanecikler bulunur."
+    },
+    {
+     "yaz": "Bir elementin bütün atomlarında proton sayısı aynıdır. Hidrojende 1, oksijende 8 proton var."
+    },
+    {
+     "yaz": "Bu sayıya **atom numarası** denir. Elementin kimlik numarası gibidir: iki farklı elementte aynı olmaz.",
+     "sekil": "<svg viewBox='0 0 320 96'><rect class='c-dolu' x='28' y='6' width='80' height='84' rx='5'/><text class='c-yazi' x='36' y='24' font-size='14' text-anchor='start'>1</text><text class='c-yazi' x='68' y='56' font-size='26' text-anchor='middle'>H</text><text class='c-yazi' x='68' y='80' font-size='13' text-anchor='middle'>hidrojen</text><rect class='c-dolu' x='120' y='6' width='80' height='84' rx='5'/><text class='c-yazi' x='128' y='24' font-size='14' text-anchor='start'>8</text><text class='c-yazi' x='160' y='56' font-size='26' text-anchor='middle'>O</text><text class='c-yazi' x='160' y='80' font-size='13' text-anchor='middle'>oksijen</text><rect class='c-dolu' x='212' y='6' width='80' height='84' rx='5'/><text class='c-yazi' x='220' y='24' font-size='14' text-anchor='start'>11</text><text class='c-yazi' x='252' y='56' font-size='26' text-anchor='middle'>Na</text><text class='c-yazi' x='252' y='80' font-size='13' text-anchor='middle'>sodyum</text></svg>"
+    },
+    {
+     "yaz": "Birlikte: çekirdeğinde 11 proton olan element hangisi?",
+     "satir": [
+      "proton sayısı 11",
+      "atom numarası da 11",
+      "karttan bak: sodyum"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Bir atomun çekirdeğinde 12 proton var. Atom numarası kaçtır?",
+    "sik": [
+     "6",
+     "24",
+     "12"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Yarısını almaya gerek yok. Proton sayısı atom numarasının kendisidir.",
+     "İki katını almaya gerek yok. Yalnız protonlar sayılır.",
+     null
+    ],
+    "evet": "Evet: proton sayısı ile atom numarası aynıdır."
+   },
+   "yine": [
+    {
+     "yaz": "Okul numaranı düşün. Adını bilmesem de numaran seni bulmaya yeter. Atom numarası da elementi buldurur.",
+     "sekil": "<svg viewBox='0 0 320 96'><rect class='c-dolu' x='120' y='6' width='80' height='84' rx='5'/><text class='c-yazi' x='128' y='24' font-size='14' text-anchor='start'>12</text><text class='c-yazi' x='160' y='56' font-size='26' text-anchor='middle'>Mg</text><text class='c-yazi' x='160' y='80' font-size='13' text-anchor='middle'>magnezyum</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Atom numarası 8 olan elementin kaç protonu vardır?",
+    "sik": [
+     "8",
+     "16",
+     "4"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Bu, atom numarasının iki katı.",
+     "Bu, atom numarasının yarısı."
+    ],
+    "evet": "Evet: 8 proton var."
+   }
+  },
+  {
+   "bolum": "Tablo nasıl dizildi?",
+   "baslik": "Elementleri kim, nasıl sıraladı?",
+   "adim": [
+    {
+     "yaz": "Bugün 118 element biliniyor. Karışık dursalar aradığını bulamazdın. Bilim insanları bu yüzden düzen aradı."
+    },
+    {
+     "yaz": "Döbereiner benzer elementleri **üçlü** gruplara ayırdı. Newlands dizdiğinde özelliklerin **sekizde bir** tekrarladığını gördü."
+    },
+    {
+     "yaz": "Mendeleyev, elementleri **atom kütlesine** göre dizdi. Henüz bulunmamış elementler için boş yer bıraktı."
+    },
+    {
+     "yaz": "Moseley ise **atom numarasını** ölçtü. Sıralama atom numarasına göre yapılınca düzen tam oturdu."
+    },
+    {
+     "yaz": "Demek ki bugünkü tablo **artan atom numarasına** göre dizilidir. Adı **periyodik sistemdir**; periyodik, düzenli tekrarlanan demektir.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='30' y='6' width='120' height='30' rx='0'/><text class='c-yazi' x='90' y='26.5' font-size='14' text-anchor='middle'>kim</text><rect class='c-dolu' x='150' y='6' width='140' height='30' rx='0'/><text class='c-yazi' x='220' y='26.5' font-size='14' text-anchor='middle'>neye göre</text><rect class='c-cizgi' x='30' y='36' width='120' height='30' rx='0'/><text class='c-yazi' x='90' y='56.5' font-size='14' text-anchor='middle'>Mendeleyev</text><rect class='c-cizgi' x='150' y='36' width='140' height='30' rx='0'/><text class='c-yazi' x='220' y='56.5' font-size='14' text-anchor='middle'>atom kütlesi</text><rect class='c-cizgi' x='30' y='66' width='120' height='30' rx='0'/><text class='c-yazi' x='90' y='86.5' font-size='14' text-anchor='middle'>Moseley</text><rect class='c-cizgi' x='150' y='66' width='140' height='30' rx='0'/><text class='c-yazi' x='220' y='86.5' font-size='14' text-anchor='middle'>atom numarası</text><rect class='c-cizgi' x='30' y='96' width='120' height='30' rx='0'/><text class='c-yazi' x='90' y='116.5' font-size='14' text-anchor='middle'>Bugün</text><rect class='c-cizgi' x='150' y='96' width='140' height='30' rx='0'/><text class='c-yazi' x='220' y='116.5' font-size='14' text-anchor='middle'>atom numarası</text></svg>"
+    }
+   ],
+   "soru": {
+    "kok": "Bugünkü periyodik sistemde elementler neye göre dizilir?",
+    "sik": [
+     "Artan atom kütlesine göre",
+     "Artan atom numarasına göre",
+     "Bulunuş tarihine göre"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Bu Mendeleyev’in ölçütüydü. Moseley’den sonra değişti.",
+     null,
+     "Bulunuş tarihi tablodaki yeri belirlemez."
+    ],
+    "evet": "Evet: numara soldan sağa birer birer artar."
+   },
+   "yine": [
+    {
+     "yaz": "Sınıf listesini düşün. Boya göre de dizebilirsin, numaraya göre de. Mendeleyev kütleyi, Moseley numarayı seçti.",
+     "sekil": "<svg viewBox='0 0 320 162'><rect class='c-dolu' x='70' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='115' y='26.5' font-size='14' text-anchor='middle'>numara</text><rect class='c-dolu' x='160' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='205' y='26.5' font-size='14' text-anchor='middle'>element</text><rect class='c-cizgi' x='70' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='115' y='56.5' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='160' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='205' y='56.5' font-size='14' text-anchor='middle'>H</text><rect class='c-cizgi' x='70' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='115' y='86.5' font-size='14' text-anchor='middle'>2</text><rect class='c-cizgi' x='160' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='205' y='86.5' font-size='14' text-anchor='middle'>He</text><rect class='c-cizgi' x='70' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='115' y='116.5' font-size='14' text-anchor='middle'>3</text><rect class='c-cizgi' x='160' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='205' y='116.5' font-size='14' text-anchor='middle'>Li</text><rect class='c-cizgi' x='70' y='126' width='90' height='30' rx='0'/><text class='c-yazi' x='115' y='146.5' font-size='14' text-anchor='middle'>4</text><rect class='c-cizgi' x='160' y='126' width='90' height='30' rx='0'/><text class='c-yazi' x='205' y='146.5' font-size='14' text-anchor='middle'>Be</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Atom kütlesine göre sıralayıp boş yer bırakan kimdir?",
+    "sik": [
+     "Mendeleyev",
+     "Moseley",
+     "Newlands"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Moseley atom numarasını kullandı.",
+     "Newlands sekizde bir tekrarı fark etti."
+    ],
+    "evet": "Evet: boş yerler sonradan bulunan elementlerle doldu."
+   }
+  },
+  {
+   "bolum": "Tabloda yer bulmak",
+   "baslik": "Yatay sıra: periyot",
+   "adim": [
+    {
+     "yaz": "Kitap okur gibi soldan sağa git. Satır bitince alta geç. Tablo da böyle dolar.",
+     "sekil": "<svg viewBox='0 0 320 148'><text class='c-yazi' x='52.5' y='18' font-size='13' text-anchor='middle'>1A</text><text class='c-yazi' x='86.5' y='18' font-size='13' text-anchor='middle'>2A</text><text class='c-yazi' x='128.5' y='18' font-size='13' text-anchor='middle'>3A</text><text class='c-yazi' x='162.5' y='18' font-size='13' text-anchor='middle'>4A</text><text class='c-yazi' x='196.5' y='18' font-size='13' text-anchor='middle'>5A</text><text class='c-yazi' x='230.5' y='18' font-size='13' text-anchor='middle'>6A</text><text class='c-yazi' x='264.5' y='18' font-size='13' text-anchor='middle'>7A</text><text class='c-yazi' x='298.5' y='18' font-size='13' text-anchor='middle'>8A</text><text class='c-yazi' x='17' y='47' font-size='13' text-anchor='middle'>1.</text><rect class='c-cizgi' x='36' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='47' font-size='15' text-anchor='middle'>1</text><rect class='c-cizgi' x='282' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='47' font-size='15' text-anchor='middle'>2</text><text class='c-yazi' x='17' y='79' font-size='13' text-anchor='middle'>2.</text><rect class='c-cizgi' x='36' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='79' font-size='15' text-anchor='middle'>3</text><rect class='c-cizgi' x='70' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='86.5' y='79' font-size='15' text-anchor='middle'>4</text><rect class='c-cizgi' x='112' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='128.5' y='79' font-size='15' text-anchor='middle'>5</text><rect class='c-cizgi' x='146' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='162.5' y='79' font-size='15' text-anchor='middle'>6</text><rect class='c-cizgi' x='180' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='196.5' y='79' font-size='15' text-anchor='middle'>7</text><rect class='c-cizgi' x='214' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='230.5' y='79' font-size='15' text-anchor='middle'>8</text><rect class='c-cizgi' x='248' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='264.5' y='79' font-size='15' text-anchor='middle'>9</text><rect class='c-cizgi' x='282' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='79' font-size='15' text-anchor='middle'>10</text><text class='c-yazi' x='17' y='111' font-size='13' text-anchor='middle'>3.</text><rect class='c-cizgi' x='36' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='111' font-size='15' text-anchor='middle'>11</text><rect class='c-cizgi' x='70' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='86.5' y='111' font-size='15' text-anchor='middle'>12</text><rect class='c-cizgi' x='112' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='128.5' y='111' font-size='15' text-anchor='middle'>13</text><rect class='c-cizgi' x='146' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='162.5' y='111' font-size='15' text-anchor='middle'>14</text><rect class='c-cizgi' x='180' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='196.5' y='111' font-size='15' text-anchor='middle'>15</text><rect class='c-cizgi' x='214' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='230.5' y='111' font-size='15' text-anchor='middle'>16</text><rect class='c-cizgi' x='248' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='264.5' y='111' font-size='15' text-anchor='middle'>17</text><rect class='c-cizgi' x='282' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='111' font-size='15' text-anchor='middle'>18</text><text class='c-yazi' x='160' y='140' font-size='13' text-anchor='middle'>Atom numaraları (ilk 18 element)</text></svg>"
+    },
+    {
+     "yaz": "Yatay sıraların her birine **periyot** denir. Üstten alta 1, 2, 3 diye numaralanır. Toplam **7** periyot var."
+    },
+    {
+     "yaz": "Satırların boyu aynı değildir. 1. periyotta 2, 2. ve 3. periyotta 8’er element var."
+    },
+    {
+     "yaz": "Birlikte: atom numarası 5 olan kaçıncı periyotta?",
+     "satir": [
+      "1. sıra: 1 ve 2",
+      "2. sıra: 3’ten 10’a kadar",
+      "5 burada: 2. periyot"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Atom numarası 12 olan element kaçıncı periyottadır?",
+    "sik": [
+     "3. periyot",
+     "2. periyot",
+     "1. periyot"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "2. sıra 10 ile bitiyor. 12 bundan sonra gelir.",
+     "1. sırada yalnız 1 ve 2 var."
+    ],
+    "evet": "Evet: 3. sıra 11’den 18’e gider."
+   },
+   "yine": [
+    {
+     "yaz": "Sinema koltuğu gibi düşün: önce ilk sıra dolar, sonra ikinci. Yatay sıranın adı periyot.",
+     "sekil": "<svg viewBox='0 0 320 148'><text class='c-yazi' x='52.5' y='18' font-size='13' text-anchor='middle'>1A</text><text class='c-yazi' x='86.5' y='18' font-size='13' text-anchor='middle'>2A</text><text class='c-yazi' x='128.5' y='18' font-size='13' text-anchor='middle'>3A</text><text class='c-yazi' x='162.5' y='18' font-size='13' text-anchor='middle'>4A</text><text class='c-yazi' x='196.5' y='18' font-size='13' text-anchor='middle'>5A</text><text class='c-yazi' x='230.5' y='18' font-size='13' text-anchor='middle'>6A</text><text class='c-yazi' x='264.5' y='18' font-size='13' text-anchor='middle'>7A</text><text class='c-yazi' x='298.5' y='18' font-size='13' text-anchor='middle'>8A</text><text class='c-yazi' x='17' y='47' font-size='13' text-anchor='middle'>1.</text><rect class='c-cizgi' x='36' y='26' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='17' y='79' font-size='13' text-anchor='middle'>2.</text><rect class='c-dolu2' x='36' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='79' font-size='15' text-anchor='middle'>3</text><rect class='c-dolu2' x='70' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='86.5' y='79' font-size='15' text-anchor='middle'>4</text><rect class='c-dolu2' x='112' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='128.5' y='79' font-size='15' text-anchor='middle'>5</text><rect class='c-dolu2' x='146' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='162.5' y='79' font-size='15' text-anchor='middle'>6</text><rect class='c-dolu2' x='180' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='196.5' y='79' font-size='15' text-anchor='middle'>7</text><rect class='c-dolu2' x='214' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='230.5' y='79' font-size='15' text-anchor='middle'>8</text><rect class='c-dolu2' x='248' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='264.5' y='79' font-size='15' text-anchor='middle'>9</text><rect class='c-dolu2' x='282' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='79' font-size='15' text-anchor='middle'>10</text><text class='c-yazi' x='17' y='111' font-size='13' text-anchor='middle'>3.</text><rect class='c-cizgi' x='36' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='70' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='112' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='248' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='160' y='140' font-size='13' text-anchor='middle'>Boyalı sıra: 2. periyot</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "2. periyotta kaç element vardır?",
+    "sik": [
+     "2",
+     "8",
+     "10"
+    ],
+    "dogru": 1,
+    "neden": [
+     "2 element 1. periyotta var.",
+     null,
+     "10, bu sıranın son atom numarası. Element sayısı değil."
+    ],
+    "evet": "Evet: 3’ten 10’a kadar 8 element."
+   }
+  },
+  {
+   "bolum": "Tabloda yer bulmak",
+   "baslik": "Düşey sütun: grup",
+   "adim": [
+    {
+     "yaz": "Şimdi yukarıdan aşağıya bak. Düşey sütunların her birine **grup** denir.",
+     "sekil": "<svg viewBox='0 0 320 148'><text class='c-yazi' x='52.5' y='18' font-size='13' text-anchor='middle'>1A</text><text class='c-yazi' x='86.5' y='18' font-size='13' text-anchor='middle'>2A</text><text class='c-yazi' x='128.5' y='18' font-size='13' text-anchor='middle'>3A</text><text class='c-yazi' x='162.5' y='18' font-size='13' text-anchor='middle'>4A</text><text class='c-yazi' x='196.5' y='18' font-size='13' text-anchor='middle'>5A</text><text class='c-yazi' x='230.5' y='18' font-size='13' text-anchor='middle'>6A</text><text class='c-yazi' x='264.5' y='18' font-size='13' text-anchor='middle'>7A</text><text class='c-yazi' x='298.5' y='18' font-size='13' text-anchor='middle'>8A</text><text class='c-yazi' x='17' y='47' font-size='13' text-anchor='middle'>1.</text><rect class='c-dolu2' x='36' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='47' font-size='15' text-anchor='middle'>H</text><rect class='c-cizgi' x='282' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='47' font-size='15' text-anchor='middle'>He</text><text class='c-yazi' x='17' y='79' font-size='13' text-anchor='middle'>2.</text><rect class='c-dolu2' x='36' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='79' font-size='15' text-anchor='middle'>Li</text><rect class='c-cizgi' x='70' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='86.5' y='79' font-size='15' text-anchor='middle'>Be</text><rect class='c-cizgi' x='112' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='128.5' y='79' font-size='15' text-anchor='middle'>B</text><rect class='c-cizgi' x='146' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='162.5' y='79' font-size='15' text-anchor='middle'>C</text><rect class='c-cizgi' x='180' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='196.5' y='79' font-size='15' text-anchor='middle'>N</text><rect class='c-cizgi' x='214' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='230.5' y='79' font-size='15' text-anchor='middle'>O</text><rect class='c-cizgi' x='248' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='264.5' y='79' font-size='15' text-anchor='middle'>F</text><rect class='c-cizgi' x='282' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='79' font-size='15' text-anchor='middle'>Ne</text><text class='c-yazi' x='17' y='111' font-size='13' text-anchor='middle'>3.</text><rect class='c-dolu2' x='36' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='111' font-size='15' text-anchor='middle'>Na</text><rect class='c-cizgi' x='70' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='86.5' y='111' font-size='15' text-anchor='middle'>Mg</text><rect class='c-cizgi' x='112' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='128.5' y='111' font-size='15' text-anchor='middle'>Al</text><rect class='c-cizgi' x='146' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='162.5' y='111' font-size='15' text-anchor='middle'>Si</text><rect class='c-cizgi' x='180' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='196.5' y='111' font-size='15' text-anchor='middle'>P</text><rect class='c-cizgi' x='214' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='230.5' y='111' font-size='15' text-anchor='middle'>S</text><rect class='c-cizgi' x='248' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='264.5' y='111' font-size='15' text-anchor='middle'>Cl</text><rect class='c-cizgi' x='282' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='111' font-size='15' text-anchor='middle'>Ar</text><text class='c-yazi' x='160' y='140' font-size='13' text-anchor='middle'>Boyalı sütun: 1A grubu</text></svg>"
+    },
+    {
+     "yaz": "Tabloda toplam **18** grup var. Bunların 8’i **A grubu**, 10’u **B grubu** diye anılır."
+    },
+    {
+     "yaz": "A gruplarını 1A, 2A … 8A diye okuruz. Soldaki iki sütun 1A ve 2A, sağdaki altı sütun 3A’dan 8A’ya gider."
+    },
+    {
+     "yaz": "B grupları ortadadır ve 4. periyotta başlar. Demir, bakır, altın oradadır. Şekillerimizde yer kazanmak için onları çizmiyoruz."
+    },
+    {
+     "yaz": "Bazı kitaplarda sütunlar 1’den 18’e numaralanır. O zaman 3A 13. grup, 8A 18. grup olur."
+    },
+    {
+     "yaz": "Akılda tut:",
+     "satir": [
+      "yatay: periyot",
+      "düşey: grup"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Li, Na ve H alt alta duruyor. Bu üçü için ne söylenir?",
+    "sik": [
+     "Aynı periyottalar",
+     "Aynı gruptalar",
+     "Atom numaraları aynı"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Periyot yatay sıradır. Bunlar alt alta.",
+     null,
+     "İki farklı elementin atom numarası aynı olmaz."
+    ],
+    "evet": "Evet: düşey sütun gruptur."
+   },
+   "yine": [
+    {
+     "yaz": "**P**eriyot **p**encere önündeki raf gibi yan yana uzanır. **G**rup ise yukarıdan aşağı akan **g**ider borusu gibi iner.",
+     "sekil": "<svg viewBox='0 0 320 148'><text class='c-yazi' x='52.5' y='18' font-size='13' text-anchor='middle'>1A</text><text class='c-yazi' x='86.5' y='18' font-size='13' text-anchor='middle'>2A</text><text class='c-yazi' x='128.5' y='18' font-size='13' text-anchor='middle'>3A</text><text class='c-yazi' x='162.5' y='18' font-size='13' text-anchor='middle'>4A</text><text class='c-yazi' x='196.5' y='18' font-size='13' text-anchor='middle'>5A</text><text class='c-yazi' x='230.5' y='18' font-size='13' text-anchor='middle'>6A</text><text class='c-yazi' x='264.5' y='18' font-size='13' text-anchor='middle'>7A</text><text class='c-yazi' x='298.5' y='18' font-size='13' text-anchor='middle'>8A</text><text class='c-yazi' x='17' y='47' font-size='13' text-anchor='middle'>1.</text><rect class='c-cizgi' x='36' y='26' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='17' y='79' font-size='13' text-anchor='middle'>2.</text><rect class='c-cizgi' x='36' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='70' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='112' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='58' width='33' height='31' rx='2'/><rect class='c-dolu2' x='248' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='264.5' y='79' font-size='15' text-anchor='middle'>F</text><rect class='c-cizgi' x='282' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='17' y='111' font-size='13' text-anchor='middle'>3.</text><rect class='c-cizgi' x='36' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='70' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='112' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='90' width='33' height='31' rx='2'/><rect class='c-dolu2' x='248' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='264.5' y='111' font-size='15' text-anchor='middle'>Cl</text><rect class='c-cizgi' x='282' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='160' y='140' font-size='13' text-anchor='middle'>F ve Cl alt alta: aynı grup</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Na ve Mg yan yana duruyor. Bu ikisi için ne söylenir?",
+    "sik": [
+     "Aynı gruptalar",
+     "İkisi de 1A’da",
+     "Aynı periyottalar"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Grup düşey sütundur. Bunlar yan yana.",
+     "Na 1A’da, Mg bir sağında.",
+     null
+    ],
+    "evet": "Evet: yan yana olanlar aynı periyottadır."
+   }
+  },
+  {
+   "bolum": "Tabloda yer bulmak",
+   "baslik": "Adres yazmak: periyot ve grup",
+   "adim": [
+    {
+     "yaz": "Bir elementin yeri iki bilgiyle bulunur: kaçıncı **satır**, hangi **sütun**. Sinemadaki sıra ve koltuk gibi."
+    },
+    {
+     "yaz": "Silisyuma (Si) bakalım. Soldaki sayı satırı, üstteki yazı sütunu söylüyor.",
+     "sekil": "<svg viewBox='0 0 320 126'><text class='c-yazi' x='52.5' y='18' font-size='13' text-anchor='middle'>1A</text><text class='c-yazi' x='86.5' y='18' font-size='13' text-anchor='middle'>2A</text><text class='c-yazi' x='128.5' y='18' font-size='13' text-anchor='middle'>3A</text><text class='c-yazi' x='162.5' y='18' font-size='13' text-anchor='middle'>4A</text><text class='c-yazi' x='196.5' y='18' font-size='13' text-anchor='middle'>5A</text><text class='c-yazi' x='230.5' y='18' font-size='13' text-anchor='middle'>6A</text><text class='c-yazi' x='264.5' y='18' font-size='13' text-anchor='middle'>7A</text><text class='c-yazi' x='298.5' y='18' font-size='13' text-anchor='middle'>8A</text><text class='c-yazi' x='17' y='47' font-size='13' text-anchor='middle'>1.</text><rect class='c-cizgi' x='36' y='26' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='17' y='79' font-size='13' text-anchor='middle'>2.</text><rect class='c-cizgi' x='36' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='70' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='112' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='248' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='17' y='111' font-size='13' text-anchor='middle'>3.</text><rect class='c-cizgi' x='36' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='70' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='112' y='90' width='33' height='31' rx='2'/><rect class='c-dolu2' x='146' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='162.5' y='111' font-size='15' text-anchor='middle'>Si</text><rect class='c-cizgi' x='180' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='248' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='90' width='33' height='31' rx='2'/></svg>"
+    },
+    {
+     "yaz": "Adresi birlikte yazalım.",
+     "satir": [
+      "soldan oku: 3. satır",
+      "yukarıdan oku: 4A",
+      "Si: 3. periyot, 4A grubu"
+     ]
+    },
+    {
+     "yaz": "Tersinden: 2. periyot 6A’da kim var?",
+     "satir": [
+      "2. satıra git: Li Be B C N O F Ne",
+      "6A sütunuyla kesiştir",
+      "cevap: O (oksijen)"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Boyalı elementin adresi hangisidir?",
+    "sik": [
+     "5. periyot, 2A",
+     "3. periyot, 5A",
+     "2. periyot, 5A"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Satır ile sütun yer değiştirmiş. Önce soldaki sayıyı oku.",
+     "Satır numarasına yeniden bak: üstten kaçıncı?",
+     null
+    ],
+    "evet": "Evet: 2. satır, 5A sütunu. Bu azottur.",
+    "sekil": "<svg viewBox='0 0 320 126'><text class='c-yazi' x='52.5' y='18' font-size='13' text-anchor='middle'>1A</text><text class='c-yazi' x='86.5' y='18' font-size='13' text-anchor='middle'>2A</text><text class='c-yazi' x='128.5' y='18' font-size='13' text-anchor='middle'>3A</text><text class='c-yazi' x='162.5' y='18' font-size='13' text-anchor='middle'>4A</text><text class='c-yazi' x='196.5' y='18' font-size='13' text-anchor='middle'>5A</text><text class='c-yazi' x='230.5' y='18' font-size='13' text-anchor='middle'>6A</text><text class='c-yazi' x='264.5' y='18' font-size='13' text-anchor='middle'>7A</text><text class='c-yazi' x='298.5' y='18' font-size='13' text-anchor='middle'>8A</text><text class='c-yazi' x='17' y='47' font-size='13' text-anchor='middle'>1.</text><rect class='c-cizgi' x='36' y='26' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='17' y='79' font-size='13' text-anchor='middle'>2.</text><rect class='c-cizgi' x='36' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='70' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='112' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='58' width='33' height='31' rx='2'/><rect class='c-dolu2' x='180' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='196.5' y='79' font-size='15' text-anchor='middle'>N</text><rect class='c-cizgi' x='214' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='248' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='17' y='111' font-size='13' text-anchor='middle'>3.</text><rect class='c-cizgi' x='36' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='70' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='112' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='248' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='90' width='33' height='31' rx='2'/></svg>"
+   },
+   "yine": [
+    {
+     "yaz": "Bir parmağını satırda sağa, öbürünü sütunda aşağı kaydır. İki parmağın buluştuğu kutu cevaptır.",
+     "sekil": "<svg viewBox='0 0 320 148'><text class='c-yazi' x='52.5' y='18' font-size='13' text-anchor='middle'>1A</text><text class='c-yazi' x='86.5' y='18' font-size='13' text-anchor='middle'>2A</text><text class='c-yazi' x='128.5' y='18' font-size='13' text-anchor='middle'>3A</text><text class='c-yazi' x='162.5' y='18' font-size='13' text-anchor='middle'>4A</text><text class='c-yazi' x='196.5' y='18' font-size='13' text-anchor='middle'>5A</text><text class='c-yazi' x='230.5' y='18' font-size='13' text-anchor='middle'>6A</text><text class='c-yazi' x='264.5' y='18' font-size='13' text-anchor='middle'>7A</text><text class='c-yazi' x='298.5' y='18' font-size='13' text-anchor='middle'>8A</text><text class='c-yazi' x='17' y='47' font-size='13' text-anchor='middle'>1.</text><rect class='c-cizgi' x='36' y='26' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='17' y='79' font-size='13' text-anchor='middle'>2.</text><rect class='c-cizgi' x='36' y='58' width='33' height='31' rx='2'/><rect class='c-dolu' x='70' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='112' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='248' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='17' y='111' font-size='13' text-anchor='middle'>3.</text><rect class='c-dolu' x='36' y='90' width='33' height='31' rx='2'/><rect class='c-dolu2' x='70' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='86.5' y='111' font-size='15' text-anchor='middle'>Mg</text><rect class='c-cizgi' x='112' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='248' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='160' y='140' font-size='13' text-anchor='middle'>Mg: 3. periyot, 2A</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Boyalı elementin adresi hangisidir?",
+    "sik": [
+     "3. periyot, 7A",
+     "7. periyot, 3A",
+     "2. periyot, 7A"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Satır ile sütun yer değiştirmiş.",
+     "Satırı yeniden say, bir alttakinde."
+    ],
+    "evet": "Evet: bu klordur.",
+    "sekil": "<svg viewBox='0 0 320 126'><text class='c-yazi' x='52.5' y='18' font-size='13' text-anchor='middle'>1A</text><text class='c-yazi' x='86.5' y='18' font-size='13' text-anchor='middle'>2A</text><text class='c-yazi' x='128.5' y='18' font-size='13' text-anchor='middle'>3A</text><text class='c-yazi' x='162.5' y='18' font-size='13' text-anchor='middle'>4A</text><text class='c-yazi' x='196.5' y='18' font-size='13' text-anchor='middle'>5A</text><text class='c-yazi' x='230.5' y='18' font-size='13' text-anchor='middle'>6A</text><text class='c-yazi' x='264.5' y='18' font-size='13' text-anchor='middle'>7A</text><text class='c-yazi' x='298.5' y='18' font-size='13' text-anchor='middle'>8A</text><text class='c-yazi' x='17' y='47' font-size='13' text-anchor='middle'>1.</text><rect class='c-cizgi' x='36' y='26' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='17' y='79' font-size='13' text-anchor='middle'>2.</text><rect class='c-cizgi' x='36' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='70' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='112' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='248' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='17' y='111' font-size='13' text-anchor='middle'>3.</text><rect class='c-cizgi' x='36' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='70' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='112' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='90' width='33' height='31' rx='2'/><rect class='c-dolu2' x='248' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='264.5' y='111' font-size='15' text-anchor='middle'>Cl</text><rect class='c-cizgi' x='282' y='90' width='33' height='31' rx='2'/></svg>"
+   }
+  },
+  {
+   "bolum": "Tabloda yer bulmak",
+   "baslik": "Atom numarasından yer bulmak",
+   "adim": [
+    {
+     "yaz": "Elimizde yalnız numara varsa tabloyu kendimiz doldururuz. Aklında satır sonları kalsın: **2, 10, 18**."
+    },
+    {
+     "yaz": "1. satır 2’de, 2. satır 10’da, 3. satır 18’de biter. Hepsi 8A sütunundadır.",
+     "sekil": "<svg viewBox='0 0 320 126'><text class='c-yazi' x='52.5' y='18' font-size='13' text-anchor='middle'>1A</text><text class='c-yazi' x='86.5' y='18' font-size='13' text-anchor='middle'>2A</text><text class='c-yazi' x='128.5' y='18' font-size='13' text-anchor='middle'>3A</text><text class='c-yazi' x='162.5' y='18' font-size='13' text-anchor='middle'>4A</text><text class='c-yazi' x='196.5' y='18' font-size='13' text-anchor='middle'>5A</text><text class='c-yazi' x='230.5' y='18' font-size='13' text-anchor='middle'>6A</text><text class='c-yazi' x='264.5' y='18' font-size='13' text-anchor='middle'>7A</text><text class='c-yazi' x='298.5' y='18' font-size='13' text-anchor='middle'>8A</text><text class='c-yazi' x='17' y='47' font-size='13' text-anchor='middle'>1.</text><rect class='c-cizgi' x='36' y='26' width='33' height='31' rx='2'/><rect class='c-dolu2' x='282' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='47' font-size='15' text-anchor='middle'>2</text><text class='c-yazi' x='17' y='79' font-size='13' text-anchor='middle'>2.</text><rect class='c-cizgi' x='36' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='70' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='112' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='248' y='58' width='33' height='31' rx='2'/><rect class='c-dolu2' x='282' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='79' font-size='15' text-anchor='middle'>10</text><text class='c-yazi' x='17' y='111' font-size='13' text-anchor='middle'>3.</text><rect class='c-cizgi' x='36' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='70' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='112' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='248' y='90' width='33' height='31' rx='2'/><rect class='c-dolu2' x='282' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='111' font-size='15' text-anchor='middle'>18</text></svg>"
+    },
+    {
+     "yaz": "Atom numarası 15 nerede?",
+     "satir": [
+      "15, 10’dan büyük, 18’den küçük: 3. satır",
+      "3. satır 11 ile başlar",
+      "11, 12, 13, 14, 15: beşinci",
+      "3. periyot, 5A"
+     ]
+    },
+    {
+     "yaz": "1. satır farklıdır: 1 numara (H) 1A’da, 2 numara (He) **8A**’da durur. Helyumu 2A’ya koyma."
+    },
+    {
+     "yaz": "Bu sayma yolu ilk 20 element için geçerlidir. Sonra araya B grupları girer."
+    }
+   ],
+   "soru": {
+    "kok": "Atom numarası 9 olan element nerededir?",
+    "sik": [
+     "2. periyot, 7A",
+     "2. periyot, 9A",
+     "3. periyot, 1A"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "9 atom numarasıdır. 3’ten başlayarak say: 3, 4, 5…",
+     "3. satır 11 ile başlar, 9 ondan önce."
+    ],
+    "evet": "Evet: 3’ten 9’a kadar sayınca yedinci."
+   },
+   "yine": [
+    {
+     "yaz": "Çıkarma da olur. Numaradan önceki satırın sonunu çıkar.",
+     "satir": [
+      "13 numara: önceki satır 10’da bitti",
+      "13 − 10 = 3",
+      "3. periyot, 3A"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Atom numarası 16 olan element nerededir?",
+    "sik": [
+     "2. periyot, 6A",
+     "3. periyot, 6A",
+     "3. periyot, 8A"
+    ],
+    "dogru": 1,
+    "neden": [
+     "2. satır 10’da bitti, 16 bir alt satırda.",
+     null,
+     "16 − 10 kaç eder, hesapla."
+    ],
+    "evet": "Evet: 16 − 10 = 6. Bu kükürttür."
+   }
+  },
+  {
+   "bolum": "Tabloda yer bulmak",
+   "baslik": "Aynı grup, benzer davranış",
+   "adim": [
+    {
+     "yaz": "Elementleri neden alt alta koyuyoruz? Çünkü aynı gruptakilerin **kimyasal özellikleri** birbirine benzer."
+    },
+    {
+     "yaz": "Kimyasal özellik, bir maddenin başka maddelerle nasıl **tepkimeye girdiğidir**. Örneğin suyla ya da oksijenle ne yaptığıdır."
+    },
+    {
+     "yaz": "Lityum ve sodyum alt altadır; ikisi de suyla tepkime verir. Aynı satırdaki sodyum ile klor ise çok farklıdır.",
+     "sekil": "<svg viewBox='0 0 320 126'><text class='c-yazi' x='52.5' y='18' font-size='13' text-anchor='middle'>1A</text><text class='c-yazi' x='86.5' y='18' font-size='13' text-anchor='middle'>2A</text><text class='c-yazi' x='128.5' y='18' font-size='13' text-anchor='middle'>3A</text><text class='c-yazi' x='162.5' y='18' font-size='13' text-anchor='middle'>4A</text><text class='c-yazi' x='196.5' y='18' font-size='13' text-anchor='middle'>5A</text><text class='c-yazi' x='230.5' y='18' font-size='13' text-anchor='middle'>6A</text><text class='c-yazi' x='264.5' y='18' font-size='13' text-anchor='middle'>7A</text><text class='c-yazi' x='298.5' y='18' font-size='13' text-anchor='middle'>8A</text><text class='c-yazi' x='17' y='47' font-size='13' text-anchor='middle'>1.</text><rect class='c-cizgi' x='36' y='26' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='17' y='79' font-size='13' text-anchor='middle'>2.</text><rect class='c-dolu' x='36' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='79' font-size='15' text-anchor='middle'>Li</text><rect class='c-cizgi' x='70' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='112' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='58' width='33' height='31' rx='2'/><rect class='c-dolu3' x='248' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='264.5' y='79' font-size='15' text-anchor='middle'>F</text><rect class='c-cizgi' x='282' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='17' y='111' font-size='13' text-anchor='middle'>3.</text><rect class='c-dolu' x='36' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='111' font-size='15' text-anchor='middle'>Na</text><rect class='c-cizgi' x='70' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='112' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='90' width='33' height='31' rx='2'/><rect class='c-dolu3' x='248' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='264.5' y='111' font-size='15' text-anchor='middle'>Cl</text><rect class='c-cizgi' x='282' y='90' width='33' height='31' rx='2'/></svg>"
+    },
+    {
+     "yaz": "İstisna: **hidrojen** 1A’dadır ama altındaki metallere benzemez. O bir ametaldir."
+    },
+    {
+     "yaz": "Birlikte: magnezyuma en çok hangisi benzer: Na, Be, Al?",
+     "satir": [
+      "Mg’nin grubu: 2A",
+      "2A’da olan: Be",
+      "cevap: berilyum"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Floru (F) en çok hangisine benzetirsin?",
+    "sik": [
+     "Oksijen (O)",
+     "Neon (Ne)",
+     "Klor (Cl)"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Oksijen florun yanında. Aynı periyot, benzerlik için yetmez.",
+     "Neon florun öbür yanında, o da aynı periyotta.",
+     null
+    ],
+    "evet": "Evet: flor ve klor 7A’da alt alta."
+   },
+   "yine": [
+    {
+     "yaz": "Bir ailenin çocukları gibi: aynı sütun aynı aile. Yandaki komşu ne kadar yakın otursa da aileden değildir.",
+     "sekil": "<svg viewBox='0 0 320 148'><text class='c-yazi' x='52.5' y='18' font-size='13' text-anchor='middle'>1A</text><text class='c-yazi' x='86.5' y='18' font-size='13' text-anchor='middle'>2A</text><text class='c-yazi' x='128.5' y='18' font-size='13' text-anchor='middle'>3A</text><text class='c-yazi' x='162.5' y='18' font-size='13' text-anchor='middle'>4A</text><text class='c-yazi' x='196.5' y='18' font-size='13' text-anchor='middle'>5A</text><text class='c-yazi' x='230.5' y='18' font-size='13' text-anchor='middle'>6A</text><text class='c-yazi' x='264.5' y='18' font-size='13' text-anchor='middle'>7A</text><text class='c-yazi' x='298.5' y='18' font-size='13' text-anchor='middle'>8A</text><text class='c-yazi' x='17' y='47' font-size='13' text-anchor='middle'>1.</text><rect class='c-cizgi' x='36' y='26' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='17' y='79' font-size='13' text-anchor='middle'>2.</text><rect class='c-cizgi' x='36' y='58' width='33' height='31' rx='2'/><rect class='c-dolu2' x='70' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='86.5' y='79' font-size='15' text-anchor='middle'>Be</text><rect class='c-cizgi' x='112' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='248' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='17' y='111' font-size='13' text-anchor='middle'>3.</text><rect class='c-cizgi' x='36' y='90' width='33' height='31' rx='2'/><rect class='c-dolu2' x='70' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='86.5' y='111' font-size='15' text-anchor='middle'>Mg</text><rect class='c-cizgi' x='112' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='128.5' y='111' font-size='15' text-anchor='middle'>Al</text><rect class='c-cizgi' x='146' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='248' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='160' y='140' font-size='13' text-anchor='middle'>Be ile Mg aynı aile; Al komşu</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Oksijene (6A) kimyasal özellikçe en çok hangisi benzer?",
+    "sik": [
+     "Azot (5A)",
+     "Kükürt (6A)",
+     "Neon (8A)"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Azot başka bir sütunda.",
+     null,
+     "Neon başka bir sütunda."
+    ],
+    "evet": "Evet: ikisi de 6A grubunda."
+   }
+  },
+  {
+   "bolum": "Tabloda yer bulmak",
+   "baslik": "Özel adı olan gruplar",
+   "adim": [
+    {
+     "yaz": "Bazı grupların kendi adı var. Dördünü bilmen yeter.",
+     "sekil": "<svg viewBox='0 0 320 162'><rect class='c-dolu' x='25' y='6' width='70' height='30' rx='0'/><text class='c-yazi' x='60' y='26.5' font-size='14' text-anchor='middle'>grup</text><rect class='c-dolu' x='95' y='6' width='200' height='30' rx='0'/><text class='c-yazi' x='195' y='26.5' font-size='14' text-anchor='middle'>adı</text><rect class='c-cizgi' x='25' y='36' width='70' height='30' rx='0'/><text class='c-yazi' x='60' y='56.5' font-size='14' text-anchor='middle'>1A</text><rect class='c-cizgi' x='95' y='36' width='200' height='30' rx='0'/><text class='c-yazi' x='195' y='56.5' font-size='14' text-anchor='middle'>alkali metaller</text><rect class='c-cizgi' x='25' y='66' width='70' height='30' rx='0'/><text class='c-yazi' x='60' y='86.5' font-size='14' text-anchor='middle'>2A</text><rect class='c-cizgi' x='95' y='66' width='200' height='30' rx='0'/><text class='c-yazi' x='195' y='86.5' font-size='14' text-anchor='middle'>toprak alkali metaller</text><rect class='c-cizgi' x='25' y='96' width='70' height='30' rx='0'/><text class='c-yazi' x='60' y='116.5' font-size='14' text-anchor='middle'>7A</text><rect class='c-cizgi' x='95' y='96' width='200' height='30' rx='0'/><text class='c-yazi' x='195' y='116.5' font-size='14' text-anchor='middle'>halojenler</text><rect class='c-cizgi' x='25' y='126' width='70' height='30' rx='0'/><text class='c-yazi' x='60' y='146.5' font-size='14' text-anchor='middle'>8A</text><rect class='c-cizgi' x='95' y='126' width='200' height='30' rx='0'/><text class='c-yazi' x='195' y='146.5' font-size='14' text-anchor='middle'>soy gazlar</text></svg>"
+    },
+    {
+     "yaz": "Hidrojen 1A’dadır ama **alkali metal değildir**, çünkü metal değildir."
+    },
+    {
+     "yaz": "Birlikte: klor hangi adla anılır?",
+     "satir": [
+      "Cl: 3. periyot, 7A",
+      "7A’nın adı: halojenler",
+      "klor bir halojendir"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Sodyum (3. periyot, 1A) hangi adla anılır?",
+    "sik": [
+     "Alkali metal",
+     "Halojen",
+     "Soy gaz"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Halojenler 7A’dadır.",
+     "Soy gazlar en sağda, 8A’dadır."
+    ],
+    "evet": "Evet: 1A’daki metaller alkali metaldir."
+   },
+   "yine": [
+    {
+     "yaz": "Tabloyu bir sokak gibi düşün. Sol başta alkali metaller, sağ başta soy gazlar, onların hemen solunda halojenler oturur.",
+     "sekil": "<svg viewBox='0 0 320 126'><text class='c-yazi' x='52.5' y='18' font-size='13' text-anchor='middle'>1A</text><text class='c-yazi' x='86.5' y='18' font-size='13' text-anchor='middle'>2A</text><text class='c-yazi' x='128.5' y='18' font-size='13' text-anchor='middle'>3A</text><text class='c-yazi' x='162.5' y='18' font-size='13' text-anchor='middle'>4A</text><text class='c-yazi' x='196.5' y='18' font-size='13' text-anchor='middle'>5A</text><text class='c-yazi' x='230.5' y='18' font-size='13' text-anchor='middle'>6A</text><text class='c-yazi' x='264.5' y='18' font-size='13' text-anchor='middle'>7A</text><text class='c-yazi' x='298.5' y='18' font-size='13' text-anchor='middle'>8A</text><text class='c-yazi' x='17' y='47' font-size='13' text-anchor='middle'>1.</text><rect class='c-cizgi' x='36' y='26' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='17' y='79' font-size='13' text-anchor='middle'>2.</text><rect class='c-cizgi' x='36' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='70' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='112' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='248' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='17' y='111' font-size='13' text-anchor='middle'>3.</text><rect class='c-dolu' x='36' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='111' font-size='15' text-anchor='middle'>Na</text><rect class='c-dolu' x='70' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='86.5' y='111' font-size='15' text-anchor='middle'>Mg</text><rect class='c-cizgi' x='112' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='90' width='33' height='31' rx='2'/><rect class='c-dolu3' x='248' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='264.5' y='111' font-size='15' text-anchor='middle'>Cl</text><rect class='c-dolu3' x='282' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='111' font-size='15' text-anchor='middle'>Ar</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Halojenler hangi gruptadır?",
+    "sik": [
+     "1A",
+     "8A",
+     "7A"
+    ],
+    "dogru": 2,
+    "neden": [
+     "1A alkali metallerin yeridir.",
+     "8A soy gazların yeridir.",
+     null
+    ],
+    "evet": "Evet: flor ve klor 7A’dadır."
+   }
+  },
+  {
+   "bolum": "Element sınıfları",
+   "baslik": "Metaller",
+   "adim": [
+    {
+     "yaz": "Tencere, çatal, elektrik kablosunun içi… Hepsi **metal**. Neden metal seçildiğine bakalım."
+    },
+    {
+     "yaz": "Metaller **parlaktır**. Isıyı ve elektriği **iyi iletir**. Tencere bu yüzden çabuk ısınır, kablo akımı bu yüzden taşır.",
+     "sekil": "<svg viewBox='0 0 320 152'><line class='c-cizgi' x1='60' y1='30' x2='130' y2='30'/><line class='c-cizgi' x1='190' y1='30' x2='260' y2='30'/><line class='c-cizgi' x1='260' y1='30' x2='260' y2='62'/><line class='c-cizgi' x1='260' y1='98' x2='260' y2='120'/><line class='c-cizgi' x1='60' y1='30' x2='60' y2='60'/><line class='c-cizgi' x1='60' y1='90' x2='60' y2='120'/><line class='c-cizgi' x1='60' y1='120' x2='260' y2='120'/><rect class='c-dolu2' x='46' y='60' width='28' height='30' rx='2'/><text class='c-yazi' x='86' y='80' font-size='13' text-anchor='start'>pil</text><circle class='c-dolu2' cx='260' cy='80' r='18'/><line class='c-ince' x1='248' y1='68' x2='272' y2='92'/><line class='c-ince' x1='272' y1='68' x2='248' y2='92'/><text class='c-yazi' x='234' y='84' font-size='13' text-anchor='end'>ampul</text><rect class='c-dolu' x='130' y='20' width='60' height='20' rx='2'/><text class='c-yazi' x='160' y='60' font-size='13' text-anchor='middle'>bakır çubuk</text><text class='c-yazi' x='160' y='144' font-size='13' text-anchor='middle'>Metal çubuk akımı iletti, ampul yandı.</text></svg>"
+    },
+    {
+     "yaz": "Vurunca ufalanmaz, şekil alır. **Tel** ve **levha** hâline gelir. Folyo, ince levha olmuş alüminyumdur."
+    },
+    {
+     "yaz": "Oda sıcaklığında **katıdırlar**. Tek ünlü istisna **cıvadır**; o sıvıdır ama yine metaldir."
+    },
+    {
+     "yaz": "Metalin karnesi:",
+     "satir": [
+      "parlak",
+      "ısıyı ve elektriği iyi iletir",
+      "tel ve levha olur",
+      "cıva dışında katı"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Hangisi metallerin özelliğidir?",
+    "sik": [
+     "Vurunca toz olur",
+     "Yüzeyi mattır",
+     "Tel hâline getirilebilir"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Toz olan, kırılgan maddelerdir. Metal şekil alır.",
+     "Mat, parlamayan demektir. Metaller parlaktır.",
+     null
+    ],
+    "evet": "Evet: bakır tel buna örnek."
+   },
+   "yine": [
+    {
+     "yaz": "Evde üç metal eşyaya bak: kaşık, anahtar, folyo. Hepsi parlak. Kaşığı sıcak çorbada bırakınca sapı ısınır; ısıyı iletir.",
+     "sekil": "<svg viewBox='0 0 320 128'><line class='c-cizgi' x1='60' y1='30' x2='130' y2='30'/><line class='c-cizgi' x1='190' y1='30' x2='260' y2='30'/><line class='c-cizgi' x1='260' y1='30' x2='260' y2='62'/><line class='c-cizgi' x1='260' y1='98' x2='260' y2='120'/><line class='c-cizgi' x1='60' y1='30' x2='60' y2='60'/><line class='c-cizgi' x1='60' y1='90' x2='60' y2='120'/><line class='c-cizgi' x1='60' y1='120' x2='260' y2='120'/><rect class='c-dolu2' x='46' y='60' width='28' height='30' rx='2'/><text class='c-yazi' x='86' y='80' font-size='13' text-anchor='start'>pil</text><circle class='c-dolu2' cx='260' cy='80' r='18'/><line class='c-ince' x1='248' y1='68' x2='272' y2='92'/><line class='c-ince' x1='272' y1='68' x2='248' y2='92'/><text class='c-yazi' x='234' y='84' font-size='13' text-anchor='end'>ampul</text><rect class='c-dolu' x='130' y='20' width='60' height='20' rx='2'/><text class='c-yazi' x='160' y='60' font-size='13' text-anchor='middle'>demir çubuk</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Oda sıcaklığında sıvı olan metal hangisidir?",
+    "sik": [
+     "Cıva",
+     "Demir",
+     "Alüminyum"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Demir oda sıcaklığında katıdır.",
+     "Alüminyum oda sıcaklığında katıdır."
+    ],
+    "evet": "Evet: cıva sıvı bir metaldir."
+   }
+  },
+  {
+   "bolum": "Element sınıfları",
+   "baslik": "Ametaller",
+   "adim": [
+    {
+     "yaz": "Şimdi kükürt parçasına bakalım: sarı, mat. Çekiçle vurunca dağılır. Bu bir **ametal**."
+    },
+    {
+     "yaz": "Ametallerin yüzeyi **mattır**. Isıyı ve elektriği çoğunlukla **iyi iletmez**.",
+     "sekil": "<svg viewBox='0 0 320 152'><line class='c-cizgi' x1='60' y1='30' x2='130' y2='30'/><line class='c-cizgi' x1='190' y1='30' x2='260' y2='30'/><line class='c-cizgi' x1='260' y1='30' x2='260' y2='62'/><line class='c-cizgi' x1='260' y1='98' x2='260' y2='120'/><line class='c-cizgi' x1='60' y1='30' x2='60' y2='60'/><line class='c-cizgi' x1='60' y1='90' x2='60' y2='120'/><line class='c-cizgi' x1='60' y1='120' x2='260' y2='120'/><rect class='c-dolu2' x='46' y='60' width='28' height='30' rx='2'/><text class='c-yazi' x='86' y='80' font-size='13' text-anchor='start'>pil</text><circle class='c-cizgi' cx='260' cy='80' r='18'/><line class='c-ince' x1='248' y1='68' x2='272' y2='92'/><line class='c-ince' x1='272' y1='68' x2='248' y2='92'/><text class='c-yazi' x='234' y='84' font-size='13' text-anchor='end'>ampul</text><rect class='c-dolu' x='130' y='20' width='60' height='20' rx='2'/><text class='c-yazi' x='160' y='60' font-size='13' text-anchor='middle'>kükürt çubuk</text><text class='c-yazi' x='160' y='144' font-size='13' text-anchor='middle'>Ametal çubuk akımı iletmedi, ampul yanmadı.</text></svg>"
+    },
+    {
+     "yaz": "Katı olanları **kırılgandır**, tel ve levha yapılamaz."
+    },
+    {
+     "yaz": "Oda sıcaklığında katı, sıvı ya da gaz olabilirler: karbon katı, **brom sıvı**, oksijen gaz."
+    },
+    {
+     "yaz": "Bir istisna: karbonun **grafit** hâli (kurşun kalem ucu) ametal olduğu hâlde elektriği iletir."
+    },
+    {
+     "yaz": "Yan yana koyalım.",
+     "satir": [
+      "metal: parlak, iletir, şekil alır",
+      "ametal: mat, iyi iletmez, kırılır"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Mat ve kırılgan, elektriği iletmeyen bir katı büyük olasılıkla nedir?",
+    "sik": [
+     "Metal",
+     "Ametal",
+     "Cıva"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Metal parlaktır ve iletir. Bu ikisinin tersi verilmiş.",
+     null,
+     "Cıva sıvıdır, ayrıca iletir."
+    ],
+    "evet": "Evet: üç özellik de ametali gösteriyor."
+   },
+   "yine": [
+    {
+     "yaz": "Metalin özelliklerini yaz, her birinin tersini yanına koy: karşına ametal çıkar.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='40' y='6' width='120' height='30' rx='0'/><text class='c-yazi' x='100' y='26.5' font-size='14' text-anchor='middle'>metal</text><rect class='c-dolu' x='160' y='6' width='120' height='30' rx='0'/><text class='c-yazi' x='220' y='26.5' font-size='14' text-anchor='middle'>ametal</text><rect class='c-cizgi' x='40' y='36' width='120' height='30' rx='0'/><text class='c-yazi' x='100' y='56.5' font-size='14' text-anchor='middle'>parlak</text><rect class='c-cizgi' x='160' y='36' width='120' height='30' rx='0'/><text class='c-yazi' x='220' y='56.5' font-size='14' text-anchor='middle'>mat</text><rect class='c-cizgi' x='40' y='66' width='120' height='30' rx='0'/><text class='c-yazi' x='100' y='86.5' font-size='14' text-anchor='middle'>iyi iletir</text><rect class='c-cizgi' x='160' y='66' width='120' height='30' rx='0'/><text class='c-yazi' x='220' y='86.5' font-size='14' text-anchor='middle'>iyi iletmez</text><rect class='c-cizgi' x='40' y='96' width='120' height='30' rx='0'/><text class='c-yazi' x='100' y='116.5' font-size='14' text-anchor='middle'>şekil alır</text><rect class='c-cizgi' x='160' y='96' width='120' height='30' rx='0'/><text class='c-yazi' x='220' y='116.5' font-size='14' text-anchor='middle'>kırılır</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisi ametaldir?",
+    "sik": [
+     "Demir",
+     "Magnezyum",
+     "Oksijen"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Demir parlak ve iletkendir.",
+     "Magnezyum 2A’da bir metaldir.",
+     null
+    ],
+    "evet": "Evet: oksijen gaz hâlinde bir ametaldir."
+   }
+  },
+  {
+   "bolum": "Element sınıfları",
+   "baslik": "Yarı metaller",
+   "adim": [
+    {
+     "yaz": "Telefonunun içindeki çipler **silisyumdan** yapılır. Silisyum ne tam metal ne tam ametal gibi davranır."
+    },
+    {
+     "yaz": "İki tarafın da özelliklerini taşıyan bu elementlere **yarı metal** denir. **Bor (B)** ve **silisyum (Si)** en bilinenleridir."
+    },
+    {
+     "yaz": "Elektriği metallerden **kötü**, ametallerden **iyi** iletirler.",
+     "sekil": "<svg viewBox='0 0 320 76'><rect class='c-dolu' x='10' y='8' width='94' height='36' rx='5'/><text class='c-yazi' x='57' y='31' font-size='14' text-anchor='middle'>metal</text><rect class='c-dolu2' x='113' y='8' width='94' height='36' rx='5'/><text class='c-yazi' x='160' y='31' font-size='14' text-anchor='middle'>yarı metal</text><rect class='c-dolu3' x='216' y='8' width='94' height='36' rx='5'/><text class='c-yazi' x='263' y='31' font-size='14' text-anchor='middle'>ametal</text><text class='c-yazi' x='160' y='66' font-size='13' text-anchor='middle'>elektrik iletimi: iyi → orta → kötü</text></svg>"
+    },
+    {
+     "yaz": "Parlak ya da mat olabilirler. Bu yüzden yalnız görünüşe bakıp karar verme, iletkenliğe de bak."
+    },
+    {
+     "yaz": "Birlikte: bir çubukla ampul çok sönük yandı.",
+     "satir": [
+      "bakırla: parlak yandı",
+      "kükürtle: hiç yanmadı",
+      "bununla: ikisinin arası",
+      "çubuk yarı metal olabilir"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Yarı metallerin elektrik iletimi nasıldır?",
+    "sik": [
+     "Metallerden iyi",
+     "Metal ile ametal arasında",
+     "Ametallerden kötü"
+    ],
+    "dogru": 1,
+    "neden": [
+     "En iyi iletenler metallerdir.",
+     null,
+     "Ametaller çoğunlukla hiç iyi iletmez, yarı metal onlardan iyidir."
+    ],
+    "evet": "Evet: ortada dururlar."
+   },
+   "yine": [
+    {
+     "yaz": "Ilık su gibi: ne sıcak ne soğuk. Yarı metal de iki uçtan birer parça taşır.",
+     "sekil": "<svg viewBox='0 0 320 76'><rect class='c-dolu' x='10' y='8' width='94' height='36' rx='5'/><text class='c-yazi' x='57' y='31' font-size='14' text-anchor='middle'>metal</text><rect class='c-dolu2' x='113' y='8' width='94' height='36' rx='5'/><text class='c-yazi' x='160' y='31' font-size='14' text-anchor='middle'>yarı metal</text><rect class='c-dolu3' x='216' y='8' width='94' height='36' rx='5'/><text class='c-yazi' x='263' y='31' font-size='14' text-anchor='middle'>ametal</text><text class='c-yazi' x='160' y='66' font-size='13' text-anchor='middle'>elektrik iletimi: iyi → orta → kötü</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisi yarı metaldir?",
+    "sik": [
+     "Silisyum",
+     "Sodyum",
+     "Klor"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Sodyum 1A’da bir metaldir.",
+     "Klor 7A’da bir ametaldir."
+    ],
+    "evet": "Evet: silisyum çiplerde ve güneş panellerinde kullanılır."
+   }
+  },
+  {
+   "bolum": "Element sınıfları",
+   "baslik": "Soy gazlar",
+   "adim": [
+    {
+     "yaz": "Uçan balonlara **helyum** konur. Helyum yanmaz; başka maddelerle neredeyse hiç işi olmaz."
+    },
+    {
+     "yaz": "8A grubundaki bu elementlere **soy gaz** denir: helyum (He), neon (Ne), argon (Ar) ve altındakiler.",
+     "sekil": "<svg viewBox='0 0 320 148'><text class='c-yazi' x='52.5' y='18' font-size='13' text-anchor='middle'>1A</text><text class='c-yazi' x='86.5' y='18' font-size='13' text-anchor='middle'>2A</text><text class='c-yazi' x='128.5' y='18' font-size='13' text-anchor='middle'>3A</text><text class='c-yazi' x='162.5' y='18' font-size='13' text-anchor='middle'>4A</text><text class='c-yazi' x='196.5' y='18' font-size='13' text-anchor='middle'>5A</text><text class='c-yazi' x='230.5' y='18' font-size='13' text-anchor='middle'>6A</text><text class='c-yazi' x='264.5' y='18' font-size='13' text-anchor='middle'>7A</text><text class='c-yazi' x='298.5' y='18' font-size='13' text-anchor='middle'>8A</text><text class='c-yazi' x='17' y='47' font-size='13' text-anchor='middle'>1.</text><rect class='c-cizgi' x='36' y='26' width='33' height='31' rx='2'/><rect class='c-dolu3' x='282' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='47' font-size='15' text-anchor='middle'>He</text><text class='c-yazi' x='17' y='79' font-size='13' text-anchor='middle'>2.</text><rect class='c-cizgi' x='36' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='70' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='112' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='248' y='58' width='33' height='31' rx='2'/><rect class='c-dolu3' x='282' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='79' font-size='15' text-anchor='middle'>Ne</text><text class='c-yazi' x='17' y='111' font-size='13' text-anchor='middle'>3.</text><rect class='c-cizgi' x='36' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='70' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='112' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='248' y='90' width='33' height='31' rx='2'/><rect class='c-dolu3' x='282' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='111' font-size='15' text-anchor='middle'>Ar</text><text class='c-yazi' x='160' y='140' font-size='13' text-anchor='middle'>Soy gazlar: 8A</text></svg>"
+    },
+    {
+     "yaz": "Hepsi oda sıcaklığında **gazdır**. Tepkimeye girme istekleri yok denecek kadar **azdır**; buna **kararlı** olmak denir."
+    },
+    {
+     "yaz": "Bu yüzden ampulün içine argon konur: sıcak tel, oksijen olmadığı için yanıp kopmaz."
+    },
+    {
+     "yaz": "Soy gazlar, genel olarak ametaller arasında sayılır. Sınavda “ametal” ve “soy gaz” ayrı verilirse en özel adı seç."
+    },
+    {
+     "yaz": "Birlikte: neon (Ne) kimlerle benzer davranır?",
+     "satir": [
+      "Ne: 8A",
+      "8A’dakiler: He, Ar",
+      "üçü de kararlı gaz"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Soy gazların en belirgin özelliği nedir?",
+    "sik": [
+     "Elektriği çok iyi iletmeleri",
+     "Oda sıcaklığında katı olmaları",
+     "Kolay kolay tepkimeye girmemeleri"
+    ],
+    "dogru": 2,
+    "neden": [
+     "İyi iletenler metallerdir.",
+     "Adı üstünde, hepsi gazdır.",
+     null
+    ],
+    "evet": "Evet: kararlı oldukları için."
+   },
+   "yine": [
+    {
+     "yaz": "Kalabalık bir odada kimseyle konuşmayan birini düşün. Soy gaz atomları da çoğunlukla tek başına durur.",
+     "sekil": "<svg viewBox='0 0 320 126'><text class='c-yazi' x='52.5' y='18' font-size='13' text-anchor='middle'>1A</text><text class='c-yazi' x='86.5' y='18' font-size='13' text-anchor='middle'>2A</text><text class='c-yazi' x='128.5' y='18' font-size='13' text-anchor='middle'>3A</text><text class='c-yazi' x='162.5' y='18' font-size='13' text-anchor='middle'>4A</text><text class='c-yazi' x='196.5' y='18' font-size='13' text-anchor='middle'>5A</text><text class='c-yazi' x='230.5' y='18' font-size='13' text-anchor='middle'>6A</text><text class='c-yazi' x='264.5' y='18' font-size='13' text-anchor='middle'>7A</text><text class='c-yazi' x='298.5' y='18' font-size='13' text-anchor='middle'>8A</text><text class='c-yazi' x='17' y='47' font-size='13' text-anchor='middle'>1.</text><rect class='c-cizgi' x='36' y='26' width='33' height='31' rx='2'/><rect class='c-dolu3' x='282' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='47' font-size='15' text-anchor='middle'>He</text><text class='c-yazi' x='17' y='79' font-size='13' text-anchor='middle'>2.</text><rect class='c-cizgi' x='36' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='70' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='112' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='248' y='58' width='33' height='31' rx='2'/><rect class='c-dolu3' x='282' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='79' font-size='15' text-anchor='middle'>Ne</text><text class='c-yazi' x='17' y='111' font-size='13' text-anchor='middle'>3.</text><rect class='c-cizgi' x='36' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='70' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='112' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='248' y='90' width='33' height='31' rx='2'/><rect class='c-dolu3' x='282' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='111' font-size='15' text-anchor='middle'>Ar</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisi soy gazdır?",
+    "sik": [
+     "Oksijen",
+     "Argon",
+     "Hidrojen"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Oksijen 6A’dadır, maddeleri yakar.",
+     null,
+     "Hidrojen 1A’dadır ve yanar."
+    ],
+    "evet": "Evet: argon 8A’dadır."
+   }
+  },
+  {
+   "bolum": "Element sınıfları",
+   "baslik": "Sınıflar tabloda nerede?",
+   "adim": [
+    {
+     "yaz": "Metaller tablonun **sol** ve orta kısmında, ametaller **sağında** durur. Yarı metaller ikisinin **arasındadır**.",
+     "sekil": "<svg viewBox='0 0 320 148'><text class='c-yazi' x='52.5' y='18' font-size='13' text-anchor='middle'>1A</text><text class='c-yazi' x='86.5' y='18' font-size='13' text-anchor='middle'>2A</text><text class='c-yazi' x='128.5' y='18' font-size='13' text-anchor='middle'>3A</text><text class='c-yazi' x='162.5' y='18' font-size='13' text-anchor='middle'>4A</text><text class='c-yazi' x='196.5' y='18' font-size='13' text-anchor='middle'>5A</text><text class='c-yazi' x='230.5' y='18' font-size='13' text-anchor='middle'>6A</text><text class='c-yazi' x='264.5' y='18' font-size='13' text-anchor='middle'>7A</text><text class='c-yazi' x='298.5' y='18' font-size='13' text-anchor='middle'>8A</text><text class='c-yazi' x='17' y='47' font-size='13' text-anchor='middle'>1.</text><rect class='c-dolu3' x='36' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='47' font-size='15' text-anchor='middle'>H</text><rect class='c-dolu3' x='282' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='47' font-size='15' text-anchor='middle'>He</text><text class='c-yazi' x='17' y='79' font-size='13' text-anchor='middle'>2.</text><rect class='c-dolu' x='36' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='79' font-size='15' text-anchor='middle'>Li</text><rect class='c-dolu' x='70' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='86.5' y='79' font-size='15' text-anchor='middle'>Be</text><rect class='c-dolu2' x='112' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='128.5' y='79' font-size='15' text-anchor='middle'>B</text><rect class='c-dolu3' x='146' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='162.5' y='79' font-size='15' text-anchor='middle'>C</text><rect class='c-dolu3' x='180' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='196.5' y='79' font-size='15' text-anchor='middle'>N</text><rect class='c-dolu3' x='214' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='230.5' y='79' font-size='15' text-anchor='middle'>O</text><rect class='c-dolu3' x='248' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='264.5' y='79' font-size='15' text-anchor='middle'>F</text><rect class='c-dolu3' x='282' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='79' font-size='15' text-anchor='middle'>Ne</text><text class='c-yazi' x='17' y='111' font-size='13' text-anchor='middle'>3.</text><rect class='c-dolu' x='36' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='111' font-size='15' text-anchor='middle'>Na</text><rect class='c-dolu' x='70' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='86.5' y='111' font-size='15' text-anchor='middle'>Mg</text><rect class='c-dolu' x='112' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='128.5' y='111' font-size='15' text-anchor='middle'>Al</text><rect class='c-dolu2' x='146' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='162.5' y='111' font-size='15' text-anchor='middle'>Si</text><rect class='c-dolu3' x='180' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='196.5' y='111' font-size='15' text-anchor='middle'>P</text><rect class='c-dolu3' x='214' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='230.5' y='111' font-size='15' text-anchor='middle'>S</text><rect class='c-dolu3' x='248' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='264.5' y='111' font-size='15' text-anchor='middle'>Cl</text><rect class='c-dolu3' x='282' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='111' font-size='15' text-anchor='middle'>Ar</text><text class='c-yazi' x='160' y='140' font-size='13' text-anchor='middle'>Mavi metal, sarı yarı metal, yeşil ametal</text></svg>"
+    },
+    {
+     "yaz": "Yarı metaller merdiven basamağı gibi iner: önce B (3A), bir altında ve bir sağında Si (4A)."
+    },
+    {
+     "yaz": "Hidrojen solda durur ama **ametaldir**. En çok unutulan istisna budur."
+    },
+    {
+     "yaz": "Aynı grupta farklı sınıflar olabilir: 3A’da bor yarı metal, altındaki alüminyum metaldir."
+    },
+    {
+     "yaz": "Bir periyotta soldan sağa gidince atom numarası artar, metal özelliği **azalır**."
+    },
+    {
+     "yaz": "3. periyodu soldan sağa okuyalım.",
+     "satir": [
+      "Na, Mg, Al: metal",
+      "Si: yarı metal",
+      "P, S, Cl: ametal",
+      "Ar: soy gaz"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Hangisi metaldir?",
+    "sik": [
+     "Hidrojen (1A)",
+     "Alüminyum (3A)",
+     "Bor (3A)"
+    ],
+    "dogru": 1,
+    "neden": [
+     "1A’da olsa da hidrojen ametaldir.",
+     null,
+     "Bor 3A’nın en üstündedir ve yarı metaldir."
+    ],
+    "evet": "Evet: alüminyum metaldir."
+   },
+   "yine": [
+    {
+     "yaz": "Bir harita gibi düşün: batıda metaller, doğuda ametaller, sınırda yarı metaller. Hidrojen ise batıda duran bir ametal.",
+     "sekil": "<svg viewBox='0 0 320 126'><text class='c-yazi' x='52.5' y='18' font-size='13' text-anchor='middle'>1A</text><text class='c-yazi' x='86.5' y='18' font-size='13' text-anchor='middle'>2A</text><text class='c-yazi' x='128.5' y='18' font-size='13' text-anchor='middle'>3A</text><text class='c-yazi' x='162.5' y='18' font-size='13' text-anchor='middle'>4A</text><text class='c-yazi' x='196.5' y='18' font-size='13' text-anchor='middle'>5A</text><text class='c-yazi' x='230.5' y='18' font-size='13' text-anchor='middle'>6A</text><text class='c-yazi' x='264.5' y='18' font-size='13' text-anchor='middle'>7A</text><text class='c-yazi' x='298.5' y='18' font-size='13' text-anchor='middle'>8A</text><text class='c-yazi' x='17' y='47' font-size='13' text-anchor='middle'>1.</text><rect class='c-dolu3' x='36' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='47' font-size='15' text-anchor='middle'>H</text><rect class='c-dolu3' x='282' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='47' font-size='15' text-anchor='middle'>He</text><text class='c-yazi' x='17' y='79' font-size='13' text-anchor='middle'>2.</text><rect class='c-dolu' x='36' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='79' font-size='15' text-anchor='middle'>Li</text><rect class='c-dolu' x='70' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='86.5' y='79' font-size='15' text-anchor='middle'>Be</text><rect class='c-dolu2' x='112' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='128.5' y='79' font-size='15' text-anchor='middle'>B</text><rect class='c-dolu3' x='146' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='162.5' y='79' font-size='15' text-anchor='middle'>C</text><rect class='c-dolu3' x='180' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='196.5' y='79' font-size='15' text-anchor='middle'>N</text><rect class='c-dolu3' x='214' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='230.5' y='79' font-size='15' text-anchor='middle'>O</text><rect class='c-dolu3' x='248' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='264.5' y='79' font-size='15' text-anchor='middle'>F</text><rect class='c-dolu3' x='282' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='79' font-size='15' text-anchor='middle'>Ne</text><text class='c-yazi' x='17' y='111' font-size='13' text-anchor='middle'>3.</text><rect class='c-dolu' x='36' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='111' font-size='15' text-anchor='middle'>Na</text><rect class='c-dolu' x='70' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='86.5' y='111' font-size='15' text-anchor='middle'>Mg</text><rect class='c-dolu' x='112' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='128.5' y='111' font-size='15' text-anchor='middle'>Al</text><rect class='c-dolu2' x='146' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='162.5' y='111' font-size='15' text-anchor='middle'>Si</text><rect class='c-dolu3' x='180' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='196.5' y='111' font-size='15' text-anchor='middle'>P</text><rect class='c-dolu3' x='214' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='230.5' y='111' font-size='15' text-anchor='middle'>S</text><rect class='c-dolu3' x='248' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='264.5' y='111' font-size='15' text-anchor='middle'>Cl</text><rect class='c-dolu3' x='282' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='111' font-size='15' text-anchor='middle'>Ar</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Tabloda en solda duran ama metal olmayan element hangisidir?",
+    "sik": [
+     "Hidrojen",
+     "Sodyum",
+     "Lityum"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Sodyum 1A’da bir metaldir.",
+     "Lityum 1A’da bir metaldir."
+    ],
+    "evet": "Evet: hidrojen bir ametaldir."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi",
+   "baslik": "Deney sorusu: hangi değişken?",
+   "adim": [
+    {
+     "yaz": "Sınavda element sınıfı çoğu zaman bir deneyle sorulur. Deneyde değişen ve aynı kalan şeylere **değişken** denir."
+    },
+    {
+     "yaz": "Üç çubuk var: bakır, silisyum, kükürt. Hepsini aynı devreye sırayla bağlıyoruz.",
+     "sekil": "<svg viewBox='0 0 320 128'><line class='c-cizgi' x1='60' y1='30' x2='130' y2='30'/><line class='c-cizgi' x1='190' y1='30' x2='260' y2='30'/><line class='c-cizgi' x1='260' y1='30' x2='260' y2='62'/><line class='c-cizgi' x1='260' y1='98' x2='260' y2='120'/><line class='c-cizgi' x1='60' y1='30' x2='60' y2='60'/><line class='c-cizgi' x1='60' y1='90' x2='60' y2='120'/><line class='c-cizgi' x1='60' y1='120' x2='260' y2='120'/><rect class='c-dolu2' x='46' y='60' width='28' height='30' rx='2'/><text class='c-yazi' x='86' y='80' font-size='13' text-anchor='start'>pil</text><circle class='c-dolu2' cx='260' cy='80' r='18'/><line class='c-ince' x1='248' y1='68' x2='272' y2='92'/><line class='c-ince' x1='272' y1='68' x2='248' y2='92'/><text class='c-yazi' x='234' y='84' font-size='13' text-anchor='end'>ampul</text><rect class='c-dolu' x='130' y='20' width='60' height='20' rx='2'/><text class='c-yazi' x='160' y='60' font-size='13' text-anchor='middle'>çubuk</text></svg>"
+    },
+    {
+     "yaz": "**Bağımsız değişken**: bizim bilerek değiştirdiğimiz. Burada çubuğun cinsi."
+    },
+    {
+     "yaz": "**Bağımlı değişken**: buna bağlı olarak değişen, gözlediğimiz sonuç. Burada ampulün parlaklığı."
+    },
+    {
+     "yaz": "**Kontrol edilen değişken**: aynı tuttuğumuz. Burada pil, ampul, çubuğun boyu ve kalınlığı."
+    },
+    {
+     "yaz": "Kendine üç soru sor.",
+     "satir": [
+      "Neyi değiştirdim? bağımsız",
+      "Neye baktım? bağımlı",
+      "Neyi aynı tuttum? kontrol edilen"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Bu deneyde ampulün parlaklığı hangi değişkendir?",
+    "sik": [
+     "Bağımsız",
+     "Bağımlı",
+     "Kontrol edilen"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Parlaklığı biz ayarlamadık, sonuç olarak gördük.",
+     null,
+     "Parlaklık aynı kalmadı, çubuğa göre değişti."
+    ],
+    "evet": "Evet: çubuğa bağlı olarak değişti."
+   },
+   "yine": [
+    {
+     "yaz": "Çaya şeker örneği: şeker miktarını ben değiştiririm, tat ona **bağlı** değişir, çay miktarı aynı kalır.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-cizgi' x='35' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='85' y='26.5' font-size='14' text-anchor='middle'>şeker</text><rect class='c-cizgi' x='135' y='6' width='150' height='30' rx='0'/><text class='c-yazi' x='210' y='26.5' font-size='14' text-anchor='middle'>bağımsız</text><rect class='c-cizgi' x='35' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='85' y='56.5' font-size='14' text-anchor='middle'>tat</text><rect class='c-cizgi' x='135' y='36' width='150' height='30' rx='0'/><text class='c-yazi' x='210' y='56.5' font-size='14' text-anchor='middle'>bağımlı</text><rect class='c-cizgi' x='35' y='66' width='100' height='30' rx='0'/><text class='c-yazi' x='85' y='86.5' font-size='14' text-anchor='middle'>çay</text><rect class='c-cizgi' x='135' y='66' width='150' height='30' rx='0'/><text class='c-yazi' x='210' y='86.5' font-size='14' text-anchor='middle'>kontrol edilen</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Üç metal çubuğun ısınması karşılaştırılıyor, hepsi aynı ateşte. Bağımsız değişken hangisidir?",
+    "sik": [
+     "Ateşin gücü",
+     "Çubuğun ısınması",
+     "Metalin cinsi"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Ateş hepsinde aynı, bu kontrol edilen değişken.",
+     "Isınma gözlenen sonuç, bu bağımlı değişken.",
+     null
+    ],
+    "evet": "Evet: bilerek değiştirilen metalin cinsi."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi",
+   "baslik": "Hepsi birlikte",
+   "adim": [
+    {
+     "yaz": "Şimdi sınavdaki gibi bir soru. Tabloda gerçek semboller yerine X, Y, Z var.",
+     "sekil": "<svg viewBox='0 0 320 126'><text class='c-yazi' x='52.5' y='18' font-size='13' text-anchor='middle'>1A</text><text class='c-yazi' x='86.5' y='18' font-size='13' text-anchor='middle'>2A</text><text class='c-yazi' x='128.5' y='18' font-size='13' text-anchor='middle'>3A</text><text class='c-yazi' x='162.5' y='18' font-size='13' text-anchor='middle'>4A</text><text class='c-yazi' x='196.5' y='18' font-size='13' text-anchor='middle'>5A</text><text class='c-yazi' x='230.5' y='18' font-size='13' text-anchor='middle'>6A</text><text class='c-yazi' x='264.5' y='18' font-size='13' text-anchor='middle'>7A</text><text class='c-yazi' x='298.5' y='18' font-size='13' text-anchor='middle'>8A</text><text class='c-yazi' x='17' y='47' font-size='13' text-anchor='middle'>1.</text><rect class='c-cizgi' x='36' y='26' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='17' y='79' font-size='13' text-anchor='middle'>2.</text><rect class='c-dolu2' x='36' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='79' font-size='15' text-anchor='middle'>X</text><rect class='c-cizgi' x='70' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='112' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='248' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='17' y='111' font-size='13' text-anchor='middle'>3.</text><rect class='c-dolu2' x='36' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='111' font-size='15' text-anchor='middle'>Y</text><rect class='c-cizgi' x='70' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='112' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='248' y='90' width='33' height='31' rx='2'/><rect class='c-dolu2' x='282' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='111' font-size='15' text-anchor='middle'>Z</text></svg>"
+    },
+    {
+     "yaz": "Nereden başlarım? Önce her harfin **adresini** yaz. Sonra **sınıfını** yaz. Cümlelere en son bak."
+    },
+    {
+     "yaz": "Adresler ve sınıflar:",
+     "satir": [
+      "X: 2. periyot, 1A, metal",
+      "Y: 3. periyot, 1A, metal",
+      "Z: 3. periyot, 8A, soy gaz"
+     ]
+    },
+    {
+     "yaz": "“X ile Y kimyasal olarak benzer” doğru mu?",
+     "satir": [
+      "ikisi de 1A",
+      "ikisi de metal",
+      "aynı grup: doğru"
+     ]
+    },
+    {
+     "yaz": "“Y’nin atom numarası Z’den büyüktür” doğru mu?",
+     "satir": [
+      "aynı satırdalar",
+      "sağa gidince numara artar",
+      "Z sağda, Z büyük: yanlış"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Aynı tabloda Y ile Z için hangisi doğrudur?",
+    "sik": [
+     "Aynı periyottadırlar",
+     "Aynı gruptadırlar",
+     "İkisi de metaldir"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Aynı grup, alt alta demek. Bunlar aynı satırda.",
+     "Z 8A’da, yani soy gaz."
+    ],
+    "evet": "Evet: ikisi de 3. satırda.",
+    "sekil": "<svg viewBox='0 0 320 126'><text class='c-yazi' x='52.5' y='18' font-size='13' text-anchor='middle'>1A</text><text class='c-yazi' x='86.5' y='18' font-size='13' text-anchor='middle'>2A</text><text class='c-yazi' x='128.5' y='18' font-size='13' text-anchor='middle'>3A</text><text class='c-yazi' x='162.5' y='18' font-size='13' text-anchor='middle'>4A</text><text class='c-yazi' x='196.5' y='18' font-size='13' text-anchor='middle'>5A</text><text class='c-yazi' x='230.5' y='18' font-size='13' text-anchor='middle'>6A</text><text class='c-yazi' x='264.5' y='18' font-size='13' text-anchor='middle'>7A</text><text class='c-yazi' x='298.5' y='18' font-size='13' text-anchor='middle'>8A</text><text class='c-yazi' x='17' y='47' font-size='13' text-anchor='middle'>1.</text><rect class='c-cizgi' x='36' y='26' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='17' y='79' font-size='13' text-anchor='middle'>2.</text><rect class='c-cizgi' x='36' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='79' font-size='15' text-anchor='middle'>X</text><rect class='c-cizgi' x='70' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='112' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='248' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='17' y='111' font-size='13' text-anchor='middle'>3.</text><rect class='c-cizgi' x='36' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='111' font-size='15' text-anchor='middle'>Y</text><rect class='c-cizgi' x='70' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='112' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='248' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='111' font-size='15' text-anchor='middle'>Z</text></svg>"
+   },
+   "yine": [
+    {
+     "yaz": "Şaşırırsan harflerin yerine gerçeklerini koy.",
+     "satir": [
+      "X yerine Li",
+      "Y yerine Na",
+      "Z yerine Ar",
+      "sonra cümleyi yeniden oku"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "X hangi sınıftandır?",
+    "sik": [
+     "Ametal",
+     "Yarı metal",
+     "Metal"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Ametaller sağdadır, solda tek istisna hidrojendir. X onun altında.",
+     "Yarı metaller 3A ve 4A tarafında başlar.",
+     null
+    ],
+    "evet": "Evet: 1A’da, hidrojenin altında.",
+    "sekil": "<svg viewBox='0 0 320 126'><text class='c-yazi' x='52.5' y='18' font-size='13' text-anchor='middle'>1A</text><text class='c-yazi' x='86.5' y='18' font-size='13' text-anchor='middle'>2A</text><text class='c-yazi' x='128.5' y='18' font-size='13' text-anchor='middle'>3A</text><text class='c-yazi' x='162.5' y='18' font-size='13' text-anchor='middle'>4A</text><text class='c-yazi' x='196.5' y='18' font-size='13' text-anchor='middle'>5A</text><text class='c-yazi' x='230.5' y='18' font-size='13' text-anchor='middle'>6A</text><text class='c-yazi' x='264.5' y='18' font-size='13' text-anchor='middle'>7A</text><text class='c-yazi' x='298.5' y='18' font-size='13' text-anchor='middle'>8A</text><text class='c-yazi' x='17' y='47' font-size='13' text-anchor='middle'>1.</text><rect class='c-cizgi' x='36' y='26' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='17' y='79' font-size='13' text-anchor='middle'>2.</text><rect class='c-dolu2' x='36' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='79' font-size='15' text-anchor='middle'>X</text><rect class='c-cizgi' x='70' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='112' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='248' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='17' y='111' font-size='13' text-anchor='middle'>3.</text><rect class='c-cizgi' x='36' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='70' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='112' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='248' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='90' width='33' height='31' rx='2'/></svg>"
+   }
+  }
+ ]
+}

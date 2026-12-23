@@ -1,0 +1,1043 @@
+{
+ "id": "periyodik",
+ "ders": "fen",
+ "ad": "Periyodik sistem",
+ "soz": "Bu konu bitince bir elementin tablodaki yerine bakıp sınıfını ve kimlere benzediğini söyleyebileceksin.",
+ "nerede": "Kablo neden bakırdan, tencere neden metalden, balon gazı neden helyumdan yapılır? Hepsinin cevabı elementin tablodaki yerinde saklıdır.",
+ "onkosul": [],
+ "temel": [
+  {
+   "baslik": "Element ve sembol",
+   "metin": "Tek tür atomdan oluşan saf maddeye element denir. Her elementin bir sembolü vardır; ilk harf büyük, varsa ikinci harf küçük yazılır.",
+   "ornek": "Sodyum: Na, klor: Cl"
+  },
+  {
+   "baslik": "Atom numarası",
+   "metin": "Bir atomun çekirdeğindeki proton sayısına atom numarası denir. Her elementin atom numarası farklıdır.",
+   "ornek": "8 protonu olan element oksijendir."
+  }
+ ],
+ "hap": [
+  {
+   "baslik": "Sıralama atom numarasıyla",
+   "metin": "Bugünkü periyodik sistemde elementler artan atom numarasına göre dizilir. Mendeleyev atom kütlesini kullanmıştı, Moseley atom numarasına geçilmesini sağladı.",
+   "ornek": "… 10 Ne, 11 Na, 12 Mg …",
+   "tuzak": "Bugünkü sıralamayı atom kütlesine göre sanmak."
+  },
+  {
+   "baslik": "Periyot yatay, grup düşey",
+   "metin": "Yatay sıraya periyot, düşey sütuna grup denir. Tabloda 7 periyot, 18 grup vardır; 8’i A, 10’u B grubudur.",
+   "ornek": "Mg: 3. periyot, 2A",
+   "tuzak": "Satır ile sütunun adını karıştırmak."
+  },
+  {
+   "baslik": "Aynı grup benzer davranır",
+   "metin": "Aynı gruptaki elementlerin kimyasal özellikleri benzerdir. Hidrojen istisnadır: 1A’dadır ama ametaldir.",
+   "ornek": "Li ile Na benzer, Na ile Cl benzemez",
+   "tuzak": "Yan yana duranları benzer sanmak."
+  },
+  {
+   "baslik": "Metal, ametal, yarı metal",
+   "metin": "Metaller parlaktır, iyi iletir, tel ve levha olur. Ametaller mattır, çoğunlukla iyi iletmez, katı olanı kırılgandır. Yarı metaller ikisinin arasındadır.",
+   "ornek": "Bakır metal, silisyum yarı metal, kükürt ametal",
+   "tuzak": "Her metali katı sanmak: cıva oda sıcaklığında sıvıdır."
+  },
+  {
+   "baslik": "Soy gazlar kararlıdır",
+   "metin": "8A grubundaki helyum, neon, argon gibi elementler oda sıcaklığında gazdır ve tepkimeye girme istekleri çok azdır.",
+   "ornek": "Balonda helyum, ampulde argon",
+   "tuzak": "Helyumu, 2 numara diye 2A’ya koymak. Yeri 8A’dır."
+  },
+  {
+   "baslik": "Sınıfların tablodaki yeri",
+   "metin": "Metaller solda ve ortada, ametaller sağda, yarı metaller ikisinin arasındadır. Periyotta soldan sağa metal özelliği azalır.",
+   "ornek": "Na Mg Al | Si | P S Cl | Ar",
+   "tuzak": "Hidrojeni solda durduğu için metal saymak."
+  }
+ ],
+ "gorsel": [
+  {
+   "baslik": "İlk 18 element ve sınıfları",
+   "svg": "<svg viewBox='0 0 320 148'><text class='c-yazi' x='52.5' y='18' font-size='13' text-anchor='middle'>1A</text><text class='c-yazi' x='86.5' y='18' font-size='13' text-anchor='middle'>2A</text><text class='c-yazi' x='128.5' y='18' font-size='13' text-anchor='middle'>3A</text><text class='c-yazi' x='162.5' y='18' font-size='13' text-anchor='middle'>4A</text><text class='c-yazi' x='196.5' y='18' font-size='13' text-anchor='middle'>5A</text><text class='c-yazi' x='230.5' y='18' font-size='13' text-anchor='middle'>6A</text><text class='c-yazi' x='264.5' y='18' font-size='13' text-anchor='middle'>7A</text><text class='c-yazi' x='298.5' y='18' font-size='13' text-anchor='middle'>8A</text><text class='c-yazi' x='17' y='47' font-size='13' text-anchor='middle'>1.</text><rect class='c-dolu3' x='36' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='47' font-size='15' text-anchor='middle'>H</text><rect class='c-dolu3' x='282' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='47' font-size='15' text-anchor='middle'>He</text><text class='c-yazi' x='17' y='79' font-size='13' text-anchor='middle'>2.</text><rect class='c-dolu' x='36' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='79' font-size='15' text-anchor='middle'>Li</text><rect class='c-dolu' x='70' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='86.5' y='79' font-size='15' text-anchor='middle'>Be</text><rect class='c-dolu2' x='112' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='128.5' y='79' font-size='15' text-anchor='middle'>B</text><rect class='c-dolu3' x='146' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='162.5' y='79' font-size='15' text-anchor='middle'>C</text><rect class='c-dolu3' x='180' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='196.5' y='79' font-size='15' text-anchor='middle'>N</text><rect class='c-dolu3' x='214' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='230.5' y='79' font-size='15' text-anchor='middle'>O</text><rect class='c-dolu3' x='248' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='264.5' y='79' font-size='15' text-anchor='middle'>F</text><rect class='c-dolu3' x='282' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='79' font-size='15' text-anchor='middle'>Ne</text><text class='c-yazi' x='17' y='111' font-size='13' text-anchor='middle'>3.</text><rect class='c-dolu' x='36' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='111' font-size='15' text-anchor='middle'>Na</text><rect class='c-dolu' x='70' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='86.5' y='111' font-size='15' text-anchor='middle'>Mg</text><rect class='c-dolu' x='112' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='128.5' y='111' font-size='15' text-anchor='middle'>Al</text><rect class='c-dolu2' x='146' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='162.5' y='111' font-size='15' text-anchor='middle'>Si</text><rect class='c-dolu3' x='180' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='196.5' y='111' font-size='15' text-anchor='middle'>P</text><rect class='c-dolu3' x='214' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='230.5' y='111' font-size='15' text-anchor='middle'>S</text><rect class='c-dolu3' x='248' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='264.5' y='111' font-size='15' text-anchor='middle'>Cl</text><rect class='c-dolu3' x='282' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='111' font-size='15' text-anchor='middle'>Ar</text><text class='c-yazi' x='160' y='140' font-size='13' text-anchor='middle'>mavi: metal · sarı: yarı metal · yeşil: ametal</text></svg>",
+   "balon": [
+    {
+     "x": 12,
+     "y": 31,
+     "metin": "Hidrojen solda durur ama ametaldir."
+    },
+    {
+     "x": 3,
+     "y": 82,
+     "metin": "Soldaki sayı satırı, yani periyodu gösterir."
+    },
+    {
+     "x": 53,
+     "y": 6,
+     "metin": "Üstteki yazı sütunu, yani grubu gösterir."
+    },
+    {
+     "x": 98,
+     "y": 31,
+     "metin": "Helyum 8A’dadır: soy gaz."
+    }
+   ]
+  },
+  {
+   "baslik": "Kartı nasıl okursun?",
+   "svg": "<svg viewBox='0 0 320 96'><rect class='c-dolu' x='28' y='6' width='80' height='84' rx='5'/><text class='c-yazi' x='36' y='24' font-size='14' text-anchor='start'>12</text><text class='c-yazi' x='68' y='56' font-size='26' text-anchor='middle'>Mg</text><text class='c-yazi' x='68' y='80' font-size='13' text-anchor='middle'>magnezyum</text><rect class='c-dolu' x='120' y='6' width='80' height='84' rx='5'/><text class='c-yazi' x='128' y='24' font-size='14' text-anchor='start'>14</text><text class='c-yazi' x='160' y='56' font-size='26' text-anchor='middle'>Si</text><text class='c-yazi' x='160' y='80' font-size='13' text-anchor='middle'>silisyum</text><rect class='c-dolu' x='212' y='6' width='80' height='84' rx='5'/><text class='c-yazi' x='220' y='24' font-size='14' text-anchor='start'>16</text><text class='c-yazi' x='252' y='56' font-size='26' text-anchor='middle'>S</text><text class='c-yazi' x='252' y='80' font-size='13' text-anchor='middle'>kükürt</text></svg>",
+   "balon": [
+    {
+     "x": 22,
+     "y": 8,
+     "metin": "Üstteki sayı atom numarası: 12 proton var."
+    },
+    {
+     "x": 50,
+     "y": 36,
+     "metin": "Ortadaki harf sembol: ilki büyük, ikincisi küçük."
+    },
+    {
+     "x": 92,
+     "y": 85,
+     "metin": "Numara 16’ya çıktı: sağa gidildikçe artar."
+    }
+   ]
+  }
+ ],
+ "kagit": [
+  {
+   "soru": "Atom numarası 17 olan elementin periyodunu, grubunu ve sınıfını bul.",
+   "satir": [
+    {
+     "yaz": "Satır sonları: 2, 10, 18",
+     "balon": "İlk üç satırın bittiği numaraları yazdım."
+    },
+    {
+     "yaz": "10 < 17 < 18 → 3. periyot",
+     "balon": "17, üçüncü satırın içinde kalıyor."
+    },
+    {
+     "yaz": "17 − 10 = 7 → 7A",
+     "balon": "Satırda kaçıncı olduğunu buldum."
+    },
+    {
+     "yaz": "7A: halojen, ametal",
+     "balon": "Tablonun sağ tarafında, yarı metalden sonra."
+    }
+   ],
+   "sonuc": "3. periyot, 7A, ametal (klor)"
+  },
+  {
+   "soru": "Bir katı madde parlak; elektriği bakırdan kötü, kükürtten iyi iletiyor. Sınıfı nedir?",
+   "satir": [
+    {
+     "yaz": "Bakır: metal, iyi iletir",
+     "balon": "Karşılaştırılan maddelerin sınıfını yazdım."
+    },
+    {
+     "yaz": "Kükürt: ametal, iletmez",
+     "balon": "Öteki ucu da yazdım."
+    },
+    {
+     "yaz": "Madde ikisinin arasında",
+     "balon": "İletkenlik ortada kalıyor."
+    },
+    {
+     "yaz": "Yarı metal",
+     "balon": "Parlaklık tek başına metal demek için yetmez."
+    }
+   ],
+   "sonuc": "Yarı metal"
+  }
+ ],
+ "sorular": [
+  {
+   "id": "periyodik-01",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "Periyodik sistemde yatay sıralara ne ad verilir?",
+   "sik": [
+    "Grup",
+    "Sembol",
+    "Periyot",
+    "Sınıf"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Grup, yukarıdan aşağı inen düşey sütunun adıdır.",
+    "Sembol, elementin kısa yazılışıdır.",
+    null,
+    "Sınıf; metal, ametal gibi özellik kümelerini anlatır."
+   ],
+   "ipucu": [
+    "Kitap okur gibi soldan sağa giden sırayı düşün.",
+    "Düşey sütunun adı gruptur; yatayınki öteki ad."
+   ],
+   "cozum": [
+    "Yatay sıralara periyot, düşey sütunlara grup denir."
+   ],
+   "sure": 30
+  },
+  {
+   "id": "periyodik-02",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "Günümüzde kullanılan periyodik sistemde elementler neye göre sıralanmıştır?",
+   "sik": [
+    "Artan atom numarasına göre",
+    "Artan atom kütlesine göre",
+    "Bulundukları tarihe göre",
+    "Sembollerinin alfabe sırasına göre"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Bu, Mendeleyev’in kullandığı ölçüttür; bugünkü değil.",
+    "Bulunuş tarihi tablodaki yeri belirlemez.",
+    "Alfabe sırası olsaydı Ag, H’den önce gelirdi."
+   ],
+   "ipucu": [
+    "Tabloda soldan sağa birer birer artan sayıyı düşün.",
+    "Bu sayı çekirdekteki proton sayısına eşittir."
+   ],
+   "cozum": [
+    "Moseley’in çalışmasından sonra sıralama proton sayısına, yani atom numarasına göre yapılmıştır."
+   ],
+   "sure": 35
+  },
+  {
+   "id": "periyodik-03",
+   "rol": "yoklama",
+   "basamak": 2,
+   "metin": "Periyodik sistemin bir bölümünde bazı elementler harflerle gösterilmiştir.",
+   "kok": "Harflerle gösterilen elementlerden hangi ikisinin kimyasal özellikleri birbirine en çok benzer?",
+   "sekil": "<svg viewBox='0 0 320 126'><text class='c-yazi' x='52.5' y='18' font-size='13' text-anchor='middle'>1A</text><text class='c-yazi' x='86.5' y='18' font-size='13' text-anchor='middle'>2A</text><text class='c-yazi' x='128.5' y='18' font-size='13' text-anchor='middle'>3A</text><text class='c-yazi' x='162.5' y='18' font-size='13' text-anchor='middle'>4A</text><text class='c-yazi' x='196.5' y='18' font-size='13' text-anchor='middle'>5A</text><text class='c-yazi' x='230.5' y='18' font-size='13' text-anchor='middle'>6A</text><text class='c-yazi' x='264.5' y='18' font-size='13' text-anchor='middle'>7A</text><text class='c-yazi' x='298.5' y='18' font-size='13' text-anchor='middle'>8A</text><text class='c-yazi' x='17' y='47' font-size='13' text-anchor='middle'>1.</text><rect class='c-cizgi' x='36' y='26' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='17' y='79' font-size='13' text-anchor='middle'>2.</text><rect class='c-cizgi' x='36' y='58' width='33' height='31' rx='2'/><rect class='c-dolu2' x='70' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='86.5' y='79' font-size='15' text-anchor='middle'>X</text><rect class='c-dolu2' x='112' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='128.5' y='79' font-size='15' text-anchor='middle'>Y</text><rect class='c-cizgi' x='146' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='248' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='17' y='111' font-size='13' text-anchor='middle'>3.</text><rect class='c-cizgi' x='36' y='90' width='33' height='31' rx='2'/><rect class='c-dolu2' x='70' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='86.5' y='111' font-size='15' text-anchor='middle'>Z</text><rect class='c-cizgi' x='112' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='90' width='33' height='31' rx='2'/><rect class='c-dolu2' x='248' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='264.5' y='111' font-size='15' text-anchor='middle'>T</text><rect class='c-cizgi' x='282' y='90' width='33' height='31' rx='2'/></svg>",
+   "sik": [
+    "X ile Y",
+    "Z ile T",
+    "Y ile T",
+    "X ile Z"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Bunlar yan yana; aynı periyotta olmak benzerlik için yetmez.",
+    "Aynı satırdalar ama farklı gruptalar.",
+    "Ne aynı satırda ne aynı sütundalar.",
+    null
+   ],
+   "ipucu": [
+    "Benzerlik satırda mı aranır, sütunda mı?",
+    "Alt alta duran iki harfi bul."
+   ],
+   "cozum": [
+    "Aynı gruptaki elementlerin kimyasal özellikleri benzerdir.",
+    "X ve Z ikisi de 2A grubundadır."
+   ],
+   "sure": 45
+  },
+  {
+   "id": "periyodik-04",
+   "rol": "yoklama",
+   "basamak": 3,
+   "metin": "Mert, öğretmeniyle laboratuvarda sarı renkli katı bir elementi inceliyor. Elementin yüzeyi mat. Çekiçle hafifçe vurulunca küçük parçalara ayrılıyor. Element basit bir elektrik devresine bağlanınca ampul yanmıyor.",
+   "kok": "Mert’in incelediği element hangi sınıftan olabilir?",
+   "sik": [
+    "Metal",
+    "Ametal",
+    "Yarı metal",
+    "Soy gaz"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Metal çekiçle vurulunca ufalanmaz, şekil alır; ayrıca akımı iletir.",
+    null,
+    "Yarı metal akımı az da olsa iletir; burada hiç iletim gözlenmedi.",
+    "Soy gazlar oda sıcaklığında gazdır; bu madde katı."
+   ],
+   "ipucu": [
+    "Üç gözlemi ayrı ayrı yaz: görünüş, vurunca ne oldu, ampul.",
+    "Mat, kırılgan ve iletmeyen katıları hatırla."
+   ],
+   "cozum": [
+    "Mat ve kırılgan olması metal olmadığını gösterir.",
+    "Ampul yanmadığına göre akımı iletmiyor.",
+    "Katı olduğu için soy gaz da değildir: ametal."
+   ],
+   "sure": 60
+  },
+  {
+   "id": "periyodik-05",
+   "rol": "yoklama",
+   "basamak": 4,
+   "metin": "Şekilde periyodik sistemin bir bölümü ve dört elementin yeri verilmiştir.\nI. X ve T’nin kimyasal özellikleri benzerdir.\nII. X’in atom numarası Y’ninkinden büyüktür.\nIII. Z, tepkimeye girme isteği çok az olan bir gazdır.",
+   "kok": "Buna göre hangi yargılar doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 126'><text class='c-yazi' x='52.5' y='18' font-size='13' text-anchor='middle'>1A</text><text class='c-yazi' x='86.5' y='18' font-size='13' text-anchor='middle'>2A</text><text class='c-yazi' x='128.5' y='18' font-size='13' text-anchor='middle'>3A</text><text class='c-yazi' x='162.5' y='18' font-size='13' text-anchor='middle'>4A</text><text class='c-yazi' x='196.5' y='18' font-size='13' text-anchor='middle'>5A</text><text class='c-yazi' x='230.5' y='18' font-size='13' text-anchor='middle'>6A</text><text class='c-yazi' x='264.5' y='18' font-size='13' text-anchor='middle'>7A</text><text class='c-yazi' x='298.5' y='18' font-size='13' text-anchor='middle'>8A</text><text class='c-yazi' x='17' y='47' font-size='13' text-anchor='middle'>1.</text><rect class='c-cizgi' x='36' y='26' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='17' y='79' font-size='13' text-anchor='middle'>2.</text><rect class='c-dolu2' x='36' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='79' font-size='15' text-anchor='middle'>T</text><rect class='c-cizgi' x='70' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='112' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='248' y='58' width='33' height='31' rx='2'/><rect class='c-dolu2' x='282' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='79' font-size='15' text-anchor='middle'>Z</text><text class='c-yazi' x='17' y='111' font-size='13' text-anchor='middle'>3.</text><rect class='c-dolu2' x='36' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='111' font-size='15' text-anchor='middle'>X</text><rect class='c-cizgi' x='70' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='112' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='90' width='33' height='31' rx='2'/><rect class='c-dolu2' x='214' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='230.5' y='111' font-size='15' text-anchor='middle'>Y</text><rect class='c-cizgi' x='248' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='90' width='33' height='31' rx='2'/></svg>",
+   "sik": [
+    "I ve III",
+    "Yalnız I",
+    "II ve III",
+    "I, II ve III"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "I doğru, ama Z’nin 8A’da olduğu da gözden kaçmasın.",
+    "II yanlış: aynı periyotta sağa gidince atom numarası artar, Y sağdadır.",
+    "II yanlış: X, Y’nin solundadır, numarası daha küçüktür."
+   ],
+   "ipucu": [
+    "Önce her harfin periyodunu, grubunu ve sınıfını yaz.",
+    "Aynı satırda atom numarası hangi yöne doğru artar?"
+   ],
+   "cozum": [
+    "X: 3. periyot 1A, metal. T: 2. periyot 1A, metal. Aynı grup: I doğru.",
+    "X ile Y aynı satırda, Y sağda: Y’nin numarası büyük. II yanlış.",
+    "Z 8A’da, soy gaz: III doğru."
+   ],
+   "sure": 110
+  },
+  {
+   "id": "periyodik-06",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Aşağıdakilerden hangisi metallerin ortak özelliklerinden biridir?",
+   "sik": [
+    "Vurulunca toz hâline gelmeleri",
+    "Yüzeylerinin mat olması",
+    "Tel ve levha hâline getirilebilmeleri",
+    "Elektriği hiç iletmemeleri"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Bu, katı ametallerin kırılganlığını anlatır.",
+    "Metallerin yüzeyi parlaktır; mat olan ametallerdir.",
+    null,
+    "Metaller elektriği iyi iletir, kablolar bu yüzden metaldir."
+   ],
+   "ipucu": [
+    "Elektrik kablosunun içini ve mutfak folyosunu düşün.",
+    "Metal vurunca kırılır mı, şekil mi alır?"
+   ],
+   "cozum": [
+    "Metaller parlaktır, iyi iletir ve işlenerek tel ya da levha yapılabilir."
+   ],
+   "sure": 35
+  },
+  {
+   "id": "periyodik-07",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Soy gazlar periyodik sistemin hangi grubunda bulunur?",
+   "sik": [
+    "1A",
+    "8A",
+    "2A",
+    "7A"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "1A’da alkali metaller ve hidrojen vardır.",
+    null,
+    "2A’da toprak alkali metaller vardır. Helyumun numarasının 2 olması yanıltmasın.",
+    "7A halojenlerin yeridir; soy gazlar bir sağdadır."
+   ],
+   "ipucu": [
+    "Helyum, neon ve argonun sütununu düşün.",
+    "Tablonun en sağındaki sütun."
+   ],
+   "cozum": [
+    "Helyum, neon ve argon en sağdaki sütunda, 8A’dadır."
+   ],
+   "sure": 30
+  },
+  {
+   "id": "periyodik-08",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Hangi seçenekte elementin adı ile sembolü doğru eşleştirilmiştir?",
+   "sik": [
+    "Potasyum → P",
+    "Gümüş → Au",
+    "Karbon → Ca",
+    "Sodyum → Na"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "P fosforun sembolüdür; potasyumunki K’dir.",
+    "Au altının sembolüdür; gümüşünki Ag’dir.",
+    "Ca kalsiyumun sembolüdür; karbonunki C’dir.",
+    null
+   ],
+   "ipucu": [
+    "Sembollerin bir bölümü Türkçe ada benzemez.",
+    "P fosfor, Au altın, Ca kalsiyumdur."
+   ],
+   "cozum": [
+    "Sodyumun sembolü Na’dır."
+   ],
+   "sure": 35
+  },
+  {
+   "id": "periyodik-09",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "İlk 18 elementin periyodik sistemdeki yeri verilmiştir.",
+   "kok": "3. periyot, 2A grubunda bulunan element hangisidir?",
+   "sekil": "<svg viewBox='0 0 320 126'><text class='c-yazi' x='52.5' y='18' font-size='13' text-anchor='middle'>1A</text><text class='c-yazi' x='86.5' y='18' font-size='13' text-anchor='middle'>2A</text><text class='c-yazi' x='128.5' y='18' font-size='13' text-anchor='middle'>3A</text><text class='c-yazi' x='162.5' y='18' font-size='13' text-anchor='middle'>4A</text><text class='c-yazi' x='196.5' y='18' font-size='13' text-anchor='middle'>5A</text><text class='c-yazi' x='230.5' y='18' font-size='13' text-anchor='middle'>6A</text><text class='c-yazi' x='264.5' y='18' font-size='13' text-anchor='middle'>7A</text><text class='c-yazi' x='298.5' y='18' font-size='13' text-anchor='middle'>8A</text><text class='c-yazi' x='17' y='47' font-size='13' text-anchor='middle'>1.</text><rect class='c-cizgi' x='36' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='47' font-size='15' text-anchor='middle'>H</text><rect class='c-cizgi' x='282' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='47' font-size='15' text-anchor='middle'>He</text><text class='c-yazi' x='17' y='79' font-size='13' text-anchor='middle'>2.</text><rect class='c-cizgi' x='36' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='79' font-size='15' text-anchor='middle'>Li</text><rect class='c-cizgi' x='70' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='86.5' y='79' font-size='15' text-anchor='middle'>Be</text><rect class='c-cizgi' x='112' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='128.5' y='79' font-size='15' text-anchor='middle'>B</text><rect class='c-cizgi' x='146' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='162.5' y='79' font-size='15' text-anchor='middle'>C</text><rect class='c-cizgi' x='180' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='196.5' y='79' font-size='15' text-anchor='middle'>N</text><rect class='c-cizgi' x='214' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='230.5' y='79' font-size='15' text-anchor='middle'>O</text><rect class='c-cizgi' x='248' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='264.5' y='79' font-size='15' text-anchor='middle'>F</text><rect class='c-cizgi' x='282' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='79' font-size='15' text-anchor='middle'>Ne</text><text class='c-yazi' x='17' y='111' font-size='13' text-anchor='middle'>3.</text><rect class='c-cizgi' x='36' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='111' font-size='15' text-anchor='middle'>Na</text><rect class='c-cizgi' x='70' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='86.5' y='111' font-size='15' text-anchor='middle'>Mg</text><rect class='c-cizgi' x='112' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='128.5' y='111' font-size='15' text-anchor='middle'>Al</text><rect class='c-cizgi' x='146' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='162.5' y='111' font-size='15' text-anchor='middle'>Si</text><rect class='c-cizgi' x='180' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='196.5' y='111' font-size='15' text-anchor='middle'>P</text><rect class='c-cizgi' x='214' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='230.5' y='111' font-size='15' text-anchor='middle'>S</text><rect class='c-cizgi' x='248' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='264.5' y='111' font-size='15' text-anchor='middle'>Cl</text><rect class='c-cizgi' x='282' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='111' font-size='15' text-anchor='middle'>Ar</text></svg>",
+   "sik": [
+    "Al",
+    "Be",
+    "Li",
+    "Mg"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Al 3A’dadır: bir sütun fazla sayılmış.",
+    "Be 2A’dadır ama 2. periyottadır.",
+    "Li 2. periyottadır; satır ve sütun bilgisi karışmış.",
+    null
+   ],
+   "ipucu": [
+    "Önce soldaki sayılardan 3. satırı bul.",
+    "Sonra 2A sütunundan aşağı in."
+   ],
+   "cozum": [
+    "3. satır ile 2A sütunu Mg’de kesişir."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "periyodik-10",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "Periyodik sistemin bir bölümünde satır sonlarındaki atom numaraları yazılmıştır.",
+   "kok": "X elementinin atom numarası kaçtır?",
+   "sekil": "<svg viewBox='0 0 320 126'><text class='c-yazi' x='52.5' y='18' font-size='13' text-anchor='middle'>1A</text><text class='c-yazi' x='86.5' y='18' font-size='13' text-anchor='middle'>2A</text><text class='c-yazi' x='128.5' y='18' font-size='13' text-anchor='middle'>3A</text><text class='c-yazi' x='162.5' y='18' font-size='13' text-anchor='middle'>4A</text><text class='c-yazi' x='196.5' y='18' font-size='13' text-anchor='middle'>5A</text><text class='c-yazi' x='230.5' y='18' font-size='13' text-anchor='middle'>6A</text><text class='c-yazi' x='264.5' y='18' font-size='13' text-anchor='middle'>7A</text><text class='c-yazi' x='298.5' y='18' font-size='13' text-anchor='middle'>8A</text><text class='c-yazi' x='17' y='47' font-size='13' text-anchor='middle'>1.</text><rect class='c-cizgi' x='36' y='26' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='47' font-size='15' text-anchor='middle'>2</text><text class='c-yazi' x='17' y='79' font-size='13' text-anchor='middle'>2.</text><rect class='c-cizgi' x='36' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='70' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='112' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='248' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='79' font-size='15' text-anchor='middle'>10</text><text class='c-yazi' x='17' y='111' font-size='13' text-anchor='middle'>3.</text><rect class='c-cizgi' x='36' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='70' y='90' width='33' height='31' rx='2'/><rect class='c-dolu2' x='112' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='128.5' y='111' font-size='15' text-anchor='middle'>X</text><rect class='c-cizgi' x='146' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='248' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='111' font-size='15' text-anchor='middle'>18</text></svg>",
+   "sik": [
+    "13",
+    "5",
+    "3",
+    "14"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "5, X’in bir üstündeki elementin numarasıdır.",
+    "3, grubun numarasıdır; atom numarası değildir.",
+    "14, X’in sağındaki kutunun numarasıdır."
+   ],
+   "ipucu": [
+    "Satır sonunda verilen sayılar sana nereden başlayacağını söyler.",
+    "2. satır 10 ile bitiyor, 3. satır 11 ile başlar."
+   ],
+   "cozum": [
+    "3. satır 11 ile başlar.",
+    "1A: 11, 2A: 12, 3A: 13. X 3A’dadır."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "periyodik-11",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "Hangi elementin kimyasal özellikleri sodyuma (3. periyot, 1A) en çok benzer?",
+   "sik": [
+    "Magnezyum (3. periyot, 2A)",
+    "Klor (3. periyot, 7A)",
+    "Lityum (2. periyot, 1A)",
+    "Hidrojen (1. periyot, 1A)"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Yan yana durmak benzerlik göstergesi değildir; grup farklı.",
+    "Aynı periyotta ama 7A’da bir ametaldir.",
+    null,
+    "Aynı sütunda ama istisna: hidrojen ametaldir."
+   ],
+   "ipucu": [
+    "Aynı sütunda olanlara bak.",
+    "1A’da iki seçenek var; hangisi metal?"
+   ],
+   "cozum": [
+    "Sodyum 1A’da bir metaldir.",
+    "Lityum da 1A’da bir metaldir.",
+    "Hidrojen 1A’da gösterilse de ametaldir."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "periyodik-12",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Güneş panellerinin gözelerinde kullanılan bir element, elektriği metaller kadar iyi iletmez; ama ametallerden iyi iletir. Bu ara özelliği sayesinde bilgisayar çiplerinde de aynı element tercih edilir.",
+   "kok": "Bu element aşağıdakilerden hangisi olabilir?",
+   "sik": [
+    "Bakır",
+    "Silisyum",
+    "Kükürt",
+    "Neon"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Bakır metaldir, elektriği çok iyi iletir.",
+    null,
+    "Kükürt ametaldir, elektriği iletmez.",
+    "Neon oda sıcaklığında gazdır."
+   ],
+   "ipucu": [
+    "“Metallerden az, ametallerden çok” sözünün altını çiz.",
+    "İki sınıfın arasında kalan sınıfın bir örneğini ara."
+   ],
+   "cozum": [
+    "Elektriği metallerden az, ametallerden iyi ileten sınıf yarı metallerdir.",
+    "Verilenler içinde yarı metal olan silisyumdur."
+   ],
+   "sure": 60
+  },
+  {
+   "id": "periyodik-13",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Şenlik için uçan balon hazırlayan Zeynep, iki gaz olduğunu öğreniyor: hidrojen ve helyum. İkisi de havadan hafif. Satıcı, hidrojenin yanıcı olduğunu, bu yüzden balonlara helyum doldurduklarını söylüyor.",
+   "kok": "Helyumun seçilmesinin nedeni, aşağıdakilerden hangisiyle açıklanır?",
+   "sik": [
+    "Isıyı ve elektriği iyi ilettiği için balonu ısıtır.",
+    "Tepkimeye girme isteği çok az olduğu için yanmaz.",
+    "Hidrojenle aynı grupta olduğu için onun gibi davranır.",
+    "Atom numarası hidrojenden küçük olduğu için daha güvenlidir."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Bu bir metal özelliğidir; helyum soy gazdır.",
+    null,
+    "Hidrojen 1A’da, helyum 8A’dadır.",
+    "Helyumun numarası 2, hidrojenin 1’dir; numara güvenliği göstermez."
+   ],
+   "ipucu": [
+    "İki gaz arasındaki güvenlik farkı ne?",
+    "Helyum hangi gruptadır, bu grup nasıl davranır?"
+   ],
+   "cozum": [
+    "Helyum 8A’da bir soy gazdır.",
+    "Soy gazlar kararlıdır, tepkimeye girme istekleri çok azdır.",
+    "Bu yüzden helyum yanmaz, hidrojen ise yanıcıdır."
+   ],
+   "sure": 70
+  },
+  {
+   "id": "periyodik-14",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Oda sıcaklığında katı olan üç elementin özellikleri tabloda verilmiştir.",
+   "kok": "Tencere yapmak için hangi element uygundur, neden?",
+   "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='10' y='6' width='62' height='30' rx='0'/><text class='c-yazi' x='41' y='26' font-size='13' text-anchor='middle'>element</text><rect class='c-dolu' x='72' y='6' width='72' height='30' rx='0'/><text class='c-yazi' x='108' y='26' font-size='13' text-anchor='middle'>görünüş</text><rect class='c-dolu' x='144' y='6' width='82' height='30' rx='0'/><text class='c-yazi' x='185' y='26' font-size='13' text-anchor='middle'>ısı iletimi</text><rect class='c-dolu' x='226' y='6' width='84' height='30' rx='0'/><text class='c-yazi' x='268' y='26' font-size='13' text-anchor='middle'>vurunca</text><rect class='c-cizgi' x='10' y='36' width='62' height='30' rx='0'/><text class='c-yazi' x='41' y='56' font-size='13' text-anchor='middle'>P</text><rect class='c-cizgi' x='72' y='36' width='72' height='30' rx='0'/><text class='c-yazi' x='108' y='56' font-size='13' text-anchor='middle'>mat</text><rect class='c-cizgi' x='144' y='36' width='82' height='30' rx='0'/><text class='c-yazi' x='185' y='56' font-size='13' text-anchor='middle'>kötü</text><rect class='c-cizgi' x='226' y='36' width='84' height='30' rx='0'/><text class='c-yazi' x='268' y='56' font-size='13' text-anchor='middle'>ufalanır</text><rect class='c-cizgi' x='10' y='66' width='62' height='30' rx='0'/><text class='c-yazi' x='41' y='86' font-size='13' text-anchor='middle'>R</text><rect class='c-cizgi' x='72' y='66' width='72' height='30' rx='0'/><text class='c-yazi' x='108' y='86' font-size='13' text-anchor='middle'>parlak</text><rect class='c-cizgi' x='144' y='66' width='82' height='30' rx='0'/><text class='c-yazi' x='185' y='86' font-size='13' text-anchor='middle'>iyi</text><rect class='c-cizgi' x='226' y='66' width='84' height='30' rx='0'/><text class='c-yazi' x='268' y='86' font-size='13' text-anchor='middle'>şekil alır</text><rect class='c-cizgi' x='10' y='96' width='62' height='30' rx='0'/><text class='c-yazi' x='41' y='116' font-size='13' text-anchor='middle'>S</text><rect class='c-cizgi' x='72' y='96' width='72' height='30' rx='0'/><text class='c-yazi' x='108' y='116' font-size='13' text-anchor='middle'>parlak</text><rect class='c-cizgi' x='144' y='96' width='82' height='30' rx='0'/><text class='c-yazi' x='185' y='116' font-size='13' text-anchor='middle'>orta</text><rect class='c-cizgi' x='226' y='96' width='84' height='30' rx='0'/><text class='c-yazi' x='268' y='116' font-size='13' text-anchor='middle'>kırılır</text></svg>",
+   "sik": [
+    "P; mat olduğu için kir göstermez.",
+    "S; ısıyı orta iletir, bu yemeği korur.",
+    "P; kırılgan olduğu için kolay kesilir.",
+    "R; ısıyı iyi iletir ve şekil verilebilir."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "P ısıyı kötü iletir ve kırılır; tencere olmaz.",
+    "S kırılgan, levha yapılamaz.",
+    "Kırılgan madde levha hâline gelmez, ufalanır.",
+    null
+   ],
+   "ipucu": [
+    "Tencerenin iki işi var: ısıyı geçirmek ve şeklini korumak.",
+    "Tabloda “şekil alır” yazan satırı bul."
+   ],
+   "cozum": [
+    "Tencere ısıyı iyi iletmeli ve levha hâline getirilebilmeli.",
+    "Bu iki özellik yalnız R’de birlikte var; R bir metaldir."
+   ],
+   "sure": 70
+  },
+  {
+   "id": "periyodik-15",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Periyodik sistemin bir bölümünde dört elementin yeri harflerle gösterilmiştir.",
+   "kok": "Bu elementlerle ilgili aşağıdakilerden hangisi yanlıştır?",
+   "sekil": "<svg viewBox='0 0 320 126'><text class='c-yazi' x='52.5' y='18' font-size='13' text-anchor='middle'>1A</text><text class='c-yazi' x='86.5' y='18' font-size='13' text-anchor='middle'>2A</text><text class='c-yazi' x='128.5' y='18' font-size='13' text-anchor='middle'>3A</text><text class='c-yazi' x='162.5' y='18' font-size='13' text-anchor='middle'>4A</text><text class='c-yazi' x='196.5' y='18' font-size='13' text-anchor='middle'>5A</text><text class='c-yazi' x='230.5' y='18' font-size='13' text-anchor='middle'>6A</text><text class='c-yazi' x='264.5' y='18' font-size='13' text-anchor='middle'>7A</text><text class='c-yazi' x='298.5' y='18' font-size='13' text-anchor='middle'>8A</text><text class='c-yazi' x='17' y='47' font-size='13' text-anchor='middle'>1.</text><rect class='c-cizgi' x='36' y='26' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='17' y='79' font-size='13' text-anchor='middle'>2.</text><rect class='c-cizgi' x='36' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='70' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='112' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='58' width='33' height='31' rx='2'/><rect class='c-dolu2' x='248' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='264.5' y='79' font-size='15' text-anchor='middle'>X</text><rect class='c-dolu2' x='282' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='79' font-size='15' text-anchor='middle'>Z</text><text class='c-yazi' x='17' y='111' font-size='13' text-anchor='middle'>3.</text><rect class='c-cizgi' x='36' y='90' width='33' height='31' rx='2'/><rect class='c-dolu2' x='70' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='86.5' y='111' font-size='15' text-anchor='middle'>T</text><rect class='c-cizgi' x='112' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='90' width='33' height='31' rx='2'/><rect class='c-dolu2' x='248' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='264.5' y='111' font-size='15' text-anchor='middle'>Y</text><rect class='c-cizgi' x='282' y='90' width='33' height='31' rx='2'/></svg>",
+   "sik": [
+    "Z ile T’nin kimyasal özellikleri benzerdir.",
+    "X ve Y aynı gruptadır.",
+    "T, metal sınıfındadır.",
+    "X’in atom numarası Z’ninkinden küçüktür."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Bu doğru: ikisi de 7A sütununda.",
+    "Bu doğru: 2A’daki elementler metaldir.",
+    "Bu doğru: X 9, Z 10’dur; Z sağdadır."
+   ],
+   "ipucu": [
+    "Soruda “yanlış” olan isteniyor; altını çiz.",
+    "Z ve T’nin gruplarını yaz: benzerlik için aynı grup gerekir."
+   ],
+   "cozum": [
+    "X: 2. periyot 7A, Y: 3. periyot 7A: aynı grup.",
+    "T: 3. periyot 2A: metal.",
+    "X ile Z aynı satırda, Z sağda: Z’nin numarası büyük.",
+    "Z 8A’da soy gaz, T 2A’da metal: benzemezler."
+   ],
+   "sure": 110
+  },
+  {
+   "id": "periyodik-16",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Bir öğrenci “Maddenin cinsi elektrik iletimini etkiler mi?” sorusuna cevap arıyor. Boyu ve kalınlığı aynı olan bakır, silisyum ve kükürt çubukları şekildeki devrenin aynı yerine sırayla takıyor. Pili ve ampulü hiç değiştirmiyor, her denemede ampulün parlaklığını not ediyor.",
+   "kok": "Bu deneyin değişkenleri hangi seçenekte doğru verilmiştir?",
+   "sekil": "<svg viewBox='0 0 320 128'><line class='c-cizgi' x1='60' y1='30' x2='130' y2='30'/><line class='c-cizgi' x1='190' y1='30' x2='260' y2='30'/><line class='c-cizgi' x1='260' y1='30' x2='260' y2='62'/><line class='c-cizgi' x1='260' y1='98' x2='260' y2='120'/><line class='c-cizgi' x1='60' y1='30' x2='60' y2='60'/><line class='c-cizgi' x1='60' y1='90' x2='60' y2='120'/><line class='c-cizgi' x1='60' y1='120' x2='260' y2='120'/><rect class='c-dolu2' x='46' y='60' width='28' height='30' rx='2'/><text class='c-yazi' x='86' y='80' font-size='13' text-anchor='start'>pil</text><circle class='c-dolu2' cx='260' cy='80' r='18'/><line class='c-ince' x1='248' y1='68' x2='272' y2='92'/><line class='c-ince' x1='272' y1='68' x2='248' y2='92'/><text class='c-yazi' x='234' y='84' font-size='13' text-anchor='end'>ampul</text><rect class='c-dolu' x='130' y='20' width='60' height='20' rx='2'/><text class='c-yazi' x='160' y='60' font-size='13' text-anchor='middle'>çubuk</text></svg>",
+   "sik": [
+    "Bağımsız: ampulün parlaklığı · Bağımlı: çubuğun cinsi",
+    "Bağımsız: pil sayısı · Bağımlı: ampulün parlaklığı",
+    "Bağımsız: çubuğun cinsi · Bağımlı: ampulün parlaklığı",
+    "Bağımsız: çubuğun cinsi · Bağımlı: çubuğun boyu"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "İkisi yer değiştirmiş: parlaklığı öğrenci ayarlamıyor, sonucu gözlüyor.",
+    "Pil sayısı bütün denemelerde aynı; o kontrol edilen değişken.",
+    null,
+    "Çubuğun boyu aynı tutulmuş; gözlenen sonuç o değil."
+   ],
+   "ipucu": [
+    "Öğrenci neyi bilerek değiştiriyor?",
+    "Her denemede neye bakıp not alıyor?"
+   ],
+   "cozum": [
+    "Değiştirilen: çubuğun cinsi, bağımsız değişken.",
+    "Gözlenen: ampulün parlaklığı, bağımlı değişken.",
+    "Pil, ampul, çubuğun boyu ve kalınlığı aynı: kontrol edilen değişkenler."
+   ],
+   "sure": 100
+  },
+  {
+   "id": "periyodik-17",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Kerem, üzerinde yalnız atom numarası yazan kartlarla bir oyun hazırlıyor. B kartında 17, C kartında 10 yazıyor. Kerem arkadaşlarına boş bir tablo veriyor ve kartları yerleştirmelerini istiyor.",
+   "kok": "Kartlardan hangisi, B ile aynı grupta ve C ile aynı periyottadır?",
+   "sekil": "<svg viewBox='0 0 320 126'><text class='c-yazi' x='52.5' y='18' font-size='13' text-anchor='middle'>1A</text><text class='c-yazi' x='86.5' y='18' font-size='13' text-anchor='middle'>2A</text><text class='c-yazi' x='128.5' y='18' font-size='13' text-anchor='middle'>3A</text><text class='c-yazi' x='162.5' y='18' font-size='13' text-anchor='middle'>4A</text><text class='c-yazi' x='196.5' y='18' font-size='13' text-anchor='middle'>5A</text><text class='c-yazi' x='230.5' y='18' font-size='13' text-anchor='middle'>6A</text><text class='c-yazi' x='264.5' y='18' font-size='13' text-anchor='middle'>7A</text><text class='c-yazi' x='298.5' y='18' font-size='13' text-anchor='middle'>8A</text><text class='c-yazi' x='17' y='47' font-size='13' text-anchor='middle'>1.</text><rect class='c-cizgi' x='36' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='47' font-size='15' text-anchor='middle'>1</text><rect class='c-cizgi' x='282' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='298.5' y='47' font-size='15' text-anchor='middle'>2</text><text class='c-yazi' x='17' y='79' font-size='13' text-anchor='middle'>2.</text><rect class='c-cizgi' x='36' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='79' font-size='15' text-anchor='middle'>3</text><rect class='c-cizgi' x='70' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='112' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='248' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='17' y='111' font-size='13' text-anchor='middle'>3.</text><rect class='c-cizgi' x='36' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='111' font-size='15' text-anchor='middle'>11</text><rect class='c-cizgi' x='70' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='112' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='214' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='248' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='90' width='33' height='31' rx='2'/></svg>",
+   "sik": [
+    "Atom numarası 9 olan kart",
+    "Atom numarası 11 olan kart",
+    "Atom numarası 7 olan kart",
+    "Atom numarası 18 olan kart"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "11, 3. periyot 1A’dadır; C ile aynı satırda değil.",
+    "7, C ile aynı satırda ama 5A’dadır; B 7A’da.",
+    "18, B’nin satırında ve 8A’dadır."
+   ],
+   "ipucu": [
+    "Önce B ve C’nin adreslerini yaz. Satırlar 2, 10 ve 18’de biter.",
+    "B 7A’da, C 2. periyotta. İki bilginin kesiştiği kutuyu bul."
+   ],
+   "cozum": [
+    "B: 17 → 3. periyot, 7A.",
+    "C: 10 → 2. periyot, 8A.",
+    "2. periyot 7A’da 9 numara bulunur: 3’ten başlayarak yedinci."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "periyodik-18",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "1A grubunda gösterildiği hâlde metal olmayan element hangisidir?",
+   "sik": [
+    "Lityum",
+    "Hidrojen",
+    "Helyum",
+    "Sodyum"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Lityum 1A’da bir metaldir.",
+    null,
+    "Helyum metal değildir ama 8A’dadır.",
+    "Sodyum 1A’da bir metaldir."
+   ],
+   "ipucu": [
+    "1A’nın en üstündeki elementi düşün.",
+    "Atom numarası 1 olan element."
+   ],
+   "cozum": [
+    "Hidrojen 1A’dadır ama ametal özelliği gösterir."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "periyodik-19",
+   "rol": "kanit7",
+   "basamak": 2,
+   "metin": "Periyodik sistemin 2. periyodu atom numarası 3 olan elementle başlar, atom numarası 10 olan elementle biter.",
+   "kok": "Buna göre 2. periyotta kaç element bulunur?",
+   "sik": [
+    "10",
+    "7",
+    "18",
+    "8"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "10, satırdaki son atom numarasıdır; ilk 2 element önceki satırdadır.",
+    "10 − 3 = 7 bulunur, ama baştaki element de sayılmalı.",
+    "18, tablodaki grup sayısıdır.",
+    null
+   ],
+   "ipucu": [
+    "3, 4, 5 … diye 10’a kadar parmakla say.",
+    "Hem 3 hem 10 sayıya dahil."
+   ],
+   "cozum": [
+    "3, 4, 5, 6, 7, 8, 9, 10: 8 element."
+   ],
+   "sure": 45
+  },
+  {
+   "id": "periyodik-20",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Bir bilim müzesinde kapalı cam tüp içinde bir element sergileniyor. Etiketin adı yazan kısmı silinmiş. Kalan bölümde şunlar okunuyor: “Oda sıcaklığında sıvıdır. Yüzeyi gümüş gibi parlar. Elektriği iyi iletir.”",
+   "kok": "Etiketi okunmayan element hangi sınıftandır?",
+   "sik": [
+    "Ametal",
+    "Yarı metal",
+    "Metal",
+    "Soy gaz"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Sıvı ametal de vardır (brom), ama ametaller çoğunlukla parlak ve iletken değildir.",
+    "Yarı metaller oda sıcaklığında katıdır ve iletkenlikleri ortadadır.",
+    null,
+    "Soy gazlar oda sıcaklığında gazdır, elektriği iyi iletmez."
+   ],
+   "ipucu": [
+    "Sıvı olması seni şaşırtmasın; öteki iki özelliğe bak.",
+    "Oda sıcaklığında sıvı olan tek ünlü metali hatırla."
+   ],
+   "cozum": [
+    "Parlaklık ve iyi iletkenlik metal özelliğidir.",
+    "Cıva, oda sıcaklığında sıvı olan bir metaldir."
+   ],
+   "sure": 65
+  },
+  {
+   "id": "periyodik-21",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Bir sınıf, periyodik sistemi apartmana benzetiyor. Yatay katlar periyotları, düşey sıralar grupları gösteriyor. Dört öğrenci A, B, C, D dairelerini seçiyor: A Ali’nin, B Bade’nin, C Can’ın, D Deniz’in.",
+   "kok": "Aynı aileden, yani kimyasal özellikleri en çok benzeyen iki daire hangisidir?",
+   "sekil": "<svg viewBox='0 0 320 126'><text class='c-yazi' x='52.5' y='18' font-size='13' text-anchor='middle'>1A</text><text class='c-yazi' x='86.5' y='18' font-size='13' text-anchor='middle'>2A</text><text class='c-yazi' x='128.5' y='18' font-size='13' text-anchor='middle'>3A</text><text class='c-yazi' x='162.5' y='18' font-size='13' text-anchor='middle'>4A</text><text class='c-yazi' x='196.5' y='18' font-size='13' text-anchor='middle'>5A</text><text class='c-yazi' x='230.5' y='18' font-size='13' text-anchor='middle'>6A</text><text class='c-yazi' x='264.5' y='18' font-size='13' text-anchor='middle'>7A</text><text class='c-yazi' x='298.5' y='18' font-size='13' text-anchor='middle'>8A</text><text class='c-yazi' x='17' y='47' font-size='13' text-anchor='middle'>1.</text><rect class='c-cizgi' x='36' y='26' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='26' width='33' height='31' rx='2'/><text class='c-yazi' x='17' y='79' font-size='13' text-anchor='middle'>2.</text><rect class='c-dolu2' x='36' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='52.5' y='79' font-size='15' text-anchor='middle'>B</text><rect class='c-cizgi' x='70' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='112' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='146' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='58' width='33' height='31' rx='2'/><rect class='c-dolu2' x='214' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='230.5' y='79' font-size='15' text-anchor='middle'>A</text><rect class='c-cizgi' x='248' y='58' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='58' width='33' height='31' rx='2'/><text class='c-yazi' x='17' y='111' font-size='13' text-anchor='middle'>3.</text><rect class='c-cizgi' x='36' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='70' y='90' width='33' height='31' rx='2'/><rect class='c-dolu2' x='112' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='128.5' y='111' font-size='15' text-anchor='middle'>D</text><rect class='c-cizgi' x='146' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='180' y='90' width='33' height='31' rx='2'/><rect class='c-dolu2' x='214' y='90' width='33' height='31' rx='2'/><text class='c-yazi' x='230.5' y='111' font-size='15' text-anchor='middle'>C</text><rect class='c-cizgi' x='248' y='90' width='33' height='31' rx='2'/><rect class='c-cizgi' x='282' y='90' width='33' height='31' rx='2'/></svg>",
+   "sik": [
+    "Ali ile Bade",
+    "Can ile Deniz",
+    "Ali ile Can",
+    "Bade ile Deniz"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Aynı kattalar; kat periyodu gösterir, benzerlik katta aranmaz.",
+    "Aynı kattalar ama sütunları farklı.",
+    null,
+    "Hem katları hem sütunları farklı."
+   ],
+   "ipucu": [
+    "Kat, tablodaki hangi bilgiye karşılık geliyor?",
+    "Aile, düşey sütuna karşılık gelir: alt alta olanları bul."
+   ],
+   "cozum": [
+    "Katlar periyodu, düşey sıralar grubu gösterir.",
+    "Benzer kimyasal özellik aynı gruptadır.",
+    "Ali ve Can’ın daireleri 6A sütununda alt altadır."
+   ],
+   "sure": 75
+  },
+  {
+   "id": "periyodik-22",
+   "rol": "kanit7",
+   "basamak": 4,
+   "metin": "Dört elementin periyodik sistemdeki yeri tabloda verilmiştir.\nI. X ve Y aynı grupta olduğundan ikisi de metaldir.\nII. Y, Z, T elementlerinden atom numarası en büyük olan T, en küçük olan Y’dir.\nIII. Tepkimeye girme isteği en az olan T’dir.",
+   "kok": "Tabloya göre hangi yargılar doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 162'><rect class='c-dolu' x='40' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='80' y='26' font-size='13' text-anchor='middle'>element</text><rect class='c-dolu' x='120' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='160' y='26' font-size='13' text-anchor='middle'>periyot</text><rect class='c-dolu' x='200' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='240' y='26' font-size='13' text-anchor='middle'>grup</text><rect class='c-cizgi' x='40' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='80' y='56' font-size='13' text-anchor='middle'>X</text><rect class='c-cizgi' x='120' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='160' y='56' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='200' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='240' y='56' font-size='13' text-anchor='middle'>1A</text><rect class='c-cizgi' x='40' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='80' y='86' font-size='13' text-anchor='middle'>Y</text><rect class='c-cizgi' x='120' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='160' y='86' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='200' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='240' y='86' font-size='13' text-anchor='middle'>1A</text><rect class='c-cizgi' x='40' y='96' width='80' height='30' rx='0'/><text class='c-yazi' x='80' y='116' font-size='13' text-anchor='middle'>Z</text><rect class='c-cizgi' x='120' y='96' width='80' height='30' rx='0'/><text class='c-yazi' x='160' y='116' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='200' y='96' width='80' height='30' rx='0'/><text class='c-yazi' x='240' y='116' font-size='13' text-anchor='middle'>7A</text><rect class='c-cizgi' x='40' y='126' width='80' height='30' rx='0'/><text class='c-yazi' x='80' y='146' font-size='13' text-anchor='middle'>T</text><rect class='c-cizgi' x='120' y='126' width='80' height='30' rx='0'/><text class='c-yazi' x='160' y='146' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='200' y='126' width='80' height='30' rx='0'/><text class='c-yazi' x='240' y='146' font-size='13' text-anchor='middle'>8A</text></svg>",
+   "sik": [
+    "Yalnız II",
+    "I ve II",
+    "I, II ve III",
+    "II ve III"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "II doğru, ama T’nin soy gaz olduğu da doğru.",
+    "I yanlış: X hidrojendir, 1A’da olsa da metal değildir.",
+    "I yanlış: X hidrojendir, metal sayılmaz.",
+    null
+   ],
+   "ipucu": [
+    "X’in 1. periyotta olduğuna dikkat et; orada kim var?",
+    "Aynı satırda grup büyüdükçe atom numarası artar."
+   ],
+   "cozum": [
+    "X: 1. periyot 1A, hidrojen: ametal. I yanlış.",
+    "Y, Z, T aynı satırda; soldan sağa 1A, 7A, 8A: Y < Z < T. II doğru.",
+    "T 8A’da, soy gaz: III doğru."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "periyodik-23",
+   "rol": "kanit21",
+   "basamak": 2,
+   "kok": "Yarı metaller periyodik sistemde nerede bulunur?",
+   "sik": [
+    "Tablonun en sol sütununda",
+    "Metaller ile ametallerin arasında",
+    "Tablonun en sağ sütununda",
+    "Yalnız 1. periyotta"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "En solda alkali metaller ve hidrojen vardır.",
+    null,
+    "En sağda soy gazlar vardır.",
+    "1. periyotta hidrojen ve helyum vardır; ikisi de yarı metal değildir."
+   ],
+   "ipucu": [
+    "Bor ve silisyumun yerini hatırla.",
+    "Özellikleri gibi yerleri de iki sınıfın ortasındadır."
+   ],
+   "cozum": [
+    "Bor 3A, silisyum 4A’dadır.",
+    "Bir yanlarında metaller, öteki yanlarında ametaller durur."
+   ],
+   "sure": 45
+  },
+  {
+   "id": "periyodik-24",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Yemeğe attığımız sofra tuzu, iki elementin birleşmesiyle oluşur: atom numarası 11 olan sodyum ve atom numarası 17 olan klor. Sodyum tek başına suyla şiddetli tepkime verir, klor ise zehirli bir gazdır. Birleşince bambaşka bir madde olurlar.",
+   "kok": "Bu iki elementin tablodaki yeri için hangisi söylenebilir?",
+   "sik": [
+    "Aynı periyotta, farklı gruptadırlar.",
+    "Aynı grupta, farklı periyottadırlar.",
+    "Hem aynı grupta hem aynı periyottadırlar.",
+    "İkisi de tablonun metal bölümündedir."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Grup sütundur; biri 1A, öteki 7A’da.",
+    "İki element aynı kutuda olamaz; grupları farklı.",
+    "Klor 7A’da bir ametaldir."
+   ],
+   "ipucu": [
+    "Satır sonları 2, 10, 18. 11 ve 17 hangi satırda?",
+    "11 satırın başında, 17 sondan bir önceki yerde."
+   ],
+   "cozum": [
+    "11 ve 17, 10’dan büyük, 18’den küçük: ikisi de 3. periyotta.",
+    "Sodyum 1A’da, klor 7A’da: gruplar farklı."
+   ],
+   "sure": 70
+  },
+  {
+   "id": "periyodik-25",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Bir süsleme ustası, küçük bir altın parçasını özel bir tokmakla uzun süre dövüyor. Altın dağılmıyor, yayılıp neredeyse tüy kadar ince bir yaprağa dönüşüyor. Usta, “Aynısını kükürtle yapamazsın, daha ilk vuruşta ufalanır.” diyor.",
+   "kok": "Altının ince bir yaprağa dönüşebilmesi hangi özelliğin sonucudur?",
+   "sik": [
+    "Metallerin ısıyı iyi iletmesi",
+    "Metallerin dövülerek levha hâline gelebilmesi",
+    "Ametallerin kırılgan olması",
+    "Metallerin elektriği iyi iletmesi"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Isı iletimi metal özelliğidir ama burada ısıdan söz edilmiyor.",
+    null,
+    "Altın kırılmadan inceliyor; bu, kırılganlığın tersi.",
+    "Doğru bir özellik, ama inceltme elektrikle ilgili değil."
+   ],
+   "ipucu": [
+    "Usta altına ne yapıyor, altın nasıl değişiyor?",
+    "Kırılmadan yassılaşmak hangi özelliğin adı?"
+   ],
+   "cozum": [
+    "Altın bir metaldir.",
+    "Dövülünce dağılmadan yayılıyor: levha hâline geliyor."
+   ],
+   "sure": 65
+  },
+  {
+   "id": "periyodik-26",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Aynı büyüklükteki üç katı elementin elektrik iletimi ölçülüyor; sonuçlar temsilî grafikte. Elementlerin adresleri şöyle:\nK: 3. periyot, 2A\nL: 3. periyot, 6A\nM: 3. periyot, 4A",
+   "kok": "Grafikteki 1, 2 ve 3 numaralı sütunlar hangi elementlere ait olabilir?",
+   "sekil": "<svg viewBox='0 0 320 166'><text class='c-yazi' x='10' y='16' font-size='12' text-anchor='start'>Elektrik iletimi (temsilî)</text><line class='c-cizgi' x1='40' y1='24' x2='40' y2='140'/><line class='c-cizgi' x1='40' y1='140' x2='310' y2='140'/><rect class='c-dolu' x='67.6667' y='40' width='40' height='100' rx='0'/><text class='c-yazi' x='87.6667' y='158' font-size='14' text-anchor='middle'>1</text><rect class='c-dolu' x='155' y='102' width='40' height='38' rx='0'/><text class='c-yazi' x='175' y='158' font-size='14' text-anchor='middle'>2</text><text class='c-yazi' x='262.333' y='134' font-size='12' text-anchor='middle'>yok</text><text class='c-yazi' x='262.333' y='158' font-size='14' text-anchor='middle'>3</text></svg>",
+   "sik": [
+    "1: K · 2: M · 3: L",
+    "1: K · 2: L · 3: M",
+    "1: M · 2: K · 3: L",
+    "1: L · 2: M · 3: K"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "2 numara orta iletken; L ise 6A’da bir ametaldir.",
+    "En iyi ileten metaldir; M 4A’da, 3. periyotta bir yarı metaldir.",
+    "Sıra tersine dönmüş: ametal en iyi iletken olarak alınmış."
+   ],
+   "ipucu": [
+    "Her harfin sınıfını tabloya bakarak yaz.",
+    "İletimi sırala: metal, yarı metal, ametal."
+   ],
+   "cozum": [
+    "K: 3. periyot 2A, metal: en iyi iletir.",
+    "M: 3. periyot 4A, yarı metal (silisyum): orta.",
+    "L: 3. periyot 6A, ametal: iletmez.",
+    "1: K, 2: M, 3: L."
+   ],
+   "sure": 130
+  },
+  {
+   "id": "periyodik-27",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Eski bir periyodik tablo afişinden bir parça kopmuş. Kopan parçada altı kutu var. Kutulardaki sayılar atom numarasını gösteriyor; iki kutunun sayısı silinmiş, yerine X ve Y yazılmış.",
+   "kok": "X ve Y için hangisi doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 96'><rect class='c-cizgi' x='100' y='8' width='40' height='40' rx='0'/><text class='c-yazi' x='120' y='34' font-size='16' text-anchor='middle'>5</text><rect class='c-cizgi' x='140' y='8' width='40' height='40' rx='0'/><text class='c-yazi' x='160' y='34' font-size='16' text-anchor='middle'>6</text><rect class='c-dolu2' x='180' y='8' width='40' height='40' rx='0'/><text class='c-yazi' x='200' y='34' font-size='16' text-anchor='middle'>X</text><rect class='c-dolu2' x='100' y='48' width='40' height='40' rx='0'/><text class='c-yazi' x='120' y='74' font-size='16' text-anchor='middle'>Y</text><rect class='c-cizgi' x='140' y='48' width='40' height='40' rx='0'/><text class='c-yazi' x='160' y='74' font-size='16' text-anchor='middle'>14</text><rect class='c-cizgi' x='180' y='48' width='40' height='40' rx='0'/><text class='c-yazi' x='200' y='74' font-size='16' text-anchor='middle'>15</text></svg>",
+   "sik": [
+    "X: 7, ametal · Y: 13, ametal",
+    "X: 7, yarı metal · Y: 12, metal",
+    "X: 16, ametal · Y: 7, metal",
+    "X: 7, ametal · Y: 13, metal"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Numaralar doğru; ama 13 numaranın yeri 3. periyot 3A, yani metal.",
+    "Y, 14’ün hemen solunda; numarası 13 olur.",
+    "X üst satırda, 6’nın sağında: 7. 16 alt satırın devamı olurdu.",
+    null
+   ],
+   "ipucu": [
+    "Aynı satırda sağa bir adım, numarayı 1 artırır.",
+    "Bulduğun numaraların grubunu yaz: satırlar 2, 10 ve 18’de biter."
+   ],
+   "cozum": [
+    "X, 6’nın sağında: 7. Y, 14’ün solunda: 13.",
+    "7: 2. periyot 5A, azot: ametal.",
+    "13: 3. periyot 3A, alüminyum: metal."
+   ],
+   "sure": 120
+  }
+ ],
+ "hata": [
+  {
+   "soru": "Atom numarası 2 olan helyumun yeri neresidir?",
+   "satir": [
+    "Atom numarası 2, ilk satırdadır: 1. periyot.",
+    "Satırda ikinci sıradadır, öyleyse 2A grubundadır.",
+    "Helyumun yeri 1. periyot, 2A’dır."
+   ],
+   "yanlis": 1,
+   "neden": "1. periyotta yalnız iki element vardır; ikincisi tablonun en sağında durur.",
+   "dogrusu": "Helyum 1. periyot, 8A grubundadır ve soy gazdır."
+  },
+  {
+   "soru": "Magnezyuma kimyasal özellikçe en çok hangisi benzer: sodyum mu, berilyum mu?",
+   "satir": [
+    "Mg: 3. periyot, 2A",
+    "Na: 3. periyot, 1A · Be: 2. periyot, 2A",
+    "Aynı periyottakiler benzer olduğundan cevap sodyumdur."
+   ],
+   "yanlis": 2,
+   "neden": "Benzerlik aynı periyotta değil, aynı grupta aranır.",
+   "dogrusu": "Mg ile Be aynı grupta (2A) olduğundan cevap berilyumdur."
+  },
+  {
+   "soru": "Hidrojen hangi sınıftandır?",
+   "satir": [
+    "Hidrojen 1. periyottadır.",
+    "1A grubunda gösterilir.",
+    "1A’daki bütün elementler metaldir.",
+    "Hidrojen metaldir."
+   ],
+   "yanlis": 2,
+   "neden": "1A’da bir istisna vardır: hidrojen metal özelliği göstermez.",
+   "dogrusu": "Hidrojen 1A’da gösterilir ama ametaldir."
+  }
+ ],
+ "soy": [
+  {
+   "cumle": [
+    {
+     "t": "Selin, okulun bilim panosunu hazırlıyor.",
+     "g": false
+    },
+    {
+     "t": "Panonun çerçevesini dedesiyle birlikte boyadılar.",
+     "g": false
+    },
+    {
+     "t": "Panoya 3. periyodun 3A grubundaki elementi yazacak.",
+     "g": true
+    },
+    {
+     "t": "Yazıları mavi kalemle yazmayı seviyor.",
+     "g": false
+    },
+    {
+     "t": "Elementin altına sınıfını da ekleyecek.",
+     "g": true
+    },
+    {
+     "t": "Selin sınıf olarak ne yazmalıdır?",
+     "g": true
+    }
+   ],
+   "asil": "3. periyot 3A’daki element hangi sınıftandır? (metal, alüminyum)"
+  },
+  {
+   "cumle": [
+    {
+     "t": "Okulun laboratuvarı ikinci katta.",
+     "g": false
+    },
+    {
+     "t": "Rafta etiketi düşmüş katı bir element var.",
+     "g": true
+    },
+    {
+     "t": "Rafı geçen hafta nöbetçi öğrenciler düzenledi.",
+     "g": false
+    },
+    {
+     "t": "Öğretmen elementi devreye bağlıyor, ampul yanmıyor.",
+     "g": true
+    },
+    {
+     "t": "Element mat görünüyor ve çekiçle vurulunca ufalanıyor.",
+     "g": true
+    },
+    {
+     "t": "Bu element hangi sınıfta olabilir?",
+     "g": true
+    }
+   ],
+   "asil": "Parlak olmayan, vurunca kırılan ve iletmeyen katı hangi sınıftandır? (ametal)"
+  }
+ ]
+}

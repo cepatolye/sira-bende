@@ -1,0 +1,1084 @@
+{
+ "id": "kalitim",
+ "ders": "fen",
+ "ad": "Kalıtım",
+ "soz": "Bu konu bitince genleri harflerle yazacak, çaprazlama yapıp yavruların nasıl olabileceğini yüzdeyle söyleyebileceksin.",
+ "nerede": "Tarımda verimli tohum seçerken, hayvan yetiştirirken ve kalıtsal hastalık riskini anlamada kullanılır. Kardeşlerin neden hem benzediğini hem ayrıldığını da açıklar.",
+ "onkosul": [
+  "dna"
+ ],
+ "temel": [
+  {
+   "baslik": "Gen",
+   "metin": "DNA’nın bir özellikle ilgili bilgi taşıyan bölümüdür. Genler kromozomların üstünde bulunur ve üreme hücreleriyle yavruya geçer.",
+   "ornek": "göz rengi geni, boy geni"
+  },
+  {
+   "baslik": "Yüzde",
+   "metin": "Dört eşit parçanın her biri %25 eder. İki parça %50, üç parça %75, dört parça %100 olur.",
+   "ornek": "4 gözden 1’i: %25"
+  }
+ ],
+ "hap": [
+  {
+   "baslik": "Baskın ve çekinik",
+   "metin": "Baskın gen büyük, çekinik gen aynı harfin küçüğüyle yazılır. Bir baskın gen varsa baskın özellik görünür. Çekinik özellik iki çekinik genle görünür.",
+   "ornek": "UU uzun · Uu uzun · uu kısa",
+   "tuzak": "Baskın, “daha iyi” ya da “daha çok bulunan” demek değildir."
+  },
+  {
+   "baslik": "Saf ve melez",
+   "metin": "İki gen aynıysa canlı o özellik için saf (homozigot), farklıysa melezdir (heterozigot).",
+   "ornek": "UU saf · uu saf · Uu melez",
+   "tuzak": "uu da saftır; saf yalnız baskın olan değildir."
+  },
+  {
+   "baslik": "Genotip ve fenotip",
+   "metin": "Genotip canlının genleridir, harfle yazılır. Fenotip görünen özelliktir, sözle söylenir. Fenotipte genlerin yanında çevrenin de etkisi olabilir.",
+   "ornek": "genotip Uu, fenotip uzun boylu",
+   "tuzak": "UU ile Uu aynı görünür ama genotipleri farklıdır."
+  },
+  {
+   "baslik": "Çaprazlama karesi",
+   "metin": "Bir ebeveynin genlerini üste, ötekininkini yana yaz. Her göze üstündeki ve yanındaki harfi yaz. Her göz %25 eder.",
+   "ornek": "Uu × Uu → %75 uzun, %25 kısa",
+   "tuzak": "%25, “dört yavrudan biri kesin” demek değildir; olasılıktır."
+  },
+  {
+   "baslik": "Kız mı, erkek mi?",
+   "metin": "Kadın XX, erkek XY’dir. Anne hep X verir. Babadan X gelirse kız, Y gelirse erkek olur. Her doğumda olasılık %50’dir.",
+   "ornek": "XX × XY → %50 kız, %50 erkek",
+   "tuzak": "Önceki çocukların cinsiyeti sonrakini etkilemez."
+  },
+  {
+   "baslik": "Akraba evliliği",
+   "metin": "Akrabalar aynı çekinik hastalık genini taşıyabilir. Bu yüzden akraba evliliğinde çekinik hastalıkların çocukta görülme olasılığı artar.",
+   "ornek": "Aa × Aa → %25 hasta",
+   "tuzak": "“Kesin hasta doğar” yanlıştır; artan, olasılıktır."
+  }
+ ],
+ "gorsel": [
+  {
+   "baslik": "Kareyi oku: Uu × Uu",
+   "svg": "<svg viewBox='0 0 320 144'><text class='c-yazi' x='140' y='14' font-size='12' text-anchor='middle'>anneden</text><text class='c-yazi' x='4' y='80' font-size='12' text-anchor='start'>babadan</text><text class='c-yazi' x='109' y='42' font-size='17' text-anchor='middle'>U</text><text class='c-yazi' x='171' y='42' font-size='17' text-anchor='middle'>u</text><text class='c-yazi' x='64' y='78' font-size='17' text-anchor='middle'>U</text><text class='c-yazi' x='64' y='122' font-size='17' text-anchor='middle'>u</text><rect class='c-dolu' x='78' y='50' width='62' height='44' rx='0'/><text class='c-yazi' x='109' y='78' font-size='17' text-anchor='middle'>UU</text><rect class='c-dolu' x='140' y='50' width='62' height='44' rx='0'/><text class='c-yazi' x='171' y='78' font-size='17' text-anchor='middle'>Uu</text><rect class='c-dolu' x='78' y='94' width='62' height='44' rx='0'/><text class='c-yazi' x='109' y='122' font-size='17' text-anchor='middle'>Uu</text><rect class='c-dolu2' x='140' y='94' width='62' height='44' rx='0'/><text class='c-yazi' x='171' y='122' font-size='17' text-anchor='middle'>uu</text><text class='c-yazi' x='212' y='64' font-size='13' text-anchor='start'>uzun: %75</text><text class='c-yazi' x='212' y='83' font-size='13' text-anchor='start'>kısa: %25</text></svg>",
+   "balon": [
+    {
+     "x": 48,
+     "y": 8,
+     "metin": "Üstte annenin iki geni."
+    },
+    {
+     "x": 10,
+     "y": 30,
+     "metin": "Yanda babanın iki geni."
+    },
+    {
+     "x": 33,
+     "y": 50,
+     "metin": "Göz: üstteki ve yandaki harf."
+    },
+    {
+     "x": 55,
+     "y": 84,
+     "metin": "Yalnız bu göz kısa boylu: uu."
+    }
+   ]
+  },
+  {
+   "baslik": "Soyağacını oku",
+   "svg": "<svg viewBox='0 0 320 162'><line class='c-cizgi' x1='116' y1='22' x2='204' y2='22'/><line class='c-cizgi' x1='160' y1='22' x2='160' y2='72'/><line class='c-cizgi' x1='53.3333' y1='72' x2='266.667' y2='72'/><line class='c-cizgi' x1='53.3333' y1='72' x2='53.3333' y2='89'/><line class='c-cizgi' x1='160' y1='72' x2='160' y2='89'/><line class='c-cizgi' x1='266.667' y1='72' x2='266.667' y2='89'/><circle class='c-cizgi' cx='102' cy='22' r='15'/><text class='c-yazi' x='102' y='53' font-size='12' text-anchor='middle'>Aa</text><rect class='c-cizgi' x='204' y='8' width='28' height='28' rx='1'/><text class='c-yazi' x='218' y='53' font-size='12' text-anchor='middle'>Aa</text><circle class='c-cizgi' cx='53.3333' cy='104' r='15'/><text class='c-yazi' x='53.3333' y='135' font-size='12' text-anchor='middle'>A_</text><rect class='c-dolu2' x='146' y='90' width='28' height='28' rx='1'/><text class='c-yazi' x='160' y='109' font-size='14' text-anchor='middle'>H</text><text class='c-yazi' x='160' y='135' font-size='12' text-anchor='middle'>aa</text><rect class='c-cizgi' x='252.667' y='90' width='28' height='28' rx='1'/><text class='c-yazi' x='266.667' y='135' font-size='12' text-anchor='middle'>A_</text><text class='c-yazi' x='160' y='154' font-size='12' text-anchor='middle'>daire: kadın  kare: erkek  H: hasta</text></svg>",
+   "balon": [
+    {
+     "x": 50,
+     "y": 78,
+     "metin": "Buradan başla: hasta, kesin aa."
+    },
+    {
+     "x": 18,
+     "y": 14,
+     "metin": "Hasta çocuğa a verdi: taşıyıcı."
+    },
+    {
+     "x": 84,
+     "y": 14,
+     "metin": "Bu da a verdi: taşıyıcı."
+    },
+    {
+     "x": 16,
+     "y": 60,
+     "metin": "AA ya da Aa, kesin değil."
+    }
+   ]
+  }
+ ],
+ "kagit": [
+  {
+   "soru": "Melez düzgün tohumlu iki bezelye çaprazlanıyor. Buruşuk tohum olasılığını bul.",
+   "satir": [
+    {
+     "yaz": "D düzgün, d buruşuk",
+     "balon": "Baskına büyük harf verdim."
+    },
+    {
+     "yaz": "Dd × Dd",
+     "balon": "Melez, iki farklı gen demek."
+    },
+    {
+     "yaz": "DD, Dd, Dd, dd",
+     "balon": "Kareyi doldurdum."
+    },
+    {
+     "yaz": "buruşuk: dd, 1 göz",
+     "balon": "Çekinik ancak iki tane olunca görünür."
+    },
+    {
+     "yaz": "1 göz = %25",
+     "balon": "Dört göz %100 eder."
+    }
+   ],
+   "sonuc": "%25"
+  },
+  {
+   "soru": "Mor çiçekli bir bitkinin beyaz çiçekli bitkiyle çaprazlanmasından beyaz yavru çıkıyor. Mor bitkinin genotipi nedir?",
+   "satir": [
+    {
+     "yaz": "beyaz yavru: mm",
+     "balon": "Çekinik görünen kesindir, ondan başladım."
+    },
+    {
+     "yaz": "mor bitki: M_",
+     "balon": "Mor görünüyor, bir geni kesin M."
+    },
+    {
+     "yaz": "yavrudaki bir m, mor bitkiden",
+     "balon": "Her ebeveyn bir gen verir."
+    },
+    {
+     "yaz": "M_ → Mm",
+     "balon": "Boşluğu doldurdum."
+    }
+   ],
+   "sonuc": "Mm"
+  },
+  {
+   "soru": "Mm × mm çaprazlamasından 500 bitki elde ediliyor. Yaklaşık kaçı mor çiçeklidir?",
+   "satir": [
+    {
+     "yaz": "Mm × mm → Mm, mm, Mm, mm",
+     "balon": "Kareyi çizdim."
+    },
+    {
+     "yaz": "mor: Mm, 2 göz = %50",
+     "balon": "M varsa mor görünür."
+    },
+    {
+     "yaz": "500 ÷ 2 = 250",
+     "balon": "Yarısı, yaklaşık değer."
+    }
+   ],
+   "sonuc": "250"
+  }
+ ],
+ "sorular": [
+  {
+   "id": "kalitim-01",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "Bir canlının dış görünüşünde ortaya çıkan özelliğe ne ad verilir?",
+   "sik": [
+    "Genotip",
+    "Fenotip",
+    "Homozigot",
+    "Kalıtım"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Genotip, canlının taşıdığı genlerdir; harflerle yazılır.",
+    null,
+    "Homozigot, iki genin aynı olduğunu anlatır; görünen özelliği değil.",
+    "Kalıtım, özelliklerin yavrulara geçmesidir."
+   ],
+   "ipucu": [
+    "Fotoğrafta görülebilen şeyi soruyor.",
+    "“Uzun boylu”, “mor çiçekli” gibi sözlerle anlatılır."
+   ],
+   "cozum": [
+    "Genler genotip, dıştan görülen özellik fenotiptir."
+   ],
+   "sure": 30
+  },
+  {
+   "id": "kalitim-02",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "Bezelyelerde uzun boy geni U, kısa boy geni u ile gösterilir. Hangisi boy uzunluğu bakımından melezdir (heterozigot)?",
+   "sik": [
+    "UU",
+    "uu",
+    "Uu",
+    "U"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "İki gen aynı: bu saf (homozigot) baskındır.",
+    "İki gen aynı: bu saf (homozigot) çekiniktir.",
+    null,
+    "Bu tek bir gen; bitkide boy için iki gen bulunur."
+   ],
+   "ipucu": [
+    "Melezde iki gen birbirinden farklıdır.",
+    "Biri büyük, biri küçük harf ara."
+   ],
+   "cozum": [
+    "İki geni farklı olan canlı melezdir: Uu"
+   ],
+   "sure": 30
+  },
+  {
+   "id": "kalitim-03",
+   "rol": "yoklama",
+   "basamak": 2,
+   "metin": "Bezelyelerde uzun boy (U) kısa boya (u) baskındır. Melez uzun boylu bir bezelye ile kısa boylu bir bezelye çaprazlanıyor.",
+   "kok": "Yavruların kısa boylu olma olasılığı yüzde kaçtır?",
+   "sekil": "<svg viewBox='0 0 320 144'><text class='c-yazi' x='140' y='14' font-size='12' text-anchor='middle'>melez</text><text class='c-yazi' x='4' y='80' font-size='12' text-anchor='start'>kısa</text><text class='c-yazi' x='4' y='95' font-size='12' text-anchor='start'>boylu</text><text class='c-yazi' x='109' y='42' font-size='17' text-anchor='middle'>U</text><text class='c-yazi' x='171' y='42' font-size='17' text-anchor='middle'>u</text><text class='c-yazi' x='64' y='78' font-size='17' text-anchor='middle'>u</text><text class='c-yazi' x='64' y='122' font-size='17' text-anchor='middle'>u</text><rect class='c-ince' x='78' y='50' width='62' height='44' rx='0'/><text class='c-yazi' x='109' y='78' font-size='17' text-anchor='middle'>?</text><rect class='c-ince' x='140' y='50' width='62' height='44' rx='0'/><text class='c-yazi' x='171' y='78' font-size='17' text-anchor='middle'>?</text><rect class='c-ince' x='78' y='94' width='62' height='44' rx='0'/><text class='c-yazi' x='109' y='122' font-size='17' text-anchor='middle'>?</text><rect class='c-ince' x='140' y='94' width='62' height='44' rx='0'/><text class='c-yazi' x='171' y='122' font-size='17' text-anchor='middle'>?</text></svg>",
+   "sik": [
+    "%50",
+    "%25",
+    "%75",
+    "%0"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Bu, iki melez çaprazlanınca çıkar; burada ebeveynlerden biri uu.",
+    "Bu, iki melezin yavrularında uzun boy olasılığıdır.",
+    "Melez ebeveyn u da verebilir; kısa yavru çıkabilir."
+   ],
+   "ipucu": [
+    "Ebeveynleri harfle yaz: biri Uu, öteki uu.",
+    "Dört gözü doldur ve uu olanları say."
+   ],
+   "cozum": [
+    "Uu × uu",
+    "Gözler: Uu, uu, Uu, uu",
+    "uu iki göz: %50"
+   ],
+   "sure": 45
+  },
+  {
+   "id": "kalitim-04",
+   "rol": "yoklama",
+   "basamak": 3,
+   "metin": "Bir çiçekçi, siparişi için yalnız mor çiçekli bezelye yetiştirmek istiyor. Tek bir beyaz çiçek bile istemiyor. Elinde dört çift bitki var. Mor çiçek geni (M) beyaz çiçek genine (m) baskındır.",
+   "kok": "Çiçekçi hangi çiftin tohumlarını ekmelidir?",
+   "sekil": "<svg viewBox='0 0 320 143'><rect class='c-dolu' x='30' y='4' width='80' height='27' rx='0'/><text class='c-yazi' x='70' y='22' font-size='14' text-anchor='middle'>Çift</text><rect class='c-dolu' x='110' y='4' width='90' height='27' rx='0'/><text class='c-yazi' x='155' y='22' font-size='14' text-anchor='middle'>Anne</text><rect class='c-dolu' x='200' y='4' width='90' height='27' rx='0'/><text class='c-yazi' x='245' y='22' font-size='14' text-anchor='middle'>Baba</text><rect class='c-cizgi' x='30' y='31' width='80' height='27' rx='0'/><text class='c-yazi' x='70' y='49' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='110' y='31' width='90' height='27' rx='0'/><text class='c-yazi' x='155' y='49' font-size='14' text-anchor='middle'>MM</text><rect class='c-cizgi' x='200' y='31' width='90' height='27' rx='0'/><text class='c-yazi' x='245' y='49' font-size='14' text-anchor='middle'>mm</text><rect class='c-cizgi' x='30' y='58' width='80' height='27' rx='0'/><text class='c-yazi' x='70' y='76' font-size='14' text-anchor='middle'>2</text><rect class='c-cizgi' x='110' y='58' width='90' height='27' rx='0'/><text class='c-yazi' x='155' y='76' font-size='14' text-anchor='middle'>Mm</text><rect class='c-cizgi' x='200' y='58' width='90' height='27' rx='0'/><text class='c-yazi' x='245' y='76' font-size='14' text-anchor='middle'>Mm</text><rect class='c-cizgi' x='30' y='85' width='80' height='27' rx='0'/><text class='c-yazi' x='70' y='103' font-size='14' text-anchor='middle'>3</text><rect class='c-cizgi' x='110' y='85' width='90' height='27' rx='0'/><text class='c-yazi' x='155' y='103' font-size='14' text-anchor='middle'>Mm</text><rect class='c-cizgi' x='200' y='85' width='90' height='27' rx='0'/><text class='c-yazi' x='245' y='103' font-size='14' text-anchor='middle'>mm</text><rect class='c-cizgi' x='30' y='112' width='80' height='27' rx='0'/><text class='c-yazi' x='70' y='130' font-size='14' text-anchor='middle'>4</text><rect class='c-cizgi' x='110' y='112' width='90' height='27' rx='0'/><text class='c-yazi' x='155' y='130' font-size='14' text-anchor='middle'>mm</text><rect class='c-cizgi' x='200' y='112' width='90' height='27' rx='0'/><text class='c-yazi' x='245' y='130' font-size='14' text-anchor='middle'>mm</text></svg>",
+   "sik": [
+    "2. çift",
+    "3. çift",
+    "4. çift",
+    "1. çift"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "İki melezin yavrularında beyaz çiçek olasılığı %25’tir.",
+    "Melez ile beyazın yavrularının yarısının beyaz olması beklenir.",
+    "İki beyaz çiçekli bitkinin bütün yavruları beyaz olur.",
+    null
+   ],
+   "ipucu": [
+    "Beyaz yavru çıkmaması için hiçbir gözde mm olmamalı.",
+    "Ebeveynlerden biri yalnız M verirse ne olur?"
+   ],
+   "cozum": [
+    "1. çift: MM × mm → hepsi Mm, hepsi mor",
+    "Öteki çiftlerin hepsinde mm çıkabilir."
+   ],
+   "sure": 70
+  },
+  {
+   "id": "kalitim-05",
+   "rol": "yoklama",
+   "basamak": 4,
+   "metin": "Bezelyelerde mor çiçek geni (M) beyaz çiçek genine (m) baskındır. Bir araştırmacı, mor çiçekli K ve L bitkilerinin genotipini merak ediyor. İkisini de ayrı ayrı beyaz çiçekli bitkilerle çaprazlıyor ve çok sayıda tohumu ekiyor. Çıkan bitkilerin çiçek renklerini tabloya yazıyor. Araştırmacı daha sonra K ile L’yi birbiriyle çaprazlayacak. K’nin genotipi, tablodaki sonuca en uygun olan genotip kabul edilecektir.",
+   "kok": "K ile L çaprazlanınca oluşacak bitkiler için hangisi beklenir?",
+   "sekil": "<svg viewBox='0 0 320 104'><rect class='c-dolu' x='12.5' y='4' width='100' height='42' rx='0'/><text class='c-yazi' x='62.5' y='29.5' font-size='13' text-anchor='middle'>Çaprazlama</text><rect class='c-dolu' x='112.5' y='4' width='95' height='42' rx='0'/><text class='c-yazi' x='160' y='22' font-size='13' text-anchor='middle'>Mor çiçekli</text><text class='c-yazi' x='160' y='37' font-size='13' text-anchor='middle'>yavru</text><rect class='c-dolu' x='207.5' y='4' width='100' height='42' rx='0'/><text class='c-yazi' x='257.5' y='22' font-size='13' text-anchor='middle'>Beyaz çiçekli</text><text class='c-yazi' x='257.5' y='37' font-size='13' text-anchor='middle'>yavru</text><rect class='c-cizgi' x='12.5' y='46' width='100' height='27' rx='0'/><text class='c-yazi' x='62.5' y='64' font-size='13' text-anchor='middle'>K × beyaz</text><rect class='c-cizgi' x='112.5' y='46' width='95' height='27' rx='0'/><text class='c-yazi' x='160' y='64' font-size='13' text-anchor='middle'>402</text><rect class='c-cizgi' x='207.5' y='46' width='100' height='27' rx='0'/><text class='c-yazi' x='257.5' y='64' font-size='13' text-anchor='middle'>0</text><rect class='c-cizgi' x='12.5' y='73' width='100' height='27' rx='0'/><text class='c-yazi' x='62.5' y='91' font-size='13' text-anchor='middle'>L × beyaz</text><rect class='c-cizgi' x='112.5' y='73' width='95' height='27' rx='0'/><text class='c-yazi' x='160' y='91' font-size='13' text-anchor='middle'>197</text><rect class='c-cizgi' x='207.5' y='73' width='100' height='27' rx='0'/><text class='c-yazi' x='257.5' y='91' font-size='13' text-anchor='middle'>203</text></svg>",
+   "sik": [
+    "Yaklaşık dörtte biri beyaz çiçekli olur.",
+    "Tamamı mor çiçekli, yaklaşık yarısı melez olur.",
+    "Tamamı mor çiçekli, hepsi melez olur.",
+    "Yaklaşık yarısı beyaz çiçekli olur."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Bu, iki melezde beklenir; K melez olsaydı 1. çaprazlamada beyazlar da çıkardı.",
+    null,
+    "L yavruya M de verebilir; o zaman yavru MM, yani saf olur.",
+    "Her yavru K’den bir M alır; beyaz çiçek görülmez."
+   ],
+   "ipucu": [
+    "Tablodan K ve L’nin genotipini bul: beyaz yavrusu olmayan ne olabilir?",
+    "K MM, L Mm. Şimdi kareyi çiz."
+   ],
+   "cozum": [
+    "1. çaprazlama: hepsi mor → K = MM",
+    "2. çaprazlama: yarı yarıya → L = Mm",
+    "MM × Mm → MM, MM, Mm, Mm",
+    "Hepsi mor, yarısı melez"
+   ],
+   "sure": 120
+  },
+  {
+   "id": "kalitim-06",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Özelliklerin anne ve babadan yavrulara genler yoluyla aktarılmasına ne denir?",
+   "sik": [
+    "Kalıtım",
+    "Çaprazlama",
+    "Eşlenme",
+    "Bölünme"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Çaprazlama, iki canlının genlerini eşleştirme işidir; yavruda çıkabilecek sonuçları gösterir.",
+    "Eşlenme, DNA’nın kendi kopyasını yapmasıdır.",
+    "Bölünme, bir hücreden yeni hücreler oluşmasıdır."
+   ],
+   "ipucu": [
+    "Anneye ve babaya benzemenin nedenini anlatan sözcük.",
+    "“Miras kalma” anlamına yakındır."
+   ],
+   "cozum": [
+    "Genlerle özelliklerin yavrulara geçmesi kalıtımdır."
+   ],
+   "sure": 30
+  },
+  {
+   "id": "kalitim-07",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "İnsanda bebeğin cinsiyetini belirleyen nedir?",
+   "sik": [
+    "Anneden gelen cinsiyet kromozomu",
+    "Annenin yediği besinler",
+    "Babadan gelen cinsiyet kromozomu",
+    "Ailedeki önceki çocukların cinsiyeti"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Anne her zaman X verir; sonucu değiştiren babadan gelendir.",
+    "Besinler cinsiyet kromozomlarını değiştirmez.",
+    null,
+    "Her doğumda olasılık baştan başlar."
+   ],
+   "ipucu": [
+    "Anne XX, baba XY.",
+    "Hangisi iki farklı kromozom verebilir?"
+   ],
+   "cozum": [
+    "Anne yalnız X verir.",
+    "Baba X verirse kız, Y verirse erkek olur."
+   ],
+   "sure": 35
+  },
+  {
+   "id": "kalitim-08",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Çekinik bir özellik, canlının fenotipinde ne zaman görülür?",
+   "sik": [
+    "Bir baskın, bir çekinik gen bulunduğunda",
+    "İki baskın gen bir araya geldiğinde",
+    "Canlı melez olduğunda",
+    "İki çekinik gen bir araya geldiğinde"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Bu durumda baskın özellik görünür, çekinik gizli kalır.",
+    "O zaman çekinik gen hiç yoktur.",
+    "Melez canlıda baskın özellik görünür.",
+    null
+   ],
+   "ipucu": [
+    "Baskın gen yanındayken çekinik gizli kalır.",
+    "Gizlenmemesi için yanında ne olmamalı?"
+   ],
+   "cozum": [
+    "Baskın gen varsa onun özelliği görünür.",
+    "Çekinik özellik yalnız iki çekinik genle görünür."
+   ],
+   "sure": 35
+  },
+  {
+   "id": "kalitim-09",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "Bezelyelerde uzun boy (U) kısa boya (u) baskındır. Beş bitkinin genotipi şöyledir:\nUU, Uu, uu, Uu, uu",
+   "kok": "Bu bitkilerden kaçı uzun boylu görünür?",
+   "sik": [
+    "1",
+    "3",
+    "2",
+    "5"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Yalnız UU sayılmış; Uu bitkileri de uzun görünür.",
+    null,
+    "Yalnız melezler ya da yalnız kısalar sayılmış.",
+    "uu genotipli bitkiler kısa boyludur."
+   ],
+   "ipucu": [
+    "Bir tane bile U varsa bitki uzun görünür.",
+    "UU ile Uu olanları birlikte say."
+   ],
+   "cozum": [
+    "UU: uzun",
+    "Uu, Uu: uzun",
+    "uu, uu: kısa",
+    "Toplam 3 uzun"
+   ],
+   "sure": 40
+  },
+  {
+   "id": "kalitim-10",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "Bir çaprazlamanın sonuçları karede verilmiş, ebeveynlerin genleri silinmiştir. Düzgün tohum (D), buruşuk tohuma (d) baskındır.",
+   "kok": "Bu çaprazlamanın ebeveynleri hangisidir?",
+   "sekil": "<svg viewBox='0 0 320 144'><text class='c-yazi' x='140' y='14' font-size='12' text-anchor='middle'>1. ebeveyn</text><text class='c-yazi' x='4' y='80' font-size='12' text-anchor='start'>2. ebe-</text><text class='c-yazi' x='4' y='95' font-size='12' text-anchor='start'>veyn</text><text class='c-yazi' x='109' y='42' font-size='17' text-anchor='middle'>?</text><text class='c-yazi' x='171' y='42' font-size='17' text-anchor='middle'>?</text><text class='c-yazi' x='64' y='78' font-size='17' text-anchor='middle'>?</text><text class='c-yazi' x='64' y='122' font-size='17' text-anchor='middle'>?</text><rect class='c-dolu' x='78' y='50' width='62' height='44' rx='0'/><text class='c-yazi' x='109' y='78' font-size='17' text-anchor='middle'>Dd</text><rect class='c-dolu2' x='140' y='50' width='62' height='44' rx='0'/><text class='c-yazi' x='171' y='78' font-size='17' text-anchor='middle'>dd</text><rect class='c-dolu' x='78' y='94' width='62' height='44' rx='0'/><text class='c-yazi' x='109' y='122' font-size='17' text-anchor='middle'>Dd</text><rect class='c-dolu2' x='140' y='94' width='62' height='44' rx='0'/><text class='c-yazi' x='171' y='122' font-size='17' text-anchor='middle'>dd</text></svg>",
+   "sik": [
+    "Dd × dd",
+    "Dd × Dd",
+    "DD × dd",
+    "dd × dd"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Öyle olsaydı gözlerden birinde DD bulunurdu.",
+    "Öyle olsaydı dört göz de Dd olurdu.",
+    "Öyle olsaydı hiçbir gözde D bulunmazdı."
+   ],
+   "ipucu": [
+    "Karede hiç DD var mı?",
+    "Her yavruda en az bir d var. Bunu hep d veren bir ebeveyn yapar."
+   ],
+   "cozum": [
+    "Her gözde bir d var → bir ebeveyn dd",
+    "Yavruların yarısında D var → öteki ebeveyn Dd"
+   ],
+   "sure": 55
+  },
+  {
+   "id": "kalitim-11",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "Bezelyelerde sarı tohum (S), yeşil tohuma (s) baskındır.",
+   "kok": "Hangi çaprazlamadan yeşil tohumlu yavru çıkamaz?",
+   "sik": [
+    "Ss × Ss",
+    "Ss × ss",
+    "ss × ss",
+    "SS × ss"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "İki ebeveyn de s verirse yavru ss, yani yeşil olur.",
+    "Melez ebeveyn s verirse yavru yeşil olur.",
+    "Bütün yavrular yeşil olur.",
+    null
+   ],
+   "ipucu": [
+    "Yeşil yavru için iki s gerekir.",
+    "s veremeyen bir ebeveyn ara."
+   ],
+   "cozum": [
+    "SS yalnız S verir.",
+    "Her yavruda en az bir S olur; hepsi sarı görünür."
+   ],
+   "sure": 45
+  },
+  {
+   "id": "kalitim-12",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Bir okulun fen kulübü iki düzgün tohumlu bezelyeyi çaprazlayıp elde ettiği tohumları saymış ve grafiğe aktarmıştır. Düzgün tohum geni (D) baskındır.",
+   "kok": "Ebeveynlerin genotipleri büyük olasılıkla hangisidir?",
+   "sekil": "<svg viewBox='0 0 320 184'><text class='c-yazi' x='6' y='14' font-size='12' text-anchor='start'>Tohum sayısı</text><line class='c-ince' x1='44' y1='156' x2='310' y2='156'/><text class='c-yazi' x='38' y='160' font-size='12' text-anchor='end'>0</text><line class='c-ince' x1='44' y1='134.333' x2='310' y2='134.333'/><text class='c-yazi' x='38' y='138.333' font-size='12' text-anchor='end'>50</text><line class='c-ince' x1='44' y1='112.667' x2='310' y2='112.667'/><text class='c-yazi' x='38' y='116.667' font-size='12' text-anchor='end'>100</text><line class='c-ince' x1='44' y1='91' x2='310' y2='91'/><text class='c-yazi' x='38' y='95' font-size='12' text-anchor='end'>150</text><line class='c-ince' x1='44' y1='69.3333' x2='310' y2='69.3333'/><text class='c-yazi' x='38' y='73.3333' font-size='12' text-anchor='end'>200</text><line class='c-ince' x1='44' y1='47.6667' x2='310' y2='47.6667'/><text class='c-yazi' x='38' y='51.6667' font-size='12' text-anchor='end'>250</text><line class='c-ince' x1='44' y1='26' x2='310' y2='26'/><text class='c-yazi' x='38' y='30' font-size='12' text-anchor='end'>300</text><line class='c-cizgi' x1='44' y1='20' x2='44' y2='156'/><line class='c-cizgi' x1='44' y1='156' x2='310' y2='156'/><rect class='c-dolu' x='90.5' y='26' width='40' height='130' rx='0'/><rect class='c-dolu' x='223.5' y='112.667' width='40' height='43.3333' rx='0'/><text class='c-yazi' x='110.5' y='173' font-size='12' text-anchor='middle'>düzgün</text><text class='c-yazi' x='243.5' y='173' font-size='12' text-anchor='middle'>buruşuk</text></svg>",
+   "sik": [
+    "DD × Dd",
+    "DD × DD",
+    "Dd × Dd",
+    "Dd × dd"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Bu durumda buruşuk tohum hiç çıkmazdı.",
+    "İki ebeveynde de d yok; buruşuk tohum çıkmazdı.",
+    null,
+    "dd genotipli ebeveyn buruşuk görünür; soruda ikisi de düzgün."
+   ],
+   "ipucu": [
+    "Buruşuk tohumlar dd’dir. İki d nereden gelmiş?",
+    "300’ün 100’e oranı 3 : 1. Hangi çaprazlama bu oranı verir?"
+   ],
+   "cozum": [
+    "Buruşuk yavru var → iki ebeveyn de d vermiş.",
+    "İkisi de düzgün görünüyor → ikisi de Dd",
+    "Dd × Dd → 3 düzgün : 1 buruşuk, grafiğe uygun"
+   ],
+   "sure": 80
+  },
+  {
+   "id": "kalitim-13",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Üç kızı olan bir ailenin dördüncü çocuğu doğacak. Komşuları farklı yorumlar yapıyor.",
+   "kok": "Kimin yorumu doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 203'><rect class='c-dolu' x='15' y='4' width='80' height='27' rx='0'/><text class='c-yazi' x='55' y='22' font-size='13' text-anchor='middle'>Komşu</text><rect class='c-dolu' x='95' y='4' width='210' height='27' rx='0'/><text class='c-yazi' x='200' y='22' font-size='13' text-anchor='middle'>Yorumu</text><rect class='c-cizgi' x='15' y='31' width='80' height='42' rx='0'/><text class='c-yazi' x='55' y='56.5' font-size='13' text-anchor='middle'>Hasan</text><rect class='c-cizgi' x='95' y='31' width='210' height='42' rx='0'/><text class='c-yazi' x='200' y='49' font-size='13' text-anchor='middle'>“Üç kızdan sonra sıra</text><text class='c-yazi' x='200' y='64' font-size='13' text-anchor='middle'>erkekte, kesin erkek.”</text><rect class='c-cizgi' x='15' y='73' width='80' height='42' rx='0'/><text class='c-yazi' x='55' y='98.5' font-size='13' text-anchor='middle'>Sevgi</text><rect class='c-cizgi' x='95' y='73' width='210' height='42' rx='0'/><text class='c-yazi' x='200' y='91' font-size='13' text-anchor='middle'>“Hep kız olmuş,</text><text class='c-yazi' x='200' y='106' font-size='13' text-anchor='middle'>yine kız olur.”</text><rect class='c-cizgi' x='15' y='115' width='80' height='42' rx='0'/><text class='c-yazi' x='55' y='140.5' font-size='13' text-anchor='middle'>Nermin</text><rect class='c-cizgi' x='95' y='115' width='210' height='42' rx='0'/><text class='c-yazi' x='200' y='133' font-size='13' text-anchor='middle'>“Kız da erkek de olabilir,</text><text class='c-yazi' x='200' y='148' font-size='13' text-anchor='middle'>olasılıklar eşit.”</text><rect class='c-cizgi' x='15' y='157' width='80' height='42' rx='0'/><text class='c-yazi' x='55' y='182.5' font-size='13' text-anchor='middle'>Kadir</text><rect class='c-cizgi' x='95' y='157' width='210' height='42' rx='0'/><text class='c-yazi' x='200' y='175' font-size='13' text-anchor='middle'>“Bunu annenin</text><text class='c-yazi' x='200' y='190' font-size='13' text-anchor='middle'>kromozomu belirler.”</text></svg>",
+   "sik": [
+    "Nermin",
+    "Hasan",
+    "Sevgi",
+    "Kadir"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Önceki doğumlar sonrakini etkilemez; “sıra” diye bir şey yoktur.",
+    "Üç kız olması kızı daha olası yapmaz; olasılık her doğumda aynıdır.",
+    "Anne hep X verir; sonucu babadan gelen kromozom belirler."
+   ],
+   "ipucu": [
+    "Her doğum için kareyi yeniden çiz.",
+    "XX × XY karesinde kaç göz erkek, kaç göz kız?"
+   ],
+   "cozum": [
+    "XX × XY → 2 göz XX, 2 göz XY",
+    "Her doğumda kız %50, erkek %50",
+    "Nermin doğru söylüyor."
+   ],
+   "sure": 65
+  },
+  {
+   "id": "kalitim-14",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Bir çiftlikte siyah bir erkek tavşan ile kahverengi bir dişi tavşanın yavruları oluyor. Yavruların renkleri şekilde verilmiştir. Tavşanlarda siyah tüy geninin (B) kahverengi tüy genine (b) baskın olduğu biliniyor.",
+   "kok": "Baba tavşanın ve siyah yavruların genotipleri hangisidir?",
+   "sekil": "<svg viewBox='0 0 320 150'><line class='c-cizgi' x1='116' y1='28' x2='204' y2='28'/><line class='c-cizgi' x1='160' y1='28' x2='160' y2='66'/><line class='c-cizgi' x1='44' y1='66' x2='276' y2='66'/><line class='c-cizgi' x1='44' y1='66' x2='44' y2='84'/><line class='c-cizgi' x1='102' y1='66' x2='102' y2='84'/><line class='c-cizgi' x1='160' y1='66' x2='160' y2='84'/><line class='c-cizgi' x1='218' y1='66' x2='218' y2='84'/><line class='c-cizgi' x1='276' y1='66' x2='276' y2='84'/><rect class='c-dolu2' x='52' y='10' width='64' height='36' rx='5'/><text class='c-yazi' x='84' y='33' font-size='14' text-anchor='middle'>anne</text><rect class='c-dolu' x='204' y='10' width='64' height='36' rx='5'/><text class='c-yazi' x='236' y='33' font-size='14' text-anchor='middle'>baba</text><text class='c-yazi' x='26' y='33' font-size='12' text-anchor='middle'>kahve</text><text class='c-yazi' x='292' y='33' font-size='12' text-anchor='middle'>siyah</text><rect class='c-dolu' x='19' y='84' width='50' height='34' rx='5'/><text class='c-yazi' x='44' y='106' font-size='13' text-anchor='middle'>siyah</text><rect class='c-dolu2' x='77' y='84' width='50' height='34' rx='5'/><text class='c-yazi' x='102' y='106' font-size='13' text-anchor='middle'>kahve</text><rect class='c-dolu' x='135' y='84' width='50' height='34' rx='5'/><text class='c-yazi' x='160' y='106' font-size='13' text-anchor='middle'>siyah</text><rect class='c-dolu' x='193' y='84' width='50' height='34' rx='5'/><text class='c-yazi' x='218' y='106' font-size='13' text-anchor='middle'>siyah</text><rect class='c-dolu2' x='251' y='84' width='50' height='34' rx='5'/><text class='c-yazi' x='276' y='106' font-size='13' text-anchor='middle'>kahve</text><text class='c-yazi' x='160' y='140' font-size='12' text-anchor='middle'>kahve: kahverengi tüylü</text></svg>",
+   "sik": [
+    "Baba BB, siyah yavrular Bb",
+    "Baba Bb, siyah yavrular Bb",
+    "Baba Bb, siyah yavrular BB",
+    "Baba BB, siyah yavrular BB"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Baba BB olsaydı kahverengi yavru çıkmazdı.",
+    null,
+    "Anne bb; her yavruya bir b verir, siyah yavrular BB olamaz.",
+    "Hem kahverengi yavru hem de annenin verdiği b açıklanamaz."
+   ],
+   "ipucu": [
+    "Kahverengi olanların hepsi bb’dir; önce onları yaz.",
+    "Kahverengi yavru bir b’yi babasından aldı. Siyah yavru annesinden ne aldı?"
+   ],
+   "cozum": [
+    "Anne bb, kahverengi yavrular bb",
+    "Kahverengi yavrunun bir b’si babadan → baba Bb",
+    "Siyah yavrular anneden b alır → Bb"
+   ],
+   "sure": 85
+  },
+  {
+   "id": "kalitim-15",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Deniz, “Bezelyenin boyunu genotipi etkiler.” düşüncesini sınamak istiyor. Bunun için biri UU, öteki uu genotipli iki bezelye tohumu ekiyor ve otuz gün sonra boylarını ölçecek. Kurduğu düzenek tabloda verilmiştir. Öğretmeni, bu hâliyle boy farkının nedeninin anlaşılamayacağını söylüyor ve tek bir değişiklik yapmasını istiyor.",
+   "kok": "Deniz hangi değişikliği yapmalıdır?",
+   "sekil": "<svg viewBox='0 0 320 158'><rect class='c-dolu' x='10' y='4' width='90' height='27' rx='0'/><text class='c-yazi' x='55' y='22' font-size='13' text-anchor='middle'></text><rect class='c-dolu' x='100' y='4' width='105' height='27' rx='0'/><text class='c-yazi' x='152.5' y='22' font-size='13' text-anchor='middle'>1. saksı</text><rect class='c-dolu' x='205' y='4' width='105' height='27' rx='0'/><text class='c-yazi' x='257.5' y='22' font-size='13' text-anchor='middle'>2. saksı</text><rect class='c-cizgi' x='10' y='31' width='90' height='27' rx='0'/><text class='c-yazi' x='55' y='49' font-size='13' text-anchor='middle'>Genotip</text><rect class='c-cizgi' x='100' y='31' width='105' height='27' rx='0'/><text class='c-yazi' x='152.5' y='49' font-size='13' text-anchor='middle'>UU</text><rect class='c-cizgi' x='205' y='31' width='105' height='27' rx='0'/><text class='c-yazi' x='257.5' y='49' font-size='13' text-anchor='middle'>uu</text><rect class='c-cizgi' x='10' y='58' width='90' height='27' rx='0'/><text class='c-yazi' x='55' y='76' font-size='13' text-anchor='middle'>Toprak</text><rect class='c-cizgi' x='100' y='58' width='105' height='27' rx='0'/><text class='c-yazi' x='152.5' y='76' font-size='13' text-anchor='middle'>bahçe toprağı</text><rect class='c-cizgi' x='205' y='58' width='105' height='27' rx='0'/><text class='c-yazi' x='257.5' y='76' font-size='13' text-anchor='middle'>bahçe toprağı</text><rect class='c-cizgi' x='10' y='85' width='90' height='27' rx='0'/><text class='c-yazi' x='55' y='103' font-size='13' text-anchor='middle'>Günlük su</text><rect class='c-cizgi' x='100' y='85' width='105' height='27' rx='0'/><text class='c-yazi' x='152.5' y='103' font-size='13' text-anchor='middle'>100 mL</text><rect class='c-cizgi' x='205' y='85' width='105' height='27' rx='0'/><text class='c-yazi' x='257.5' y='103' font-size='13' text-anchor='middle'>100 mL</text><rect class='c-cizgi' x='10' y='112' width='90' height='42' rx='0'/><text class='c-yazi' x='55' y='137.5' font-size='13' text-anchor='middle'>Yer</text><rect class='c-cizgi' x='100' y='112' width='105' height='42' rx='0'/><text class='c-yazi' x='152.5' y='130' font-size='13' text-anchor='middle'>güneşli</text><text class='c-yazi' x='152.5' y='145' font-size='13' text-anchor='middle'>pencere</text><rect class='c-cizgi' x='205' y='112' width='105' height='42' rx='0'/><text class='c-yazi' x='257.5' y='137.5' font-size='13' text-anchor='middle'>loş koridor</text></svg>",
+   "sik": [
+    "2. saksıya da UU genotipli tohum ekmelidir.",
+    "1. saksıya daha çok su vermelidir.",
+    "Boyları birinci günde ölçmelidir.",
+    "2. saksıyı da güneşli pencereye koymalıdır."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Genotip bağımsız değişkendir; iki saksıda da aynı olursa etkisi görülemez.",
+    "Bu, saksılar arasına yeni bir fark ekler; kontrol edilen değişken bozulur.",
+    "Boy bağımlı değişkendir; bitki büyümeden ölçmek farkı göstermez.",
+    null
+   ],
+   "ipucu": [
+    "Sınanan şey genotip. Onun dışındaki her şey iki saksıda aynı olmalı.",
+    "Tabloda genotipten başka hangi satır farklı?"
+   ],
+   "cozum": [
+    "Bağımsız değişken: genotip, farklı olmalı.",
+    "Bağımlı değişken: boy, sonunda ölçülecek.",
+    "Kontrol edilenler: toprak, su, yer; aynı olmalı.",
+    "Yer farklı → 2. saksı da güneşli pencereye konmalı."
+   ],
+   "sure": 110
+  },
+  {
+   "id": "kalitim-16",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Bir tohum şirketinde saf uzun boylu bezelyeler ile kısa boylu bezelyeler çaprazlanıyor. Elde edilen birinci kuşak bitkiler kendi aralarında çaprazlanıyor ve 800 tohum ekiliyor. Uzun boy geni (U) baskındır. Çalışanlar ikinci kuşak için şu tahminleri yazıyor:\nI. Yaklaşık 200 bitki kısa boylu olur.\nII. Yaklaşık 400 bitki melez olur.\nIII. Uzun boylu bitkilerin hepsi saf olur.",
+   "kok": "Bu tahminlerden hangileri uygundur?",
+   "sekil": "<svg viewBox='0 0 320 125'><rect class='c-cizgi' x='35' y='4' width='250' height='27' rx='5'/><text class='c-yazi' x='160' y='24' font-size='13' text-anchor='middle'>saf uzun × kısa</text><line class='c-cizgi' x1='160' y1='32' x2='160' y2='46'/><polyline class='c-cizgi' points='164.2,39.0 160,46 155.8,39.0'/><rect class='c-cizgi' x='35' y='49' width='250' height='27' rx='5'/><text class='c-yazi' x='160' y='69' font-size='13' text-anchor='middle'>1. kuşak kendi arasında çaprazlanır</text><line class='c-cizgi' x1='160' y1='77' x2='160' y2='91'/><polyline class='c-cizgi' points='164.2,84.0 160,91 155.8,84.0'/><rect class='c-cizgi' x='35' y='94' width='250' height='27' rx='5'/><text class='c-yazi' x='160' y='114' font-size='13' text-anchor='middle'>2. kuşak: 800 bitki</text></svg>",
+   "sik": [
+    "Yalnız I",
+    "I ve III",
+    "I ve II",
+    "II ve III"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "II de uygun: Uu olasılığı %50, 800’ün yarısı 400.",
+    "Uzun boylular arasında melezler de vardır; III uygun değildir.",
+    null,
+    "III uygun değil; I ise uygun: uu olasılığı %25."
+   ],
+   "ipucu": [
+    "Birinci kuşağın hepsi hangi genotipte?",
+    "Uu × Uu karesini çiz, her gözü 200 bitki say."
+   ],
+   "cozum": [
+    "1. kuşak: UU × uu → hepsi Uu",
+    "2. kuşak: Uu × Uu → UU 1, Uu 2, uu 1 göz",
+    "Bir göz 800 ÷ 4 = 200 bitki",
+    "Kısa 200, melez 400; uzunların 200’ü saf, 400’ü melez"
+   ],
+   "sure": 120
+  },
+  {
+   "id": "kalitim-17",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Bir öğretmen kalıtımı iki torbayla anlatıyor. Her torbada iki boncuk var; siyah boncuk baskın geni, beyaz boncuk çekinik geni gösteriyor. Öğrenciler her torbadan bakmadan birer boncuk çekip sonucu yazıyor, boncukları geri koyuyor ve bunu 200 kez yapıyor. Sonuçlar tabloda verilmiştir.",
+   "kok": "Torbalardaki boncuklar için hangisi doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 116'><rect class='c-dolu' x='30' y='4' width='160' height='27' rx='0'/><text class='c-yazi' x='110' y='22' font-size='13' text-anchor='middle'>Çekilen boncuklar</text><rect class='c-dolu' x='190' y='4' width='100' height='27' rx='0'/><text class='c-yazi' x='240' y='22' font-size='13' text-anchor='middle'>Kaç kez?</text><rect class='c-cizgi' x='30' y='31' width='160' height='27' rx='0'/><text class='c-yazi' x='110' y='49' font-size='13' text-anchor='middle'>siyah, siyah</text><rect class='c-cizgi' x='190' y='31' width='100' height='27' rx='0'/><text class='c-yazi' x='240' y='49' font-size='13' text-anchor='middle'>0</text><rect class='c-cizgi' x='30' y='58' width='160' height='27' rx='0'/><text class='c-yazi' x='110' y='76' font-size='13' text-anchor='middle'>siyah, beyaz</text><rect class='c-cizgi' x='190' y='58' width='100' height='27' rx='0'/><text class='c-yazi' x='240' y='76' font-size='13' text-anchor='middle'>103</text><rect class='c-cizgi' x='30' y='85' width='160' height='27' rx='0'/><text class='c-yazi' x='110' y='103' font-size='13' text-anchor='middle'>beyaz, beyaz</text><rect class='c-cizgi' x='190' y='85' width='100' height='27' rx='0'/><text class='c-yazi' x='240' y='103' font-size='13' text-anchor='middle'>97</text></svg>",
+   "sik": [
+    "İkisinde de bir siyah, bir beyaz vardır.",
+    "Birinde siyah ve beyaz, ötekinde iki beyaz vardır.",
+    "Birinde iki siyah, ötekinde iki beyaz vardır.",
+    "Birinde iki siyah, ötekinde siyah ve beyaz vardır."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "O zaman iki siyahın birlikte çıktığı çekilişler de yaklaşık 50 kez görülürdü.",
+    null,
+    "O zaman 200 çekilişin hepsi siyah ve beyaz olurdu.",
+    "O zaman iki beyaz hiç birlikte çıkmazdı."
+   ],
+   "ipucu": [
+    "Hiç “siyah, siyah” çıkmaması ne anlatıyor?",
+    "Her çekilişte en az bir beyaz var. Bir torbada yalnız beyaz olabilir."
+   ],
+   "cozum": [
+    "Her sonuçta bir beyaz var → bir torbada iki beyaz",
+    "Öteki boncuk yarı yarıya siyah ya da beyaz → öteki torba siyah ve beyaz",
+    "Bu, melez ile saf çekiniğin çaprazlanmasını anlatır."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "kalitim-18",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "Siyah tüy geni (B) kahverengi tüy genine (b) baskındır. Saf siyah bir fare ile kahverengi bir farenin yavruları için hangisi doğrudur?",
+   "sik": [
+    "Tamamı saftır ve siyah görünür.",
+    "Yarısı siyah, yarısı kahverengidir.",
+    "Tamamı melezdir ve kahverengi görünür.",
+    "Tamamı melezdir ve siyah görünür."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Kahverengi ebeveyn her yavruya b verir; yavrular saf olamaz.",
+    "Bu, melez siyah ile kahverengi çaprazlanınca beklenir.",
+    "Melezde baskın özellik görünür; baskın olan siyahtır.",
+    null
+   ],
+   "ipucu": [
+    "Ebeveynleri harfle yaz: BB ve bb.",
+    "Birinden B, ötekinden b gelir."
+   ],
+   "cozum": [
+    "BB × bb → hepsi Bb",
+    "Bb: melez, siyah görünür"
+   ],
+   "sure": 45
+  },
+  {
+   "id": "kalitim-19",
+   "rol": "kanit7",
+   "basamak": 2,
+   "metin": "Karede, anne ve babanın cinsiyet kromozomları gösterilmiştir.",
+   "kok": "? işaretli gözdeki çocuk için hangisi doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 144'><text class='c-yazi' x='140' y='14' font-size='12' text-anchor='middle'>anne</text><text class='c-yazi' x='4' y='80' font-size='12' text-anchor='start'>baba</text><text class='c-yazi' x='109' y='42' font-size='17' text-anchor='middle'>X</text><text class='c-yazi' x='171' y='42' font-size='17' text-anchor='middle'>X</text><text class='c-yazi' x='64' y='78' font-size='17' text-anchor='middle'>X</text><text class='c-yazi' x='64' y='122' font-size='17' text-anchor='middle'>Y</text><rect class='c-dolu' x='78' y='50' width='62' height='44' rx='0'/><text class='c-yazi' x='109' y='78' font-size='17' text-anchor='middle'>XX</text><rect class='c-dolu' x='140' y='50' width='62' height='44' rx='0'/><text class='c-yazi' x='171' y='78' font-size='17' text-anchor='middle'>XX</text><rect class='c-dolu' x='78' y='94' width='62' height='44' rx='0'/><text class='c-yazi' x='109' y='122' font-size='17' text-anchor='middle'>XY</text><rect class='c-ince' x='140' y='94' width='62' height='44' rx='0'/><text class='c-yazi' x='171' y='122' font-size='17' text-anchor='middle'>?</text></svg>",
+   "sik": [
+    "Erkektir, Y kromozomunu babasından almıştır.",
+    "Erkektir, Y kromozomunu annesinden almıştır.",
+    "Kızdır, iki X kromozomunu da annesinden almıştır.",
+    "Kızdır, X kromozomunu babasından almıştır."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Annede Y kromozomu yoktur.",
+    "Her ebeveyn bir kromozom verir; bu göze babadan Y gelir.",
+    "O gözün yanında Y var; babadan X gelmiyor."
+   ],
+   "ipucu": [
+    "Gözün üstündeki ve yanındaki harfleri birleştir.",
+    "Üstte X, yanda Y var."
+   ],
+   "cozum": [
+    "Üstten X, yandan Y gelir: XY",
+    "XY erkektir; Y babadan gelir."
+   ],
+   "sure": 45
+  },
+  {
+   "id": "kalitim-20",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Bir öğrenci bezelyelerle ilgili özet tablosu hazırlamış ama satırlardan birinde yanlış yapmıştır. Mor çiçek (M) beyaza (m), sarı tohum (S) yeşile (s), uzun boy (U) kısaya (u), düzgün tohum (D) buruşuğa (d) baskındır.",
+   "kok": "Yanlış olan satır hangisidir?",
+   "sekil": "<svg viewBox='0 0 320 143'><rect class='c-dolu' x='5' y='4' width='48' height='27' rx='0'/><text class='c-yazi' x='29' y='22' font-size='13' text-anchor='middle'>Satır</text><rect class='c-dolu' x='53' y='4' width='66' height='27' rx='0'/><text class='c-yazi' x='86' y='22' font-size='13' text-anchor='middle'>Genotip</text><rect class='c-dolu' x='119' y='4' width='80' height='27' rx='0'/><text class='c-yazi' x='159' y='22' font-size='13' text-anchor='middle'>Saf / melez</text><rect class='c-dolu' x='199' y='4' width='116' height='27' rx='0'/><text class='c-yazi' x='257' y='22' font-size='13' text-anchor='middle'>Fenotip</text><rect class='c-cizgi' x='5' y='31' width='48' height='27' rx='0'/><text class='c-yazi' x='29' y='49' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='53' y='31' width='66' height='27' rx='0'/><text class='c-yazi' x='86' y='49' font-size='13' text-anchor='middle'>Mm</text><rect class='c-cizgi' x='119' y='31' width='80' height='27' rx='0'/><text class='c-yazi' x='159' y='49' font-size='13' text-anchor='middle'>melez</text><rect class='c-cizgi' x='199' y='31' width='116' height='27' rx='0'/><text class='c-yazi' x='257' y='49' font-size='13' text-anchor='middle'>mor çiçekli</text><rect class='c-cizgi' x='5' y='58' width='48' height='27' rx='0'/><text class='c-yazi' x='29' y='76' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='53' y='58' width='66' height='27' rx='0'/><text class='c-yazi' x='86' y='76' font-size='13' text-anchor='middle'>ss</text><rect class='c-cizgi' x='119' y='58' width='80' height='27' rx='0'/><text class='c-yazi' x='159' y='76' font-size='13' text-anchor='middle'>saf</text><rect class='c-cizgi' x='199' y='58' width='116' height='27' rx='0'/><text class='c-yazi' x='257' y='76' font-size='13' text-anchor='middle'>yeşil tohumlu</text><rect class='c-cizgi' x='5' y='85' width='48' height='27' rx='0'/><text class='c-yazi' x='29' y='103' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='53' y='85' width='66' height='27' rx='0'/><text class='c-yazi' x='86' y='103' font-size='13' text-anchor='middle'>Uu</text><rect class='c-cizgi' x='119' y='85' width='80' height='27' rx='0'/><text class='c-yazi' x='159' y='103' font-size='13' text-anchor='middle'>melez</text><rect class='c-cizgi' x='199' y='85' width='116' height='27' rx='0'/><text class='c-yazi' x='257' y='103' font-size='13' text-anchor='middle'>kısa boylu</text><rect class='c-cizgi' x='5' y='112' width='48' height='27' rx='0'/><text class='c-yazi' x='29' y='130' font-size='13' text-anchor='middle'>4</text><rect class='c-cizgi' x='53' y='112' width='66' height='27' rx='0'/><text class='c-yazi' x='86' y='130' font-size='13' text-anchor='middle'>DD</text><rect class='c-cizgi' x='119' y='112' width='80' height='27' rx='0'/><text class='c-yazi' x='159' y='130' font-size='13' text-anchor='middle'>saf</text><rect class='c-cizgi' x='199' y='112' width='116' height='27' rx='0'/><text class='c-yazi' x='257' y='130' font-size='13' text-anchor='middle'>düzgün tohumlu</text></svg>",
+   "sik": [
+    "1. satır",
+    "2. satır",
+    "3. satır",
+    "4. satır"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Mm’nin genleri farklıdır ve baskın olan mor görünür; satır doğru.",
+    "ss’nin genleri aynıdır ve yeşil görünür; satır doğru.",
+    null,
+    "DD’nin genleri aynıdır ve düzgün görünür; satır doğru."
+   ],
+   "ipucu": [
+    "Her satırda iki şeye bak: harfler aynı mı, görünüş doğru mu?",
+    "Uu’da baskın gen var mı?"
+   ],
+   "cozum": [
+    "Uu melezdir, bu doğru yazılmış.",
+    "Ama U baskındır; bitki uzun boylu görünür.",
+    "3. satırda “kısa boylu” yazması yanlıştır."
+   ],
+   "sure": 70
+  },
+  {
+   "id": "kalitim-21",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Bir araştırmada, nüfusları eşit dört köyde akraba evliliklerinin oranı ve çekinik genle taşınan bir hastalığın görüldüğü kişi sayısı belirlenmiştir. Köyler ve sayılar kurgudur.",
+   "kok": "Tabloya göre hangi yoruma ulaşılabilir?",
+   "sekil": "<svg viewBox='0 0 320 158'><rect class='c-dolu' x='10' y='4' width='70' height='42' rx='0'/><text class='c-yazi' x='45' y='29.5' font-size='13' text-anchor='middle'>Köy</text><rect class='c-dolu' x='80' y='4' width='120' height='42' rx='0'/><text class='c-yazi' x='140' y='22' font-size='13' text-anchor='middle'>Akraba evliliği</text><text class='c-yazi' x='140' y='37' font-size='13' text-anchor='middle'>oranı</text><rect class='c-dolu' x='200' y='4' width='110' height='42' rx='0'/><text class='c-yazi' x='255' y='22' font-size='13' text-anchor='middle'>Hasta kişi</text><text class='c-yazi' x='255' y='37' font-size='13' text-anchor='middle'>sayısı</text><rect class='c-cizgi' x='10' y='46' width='70' height='27' rx='0'/><text class='c-yazi' x='45' y='64' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='80' y='46' width='120' height='27' rx='0'/><text class='c-yazi' x='140' y='64' font-size='13' text-anchor='middle'>%5</text><rect class='c-cizgi' x='200' y='46' width='110' height='27' rx='0'/><text class='c-yazi' x='255' y='64' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='10' y='73' width='70' height='27' rx='0'/><text class='c-yazi' x='45' y='91' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='80' y='73' width='120' height='27' rx='0'/><text class='c-yazi' x='140' y='91' font-size='13' text-anchor='middle'>%10</text><rect class='c-cizgi' x='200' y='73' width='110' height='27' rx='0'/><text class='c-yazi' x='255' y='91' font-size='13' text-anchor='middle'>4</text><rect class='c-cizgi' x='10' y='100' width='70' height='27' rx='0'/><text class='c-yazi' x='45' y='118' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='80' y='100' width='120' height='27' rx='0'/><text class='c-yazi' x='140' y='118' font-size='13' text-anchor='middle'>%20</text><rect class='c-cizgi' x='200' y='100' width='110' height='27' rx='0'/><text class='c-yazi' x='255' y='118' font-size='13' text-anchor='middle'>7</text><rect class='c-cizgi' x='10' y='127' width='70' height='27' rx='0'/><text class='c-yazi' x='45' y='145' font-size='13' text-anchor='middle'>4</text><rect class='c-cizgi' x='80' y='127' width='120' height='27' rx='0'/><text class='c-yazi' x='140' y='145' font-size='13' text-anchor='middle'>%30</text><rect class='c-cizgi' x='200' y='127' width='110' height='27' rx='0'/><text class='c-yazi' x='255' y='145' font-size='13' text-anchor='middle'>11</text></svg>",
+   "sik": [
+    "Akraba evliliği yapan herkesin çocuğu hastadır.",
+    "Akraba evliliği oranı arttıkça hasta kişi sayısı da artmıştır.",
+    "Hastalık köyler arasında bulaşarak yayılmıştır.",
+    "Akraba evliliği olmayan ailelerde hastalık hiç görülmez."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Tablo olasılığın arttığını düşündürür; “herkes” demeye yetmez.",
+    null,
+    "Kalıtsal hastalık bulaşmaz; genlerle geçer.",
+    "Tablo aileleri ayırmıyor; akraba olmayan iki taşıyıcının da hasta çocuğu olabilir."
+   ],
+   "ipucu": [
+    "Satırları akraba evliliği oranına göre sırala.",
+    "Oran 5, 10, 20, 30 olurken hasta sayısı nasıl değişiyor?"
+   ],
+   "cozum": [
+    "Oranlar: %5, %10, %20, %30",
+    "Hasta kişi: 2, 4, 7, 11",
+    "İkisi birlikte artıyor; kesinlik değil, artış söylenebilir."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "kalitim-22",
+   "rol": "kanit7",
+   "basamak": 4,
+   "metin": "Bir ailede, çekinik bir genle (a) taşınan ve cinsiyet kromozomlarıyla ilgisi olmayan bir hastalık görülüyor. Baskın gen (A) hastalığa yol açmıyor. Ailenin soyağacı şekilde verilmiştir. Daireler kadınları, kareler erkekleri, H harfi hastaları gösteriyor.",
+   "kok": "Bu ailede hastalık genini taşıdığı hâlde sağlam görünen kaç kişi vardır?",
+   "sekil": "<svg viewBox='0 0 320 162'><line class='c-cizgi' x1='116' y1='22' x2='204' y2='22'/><line class='c-cizgi' x1='160' y1='22' x2='160' y2='72'/><line class='c-cizgi' x1='53.3333' y1='72' x2='266.667' y2='72'/><line class='c-cizgi' x1='53.3333' y1='72' x2='53.3333' y2='89'/><line class='c-cizgi' x1='160' y1='72' x2='160' y2='89'/><line class='c-cizgi' x1='266.667' y1='72' x2='266.667' y2='89'/><circle class='c-cizgi' cx='102' cy='22' r='15'/><text class='c-yazi' x='102' y='53' font-size='12' text-anchor='middle'>anne</text><rect class='c-dolu2' x='204' y='8' width='28' height='28' rx='1'/><text class='c-yazi' x='218' y='27' font-size='14' text-anchor='middle'>H</text><text class='c-yazi' x='218' y='53' font-size='12' text-anchor='middle'>baba</text><circle class='c-cizgi' cx='53.3333' cy='104' r='15'/><text class='c-yazi' x='53.3333' y='135' font-size='12' text-anchor='middle'>1. çocuk</text><rect class='c-dolu2' x='146' y='90' width='28' height='28' rx='1'/><text class='c-yazi' x='160' y='109' font-size='14' text-anchor='middle'>H</text><text class='c-yazi' x='160' y='135' font-size='12' text-anchor='middle'>2. çocuk</text><rect class='c-cizgi' x='252.667' y='90' width='28' height='28' rx='1'/><text class='c-yazi' x='266.667' y='135' font-size='12' text-anchor='middle'>3. çocuk</text><text class='c-yazi' x='160' y='154' font-size='12' text-anchor='middle'>daire: kadın  kare: erkek  H: hasta</text></svg>",
+   "sik": [
+    "3",
+    "1",
+    "2",
+    "5"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Yalnız anne sayılmış; sağlam çocuklar da babalarından a almıştır.",
+    "Yalnız sağlam çocuklar sayılmış; anne de hasta çocuğuna a vermiştir.",
+    "Hastalar da sayılmış; onlar sağlam görünmüyor."
+   ],
+   "ipucu": [
+    "Hastaların genotipi aa. Baba her çocuğuna ne verir?",
+    "Hasta çocuk bir a’yı annesinden aldı. Anne sağlam göründüğüne göre genotipi ne?"
+   ],
+   "cozum": [
+    "Baba aa, hasta çocuk aa",
+    "Hasta çocuğun bir a’sı anneden → anne Aa",
+    "Sağlam çocuklar babadan a alır → ikisi de Aa",
+    "Taşıyıcılar: anne ve iki sağlam çocuk, 3 kişi"
+   ],
+   "sure": 120
+  },
+  {
+   "id": "kalitim-23",
+   "rol": "kanit21",
+   "basamak": 2,
+   "metin": "Orak hücreli anemi, çekinik genle taşınan bir hastalıktır. İki taşıyıcının (Aa) bir çocuğu olacaktır.",
+   "kok": "Çocuğun hasta olma olasılığı yüzde kaçtır?",
+   "sik": [
+    "%50",
+    "%75",
+    "%0",
+    "%25"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Bu, çocuğun taşıyıcı (Aa) olma olasılığıdır.",
+    "Bu, çocuğun sağlam görünme olasılığıdır.",
+    "İki taşıyıcı da a verebilir; aa olan çocuk hastadır.",
+    null
+   ],
+   "ipucu": [
+    "Aa × Aa karesini çiz.",
+    "Hasta çocuk aa’dır. Kaç gözde var?"
+   ],
+   "cozum": [
+    "Aa × Aa → AA, Aa, Aa, aa",
+    "aa bir göz: %25"
+   ],
+   "sure": 45
+  },
+  {
+   "id": "kalitim-24",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Bir seracının elinde dört bezelye bitkisi var. Müşterisi yalnız kısa boylu bezelye istiyor. Seracı, bütün yavruları kısa boylu olacak iki bitki seçecek. Uzun boy geni (U) kısa boy genine (u) baskındır.",
+   "kok": "Seracı hangi bitkileri çaprazlamalıdır?",
+   "sekil": "<svg viewBox='0 0 320 143'><rect class='c-dolu' x='50' y='4' width='80' height='27' rx='0'/><text class='c-yazi' x='90' y='22' font-size='14' text-anchor='middle'>Bitki</text><rect class='c-dolu' x='130' y='4' width='140' height='27' rx='0'/><text class='c-yazi' x='200' y='22' font-size='14' text-anchor='middle'>Bilinen</text><rect class='c-cizgi' x='50' y='31' width='80' height='27' rx='0'/><text class='c-yazi' x='90' y='49' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='130' y='31' width='140' height='27' rx='0'/><text class='c-yazi' x='200' y='49' font-size='14' text-anchor='middle'>uzun, saf</text><rect class='c-cizgi' x='50' y='58' width='80' height='27' rx='0'/><text class='c-yazi' x='90' y='76' font-size='14' text-anchor='middle'>2</text><rect class='c-cizgi' x='130' y='58' width='140' height='27' rx='0'/><text class='c-yazi' x='200' y='76' font-size='14' text-anchor='middle'>kısa</text><rect class='c-cizgi' x='50' y='85' width='80' height='27' rx='0'/><text class='c-yazi' x='90' y='103' font-size='14' text-anchor='middle'>3</text><rect class='c-cizgi' x='130' y='85' width='140' height='27' rx='0'/><text class='c-yazi' x='200' y='103' font-size='14' text-anchor='middle'>uzun, melez</text><rect class='c-cizgi' x='50' y='112' width='80' height='27' rx='0'/><text class='c-yazi' x='90' y='130' font-size='14' text-anchor='middle'>4</text><rect class='c-cizgi' x='130' y='112' width='140' height='27' rx='0'/><text class='c-yazi' x='200' y='130' font-size='14' text-anchor='middle'>kısa</text></svg>",
+   "sik": [
+    "1 ve 3",
+    "2 ve 3",
+    "2 ve 4",
+    "1 ve 4"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "İkisi de uzun boylu; uzun boylu yavrular da çıkar.",
+    "3. bitki melez; yavruların yaklaşık yarısı uzun olur.",
+    null,
+    "1. bitki saf uzun; bütün yavrular uzun olur."
+   ],
+   "ipucu": [
+    "Bütün yavrular uu olmalı.",
+    "Hiç U vermeyecek iki bitki seç: görünüşü kısa olanlar."
+   ],
+   "cozum": [
+    "Bütün yavruların uu olması için iki ebeveyn de yalnız u vermeli.",
+    "Kısa boylu bitkiler uu’dur: 2 ve 4"
+   ],
+   "sure": 70
+  },
+  {
+   "id": "kalitim-25",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Bir ilçe hastanesinde dört yıl boyunca doğan bebeklerin sayısı tabloda verilmiştir.",
+   "kok": "Tablodaki sayılar hangi bilgiyi destekler?",
+   "sekil": "<svg viewBox='0 0 320 143'><rect class='c-dolu' x='30' y='4' width='80' height='27' rx='0'/><text class='c-yazi' x='70' y='22' font-size='14' text-anchor='middle'>Yıl</text><rect class='c-dolu' x='110' y='4' width='90' height='27' rx='0'/><text class='c-yazi' x='155' y='22' font-size='14' text-anchor='middle'>Kız</text><rect class='c-dolu' x='200' y='4' width='90' height='27' rx='0'/><text class='c-yazi' x='245' y='22' font-size='14' text-anchor='middle'>Erkek</text><rect class='c-cizgi' x='30' y='31' width='80' height='27' rx='0'/><text class='c-yazi' x='70' y='49' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='110' y='31' width='90' height='27' rx='0'/><text class='c-yazi' x='155' y='49' font-size='14' text-anchor='middle'>248</text><rect class='c-cizgi' x='200' y='31' width='90' height='27' rx='0'/><text class='c-yazi' x='245' y='49' font-size='14' text-anchor='middle'>241</text><rect class='c-cizgi' x='30' y='58' width='80' height='27' rx='0'/><text class='c-yazi' x='70' y='76' font-size='14' text-anchor='middle'>2</text><rect class='c-cizgi' x='110' y='58' width='90' height='27' rx='0'/><text class='c-yazi' x='155' y='76' font-size='14' text-anchor='middle'>253</text><rect class='c-cizgi' x='200' y='58' width='90' height='27' rx='0'/><text class='c-yazi' x='245' y='76' font-size='14' text-anchor='middle'>259</text><rect class='c-cizgi' x='30' y='85' width='80' height='27' rx='0'/><text class='c-yazi' x='70' y='103' font-size='14' text-anchor='middle'>3</text><rect class='c-cizgi' x='110' y='85' width='90' height='27' rx='0'/><text class='c-yazi' x='155' y='103' font-size='14' text-anchor='middle'>246</text><rect class='c-cizgi' x='200' y='85' width='90' height='27' rx='0'/><text class='c-yazi' x='245' y='103' font-size='14' text-anchor='middle'>252</text><rect class='c-cizgi' x='30' y='112' width='80' height='27' rx='0'/><text class='c-yazi' x='70' y='130' font-size='14' text-anchor='middle'>4</text><rect class='c-cizgi' x='110' y='112' width='90' height='27' rx='0'/><text class='c-yazi' x='155' y='130' font-size='14' text-anchor='middle'>261</text><rect class='c-cizgi' x='200' y='112' width='90' height='27' rx='0'/><text class='c-yazi' x='245' y='130' font-size='14' text-anchor='middle'>255</text></svg>",
+   "sik": [
+    "Her doğumda kız ve erkek olasılığı yaklaşık eşittir.",
+    "Bir yıl kız çok doğarsa ertesi yıl kesin erkek çok doğar.",
+    "Bebeğin cinsiyetini annenin verdiği kromozom belirler.",
+    "Her yıl kız ve erkek sayısı tam eşit olmak zorundadır."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "2. ve 3. yıllarda üst üste erkek sayısı biraz fazla; böyle bir sıra yok.",
+    "Tabloda anneyle ilgili bilgi yok; zaten anne yalnız X verir.",
+    "Tabloda hiçbir yıl tam eşit değil; olasılık yaklaşık değer verir."
+   ],
+   "ipucu": [
+    "Kız ve erkek sayılarını yıl yıl karşılaştır.",
+    "Sayılar birbirine çok yakın ama aynı değil. Bu ne anlatır?"
+   ],
+   "cozum": [
+    "Her yıl sayılar birbirine yakın.",
+    "Baba X ya da Y’yi eşit olasılıkla verir.",
+    "Sonuç: olasılık yaklaşık %50, %50"
+   ],
+   "sure": 70
+  },
+  {
+   "id": "kalitim-26",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Bir çaprazlama karesinin üstüne su dökülmüş, bazı harfler okunmaz olmuştur. Okunabilen yerler şekilde verilmiştir. Uzun boy geni (U) kısa boy genine (u) baskındır.",
+   "kok": "Bu çaprazlama ile ilgili hangisi doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 144'><text class='c-yazi' x='140' y='14' font-size='12' text-anchor='middle'>1. ebeveyn</text><text class='c-yazi' x='4' y='80' font-size='12' text-anchor='start'>2. ebe-</text><text class='c-yazi' x='4' y='95' font-size='12' text-anchor='start'>veyn</text><text class='c-yazi' x='109' y='42' font-size='17' text-anchor='middle'>U</text><text class='c-yazi' x='171' y='42' font-size='17' text-anchor='middle'>?</text><text class='c-yazi' x='64' y='78' font-size='17' text-anchor='middle'>?</text><text class='c-yazi' x='64' y='122' font-size='17' text-anchor='middle'>?</text><rect class='c-dolu' x='78' y='50' width='62' height='44' rx='0'/><text class='c-yazi' x='109' y='78' font-size='17' text-anchor='middle'>Uu</text><rect class='c-ince' x='140' y='50' width='62' height='44' rx='0'/><text class='c-yazi' x='171' y='78' font-size='17' text-anchor='middle'>?</text><rect class='c-ince' x='78' y='94' width='62' height='44' rx='0'/><text class='c-yazi' x='109' y='122' font-size='17' text-anchor='middle'>?</text><rect class='c-dolu2' x='140' y='94' width='62' height='44' rx='0'/><text class='c-yazi' x='171' y='122' font-size='17' text-anchor='middle'>uu</text></svg>",
+   "sik": [
+    "İki ebeveyn de melezdir.",
+    "Yavruların kısa boylu olma olasılığı %50’dir.",
+    "Yavrular arasında saf uzun boylu bulunabilir.",
+    "Yavruların hepsi uzun boylu görünür."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Yandaki iki gen de u; ikinci ebeveyn uu, yani saftır.",
+    null,
+    "UU için iki ebeveynden de U gerekir; ikinci ebeveyn U veremez.",
+    "Sağ alttaki göz uu; bu yavru kısa boyludur."
+   ],
+   "ipucu": [
+    "Sol üst gözde Uu var ve üstteki gen U. Yandaki ilk gen ne olmalı?",
+    "Sağ alt göz uu. Hem üstteki ikinci gen hem yandaki ikinci gen u olmalı."
+   ],
+   "cozum": [
+    "Sol üst: üstten U, o hâlde yandan u",
+    "Sağ alt uu: üstten u, yandan u",
+    "Ebeveynler: Uu ve uu",
+    "Uu × uu → %50 uzun, %50 kısa"
+   ],
+   "sure": 120
+  },
+  {
+   "id": "kalitim-27",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Elif ile Murat kuzendir. İkisi de sağlam görünüyor. İkisinin de birer hasta kardeşi var. Ailelerdeki hastalık tek bir gen çiftiyle geçiyor ve cinsiyet kromozomlarıyla ilgisi yok. İki ailenin soyağacı şekilde verilmiştir. Bir öğrenci şunları yazıyor:\nI. Hastalık geni çekiniktir.\nII. Elif’in de Murat’ın da anne ve babaları taşıyıcıdır.\nIII. Elif ve Murat kesinlikle taşıyıcıdır.",
+   "kok": "Öğrencinin yazdıklarından hangileri doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 170'><line class='c-cizgi' x1='40' y1='22' x2='120' y2='22'/><line class='c-cizgi' x1='80' y1='22' x2='80' y2='72'/><line class='c-cizgi' x1='40' y1='72' x2='120' y2='72'/><line class='c-cizgi' x1='40' y1='72' x2='40' y2='89'/><line class='c-cizgi' x1='120' y1='72' x2='120' y2='89'/><circle class='c-cizgi' cx='26' cy='22' r='15'/><rect class='c-cizgi' x='120' y='8' width='28' height='28' rx='1'/><circle class='c-cizgi' cx='40' cy='104' r='15'/><text class='c-yazi' x='40' y='135' font-size='12' text-anchor='middle'>Elif</text><rect class='c-dolu2' x='106' y='90' width='28' height='28' rx='1'/><text class='c-yazi' x='120' y='109' font-size='14' text-anchor='middle'>H</text><text class='c-yazi' x='120' y='135' font-size='12' text-anchor='middle'>kardeşi</text><line class='c-cizgi' x1='200' y1='22' x2='280' y2='22'/><line class='c-cizgi' x1='240' y1='22' x2='240' y2='72'/><line class='c-cizgi' x1='200' y1='72' x2='280' y2='72'/><line class='c-cizgi' x1='200' y1='72' x2='200' y2='89'/><line class='c-cizgi' x1='280' y1='72' x2='280' y2='89'/><circle class='c-cizgi' cx='186' cy='22' r='15'/><rect class='c-cizgi' x='280' y='8' width='28' height='28' rx='1'/><rect class='c-cizgi' x='186' y='90' width='28' height='28' rx='1'/><text class='c-yazi' x='200' y='135' font-size='12' text-anchor='middle'>Murat</text><circle class='c-dolu2' cx='280' cy='104' r='15'/><text class='c-yazi' x='280' y='109' font-size='14' text-anchor='middle'>H</text><text class='c-yazi' x='280' y='135' font-size='12' text-anchor='middle'>kardeşi</text><line class='c-ince' x1='160' y1='8' x2='160' y2='136'/><text class='c-yazi' x='160' y='162' font-size='12' text-anchor='middle'>daire: kadın  kare: erkek  H: hasta</text></svg>",
+   "sik": [
+    "Yalnız I",
+    "I ve III",
+    "I ve II",
+    "I, II ve III"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "II de doğru: hasta çocuk birer çekinik geni annesinden ve babasından alır.",
+    "Elif ve Murat saf sağlam da olabilir; “kesinlikle” denemez.",
+    null,
+    "III’te “kesinlikle” sözü yanlış; sağlam çocuk AA ya da Aa olabilir."
+   ],
+   "ipucu": [
+    "Sağlam iki ebeveynden hasta çocuk doğmuş. Bu, gen hakkında ne söyler?",
+    "Aa × Aa karesinde sağlam görünen gözler hangileri?"
+   ],
+   "cozum": [
+    "Sağlam ebeveynden hasta çocuk → gen gizli kalmış, çekinik: I doğru.",
+    "Hasta çocuk aa → dört ebeveyn de Aa: II doğru.",
+    "Elif ve Murat AA da olabilir, Aa da: III yanlış."
+   ],
+   "sure": 130
+  }
+ ],
+ "hata": [
+  {
+   "soru": "Uzun boy geni U baskındır. Uu × Uu çaprazlamasında uzun boylu yavru olasılığı kaçtır?",
+   "satir": [
+    "Kare: UU, Uu, Uu, uu",
+    "Uzun boylu olan yalnız UU’dur.",
+    "Uzun olasılığı %25"
+   ],
+   "yanlis": 1,
+   "neden": "Melezler (Uu) de uzun boylu görünür; baskın gen bir tane olsa yeter.",
+   "dogrusu": "UU ve Uu birlikte 3 göz: %75"
+  },
+  {
+   "soru": "Üç kızı olan ailenin dördüncü çocuğunun erkek olma olasılığı kaçtır?",
+   "satir": [
+    "Anne XX, baba XY’dir.",
+    "Kare: XX, XX, XY, XY",
+    "Üç kız doğduğu için bu kez erkek olasılığı %100’dür."
+   ],
+   "yanlis": 2,
+   "neden": "Önceki doğumlar sonrakini etkilemez. Her doğum için kare aynıdır.",
+   "dogrusu": "Erkek olasılığı 2 göz: %50"
+  },
+  {
+   "soru": "Beyaz çiçek çekiniktir (m). Beyaz çiçekli bitkinin genotipini ve verebileceği genleri yaz.",
+   "satir": [
+    "Beyaz görünmesi için iki m gerekir: mm",
+    "İki geni aynı olduğundan melezdir.",
+    "Yavrusuna yalnız m verir."
+   ],
+   "yanlis": 1,
+   "neden": "İki geni aynı olan canlı melez değil, saftır (homozigot).",
+   "dogrusu": "mm saf çekiniktir; yavrusuna yalnız m verir."
+  }
+ ],
+ "soy": [
+  {
+   "cumle": [
+    {
+     "t": "Köyün kadın kooperatifi seraya yeni saksılar aldı.",
+     "g": false
+    },
+    {
+     "t": "Melez mor çiçekli bezelye, beyaz çiçekli bezelyeyle çaprazlandı.",
+     "g": true
+    },
+    {
+     "t": "Mor çiçek geni baskındır.",
+     "g": true
+    },
+    {
+     "t": "Sera iki pencereden havalandırılıyor.",
+     "g": false
+    },
+    {
+     "t": "Çaprazlamadan 400 bitki yetişti.",
+     "g": true
+    },
+    {
+     "t": "Yaklaşık kaç bitki beyaz çiçek açar?",
+     "g": true
+    }
+   ],
+   "asil": "Mm × mm çaprazlamasından 400 yavrunun kaçı beyazdır? (yaklaşık 200)"
+  },
+  {
+   "cumle": [
+    {
+     "t": "Emine ile Yusuf aynı ilçede büyüdü.",
+     "g": false
+    },
+    {
+     "t": "İkisi de çekinik bir hastalığın taşıyıcısı.",
+     "g": true
+    },
+    {
+     "t": "Düğünleri geçen yaz yapıldı.",
+     "g": false
+    },
+    {
+     "t": "Doğacak çocuklarının hasta olma olasılığını merak ediyorlar.",
+     "g": true
+    }
+   ],
+   "asil": "Aa × Aa çocuğunun hasta olma olasılığı? (%25)"
+  }
+ ]
+}

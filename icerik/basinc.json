@@ -1,0 +1,1042 @@
+{
+ "id": "basinc",
+ "ders": "fen",
+ "ad": "Basınç",
+ "soz": "Bu konu bitince katı, sıvı ve gaz basıncının neye bağlı olduğunu bilecek, günlük olayları ve deneyleri bununla açıklayacaksın.",
+ "nerede": "Bıçağın kesmesi, karda batmamak, hidrolik fren, pipet, lastik şişirmek ve baraj yapmak hep basınçla ilgilidir.",
+ "onkosul": [],
+ "temel": [
+  {
+   "baslik": "Kuvvet ve ağırlık",
+   "metin": "Kuvvet itme ya da çekmedir, birimi newtondur (N). Ağırlık da bir kuvvettir; cismi aşağı doğru çeker.",
+   "ornek": "Masadaki 5 N’luk kitap, masayı 5 N ile iter."
+  },
+  {
+   "baslik": "Yoğunluk",
+   "metin": "1 cm³ maddenin kütlesidir. Aynı hacimde daha ağır olan madde daha yoğundur.",
+   "ornek": "Alkol 0,8 · su 1 · cıva 13,6 g/cm³"
+  }
+ ],
+ "hap": [
+  {
+   "baslik": "Basınç nedir?",
+   "metin": "Birim yüzeye dik etki eden kuvvettir. Dik kuvveti yüzey alanına bölerek bulunur. Birimi pascaldır.",
+   "ornek": "60 N ÷ 2 m² = 30 Pa",
+   "tuzak": "Kuvvet ile basınç aynı şey değildir; aynı kuvvet dar yüzeyde daha çok basınç yapar."
+  },
+  {
+   "baslik": "Katı: ağırlık ve alan",
+   "metin": "Ağırlık artarsa basınç artar. Yüzey alanı artarsa basınç azalır. İkisi birden değişiyorsa böl ve karşılaştır.",
+   "ornek": "Sivri uç: basınç büyük · Geniş taban: küçük",
+   "tuzak": "En ağır cismin basıncı en büyük olmak zorunda değildir."
+  },
+  {
+   "baslik": "Sıvı: derinlik ve yoğunluk",
+   "metin": "Sıvı yüzeyinden derine indikçe basınç artar. Aynı derinlikte yoğun sıvının basıncı büyüktür.",
+   "ornek": "20 cm cıva > 20 cm su > 20 cm alkol",
+   "tuzak": "Kabın şekli, genişliği ve sıvının miktarı etkilemez; derinliğe bakılır."
+  },
+  {
+   "baslik": "Pascal ilkesi",
+   "metin": "Kapalı kaptaki sıvı, uygulanan basıncı her yöne aynı büyüklükte iletir. Hidrolik fren, lift ve berber koltuğu böyle çalışır.",
+   "ornek": "Küçük pistona az kuvvet, büyük pistonda çok kuvvet",
+   "tuzak": "Büyük pistonda artan basınç değil, kuvvettir."
+  },
+  {
+   "baslik": "Açık hava basıncı",
+   "metin": "Havanın ağırlığından doğar, her yönden etki eder. Yükseldikçe azalır. Barometreyle ölçülür; deniz seviyesinde 76 cm cıvaya denktir.",
+   "ornek": "Kıyı 76 cm · dağ 60 cm",
+   "tuzak": "Vantuz ve pipette “çekme” yoktur; dışarıdaki hava iter."
+  },
+  {
+   "baslik": "Kapalı kaptaki gaz",
+   "metin": "Gaz sıkıştırılınca, gaz eklenince ya da sabit hacimde ısıtılınca basıncı artar. Kabın her yerine aynı basıncı yapar.",
+   "ornek": "Şırınga itilir: hacim azalır, basınç artar",
+   "tuzak": "Piston itilince havanın miktarı değişmez, yalnız hacmi küçülür."
+  }
+ ],
+ "gorsel": [
+  {
+   "baslik": "Aynı tuğla, üç duruş",
+   "svg": "<svg viewBox='0 0 320 128'><path class='c-dolu' d='M26.0 61 L42.0 45 L102.0 45 L86.0 61 Z'/><path class='c-dolu3' d='M86.0 61 L102.0 45 L102.0 60 L86.0 76 Z'/><rect class='c-dolu' x='26' y='61' width='60' height='15' rx='0'/><text class='c-yazi' x='56' y='120' font-size='12' text-anchor='middle'>yatık</text><path class='c-dolu' d='M130.0 52 L138.0 44 L198.0 44 L190.0 52 Z'/><path class='c-dolu3' d='M190.0 52 L198.0 44 L198.0 74 L190.0 82 Z'/><rect class='c-dolu' x='130' y='52' width='60' height='30' rx='0'/><text class='c-yazi' x='160' y='120' font-size='12' text-anchor='middle'>yan</text><path class='c-dolu' d='M249.0 34 L257.0 26 L287.0 26 L279.0 34 Z'/><path class='c-dolu3' d='M279.0 34 L287.0 26 L287.0 86 L279.0 94 Z'/><rect class='c-dolu' x='249' y='34' width='30' height='60' rx='0'/><text class='c-yazi' x='264' y='120' font-size='12' text-anchor='middle'>dik</text><path class='c-dolu2' d='M4 70 L26.0 70 L26.0 76 L86.0 76 L86.0 70 L130.0 70 L130.0 82 L190.0 82 L190.0 70 L249.0 70 L249.0 94 L279.0 94 L279.0 70 L316 70 L316 106 L4 106 Z'/></svg>",
+   "balon": [
+    {
+     "x": 17,
+     "y": 30,
+     "metin": "Geniş taban: ağırlık yayılır, basınç az."
+    },
+    {
+     "x": 83,
+     "y": 14,
+     "metin": "Dar taban: aynı ağırlık sıkışır, basınç çok."
+    },
+    {
+     "x": 67,
+     "y": 70,
+     "metin": "Süngerin çökmesi basıncı gösterir."
+    }
+   ]
+  },
+  {
+   "baslik": "Derinlik arttıkça basınç artar",
+   "svg": "<svg viewBox='0 0 320 156'><rect class='c-dolu' x='120' y='26' width='70' height='104'/><path class='c-cizgi' d='M120 14 L120 130 L190 130 L190 14'/><text class='c-yazi' x='154' y='150' font-size='12' text-anchor='middle'>delikli şişe</text><circle class='c-cizgi' cx='190.0' cy='50.0' r='2.5'/><path class='c-vurgu' d='M193.0 50.0 L207.9 50.0 M202.6 47.1 L207.9 50.0 L202.6 52.9'/><text class='c-yazi' x='256' y='54' font-size='12' text-anchor='start'>zayıf</text><circle class='c-cizgi' cx='190.0' cy='80.0' r='2.5'/><path class='c-vurgu' d='M193.0 80.0 L226.5 80.0 M221.2 77.1 L226.5 80.0 L221.2 82.9'/><text class='c-yazi' x='256' y='84' font-size='12' text-anchor='start'>orta</text><circle class='c-cizgi' cx='190.0' cy='112.0' r='2.5'/><path class='c-vurgu' d='M193.0 112.0 L246.3 112.0 M241.1 109.1 L246.3 112.0 L241.1 114.9'/><text class='c-yazi' x='256' y='116' font-size='12' text-anchor='start'>güçlü</text></svg>",
+   "balon": [
+    {
+     "x": 47,
+     "y": 20,
+     "metin": "Derinlik su yüzeyinden ölçülür."
+    },
+    {
+     "x": 66,
+     "y": 72,
+     "metin": "En alttaki delikten su en hızlı çıkar."
+    }
+   ]
+  }
+ ],
+ "kagit": [
+  {
+   "soru": "K sandığı 200 N ve tabanı 4 m². L sandığı 90 N ve tabanı 1 m². Hangisinin basıncı büyüktür?",
+   "satir": [
+    {
+     "yaz": "K: 200 ÷ 4 = 50 Pa",
+     "balon": "Kuvveti alana paylaştırdım."
+    },
+    {
+     "yaz": "L: 90 ÷ 1 = 90 Pa",
+     "balon": "Aynı işlemi L için yaptım."
+    },
+    {
+     "yaz": "90 > 50",
+     "balon": "L daha hafif ama tabanı çok dar."
+    },
+    {
+     "yaz": "L’nin basıncı büyük",
+     "balon": "Yalnız ağırlığa baksam yanılırdım."
+    }
+   ],
+   "sonuc": "L’nin (90 Pa)"
+  },
+  {
+   "soru": "A kabında 15 cm su, B kabında 15 cm alkol, C kabında 30 cm su var. Tabandaki sıvı basınçlarını sırala.",
+   "satir": [
+    {
+     "yaz": "A ve C: ikisi de su",
+     "balon": "Önce sıvısı aynı olanlar."
+    },
+    {
+     "yaz": "30 cm > 15 cm, C > A",
+     "balon": "Derinlik fazla, basınç fazla."
+    },
+    {
+     "yaz": "A ve B: ikisi de 15 cm",
+     "balon": "Şimdi derinliği aynı olanlar."
+    },
+    {
+     "yaz": "su alkolden yoğun, A > B",
+     "balon": "Yoğun sıvı daha çok basınç yapar."
+    },
+    {
+     "yaz": "C > A > B",
+     "balon": "İki sonucu birleştirdim."
+    }
+   ],
+   "sonuc": "C > A > B"
+  }
+ ],
+ "hata": [
+  {
+   "soru": "Dar bir boruda 40 cm, geniş bir leğende 10 cm su var. Hangisinin tabanında su basıncı büyüktür?",
+   "satir": [
+    "İkisinde de sıvı su.",
+    "Leğende daha çok su var.",
+    "Su miktarı çok olanın basıncı büyüktür: leğen."
+   ],
+   "yanlis": 2,
+   "neden": "Sıvı basıncı miktara bağlı sayılmış. Belirleyen, derinlik ve yoğunluktur.",
+   "dogrusu": "Boruda derinlik 40 cm; basınç boruda büyüktür."
+  },
+  {
+   "soru": "Bir cismin ağırlığı 2 katına, taban alanı da 2 katına çıkarsa basınç nasıl değişir?",
+   "satir": [
+    "İlk durum: 30 N, 3 m², basınç 10 Pa.",
+    "Son durum: 60 N, 6 m².",
+    "60 ÷ 6 = 20 Pa",
+    "Basınç 2 katına çıkar."
+   ],
+   "yanlis": 2,
+   "neden": "60, 6’ya bölününce 20 değil 10 eder.",
+   "dogrusu": "60 ÷ 6 = 10 Pa; basınç değişmez."
+  },
+  {
+   "soru": "Dağcı, zirveye çıkarken barometreyi izliyor. Değer nasıl değişir?",
+   "satir": [
+    "Yükseldikçe üstteki hava azalır.",
+    "Üstteki hava azalınca açık hava basıncı artar.",
+    "Barometredeki değer yükselir."
+   ],
+   "yanlis": 1,
+   "neden": "Üstte kalan hava azaldığında basınç artmaz, azalır.",
+   "dogrusu": "Açık hava basıncı azalır; barometredeki değer düşer."
+  }
+ ],
+ "soy": [
+  {
+   "cumle": [
+    {
+     "t": "Yusuf ve ablası odayı yeniden düzenliyor.",
+     "g": false
+    },
+    {
+     "t": "Köşedeki dolabın ağırlığı 500 N.",
+     "g": true
+    },
+    {
+     "t": "Dolap geçen yaz maviye boyanmıştı.",
+     "g": false
+    },
+    {
+     "t": "Dolabın yere değen yüzey alanı 2 m².",
+     "g": true
+    },
+    {
+     "t": "Dolabın yüksekliği 2 metre.",
+     "g": false
+    },
+    {
+     "t": "Dolabın yere yaptığı basınç kaç pascaldır?",
+     "g": true
+    }
+   ],
+   "asil": "Ağırlığı 500 N, taban alanı 2 m² olan dolabın basıncı kaçtır? (250 Pa)"
+  },
+  {
+   "cumle": [
+    {
+     "t": "Göl kenarında bir dalış kursu açılmış.",
+     "g": false
+    },
+    {
+     "t": "Kursa on iki kişi katılmış.",
+     "g": false
+    },
+    {
+     "t": "Berrak gölün suyunda 2 metre derine inmiş.",
+     "g": true
+    },
+    {
+     "t": "Eğitmeni ise aynı gölde 5 metre derindeymiş.",
+     "g": true
+    },
+    {
+     "t": "O gün hava bulutluymuş.",
+     "g": false
+    },
+    {
+     "t": "Su basıncı hangisine daha fazla etki eder?",
+     "g": true
+    }
+   ],
+   "asil": "Aynı suda 2 m ile 5 m derinliğin hangisinde basınç büyüktür? (5 m)"
+  }
+ ],
+ "sorular": [
+  {
+   "id": "basinc-01",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "Hangi uygulamada amaç katı basıncını azaltmaktır?",
+   "sik": [
+    "Bıçağın ağzının bilenmesi",
+    "Çivinin ucunun sivri yapılması",
+    "Traktörlere geniş lastik takılması",
+    "Spor ayakkabısına krampon takılması"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Bileyince ağız incelir, alan küçülür; amaç basıncı artırmaktır.",
+    "Sivri uç alanı küçültür, basıncı artırır.",
+    null,
+    "Krampon dişleri dar yüzeyle çime batar; basınç artar."
+   ],
+   "ipucu": [
+    "Yüzey alanı büyüyünce basınç ne olur?",
+    "Dördünden üçünde alan küçülüyor."
+   ],
+   "cozum": [
+    "Geniş lastikte ağırlık daha büyük alana yayılır.",
+    "Basınç azalır, traktör tarlaya batmaz."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "basinc-02",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "Durgun bir sıvının kabın tabanına yaptığı basınç hangisine bağlı **değildir**?",
+   "sik": [
+    "Kabın şekline",
+    "Sıvının derinliğine",
+    "Sıvının yoğunluğuna",
+    "Sıvının cinsine"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Derinlik arttıkça basınç artar.",
+    "Yoğun sıvı aynı derinlikte daha çok basınç yapar.",
+    "Cins değişince yoğunluk değişir; basınç da değişir."
+   ],
+   "ipucu": [
+    "Sıvı basıncını belirleyen iki şey neydi?",
+    "Farklı biçimli ama su yüksekliği eşit olan üç kabı hatırla."
+   ],
+   "cozum": [
+    "Sıvı basıncı derinlik ve yoğunluğa bağlıdır.",
+    "Kabın şekli basıncı etkilemez."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "basinc-03",
+   "rol": "yoklama",
+   "basamak": 2,
+   "kok": "Aynı tuğla, sünger üzerine şekildeki gibi üç farklı yüzü üzerine konuyor. Süngere yaptığı basınçların sıralaması hangisidir?",
+   "sekil": "<svg viewBox='0 0 320 128'><path class='c-dolu' d='M26.0 61 L42.0 45 L102.0 45 L86.0 61 Z'/><path class='c-dolu3' d='M86.0 61 L102.0 45 L102.0 60 L86.0 76 Z'/><rect class='c-dolu' x='26' y='61' width='60' height='15' rx='0'/><text class='c-yazi' x='56' y='120' font-size='12' text-anchor='middle'>K</text><path class='c-dolu' d='M130.0 52 L138.0 44 L198.0 44 L190.0 52 Z'/><path class='c-dolu3' d='M190.0 52 L198.0 44 L198.0 74 L190.0 82 Z'/><rect class='c-dolu' x='130' y='52' width='60' height='30' rx='0'/><text class='c-yazi' x='160' y='120' font-size='12' text-anchor='middle'>L</text><path class='c-dolu' d='M249.0 34 L257.0 26 L287.0 26 L279.0 34 Z'/><path class='c-dolu3' d='M279.0 34 L287.0 26 L287.0 86 L279.0 94 Z'/><rect class='c-dolu' x='249' y='34' width='30' height='60' rx='0'/><text class='c-yazi' x='264' y='120' font-size='12' text-anchor='middle'>M</text><path class='c-dolu2' d='M4 70 L26.0 70 L26.0 76 L86.0 76 L86.0 70 L130.0 70 L130.0 82 L190.0 82 L190.0 70 L249.0 70 L249.0 94 L279.0 94 L279.0 70 L316 70 L316 106 L4 106 Z'/></svg>",
+   "sik": [
+    "K > L > M",
+    "K = L = M",
+    "L > M > K",
+    "M > L > K"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Geniş taban basıncı büyütmez; ağırlığı yayar.",
+    "Ağırlık eşit ama taban alanları farklı.",
+    "En dar taban L’de değil M’dedir.",
+    null
+   ],
+   "ipucu": [
+    "Tuğlanın ağırlığı üç konumda da aynı.",
+    "Taban alanı ne kadar küçükse basınç o kadar büyük. Tabanın hem enine hem derinliğine bak."
+   ],
+   "cozum": [
+    "Ağırlık aynı, taban alanı K > L > M.",
+    "Alan küçüldükçe basınç artar: M > L > K."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "basinc-04",
+   "rol": "yoklama",
+   "basamak": 3,
+   "metin": "Beş katlı bir apartmanın suyu çatıdaki depodan, pompa kullanılmadan geliyor. Aynı tip musluklar sonuna kadar açıldığında su, zemin katta beşinci kattakinden daha güçlü akıyor.",
+   "kok": "Musluklardan suyun farklı akmasının nedeni hangisidir?",
+   "sik": [
+    "Zemin kattaki musluğun borusunun daha kısa olması",
+    "Zemin kattaki musluğun depodaki su yüzeyinden daha derinde olması",
+    "Üst kattaki suyun yoğunluğunun daha fazla olması",
+    "Zemin katta açık hava basıncının çok daha az olması"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Zemin kat depodan en uzak kattır; borusu daha uzundur.",
+    null,
+    "İki musluktan da aynı su akar; yoğunluk aynıdır.",
+    "Aşağıda açık hava basıncı az değildir; üstelik birkaç katlık fark yok denecek kadar küçüktür."
+   ],
+   "ipucu": [
+    "Su yüzeyi depoda, çatıda. Hangi musluk o yüzeyden daha aşağıda?",
+    "Derinlik arttıkça sıvı basıncı nasıl değişir?"
+   ],
+   "cozum": [
+    "Su yüzeyi çatıdaki depodadır.",
+    "Zemin kat bu yüzeyden daha derindedir.",
+    "Derinlik fazla, basınç fazla: su daha güçlü akar."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "basinc-05",
+   "rol": "yoklama",
+   "basamak": 4,
+   "metin": "İki özdeş kaptan birinde su, ötekinde alkol vardır ve sıvı yükseklikleri eşittir. K ile M noktaları sıvı yüzeyinden aynı derinliktedir. Suyun yoğunluğu 1 g/cm³, alkolün yoğunluğu 0,8 g/cm³tür.",
+   "kok": "K, L ve M noktalarındaki sıvı basınçlarının sıralaması hangisidir?",
+   "sekil": "<svg viewBox='0 0 320 150'><rect class='c-dolu' x='30' y='24' width='110' height='100'/><path class='c-cizgi' d='M30 8 L30 124 L140 124 L140 8'/><circle class='c-cizgi' cx='54.0' cy='60.0' r='3'/><text class='c-yazi' x='61' y='65' font-size='13' text-anchor='start'>K</text><circle class='c-cizgi' cx='96.0' cy='104.0' r='3'/><text class='c-yazi' x='103' y='109' font-size='13' text-anchor='start'>L</text><rect class='c-dolu2' x='190' y='24' width='110' height='100'/><path class='c-cizgi' d='M190 8 L190 124 L300 124 L300 8'/><circle class='c-cizgi' cx='236.0' cy='60.0' r='3'/><text class='c-yazi' x='243' y='65' font-size='13' text-anchor='start'>M</text><text class='c-yazi' x='85' y='142' font-size='13' text-anchor='middle'>su</text><text class='c-yazi' x='245' y='142' font-size='13' text-anchor='middle'>alkol</text></svg>",
+   "sik": [
+    "K > L > M",
+    "L > K > M",
+    "L > K = M",
+    "M > L > K"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "L, K’den daha derinde ve ikisi de suyun içindedir; L’nin basıncı büyük olmalı.",
+    null,
+    "K ile M aynı derinlikte ama sıvılar farklı.",
+    "Alkolün yoğunluğu sudan az; M en büyük olamaz."
+   ],
+   "ipucu": [
+    "Önce aynı sıvıdaki iki noktayı karşılaştır: K ve L.",
+    "Sonra aynı derinlikteki iki noktayı karşılaştır: K ve M. Hangi sıvı daha yoğun?"
+   ],
+   "cozum": [
+    "K ve L suda: L daha derin, L > K.",
+    "K ve M aynı derinlikte: su alkolden yoğun, K > M.",
+    "Sıralama: L > K > M."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "basinc-06",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Basınç hangisinde doğru tanımlanmıştır?",
+   "sik": [
+    "Bir cisme etki eden toplam kuvvet",
+    "Bir cismin tabanının alanı",
+    "Bir maddenin 1 cm³ünün kütlesi",
+    "Birim yüzeye dik olarak etki eden kuvvet"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Toplam kuvvet tek başına basınç değildir; alana bölünmesi gerekir.",
+    "Alan, basıncı belirleyen iki şeyden yalnız biridir.",
+    "Bu, yoğunluğun tanımıdır.",
+    null
+   ],
+   "ipucu": [
+    "24 N’luk kutuyu karelere paylaştırdığını hatırla.",
+    "“Bir kareye düşen” sözünün karşılığını ara."
+   ],
+   "cozum": [
+    "Basınç = dik kuvvet ÷ yüzey alanı.",
+    "Yani birim yüzeye düşen dik kuvvettir."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "basinc-07",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Açık hava basıncını ölçen alet hangisidir?",
+   "sik": [
+    "Barometre",
+    "Termometre",
+    "Dinamometre",
+    "Eşit kollu terazi"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Termometre sıcaklığı ölçer.",
+    "Dinamometre kuvveti ölçer.",
+    "Terazi kütleyi ölçer."
+   ],
+   "ipucu": [
+    "Toriçelli’nin cıvalı deneyinden geliştirildi.",
+    "Hava tahmininde, basınç haritalarında kullanılır."
+   ],
+   "cozum": [
+    "Açık hava basıncı barometreyle ölçülür."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "basinc-08",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Hidrolik frende pedala uygulanan basıncın tekerleklere ulaşması hangi özellikle açıklanır?",
+   "sik": [
+    "Katıların ağırlığının tabana yayılmasıyla",
+    "Sıvı basıncının derinlikle artmasıyla",
+    "Sıvıların basıncı her yöne aynen iletmesiyle",
+    "Açık hava basıncının yükseldikçe azalmasıyla"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Bu, katı basıncıyla ilgilidir; frende basıncı taşıyan sıvıdır.",
+    "Pedalın itmesini taşıyan derinlik değil, sıvının iletme özelliğidir.",
+    null,
+    "Fren sistemi kapalıdır; yükseklikle ilgisi yoktur."
+   ],
+   "ipucu": [
+    "Delikli su poşeti sıkıldığında ne oluyordu?",
+    "Pascal ilkesini hatırla."
+   ],
+   "cozum": [
+    "Fren hortumlarında sıvı vardır.",
+    "Kapalı kaptaki sıvı, uygulanan basıncı her yöne aynı büyüklükte iletir."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "basinc-09",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "Ağırlığı 600 N olan bir sandığın yere değen yüzey alanı 2 m²dir. Sandığın yere yaptığı basınç kaç pascaldır?",
+   "sik": [
+    "1200",
+    "598",
+    "300",
+    "30"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Kuvvet ile alan çarpılmış; alana bölünmeli.",
+    "Kuvvetten alan çıkarılmış; farklı birimler çıkarılamaz.",
+    null,
+    "Bölme doğru seçilmiş ama bir sıfır eksik kalmış."
+   ],
+   "ipucu": [
+    "Kuvveti karelere paylaştır.",
+    "600’ü 2’ye böl."
+   ],
+   "cozum": [
+    "Basınç = kuvvet ÷ alan",
+    "600 ÷ 2 = 300 Pa"
+   ],
+   "sure": 50
+  },
+  {
+   "id": "basinc-10",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "Şekildeki kaplarda eşit yükseklikte su vardır. Kapların tabanındaki K, L ve M noktalarında su basınçları nasıldır?",
+   "sekil": "<svg viewBox='0 0 320 136'><path class='c-dolu' d='M26.0 34 L26 110 L86 110 L86.0 34 Z'/><path class='c-cizgi' d='M26 20 L26 110 L86 110 L86 20'/><circle class='c-cizgi' cx='56.0' cy='103.0' r='3'/><path class='c-dolu' d='M101.3 34 L130 110 L190 110 L218.7 34 Z'/><path class='c-cizgi' d='M96 20 L130 110 L190 110 L224 20'/><circle class='c-cizgi' cx='160.0' cy='103.0' r='3'/><path class='c-dolu' d='M245.8 34 L234 110 L294 110 L282.2 34 Z'/><path class='c-cizgi' d='M248 20 L234 110 L294 110 L280 20'/><circle class='c-cizgi' cx='264.0' cy='103.0' r='3'/><text class='c-yazi' x='64' y='107' font-size='13' text-anchor='start'>K</text><text class='c-yazi' x='168' y='107' font-size='13' text-anchor='start'>L</text><text class='c-yazi' x='272' y='107' font-size='13' text-anchor='start'>M</text><line class='c-ince' x1='4' y1='34' x2='316' y2='34'/><text class='c-yazi' x='160' y='130' font-size='12' text-anchor='middle'>su yüksekliği eşit</text></svg>",
+   "sik": [
+    "K = L = M",
+    "L > K > M",
+    "M > K > L",
+    "K > L = M"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Su miktarına göre sıralanmış; miktar basıncı belirlemez.",
+    "Kabın daralması basıncı artırmaz; derinliğe bakılır.",
+    "Düz kenarlı kap ayrıcalıklı değildir; derinlikler eşittir."
+   ],
+   "ipucu": [
+    "Üç kapta sıvı aynı. Derinlikler nasıl?",
+    "Kabın şekli sıvı basıncını etkiler miydi?"
+   ],
+   "cozum": [
+    "Sıvı aynı: su.",
+    "Derinlikler eşit.",
+    "Basınçlar eşit: K = L = M."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "basinc-11",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "Aynı gün üç ayrı yerde barometreyle ölçülen değerler tablodadır. Bu yerlerin deniz seviyesinden yükseklikleri için hangisi doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 122'><rect class='c-dolu' x='35' y='5' width='80' height='28' rx='0'/><text class='c-yazi' x='75' y='23.5' font-size='13' text-anchor='middle'>Yer</text><rect class='c-dolu' x='115' y='5' width='170' height='28' rx='0'/><text class='c-yazi' x='200' y='23.5' font-size='13' text-anchor='middle'>Cıva yüksekliği (cm)</text><rect class='c-cizgi' x='35' y='33' width='80' height='28' rx='0'/><text class='c-yazi' x='75' y='51.5' font-size='13' text-anchor='middle'>K</text><rect class='c-cizgi' x='115' y='33' width='170' height='28' rx='0'/><text class='c-yazi' x='200' y='51.5' font-size='13' text-anchor='middle'>75</text><rect class='c-cizgi' x='35' y='61' width='80' height='28' rx='0'/><text class='c-yazi' x='75' y='79.5' font-size='13' text-anchor='middle'>L</text><rect class='c-cizgi' x='115' y='61' width='170' height='28' rx='0'/><text class='c-yazi' x='200' y='79.5' font-size='13' text-anchor='middle'>58</text><rect class='c-cizgi' x='35' y='89' width='80' height='28' rx='0'/><text class='c-yazi' x='75' y='107.5' font-size='13' text-anchor='middle'>M</text><rect class='c-cizgi' x='115' y='89' width='170' height='28' rx='0'/><text class='c-yazi' x='200' y='107.5' font-size='13' text-anchor='middle'>66</text></svg>",
+   "sik": [
+    "K en yüksektedir.",
+    "M, L’den yüksektedir.",
+    "Üçü aynı yüksekliktedir.",
+    "L en yüksektedir."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "K’de basınç en büyük; orası en alçaktır.",
+    "M’de basınç L’dekinden büyük; M daha alçaktır.",
+    "Değerler birbirinden çok farklı; yükseklikler de farklıdır.",
+    null
+   ],
+   "ipucu": [
+    "Yükseğe çıktıkça açık hava basıncı ne olur?",
+    "En küçük değeri bul."
+   ],
+   "cozum": [
+    "Yükseldikçe açık hava basıncı azalır.",
+    "En küçük değer L’de: 58 cm.",
+    "L en yüksektedir."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "basinc-12",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Konya’da çiftçilik yapan İsmail Bey, traktörün geçtiği yerlerde toprağın sıkıştığını, tohumların iyi çimlenmediğini fark ediyor. Traktörün toprağa yaptığı basıncı azaltmak istiyor.",
+   "kok": "İsmail Bey’in amacına ulaşması için hangisini yapması uygundur?",
+   "sik": [
+    "Aynı ağırlıkta, daha dar lastikli traktör kullanması",
+    "Aynı ağırlıkta, daha geniş lastikli traktör kullanması",
+    "Traktörün arkasına ağır bir yük bağlaması",
+    "Aynı traktörle daha yavaş gitmesi"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Dar lastik alanı küçültür, basıncı artırır; toprak daha çok sıkışır.",
+    null,
+    "Ağırlık artınca basınç da artar.",
+    "Yavaş gitmek ağırlığı da lastiğin alanını da değiştirmez."
+   ],
+   "ipucu": [
+    "Toprağın sıkışmaması için basınç artmalı mı, azalmalı mı?",
+    "Ağırlık aynıysa basıncı azaltmanın yolu alanla ilgilidir."
+   ],
+   "cozum": [
+    "Toprağın az sıkışması için basınç azalmalı.",
+    "Ağırlık aynıyken yüzey alanı artarsa basınç azalır.",
+    "Geniş lastik uygundur."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "basinc-13",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Giresun’da deniz kıyısından alınan kapalı bir cips paketi, arabayla 1800 metre yükseklikteki yaylaya götürülüyor. Hava sıcaklığı hemen hemen aynı olduğu hâlde paketin şiştiği görülüyor.",
+   "kok": "Paketin şişmesinin nedeni hangisidir?",
+   "sik": [
+    "Yükseldikçe paketin içine hava girmesi",
+    "Yükseldikçe açık hava basıncının azalması",
+    "Yükseldikçe açık hava basıncının artması",
+    "Paketteki havanın kütlesinin artması"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Paket kapalıdır, içine hava girmez.",
+    null,
+    "Basınç artsaydı paket ezilirdi, şişmezdi.",
+    "Kapalı pakette havanın kütlesi değişmez."
+   ],
+   "ipucu": [
+    "Paketin içindeki hava dışarı, dışarıdaki hava içeri doğru iter.",
+    "Yaylada üstümüzdeki hava kıyıya göre daha mı az?"
+   ],
+   "cozum": [
+    "Yaylada açık hava basıncı daha azdır.",
+    "Dışarıdan iten basınç azalınca içerideki hava genişler.",
+    "Paket şişer."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "basinc-14",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Köyüne sulama havuzu yaptıran Sevda Hanım’a duvar ustası şöyle diyor: “Duvarın altını kalın, üstünü ince yapalım. Su en çok dipte zorlar.”",
+   "kok": "Ustanın sözü hangi bilgiye dayanmaktadır?",
+   "sik": [
+    "Sıvı basıncı kabın genişliği arttıkça artar.",
+    "Sıvı basıncı yalnız kabın tabanına etki eder.",
+    "Sıvı basıncı her derinlikte aynıdır.",
+    "Sıvı basıncı derinlik arttıkça artar."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Kabın genişliği sıvı basıncını etkilemez.",
+    "Sıvı yan duvarları da iter; usta zaten duvardan söz ediyor.",
+    "Aynı olsaydı duvarın altını kalın yapmaya gerek kalmazdı.",
+    null
+   ],
+   "ipucu": [
+    "Duvarın altı ile üstü arasında su açısından ne fark var?",
+    "Delikli şişede su hangi delikten daha güçlü çıkıyordu?"
+   ],
+   "cozum": [
+    "Havuzun dibinde derinlik fazladır.",
+    "Derinlik arttıkça suyun duvara yaptığı basınç artar.",
+    "Bu yüzden alt kısım kalın yapılır."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "basinc-15",
+   "rol": "calis",
+   "basamak": 4,
+   "kok": "Özdeş küplerden oluşan K, L, M ve N yapılarının yere yaptığı basınçlar için hangisi doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 118'><line class='c-cizgi' x1='4' y1='92' x2='316' y2='92'/><rect class='c-dolu' x='30' y='66' width='26' height='26' rx='0'/><text class='c-yazi' x='43' y='112' font-size='13' text-anchor='middle'>K</text><rect class='c-dolu' x='95' y='66' width='26' height='26' rx='0'/><rect class='c-dolu' x='121' y='66' width='26' height='26' rx='0'/><text class='c-yazi' x='121' y='112' font-size='13' text-anchor='middle'>L</text><rect class='c-dolu' x='186' y='66' width='26' height='26' rx='0'/><rect class='c-dolu' x='186' y='40' width='26' height='26' rx='0'/><text class='c-yazi' x='199' y='112' font-size='13' text-anchor='middle'>M</text><rect class='c-dolu' x='251' y='66' width='26' height='26' rx='0'/><rect class='c-dolu' x='277' y='66' width='26' height='26' rx='0'/><rect class='c-dolu' x='264' y='40' width='26' height='26' rx='0'/><text class='c-yazi' x='277' y='112' font-size='13' text-anchor='middle'>N</text></svg>",
+   "sik": [
+    "M > N > K = L",
+    "N > L = M > K",
+    "M = N > K = L",
+    "M > K > N > L"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Küp sayısına göre sıralanmış; yere değen yüz sayısına da bakılmalı.",
+    "M’de iki küp 1 yüze, N’de üç küp 2 yüze basıyor; eşit değil.",
+    "K ile L’de her yüze bir küp ağırlığı düşer; ikisi eşittir."
+   ],
+   "ipucu": [
+    "Her yapı için küp sayısını yere değen yüz sayısına böl.",
+    "K: 1 ÷ 1, L: 2 ÷ 2, M: 2 ÷ 1, N: 3 ÷ 2."
+   ],
+   "cozum": [
+    "K: 1 küp, 1 yüz: 1. L: 2 küp, 2 yüz: 1.",
+    "M: 2 küp, 1 yüz: 2.",
+    "N: 3 küp, 2 yüz: 1,5.",
+    "Sıralama: M > N > K = L."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "basinc-16",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Emine, basınç ölçere bağlı bir ucu farklı sıvılara daldırıyor ve aletin gösterdiği değeri tabloya yazıyor.",
+   "kok": "Sıvı yoğunluğunun basınca etkisini görmek isteyen Emine, hangi iki ölçümü karşılaştırmalıdır?",
+   "sekil": "<svg viewBox='0 0 320 150'><rect class='c-dolu' x='6' y='5' width='66' height='28' rx='0'/><text class='c-yazi' x='39' y='23.5' font-size='13' text-anchor='middle'>Ölçüm</text><rect class='c-dolu' x='72' y='5' width='86' height='28' rx='0'/><text class='c-yazi' x='115' y='23.5' font-size='13' text-anchor='middle'>Sıvı</text><rect class='c-dolu' x='158' y='5' width='78' height='28' rx='0'/><text class='c-yazi' x='197' y='23.5' font-size='13' text-anchor='middle'>Derinlik</text><rect class='c-dolu' x='236' y='5' width='78' height='28' rx='0'/><text class='c-yazi' x='275' y='23.5' font-size='13' text-anchor='middle'>Gösterge</text><rect class='c-cizgi' x='6' y='33' width='66' height='28' rx='0'/><text class='c-yazi' x='39' y='51.5' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='72' y='33' width='86' height='28' rx='0'/><text class='c-yazi' x='115' y='51.5' font-size='13' text-anchor='middle'>su</text><rect class='c-cizgi' x='158' y='33' width='78' height='28' rx='0'/><text class='c-yazi' x='197' y='51.5' font-size='13' text-anchor='middle'>10 cm</text><rect class='c-cizgi' x='236' y='33' width='78' height='28' rx='0'/><text class='c-yazi' x='275' y='51.5' font-size='13' text-anchor='middle'>10</text><rect class='c-cizgi' x='6' y='61' width='66' height='28' rx='0'/><text class='c-yazi' x='39' y='79.5' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='72' y='61' width='86' height='28' rx='0'/><text class='c-yazi' x='115' y='79.5' font-size='13' text-anchor='middle'>su</text><rect class='c-cizgi' x='158' y='61' width='78' height='28' rx='0'/><text class='c-yazi' x='197' y='79.5' font-size='13' text-anchor='middle'>20 cm</text><rect class='c-cizgi' x='236' y='61' width='78' height='28' rx='0'/><text class='c-yazi' x='275' y='79.5' font-size='13' text-anchor='middle'>20</text><rect class='c-cizgi' x='6' y='89' width='66' height='28' rx='0'/><text class='c-yazi' x='39' y='107.5' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='72' y='89' width='86' height='28' rx='0'/><text class='c-yazi' x='115' y='107.5' font-size='13' text-anchor='middle'>tuzlu su</text><rect class='c-cizgi' x='158' y='89' width='78' height='28' rx='0'/><text class='c-yazi' x='197' y='107.5' font-size='13' text-anchor='middle'>20 cm</text><rect class='c-cizgi' x='236' y='89' width='78' height='28' rx='0'/><text class='c-yazi' x='275' y='107.5' font-size='13' text-anchor='middle'>22</text><rect class='c-cizgi' x='6' y='117' width='66' height='28' rx='0'/><text class='c-yazi' x='39' y='135.5' font-size='13' text-anchor='middle'>4</text><rect class='c-cizgi' x='72' y='117' width='86' height='28' rx='0'/><text class='c-yazi' x='115' y='135.5' font-size='13' text-anchor='middle'>tuzlu su</text><rect class='c-cizgi' x='158' y='117' width='78' height='28' rx='0'/><text class='c-yazi' x='197' y='135.5' font-size='13' text-anchor='middle'>30 cm</text><rect class='c-cizgi' x='236' y='117' width='78' height='28' rx='0'/><text class='c-yazi' x='275' y='135.5' font-size='13' text-anchor='middle'>33</text></svg>",
+   "sik": [
+    "1 ve 2",
+    "1 ve 3",
+    "2 ve 3",
+    "3 ve 4"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Bu iki ölçümde sıvı aynı, derinlik farklı; derinliğin etkisi görülür.",
+    "Hem sıvı hem derinlik farklı; farkın nedeni ayrılamaz.",
+    null,
+    "Sıvı aynı, derinlik farklı; bu da derinliğin etkisini gösterir."
+   ],
+   "ipucu": [
+    "Yoğunluğun değişmesi için sıvı farklı olmalı. Peki ne aynı kalmalı?",
+    "Sıvısı farklı, derinliği aynı olan satırları ara."
+   ],
+   "cozum": [
+    "Bağımsız değişken: sıvının cinsi (yoğunluğu).",
+    "Derinlik aynı tutulmalı.",
+    "2 ve 3: su ve tuzlu su, ikisi de 20 cm."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "basinc-17",
+   "rol": "calis",
+   "basamak": 4,
+   "kok": "Toriçelli deneyi deniz seviyesinde yapıldığında cıva 76 cm yükseklikte duruyor. Buna göre,\nI. Aynı yerde daha geniş boru kullanılırsa yükseklik azalır.\nII. Deney yüksek bir dağda yapılırsa yükseklik azalır.\nIII. Aynı yerde cıva yerine, yoğunluğu daha az bir sıvı kullanılırsa yükseklik artar.\nyargılarından hangileri doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 176'><path class='c-dolu' d='M90 130 L230 130 L230 158 L90 158 Z'/><rect class='c-dolu' x='150' y='46' width='20' height='96' rx='0'/><line class='c-cizgi' x1='90' y1='112' x2='90' y2='158'/><line class='c-cizgi' x1='90' y1='158' x2='230' y2='158'/><line class='c-cizgi' x1='230' y1='158' x2='230' y2='112'/><path class='c-cizgi' d='M150 142 L150 14 L170 14 L170 142'/><path class='c-vurgu' d='M112.0 92.0 L112.0 126.0 M115.4 119.9 L112.0 126.0 L108.6 119.9'/><path class='c-vurgu' d='M208.0 92.0 L208.0 126.0 M211.4 119.9 L208.0 126.0 L204.6 119.9'/><line class='c-ince' x1='182' y1='46' x2='204' y2='46'/><line class='c-ince' x1='196' y1='48' x2='196' y2='128'/><text class='c-yazi' x='210' y='74' font-size='14' text-anchor='start'>76 cm</text><text class='c-yazi' x='178' y='34' font-size='12' text-anchor='start'>boşluk</text><line class='c-ince' x1='160' y1='30' x2='175' y2='30'/><text class='c-yazi' x='78' y='96' font-size='12' text-anchor='end'>hava iter</text><text class='c-yazi' x='120' y='150' font-size='12' text-anchor='middle'>cıva</text></svg>",
+   "sik": [
+    "Yalnız II",
+    "I ve II",
+    "II ve III",
+    "I, II ve III"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "III de doğrudur: az yoğun sıvının aynı basıncı yapması için daha yüksek olması gerekir.",
+    "Sıvı basıncı borunun genişliğine bağlı değildir; I yanlıştır.",
+    null,
+    "I yanlış: boru genişliği yüksekliği değiştirmez."
+   ],
+   "ipucu": [
+    "Sıvı basıncı kabın genişliğine bağlı mıydı?",
+    "Dağda hava basıncı azalır. Az yoğun sıvı ise aynı basıncı yapmak için daha yüksek durmalıdır."
+   ],
+   "cozum": [
+    "Boru genişliği etkilemez. I yanlış.",
+    "Dağda açık hava basıncı azalır, cıva alçalır. II doğru.",
+    "Yoğunluk azalırsa aynı basınç için yükseklik artar. III doğru."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "basinc-18",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "Terzi iğnesinin ucu sivri, arkası küt yapılır. Sivri ucun kumaşa kolay girmesinin nedeni hangisidir?",
+   "sik": [
+    "Yüzey alanı küçük olduğundan basıncın büyük olması",
+    "Yüzey alanı küçük olduğundan kuvvetin büyük olması",
+    "Yüzey alanı büyük olduğundan basıncın büyük olması",
+    "İğnenin ağırlığının uçta toplanması"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Uygulanan kuvvet sivrilikle artmaz; artan basınçtır.",
+    "Sivri ucun alanı büyük değil, küçüktür.",
+    "İğnenin ağırlığı yer değiştirmez; önemli olan alanın küçüklüğüdür."
+   ],
+   "ipucu": [
+    "Parmağın iğneyi hep aynı kuvvetle itiyor.",
+    "Kuvvet ile basıncı karıştırma: hangisi alana bölününce değişir?"
+   ],
+   "cozum": [
+    "Kuvvet aynı, sivri uçta alan çok küçük.",
+    "Alan küçülünce basınç artar, iğne kumaşa girer."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "basinc-19",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "Tabanlarındaki su basınçları eşit olan iki kap hangisidir?",
+   "sik": [
+    "Dar kapta 30 cm su, geniş kapta 15 cm su",
+    "Aynı kapta 20 cm su, 20 cm cıva",
+    "Dar kapta 2 litre su, geniş kapta 2 litre su",
+    "Dar kapta 30 cm su, geniş kapta 30 cm su"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Geniş kap basıncı artırmaz; derinlikler farklı.",
+    "Derinlik aynı ama yoğunluklar çok farklı.",
+    "Miktarlar eşit ama dar kapta su daha yüksekte durur.",
+    null
+   ],
+   "ipucu": [
+    "Eşitlik için hem sıvı hem derinlik aynı olmalı.",
+    "Litreye ve kabın genişliğine takılma."
+   ],
+   "cozum": [
+    "Sıvı aynı: su. Derinlik aynı: 30 cm.",
+    "Kabın genişliği etkilemez; basınçlar eşittir."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "basinc-20",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Şarküteride çalışan Musa, dikdörtgenler prizması biçimindeki peyniri tezgâhta yukarıdan aşağıya, dikine keserek iki eş parçaya ayırıyor. Parçalardan birini kaldırıyor, ötekini yerinden oynatmıyor.",
+   "kok": "Son durumda kalan peynirin tezgâha yaptığı basınç, ilk duruma göre nasıl olur?",
+   "sik": [
+    "Yarıya iner, çünkü ağırlık yarıya iner.",
+    "Değişmez, çünkü ağırlık ve taban alanı aynı oranda azalır.",
+    "İki katına çıkar, çünkü taban alanı yarıya iner.",
+    "Dörtte birine iner, çünkü ağırlık ve alan birlikte azalır."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Yalnız ağırlığa bakılmış; taban alanı da yarıya indi.",
+    null,
+    "Yalnız alana bakılmış; ağırlık da yarıya indi.",
+    "İki azalma birbirini güçlendirmez; bölümde birbirini götürür."
+   ],
+   "ipucu": [
+    "Kesimden sonra kalan parçanın hem ağırlığını hem tabanını düşün.",
+    "Sayı ver: 40 N ve 4 kare. Yarısı kaç N ve kaç kare?"
+   ],
+   "cozum": [
+    "Örnek: bütün 40 N, 4 kare: 10.",
+    "Yarısı 20 N, 2 kare: 10.",
+    "Basınç değişmez."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "basinc-21",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Rüya, ucu kapatılmış ve basınç ölçere bağlanmış bir şırınganın pistonunu yavaşça itiyor. Sıcaklık değişmiyor.",
+   "kok": "Bu verilere göre şırıngadaki hava için hangisi söylenebilir?",
+   "sekil": "<svg viewBox='0 0 320 122'><rect class='c-dolu' x='35' y='5' width='120' height='28' rx='0'/><text class='c-yazi' x='95' y='23.5' font-size='13' text-anchor='middle'>Hacim (mL)</text><rect class='c-dolu' x='155' y='5' width='130' height='28' rx='0'/><text class='c-yazi' x='220' y='23.5' font-size='13' text-anchor='middle'>Basınç (birim)</text><rect class='c-cizgi' x='35' y='33' width='120' height='28' rx='0'/><text class='c-yazi' x='95' y='51.5' font-size='13' text-anchor='middle'>60</text><rect class='c-cizgi' x='155' y='33' width='130' height='28' rx='0'/><text class='c-yazi' x='220' y='51.5' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='35' y='61' width='120' height='28' rx='0'/><text class='c-yazi' x='95' y='79.5' font-size='13' text-anchor='middle'>40</text><rect class='c-cizgi' x='155' y='61' width='130' height='28' rx='0'/><text class='c-yazi' x='220' y='79.5' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='35' y='89' width='120' height='28' rx='0'/><text class='c-yazi' x='95' y='107.5' font-size='13' text-anchor='middle'>20</text><rect class='c-cizgi' x='155' y='89' width='130' height='28' rx='0'/><text class='c-yazi' x='220' y='107.5' font-size='13' text-anchor='middle'>6</text></svg>",
+   "sik": [
+    "Hacmi küçüldükçe basıncı azalmıştır.",
+    "Hacmi küçüldükçe basıncı artmıştır.",
+    "Miktarı azaldıkça basıncı artmıştır.",
+    "Hacmi değişse de basıncı aynı kalmıştır."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Tabloda hacim 60’tan 20’ye inerken basınç artıyor.",
+    null,
+    "Uç kapalı; hava kaçmıyor, miktarı değişmiyor.",
+    "Basınç sütunu üç satırda da farklı."
+   ],
+   "ipucu": [
+    "İki sütunu yukarıdan aşağı oku: biri azalırken öteki ne yapıyor?",
+    "Uç kapalı olduğuna göre havanın miktarı değişir mi?"
+   ],
+   "cozum": [
+    "Hacim: 60, 40, 20, azalıyor.",
+    "Basınç: 2, 3, 6, artıyor.",
+    "Hava sıkıştıkça basıncı artar."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "basinc-22",
+   "rol": "kanit7",
+   "basamak": 4,
+   "metin": "Aynı yerde bulunan K ve L sıvılarında, sıvı basıncının derinliğe göre değişimi grafikte verilmiştir.",
+   "kok": "Grafiğe göre,\nI. K sıvısının yoğunluğu L’ninkinden büyüktür.\nII. K sıvısında 2 m derinlikteki basınç, L sıvısında 4 m derinlikteki basınca eşittir.\nIII. Derinlik arttıkça yalnız K sıvısında basınç artar.\nyargılarından hangileri doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 202'><text class='c-yazi' x='6' y='16' font-size='12' text-anchor='start'>Sıvı basıncı (birim)</text><line class='c-ince' x1='46' y1='160' x2='290' y2='160'/><text class='c-yazi' x='40' y='164' font-size='12' text-anchor='end'>0</text><line class='c-ince' x1='46' y1='129' x2='290' y2='129'/><text class='c-yazi' x='40' y='133' font-size='12' text-anchor='end'>10</text><line class='c-ince' x1='46' y1='98' x2='290' y2='98'/><text class='c-yazi' x='40' y='102' font-size='12' text-anchor='end'>20</text><line class='c-ince' x1='46' y1='67' x2='290' y2='67'/><text class='c-yazi' x='40' y='71' font-size='12' text-anchor='end'>30</text><line class='c-ince' x1='46' y1='36' x2='290' y2='36'/><text class='c-yazi' x='40' y='40' font-size='12' text-anchor='end'>40</text><line class='c-cizgi' x1='46' y1='30' x2='46' y2='160'/><line class='c-cizgi' x1='46' y1='160' x2='290' y2='160'/><text class='c-yazi' x='168' y='196' font-size='12' text-anchor='middle'>Derinlik (m)</text><text class='c-yazi' x='46' y='177' font-size='12' text-anchor='middle'>0</text><text class='c-yazi' x='101' y='177' font-size='12' text-anchor='middle'>1</text><text class='c-yazi' x='156' y='177' font-size='12' text-anchor='middle'>2</text><text class='c-yazi' x='211' y='177' font-size='12' text-anchor='middle'>3</text><text class='c-yazi' x='266' y='177' font-size='12' text-anchor='middle'>4</text><polyline class='c-vurgu' points='46.0,160.0 101.0,129.0 156.0,98.0 211.0,67.0 266.0,36.0'/><text class='c-yazi' x='274' y='41' font-size='14' text-anchor='start'>K</text><polyline class='c-cizgi' points='46.0,160.0 101.0,144.5 156.0,129.0 211.0,113.5 266.0,98.0'/><text class='c-yazi' x='274' y='103' font-size='14' text-anchor='start'>L</text></svg>",
+   "sik": [
+    "Yalnız I",
+    "I ve III",
+    "II ve III",
+    "I ve II"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "II’yi grafikten oku: K’de 2 m ve L’de 4 m aynı değere denk geliyor.",
+    "L çizgisi de yükseliyor; III yanlıştır.",
+    "III yanlış, I ise doğrudur: aynı derinlikte K’nin basıncı büyük.",
+    null
+   ],
+   "ipucu": [
+    "Aynı derinlikte, örneğin 4 m’de, hangi çizgi yukarıda?",
+    "K’de 2 m’nin, L’de 4 m’nin karşısındaki değeri oku."
+   ],
+   "cozum": [
+    "Aynı derinlikte K’nin basıncı büyük: K daha yoğun. I doğru.",
+    "K’de 2 m: 20. L’de 4 m: 20. II doğru.",
+    "L’de de basınç artıyor. III yanlış."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "basinc-23",
+   "rol": "kanit21",
+   "basamak": 2,
+   "kok": "Bir kamyona, ağırlığı aynı kalmak şartıyla yere değen tekerlek sayısını artıran ek bir dingil takılıyor. Kamyonun yola yaptığı basınç nasıl değişir?",
+   "sik": [
+    "Azalır, çünkü yere değen alan artar.",
+    "Artar, çünkü tekerlek sayısı artar.",
+    "Değişmez, çünkü ağırlık aynı kalır.",
+    "Artar, çünkü yere değen alan azalır."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Tekerlek arttıkça ağırlık daha çok yere bölünür.",
+    "Basınç yalnız ağırlığa değil, alana da bağlıdır.",
+    "Tekerlek eklenince alan azalmaz, artar."
+   ],
+   "ipucu": [
+    "Tekerlek sayısı artınca yola değen alan ne olur?",
+    "Aynı kuvvet daha çok kareye paylaştırılıyor."
+   ],
+   "cozum": [
+    "Ağırlık aynı, yere değen alan arttı.",
+    "Alan artınca basınç azalır."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "basinc-24",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Bir oto tamirhanesindeki hidrolik liftte küçük pistonun alanı 10 cm², büyük pistonun alanı 200 cm²dir. Usta küçük pistonu iterek büyük pistonun üstündeki arabayı kaldırıyor.",
+   "kok": "Pistonların aynı yükseklikte olduğu bu anda hangisi doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 150'><path class='c-dolu' d='M50 60 L50 126 L280 126 L280 60 L180 60 L180 100 L80 100 L80 60 Z'/><rect class='c-dolu3' x='50' y='50' width='30' height='10' rx='0'/><rect class='c-dolu3' x='180' y='50' width='100' height='10' rx='0'/><line class='c-cizgi' x1='50' y1='30' x2='50' y2='60'/><line class='c-cizgi' x1='80' y1='30' x2='80' y2='60'/><line class='c-cizgi' x1='180' y1='30' x2='180' y2='60'/><line class='c-cizgi' x1='280' y1='30' x2='280' y2='60'/><path class='c-vurgu' d='M65.0 14.0 L65.0 46.0 M68.4 39.9 L65.0 46.0 L61.6 39.9'/><path class='c-vurgu' d='M230.0 46.0 L230.0 14.0 M226.6 20.1 L230.0 14.0 L233.4 20.1'/><text class='c-yazi' x='74' y='16' font-size='12' text-anchor='start'>küçük piston</text><text class='c-yazi' x='240' y='26' font-size='12' text-anchor='start'>büyük piston</text><text class='c-yazi' x='130' y='117' font-size='12' text-anchor='middle'>sıvı</text><text class='c-yazi' x='160' y='144' font-size='12' text-anchor='middle'>itme küçük pistondan, kaldırma büyük pistondan</text></svg>",
+   "sik": [
+    "Büyük pistona iletilen basınç, küçüğe uygulananın 20 katıdır.",
+    "Büyük pistona etki eden kuvvet, küçüğe uygulanana eşittir.",
+    "Sıvı, uygulanan basıncı iki pistona da aynı büyüklükte iletir.",
+    "Sıvı yerine hava kullanılsa lift aynı biçimde çalışırdı."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "20 katına çıkan basınç değil, kuvvettir.",
+    "Basınç eşit, alan 20 kat; kuvvet de 20 kat büyük olur.",
+    null,
+    "Hava kolay sıkışır; itmenin bir kısmı havayı sıkıştırmaya gider."
+   ],
+   "ipucu": [
+    "Pascal ilkesi neyin aynen iletildiğini söyler?",
+    "Basınç ile kuvveti ayır: basınç aynı, alan 20 kat."
+   ],
+   "cozum": [
+    "Kapalı sıvı, basıncı her yöne aynı büyüklükte iletir.",
+    "Büyük pistonun alanı 200 ÷ 10 = 20 kat olduğundan üzerindeki kuvvet 20 kat olur; basınç aynıdır."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "basinc-25",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Meteoroloji görevlileri, ağzı kapalı esnek bir balonu ölçüm aletleriyle birlikte gökyüzüne bırakıyor. Balon yerdeyken 2 metre genişliğindeyken kilometrelerce yukarıda çok daha geniş hâle geliyor.",
+   "kok": "Balonun yükselirken büyümesinin nedeni hangisidir?",
+   "sik": [
+    "Dışarıdaki hava basıncının artması",
+    "Balona yükseldikçe yeni gaz dolması",
+    "Dışarıdaki hava basıncının azalması",
+    "Balondaki gazın ağırlığının artması"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Basınç artsaydı balon küçülürdü.",
+    "Balonun ağzı kapalıdır; gaz eklenmez.",
+    null,
+    "Kapalı balonda gaz miktarı değişmez; ağırlığı artmaz."
+   ],
+   "ipucu": [
+    "Yukarı çıkıldıkça balonun üstünde kalan hava azalır mı, artar mı?",
+    "İçeriden iten gaz aynı. Dışarıdan iten zayıflarsa ne olur?"
+   ],
+   "cozum": [
+    "Yükseldikçe açık hava basıncı azalır.",
+    "Dışarıdan iten basınç azalınca balondaki gaz genişler."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "basinc-26",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Ağzı kapalı ve tamamen su dolu bir kap, önce geniş yüzeyi üzerinde (1. durum), sonra ters çevrilip dar yüzeyi üzerinde (2. durum) duruyor.",
+   "kok": "Kap 1. durumdan 2. duruma getirilirse,\nI. Suyun kabın tabanına yaptığı basınç değişmez.\nII. Kabın masaya yaptığı basınç artar.\nIII. Kabın ağırlığı artar.\nyargılarından hangileri doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 126'><path class='c-dolu' d='M30 100 L130 100 L105 24 L55 24 Z'/><path class='c-dolu' d='M190 24 L290 24 L265 100 L215 100 Z'/><line class='c-cizgi' x1='4' y1='101' x2='316' y2='101'/><text class='c-yazi' x='80' y='118' font-size='12' text-anchor='middle'>1. durum</text><text class='c-yazi' x='240' y='118' font-size='12' text-anchor='middle'>2. durum</text></svg>",
+   "sik": [
+    "I ve II",
+    "Yalnız II",
+    "II ve III",
+    "I, II ve III"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Kap tam dolu; su yüksekliği iki durumda da aynı, I de doğrudur.",
+    "Ters çevirmek ağırlığı değiştirmez; III yanlıştır.",
+    "Kaba bir şey eklenmedi; ağırlık artmaz."
+   ],
+   "ipucu": [
+    "Suyun basıncı için derinliğe, kabın basıncı için masaya değen alana bak.",
+    "Kap tam dolu olduğundan su yüksekliği değişir mi? Masaya değen alan ne oldu?"
+   ],
+   "cozum": [
+    "Su yüksekliği aynı: suyun tabana basıncı değişmez. I doğru.",
+    "Ağırlık aynı, masaya değen alan küçüldü: basınç arttı. II doğru.",
+    "Ağırlık değişmez. III yanlış."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "basinc-27",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Bir depodaki üç sandığın ağırlıkları ve yere değen yüzey alanları tabloda verilmiştir.",
+   "kok": "Tabloya göre,\nI. K ile M’nin yere yaptığı basınçlar eşittir.\nII. L’nin yere yaptığı basınç en küçüktür.\nIII. M’nin üstüne 120 N’luk bir yük konursa basıncı L’ninkinin 3 katı olur.\nyargılarından hangileri doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 122'><rect class='c-dolu' x='20' y='5' width='80' height='28' rx='0'/><text class='c-yazi' x='60' y='23.5' font-size='13' text-anchor='middle'>Sandık</text><rect class='c-dolu' x='100' y='5' width='100' height='28' rx='0'/><text class='c-yazi' x='150' y='23.5' font-size='13' text-anchor='middle'>Ağırlık (N)</text><rect class='c-dolu' x='200' y='5' width='100' height='28' rx='0'/><text class='c-yazi' x='250' y='23.5' font-size='13' text-anchor='middle'>Alan (m²)</text><rect class='c-cizgi' x='20' y='33' width='80' height='28' rx='0'/><text class='c-yazi' x='60' y='51.5' font-size='13' text-anchor='middle'>K</text><rect class='c-cizgi' x='100' y='33' width='100' height='28' rx='0'/><text class='c-yazi' x='150' y='51.5' font-size='13' text-anchor='middle'>60</text><rect class='c-cizgi' x='200' y='33' width='100' height='28' rx='0'/><text class='c-yazi' x='250' y='51.5' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='20' y='61' width='80' height='28' rx='0'/><text class='c-yazi' x='60' y='79.5' font-size='13' text-anchor='middle'>L</text><rect class='c-cizgi' x='100' y='61' width='100' height='28' rx='0'/><text class='c-yazi' x='150' y='79.5' font-size='13' text-anchor='middle'>60</text><rect class='c-cizgi' x='200' y='61' width='100' height='28' rx='0'/><text class='c-yazi' x='250' y='79.5' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='20' y='89' width='80' height='28' rx='0'/><text class='c-yazi' x='60' y='107.5' font-size='13' text-anchor='middle'>M</text><rect class='c-cizgi' x='100' y='89' width='100' height='28' rx='0'/><text class='c-yazi' x='150' y='107.5' font-size='13' text-anchor='middle'>120</text><rect class='c-cizgi' x='200' y='89' width='100' height='28' rx='0'/><text class='c-yazi' x='250' y='107.5' font-size='13' text-anchor='middle'>4</text></svg>",
+   "sik": [
+    "I ve II",
+    "Yalnız II",
+    "II ve III",
+    "I, II ve III"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "III’ü hesapla: yükle birlikte 240 N, 4 m²; basınç 60 olur.",
+    "K ile M’de bölümler eşit: 60 ÷ 2 ve 120 ÷ 4.",
+    "I de doğrudur; ağırlıklar farklı olsa da bölümler aynıdır.",
+    null
+   ],
+   "ipucu": [
+    "Üç cismin basıncını ayrı ayrı bölerek bul.",
+    "III için önce M’nin yeni ağırlığını bul: 120 + 120."
+   ],
+   "cozum": [
+    "K: 60 ÷ 2 = 30, L: 60 ÷ 3 = 20, M: 120 ÷ 4 = 30 Pa.",
+    "I ve II doğru.",
+    "Yüklü M: 240 ÷ 4 = 60 Pa.",
+    "60 = 3 × 20. III doğru."
+   ],
+   "sure": 120
+  }
+ ]
+}

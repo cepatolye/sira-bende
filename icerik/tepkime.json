@@ -1,0 +1,1073 @@
+{
+ "id": "tepkime",
+ "ders": "fen",
+ "ad": "Değişimler ve kimyasal tepkimeler",
+ "soz": "Bu konu bitince bir olayın fiziksel mi kimyasal mı olduğunu ayıracak, tepkimede neyin korunduğunu sayarak göstereceksin.",
+ "nerede": "Yemek pişirirken, mum yakarken, bisiklet zinciri paslanırken hep değişim olur. Hangisinde yeni bir madde oluştuğunu bilmek, eşyayı korumayı da öğretir.",
+ "onkosul": [],
+ "temel": [
+  {
+   "baslik": "Atom ve molekül",
+   "metin": "Maddeler atomlardan oluşur. Atomların bağlanarak kurduğu gruba molekül, aradaki tutunmaya kimyasal bağ denir.",
+   "ornek": "H₂O: 2 hidrojen, 1 oksijen atomu"
+  },
+  {
+   "baslik": "Element ve bileşik",
+   "metin": "Element tek tür atomdan, bileşik farklı tür atomların belirli oranda bağlanmasından oluşur.",
+   "ornek": "O₂ element, CO₂ bileşik"
+  },
+  {
+   "baslik": "Maddenin hâlleri",
+   "metin": "Madde katı, sıvı ya da gaz olabilir. Hâl değişince maddenin kimliği değişmez.",
+   "ornek": "buz, su, su buharı: hepsi su"
+  }
+ ],
+ "hap": [
+  {
+   "baslik": "Fiziksel: madde aynı kalır",
+   "metin": "Biçim, boy ya da hâl değişir; yeni madde oluşmaz. Kırılma, yırtılma, erime, donma, buharlaşma ve şekerin suda çözünmesi fizikseldir.",
+   "ornek": "cam → kırık cam",
+   "tuzak": "Çözünen şekeri yok oldu ya da başka madde oldu sanmak."
+  },
+  {
+   "baslik": "Kimyasal: yeni madde oluşur",
+   "metin": "Maddenin kimliği değişir. Yanma, paslanma, çürüme, ekşime, mayalanma ve pişme kimyasaldır.",
+   "ornek": "demir → pas",
+   "tuzak": "Her renk değişimini kimyasal sanmak; mürekkep suya yalnız dağılır."
+  },
+  {
+   "baslik": "İpucu kanıt değildir",
+   "metin": "Renk değişimi, gaz çıkışı, ısı ve ışık, çökelti birer ipucudur. Karar sorusu şudur: Yeni madde oluştu mu?",
+   "ornek": "sirke + karbonat: yeni gaz var",
+   "tuzak": "Kaynayan suyun kabarcıklarını yeni bir gaz sanmak; o su buharıdır."
+  },
+  {
+   "baslik": "Bağlar değişir, atomlar değişmez",
+   "metin": "Kimyasal tepkimede eski bağlar kırılır, yeni bağlar oluşur. Atomların türü ve sayısı aynı kalır.",
+   "ornek": "2 H₂ + O₂ → 2 H₂O",
+   "tuzak": "Atomların yok olduğunu ya da başka atoma dönüştüğünü düşünmek."
+  },
+  {
+   "baslik": "Kütle korunur",
+   "metin": "Girenlerin toplam kütlesi ürünlerin toplam kütlesine eşittir. Açık kapta gaz kaçarsa terazi azalır, ama kütle yine korunmuştur.",
+   "ornek": "7 g + 4 g → 11 g",
+   "tuzak": "Gazın kütlesi olmadığını sanmak."
+  },
+  {
+   "baslik": "Molekül sayısı değişebilir",
+   "metin": "Korunan atom sayısıdır. Molekül sayısı bazı tepkimelerde aynı kalır, bazılarında değişir; saymadan söyleme.",
+   "ornek": "N₂ + 3 H₂ → 2 NH₃: 4 molekülden 2 molekül",
+   "tuzak": "Atom sayısı korunuyor diye molekül sayısını da korunuyor sanmak."
+  }
+ ],
+ "gorsel": [
+  {
+   "baslik": "Tepkimeden önce ve sonra",
+   "svg": "<svg viewBox='0 0 320 166'><text class='c-yazi' x='74' y='16' font-size='13' text-anchor='middle'>girenler</text><text class='c-yazi' x='246' y='16' font-size='13' text-anchor='middle'>ürünler</text><rect class='c-ince' x='4' y='24' width='140' height='114' rx='5'/><rect class='c-ince' x='176' y='24' width='140' height='114' rx='5'/><line class='c-vurgu' x1='150' y1='81' x2='170' y2='81'/><path class='c-vurgu' d='M164 75 L170 81 L164 87'/><circle class='c-cizgi' cx='29' cy='54' r='10'/><text class='c-yazi' x='29' y='58.5' font-size='12' text-anchor='middle'>H</text><circle class='c-cizgi' cx='49' cy='54' r='10'/><text class='c-yazi' x='49' y='58.5' font-size='12' text-anchor='middle'>H</text><circle class='c-cizgi' cx='99' cy='54' r='10'/><text class='c-yazi' x='99' y='58.5' font-size='12' text-anchor='middle'>H</text><circle class='c-cizgi' cx='119' cy='54' r='10'/><text class='c-yazi' x='119' y='58.5' font-size='12' text-anchor='middle'>H</text><circle class='c-dolu' cx='61' cy='108' r='13'/><text class='c-yazi' x='61' y='112.5' font-size='12' text-anchor='middle'>O</text><circle class='c-dolu' cx='87' cy='108' r='13'/><text class='c-yazi' x='87' y='112.5' font-size='12' text-anchor='middle'>O</text><circle class='c-cizgi' cx='193' cy='62' r='10'/><text class='c-yazi' x='193' y='66.5' font-size='12' text-anchor='middle'>H</text><circle class='c-dolu' cx='211' cy='50' r='13'/><text class='c-yazi' x='211' y='54.5' font-size='12' text-anchor='middle'>O</text><circle class='c-cizgi' cx='229' cy='62' r='10'/><text class='c-yazi' x='229' y='66.5' font-size='12' text-anchor='middle'>H</text><circle class='c-cizgi' cx='263' cy='62' r='10'/><text class='c-yazi' x='263' y='66.5' font-size='12' text-anchor='middle'>H</text><circle class='c-dolu' cx='281' cy='50' r='13'/><text class='c-yazi' x='281' y='54.5' font-size='12' text-anchor='middle'>O</text><circle class='c-cizgi' cx='299' cy='62' r='10'/><text class='c-yazi' x='299' y='66.5' font-size='12' text-anchor='middle'>H</text><text class='c-yazi' x='160' y='158' font-size='13' text-anchor='middle'>hidrojen + oksijen → su</text></svg>",
+   "balon": [
+    {
+     "x": 8,
+     "y": 24,
+     "metin": "Girenler: 4 H atomu, 2 O atomu."
+    },
+    {
+     "x": 96,
+     "y": 30,
+     "metin": "Ürünler: yine 4 H, 2 O atomu."
+    },
+    {
+     "x": 50,
+     "y": 28,
+     "metin": "Ok: eski bağlar kırıldı, yenileri kuruldu."
+    },
+    {
+     "x": 3,
+     "y": 75,
+     "metin": "Molekül sayısı 3’ten 2’ye indi."
+    }
+   ]
+  },
+  {
+   "baslik": "Açık kap ve kapalı kap",
+   "svg": "<svg viewBox='0 0 320 166'><text class='c-yazi' x='80' y='16' font-size='13' text-anchor='middle'>açık kap</text><rect class='c-dolu' x='54' y='78' width='52' height='32' rx='3'/><line class='c-cizgi' x1='54' y1='52' x2='54' y2='108'/><line class='c-cizgi' x1='106' y1='52' x2='106' y2='108'/><circle class='c-ince' cx='70.0' cy='62' r='4'/><circle class='c-ince' cx='86.0' cy='50' r='4'/><circle class='c-ince' cx='76.0' cy='36' r='4'/><circle class='c-ince' cx='92.0' cy='30' r='4'/><rect class='c-cizgi' x='36' y='111' width='88' height='28' rx='3'/><text class='c-yazi' x='80' y='130' font-size='14' text-anchor='middle'>196 g</text><text class='c-yazi' x='240' y='16' font-size='13' text-anchor='middle'>kapalı kap</text><rect class='c-dolu' x='214' y='78' width='52' height='32' rx='3'/><line class='c-cizgi' x1='214' y1='52' x2='214' y2='108'/><line class='c-cizgi' x1='266' y1='52' x2='266' y2='108'/><rect class='c-dolu3' x='209' y='44' width='62' height='9' rx='2'/><circle class='c-ince' cx='232.0' cy='66' r='4'/><circle class='c-ince' cx='248.0' cy='62' r='4'/><circle class='c-ince' cx='240.0' cy='72' r='4'/><rect class='c-cizgi' x='196' y='111' width='88' height='28' rx='3'/><text class='c-yazi' x='240' y='130' font-size='14' text-anchor='middle'>200 g</text><text class='c-yazi' x='160' y='158' font-size='13' text-anchor='middle'>İkisi de başta 200 g idi</text></svg>",
+   "balon": [
+    {
+     "x": 33,
+     "y": 20,
+     "metin": "Gaz çıkıp gitti, terazi 4 g eksildi."
+    },
+    {
+     "x": 90,
+     "y": 28,
+     "metin": "Kapak gazı içeride tuttu."
+    },
+    {
+     "x": 94,
+     "y": 76,
+     "metin": "Kütle aynı: 200 g."
+    }
+   ]
+  }
+ ],
+ "kagit": [
+  {
+   "soru": "9 g alüminyum ile bir miktar oksijen tamamen birleşip 17 g alüminyum oksit oluşturuyor. Kaç gram oksijen kullanılmıştır?",
+   "satir": [
+    {
+     "yaz": "alüminyum + oksijen → alüminyum oksit",
+     "balon": "Girenleri sola, ürünü sağa yazdım."
+    },
+    {
+     "yaz": "9 + ? = 17",
+     "balon": "Girenlerin toplamı ürüne eşit."
+    },
+    {
+     "yaz": "? = 17 − 9 = 8",
+     "balon": "Bildiğimi toplamdan çıkardım."
+    },
+    {
+     "yaz": "9 + 8 = 17",
+     "balon": "Geri koyup denetledim."
+    }
+   ],
+   "sonuc": "8 g"
+  },
+  {
+   "soru": "“Mum eridi, fitil yandı, akan mum dondu.” Hangi olaylar kimyasaldır?",
+   "satir": [
+    {
+     "yaz": "erime | yanma | donma",
+     "balon": "Cümleyi olaylara böldüm."
+    },
+    {
+     "yaz": "erime: mum yine mum",
+     "balon": "Yalnız hâli değişti, fiziksel."
+    },
+    {
+     "yaz": "yanma: yeni gazlar oluştu",
+     "balon": "Yeni madde var, kimyasal."
+    },
+    {
+     "yaz": "donma: mum yine mum",
+     "balon": "Hâl değişimi, fiziksel."
+    }
+   ],
+   "sonuc": "Yalnız yanma"
+  },
+  {
+   "soru": "N₂ + 3 H₂ → 2 NH₃ tepkimesinde atom ve molekül sayılarını karşılaştır.",
+   "satir": [
+    {
+     "yaz": "Giren: 2 N, 6 H = 8 atom",
+     "balon": "3 H₂ demek 3 × 2 hidrojen atomu demek."
+    },
+    {
+     "yaz": "Ürün: 2 N, 6 H = 8 atom",
+     "balon": "Her NH₃ içinde 1 N ve 3 H var."
+    },
+    {
+     "yaz": "Giren molekül: 1 + 3 = 4",
+     "balon": "Bu kez atomları değil molekülleri saydım."
+    },
+    {
+     "yaz": "Ürün molekül: 2",
+     "balon": "Molekül sayısı değişti, atom sayısı değişmedi."
+    }
+   ],
+   "sonuc": "Atom 8 → 8, molekül 4 → 2"
+  }
+ ],
+ "sorular": [
+  {
+   "id": "tepkime-01",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "Aşağıdakilerden hangisi fiziksel değişimdir?",
+   "sik": [
+    "Kâğıdın yanması",
+    "Demir kapının paslanması",
+    "Cam bardağın kırılması",
+    "Sütün ekşimesi"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Yanınca kül ve gaz oluşur; bunlar yeni maddelerdir.",
+    "Pas, demirden farklı bir maddedir.",
+    null,
+    "Ekşiyen sütte yeni maddeler oluşur, tadı bu yüzden değişir."
+   ],
+   "ipucu": [
+    "Hangisinde madde aynı madde olarak kalıyor?",
+    "Yeni bir madde oluşmayan olayı bul."
+   ],
+   "cozum": [
+    "Kırılan cam yine camdır; yalnız biçimi değişmiştir."
+   ],
+   "sure": 30
+  },
+  {
+   "id": "tepkime-02",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "Kimyasal tepkimede aşağıdakilerden hangisi kesinlikle korunur?",
+   "sik": [
+    "Her tür atomun sayısı",
+    "Molekül sayısı",
+    "Atomlar arasındaki bağlar",
+    "Moleküllerin türü"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Bazı tepkimelerde değişir; kesin korunmaz.",
+    "Eski bağlar kırılır, yenileri kurulur.",
+    "Yeni madde oluştuğu için molekül türü değişir."
+   ],
+   "ipucu": [
+    "Oyuncak blokları söküp yeniden kurduğunu düşün.",
+    "Parçalar mı aynı kalır, kurulan şey mi?"
+   ],
+   "cozum": [
+    "Tepkimede atomlar yok olmaz ve oluşmaz.",
+    "Her tür atomun sayısı iki yanda aynıdır."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "tepkime-03",
+   "rol": "yoklama",
+   "basamak": 2,
+   "metin": "karbon + oksijen → karbondioksit",
+   "kok": "12 g karbon ile 32 g oksijen tamamen birleşirse kaç gram karbondioksit oluşur?",
+   "sik": [
+    "20 g",
+    "32 g",
+    "88 g",
+    "44 g"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "İki kütle çıkarılmış; birleşen kütleler toplanır.",
+    "Yalnız oksijen sayılmış; karbon da ürüne geçer.",
+    "Toplam iki katına çıkarılmış; kütle artmaz.",
+    null
+   ],
+   "ipucu": [
+    "Girenlerin toplamı ile ürünün kütlesi nasıl ilişkilidir?",
+    "12 ile 32’yi topla."
+   ],
+   "cozum": [
+    "Kütle korunur: 12 + 32 = 44 g."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "tepkime-04",
+   "rol": "yoklama",
+   "basamak": 3,
+   "metin": "Asya misafirleri için limonata hazırlıyor. Limonları sıkıyor, suya şeker ekleyip karıştırıyor, bardaklara buz atıyor. Yanına elma dilimliyor. Yarım saat sonra buzların eridiğini, elma dilimlerinin ise kahverengiye döndüğünü görüyor.",
+   "kok": "Bu sırada gerçekleşen olaylardan hangisi kimyasal değişimdir?",
+   "sik": [
+    "Limonun sıkılması",
+    "Kesilen elmanın kararması",
+    "Şekerin suda çözünmesi",
+    "Buzun bardakta erimesi"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Limonun suyu ayrılır, yeni madde oluşmaz.",
+    null,
+    "Şeker suya dağılır ama şeker olarak kalır.",
+    "Buz da su da aynı maddedir; hâl değişmiştir."
+   ],
+   "ipucu": [
+    "Her olay için sor: Yeni bir madde oluştu mu?",
+    "Tat, hâl ve biçim değişimlerini ele; geriye kalan renk değişimine bak."
+   ],
+   "cozum": [
+    "Sıkma, çözünme ve erimede maddeler aynı kalır.",
+    "Elma yüzeyi havadaki oksijenle tepkimeye girer, yeni maddeler oluşur ve kararır."
+   ],
+   "sure": 70
+  },
+  {
+   "id": "tepkime-05",
+   "rol": "yoklama",
+   "basamak": 4,
+   "metin": "Azot ve hidrojenden amonyak oluşması şekilde modellenmiştir.\nI. Toplam atom sayısı değişmemiştir.\nII. Toplam molekül sayısı değişmemiştir.\nIII. Atomlar arasında yeni bağlar oluşmuştur.",
+   "kok": "Buna göre hangi yargılar doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 144'><text class='c-yazi' x='74' y='16' font-size='13' text-anchor='middle'>girenler</text><text class='c-yazi' x='246' y='16' font-size='13' text-anchor='middle'>ürünler</text><rect class='c-ince' x='4' y='24' width='140' height='114' rx='5'/><rect class='c-ince' x='176' y='24' width='140' height='114' rx='5'/><line class='c-vurgu' x1='150' y1='81' x2='170' y2='81'/><path class='c-vurgu' d='M164 75 L170 81 L164 87'/><circle class='c-dolu3' cx='26' cy='54' r='13'/><text class='c-yazi' x='26' y='58.5' font-size='12' text-anchor='middle'>N</text><circle class='c-dolu3' cx='52' cy='54' r='13'/><text class='c-yazi' x='52' y='58.5' font-size='12' text-anchor='middle'>N</text><circle class='c-cizgi' cx='99' cy='54' r='10'/><text class='c-yazi' x='99' y='58.5' font-size='12' text-anchor='middle'>H</text><circle class='c-cizgi' cx='119' cy='54' r='10'/><text class='c-yazi' x='119' y='58.5' font-size='12' text-anchor='middle'>H</text><circle class='c-cizgi' cx='29' cy='108' r='10'/><text class='c-yazi' x='29' y='112.5' font-size='12' text-anchor='middle'>H</text><circle class='c-cizgi' cx='49' cy='108' r='10'/><text class='c-yazi' x='49' y='112.5' font-size='12' text-anchor='middle'>H</text><circle class='c-cizgi' cx='99' cy='108' r='10'/><text class='c-yazi' x='99' y='112.5' font-size='12' text-anchor='middle'>H</text><circle class='c-cizgi' cx='119' cy='108' r='10'/><text class='c-yazi' x='119' y='112.5' font-size='12' text-anchor='middle'>H</text><circle class='c-cizgi' cx='191' cy='60' r='10'/><text class='c-yazi' x='191' y='64.5' font-size='12' text-anchor='middle'>H</text><circle class='c-dolu3' cx='211' cy='49' r='13'/><text class='c-yazi' x='211' y='53.5' font-size='12' text-anchor='middle'>N</text><circle class='c-cizgi' cx='231' cy='60' r='10'/><text class='c-yazi' x='231' y='64.5' font-size='12' text-anchor='middle'>H</text><circle class='c-cizgi' cx='211' cy='71' r='10'/><text class='c-yazi' x='211' y='75.5' font-size='12' text-anchor='middle'>H</text><circle class='c-cizgi' cx='261' cy='60' r='10'/><text class='c-yazi' x='261' y='64.5' font-size='12' text-anchor='middle'>H</text><circle class='c-dolu3' cx='281' cy='49' r='13'/><text class='c-yazi' x='281' y='53.5' font-size='12' text-anchor='middle'>N</text><circle class='c-cizgi' cx='301' cy='60' r='10'/><text class='c-yazi' x='301' y='64.5' font-size='12' text-anchor='middle'>H</text><circle class='c-cizgi' cx='281' cy='71' r='10'/><text class='c-yazi' x='281' y='75.5' font-size='12' text-anchor='middle'>H</text></svg>",
+   "sik": [
+    "I ve III",
+    "Yalnız I",
+    "II ve III",
+    "I, II ve III"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "I doğru, ama yeni madde oluştuğuna göre bağlar da değişmiştir.",
+    "II yanlış: 4 molekül girmiş, 2 molekül oluşmuştur.",
+    "II yanlış: molekül sayısı 4’ten 2’ye inmiştir."
+   ],
+   "ipucu": [
+    "Atomları ve molekülleri ayrı ayrı say.",
+    "Solda 1 + 3 molekül var. Sağda kaç?"
+   ],
+   "cozum": [
+    "Atom: solda 2 N + 6 H, sağda 2 N + 6 H. I doğru.",
+    "Molekül: solda 4, sağda 2. II yanlış.",
+    "Yeni madde oluşmuş: eski bağlar kırılmış, yenileri kurulmuş. III doğru."
+   ],
+   "sure": 110
+  },
+  {
+   "id": "tepkime-06",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Kimyasal tepkime sırasında atomlar arasında ne olur?",
+   "sik": [
+    "Bağlar hiç değişmez, atomlar büyür.",
+    "Bağlar kırılır, atomlar yok olur.",
+    "Eski bağlar kırılır, yeni bağlar oluşur.",
+    "Atomlar başka tür atomlara dönüşür."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Bağlar değişmeseydi yeni madde oluşmazdı; atomlar da büyümez.",
+    "Bağ kırılır ama atomlar yok olmaz.",
+    null,
+    "Tepkimede atom türü değişmez; yalnız bağlanış değişir."
+   ],
+   "ipucu": [
+    "Yeni madde, aynı atomların farklı dizilişidir.",
+    "Farklı diziliş için önce sökmek, sonra yeniden takmak gerekir."
+   ],
+   "cozum": [
+    "Girenlerdeki bağlar kırılır, ürünlerdeki bağlar kurulur."
+   ],
+   "sure": 35
+  },
+  {
+   "id": "tepkime-07",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "hidrojen + oksijen → su tepkimesinde ürün hangisidir?",
+   "sik": [
+    "Yalnız hidrojen",
+    "Yalnız su",
+    "Hidrojen ve oksijen",
+    "Oksijen ve su"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Hidrojen okun solunda, yani girendir.",
+    null,
+    "İkisi de okun solunda, bunlar girenlerdir.",
+    "Oksijen okun solundadır; ürün yalnız sağdakidir."
+   ],
+   "ipucu": [
+    "Ok “dönüşür” diye okunur.",
+    "Okun sağındaki maddeye bak."
+   ],
+   "cozum": [
+    "Okun solundakiler giren, sağındakiler üründür: ürün su."
+   ],
+   "sure": 30
+  },
+  {
+   "id": "tepkime-08",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Aşağıdaki değişimlerin hangisinde yeni bir madde oluşur?",
+   "sik": [
+    "Demir çivinin eğilmesi",
+    "Demirin eritilmesi",
+    "Demirin tel hâline getirilmesi",
+    "Demir çivinin paslanması"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Çivinin yalnız biçimi değişir.",
+    "Demir katıdan sıvıya geçer, yine demirdir.",
+    "İşlenen demir yine demirdir.",
+    null
+   ],
+   "ipucu": [
+    "Hangisinde demir artık demir değildir?",
+    "Kızıl kahverengi, dökülen maddeyi düşün."
+   ],
+   "cozum": [
+    "Demir, havadaki oksijenle birleşip pas denen yeni maddeyi oluşturur."
+   ],
+   "sure": 30
+  },
+  {
+   "id": "tepkime-09",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "Metanın yanması modellenmiştir.",
+   "kok": "Ürünlerde toplam kaç oksijen atomu vardır?",
+   "sekil": "<svg viewBox='0 0 320 144'><text class='c-yazi' x='74' y='16' font-size='13' text-anchor='middle'>girenler</text><text class='c-yazi' x='246' y='16' font-size='13' text-anchor='middle'>ürünler</text><rect class='c-ince' x='4' y='24' width='140' height='114' rx='5'/><rect class='c-ince' x='176' y='24' width='140' height='114' rx='5'/><line class='c-vurgu' x1='150' y1='81' x2='170' y2='81'/><path class='c-vurgu' d='M164 75 L170 81 L164 87'/><circle class='c-cizgi' cx='39' cy='33' r='10'/><text class='c-yazi' x='39' y='37.5' font-size='12' text-anchor='middle'>H</text><circle class='c-cizgi' cx='18' cy='54' r='10'/><text class='c-yazi' x='18' y='58.5' font-size='12' text-anchor='middle'>H</text><circle class='c-dolu2' cx='39' cy='54' r='13'/><text class='c-yazi' x='39' y='58.5' font-size='12' text-anchor='middle'>C</text><circle class='c-cizgi' cx='60' cy='54' r='10'/><text class='c-yazi' x='60' y='58.5' font-size='12' text-anchor='middle'>H</text><circle class='c-cizgi' cx='39' cy='75' r='10'/><text class='c-yazi' x='39' y='79.5' font-size='12' text-anchor='middle'>H</text><circle class='c-dolu' cx='96' cy='54' r='13'/><text class='c-yazi' x='96' y='58.5' font-size='12' text-anchor='middle'>O</text><circle class='c-dolu' cx='122' cy='54' r='13'/><text class='c-yazi' x='122' y='58.5' font-size='12' text-anchor='middle'>O</text><circle class='c-dolu' cx='61' cy='108' r='13'/><text class='c-yazi' x='61' y='112.5' font-size='12' text-anchor='middle'>O</text><circle class='c-dolu' cx='87' cy='108' r='13'/><text class='c-yazi' x='87' y='112.5' font-size='12' text-anchor='middle'>O</text><circle class='c-dolu' cx='221' cy='54' r='13'/><text class='c-yazi' x='221' y='58.5' font-size='12' text-anchor='middle'>O</text><circle class='c-dolu2' cx='246' cy='54' r='13'/><text class='c-yazi' x='246' y='58.5' font-size='12' text-anchor='middle'>C</text><circle class='c-dolu' cx='271' cy='54' r='13'/><text class='c-yazi' x='271' y='58.5' font-size='12' text-anchor='middle'>O</text><circle class='c-cizgi' cx='193' cy='116' r='10'/><text class='c-yazi' x='193' y='120.5' font-size='12' text-anchor='middle'>H</text><circle class='c-dolu' cx='211' cy='104' r='13'/><text class='c-yazi' x='211' y='108.5' font-size='12' text-anchor='middle'>O</text><circle class='c-cizgi' cx='229' cy='116' r='10'/><text class='c-yazi' x='229' y='120.5' font-size='12' text-anchor='middle'>H</text><circle class='c-cizgi' cx='263' cy='116' r='10'/><text class='c-yazi' x='263' y='120.5' font-size='12' text-anchor='middle'>H</text><circle class='c-dolu' cx='281' cy='104' r='13'/><text class='c-yazi' x='281' y='108.5' font-size='12' text-anchor='middle'>O</text><circle class='c-cizgi' cx='299' cy='116' r='10'/><text class='c-yazi' x='299' y='120.5' font-size='12' text-anchor='middle'>H</text></svg>",
+   "sik": [
+    "2",
+    "3",
+    "6",
+    "4"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Yalnız karbondioksitteki oksijenler sayılmış; suyun içinde de var.",
+    "3, molekül sayısıdır ya da bir oksijen atlanmıştır.",
+    "6 bulunursa her su molekülünde 2 oksijen varmış gibi sayılmıştır.",
+    null
+   ],
+   "ipucu": [
+    "Sağdaki kutuda O yazan daireleri tek tek işaretle.",
+    "Bir CO₂’de 2, her H₂O’da 1 oksijen var."
+   ],
+   "cozum": [
+    "CO₂: 2 oksijen.",
+    "2 su molekülü: 1 + 1 = 2 oksijen.",
+    "Toplam 4; soldaki 2 O₂ de 4 oksijen eder."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "tepkime-10",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "100 g kireç taşı fırında ısıtılınca tamamen ayrışıyor; 56 g sönmemiş kireç ve karbondioksit gazı oluşuyor.",
+   "kok": "Buna göre çıkan karbondioksit gazı kaç gramdır?",
+   "sik": [
+    "44 g",
+    "56 g",
+    "156 g",
+    "100 g"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "56 g, kapta kalan katının kütlesidir.",
+    "Kütleler toplanmış; oysa 100 g zaten toplamdır.",
+    "100 g, baştaki maddenin tamamıdır."
+   ],
+   "ipucu": [
+    "Başta tek madde var, sonunda iki madde.",
+    "56 + ? = 100"
+   ],
+   "cozum": [
+    "Ürünlerin toplamı 100 g olmalı.",
+    "100 − 56 = 44 g."
+   ],
+   "sure": 45
+  },
+  {
+   "id": "tepkime-11",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "Yanan bir mum için hangisi doğrudur?",
+   "sik": [
+    "Mumun erimesi kimyasal, fitildeki yanma fizikseldir.",
+    "İkisi de kimyasaldır, çünkü ısı vardır.",
+    "Mumun erimesi fiziksel, fitildeki yanma kimyasaldır.",
+    "İkisi de fizikseldir, çünkü mum yeniden kalıplanabilir."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "İkisi yer değiştirmiş: yanınca yeni madde oluşur, eriyince oluşmaz.",
+    "Isı tek başına kanıt değildir; eriyen mum yine mumdur.",
+    null,
+    "Akan mum donar, ama yanan kısım gaz olup gider."
+   ],
+   "ipucu": [
+    "Olayı ikiye böl: eriyip akan kısım ve alev.",
+    "Hangisinde yeni gazlar oluşuyor?"
+   ],
+   "cozum": [
+    "Eriyen mum yalnız hâl değiştirir: fiziksel.",
+    "Yanmada yeni maddeler oluşur: kimyasal."
+   ],
+   "sure": 45
+  },
+  {
+   "id": "tepkime-12",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Bir köy fırınında ekmeğin hikâyesi tabloya yazılmıştır.",
+   "kok": "Tablodaki olaylardan hangileri kimyasal değişimdir?",
+   "sekil": "<svg viewBox='0 0 320 162'><rect class='c-dolu' x='25' y='6' width='60' height='30' rx='0'/><text class='c-yazi' x='55' y='26' font-size='13' text-anchor='middle'>sıra</text><rect class='c-dolu' x='85' y='6' width='210' height='30' rx='0'/><text class='c-yazi' x='190' y='26' font-size='13' text-anchor='middle'>olay</text><rect class='c-cizgi' x='25' y='36' width='60' height='30' rx='0'/><text class='c-yazi' x='55' y='56' font-size='13' text-anchor='middle'>I</text><rect class='c-cizgi' x='85' y='36' width='210' height='30' rx='0'/><text class='c-yazi' x='190' y='56' font-size='13' text-anchor='middle'>Buğdayın öğütülmesi</text><rect class='c-cizgi' x='25' y='66' width='60' height='30' rx='0'/><text class='c-yazi' x='55' y='86' font-size='13' text-anchor='middle'>II</text><rect class='c-cizgi' x='85' y='66' width='210' height='30' rx='0'/><text class='c-yazi' x='190' y='86' font-size='13' text-anchor='middle'>Hamurun mayalanması</text><rect class='c-cizgi' x='25' y='96' width='60' height='30' rx='0'/><text class='c-yazi' x='55' y='116' font-size='13' text-anchor='middle'>III</text><rect class='c-cizgi' x='85' y='96' width='210' height='30' rx='0'/><text class='c-yazi' x='190' y='116' font-size='13' text-anchor='middle'>Ekmeğin dilimlenmesi</text><rect class='c-cizgi' x='25' y='126' width='60' height='30' rx='0'/><text class='c-yazi' x='55' y='146' font-size='13' text-anchor='middle'>IV</text><rect class='c-cizgi' x='85' y='126' width='210' height='30' rx='0'/><text class='c-yazi' x='190' y='146' font-size='13' text-anchor='middle'>Dilimin yanıp kararması</text></svg>",
+   "sik": [
+    "I ve III",
+    "II ve IV",
+    "Yalnız IV",
+    "I, II ve IV"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Öğütme ve dilimleme biçim değiştirir, yeni madde oluşmaz.",
+    null,
+    "IV doğru, ama mayalanırken de gaz ve yeni maddeler oluşur.",
+    "Un, küçülmüş buğdaydır; I kimyasal değildir."
+   ],
+   "ipucu": [
+    "Her satırın yanına “yeni madde var / yok” yaz.",
+    "Hamurun kabarmasına yol açan gaz nereden geliyor?"
+   ],
+   "cozum": [
+    "I ve III: buğday buğday, ekmek ekmek kalır: fiziksel.",
+    "II: mayalanmada yeni maddeler ve gaz oluşur: kimyasal.",
+    "IV: yanan ekmekte yeni maddeler oluşur: kimyasal."
+   ],
+   "sure": 70
+  },
+  {
+   "id": "tepkime-13",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Umut, öğretmeniyle açık bir bardağa sirke ve karbonat koyuyor. Bol bol kabarcık çıkıyor. Bardağın üstünde durduğu terazinin değeri şekildeki gibi değişiyor.",
+   "kok": "Terazinin gösterdiği değerin azalmasının nedeni nedir?",
+   "sekil": "<svg viewBox='0 0 320 144'><text class='c-yazi' x='80' y='16' font-size='13' text-anchor='middle'>önce</text><rect class='c-dolu' x='54' y='78' width='52' height='32' rx='3'/><line class='c-cizgi' x1='54' y1='52' x2='54' y2='108'/><line class='c-cizgi' x1='106' y1='52' x2='106' y2='108'/><rect class='c-cizgi' x='36' y='111' width='88' height='28' rx='3'/><text class='c-yazi' x='80' y='130' font-size='14' text-anchor='middle'>200 g</text><text class='c-yazi' x='240' y='16' font-size='13' text-anchor='middle'>sonra</text><rect class='c-dolu' x='214' y='78' width='52' height='32' rx='3'/><line class='c-cizgi' x1='214' y1='52' x2='214' y2='108'/><line class='c-cizgi' x1='266' y1='52' x2='266' y2='108'/><circle class='c-ince' cx='230.0' cy='62' r='4'/><circle class='c-ince' cx='246.0' cy='50' r='4'/><circle class='c-ince' cx='236.0' cy='36' r='4'/><circle class='c-ince' cx='252.0' cy='30' r='4'/><rect class='c-cizgi' x='196' y='111' width='88' height='28' rx='3'/><text class='c-yazi' x='240' y='130' font-size='14' text-anchor='middle'>196 g</text></svg>",
+   "sik": [
+    "Tepkimede bazı atomların yok olması",
+    "Oluşan gazın bardaktan çıkması",
+    "Sirkenin karbonattan hafif olması",
+    "Tepkimenin fiziksel bir değişim olması"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Atomlar yok olmaz; yalnız başka biçimde bağlanır.",
+    null,
+    "Hangisinin hafif olduğu toplamı değiştirmez.",
+    "Yeni gaz oluşmuş: değişim kimyasaldır."
+   ],
+   "ipucu": [
+    "Kabarcıkların içinde ne var ve nereye gidiyor?",
+    "Bardağın ağzı açık; gazın da kütlesi vardır."
+   ],
+   "cozum": [
+    "Sirke ile karbonat yeni bir gaz oluşturur.",
+    "Kap açık olduğu için gaz havaya karışır.",
+    "200 − 196 = 4 g gaz teraziden ayrılmıştır; toplam kütle korunmuştur."
+   ],
+   "sure": 70
+  },
+  {
+   "id": "tepkime-14",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Bir öğrenci kuru ve temiz 50 g demir yününü nemli havada bekletiyor. Demir yünü birkaç hafta sonra kızıl kahverengi oluyor. Öğrenci onu iyice kurutup tartınca 53 g buluyor.",
+   "kok": "Demir yününün kütlesindeki artışın nedeni hangisidir?",
+   "sik": [
+    "Demir atomlarının sayısının artması",
+    "Demir atomlarının büyümesi",
+    "Isınan demirin genleşmesi",
+    "Havadaki oksijenin demirle birleşmesi"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Tepkimede yeni atom oluşmaz.",
+    "Atomlar paslanınca büyümez.",
+    "Genleşme hacmi değiştirir, kütleyi değiştirmez.",
+    null
+   ],
+   "ipucu": [
+    "Pas hangi iki maddenin birleşmesiyle oluşur?",
+    "Artan 3 gram dışarıdan gelmiş olmalı."
+   ],
+   "cozum": [
+    "demir + oksijen → pas",
+    "53 − 50 = 3 g oksijen demire eklenmiştir."
+   ],
+   "sure": 65
+  },
+  {
+   "id": "tepkime-15",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Kapalı bir kapta K ve L maddeleri tepkimeye giriyor, M oluşuyor. Kaptaki maddelerin kütlelerinin zamanla değişimi grafikte verilmiştir.",
+   "kok": "Grafiğe göre aşağıdakilerden hangisi yanlıştır?",
+   "sekil": "<svg viewBox='0 0 320 194'><text class='c-yazi' x='6' y='14' font-size='12' text-anchor='start'>Kütle (g)</text><line class='c-ince' x1='44' y1='170' x2='262' y2='170'/><text class='c-yazi' x='38' y='174' font-size='12' text-anchor='end'>0</text><line class='c-ince' x1='44' y1='142' x2='262' y2='142'/><text class='c-yazi' x='38' y='146' font-size='12' text-anchor='end'>10</text><line class='c-ince' x1='44' y1='114' x2='262' y2='114'/><text class='c-yazi' x='38' y='118' font-size='12' text-anchor='end'>20</text><line class='c-ince' x1='44' y1='86' x2='262' y2='86'/><text class='c-yazi' x='38' y='90' font-size='12' text-anchor='end'>30</text><line class='c-ince' x1='44' y1='58' x2='262' y2='58'/><text class='c-yazi' x='38' y='62' font-size='12' text-anchor='end'>40</text><line class='c-ince' x1='44' y1='30' x2='262' y2='30'/><text class='c-yazi' x='38' y='34' font-size='12' text-anchor='end'>50</text><line class='c-cizgi' x1='44' y1='24' x2='44' y2='170'/><line class='c-cizgi' x1='44' y1='170' x2='270' y2='170'/><text class='c-yazi' x='262' y='187' font-size='12' text-anchor='middle'>Zaman</text><polyline class='c-vurgu' points='44,86 180,170 258,170'/><text class='c-yazi' x='266' y='166' font-size='13' text-anchor='start'>K</text><polyline class='c-vurgu' points='44,114 180,142 258,142'/><text class='c-yazi' x='266' y='146' font-size='13' text-anchor='start'>L</text><polyline class='c-vurgu' points='44,170 180,58 258,58'/><text class='c-yazi' x='266' y='62' font-size='13' text-anchor='start'>M</text></svg>",
+   "sik": [
+    "Tepkime boyunca toplam kütle azalmıştır.",
+    "M maddesi tepkimenin ürünüdür.",
+    "L maddesinin bir kısmı tepkimeye girmeden kalmıştır.",
+    "Tepkimede 30 g K harcanmıştır."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Bu doğru: M başta yok, sonra artıyor.",
+    "Bu doğru: L’nin çizgisi 10 g’da yatay kalıyor.",
+    "Bu doğru: K 30 g’dan 0’a iniyor."
+   ],
+   "ipucu": [
+    "Baştaki ve sondaki kütleleri ayrı ayrı topla.",
+    "Başta 30 + 20 + 0. Sonda?"
+   ],
+   "cozum": [
+    "Başta: 30 + 20 + 0 = 50 g.",
+    "Sonda: 0 + 10 + 40 = 50 g.",
+    "Toplam kütle değişmemiştir; azaldığı söylenemez."
+   ],
+   "sure": 110
+  },
+  {
+   "id": "tepkime-16",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Bir grup öğrenci “Kabın açık olması ölçülen kütleyi etkiler mi?” sorusunu araştırıyor. Öğretmenleri, basınca dayanıklı özdeş iki kaba eşit miktarda sirke ve karbonat koyuyor. Birinin ağzını maddeler karışmadan önce sıkıca kapatıyor, ötekini açık bırakıyor. Tepkime bitince ikisi de tartılıyor.",
+   "kok": "Bu deney için hangi ifade doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 144'><text class='c-yazi' x='80' y='16' font-size='13' text-anchor='middle'>1. düzenek</text><rect class='c-dolu' x='54' y='78' width='52' height='32' rx='3'/><line class='c-cizgi' x1='54' y1='52' x2='54' y2='108'/><line class='c-cizgi' x1='106' y1='52' x2='106' y2='108'/><circle class='c-ince' cx='70.0' cy='62' r='4'/><circle class='c-ince' cx='86.0' cy='50' r='4'/><circle class='c-ince' cx='76.0' cy='36' r='4'/><circle class='c-ince' cx='92.0' cy='30' r='4'/><rect class='c-cizgi' x='36' y='111' width='88' height='28' rx='3'/><text class='c-yazi' x='80' y='130' font-size='14' text-anchor='middle'>? g</text><text class='c-yazi' x='240' y='16' font-size='13' text-anchor='middle'>2. düzenek</text><rect class='c-dolu' x='214' y='78' width='52' height='32' rx='3'/><line class='c-cizgi' x1='214' y1='52' x2='214' y2='108'/><line class='c-cizgi' x1='266' y1='52' x2='266' y2='108'/><rect class='c-dolu3' x='209' y='44' width='62' height='9' rx='2'/><circle class='c-ince' cx='232.0' cy='66' r='4'/><circle class='c-ince' cx='248.0' cy='62' r='4'/><circle class='c-ince' cx='240.0' cy='72' r='4'/><rect class='c-cizgi' x='196' y='111' width='88' height='28' rx='3'/><text class='c-yazi' x='240' y='130' font-size='14' text-anchor='middle'>? g</text></svg>",
+   "sik": [
+    "Bağımsız değişken terazinin gösterdiği kütledir.",
+    "Kontrol edilen değişken kabın kapağıdır.",
+    "Bağımsız değişken kabın kapağının olup olmamasıdır.",
+    "Bağımlı değişken karbonat miktarıdır."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Kütle ölçülen sonuçtur; bağımlı değişkendir.",
+    "Kapak bir kapta var, ötekinde yok; aynı tutulmamış.",
+    null,
+    "Karbonat iki kapta da aynı; kontrol edilen değişkendir."
+   ],
+   "ipucu": [
+    "İki düzenek arasında tek bir fark var. Hangisi?",
+    "Bilerek değiştirilen bağımsız, ölçülen bağımlı, aynı tutulan kontrol edilendir."
+   ],
+   "cozum": [
+    "Farklı olan: kapak. Bağımsız değişken.",
+    "Ölçülen: kütle. Bağımlı değişken.",
+    "Sirke ve karbonat miktarı, kabın türü aynı: kontrol edilen değişkenler."
+   ],
+   "sure": 100
+  },
+  {
+   "id": "tepkime-17",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Ağzı kapalı bir kapta X ve Y tepkimeye girerek yalnız Z maddesini oluşturuyor. Kapta başlangıçta bir miktar Z de bulunuyor. Tepkimeden önceki ve sonraki kütleler tabloda verilmiştir.",
+   "kok": "Tabloda “?” ile gösterilen değer kaçtır?",
+   "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='20' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='60' y='26' font-size='13' text-anchor='middle'>madde</text><rect class='c-dolu' x='100' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='150' y='26' font-size='13' text-anchor='middle'>önce (g)</text><rect class='c-dolu' x='200' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='250' y='26' font-size='13' text-anchor='middle'>sonra (g)</text><rect class='c-cizgi' x='20' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='60' y='56' font-size='13' text-anchor='middle'>X</text><rect class='c-cizgi' x='100' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='150' y='56' font-size='13' text-anchor='middle'>30</text><rect class='c-cizgi' x='200' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='250' y='56' font-size='13' text-anchor='middle'>0</text><rect class='c-cizgi' x='20' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='60' y='86' font-size='13' text-anchor='middle'>Y</text><rect class='c-cizgi' x='100' y='66' width='100' height='30' rx='0'/><text class='c-yazi' x='150' y='86' font-size='13' text-anchor='middle'>50</text><rect class='c-cizgi' x='200' y='66' width='100' height='30' rx='0'/><text class='c-yazi' x='250' y='86' font-size='13' text-anchor='middle'>10</text><rect class='c-cizgi' x='20' y='96' width='80' height='30' rx='0'/><text class='c-yazi' x='60' y='116' font-size='13' text-anchor='middle'>Z</text><rect class='c-cizgi' x='100' y='96' width='100' height='30' rx='0'/><text class='c-yazi' x='150' y='116' font-size='13' text-anchor='middle'>5</text><rect class='c-cizgi' x='200' y='96' width='100' height='30' rx='0'/><text class='c-yazi' x='250' y='116' font-size='13' text-anchor='middle'>?</text></svg>",
+   "sik": [
+    "75",
+    "70",
+    "80",
+    "85"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "70 g yeni oluşan miktardır; başta var olan 5 g Z de eklenmeli.",
+    "X ve Y toplanmış; artan Y ve baştaki Z hesaba katılmamış.",
+    "85, kaptaki bütün maddelerin toplamıdır; artan Y çıkarılmalı."
+   ],
+   "ipucu": [
+    "Kap kapalı: baştaki toplam ile sondaki toplam eşit.",
+    "Başta 30 + 50 + 5 = 85."
+   ],
+   "cozum": [
+    "Önce: 30 + 50 + 5 = 85 g.",
+    "Sonra: 0 + 10 + ? = 85.",
+    "? = 75 g."
+   ],
+   "sure": 110
+  },
+  {
+   "id": "tepkime-18",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "Tuzun suda çözünmesi neden fiziksel değişim sayılır?",
+   "sik": [
+    "Tuz gözden kaybolur ve yok olur.",
+    "Tuz, tuz olarak kalır; yeni madde oluşmaz.",
+    "Tuzun rengi değişir.",
+    "Tuz ile su birleşip yeni bir madde yapar."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Yok olsaydı su tuzlu olmazdı.",
+    null,
+    "Renk değişimi fiziksel olduğunun nedeni değildir, burada da olmaz.",
+    "Yeni madde oluşsaydı değişim kimyasal olurdu."
+   ],
+   "ipucu": [
+    "Tuzlu suyun suyu buharlaşırsa kapta ne kalır?",
+    "Fiziksel değişimin tanımını hatırla."
+   ],
+   "cozum": [
+    "Su buharlaşınca tuz geri elde edilir.",
+    "Demek ki tuzun kimliği değişmemiştir."
+   ],
+   "sure": 45
+  },
+  {
+   "id": "tepkime-19",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "Bir tepkimede girenlerde 4 azot ve 12 hidrojen atomu vardır. Ürünlerdeki toplam atom sayısı kaçtır?",
+   "sik": [
+    "4",
+    "8",
+    "12",
+    "16"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "4, yalnız azot atomlarıdır.",
+    "Atomlar yarıya inmez; molekül sayısı değişse de atomlar korunur.",
+    "12, yalnız hidrojen atomlarıdır.",
+    null
+   ],
+   "ipucu": [
+    "Tepkimede atom kaybolur mu?",
+    "İki türün sayısını topla."
+   ],
+   "cozum": [
+    "Girenlerde 4 + 12 = 16 atom var.",
+    "Atom sayısı korunur: ürünlerde de 16."
+   ],
+   "sure": 45
+  },
+  {
+   "id": "tepkime-20",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Nehir tavaya kırdığı yumurtanın akının pişerken sıvıdan katıya döndüğünü görüyor. Aynı gün buzluğa koyduğu su da sıvıdan katıya dönüyor. “İkisi de katılaştı, demek ki aynı tür değişim.” diye düşünüyor.",
+   "kok": "İki olayın farkı hangi seçenekte doğru açıklanmıştır?",
+   "sik": [
+    "Yumurta ısı alır, su ısı verir; ısı alan her olay kimyasaldır.",
+    "İkisi de sıvıdan katıya geçtiği için aynı tür değişimdir.",
+    "Yumurtada yeni maddeler oluşur, donan suda oluşmaz.",
+    "Donan suda yeni bağlar kurulduğu için kimyasaldır."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Buz da ısı alarak erir, ama bu fizikseldir.",
+    "Görünüş benzer, ama yalnız birinde madde değişir.",
+    null,
+    "Donunca su molekülünün içi bozulmaz; buz yine sudur."
+   ],
+   "ipucu": [
+    "Isıtınca buz yeniden su olur. Soğutunca pişmiş yumurta çiğ olur mu?",
+    "Yeni madde sorusunu iki olaya da sor."
+   ],
+   "cozum": [
+    "Donan su yine sudur: fiziksel.",
+    "Pişen yumurtada maddelerin yapısı değişir, yeni maddeler oluşur: kimyasal."
+   ],
+   "sure": 75
+  },
+  {
+   "id": "tepkime-21",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Ömer, köyde sobaya 5 kg odun atıyor. Ertesi sabah küllükten yalnız yarım kilogram kadar kül çıkıyor. Dedesi soruyor: “Peki, odunun geri kalanı nereye gitti?”",
+   "kok": "Dedesinin sorusuna hangi cevap doğrudur?",
+   "sik": [
+    "Kalan kısım yanınca yok olmuştur.",
+    "Odun küçülünce atomları hafiflemiştir.",
+    "Kalan kısım gaz olup havaya karışmıştır.",
+    "Odun yanarken kütle ısıya dönüşmüştür."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Madde yok olmaz; atomlar başka maddelere geçer.",
+    "Atomların kütlesi tepkimede değişmez.",
+    null,
+    "Isı yayılır, ama atomlar korunduğu için madde gaz ve kül olarak durur."
+   ],
+   "ipucu": [
+    "Soba borusundan ne çıkıyor?",
+    "Yanmanın ürünleri yalnız kül müdür?"
+   ],
+   "cozum": [
+    "odun + oksijen → gazlar + kül",
+    "Karbondioksit ve su buharı gibi gazlar bacadan çıkar.",
+    "Bütün gazlar da tartılabilseydi kütlenin korunduğu görülürdü."
+   ],
+   "sure": 70
+  },
+  {
+   "id": "tepkime-22",
+   "rol": "kanit7",
+   "basamak": 4,
+   "metin": "Doğalgazda bulunan metanın (CH₄) yanması modelleniyor. Ürünlerin bir bölümü soru işaretiyle kapatılmıştır.",
+   "kok": "Soru işaretli yerde aşağıdakilerden hangisi bulunmalıdır?",
+   "sekil": "<svg viewBox='0 0 320 144'><text class='c-yazi' x='74' y='16' font-size='13' text-anchor='middle'>girenler</text><text class='c-yazi' x='246' y='16' font-size='13' text-anchor='middle'>ürünler</text><rect class='c-ince' x='4' y='24' width='140' height='114' rx='5'/><rect class='c-ince' x='176' y='24' width='140' height='114' rx='5'/><line class='c-vurgu' x1='150' y1='81' x2='170' y2='81'/><path class='c-vurgu' d='M164 75 L170 81 L164 87'/><circle class='c-cizgi' cx='39' cy='33' r='10'/><text class='c-yazi' x='39' y='37.5' font-size='12' text-anchor='middle'>H</text><circle class='c-cizgi' cx='18' cy='54' r='10'/><text class='c-yazi' x='18' y='58.5' font-size='12' text-anchor='middle'>H</text><circle class='c-dolu2' cx='39' cy='54' r='13'/><text class='c-yazi' x='39' y='58.5' font-size='12' text-anchor='middle'>C</text><circle class='c-cizgi' cx='60' cy='54' r='10'/><text class='c-yazi' x='60' y='58.5' font-size='12' text-anchor='middle'>H</text><circle class='c-cizgi' cx='39' cy='75' r='10'/><text class='c-yazi' x='39' y='79.5' font-size='12' text-anchor='middle'>H</text><circle class='c-dolu' cx='96' cy='54' r='13'/><text class='c-yazi' x='96' y='58.5' font-size='12' text-anchor='middle'>O</text><circle class='c-dolu' cx='122' cy='54' r='13'/><text class='c-yazi' x='122' y='58.5' font-size='12' text-anchor='middle'>O</text><circle class='c-dolu' cx='61' cy='108' r='13'/><text class='c-yazi' x='61' y='112.5' font-size='12' text-anchor='middle'>O</text><circle class='c-dolu' cx='87' cy='108' r='13'/><text class='c-yazi' x='87' y='112.5' font-size='12' text-anchor='middle'>O</text><circle class='c-dolu' cx='221' cy='54' r='13'/><text class='c-yazi' x='221' y='58.5' font-size='12' text-anchor='middle'>O</text><circle class='c-dolu2' cx='246' cy='54' r='13'/><text class='c-yazi' x='246' y='58.5' font-size='12' text-anchor='middle'>C</text><circle class='c-dolu' cx='271' cy='54' r='13'/><text class='c-yazi' x='271' y='58.5' font-size='12' text-anchor='middle'>O</text><rect class='c-ince' x='222' y='88' width='48' height='40' rx='5'/><text class='c-yazi' x='246' y='116' font-size='22' text-anchor='middle'>?</text></svg>",
+   "sik": [
+    "1 su (H₂O) molekülü",
+    "2 hidrojen (H₂) molekülü",
+    "1 su (H₂O) ve 1 hidrojen (H₂) molekülü",
+    "2 su (H₂O) molekülü"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Bu durumda sağda 2 hidrojen ve 1 oksijen eksik kalır.",
+    "Hidrojen tamamlanır, ama 2 oksijen atomu eksik kalır.",
+    "Hidrojen tamamlanır, ama 1 oksijen atomu eksik kalır.",
+    null
+   ],
+   "ipucu": [
+    "Soldaki C, H ve O atomlarını ayrı ayrı say.",
+    "Sağda görünen CO₂’yi çıkar: geriye 4 H ve 2 O kalmalı."
+   ],
+   "cozum": [
+    "Solda: 1 C, 4 H, 4 O.",
+    "CO₂ içinde: 1 C, 2 O.",
+    "Kalan: 4 H ve 2 O.",
+    "2 H₂O tam olarak 4 H ve 2 O içerir."
+   ],
+   "sure": 130
+  },
+  {
+   "id": "tepkime-23",
+   "rol": "kanit21",
+   "basamak": 2,
+   "kok": "Hangi olayda görülen kabarcıklar, yeni bir gaz oluştuğunu göstermez?",
+   "sik": [
+    "Karbonatın üstüne sirke dökülmesi",
+    "Suyun kaynaması",
+    "Hamurun mayalanırken kabarması",
+    "Mermere asit damlatılması"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Burada tepkimeyle yeni bir gaz oluşur.",
+    null,
+    "Maya, hamuru kabartan yeni bir gaz oluşturur.",
+    "Mermer ile asit tepkimeye girer, yeni gaz çıkar."
+   ],
+   "ipucu": [
+    "Kabarcığın içindeki madde baştan beri var mıydı?",
+    "Hangi kabarcık yalnız hâl değişimiyle oluşur?"
+   ],
+   "cozum": [
+    "Kaynayan suyun kabarcıkları su buharıdır.",
+    "Su yalnız sıvıdan gaza geçer; yeni madde oluşmaz."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "tepkime-24",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Bir öğrenci çevresindeki olayları tabloya yerleştiriyor. Notunda naftalin için “Dolapta katı hâlden gaz hâline geçerek küçülüyor.” yazıyor.",
+   "kok": "Öğrenci hangi olayı yanlış yere yazmıştır?",
+   "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='6' y='6' width='150' height='30' rx='0'/><text class='c-yazi' x='81' y='26' font-size='13' text-anchor='middle'>fiziksel</text><rect class='c-dolu' x='156' y='6' width='158' height='30' rx='0'/><text class='c-yazi' x='235' y='26' font-size='13' text-anchor='middle'>kimyasal</text><rect class='c-cizgi' x='6' y='36' width='150' height='30' rx='0'/><text class='c-yazi' x='81' y='56' font-size='13' text-anchor='middle'>çorbaya tuz atılması</text><rect class='c-cizgi' x='156' y='36' width='158' height='30' rx='0'/><text class='c-yazi' x='235' y='56' font-size='13' text-anchor='middle'>yaprağın çürümesi</text><rect class='c-cizgi' x='6' y='66' width='150' height='30' rx='0'/><text class='c-yazi' x='81' y='86' font-size='13' text-anchor='middle'></text><rect class='c-cizgi' x='156' y='66' width='158' height='30' rx='0'/><text class='c-yazi' x='235' y='86' font-size='13' text-anchor='middle'>zincirin paslanması</text><rect class='c-cizgi' x='6' y='96' width='150' height='30' rx='0'/><text class='c-yazi' x='81' y='116' font-size='13' text-anchor='middle'></text><rect class='c-cizgi' x='156' y='96' width='158' height='30' rx='0'/><text class='c-yazi' x='235' y='116' font-size='13' text-anchor='middle'>naftalinin küçülmesi</text></svg>",
+   "sik": [
+    "Naftalinin küçülmesi",
+    "Yaprağın çürümesi",
+    "Çorbaya tuz atılması",
+    "Bisiklet zincirinin paslanması"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Çürüme yeni maddeler oluşturur; doğru yerde.",
+    "Tuz çözünür, tuz kalır; doğru yerde.",
+    "Pas yeni bir maddedir; doğru yerde."
+   ],
+   "ipucu": [
+    "Her satır için “yeni madde var mı?” diye sor.",
+    "Naftalin katıdan doğrudan gaza geçer; bu bir hâl değişimidir."
+   ],
+   "cozum": [
+    "Çürüme ve paslanma kimyasal, tuzun çözünmesi fiziksel: doğru.",
+    "Naftalin katı hâlden gaz hâline geçer: fiziksel.",
+    "Kimyasal sütununda durması yanlıştır."
+   ],
+   "sure": 75
+  },
+  {
+   "id": "tepkime-25",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Öğretmen, kalın camlı büyük bir kavanozun içinde yanan küçük bir mum varken kavanozun kapağını hava almayacak biçimde kapatıyor. Kavanozu hemen tartıyor. Mum bir süre daha yanıp sönüyor ve düzenek soğuyor.",
+   "kok": "Mum söndükten sonra terazi kaç gramı gösterir?",
+   "sekil": "<svg viewBox='0 0 320 170'><rect class='c-cizgi' x='110' y='22' width='100' height='104' rx='10'/><rect class='c-dolu3' x='106' y='12' width='108' height='12' rx='3'/><rect class='c-dolu2' x='151' y='84' width='18' height='40' rx='2'/><path class='c-dolu' d='M160 58 Q169 72 160 82 Q151 72 160 58 Z'/><text class='c-yazi' x='224' y='60' font-size='13' text-anchor='start'>kapalı</text><text class='c-yazi' x='224' y='78' font-size='13' text-anchor='start'>kavanoz</text><rect class='c-cizgi' x='100' y='128' width='120' height='30' rx='3'/><text class='c-yazi' x='160' y='148' font-size='15' text-anchor='middle'>250 g</text></svg>",
+   "sik": [
+    "250 g’dan az, çünkü mum kısalmıştır.",
+    "250 g",
+    "250 g’dan az, çünkü oksijen bitmiştir.",
+    "250 g’dan çok, çünkü yeni gazlar oluşmuştur."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Kısalan mum gazlara dönüştü; kapak onları içeride tuttu.",
+    null,
+    "Oksijen yok olmadı, ürünlerin içine geçti.",
+    "Yeni gazlar içerideki atomlardan oluştu; dışarıdan madde gelmedi."
+   ],
+   "ipucu": [
+    "Kavanozdan dışarı çıkan ya da içeri giren bir madde var mı?",
+    "Kapalı kapta kütlenin korunumunu hatırla."
+   ],
+   "cozum": [
+    "Kavanoz kapalı: madde girişi ve çıkışı yok.",
+    "Mum ve oksijenin atomları gazlara geçti ama içeride kaldı.",
+    "Kütle değişmez: 250 g."
+   ],
+   "sure": 70
+  },
+  {
+   "id": "tepkime-26",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Kapalı bir kaptaki A, B, C ve D maddelerinin tepkimeden önceki ve sonraki kütleleri sütun grafiğinde verilmiştir.\nI. D maddesi tepkimeye girenlerden biridir.\nII. B maddesinin bir kısmı tepkimeye girmeden kalmıştır.\nIII. Tepkime sonunda toplam 55 g ürün oluşmuştur.",
+   "kok": "Grafiğe göre hangi yargılar doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 214'><text class='c-yazi' x='6' y='14' font-size='12' text-anchor='start'>Kütle (g)</text><line class='c-ince' x1='40' y1='170' x2='312' y2='170'/><text class='c-yazi' x='34' y='174' font-size='12' text-anchor='end'>0</text><line class='c-ince' x1='40' y1='142' x2='312' y2='142'/><text class='c-yazi' x='34' y='146' font-size='12' text-anchor='end'>10</text><line class='c-ince' x1='40' y1='114' x2='312' y2='114'/><text class='c-yazi' x='34' y='118' font-size='12' text-anchor='end'>20</text><line class='c-ince' x1='40' y1='86' x2='312' y2='86'/><text class='c-yazi' x='34' y='90' font-size='12' text-anchor='end'>30</text><line class='c-ince' x1='40' y1='58' x2='312' y2='58'/><text class='c-yazi' x='34' y='62' font-size='12' text-anchor='end'>40</text><line class='c-ince' x1='40' y1='30' x2='312' y2='30'/><text class='c-yazi' x='34' y='34' font-size='12' text-anchor='end'>50</text><rect class='c-dolu' x='50' y='58' width='22' height='112' rx='0'/><text class='c-yazi' x='61' y='54' font-size='12' text-anchor='middle'>40</text><text class='c-yazi' x='85' y='166' font-size='12' text-anchor='middle'>0</text><text class='c-yazi' x='73' y='187' font-size='14' text-anchor='middle'>A</text><rect class='c-dolu' x='116' y='86' width='22' height='84' rx='0'/><text class='c-yazi' x='127' y='82' font-size='12' text-anchor='middle'>30</text><rect class='c-dolu2' x='140' y='128' width='22' height='42' rx='0'/><text class='c-yazi' x='151' y='124' font-size='12' text-anchor='middle'>15</text><text class='c-yazi' x='139' y='187' font-size='14' text-anchor='middle'>B</text><text class='c-yazi' x='193' y='166' font-size='12' text-anchor='middle'>0</text><rect class='c-dolu2' x='206' y='44' width='22' height='126' rx='0'/><text class='c-yazi' x='217' y='40' font-size='12' text-anchor='middle'>45</text><text class='c-yazi' x='205' y='187' font-size='14' text-anchor='middle'>C</text><rect class='c-dolu' x='248' y='142' width='22' height='28' rx='0'/><text class='c-yazi' x='259' y='138' font-size='12' text-anchor='middle'>10</text><rect class='c-dolu2' x='272' y='114' width='22' height='56' rx='0'/><text class='c-yazi' x='283' y='110' font-size='12' text-anchor='middle'>20</text><text class='c-yazi' x='271' y='187' font-size='14' text-anchor='middle'>D</text><line class='c-cizgi' x1='40' y1='24' x2='40' y2='170'/><line class='c-cizgi' x1='40' y1='170' x2='312' y2='170'/><rect class='c-dolu' x='60' y='196' width='14' height='12' rx='1'/><text class='c-yazi' x='80' y='207' font-size='12' text-anchor='start'>sol: önce</text><rect class='c-dolu2' x='180' y='196' width='14' height='12' rx='1'/><text class='c-yazi' x='200' y='207' font-size='12' text-anchor='start'>sağ: sonra</text></svg>",
+   "sik": [
+    "II ve III",
+    "Yalnız II",
+    "I ve II",
+    "I ve III"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "II doğru, ama oluşan ürünler 45 g C ve 10 g D’dir: 55 g.",
+    "I yanlış: D’nin kütlesi artmış, demek ki D üründür.",
+    "I yanlış: girenlerin kütlesi azalır, D ise artmıştır."
+   ],
+   "ipucu": [
+    "Azalan maddeleri giren, artanları ürün diye işaretle.",
+    "D başta da vardı; yalnız artan kısmını say: 20 − 10."
+   ],
+   "cozum": [
+    "A: 40 → 0 ve B: 30 → 15: giren. C: 0 → 45 ve D: 10 → 20: ürün. I yanlış.",
+    "B’den 15 g kalmış: II doğru.",
+    "Oluşan: 45 + 10 = 55 g; harcanan: 40 + 15 = 55 g. III doğru."
+   ],
+   "sure": 140
+  },
+  {
+   "id": "tepkime-27",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Öğretmen, iki renksiz çözeltiyi kapalı bir kabın içinde karıştırıyor. Kabın dibinde sarı bir katı oluşuyor. Tepkimede gaz çıkmıyor; deney kısa sürdüğü için buharlaşma da yok sayılıyor.\nI. Sarı katı, tepkimede oluşan yeni bir maddedir.\nII. Sarı katı oluşurken toplam atom sayısı azalmıştır.\nIII. Kap açık olsaydı da karıştırma sırasında kütle değişmezdi.",
+   "kok": "Bu deneyle ilgili hangi yargılar doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 144'><text class='c-yazi' x='80' y='16' font-size='13' text-anchor='middle'>karıştırmadan önce</text><rect class='c-dolu' x='54' y='78' width='52' height='32' rx='3'/><line class='c-cizgi' x1='54' y1='52' x2='54' y2='108'/><line class='c-cizgi' x1='106' y1='52' x2='106' y2='108'/><rect class='c-dolu3' x='49' y='44' width='62' height='9' rx='2'/><rect class='c-cizgi' x='36' y='111' width='88' height='28' rx='3'/><text class='c-yazi' x='80' y='130' font-size='14' text-anchor='middle'>320 g</text><text class='c-yazi' x='240' y='16' font-size='13' text-anchor='middle'>karıştırdıktan sonra</text><rect class='c-dolu' x='214' y='78' width='52' height='32' rx='3'/><line class='c-cizgi' x1='214' y1='52' x2='214' y2='108'/><line class='c-cizgi' x1='266' y1='52' x2='266' y2='108'/><rect class='c-dolu3' x='209' y='44' width='62' height='9' rx='2'/><rect class='c-dolu2' x='214' y='99' width='52' height='11' rx='2'/><rect class='c-cizgi' x='196' y='111' width='88' height='28' rx='3'/><text class='c-yazi' x='240' y='130' font-size='14' text-anchor='middle'>320 g</text></svg>",
+   "sik": [
+    "Yalnız I",
+    "I ve II",
+    "II ve III",
+    "I ve III"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "I doğru, ama gaz çıkmadığı için kapağın açık olması da sonucu değiştirmezdi.",
+    "II yanlış: atomlar yok olmaz, terazi de aynı değeri gösteriyor.",
+    "II yanlış: tepkimede atom sayısı korunur.",
+    null
+   ],
+   "ipucu": [
+    "Dipteki sarı katı başta var mıydı?",
+    "Açık kapta kütle ne zaman azalır? Burada o durum var mı?"
+   ],
+   "cozum": [
+    "Başta olmayan sarı katı oluşmuş: yeni madde var. I doğru.",
+    "Atom sayısı ve kütle korunur. II yanlış.",
+    "Gaz çıkışı ve buharlaşma yok; açık kapta da madde kaçmazdı. III doğru."
+   ],
+   "sure": 130
+  }
+ ],
+ "hata": [
+  {
+   "soru": "Şeker suda çözünüyor. Bu nasıl bir değişimdir?",
+   "satir": [
+    "Şeker suya atılıp karıştırılıyor.",
+    "Şeker artık görünmüyor.",
+    "Görünmediğine göre şeker başka bir maddeye dönüşmüştür.",
+    "Değişim kimyasaldır."
+   ],
+   "yanlis": 2,
+   "neden": "Görünmemek, dönüşmek demek değildir; şeker suya dağılmıştır, tadı da durur.",
+   "dogrusu": "Şeker şeker olarak kalır; değişim fizikseldir."
+  },
+  {
+   "soru": "10 g X ile 25 g Y kapalı kapta tepkimeye giriyor. X bitiyor, Y’den 5 g artıyor. Oluşan Z kaç gramdır?",
+   "satir": [
+    "Başta toplam: 10 + 25 = 35 g",
+    "Tepkimeye giren Y: 25 g",
+    "Z = 10 + 25 = 35 g"
+   ],
+   "yanlis": 1,
+   "neden": "Y’nin 5 gramı tepkimeye girmeden kalmış; bu hesaba katılmamış.",
+   "dogrusu": "Giren Y: 25 − 5 = 20 g. Z = 10 + 20 = 30 g."
+  },
+  {
+   "soru": "Bir tepkimede 3 molekül girip 2 molekül oluşuyor. Atom sayısı için ne söylenir?",
+   "satir": [
+    "Girenlerde 3 molekül var.",
+    "Ürünlerde 2 molekül var.",
+    "Molekül sayısı azaldığına göre atom sayısı da azalmıştır."
+   ],
+   "yanlis": 2,
+   "neden": "Molekül sayısı değişse de atomlar kaybolmaz, yalnız başka biçimde bağlanır.",
+   "dogrusu": "Atom sayısı değişmemiştir; her tür atomdan iki yanda eşit sayıda vardır."
+  }
+ ],
+ "soy": [
+  {
+   "cumle": [
+    {
+     "t": "Defne, bilim şenliği için bir gösteri hazırlıyor.",
+     "g": false
+    },
+    {
+     "t": "Masanın üstüne mavi bir örtü sermiş.",
+     "g": false
+    },
+    {
+     "t": "Öğretmeninin yanında, ağzı kapanan bir kaba 15 g karbonat ve 45 g sirke koyuyor.",
+     "g": true
+    },
+    {
+     "t": "Kabın kapağını hemen kapatıyor.",
+     "g": true
+    },
+    {
+     "t": "İzleyenler alkışlıyor.",
+     "g": false
+    },
+    {
+     "t": "Tepkime bitince kabın içindeki maddelerin toplam kütlesi kaç gram olur?",
+     "g": true
+    }
+   ],
+   "asil": "Kapalı kapta 15 g + 45 g madde tepkimeye girince toplam kütle ne olur? (60 g)"
+  },
+  {
+   "cumle": [
+    {
+     "t": "Barış, yaylada ailesiyle kahvaltı hazırlıyor.",
+     "g": false
+    },
+    {
+     "t": "Önce odunları baltayla küçük parçalara ayırıyorlar.",
+     "g": true
+    },
+    {
+     "t": "Odunlar ocakta yanarken tavada tereyağı eriyor.",
+     "g": true
+    },
+    {
+     "t": "Yayladan göl çok güzel görünüyor.",
+     "g": false
+    },
+    {
+     "t": "Kahvaltıdan sonra yürüyüşe çıkacaklar.",
+     "g": false
+    },
+    {
+     "t": "Bu olaylardan hangisi kimyasal değişimdir?",
+     "g": true
+    }
+   ],
+   "asil": "Kesme, erime ve yanmadan hangisi yeni madde oluşturur? (yanma)"
+  }
+ ]
+}

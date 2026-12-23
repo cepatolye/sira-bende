@@ -1,7 +1,7 @@
 // Hedef puan, kalan süre ve sınav tekrarı. Ekrandan bağımsızdır; araclar/test.mjs dener.
 import {GUN,gunNo,net,ADIMLAR,adimNo} from './motor.js';
 // Yeni sınav (YKS) buraya eklenir. `kayip`: bütün netler 0 iken 500'den düşen yaklaşık puan.
-export const SINAVLAR={lgs:{ad:'LGS',tarih:[2027,5,13],enaz:200,encok:500,kayip:305,ders:{matematik:20,turkce:20},
+export const SINAVLAR={lgs:{ad:'LGS',tarih:[2027,5,13],enaz:200,encok:500,kayip:305,ders:{matematik:20,turkce:20,fen:20},
   // [soru, katsayı]
   hepsi:{matematik:[20,4],turkce:[20,4],fen:[20,4],inkilap:[10,1],din:[10,1],ingilizce:[10,1]}}};
 export const sinavi=d=>SINAVLAR[d.hedef?.sinav]||SINAVLAR.lgs;
@@ -26,9 +26,10 @@ export function sira(d,konular){
   d.deneme.slice(-4).forEach((x,i,a)=>(x.konular||[]).forEach(k=>p[k]=(p[k]||0)+1+(i===a.length-1?1:0)));acikSinav(d).forEach(x=>x.konular.forEach(k=>p[k]=(p[k]||0)+3));
   const h=!!d.hedef?.puan,son=Object.entries(d.konu).sort((a,b)=>b[1].tarih-a[1].tarih).map(([i])=>konular.find(k=>k.id===i)?.ders);
   // Dersler dönüşümlü gider; hedefe uzaklığı belirgin olan ders iki konu üst üste gelebilir.
-  const ac=x=>{const n=simdiNet(d,x),g=hedefNet(d,x);return n==null||g==null?null:g-n},fm=ac('matematik'),ft=ac('turkce'),zayif=fm==null||ft==null||Math.abs(fm-ft)<3?'':fm>ft?'matematik':'turkce';
+  const ac=x=>{const n=simdiNet(d,x),g=hedefNet(d,x);return n==null||g==null?null:g-n},fk=['matematik','turkce','fen'].filter(x=>konular.some(k=>k.ders===x)).map(x=>[x,ac(x)]).filter(x=>x[1]!=null).sort((a,b)=>b[1]-a[1]),zayif=fk.length>1&&fk[0][1]-fk[1][1]>=3?fk[0][0]:'';
   const dur=son[0]&&!(son[0]===zayif&&son[1]!==zayif)?son[0]:'';
-  return {puan:p,liste:[...aday].sort((a,b)=>(p[b.id]||0)-(p[a.id]||0)||((a.ders===dur)-(b.ders===dur))||(h?agirlik(b.id)-agirlik(a.id):0)||konular.indexOf(a)-konular.indexOf(b))}}
+  const uzak=x=>x===zayif&&dur!==x?-1:!dur?0:x===son[0]?2:x===son.find(y=>y!==son[0])?1:0;
+  return {puan:p,liste:[...aday].sort((a,b)=>(p[b.id]||0)-(p[a.id]||0)||(uzak(a.ders)-uzak(b.ders))||(h?agirlik(b.id)-agirlik(a.id):0)||konular.indexOf(a)-konular.indexOf(b))}}
 const yuk=k=>!k?ADIMLAR.reduce((a,x)=>a+x.dk,0)+10:k.asama==='kapandi'?0:k.asama==='bekle21'?5:k.asama==='bekle7'?10:ADIMLAR.slice(k.adim).reduce((a,x)=>a+x.dk,0)+10;
 export const SURELER=[5,10,20,30,45,60];
 // Kalan işi kalan güne böler. Hedefe uzak dersin konusuna anlatım ve ek soru payı biner. Haftada bir gün dinlenme, sonda üç hafta genel tekrar, %40 takılma payı.
@@ -60,7 +61,7 @@ export function sinavKonulari(d,konular,ders,odak=[]){const l=konular.filter(k=>
 export const sinavDk=r=>r.ders==='matematik'?40:30;
 export function sinavIsi(d,konular,t){const r=acikSinav(d).find(x=>tekrarHazir(d,x,t));if(r)return {tur:'sinav',key:r.key,dk:sinavDk(r),neden:'Geçemediğin sınavın tekrarı.'};
   if(!d.hedef?.puan||kalanGun(d,t)==null)return null;const hs=[0,6].includes(new Date(t).getDay()),son=Math.max(0,...d.sinavlar.map(x=>x.t));if(!hs||t-son<6*GUN)return null;
-  const say=x=>konular.filter(k=>k.ders===x&&d.konu[k.id]&&d.konu[k.id].asama!=='calis').length,once=d.sinavlar.filter(x=>x.tur==='sinav').at(-1)?.ders,l=['matematik','turkce'].filter(x=>say(x)>=KAPI_KONU&&!acikSinav(d).some(r=>r.key===x+'|sinav|')).sort((a,b)=>(a===once)-(b===once));
+  const say=x=>konular.filter(k=>k.ders===x&&d.konu[k.id]&&d.konu[k.id].asama!=='calis').length,once=d.sinavlar.filter(x=>x.tur==='sinav').slice(-2).map(x=>x.ders),l=['matematik','turkce','fen'].filter(x=>say(x)>=KAPI_KONU&&!acikSinav(d).some(r=>r.key===x+'|sinav|')).sort((a,b)=>once.lastIndexOf(a)-once.lastIndexOf(b));
   return l.length?{tur:'sinav',key:l[0]+'|sinav|',dk:l[0]==='matematik'?40:30,neden:'Hafta sonu sınavı.'}:null}
 export function hedefOnar(b){const nes=o=>o&&typeof o==='object'&&!Array.isArray(o),say=Number.isFinite,h=b.hedef;b.hedef={sinav:SINAVLAR[h?.sinav]?h.sinav:'lgs',puan:say(h?.puan)&&h.puan>=200&&h.puan<=500?h.puan:0};
   b.sinavlar=b.sinavlar.filter(x=>nes(x)&&typeof x.key==='string'&&typeof x.ders==='string'&&typeof x.tur==='string'&&say(x.t)&&say(x.gecer)&&Array.isArray(x.konular)&&Array.isArray(x.yanlis)&&Array.isArray(x.gecmis)&&x.gecmis.length&&x.gecmis.every(g=>nes(g)&&say(g.d)&&say(g.n)&&say(g.t)));return b}

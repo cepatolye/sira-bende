@@ -1,0 +1,1059 @@
+{
+ "konu": "isi",
+ "parca": [
+  {
+   "bolum": "Isı ve sıcaklık",
+   "baslik": "Sıcaklık: termometrenin söylediği",
+   "adim": [
+    {
+     "yaz": "Çaya parmağını değdirsen yanarsın, ayrana değdirsen serinlersin. Birine sıcak, ötekine soğuk deriz."
+    },
+    {
+     "yaz": "Her madde gözle göremeyeceğimiz kadar küçük **taneciklerden** oluşur. Bu tanecikler durmadan kıpırdar."
+    },
+    {
+     "yaz": "Sıcak maddede tanecikler ortalama olarak daha hızlı, soğuk maddede daha yavaş hareket eder."
+    },
+    {
+     "yaz": "**Sıcaklık**, bu hareketin ne kadar canlı olduğunun göstergesidir. **Termometre** ile ölçülür, birimi **derece Celsius**’tur: °C",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='40' y='6' width='110' height='30' rx='0'/><text class='c-yazi' x='95' y='26.5' font-size='14' text-anchor='middle'>ne</text><rect class='c-dolu' x='150' y='6' width='130' height='30' rx='0'/><text class='c-yazi' x='215' y='26.5' font-size='14' text-anchor='middle'>termometre</text><rect class='c-cizgi' x='40' y='36' width='110' height='30' rx='0'/><text class='c-yazi' x='95' y='56.5' font-size='14' text-anchor='middle'>çay</text><rect class='c-cizgi' x='150' y='36' width='130' height='30' rx='0'/><text class='c-yazi' x='215' y='56.5' font-size='14' text-anchor='middle'>70 °C</text><rect class='c-cizgi' x='40' y='66' width='110' height='30' rx='0'/><text class='c-yazi' x='95' y='86.5' font-size='14' text-anchor='middle'>oda</text><rect class='c-cizgi' x='150' y='66' width='130' height='30' rx='0'/><text class='c-yazi' x='215' y='86.5' font-size='14' text-anchor='middle'>22 °C</text><rect class='c-cizgi' x='40' y='96' width='110' height='30' rx='0'/><text class='c-yazi' x='95' y='116.5' font-size='14' text-anchor='middle'>ayran</text><rect class='c-cizgi' x='150' y='96' width='130' height='30' rx='0'/><text class='c-yazi' x='215' y='116.5' font-size='14' text-anchor='middle'>6 °C</text></svg>"
+    },
+    {
+     "yaz": "Sıcaklık bir enerji değildir. Yalnız “ne kadar sıcak” sorusunun cevabıdır."
+    }
+   ],
+   "soru": {
+    "kok": "Bir maddenin ne kadar sıcak olduğunu ne ile ölçeriz?",
+    "sik": [
+     "Terazi ile",
+     "Termometre ile",
+     "Cetvel ile"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Terazi kütleyi ölçer; ne kadar ağır geldiğini söyler, sıcaklığı söylemez.",
+     null,
+     "Cetvel uzunluk ölçer. Hastalanınca koltuk altına konan aleti düşün."
+    ],
+    "evet": "Evet: termometre sıcaklığı °C olarak gösterir."
+   },
+   "yine": [
+    {
+     "yaz": "Kalabalık bir bahçe düşün. Çocuklar koşuyorsa bahçe “sıcak”, ağır ağır yürüyorsa “soğuk”. Sıcaklık, ortalama koşma hızını anlatır."
+    }
+   ],
+   "soru2": {
+    "kok": "Aynı maddenin tanecikleri hangi sıcaklıkta ortalama daha hızlı hareket eder?",
+    "sik": [
+     "60 °C",
+     "10 °C",
+     "30 °C"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Soğudukça tanecikler yavaşlar. Daha sıcak olanı ara.",
+     "30 °C’de 10 °C’dekinden hızlıdır ama daha sıcak bir seçenek var."
+    ],
+    "evet": "Evet: en sıcak olanda tanecikler en hızlıdır."
+   }
+  },
+  {
+   "bolum": "Isı ve sıcaklık",
+   "baslik": "Isı: sıcaktan soğuğa geçen enerji",
+   "adim": [
+    {
+     "yaz": "Sıcak çayın içine soğuk kaşık koy. Biraz sonra kaşık ısınır, çay da biraz soğur."
+    },
+    {
+     "yaz": "Çaydan kaşığa bir şey geçti: **enerji**. Sıcaklıkları farklı iki madde arasında aktarılan bu enerjiye **ısı** denir.",
+     "sekil": "<svg viewBox='0 0 320 96'><rect class='c-dolu2' x='20' y='24' width='100' height='46' rx='5'/><text class='c-yazi' x='70' y='44' font-size='14' text-anchor='middle'>çay</text><text class='c-yazi' x='70' y='62' font-size='13' text-anchor='middle'>70 °C</text><line class='c-vurgu' x1='130' y1='47' x2='190' y2='47'/><polyline class='c-vurgu' points='181.2,42.2 190,47 181.2,51.8'/><text class='c-yazi' x='160' y='34' font-size='14' text-anchor='middle'>ısı</text><rect class='c-dolu' x='200' y='24' width='100' height='46' rx='5'/><text class='c-yazi' x='250' y='44' font-size='14' text-anchor='middle'>kaşık</text><text class='c-yazi' x='250' y='62' font-size='13' text-anchor='middle'>20 °C</text><text class='c-yazi' x='160' y='90' font-size='13' text-anchor='middle'>sıcak olandan soğuk olana</text></svg>"
+    },
+    {
+     "yaz": "Isı kendiliğinden hep **sıcak olandan soğuk olana** geçer. Sıcaklıklar eşitlenince net geçiş durur."
+    },
+    {
+     "yaz": "Isı bir enerji olduğu için birimi **joule**’dür. “Jul” diye okunur, kısaca **J** yazılır. Kalori de kullanılır."
+    },
+    {
+     "yaz": "İkisini ayıralım.",
+     "satir": [
+      "sıcaklık: ne kadar sıcak, birimi °C",
+      "ısı: aktarılan enerji, birimi J",
+      "sıcaklık ölçülür, ısı alınır ya da verilir"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "20 °C’lik su ile 80 °C’lik demir bir araya gelirse ısı hangi yöne akar?",
+    "sik": [
+     "Sudan demire",
+     "Hiç akmaz",
+     "Demirden suya"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Su daha soğuk. Isı, sıcaklığı yüksek olandan düşük olana geçer.",
+     "Sıcaklıklar farklı olduğu sürece ısı geçişi olur. Hangisi daha sıcak?",
+     null
+    ],
+    "evet": "Evet: ısı 80 °C’den 20 °C’ye doğru akar."
+   },
+   "yine": [
+    {
+     "yaz": "Elin buzdan “soğuk” almaz. Elin daha sıcaktır; ısı **elinden buza** gider. Isı kaybeden elin üşür."
+    }
+   ],
+   "soru2": {
+    "kok": "Kar topunu tutunca elin neden üşür?",
+    "sik": [
+     "Kardan ele soğukluk geçer",
+     "El ile kar arasında ısı geçmez",
+     "Elinden kara ısı geçer"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Soğukluk diye geçen bir şey yok. Geçen şey ısıdır; sıcak olandan çıkar.",
+     "El daha sıcak, kar daha soğuk. Fark varsa geçiş vardır.",
+     null
+    ],
+    "evet": "Evet: el ısı kaybeder ve üşür."
+   }
+  },
+  {
+   "bolum": "Isınmayı ne belirler?",
+   "baslik": "Az su mu çabuk ısınır, çok su mu?",
+   "adim": [
+    {
+     "yaz": "Bir bardak su ile bir tencere suyu aynı iki ocağa koy. Hangisi önce ısınır? Bardaktaki su."
+    },
+    {
+     "yaz": "**Kütle**, maddenin miktarıdır; gram (g) ya da kilogram (kg) ile ölçülür. Bardaktaki suyun kütlesi az, tenceredekinin çoktur."
+    },
+    {
+     "yaz": "İki **özdeş** ısıtıcı kullanalım. Özdeş “tıpatıp aynı” demektir: eşit sürede eşit ısı verirler.",
+     "sekil": "<svg viewBox='0 0 320 150'><rect class='c-dolu' x='50' y='62' width='70' height='28' rx='2'/><polyline class='c-cizgi' points='50,20 50,90 120,90 120,20'/><text class='c-yazi' x='85' y='81' font-size='13' text-anchor='middle'>100 g</text><rect class='c-dolu2' x='54' y='95' width='62' height='15' rx='3'/><text class='c-yazi' x='85' y='106.5' font-size='12' text-anchor='middle'>ısıtıcı</text><text class='c-yazi' x='85' y='127' font-size='12' text-anchor='middle'>5 dk: 60 °C</text><rect class='c-dolu' x='200' y='34' width='70' height='56' rx='2'/><polyline class='c-cizgi' points='200,20 200,90 270,90 270,20'/><text class='c-yazi' x='235' y='67' font-size='13' text-anchor='middle'>200 g</text><rect class='c-dolu2' x='204' y='95' width='62' height='15' rx='3'/><text class='c-yazi' x='235' y='106.5' font-size='12' text-anchor='middle'>ısıtıcı</text><text class='c-yazi' x='235' y='127' font-size='12' text-anchor='middle'>5 dk: 40 °C</text><text class='c-yazi' x='160' y='14' font-size='13' text-anchor='middle'>ikisi de 20 °C’de başladı</text></svg>"
+    },
+    {
+     "yaz": "Kaç derece arttılar?",
+     "satir": [
+      "100 g su: 60 − 20 = 40 °C arttı",
+      "200 g su: 40 − 20 = 20 °C arttı",
+      "aldıkları ısı eşitti"
+     ]
+    },
+    {
+     "yaz": "Isı çok sayıda taneciğe bölününce her birine az düşer. **Eşit ısı alan aynı maddelerden kütlesi az olan daha çok ısınır.**"
+    },
+    {
+     "yaz": "Tersinden bak: ikisi de aynı dereceye çıksın istersek kütlesi **iki kat** olana **iki kat ısı** vermeliyiz."
+    }
+   ],
+   "soru": {
+    "kok": "Özdeş ocaklarda aynı sıcaklıktaki 1 litre ve 3 litre su var. Aynı sürede hangisinin sıcaklığı daha çok artar?",
+    "sik": [
+     "3 litre su",
+     "1 litre su",
+     "İkisi de aynı artar"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Su çoksa ısı daha çok taneciğe paylaşılır, her birine az düşer.",
+     null,
+     "Aldıkları ısı aynı ama su miktarları farklı. Az olana odaklan."
+    ],
+    "evet": "Evet: kütlesi az olan daha çabuk ısınır."
+   },
+   "yine": [
+    {
+     "yaz": "12 simidi 3 kişiye paylaştır: kişi başı 4. Aynı 12 simidi 6 kişiye paylaştır: kişi başı 2. Isı simit, tanecikler kişi gibi."
+    }
+   ],
+   "soru2": {
+    "kok": "100 g suyu 10 °C ısıtmak için bir miktar ısı gerekiyor. 300 g suyu 10 °C ısıtmak için ne kadar gerekir?",
+    "sik": [
+     "3 katı",
+     "Aynısı",
+     "Üçte biri"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Su üç katına çıktı; ısınacak tanecik de üç kat.",
+     "Daha çok madde daha az değil, daha çok ısı ister."
+    ],
+    "evet": "Evet: kütle 3 kat, gereken ısı da 3 kat."
+   }
+  },
+  {
+   "bolum": "Isınmayı ne belirler?",
+   "baslik": "Kaç derece artacak?",
+   "adim": [
+    {
+     "yaz": "Banyo suyunu ılıtmak az, kaynar hâle getirmek çok yakıt harcar. Su aynı su, fark kaç derece ısıttığında."
+    },
+    {
+     "yaz": "**Sıcaklık değişimi**, son sıcaklık ile ilk sıcaklık arasındaki farktır."
+    },
+    {
+     "yaz": "Birlikte bulalım: su 20 °C’den 50 °C’ye çıktı.",
+     "satir": [
+      "son sıcaklık: 50",
+      "ilk sıcaklık: 20",
+      "değişim: 50 − 20 = 30 °C"
+     ]
+    },
+    {
+     "yaz": "Aynı suyu daha çok derece ısıtmak daha çok ısı ister. Değişim iki katına çıkarsa gereken ısı da iki katına çıkar.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='15' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='65' y='26.5' font-size='14' text-anchor='middle'>100 g su</text><rect class='c-dolu' x='115' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='160' y='26.5' font-size='14' text-anchor='middle'>değişim</text><rect class='c-dolu' x='205' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='255' y='26.5' font-size='14' text-anchor='middle'>ısı</text><rect class='c-cizgi' x='15' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='65' y='56.5' font-size='14' text-anchor='middle'>20 → 30</text><rect class='c-cizgi' x='115' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='160' y='56.5' font-size='14' text-anchor='middle'>10 °C</text><rect class='c-cizgi' x='205' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='255' y='56.5' font-size='14' text-anchor='middle'>4180 J</text><rect class='c-cizgi' x='15' y='66' width='100' height='30' rx='0'/><text class='c-yazi' x='65' y='86.5' font-size='14' text-anchor='middle'>20 → 40</text><rect class='c-cizgi' x='115' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='160' y='86.5' font-size='14' text-anchor='middle'>20 °C</text><rect class='c-cizgi' x='205' y='66' width='100' height='30' rx='0'/><text class='c-yazi' x='255' y='86.5' font-size='14' text-anchor='middle'>8360 J</text><rect class='c-cizgi' x='15' y='96' width='100' height='30' rx='0'/><text class='c-yazi' x='65' y='116.5' font-size='14' text-anchor='middle'>20 → 50</text><rect class='c-cizgi' x='115' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='160' y='116.5' font-size='14' text-anchor='middle'>30 °C</text><rect class='c-cizgi' x='205' y='96' width='100' height='30' rx='0'/><text class='c-yazi' x='255' y='116.5' font-size='14' text-anchor='middle'>12.540 J</text></svg>"
+    },
+    {
+     "yaz": "Dikkat: bakılacak olan son sıcaklık değil, **aradaki farktır**. 70’ten 80’e çıkmak 10 derecedir, 10’dan 40’a çıkmak 30 derece."
+    }
+   ],
+   "soru": {
+    "kok": "Eşit kütleli sulardan hangisi daha çok ısı almıştır?",
+    "sik": [
+     "70 °C’den 80 °C’ye çıkan",
+     "10 °C’den 40 °C’ye çıkan",
+     "50 °C’den 70 °C’ye çıkan"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Son sıcaklığı büyük ama farkı 80 − 70 = 10 °C. Farklara bak.",
+     null,
+     "Farkı 20 °C. Daha büyük fark olan var."
+    ],
+    "evet": "Evet: fark 30 °C, en büyük değişim bu."
+   },
+   "yine": [
+    {
+     "yaz": "Merdiven gibi düşün. 7. kattan 8. kata çıkan 1 kat, zeminden 3. kata çıkan 3 kat yorulur. Kaçıncı katta olduğun değil, kaç kat çıktığın önemli."
+    }
+   ],
+   "soru2": {
+    "kok": "Bir miktar su 15 °C’den 35 °C’ye ısıtıldı. Sıcaklık değişimi kaçtır?",
+    "sik": [
+     "20 °C",
+     "35 °C",
+     "50 °C"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "35, son sıcaklık. İlk sıcaklığı bundan çıkar.",
+     "İki sıcaklık toplanınca 50 çıkar. Değişim için çıkarma yap."
+    ],
+    "evet": "Evet: 35 − 15 = 20 °C."
+   }
+  },
+  {
+   "bolum": "Isınmayı ne belirler?",
+   "baslik": "Kum yakar, deniz serinletir: öz ısı",
+   "adim": [
+    {
+     "yaz": "Yazın öğlen plajdasın. Kum ayağını yakıyor, deniz ise serin. Oysa ikisi de aynı Güneş’in altında."
+    },
+    {
+     "yaz": "Demek ki ısınmayı yalnız kütle belirlemiyor. Maddenin **cinsi** de, yani ne olduğu da önemli."
+    },
+    {
+     "yaz": "1 gram suyu 1 °C ısıtmak için 4,18 J gerekir. 1 gram kumu 1 °C ısıtmak için 0,84 J yeter.",
+     "sekil": "<svg viewBox='0 0 320 104'><text class='c-yazi' x='50' y='30' font-size='13' text-anchor='middle'>1 g kum</text><rect class='c-dolu2' x='95' y='14' width='28' height='24' rx='2'/><text class='c-yazi' x='130' y='31' font-size='13' text-anchor='start'>0,84 J</text><text class='c-yazi' x='50' y='72' font-size='13' text-anchor='middle'>1 g su</text><rect class='c-dolu' x='95' y='56' width='139' height='24' rx='2'/><text class='c-yazi' x='242' y='73' font-size='13' text-anchor='start'>4,18 J</text><text class='c-yazi' x='160' y='98' font-size='13' text-anchor='middle'>1 °C ısınmak için gereken ısı</text></svg>"
+    },
+    {
+     "yaz": "Bir maddenin **1 gramının sıcaklığını 1 °C artırmak için gereken ısıya öz ısı** denir. Birimi J/g °C’tur."
+    },
+    {
+     "yaz": "Kumun öz ısısı küçük: azıcık ısı onu hemen ısıtır. Suyun öz ısısı büyük: ısınması için çok ısı ister."
+    },
+    {
+     "yaz": "Öz ısı **ayırt edici** bir özelliktir. Aynı koşullarda saf maddeler öz ısılarıyla birbirinden ayrılabilir."
+    }
+   ],
+   "soru": {
+    "kok": "Öz ısısı küçük olan madde için ne söylenir?",
+    "sik": [
+     "Isınmak için çok ısı ister",
+     "Hiç ısınmaz",
+     "Az ısıyla çok ısınır"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Bu, suyun durumu; suyun öz ısısı büyüktür. Küçük olan az ister.",
+     "Her madde ısı alınca ısınabilir. Küçük öz ısı “az ısı yeter” demektir.",
+     null
+    ],
+    "evet": "Evet: öz ısı küçükse az ısı yeter."
+   },
+   "yine": [
+    {
+     "yaz": "Öz ısıyı “iştah” gibi düşün. Suyun iştahı büyük: 1 derece ısınmak için çok ısı yer. Kumunki küçük: az ısıyla doyar."
+    }
+   ],
+   "soru2": {
+    "kok": "Öğlen plajda kumun denizden sıcak olmasının nedeni nedir?",
+    "sik": [
+     "Kum Güneş’e daha yakındır",
+     "Kumun öz ısısı daha büyüktür",
+     "Kumun öz ısısı daha küçüktür"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Uzaklık farkı yok denecek kadar az. Maddelerin cinsine bak.",
+     "Büyük öz ısı zor ısınmak demek. Kum çabuk ısınıyor.",
+     null
+    ],
+    "evet": "Evet: küçük öz ısı, çabuk ısınma demek."
+   }
+  },
+  {
+   "bolum": "Isınmayı ne belirler?",
+   "baslik": "Öz ısı tablosunu okumak",
+   "adim": [
+    {
+     "yaz": "Sınavda öz ısılar tabloyla verilir, ezberlemen gerekmez. Okumayı bilmen yeter.",
+     "sekil": "<svg viewBox='0 0 320 162'><rect class='c-dolu' x='25' y='6' width='120' height='30' rx='0'/><text class='c-yazi' x='85' y='26.5' font-size='14' text-anchor='middle'>madde</text><rect class='c-dolu' x='145' y='6' width='150' height='30' rx='0'/><text class='c-yazi' x='220' y='26.5' font-size='14' text-anchor='middle'>öz ısı (J/g °C)</text><rect class='c-cizgi' x='25' y='36' width='120' height='30' rx='0'/><text class='c-yazi' x='85' y='56.5' font-size='14' text-anchor='middle'>su</text><rect class='c-cizgi' x='145' y='36' width='150' height='30' rx='0'/><text class='c-yazi' x='220' y='56.5' font-size='14' text-anchor='middle'>4,18</text><rect class='c-cizgi' x='25' y='66' width='120' height='30' rx='0'/><text class='c-yazi' x='85' y='86.5' font-size='14' text-anchor='middle'>zeytinyağı</text><rect class='c-cizgi' x='145' y='66' width='150' height='30' rx='0'/><text class='c-yazi' x='220' y='86.5' font-size='14' text-anchor='middle'>1,96</text><rect class='c-cizgi' x='25' y='96' width='120' height='30' rx='0'/><text class='c-yazi' x='85' y='116.5' font-size='14' text-anchor='middle'>kum</text><rect class='c-cizgi' x='145' y='96' width='150' height='30' rx='0'/><text class='c-yazi' x='220' y='116.5' font-size='14' text-anchor='middle'>0,84</text><rect class='c-cizgi' x='25' y='126' width='120' height='30' rx='0'/><text class='c-yazi' x='85' y='146.5' font-size='14' text-anchor='middle'>demir</text><rect class='c-cizgi' x='145' y='126' width='150' height='30' rx='0'/><text class='c-yazi' x='220' y='146.5' font-size='14' text-anchor='middle'>0,46</text></svg>"
+    },
+    {
+     "yaz": "Kütleleri eşit, ilk sıcaklıkları aynı dört maddeye eşit ısı verelim. En çok hangisi ısınır? Öz ısısı **en küçük** olan: demir."
+    },
+    {
+     "yaz": "Çabuk ısınan **çabuk da soğur**. Aynı sıcaklıkta, eşit kütledeki su ve demirden demir daha az ısı vererek soğur."
+    },
+    {
+     "yaz": "Birlikte sıralayalım: en çok ısınandan en az ısınana.",
+     "satir": [
+      "öz ısılar: 0,46 < 0,84 < 1,96 < 4,18",
+      "en küçük en çok ısınır",
+      "demir, kum, zeytinyağı, su"
+     ]
+    },
+    {
+     "yaz": "Bu yüzden sıcak su torbasına su konur: su çok ısı depolar, yavaş yavaş verir."
+    },
+    {
+     "yaz": "Kısayolun şartı var: **kütleler ve alınan ısılar eşitse** öz ısıya bakıp sıralarsın. Kütleler farklıysa yalnız öz ısı yetmez."
+    }
+   ],
+   "soru": {
+    "kok": "Tabloda K 0,9, L 2,4, M 0,4 yazıyor. Eşit kütlede, eşit ısı alınca hangisi en çok ısınır?",
+    "sik": [
+     "L",
+     "M",
+     "K"
+    ],
+    "dogru": 1,
+    "neden": [
+     "L’nin öz ısısı en büyük, en zor ısınan odur. En küçüğü ara.",
+     null,
+     "K’den daha küçük öz ısılı bir madde var."
+    ],
+    "evet": "Evet: 0,4 en küçük, en çok M ısınır."
+   },
+   "yine": [
+    {
+     "yaz": "Kuralı iki satırda tut.",
+     "satir": [
+      "öz ısı küçük: çabuk ısınır, çabuk soğur",
+      "öz ısı büyük: geç ısınır, geç soğur"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Aynı sıcaklıkta, eşit kütlede üç sıvı aynı ortamda soğuyor. Öz ısısı en büyük olan nasıl davranır?",
+    "sik": [
+     "En geç soğur",
+     "En çabuk soğur",
+     "Soğurken ısınır"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Çabuk soğuyan, öz ısısı küçük olandır.",
+     "Soğuyan madde ısı verir, sıcaklığı artmaz."
+    ],
+    "evet": "Evet: öz ısı büyükse verecek ısısı çoktur, geç soğur."
+   }
+  },
+  {
+   "bolum": "Isınmayı ne belirler?",
+   "baslik": "Deneyde ne değişiyor, ne aynı kalıyor?",
+   "adim": [
+    {
+     "yaz": "Kütlenin etkisini merak ettin. Bir kaba az su, ötekine çok yağ koyarsan sonucun nedeni belli olmaz: iki şey birden değişti."
+    },
+    {
+     "yaz": "Kural: **yalnız bir şeyi değiştir**, geri kalanı aynı tut. Değiştirdiğin şeye **bağımsız değişken** denir."
+    },
+    {
+     "yaz": "Sonucunu ölçtüğün şeye **bağımlı değişken** denir. Aynı tuttuklarına **kontrol edilen değişken** denir."
+    },
+    {
+     "yaz": "Düzeneğe bak. Kütleler, ısıtıcılar, süre aynı. Yalnız sıvının cinsi farklı.",
+     "sekil": "<svg viewBox='0 0 320 150'><rect class='c-dolu' x='50' y='48' width='70' height='42' rx='2'/><polyline class='c-cizgi' points='50,20 50,90 120,90 120,20'/><text class='c-yazi' x='85' y='74' font-size='13' text-anchor='middle'>su</text><rect class='c-dolu2' x='54' y='95' width='62' height='15' rx='3'/><text class='c-yazi' x='85' y='106.5' font-size='12' text-anchor='middle'>ısıtıcı</text><text class='c-yazi' x='85' y='127' font-size='12' text-anchor='middle'>100 g, 20 °C</text><rect class='c-dolu2' x='200' y='48' width='70' height='42' rx='2'/><polyline class='c-cizgi' points='200,20 200,90 270,90 270,20'/><text class='c-yazi' x='235' y='74' font-size='13' text-anchor='middle'>yağ</text><rect class='c-dolu2' x='204' y='95' width='62' height='15' rx='3'/><text class='c-yazi' x='235' y='106.5' font-size='12' text-anchor='middle'>ısıtıcı</text><text class='c-yazi' x='235' y='127' font-size='12' text-anchor='middle'>100 g, 20 °C</text><text class='c-yazi' x='160' y='14' font-size='13' text-anchor='middle'>özdeş ısıtıcılar, 5 dakika</text></svg>"
+    },
+    {
+     "yaz": "Değişkenleri bulalım.",
+     "satir": [
+      "değiştirdiğim: sıvının cinsi (bağımsız)",
+      "ölçtüğüm: son sıcaklık (bağımlı)",
+      "aynı tuttuğum: kütle, süre, ısıtıcı (kontrol edilen)"
+     ]
+    },
+    {
+     "yaz": "Bu deneyi evde deneme; ısıtıcıyla çalışmak okulda, öğretmeninle yapılır."
+    }
+   ],
+   "soru": {
+    "kok": "100 g ve 300 g su özdeş ısıtıcılarda 5 dakika ısıtılıp sıcaklıkları ölçülüyor. Bağımsız değişken hangisidir?",
+    "sik": [
+     "Son sıcaklık",
+     "Suyun kütlesi",
+     "Isıtma süresi"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Son sıcaklık ölçülen sonuçtur, yani bağımlı değişken.",
+     null,
+     "Süre iki kapta da 5 dakika; aynı tutulmuş."
+    ],
+    "evet": "Evet: yalnız kütle bilerek değiştirilmiş."
+   },
+   "yine": [
+    {
+     "yaz": "Üç soru sor.",
+     "satir": [
+      "Bilerek neyi değiştirdim? Bağımsız.",
+      "Neyi ölçtüm? Bağımlı.",
+      "Neyi aynı tuttum? Kontrol edilen."
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Eşit kütleli su ve alkolün aynı sürede kaç derece ısındığı ölçülüyor. Bağımlı değişken hangisidir?",
+    "sik": [
+     "Sıcaklık artışı",
+     "Sıvının cinsi",
+     "Sıvının kütlesi"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Cinsi biz seçip değiştirdik; bu bağımsız değişken.",
+     "Kütleler eşit tutulmuş; bu kontrol edilen değişken."
+    ],
+    "evet": "Evet: ölçülen sonuç bağımlı değişkendir."
+   }
+  },
+  {
+   "bolum": "Hâl değişimi",
+   "baslik": "Katı, sıvı, gaz ve geçişler",
+   "adim": [
+    {
+     "yaz": "Buz, su ve su buharı aynı maddedir. Yalnız **hâlleri** farklıdır: katı, sıvı, gaz."
+    },
+    {
+     "yaz": "Bir hâlden ötekine geçmeye **hâl değişimi** denir. Isı alarak olanlar: katıdan sıvıya **erime**, sıvıdan gaza **buharlaşma**."
+    },
+    {
+     "yaz": "Tersine geçişlerde madde ısı **verir**: sıvıdan katıya **donma**, gazdan sıvıya **yoğuşma**.",
+     "sekil": "<svg viewBox='0 0 320 140'><rect class='c-dolu' x='8' y='44' width='80' height='40' rx='5'/><text class='c-yazi' x='48' y='69' font-size='16' text-anchor='middle'>katı</text><rect class='c-dolu3' x='120' y='44' width='80' height='40' rx='5'/><text class='c-yazi' x='160' y='69' font-size='16' text-anchor='middle'>sıvı</text><rect class='c-dolu2' x='232' y='44' width='80' height='40' rx='5'/><text class='c-yazi' x='272' y='69' font-size='16' text-anchor='middle'>gaz</text><line class='c-cizgi' x1='90' y1='56' x2='118' y2='56'/><polyline class='c-cizgi' points='111.9,52.6 118,56 111.9,59.4'/><line class='c-cizgi' x1='118' y1='74' x2='90' y2='74'/><polyline class='c-cizgi' points='96.1,77.4 90,74 96.1,70.6'/><text class='c-yazi' x='104' y='34' font-size='13' text-anchor='middle'>erime</text><text class='c-yazi' x='104' y='106' font-size='13' text-anchor='middle'>donma</text><line class='c-cizgi' x1='202' y1='56' x2='230' y2='56'/><polyline class='c-cizgi' points='223.9,52.6 230,56 223.9,59.4'/><line class='c-cizgi' x1='230' y1='74' x2='202' y2='74'/><polyline class='c-cizgi' points='208.1,77.4 202,74 208.1,70.6'/><text class='c-yazi' x='216' y='34' font-size='13' text-anchor='middle'>buharlaşma</text><text class='c-yazi' x='216' y='106' font-size='13' text-anchor='middle'>yoğuşma</text><text class='c-yazi' x='160' y='14' font-size='13' text-anchor='middle'>→ ısı alır</text><text class='c-yazi' x='160' y='132' font-size='13' text-anchor='middle'>← ısı verir</text></svg>"
+    },
+    {
+     "yaz": "Isı alınca tanecikler birbirinden ayrılır, serbestleşir. Isı verince birbirine sokulur, düzenli durur."
+    },
+    {
+     "yaz": "Günlük hayattan bakalım.",
+     "satir": [
+      "dondurma akıyor: erime, ısı alır",
+      "su buzlukta buz oluyor: donma, ısı verir",
+      "soğuk cam buğulanıyor: yoğuşma, buhar ısı verir"
+     ]
+    },
+    {
+     "yaz": "Bazı katılar sıvı olmadan gaza geçer; buna **süblimleşme** denir. Naftalin böyledir."
+    }
+   ],
+   "soru": {
+    "kok": "Hangisi olurken madde çevresine ısı verir?",
+    "sik": [
+     "Erime",
+     "Buharlaşma",
+     "Donma"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Eriyen buz çevresinden ısı alır; bu yüzden içeceği soğutur.",
+     "Buharlaşan madde ısı alır. Tersi yöndeki geçişi ara.",
+     null
+    ],
+    "evet": "Evet: su donarken çevresine ısı verir."
+   },
+   "yine": [
+    {
+     "yaz": "Katıdan gaza doğru gitmek “özgürleşmek”tir, enerji ister: ısı alır. Gazdan katıya doğru gitmek “toplanmak”tır, enerji bırakır: ısı verir."
+    }
+   ],
+   "soru2": {
+    "kok": "Banyoda aynanın buğulanması hangi olaydır?",
+    "sik": [
+     "Erime",
+     "Buharlaşma",
+     "Yoğuşma"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Erime katıdan sıvıya geçiştir. Burada havadaki buhar sıvı oldu.",
+     "Buharlaşma sıvıdan gaza geçiştir. Aynada bunun tersi oldu.",
+     null
+    ],
+    "evet": "Evet: su buharı soğuk aynada sıvıya döndü."
+   }
+  },
+  {
+   "bolum": "Hâl değişimi",
+   "baslik": "Isı veriyorum, sıcaklık neden artmıyor?",
+   "adim": [
+    {
+     "yaz": "Bir kap buzu ısıtıyorsun. Buz erirken termometreye bakıyorsun: hep 0 °C. Ocak yanıyor ama sıcaklık yerinde sayıyor."
+    },
+    {
+     "yaz": "Isı boşa gitmiyor. Tanecikleri bir arada tutan çekimi yenmeye, yani onları **birbirinden ayırmaya** harcanıyor."
+    },
+    {
+     "yaz": "Tanecikler hızlanmadığı için **sıcaklık değişmiyor**. Saf bir madde hâl değiştirirken sıcaklığı **sabit** kalır (basınç değişmedikçe).",
+     "sekil": "<svg viewBox='0 0 320 162'><rect class='c-dolu' x='20' y='6' width='140' height='30' rx='0'/><text class='c-yazi' x='90' y='26.5' font-size='14' text-anchor='middle'>ne oluyor</text><rect class='c-dolu' x='160' y='6' width='140' height='30' rx='0'/><text class='c-yazi' x='230' y='26.5' font-size='14' text-anchor='middle'>sıcaklık</text><rect class='c-cizgi' x='20' y='36' width='140' height='30' rx='0'/><text class='c-yazi' x='90' y='56.5' font-size='14' text-anchor='middle'>buz ısınıyor</text><rect class='c-cizgi' x='160' y='36' width='140' height='30' rx='0'/><text class='c-yazi' x='230' y='56.5' font-size='14' text-anchor='middle'>artar</text><rect class='c-cizgi' x='20' y='66' width='140' height='30' rx='0'/><text class='c-yazi' x='90' y='86.5' font-size='14' text-anchor='middle'>buz eriyor</text><rect class='c-cizgi' x='160' y='66' width='140' height='30' rx='0'/><text class='c-yazi' x='230' y='86.5' font-size='14' text-anchor='middle'>sabit: 0 °C</text><rect class='c-cizgi' x='20' y='96' width='140' height='30' rx='0'/><text class='c-yazi' x='90' y='116.5' font-size='14' text-anchor='middle'>su ısınıyor</text><rect class='c-cizgi' x='160' y='96' width='140' height='30' rx='0'/><text class='c-yazi' x='230' y='116.5' font-size='14' text-anchor='middle'>artar</text><rect class='c-cizgi' x='20' y='126' width='140' height='30' rx='0'/><text class='c-yazi' x='90' y='146.5' font-size='14' text-anchor='middle'>su kaynıyor</text><rect class='c-cizgi' x='160' y='126' width='140' height='30' rx='0'/><text class='c-yazi' x='230' y='146.5' font-size='14' text-anchor='middle'>sabit: 100 °C</text></svg>"
+    },
+    {
+     "yaz": "Suyun 0 °C’de erimesi ve 100 °C’de kaynaması deniz düzeyindeki basınç içindir. Yükseğe çıktıkça su daha düşük sıcaklıkta kaynar."
+    },
+    {
+     "yaz": "Sonucu yazalım.",
+     "satir": [
+      "sıcaklık artıyor: hâl değişmiyor",
+      "sıcaklık sabit, ısı alıyor: hâl değişiyor"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Saf bir katı erirken ısıtmaya devam ediyoruz. Sıcaklığı ne olur?",
+    "sik": [
+     "Sürekli artar",
+     "Sabit kalır",
+     "Azalır"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Isı veriliyor ama tanecikleri ayırmaya harcanıyor, hızlandırmaya değil.",
+     null,
+     "Isı alan maddenin sıcaklığı erirken düşmez."
+    ],
+    "evet": "Evet: ısı hâl değişimine harcanır."
+   },
+   "yine": [
+    {
+     "yaz": "Taşınma günü gibi: bütün gücün eşyaları birbirinden ayırıp taşımaya gider, koşmaya güç kalmaz. İş bitince yeniden hızlanabilirsin."
+    }
+   ],
+   "soru2": {
+    "kok": "Tenceredeki su kaynıyor. Altını iyice açarsan ne olur?",
+    "sik": [
+     "Daha çabuk buharlaşır, sıcaklık aynı kalır",
+     "Suyun sıcaklığı yükselir",
+     "Su kaynamayı bırakır"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Kaynayan suyun sıcaklığı sabittir. Fazla ısı neye harcanır?",
+     "Daha çok ısı kaynamayı durdurmaz, hızlandırır."
+    ],
+    "evet": "Evet: yemek aynı sıcaklıkta pişer, su çabuk biter."
+   }
+  },
+  {
+   "bolum": "Hâl değişimi",
+   "baslik": "Erime ısısı ve donma ısısı",
+   "adim": [
+    {
+     "yaz": "Erime sıcaklığına gelmiş 1 gram buzu eritmek için 334 J gerekir. 1 gram kurşunu eritmek için ise yaklaşık 23 J yeter."
+    },
+    {
+     "yaz": "Erime sıcaklığındaki **1 gram katıyı sıvı yapmak için gereken ısıya erime ısısı** denir. Birimi J/g’dır. Ayırt edici bir özelliktir."
+    },
+    {
+     "yaz": "Aynı su donarken aynı ısıyı geri verir. Bu yüzden bir madde için **donma ısısı erime ısısına eşittir**.",
+     "sekil": "<svg viewBox='0 0 320 100'><rect class='c-dolu' x='14' y='30' width='90' height='40' rx='5'/><text class='c-yazi' x='59' y='55' font-size='14' text-anchor='middle'>1 g buz</text><rect class='c-dolu3' x='216' y='30' width='90' height='40' rx='5'/><text class='c-yazi' x='261' y='55' font-size='14' text-anchor='middle'>1 g su</text><line class='c-cizgi' x1='112' y1='42' x2='208' y2='42'/><polyline class='c-cizgi' points='201.9,38.6 208,42 201.9,45.4'/><line class='c-cizgi' x1='208' y1='60' x2='112' y2='60'/><polyline class='c-cizgi' points='118.1,63.4 112,60 118.1,56.6'/><text class='c-yazi' x='160' y='32' font-size='13' text-anchor='middle'>334 J alır</text><text class='c-yazi' x='160' y='80' font-size='13' text-anchor='middle'>334 J verir</text><text class='c-yazi' x='160' y='14' font-size='13' text-anchor='middle'>ikisi de 0 °C</text></svg>"
+    },
+    {
+     "yaz": "Kütle artarsa ısı da artar. 0 °C’de 3 gram buzu eritelim.",
+     "satir": [
+      "1 g için: 334 J",
+      "3 g için: 3 × 334",
+      "1002 J"
+     ]
+    },
+    {
+     "yaz": "Eriyen buz, verilen ısıyı da gösterir. Eşit kütleli iki sıcak bilyeyi 0 °C’deki buza koyalım; ikisi de 0 °C’ye soğusun.",
+     "satir": [
+      "A 20 g, B 60 g buz eritti",
+      "B daha çok ısı vermiş",
+      "kütle ve sıcaklık değişimi aynı: B’nin öz ısısı büyük"
+     ]
+    },
+    {
+     "yaz": "Kütle neyi değiştirmez? **Erime sıcaklığını.** Bir küp buz da bir kova buz da 0 °C’de erir. Kova yalnız daha uzun sürer."
+    }
+   ],
+   "soru": {
+    "kok": "Erime ısısı 100 J/g olan bir katının 5 gramı erime sıcaklığında. Tamamen erimesi için kaç J gerekir?",
+    "sik": [
+     "100 J",
+     "500 J",
+     "20 J"
+    ],
+    "dogru": 1,
+    "neden": [
+     "100 J yalnız 1 gram içindir. Burada 5 gram var.",
+     null,
+     "100, 5’e bölünmüş. Kütle artınca gereken ısı artar."
+    ],
+    "evet": "Evet: 5 × 100 = 500 J."
+   },
+   "yine": [
+    {
+     "yaz": "Bir kişilik bilet 100 lira. Beş kişi girecekse 500 lira gerekir. Erime ısısı da “1 gramın bilet parası” gibidir."
+    }
+   ],
+   "soru2": {
+    "kok": "Bir maddenin donma ısısı 80 J/g. Aynı maddenin erime ısısı kaçtır?",
+    "sik": [
+     "80 J/g",
+     "160 J/g",
+     "0 J/g"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "İkiye katlamaya gerek yok. Aldığı ısı ile verdiği ısı aynıdır.",
+     "Erimek için ısı gerekir; sıfır olamaz."
+    ],
+    "evet": "Evet: erime ve donma ısısı eşittir."
+   }
+  },
+  {
+   "bolum": "Hâl değişimi",
+   "baslik": "Buharlaşma ısısı ve serinlik",
+   "adim": [
+    {
+     "yaz": "Eline kolonya dök: elin serinler. Kolonya buharlaşırken gereken ısıyı **elinden** alır."
+    },
+    {
+     "yaz": "Kaynama sıcaklığındaki **1 gram sıvıyı gaz yapmak için gereken ısıya buharlaşma ısısı** denir. Birimi J/g’dır."
+    },
+    {
+     "yaz": "Buhar yoğuşurken aynı ısıyı geri verir: **yoğuşma ısısı buharlaşma ısısına eşittir**."
+    },
+    {
+     "yaz": "Suyu buharlaştırmak, buzu eritmekten çok daha fazla ısı ister.",
+     "sekil": "<svg viewBox='0 0 320 92'><text class='c-yazi' x='76' y='28' font-size='13' text-anchor='middle'>1 g buzu erit</text><rect class='c-dolu' x='134' y='12' width='20' height='24' rx='2'/><text class='c-yazi' x='162' y='29' font-size='13' text-anchor='start'>334 J</text><text class='c-yazi' x='70' y='66' font-size='12' text-anchor='middle'>1 g suyu buharlaştır</text><rect class='c-dolu2' x='134' y='50' width='135' height='24' rx='2'/><text class='c-yazi' x='201' y='67' font-size='13' text-anchor='middle'>2257 J</text></svg>"
+    },
+    {
+     "yaz": "Terlemek de böyle serinletir: ter buharlaşırken derinden ısı alır. Toprak testinin suyu serin tutması da aynı nedenledir."
+    },
+    {
+     "yaz": "Kaynama ile buharlaşmayı karıştırma.",
+     "satir": [
+      "buharlaşma: her sıcaklıkta, yüzeyden",
+      "kaynama: belli sıcaklıkta, sıvının her yerinden"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Denizden çıkınca rüzgârda üşürsün. Neden?",
+    "sik": [
+     "Su buharlaşırken sana ısı verir",
+     "Deniz suyu tenini dondurur",
+     "Tenindeki su buharlaşırken senden ısı alır"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Buharlaşma ısı ister. Isı veren, tersi olan yoğuşmadır.",
+     "Hava sıcakken su donmaz. Tendeki su nereye gidiyor?",
+     null
+    ],
+    "evet": "Evet: buharlaşan su ısıyı tenden alır."
+   },
+   "yine": [
+    {
+     "yaz": "Yönü bir kez daha izle.",
+     "satir": [
+      "su sıvıdan gaza geçecek",
+      "bunun için ısı gerekir",
+      "en yakındaki sıcak yer: tenin",
+      "tenin ısı verir, serinler"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Yere su serpilen avlu neden serinler?",
+    "sik": [
+     "Su yoğuşurken ısı alır",
+     "Su donarken çevreyi soğutur",
+     "Su buharlaşırken çevreden ısı alır"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Yoğuşma ısı verir. Üstelik su burada gaza dönüşüyor.",
+     "Yazın avluda su donmaz. Serpilen su bir süre sonra nereye gidiyor?",
+     null
+    ],
+    "evet": "Evet: buharlaşma avludan ısı çeker."
+   }
+  },
+  {
+   "bolum": "Grafik okumak",
+   "baslik": "Isınma grafiği: yokuş ve düzlük",
+   "adim": [
+    {
+     "yaz": "Bir katıyı ısıtıp her dakika sıcaklığını yazalım, sonra noktaları birleştirelim. Çıkan çizgiye **ısınma grafiği** denir."
+    },
+    {
+     "yaz": "Altta zaman, solda sıcaklık var. Bu grafik −20 °C’deki buzun ısınmasıdır; süreler örnektir.",
+     "sekil": "<svg viewBox='0 0 320 206'><text class='c-yazi' x='6' y='14' font-size='12' text-anchor='start'>sıcaklık (°C)</text><text class='c-yazi' x='314' y='202' font-size='12' text-anchor='end'>zaman (dk)</text><line class='c-ince' x1='48' y1='168' x2='298' y2='168'/><text class='c-yazi' x='42' y='172' font-size='12' text-anchor='end'>−20</text><line class='c-ince' x1='48' y1='144.667' x2='298' y2='144.667'/><text class='c-yazi' x='42' y='148.667' font-size='12' text-anchor='end'>0</text><line class='c-ince' x1='48' y1='121.333' x2='298' y2='121.333'/><text class='c-yazi' x='42' y='125.333' font-size='12' text-anchor='end'>20</text><line class='c-ince' x1='48' y1='98' x2='298' y2='98'/><text class='c-yazi' x='42' y='102' font-size='12' text-anchor='end'>40</text><line class='c-ince' x1='48' y1='74.6667' x2='298' y2='74.6667'/><text class='c-yazi' x='42' y='78.6667' font-size='12' text-anchor='end'>60</text><line class='c-ince' x1='48' y1='51.3333' x2='298' y2='51.3333'/><text class='c-yazi' x='42' y='55.3333' font-size='12' text-anchor='end'>80</text><line class='c-ince' x1='48' y1='28' x2='298' y2='28'/><text class='c-yazi' x='42' y='32' font-size='12' text-anchor='end'>100</text><line class='c-cizgi' x1='48' y1='168' x2='48' y2='172'/><text class='c-yazi' x='48' y='186' font-size='12' text-anchor='middle'>0</text><line class='c-cizgi' x1='75.7778' y1='168' x2='75.7778' y2='172'/><text class='c-yazi' x='75.7778' y='186' font-size='12' text-anchor='middle'>2</text><line class='c-cizgi' x1='131.333' y1='168' x2='131.333' y2='172'/><text class='c-yazi' x='131.333' y='186' font-size='12' text-anchor='middle'>6</text><line class='c-cizgi' x1='242.444' y1='168' x2='242.444' y2='172'/><text class='c-yazi' x='242.444' y='186' font-size='12' text-anchor='middle'>14</text><line class='c-cizgi' x1='298' y1='168' x2='298' y2='172'/><text class='c-yazi' x='298' y='186' font-size='12' text-anchor='middle'>18</text><line class='c-cizgi' x1='48' y1='22' x2='48' y2='168'/><line class='c-cizgi' x1='48' y1='168' x2='304' y2='168'/><polyline class='c-vurgu' points='48,168 75.7778,144.667 131.333,144.667 242.444,28 298,28'/><text class='c-yazi' x='103.556' y='133' font-size='13' text-anchor='middle'>erime</text><text class='c-yazi' x='267.444' y='42' font-size='13' text-anchor='middle'>kaynama</text></svg>"
+    },
+    {
+     "yaz": "Çizgi **yokuş** çıkıyorsa sıcaklık artıyor: madde tek hâlde. Çizgi **düz** ise sıcaklık sabit: madde hâl değiştiriyor."
+    },
+    {
+     "yaz": "Soldan sağa okuyalım.",
+     "satir": [
+      "0 ile 2. dakika: katı ısınıyor",
+      "2 ile 6. dakika: eriyor, katı ve sıvı bir arada",
+      "6 ile 14. dakika: sıvı ısınıyor",
+      "14 ile 18. dakika: kaynıyor, sıvı ve gaz bir arada"
+     ]
+    },
+    {
+     "yaz": "Düzlüğün hizasındaki sıcaklık önemlidir. İlk düzlük **erime sıcaklığını** (0 °C), ikincisi **kaynama sıcaklığını** (100 °C) verir."
+    },
+    {
+     "yaz": "Düzlükte de ısı alınır. Isıtıcı hiç kapanmadı."
+    }
+   ],
+   "soru": {
+    "kok": "Saf bir katı ısıtılıyor: sıcaklık 5. dakikaya kadar artıyor, 5 ile 9. dakika arasında 40 °C’de kalıyor. Bu arada madde hangi hâldedir?",
+    "sik": [
+     "Yalnız katı",
+     "Katı ve sıvı bir arada",
+     "Yalnız sıvı"
+    ],
+    "dogru": 1,
+    "neden": [
+     "5. dakikada erime başladı; sıvı da oluşuyor.",
+     null,
+     "Hepsi sıvı olsaydı sıcaklık yeniden artmaya başlardı."
+    ],
+    "evet": "Evet: düzlükte erime sürüyor, ikisi bir arada."
+   },
+   "yine": [
+    {
+     "yaz": "Bir küçük tabloyla dene: 10, 20, 30, 30, 30, 40 °C",
+     "satir": [
+      "10, 20, 30: artıyor, katı ısınıyor",
+      "30, 30, 30: sabit, eriyor",
+      "sonra 40: hepsi eridi, sıvı ısınıyor",
+      "erime sıcaklığı 30 °C"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Saf bir katının dakikalık sıcaklıkları: 20, 45, 70, 70, 70, 85 °C. Erime sıcaklığı kaçtır?",
+    "sik": [
+     "70 °C",
+     "20 °C",
+     "85 °C"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "20, başlangıç sıcaklığı. Tekrar eden sıcaklığı ara.",
+     "85’te madde artık sıvı ve ısınıyor. Sabit kalan sayı hangisi?"
+    ],
+    "evet": "Evet: sıcaklık 70 °C’de sabit kalmış."
+   }
+  },
+  {
+   "bolum": "Grafik okumak",
+   "baslik": "Soğuma grafiği: aynı yolu geri in",
+   "adim": [
+    {
+     "yaz": "Şimdi sıcak bir sıvıyı soğumaya bırakalım. Isı **veriyor**, sıcaklığı düşüyor. Çizgi aşağı iner."
+    },
+    {
+     "yaz": "Yine bir düzlük çıkıyor. Bu kez sıvı **donuyor**.",
+     "sekil": "<svg viewBox='0 0 320 206'><text class='c-yazi' x='6' y='14' font-size='12' text-anchor='start'>sıcaklık (°C)</text><text class='c-yazi' x='314' y='202' font-size='12' text-anchor='end'>zaman (dk)</text><line class='c-ince' x1='48' y1='168' x2='298' y2='168'/><text class='c-yazi' x='42' y='172' font-size='12' text-anchor='end'>0</text><line class='c-ince' x1='48' y1='133' x2='298' y2='133'/><text class='c-yazi' x='42' y='137' font-size='12' text-anchor='end'>20</text><line class='c-ince' x1='48' y1='80.5' x2='298' y2='80.5'/><text class='c-yazi' x='42' y='84.5' font-size='12' text-anchor='end'>50</text><line class='c-ince' x1='48' y1='28' x2='298' y2='28'/><text class='c-yazi' x='42' y='32' font-size='12' text-anchor='end'>80</text><line class='c-cizgi' x1='48' y1='168' x2='48' y2='172'/><text class='c-yazi' x='48' y='186' font-size='12' text-anchor='middle'>0</text><line class='c-cizgi' x1='123' y1='168' x2='123' y2='172'/><text class='c-yazi' x='123' y='186' font-size='12' text-anchor='middle'>3</text><line class='c-cizgi' x1='223' y1='168' x2='223' y2='172'/><text class='c-yazi' x='223' y='186' font-size='12' text-anchor='middle'>7</text><line class='c-cizgi' x1='298' y1='168' x2='298' y2='172'/><text class='c-yazi' x='298' y='186' font-size='12' text-anchor='middle'>10</text><line class='c-cizgi' x1='48' y1='22' x2='48' y2='168'/><line class='c-cizgi' x1='48' y1='168' x2='304' y2='168'/><polyline class='c-vurgu' points='48,28 123,80.5 223,80.5 298,133'/><text class='c-yazi' x='173' y='68.25' font-size='13' text-anchor='middle'>donma</text></svg>"
+    },
+    {
+     "yaz": "Soldan sağa okuyalım.",
+     "satir": [
+      "0 ile 3. dakika: sıvı soğuyor",
+      "3 ile 7. dakika: donuyor, sıvı ve katı bir arada",
+      "7 ile 10. dakika: katı soğuyor"
+     ]
+    },
+    {
+     "yaz": "Düzlük 50 °C’de: **donma sıcaklığı** 50 °C. Aynı saf maddenin erime sıcaklığı da 50 °C’dir. İkisi eşittir."
+    },
+    {
+     "yaz": "Donarken sıcaklık sabit ama madde ısı **vermeyi sürdürür**. Düzlük “ısı alışverişi yok” demek değildir."
+    }
+   ],
+   "soru": {
+    "kok": "Sıvı soğurken sıcaklığı 30 °C’de bir süre sabit kaldı, sonra düştü. Erime sıcaklığı kaçtır?",
+    "sik": [
+     "60 °C",
+     "30 °C",
+     "Bulunamaz"
+    ],
+    "dogru": 1,
+    "neden": [
+     "İkiyle çarpmaya gerek yok. Donma ve erime aynı sıcaklıkta olur.",
+     null,
+     "Donma sıcaklığını biliyoruz; erime sıcaklığı da ona eşittir."
+    ],
+    "evet": "Evet: donma ve erime sıcaklığı eşittir."
+   },
+   "yine": [
+    {
+     "yaz": "Aynı kapıdan girip çıkmak gibi. Katı olurken de sıvı olurken de kapı aynı sıcaklıktadır; yalnız yürüdüğün yön değişir."
+    }
+   ],
+   "soru2": {
+    "kok": "Su 0 °C’de donarken ısı bakımından ne yapar?",
+    "sik": [
+     "Çevreye ısı verir",
+     "Çevreden ısı alır",
+     "Isı alıp vermez"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Isı alarak olan erimedir. Donma onun tersi.",
+     "Sıcaklık sabit ama donma sürüyor; bunun için ısı kaybetmesi gerekir."
+    ],
+    "evet": "Evet: donarken ısı verir, sıcaklık sabittir."
+   }
+  },
+  {
+   "bolum": "Grafik okumak",
+   "baslik": "İki çizgiyi karşılaştırmak",
+   "adim": [
+    {
+     "yaz": "Sınavda çoğu kez aynı grafikte iki çizgi olur. Önce neyin **aynı** olduğunu oku: kütle mi, madde mi?"
+    },
+    {
+     "yaz": "Burada madde aynı, ısıtıcılar özdeş. 1. örnek 100 g, 2. örnek 200 g.",
+     "sekil": "<svg viewBox='0 0 320 206'><text class='c-yazi' x='6' y='14' font-size='12' text-anchor='start'>sıcaklık (°C)</text><text class='c-yazi' x='314' y='202' font-size='12' text-anchor='end'>zaman (dk)</text><line class='c-ince' x1='48' y1='168' x2='298' y2='168'/><text class='c-yazi' x='42' y='172' font-size='12' text-anchor='end'>0</text><line class='c-ince' x1='48' y1='133' x2='298' y2='133'/><text class='c-yazi' x='42' y='137' font-size='12' text-anchor='end'>20</text><line class='c-ince' x1='48' y1='98' x2='298' y2='98'/><text class='c-yazi' x='42' y='102' font-size='12' text-anchor='end'>40</text><line class='c-ince' x1='48' y1='63' x2='298' y2='63'/><text class='c-yazi' x='42' y='67' font-size='12' text-anchor='end'>60</text><line class='c-ince' x1='48' y1='28' x2='298' y2='28'/><text class='c-yazi' x='42' y='32' font-size='12' text-anchor='end'>80</text><line class='c-cizgi' x1='48' y1='168' x2='48' y2='172'/><text class='c-yazi' x='48' y='186' font-size='12' text-anchor='middle'>0</text><line class='c-cizgi' x1='89.6667' y1='168' x2='89.6667' y2='172'/><text class='c-yazi' x='89.6667' y='186' font-size='12' text-anchor='middle'>2</text><line class='c-cizgi' x1='131.333' y1='168' x2='131.333' y2='172'/><text class='c-yazi' x='131.333' y='186' font-size='12' text-anchor='middle'>4</text><line class='c-cizgi' x1='152.167' y1='168' x2='152.167' y2='172'/><text class='c-yazi' x='152.167' y='186' font-size='12' text-anchor='middle'>5</text><line class='c-cizgi' x1='256.333' y1='168' x2='256.333' y2='172'/><text class='c-yazi' x='256.333' y='186' font-size='12' text-anchor='middle'>10</text><line class='c-cizgi' x1='298' y1='168' x2='298' y2='172'/><text class='c-yazi' x='298' y='186' font-size='12' text-anchor='middle'>12</text><line class='c-cizgi' x1='48' y1='22' x2='48' y2='168'/><line class='c-cizgi' x1='48' y1='168' x2='304' y2='168'/><polyline class='c-vurgu' points='48,133 89.6667,63 152.167,63 173,28'/><polyline class='c-cizgi' points='48,133 131.333,63 256.333,63 298,28'/><text class='c-yazi' x='152.167' y='36.75' font-size='13' text-anchor='middle'>1</text><text class='c-yazi' x='262.583' y='36.75' font-size='13' text-anchor='middle'>2</text></svg>"
+    },
+    {
+     "yaz": "Karşılaştıralım.",
+     "satir": [
+      "erime sıcaklığı: ikisi de 60 °C, madde aynı",
+      "60 °C’ye varış: 2 dk ve 4 dk",
+      "düzlük: 3 dk ve 6 dk, 200 g iki kat sürdü"
+     ]
+    },
+    {
+     "yaz": "Demek ki kütle artınca düzlük **uzar** ama **yükselmez**."
+    },
+    {
+     "yaz": "Madde farklı, kütle eşit olsaydı ne olurdu? Dik çıkan çizginin öz ısısı **küçük**, yatık çıkanın öz ısısı **büyük** olurdu."
+    }
+   ],
+   "soru": {
+    "kok": "Aynı katının 50 g ve 150 g’lık örnekleri özdeş ısıtıcılarda ısıtılıyor. Hangisi iki örnekte aynıdır?",
+    "sik": [
+     "Erime süresi",
+     "Erirken alınan ısı",
+     "Erime sıcaklığı"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Çok olan daha uzun sürede erir; süre aynı olmaz.",
+     "Üç kat kütle üç kat ısı ister. Kütleye bağlı olmayanı ara.",
+     null
+    ],
+    "evet": "Evet: erime sıcaklığı kütleye bağlı değildir."
+   },
+   "yine": [
+    {
+     "yaz": "Kütleyi iki katına çıkar, bak ne değişir.",
+     "satir": [
+      "erime sıcaklığı: aynı",
+      "öz ısı: aynı",
+      "gereken toplam ısı: iki kat",
+      "özdeş ısıtıcıda geçen süre: iki kat"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Eşit kütleli iki sıvıdan özdeş ısıtıcıda K 5 dakikada 40 °C, L 20 °C ısınıyor. Öz ısısı büyük olan hangisi?",
+    "sik": [
+     "K",
+     "Eşittir",
+     "L"
+    ],
+    "dogru": 2,
+    "neden": [
+     "K daha çabuk ısındı; bu küçük öz ısı demektir.",
+     "Eşit olsaydı aynı sürede aynı kadar ısınırlardı.",
+     null
+    ],
+    "evet": "Evet: zor ısınan L’nin öz ısısı büyüktür."
+   }
+  },
+  {
+   "bolum": "Son adımlar",
+   "baslik": "Türkiye’de kimya endüstrisi",
+   "adim": [
+    {
+     "yaz": "Sabun, boya, gübre, ilaç, deterjan, plastik… Bunları üreten fabrikaların hepsine birden **kimya endüstrisi** denir. Endüstri “sanayi” demektir."
+    },
+    {
+     "yaz": "Bir ürünü yapmak için başta gereken maddeye **ham madde** denir. Ekmeğin ham maddesi un, plastiğin çoğunlukla petroldür."
+    },
+    {
+     "yaz": "Yurt dışından mal almaya **ithalat**, yurt dışına mal satmaya **ihracat** denir.",
+     "sekil": "<svg viewBox='0 0 320 100'><rect class='c-dolu3' x='110' y='30' width='100' height='40' rx='5'/><text class='c-yazi' x='160' y='55' font-size='14' text-anchor='middle'>Türkiye</text><line class='c-cizgi' x1='10' y1='50' x2='102' y2='50'/><polyline class='c-cizgi' points='95.9,46.6 102,50 95.9,53.4'/><line class='c-cizgi' x1='218' y1='50' x2='310' y2='50'/><polyline class='c-cizgi' points='303.9,46.6 310,50 303.9,53.4'/><text class='c-yazi' x='56' y='40' font-size='13' text-anchor='middle'>ithalat</text><text class='c-yazi' x='56' y='68' font-size='13' text-anchor='middle'>alırız</text><text class='c-yazi' x='264' y='40' font-size='13' text-anchor='middle'>ihracat</text><text class='c-yazi' x='264' y='68' font-size='13' text-anchor='middle'>satarız</text></svg>"
+    },
+    {
+     "yaz": "Türkiye’nin kimya endüstrisi birçok ürün üretip satar. Yine de ham maddenin önemli bölümü dışarıdan gelir; kimyasal ürünlerde **ithalat ihracattan fazladır**."
+    },
+    {
+     "yaz": "Bu farkı azaltmanın yolu yerli ham maddeyi değerlendirmek, araştırma yapmak ve işlenmiş ürün satmaktır. Örneğin Türkiye bor mineralleri bakımından zengindir."
+    },
+    {
+     "yaz": "Bu alanda kimyager, kimya mühendisi, kimya teknisyeni gibi meslekler çalışır."
+    }
+   ],
+   "soru": {
+    "kok": "Bir boya fabrikası, ham maddesini yurt dışından alıyor. Bu işe ne denir?",
+    "sik": [
+     "İhracat",
+     "İthalat",
+     "Ham madde"
+    ],
+    "dogru": 1,
+    "neden": [
+     "İhracat yurt dışına satmaktır. Burada satın alma var.",
+     null,
+     "Ham madde alınan şeyin adıdır; soruda yapılan iş soruluyor."
+    ],
+    "evet": "Evet: dışarıdan almak ithalattır."
+   },
+   "yine": [
+    {
+     "yaz": "“İhraç” ile “hariç” sözcükleri akrabadır; ikisi de **dışarıyı** anlatır. Öyleyse ihracat dışarı satmak, ithalat içeri almaktır."
+    }
+   ],
+   "soru2": {
+    "kok": "Kimya endüstrisinde dışa bağımlılığı azaltan adım hangisidir?",
+    "sik": [
+     "Yerli ham maddeyi işleyip ürüne dönüştürmek",
+     "Bütün ham maddeyi dışarıdan almak",
+     "Araştırma çalışmalarını bırakmak"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Bu, dışa bağımlılığı artırır.",
+     "Araştırma olmadan yeni ürün geliştirilemez."
+    ],
+    "evet": "Evet: yerli üretim dışarıdan alımı azaltır."
+   }
+  },
+  {
+   "bolum": "Son adımlar",
+   "baslik": "Hepsi birlikte: soruya nereden başlarım?",
+   "adim": [
+    {
+     "yaz": "Önce **neler eşit**, ona bak: kütle mi, madde mi, süre mi? Sonra **ne farklı**, onu bul. Farklı olan şey sonucun nedenidir."
+    },
+    {
+     "yaz": "Bir örnek: kütleleri eşit K ve L katıları özdeş ısıtıcılarla ısıtılıyor.",
+     "sekil": "<svg viewBox='0 0 320 206'><text class='c-yazi' x='6' y='14' font-size='12' text-anchor='start'>sıcaklık (°C)</text><text class='c-yazi' x='314' y='202' font-size='12' text-anchor='end'>zaman (dk)</text><line class='c-ince' x1='48' y1='168' x2='298' y2='168'/><text class='c-yazi' x='42' y='172' font-size='12' text-anchor='end'>0</text><line class='c-ince' x1='48' y1='133' x2='298' y2='133'/><text class='c-yazi' x='42' y='137' font-size='12' text-anchor='end'>20</text><line class='c-ince' x1='48' y1='98' x2='298' y2='98'/><text class='c-yazi' x='42' y='102' font-size='12' text-anchor='end'>40</text><line class='c-ince' x1='48' y1='63' x2='298' y2='63'/><text class='c-yazi' x='42' y='67' font-size='12' text-anchor='end'>60</text><line class='c-ince' x1='48' y1='28' x2='298' y2='28'/><text class='c-yazi' x='42' y='32' font-size='12' text-anchor='end'>80</text><line class='c-cizgi' x1='48' y1='168' x2='48' y2='172'/><text class='c-yazi' x='48' y='186' font-size='12' text-anchor='middle'>0</text><line class='c-cizgi' x1='89.6667' y1='168' x2='89.6667' y2='172'/><text class='c-yazi' x='89.6667' y='186' font-size='12' text-anchor='middle'>2</text><line class='c-cizgi' x1='131.333' y1='168' x2='131.333' y2='172'/><text class='c-yazi' x='131.333' y='186' font-size='12' text-anchor='middle'>4</text><line class='c-cizgi' x1='173' y1='168' x2='173' y2='172'/><text class='c-yazi' x='173' y='186' font-size='12' text-anchor='middle'>6</text><line class='c-cizgi' x1='214.667' y1='168' x2='214.667' y2='172'/><text class='c-yazi' x='214.667' y='186' font-size='12' text-anchor='middle'>8</text><line class='c-cizgi' x1='298' y1='168' x2='298' y2='172'/><text class='c-yazi' x='298' y='186' font-size='12' text-anchor='middle'>12</text><line class='c-cizgi' x1='48' y1='22' x2='48' y2='168'/><line class='c-cizgi' x1='48' y1='168' x2='304' y2='168'/><polyline class='c-vurgu' points='48,133 89.6667,63 214.667,63 235.5,28'/><polyline class='c-cizgi' points='48,133 131.333,98 173,98 298,45.5'/><text class='c-yazi' x='214.667' y='35' font-size='13' text-anchor='middle'>K</text><text class='c-yazi' x='277.167' y='36.75' font-size='13' text-anchor='middle'>L</text></svg>"
+    },
+    {
+     "yaz": "Erime sıcaklıklarını oku.",
+     "satir": [
+      "K’nin düzlüğü 60 °C hizasında",
+      "L’nin düzlüğü 40 °C hizasında",
+      "erime sıcaklıkları farklı: farklı maddeler"
+     ]
+    },
+    {
+     "yaz": "Erime ısılarını karşılaştır.",
+     "satir": [
+      "K’nin düzlüğü: 8 − 2 = 6 dakika",
+      "L’nin düzlüğü: 6 − 4 = 2 dakika",
+      "kütleler eşit, K daha çok ısı aldı",
+      "K’nin erime ısısı daha büyük"
+     ]
+    },
+    {
+     "yaz": "Katı hâldeki öz ısıları karşılaştır.",
+     "satir": [
+      "K: 2 dakikada 40 °C arttı",
+      "L: 4 dakikada 20 °C arttı",
+      "L zor ısındı: öz ısısı daha büyük"
+     ]
+    },
+    {
+     "yaz": "Üç soru yetti: Düzlük hangi hizada? Düzlük ne kadar uzun? Yokuş ne kadar dik?"
+    }
+   ],
+   "soru": {
+    "kok": "Eşit kütleli iki katıdan birincinin düzlüğü 3, ikincinin 9 dakika sürüyor. Isıtıcılar özdeş. Ne söylenir?",
+    "sik": [
+     "İkincinin erime sıcaklığı daha büyüktür",
+     "İkincinin erime ısısı daha büyüktür",
+     "Birinci daha çok ısı almıştır"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Erime sıcaklığını düzlüğün uzunluğu değil, hizası gösterir.",
+     null,
+     "Kısa süre, özdeş ısıtıcıda az ısı demektir."
+    ],
+    "evet": "Evet: uzun düzlük, eşit kütlede daha büyük erime ısısı."
+   },
+   "yine": [
+    {
+     "yaz": "Üç bilgiyi eşleştir.",
+     "satir": [
+      "düzlüğün hizası: erime sıcaklığı",
+      "düzlüğün uzunluğu: erirken alınan ısı",
+      "yokuşun dikliği: öz ısı (dikse küçük)"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Eşit kütleli iki sıvının çizgilerinden biri daha dik çıkıyor. Isıtıcılar özdeş. Dik çizgi neyi gösterir?",
+    "sik": [
+     "Öz ısının küçük olduğunu",
+     "Öz ısının büyük olduğunu",
+     "Kütlenin büyük olduğunu"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Dik çizgi çabuk ısınma demek; büyük öz ısı yavaşlatırdı.",
+     "Kütleler eşit verilmiş; fark maddenin cinsinden geliyor."
+    ],
+    "evet": "Evet: çabuk ısınan sıvının öz ısısı küçüktür."
+   }
+  }
+ ]
+}

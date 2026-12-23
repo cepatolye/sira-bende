@@ -1,0 +1,938 @@
+{
+ "konu": "dongu",
+ "parca": [
+  {
+   "bolum": "Su döngüsü",
+   "baslik": "Dünya’ya yeni su gelmiyor",
+   "adim": [
+    {
+     "yaz": "Bugün içtiğin su, belki yıllar önce bir gölde, bir bulutta, bir ağacın yaprağındaydı. Dünya aynı suyu tekrar tekrar kullanır."
+    },
+    {
+     "yaz": "Bir maddenin canlılar, hava, su ve toprak arasında dolaşıp yeniden kullanılmasına **madde döngüsü** denir. “Döngü” dönüp başa gelmek demektir."
+    },
+    {
+     "yaz": "Döngü olmasaydı bitkilerin aldığı maddeler bir gün **biterdi**. Yaşam bu dolaşım sayesinde sürer.",
+     "sekil": "<svg viewBox='0 0 320 128'><rect class='c-dolu' x='120' y='7' width='80' height='30' rx='5'/><text class='c-yazi' x='160' y='27' font-size='13' text-anchor='middle'>hava</text><rect class='c-dolu3' x='222' y='49' width='80' height='30' rx='5'/><text class='c-yazi' x='262' y='69' font-size='13' text-anchor='middle'>canlılar</text><rect class='c-dolu2' x='110' y='91' width='100' height='30' rx='5'/><text class='c-yazi' x='160' y='111' font-size='13' text-anchor='middle'>toprak ve su</text><rect class='c-dolu' x='14' y='44' width='88' height='40' rx='5'/><text class='c-yazi' x='58' y='61.5' font-size='13' text-anchor='middle'>yeniden</text><text class='c-yazi' x='58' y='76.5' font-size='13' text-anchor='middle'>kullanım</text><line class='c-cizgi' x1='204' y1='26' x2='246' y2='46'/><polyline class='c-cizgi' points='241.9,40.3 246,46 239.0,46.4'/><line class='c-cizgi' x1='246' y1='82' x2='214' y2='98'/><polyline class='c-cizgi' points='221.0,98.3 214,98 218.0,92.3'/><line class='c-cizgi' x1='106' y1='98' x2='74' y2='87'/><polyline class='c-cizgi' points='78.7,92.2 74,87 80.9,85.8'/><line class='c-cizgi' x1='74' y1='41' x2='116' y2='26'/><polyline class='c-cizgi' points='109.1,24.9 116,26 111.3,31.2'/></svg>"
+    },
+    {
+     "yaz": "Sekizinci sınıfta dört döngü var.",
+     "satir": [
+      "su döngüsü",
+      "karbon döngüsü",
+      "oksijen döngüsü",
+      "azot döngüsü"
+     ]
+    },
+    {
+     "yaz": "Enerji ise farklıdır: canlılar arasında tek yönde akar, başa dönmez. **Madde döner, enerji akar.**"
+    }
+   ],
+   "soru": {
+    "kok": "Madde döngüsü ne demektir?",
+    "sik": [
+     "Maddelerin kullanılıp yok olması",
+     "Maddelerin doğada dolaşıp yeniden kullanılması",
+     "Her yıl uzaydan yeni madde gelmesi"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Madde yok olmaz; başka bir yere, başka bir hâle geçer.",
+     null,
+     "Canlıların kullandığı madde Dünya’da dolaşır."
+    ],
+    "evet": "Evet: aynı maddeler tekrar tekrar kullanılır."
+   },
+   "yine": [
+    {
+     "yaz": "Mahallede elden ele dolaşan bir kitap düşün. Kitap bitmez; biri okur, ötekine verir. Madde de doğada böyle elden ele dolaşır."
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisi doğada döngüye katılır?",
+    "sik": [
+     "Su",
+     "Güneş’ten gelen enerji",
+     "Hiçbir madde"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Enerji canlılar arasında tek yönde akar, başa dönmez.",
+     "Su, karbon, oksijen ve azot dolaşır."
+    ],
+    "evet": "Evet: su dolaşır, yeniden kullanılır."
+   }
+  },
+  {
+   "bolum": "Su döngüsü",
+   "baslik": "Su nasıl yükselir, nasıl iner?",
+   "adim": [
+    {
+     "yaz": "Çamaşır ipte kurur: su nereye gitti? Isı alıp **buharlaştı**, havaya karıştı. Denizler, göller de Güneş’le buharlaşır."
+    },
+    {
+     "yaz": "Bitkiler de yapraklarından su buharı verir. Buna **terleme** denir. İnsan ve hayvanlar da solunum ve terlemeyle su buharı verir."
+    },
+    {
+     "yaz": "Yükselen buhar soğur, küçük su damlacıklarına döner. Bu **yoğuşmadır**. Bulutlar böyle oluşur."
+    },
+    {
+     "yaz": "Damlalar büyüyünce yağmur, kar, dolu olarak düşer. Bunların hepsine **yağış** denir.",
+     "sekil": "<svg viewBox='0 0 320 200'><rect class='c-dolu' x='8' y='164' width='120' height='26' rx='2'/><text class='c-yazi' x='68' y='182' font-size='13' text-anchor='middle'>deniz</text><polygon class='c-dolu3' points='128,190 128,166 312,150 312,190'/><text class='c-yazi' x='252' y='178' font-size='13' text-anchor='middle'>kara</text><path class='c-cizgi' d='M86 58 A14 14 0 0 1 90 32 A20 20 0 0 1 126 26 A16 16 0 0 1 152 38 A11 11 0 0 1 154 58 Z'/><path class='c-cizgi' d='M202 58 A14 14 0 0 1 206 32 A20 20 0 0 1 242 26 A16 16 0 0 1 268 38 A11 11 0 0 1 270 58 Z'/><line class='c-cizgi' x1='56' y1='158' x2='56' y2='82'/><polyline class='c-cizgi' points='52.6,88.1 56,82 59.4,88.1'/><text class='c-yazi' x='64' y='118' font-size='13' text-anchor='start'>buharlaşma</text><polygon class='c-dolu3' points='182,158 168,130 196,130'/><circle class='c-dolu3' cx='182' cy='118' r='18'/><line class='c-cizgi' x1='182' y1='96' x2='182' y2='72'/><polyline class='c-cizgi' points='178.6,78.1 182,72 185.4,78.1'/><text class='c-yazi' x='176' y='94' font-size='13' text-anchor='end'>terleme</text><line class='c-cizgi' x1='56' y1='72' x2='80' y2='54'/><polyline class='c-cizgi' points='73.1,55.0 80,54 77.1,60.4'/><text class='c-yazi' x='44' y='34' font-size='13' text-anchor='middle'>yoğuşma</text><line class='c-cizgi' x1='222' y1='68' x2='216' y2='128'/><polyline class='c-cizgi' points='220.0,122.2 216,128 213.3,121.6'/><line class='c-cizgi' x1='238' y1='68' x2='232' y2='128'/><polyline class='c-cizgi' points='236.0,122.2 232,128 229.3,121.6'/><line class='c-cizgi' x1='254' y1='68' x2='248' y2='128'/><polyline class='c-cizgi' points='252.0,122.2 248,128 245.3,121.6'/><text class='c-yazi' x='266' y='106' font-size='13' text-anchor='start'>yağış</text></svg>"
+    },
+    {
+     "yaz": "Düşen suyun bir bölümü akarsularla denize döner. Bir bölümü toprağa sızar, **yer altı suyu** olur. Sonra her şey yeniden başlar."
+    },
+    {
+     "yaz": "Isıyı hatırlayalım.",
+     "satir": [
+      "buharlaşma: su ısı alır",
+      "yoğuşma: su buharı ısı verir"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Bulutların oluşmasını sağlayan olay hangisidir?",
+    "sik": [
+     "Buharlaşma",
+     "Yağış",
+     "Yoğuşma"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Buharlaşma suyu havaya çıkarır; bulut için buharın yeniden damlacık olması gerekir.",
+     "Yağış, bulut oluştuktan sonra gelir.",
+     null
+    ],
+    "evet": "Evet: buhar soğuyup damlacık olur."
+   },
+   "yine": [
+    {
+     "yaz": "Çaydanlığı düşün. Su ısınır, buhar çıkar. Buhar soğuk kapağa değince damla olur, damla büyüyünce düşer. Deniz çaydanlık, gökyüzü kapaktır."
+    }
+   ],
+   "soru2": {
+    "kok": "Yapraklardan havaya su buharı verilmesine ne denir?",
+    "sik": [
+     "Yoğuşma",
+     "Fotosentez",
+     "Terleme"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Yoğuşma, buharın sıvıya dönmesidir.",
+     "Fotosentez besin yapımıdır.",
+     null
+    ],
+    "evet": "Evet: bitkiler de terler."
+   }
+  },
+  {
+   "bolum": "Karbon, oksijen, azot",
+   "baslik": "Karbon: havadan bitkiye",
+   "adim": [
+    {
+     "yaz": "Ekmekte, odunda, kömürde, senin vücudunda ortak bir madde var: **karbon**. Canlıların yapısının önemli bir parçasıdır."
+    },
+    {
+     "yaz": "Karbon havada en çok **karbondioksit** gazı olarak bulunur. Kısaca CO₂ yazılır. Hayvanlar onu doğrudan kullanamaz."
+    },
+    {
+     "yaz": "Bitki kullanır: **fotosentezle** karbondioksidi alır, besin yapar. Karbon artık besindedir."
+    },
+    {
+     "yaz": "Otu koyun yer, karbon koyuna geçer. Koyunun etini, sütünü insan tüketir, karbon insana geçer.",
+     "sekil": "<svg viewBox='0 0 320 60'><rect class='c-dolu' x='5' y='9' width='62' height='30' rx='5'/><text class='c-yazi' x='36' y='29' font-size='13' text-anchor='middle'>CO₂</text><line class='c-cizgi' x1='69' y1='24' x2='86' y2='24'/><polyline class='c-cizgi' points='79.9,20.6 86,24 79.9,27.4'/><rect class='c-dolu3' x='88' y='9' width='62' height='30' rx='5'/><text class='c-yazi' x='119' y='29' font-size='13' text-anchor='middle'>bitki</text><line class='c-cizgi' x1='152' y1='24' x2='169' y2='24'/><polyline class='c-cizgi' points='162.9,20.6 169,24 162.9,27.4'/><rect class='c-dolu' x='171' y='9' width='62' height='30' rx='5'/><text class='c-yazi' x='202' y='29' font-size='13' text-anchor='middle'>koyun</text><line class='c-cizgi' x1='235' y1='24' x2='252' y2='24'/><polyline class='c-cizgi' points='245.9,20.6 252,24 245.9,27.4'/><rect class='c-dolu' x='254' y='9' width='62' height='30' rx='5'/><text class='c-yazi' x='285' y='29' font-size='13' text-anchor='middle'>insan</text></svg>"
+    },
+    {
+     "yaz": "Havadaki karbondioksidi azaltan olay:",
+     "satir": [
+      "fotosentez",
+      "ışık varken, klorofilli canlılarda",
+      "ormanlar bu yüzden önemlidir"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Havadaki karbondioksidi kullanarak azaltan olay hangisidir?",
+    "sik": [
+     "Solunum",
+     "Fotosentez",
+     "Odunun yanması"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Solunumda karbondioksit çıkar, azalmaz.",
+     null,
+     "Yanma havaya karbondioksit verir."
+    ],
+    "evet": "Evet: bitki karbondioksitten besin yapar."
+   },
+   "yine": [
+    {
+     "yaz": "Karbonu bir misafir gibi izle: önce havada, sonra yaprakta, sonra koyunda, sonra senin bardağındaki sütte."
+    }
+   ],
+   "soru2": {
+    "kok": "Karbon hayvanlara nasıl geçer?",
+    "sik": [
+     "Beslenmeyle",
+     "Havadaki karbondioksidi soluyarak",
+     "Güneş ışığıyla"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Hayvan karbondioksidi besine çeviremez; tersine onu dışarı verir.",
+     "Işık enerjidir, karbon taşımaz."
+    ],
+    "evet": "Evet: bitkiyi ya da başka hayvanı yiyerek alır."
+   }
+  },
+  {
+   "bolum": "Karbon, oksijen, azot",
+   "baslik": "Karbon: canlıdan yeniden havaya",
+   "adim": [
+    {
+     "yaz": "Karbon canlıda sonsuza kadar kalmaz. Havaya başlıca üç yoldan döner."
+    },
+    {
+     "yaz": "Birincisi **solunum**. Bitkiler de içinde, canlılar solunumla karbondioksit verir."
+    },
+    {
+     "yaz": "İkincisi **ayrıştırma**. Ölü canlıları parçalayan bakteri ve mantarlar da karbondioksit çıkarır."
+    },
+    {
+     "yaz": "Üçüncüsü **yanma**. Kömür, petrol ve doğal gaza **fosil yakıt** denir; milyonlarca yıl önce yaşamış canlılardan oluşmuştur. Yanınca içindeki karbon havaya geçer.",
+     "sekil": "<svg viewBox='0 0 320 168'><rect class='c-dolu' x='10' y='10' width='300' height='32' rx='5'/><text class='c-yazi' x='160' y='31' font-size='14' text-anchor='middle'>havadaki karbondioksit</text><rect class='c-dolu3' x='14' y='120' width='64' height='40' rx='5'/><text class='c-yazi' x='46' y='145' font-size='13' text-anchor='middle'>bitki</text><line class='c-cizgi' x1='46' y1='48' x2='46' y2='116'/><polyline class='c-cizgi' points='49.4,109.9 46,116 42.6,109.9'/><text class='c-yazi' x='52' y='78' font-size='12' text-anchor='start'>foto-</text><text class='c-yazi' x='52' y='93' font-size='12' text-anchor='start'>sentez</text><rect class='c-dolu' x='90' y='120' width='64' height='40' rx='5'/><text class='c-yazi' x='122' y='145' font-size='13' text-anchor='middle'>canlılar</text><line class='c-cizgi' x1='122' y1='116' x2='122' y2='48'/><polyline class='c-cizgi' points='118.6,54.1 122,48 125.4,54.1'/><text class='c-yazi' x='128' y='78' font-size='12' text-anchor='start'>solunum</text><rect class='c-dolu2' x='166' y='120' width='64' height='40' rx='5'/><text class='c-yazi' x='198' y='137.5' font-size='13' text-anchor='middle'>ölü</text><text class='c-yazi' x='198' y='152.5' font-size='13' text-anchor='middle'>canlılar</text><line class='c-cizgi' x1='198' y1='116' x2='198' y2='48'/><polyline class='c-cizgi' points='194.6,54.1 198,48 201.4,54.1'/><text class='c-yazi' x='204' y='78' font-size='12' text-anchor='start'>ayrış-</text><text class='c-yazi' x='204' y='93' font-size='12' text-anchor='start'>tırma</text><rect class='c-dolu2' x='242' y='120' width='64' height='40' rx='5'/><text class='c-yazi' x='274' y='137.5' font-size='13' text-anchor='middle'>odun,</text><text class='c-yazi' x='274' y='152.5' font-size='13' text-anchor='middle'>kömür</text><line class='c-cizgi' x1='274' y1='116' x2='274' y2='48'/><polyline class='c-cizgi' points='270.6,54.1 274,48 277.4,54.1'/><text class='c-yazi' x='280' y='78' font-size='12' text-anchor='start'>yanma</text></svg>"
+    },
+    {
+     "yaz": "Okları sayalım.",
+     "satir": [
+      "havadan alan: 1 yol, fotosentez",
+      "havaya veren: 3 yol",
+      "solunum, ayrıştırma, yanma"
+     ]
+    },
+    {
+     "yaz": "İnsan çok yakıt yakar ve ormanları azaltırsa **verilen artar, alınan azalır**. Havadaki karbondioksit çoğalır."
+    }
+   ],
+   "soru": {
+    "kok": "Hangisi havadaki karbondioksidi artırır?",
+    "sik": [
+     "Fidan dikilmesi",
+     "Kömür yakılması",
+     "Ormanların korunması"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Fidan büyürken karbondioksit alır.",
+     null,
+     "Ormanlar fotosentezle karbondioksit kullanır."
+    ],
+    "evet": "Evet: yanan yakıtın karbonu havaya geçer."
+   },
+   "yine": [
+    {
+     "yaz": "Bir havuz düşün: üç musluk dolduruyor, bir gider boşaltıyor. Muslukları açar, gideri daraltırsan havuz taşar. Musluklar yakıt, gider ormandır."
+    }
+   ],
+   "soru2": {
+    "kok": "Düşen yapraklar çürürken karbon döngüsüne nasıl katkı olur?",
+    "sik": [
+     "Ayrıştırıcılar karbondioksit çıkarır",
+     "Yapraklar fotosentez yapmayı sürdürür",
+     "Karbon toprakta yok olur"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Ölmüş yaprak fotosentez yapmaz.",
+     "Madde yok olmaz; bir bölümü havaya döner."
+    ],
+    "evet": "Evet: karbon yeniden havaya geçer."
+   }
+  },
+  {
+   "bolum": "Karbon, oksijen, azot",
+   "baslik": "Oksijen döngüsü",
+   "adim": [
+    {
+     "yaz": "Her nefeste oksijen alıyorsun. Milyarlarca canlı da alıyor. Neden bitmiyor?"
+    },
+    {
+     "yaz": "Çünkü üreticiler **fotosentezle** havaya oksijen verir. Suda yaşayan küçük su yosunlarının payı da çok büyüktür."
+    },
+    {
+     "yaz": "Oksijeni kullanan olaylar: **oksijenli solunum** ve **yanma**. Ateşin yanması için de oksijen gerekir.",
+     "sekil": "<svg viewBox='0 0 320 118'><rect class='c-dolu' x='80' y='8' width='160' height='30' rx='5'/><text class='c-yazi' x='160' y='28' font-size='14' text-anchor='middle'>havadaki oksijen</text><rect class='c-dolu3' x='25' y='79' width='90' height='30' rx='5'/><text class='c-yazi' x='70' y='99' font-size='13' text-anchor='middle'>fotosentez</text><rect class='c-dolu' x='132' y='79' width='80' height='30' rx='5'/><text class='c-yazi' x='172' y='99' font-size='13' text-anchor='middle'>solunum</text><rect class='c-dolu2' x='231' y='79' width='74' height='30' rx='5'/><text class='c-yazi' x='268' y='99' font-size='13' text-anchor='middle'>yanma</text><line class='c-cizgi' x1='84' y1='76' x2='110' y2='44'/><polyline class='c-cizgi' points='103.5,46.7 110,44 108.7,50.9'/><line class='c-cizgi' x1='168' y1='44' x2='172' y2='74'/><polyline class='c-cizgi' points='174.5,67.5 172,74 167.9,68.4'/><line class='c-cizgi' x1='214' y1='44' x2='254' y2='74'/><polyline class='c-cizgi' points='251.1,67.6 254,74 247.1,73.0'/></svg>"
+    },
+    {
+     "yaz": "Karbondioksitle yan yana koyalım.",
+     "satir": [
+      "fotosentez: CO₂ alır, oksijen verir",
+      "solunum: oksijen alır, CO₂ verir",
+      "yanma: oksijen alır, CO₂ verir"
+     ]
+    },
+    {
+     "yaz": "Demek ki karbon ve oksijen döngüleri birbirine **bağlıdır**. Birini bozan, ötekini de etkiler."
+    }
+   ],
+   "soru": {
+    "kok": "Atmosfere oksijen kazandıran olay hangisidir?",
+    "sik": [
+     "Yanma",
+     "Oksijenli solunum",
+     "Fotosentez"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Yanma oksijen kullanır.",
+     "Adında oksijen var ama onu kullanır.",
+     null
+    ],
+    "evet": "Evet: oksijenin kaynağı üreticilerdir."
+   },
+   "yine": [
+    {
+     "yaz": "Mumun üstüne bardak kapatırsan söner; içerideki oksijen azalır, yanma süremez. Yanma oksijen harcar."
+    }
+   ],
+   "soru2": {
+    "kok": "Yanma sırasında hangi gaz kullanılır?",
+    "sik": [
+     "Karbondioksit",
+     "Azot",
+     "Oksijen"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Karbondioksit yanma sonunda oluşur.",
+     "Havada çoktur ama yakıtın yanması için gereken oksijendir.",
+     null
+    ],
+    "evet": "Evet: yanma için oksijen gerekir."
+   }
+  },
+  {
+   "bolum": "Karbon, oksijen, azot",
+   "baslik": "Azot: havada çok, alması zor",
+   "adim": [
+    {
+     "yaz": "Havanın yaklaşık **%78’i azottur**. Yani 100 kutu havanın 78’i azot, 21’i oksijen, kalan 1’i öteki gazlar.",
+     "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='30' y='6' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='26.5' font-size='14' text-anchor='middle'>gaz</text><rect class='c-dolu' x='160' y='6' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='26.5' font-size='14' text-anchor='middle'>havadaki payı</text><rect class='c-cizgi' x='30' y='36' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='56.5' font-size='14' text-anchor='middle'>azot</text><rect class='c-cizgi' x='160' y='36' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='56.5' font-size='14' text-anchor='middle'>%78</text><rect class='c-cizgi' x='30' y='66' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='86.5' font-size='14' text-anchor='middle'>oksijen</text><rect class='c-cizgi' x='160' y='66' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='86.5' font-size='14' text-anchor='middle'>%21</text><rect class='c-cizgi' x='30' y='96' width='130' height='30' rx='0'/><text class='c-yazi' x='95' y='116.5' font-size='14' text-anchor='middle'>öteki gazlar</text><rect class='c-cizgi' x='160' y='96' width='130' height='30' rx='0'/><text class='c-yazi' x='225' y='116.5' font-size='14' text-anchor='middle'>%1</text></svg>"
+    },
+    {
+     "yaz": "Canlılar **protein** yapmak için azota ihtiyaç duyar. Kas, saç, tırnak protein içerir."
+    },
+    {
+     "yaz": "Ama bitkiler ve hayvanlar havadaki azotu **doğrudan kullanamaz**. Nefesle girer, aynen çıkar."
+    },
+    {
+     "yaz": "Azot önce toprağa, bitkinin alabileceği bir hâle geçmelidir. Bunu iki şey yapar: **yıldırım ve şimşek** ile **azot bağlayan bakteriler**."
+    },
+    {
+     "yaz": "Bu bakterilerin bir bölümü fasulye, nohut, mercimek, yonca gibi **baklagillerin köklerinde** yaşar."
+    },
+    {
+     "yaz": "Sırayı yazalım.",
+     "satir": [
+      "havadaki azot",
+      "yıldırım ya da bakteri bağlar",
+      "topraktaki azotlu maddeler",
+      "bitki kökleriyle alır"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Bitkiler ihtiyaç duydukları azotu nereden alır?",
+    "sik": [
+     "Havadan, yapraklarıyla",
+     "Topraktan, kökleriyle",
+     "Güneş ışığından"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Havada çok azot var ama bitki onu doğrudan kullanamaz.",
+     null,
+     "Işık enerjidir; içinde azot yoktur."
+    ],
+    "evet": "Evet: topraktaki azotlu maddeleri kökleri alır."
+   },
+   "yine": [
+    {
+     "yaz": "Havadaki azot kilitli bir sandık gibidir. Anahtar yıldırımda ve bazı bakterilerde. Sandık açılınca bitki içindekini alabilir."
+    }
+   ],
+   "soru2": {
+    "kok": "Havadaki gazların en çoğu hangisidir?",
+    "sik": [
+     "Azot",
+     "Oksijen",
+     "Karbondioksit"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Oksijen yaklaşık %21’dir.",
+     "Karbondioksit %1’den bile azdır."
+    ],
+    "evet": "Evet: yaklaşık %78’i azottur."
+   }
+  },
+  {
+   "bolum": "Karbon, oksijen, azot",
+   "baslik": "Azot: toprağa ve havaya dönüş",
+   "adim": [
+    {
+     "yaz": "Bitki azotla protein yapar. Hayvan bitkiyi yer, azot hayvana geçer. İnsan da ikisinden alır."
+    },
+    {
+     "yaz": "Canlılar ölünce ya da dışkı bırakınca **ayrıştırıcılar** devreye girer. Azotlu maddeleri toprağa geri kazandırır."
+    },
+    {
+     "yaz": "Topraktaki başka bazı bakteriler de azotlu maddeleri **azot gazına** çevirip havaya verir. Döngü kapanır.",
+     "sekil": "<svg viewBox='0 0 320 212'><rect class='c-dolu' x='10' y='8' width='300' height='30' rx='5'/><text class='c-yazi' x='160' y='28' font-size='14' text-anchor='middle'>havadaki azot</text><rect class='c-dolu2' x='6' y='168' width='120' height='40' rx='5'/><text class='c-yazi' x='66' y='185.5' font-size='13' text-anchor='middle'>topraktaki</text><text class='c-yazi' x='66' y='200.5' font-size='13' text-anchor='middle'>azotlu maddeler</text><rect class='c-dolu3' x='74' y='93' width='60' height='30' rx='5'/><text class='c-yazi' x='104' y='113' font-size='13' text-anchor='middle'>bitki</text><rect class='c-dolu' x='177' y='93' width='70' height='30' rx='5'/><text class='c-yazi' x='212' y='113' font-size='13' text-anchor='middle'>hayvan</text><rect class='c-dolu' x='194' y='173' width='84' height='30' rx='5'/><text class='c-yazi' x='236' y='193' font-size='13' text-anchor='middle'>ayrıştırıcı</text><line class='c-cizgi' x1='16' y1='42' x2='16' y2='164'/><polyline class='c-cizgi' points='19.4,157.9 16,164 12.6,157.9'/><text class='c-yazi' x='21' y='74' font-size='13' text-anchor='start'>1</text><line class='c-cizgi' x1='104' y1='166' x2='104' y2='126'/><polyline class='c-cizgi' points='100.6,132.1 104,126 107.4,132.1'/><text class='c-yazi' x='111' y='150' font-size='13' text-anchor='start'>2</text><line class='c-cizgi' x1='136' y1='108' x2='175' y2='108'/><polyline class='c-cizgi' points='168.9,104.6 175,108 168.9,111.4'/><text class='c-yazi' x='155' y='100' font-size='13' text-anchor='middle'>3</text><line class='c-cizgi' x1='218' y1='126' x2='232' y2='170'/><polyline class='c-cizgi' points='233.3,163.1 232,170 226.9,165.2'/><text class='c-yazi' x='234' y='146' font-size='13' text-anchor='start'>4</text><line class='c-cizgi' x1='192' y1='188' x2='130' y2='188'/><polyline class='c-cizgi' points='136.1,191.4 130,188 136.1,184.6'/><line class='c-cizgi' x1='48' y1='166' x2='48' y2='42'/><polyline class='c-cizgi' points='44.6,48.1 48,42 51.4,48.1'/><text class='c-yazi' x='54' y='74' font-size='13' text-anchor='start'>5</text></svg>"
+    },
+    {
+     "yaz": "Şekildeki okları okuyalım.",
+     "satir": [
+      "1: yıldırım ve bakteriler azotu toprağa bağlar",
+      "2: bitki kökleriyle alır",
+      "3: hayvan bitkiyi yer",
+      "4: ölü canlılar, atıklar ayrıştırılır",
+      "5: bazı bakteriler azotu havaya verir"
+     ]
+    },
+    {
+     "yaz": "Çiftçi bir yıl buğday, ertesi yıl nohut eker. Nohut köklerindeki bakteriler toprağı azotça **zenginleştirir**; daha az yapay gübre gerekir."
+    }
+   ],
+   "soru": {
+    "kok": "Ölü canlılardaki azotun toprağa dönmesini kim sağlar?",
+    "sik": [
+     "Otçullar",
+     "Ayrıştırıcılar",
+     "Yıldırımlar"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Otçullar canlı bitki yer; ölüleri parçalayan başka bir gruptur.",
+     null,
+     "Yıldırım havadaki azotu bağlar."
+    ],
+    "evet": "Evet: bakteriler ve mantarlar parçalar."
+   },
+   "yine": [
+    {
+     "yaz": "Kim ne yapıyor?",
+     "satir": [
+      "baklagil kökündeki bakteri: havadan toprağa",
+      "ayrıştırıcı: ölü canlıdan toprağa",
+      "başka bazı bakteriler: topraktan havaya"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Tarlaya buğdaydan sonra mercimek ekmek neden yararlıdır?",
+    "sik": [
+     "Kökündeki bakteriler toprağa azot bağlar",
+     "Mercimek toprağa hiç dokunmadan büyür",
+     "Mercimek havadaki azotu bitirir"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Mercimeğin de kökü topraktadır; yararı o köklerdedir.",
+     "Havada çok azot var; bitmez. Yarar toprakta."
+    ],
+    "evet": "Evet: toprak azotça zenginleşir."
+   }
+  },
+  {
+   "bolum": "Atmosfer ve iklim",
+   "baslik": "Ozon tabakası: gökteki güneş gözlüğü",
+   "adim": [
+    {
+     "yaz": "Güneş’ten yalnız ışık ve ısı gelmez. Gözle görmediğimiz **mor ötesi** (ultraviyole, kısaca UV) ışınlar da gelir."
+    },
+    {
+     "yaz": "Mor ötesi ışınların fazlası zararlıdır: cilt kanserine, göz hastalıklarına yol açabilir, bitkilere zarar verebilir."
+    },
+    {
+     "yaz": "Atmosferin üst kısmında **ozon** gazının çok bulunduğu bir bölge vardır: **ozon tabakası**. Zararlı ışınların büyük bölümünü tutar.",
+     "sekil": "<svg viewBox='0 0 320 136'><circle class='c-dolu2' cx='38' cy='30' r='25'/><text class='c-yazi' x='38' y='34' font-size='12' text-anchor='middle'>Güneş</text><path class='c-vurgu' d='M60 78 Q180 40 306 78'/><text class='c-yazi' x='236' y='46' font-size='13' text-anchor='middle'>ozon tabakası</text><path class='c-dolu3' d='M50 130 Q180 92 312 130 Z'/><text class='c-yazi' x='182' y='124' font-size='13' text-anchor='middle'>Dünya</text><line class='c-cizgi' x1='63' y1='41' x2='130' y2='60'/><polyline class='c-cizgi' points='125.0,55.1 130,60 123.2,61.6'/><line class='c-cizgi' x1='142' y1='66' x2='158' y2='104'/><polyline class='c-cizgi' points='158.7,97.0 158,104 152.5,99.6'/><text class='c-yazi' x='82' y='20' font-size='12' text-anchor='start'>zararlı UV: çoğu tutulur</text><text class='c-yazi' x='160' y='88' font-size='12' text-anchor='start'>azı geçer</text></svg>"
+    },
+    {
+     "yaz": "Bazı sprey ve eski soğutucularda kullanılmış **CFC** gibi gazlar (kloroflorokarbon) ozonu parçalar. Tabaka **incelir**, zararlı ışın daha çok gelir."
+    },
+    {
+     "yaz": "Ülkeler anlaşıp bu gazları büyük ölçüde bıraktı. Ozon tabakası yavaş yavaş toparlanıyor. Ortak karar işe yarar."
+    },
+    {
+     "yaz": "Tek cümlede:",
+     "satir": [
+      "ozon tabakası: zararlı ışını süzer",
+      "incelirse: zararlı ışın artar",
+      "bu, Dünya’nın ısınmasından ayrı bir konudur"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Ozon tabakasının yararı nedir?",
+    "sik": [
+     "Yeryüzüne yağmur yağdırır",
+     "Fotosentez için oksijen üretir",
+     "Zararlı mor ötesi ışınların çoğunu tutar"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Yağış su döngüsünün işidir, daha alçakta olur.",
+     "Fotosentezi canlılar yapar.",
+     null
+    ],
+    "evet": "Evet: canlıları zararlı ışından korur."
+   },
+   "yine": [
+    {
+     "yaz": "Güneş gözlüğünün camı incelip delinirse göze zararlı ışın girer. Ozon tabakası Dünya’nın gözlük camı gibidir."
+    }
+   ],
+   "soru2": {
+    "kok": "Ozon tabakasını hangisi inceltir?",
+    "sik": [
+     "Su buharı",
+     "Ağaç dikmek",
+     "CFC gazları"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Su buharı doğal olarak bulunur; ozonu inceltmesiyle bilinen gaz değildir.",
+     "Ağaç dikmek ozona zarar vermez.",
+     null
+    ],
+    "evet": "Evet: CFC gazları ozonu parçalar."
+   }
+  },
+  {
+   "bolum": "Atmosfer ve iklim",
+   "baslik": "Sera etkisi: Dünya’nın yorganı",
+   "adim": [
+    {
+     "yaz": "Seranın camı ışığı içeri alır, ısının kaçmasını zorlaştırır. Bu yüzden içerisi dışarıdan sıcaktır. Güneşte kalan araba da öyle."
+    },
+    {
+     "yaz": "Dünya’nın camı yoktur ama gazları vardır. Güneş yeryüzünü ısıtır, yeryüzü ısı yayar. Bazı gazlar bu ısının bir bölümünü **tutar**.",
+     "sekil": "<svg viewBox='0 0 320 170'><circle class='c-dolu2' cx='36' cy='34' r='25'/><text class='c-yazi' x='36' y='39' font-size='12' text-anchor='middle'>Güneş</text><path class='c-vurgu' d='M96 88 Q200 46 308 88'/><text class='c-yazi' x='206' y='56' font-size='13' text-anchor='middle'>sera gazları</text><path class='c-dolu3' d='M80 160 Q200 118 316 160 Z'/><text class='c-yazi' x='200' y='155' font-size='13' text-anchor='middle'>Dünya</text><line class='c-cizgi' x1='58' y1='46' x2='150' y2='128'/><polyline class='c-cizgi' points='147.6,121.4 150,128 143.2,126.4'/><line class='c-cizgi' x1='176' y1='130' x2='140' y2='44'/><polyline class='c-cizgi' points='139.3,51.0 140,44 145.5,48.4'/><text class='c-yazi' x='134' y='30' font-size='12' text-anchor='end'>bir kısmı</text><text class='c-yazi' x='134' y='44' font-size='12' text-anchor='end'>kaçar</text><polyline class='c-cizgi' points='214,130 236,76 252,130'/><line class='c-cizgi' x1='248' y1='117' x2='252' y2='131'/><polyline class='c-cizgi' points='253.5,124.2 252,131 247.1,126.0'/><text class='c-yazi' x='258' y='110' font-size='12' text-anchor='start'>geri döner</text></svg>"
+    },
+    {
+     "yaz": "Bu gazlara **sera gazları** denir: su buharı, karbondioksit, metan gibi. Olaya **sera etkisi** denir."
+    },
+    {
+     "yaz": "Sera etkisi doğaldır ve **gereklidir**. Hiç olmasaydı Dünya ortalama −18 °C kadar, çok soğuk bir yer olurdu."
+    },
+    {
+     "yaz": "Deneyle görelim: içinde toprak olan iki özdeş kavanoz, aynı lamba. Birinin ağzı saydam filmle kapalı; o daha çok ısınır.",
+     "satir": [
+      "değiştirdiğim: ağzın kapalı olup olmaması (bağımsız değişken)",
+      "ölçtüğüm: sıcaklık (bağımlı değişken)",
+      "aynı tuttuğum: toprak, ışık, süre (kontrol edilen değişken)"
+     ]
+    },
+    {
+     "yaz": "Sorun nerede?",
+     "satir": [
+      "sera etkisi: doğal, yararlı",
+      "sera gazları çoğalırsa: fazla ısı tutulur",
+      "Dünya normalden çok ısınır"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Sera etkisi için hangisi doğrudur?",
+    "sik": [
+     "Tamamen zararlıdır, hiç olmamalıdır",
+     "Dünya’nın yaşanacak sıcaklıkta kalmasını sağlar",
+     "Ozon tabakasının delinmesidir"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Hiç olmasaydı Dünya donardı. Sorun aşırısıdır.",
+     null,
+     "Ozon incelmesi ayrı bir olaydır."
+    ],
+    "evet": "Evet: doğal hâli yaşam için gereklidir."
+   },
+   "yine": [
+    {
+     "yaz": "Kış gecesi bir yorgan iyidir, üşütmez. Üstüne beş yorgan daha koyarsan terlersin. Sera gazı yorgandır: kararında yararlı, fazlası bunaltır."
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisi sera gazıdır?",
+    "sik": [
+     "Karbondioksit",
+     "Azot",
+     "Oksijen"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Azot havada çok bulunur ama sera gazı sayılmaz.",
+     "Oksijen sera gazı sayılmaz."
+    ],
+    "evet": "Evet: karbondioksit ısının bir bölümünü tutar."
+   }
+  },
+  {
+   "bolum": "Atmosfer ve iklim",
+   "baslik": "Küresel ısınma: nedenler ve sonuçlar",
+   "adim": [
+    {
+     "yaz": "Yaklaşık son 150 yılda insanlar çok kömür, petrol, doğal gaz yaktı. Havadaki karbondioksit arttı, Dünya’nın **ortalama sıcaklığı** yükseldi."
+    },
+    {
+     "yaz": "Buna **küresel ısınma** denir. “Küresel”, bütün Dünya’yı ilgilendiren demektir."
+    },
+    {
+     "yaz": "Başlıca nedenler:",
+     "satir": [
+      "fosil yakıtların yakılması",
+      "ormanların azalması",
+      "çöplerden ve büyük hayvancılıktan çıkan metan"
+     ]
+    },
+    {
+     "yaz": "Başlıca sonuçlar:",
+     "satir": [
+      "buzullar erir, deniz seviyesi yükselir",
+      "kuraklık ve sel gibi aşırı hava olayları artar",
+      "bazı canlıların yaşam alanı daralır"
+     ]
+    },
+    {
+     "yaz": "**Küresel iklim değişikliği**, bu ısınmayla birlikte yağışların, rüzgârların, mevsim özelliklerinin uzun sürede değişmesidir."
+    },
+    {
+     "yaz": "İki olayı ayır. Sınavda en çok bu karışır.",
+     "sekil": "<svg viewBox='0 0 320 102'><rect class='c-dolu' x='4' y='6' width='94' height='30' rx='0'/><text class='c-yazi' x='51' y='26.5' font-size='14' text-anchor='middle'></text><rect class='c-dolu' x='98' y='6' width='106' height='30' rx='0'/><text class='c-yazi' x='151' y='26.5' font-size='14' text-anchor='middle'>ozon incelmesi</text><rect class='c-dolu' x='204' y='6' width='112' height='30' rx='0'/><text class='c-yazi' x='260' y='26.5' font-size='14' text-anchor='middle'>küresel ısınma</text><rect class='c-cizgi' x='4' y='36' width='94' height='30' rx='0'/><text class='c-yazi' x='51' y='56.5' font-size='14' text-anchor='middle'>neden</text><rect class='c-cizgi' x='98' y='36' width='106' height='30' rx='0'/><text class='c-yazi' x='151' y='56.5' font-size='14' text-anchor='middle'>CFC gazları</text><rect class='c-cizgi' x='204' y='36' width='112' height='30' rx='0'/><text class='c-yazi' x='260' y='56.5' font-size='14' text-anchor='middle'>CO₂ gibi gazlar</text><rect class='c-cizgi' x='4' y='66' width='94' height='30' rx='0'/><text class='c-yazi' x='51' y='86.5' font-size='14' text-anchor='middle'>sonuç</text><rect class='c-cizgi' x='98' y='66' width='106' height='30' rx='0'/><text class='c-yazi' x='151' y='86.5' font-size='14' text-anchor='middle'>zararlı ışın</text><rect class='c-cizgi' x='204' y='66' width='112' height='30' rx='0'/><text class='c-yazi' x='260' y='86.5' font-size='14' text-anchor='middle'>ısınma</text></svg>"
+    }
+   ],
+   "soru": {
+    "kok": "Hangisi küresel ısınmayı azaltmaya yardım eder?",
+    "sik": [
+     "Kömür kullanımını artırmak",
+     "Ormanları çoğaltmak",
+     "Her yere arabayla gitmek"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Kömür yanınca karbondioksit çıkar.",
+     null,
+     "Benzin ve mazot fosil yakıttan elde edilir."
+    ],
+    "evet": "Evet: ağaçlar karbondioksit kullanır."
+   },
+   "yine": [
+    {
+     "yaz": "Zinciri tek tek kur.",
+     "satir": [
+      "çok yakıt yanar",
+      "havada karbondioksit artar",
+      "daha çok ısı tutulur",
+      "Dünya ısınır, buzul erir"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Karalardaki buzulların erimesi neye yol açar?",
+    "sik": [
+     "Deniz seviyesinin yükselmesine",
+     "Deniz seviyesinin düşmesine",
+     "Ozon tabakasının kalınlaşmasına"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Eriyen su denize akar; su azalmaz, artar.",
+     "Buzulla ozon arasında böyle bir bağ yoktur."
+    ],
+    "evet": "Evet: eriyen su denizlere karışır."
+   }
+  },
+  {
+   "bolum": "Sürdürülebilir yaşam",
+   "baslik": "Sürdürülebilir yaşam ne demek?",
+   "adim": [
+    {
+     "yaz": "Bir bahçen var. Bütün meyveyi toplayıp ağacı da kesersen bu yıl çok yersin, seneye aç kalırsın."
+    },
+    {
+     "yaz": "Bugünün ihtiyacını karşılarken **gelecek kuşakların** hakkını da korumaya **sürdürülebilir yaşam** denir. Kuşak, aynı dönemde yaşayan insanlardır."
+    },
+    {
+     "yaz": "Doğadan aldığımız ve kullandığımız şeylere **doğal kaynak** denir: su, toprak, orman, rüzgâr, petrol."
+    },
+    {
+     "yaz": "Bazıları kendini kısa sürede yeniler: **yenilenebilir**. Bazıları milyonlarca yılda oluşur, biter: **yenilenemez**.",
+     "sekil": "<svg viewBox='0 0 320 162'><rect class='c-dolu' x='20' y='6' width='140' height='30' rx='0'/><text class='c-yazi' x='90' y='26.5' font-size='14' text-anchor='middle'>yenilenebilir</text><rect class='c-dolu' x='160' y='6' width='140' height='30' rx='0'/><text class='c-yazi' x='230' y='26.5' font-size='14' text-anchor='middle'>yenilenemez</text><rect class='c-cizgi' x='20' y='36' width='140' height='30' rx='0'/><text class='c-yazi' x='90' y='56.5' font-size='14' text-anchor='middle'>güneş</text><rect class='c-cizgi' x='160' y='36' width='140' height='30' rx='0'/><text class='c-yazi' x='230' y='56.5' font-size='14' text-anchor='middle'>kömür</text><rect class='c-cizgi' x='20' y='66' width='140' height='30' rx='0'/><text class='c-yazi' x='90' y='86.5' font-size='14' text-anchor='middle'>rüzgâr</text><rect class='c-cizgi' x='160' y='66' width='140' height='30' rx='0'/><text class='c-yazi' x='230' y='86.5' font-size='14' text-anchor='middle'>petrol</text><rect class='c-cizgi' x='20' y='96' width='140' height='30' rx='0'/><text class='c-yazi' x='90' y='116.5' font-size='14' text-anchor='middle'>akarsu</text><rect class='c-cizgi' x='160' y='96' width='140' height='30' rx='0'/><text class='c-yazi' x='230' y='116.5' font-size='14' text-anchor='middle'>doğal gaz</text><rect class='c-cizgi' x='20' y='126' width='140' height='30' rx='0'/><text class='c-yazi' x='90' y='146.5' font-size='14' text-anchor='middle'>jeotermal</text><rect class='c-cizgi' x='160' y='126' width='140' height='30' rx='0'/><text class='c-yazi' x='230' y='146.5' font-size='14' text-anchor='middle'>nükleer yakıt</text></svg>"
+    },
+    {
+     "yaz": "Jeotermal, yer altındaki sıcak su ve buhardır. Türkiye’de de kullanılır."
+    },
+    {
+     "yaz": "Ayırmak için sor.",
+     "satir": [
+      "Kullandıkça hemen yerine geliyor mu?",
+      "Evet: yenilenebilir (rüzgâr yine eser)",
+      "Hayır: yenilenemez (petrol yanar, biter)"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Hangisi yenilenebilir enerji kaynağıdır?",
+    "sik": [
+     "Petrol",
+     "Doğal gaz",
+     "Rüzgâr"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Petrol milyonlarca yılda oluşur, kullandıkça azalır.",
+     "Adında “doğal” var ama fosil yakıttır, biter.",
+     null
+    ],
+    "evet": "Evet: rüzgâr kullanınca tükenmez."
+   },
+   "yine": [
+    {
+     "yaz": "Kumbara ile harçlık gibi. Petrol kumbaradır: harcadıkça boşalır. Rüzgâr her gün gelen harçlıktır."
+    }
+   ],
+   "soru2": {
+    "kok": "Sürdürülebilir balıkçılık için hangisi uygundur?",
+    "sik": [
+     "Yavru balıkları da toplamak",
+     "Gölde ne varsa bir yılda avlamak",
+     "Üreme döneminde avlanmamak"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Yavrular büyüyemezse ileride balık kalmaz.",
+     "Gelecek yıl için balık kalmaz.",
+     null
+    ],
+    "evet": "Evet: balıklar çoğalabilirse kaynak sürer."
+   }
+  },
+  {
+   "bolum": "Sürdürülebilir yaşam",
+   "baslik": "Tasarruf: aynı iş, daha az kaynak",
+   "adim": [
+    {
+     "yaz": "**Tasarruf**, hiç kullanmamak değil, **boşa harcamamaktır**. Aynı işi daha az su ve enerjiyle yapmaktır."
+    },
+    {
+     "yaz": "Dişini fırçalarken musluk açık kalsın. Musluk dakikada 6 litre akıtsın.",
+     "satir": [
+      "2 dakika × 6 = 12 litre boşa gider",
+      "günde iki kez: 24 litre",
+      "30 günde: 24 × 30 = 720 litre"
+     ]
+    },
+    {
+     "yaz": "Elektrik için: gereksiz ışığı kapatmak, tasarruflu ampul, enerji sınıfı iyi olan araç seçmek. Isı için: evi yalıtmak."
+    },
+    {
+     "yaz": "Elektriğin bir bölümü fosil yakıtlardan üretilir. Az elektrik harcamak **havaya daha az karbondioksit** verilmesini de sağlar."
+    },
+    {
+     "yaz": "**Ekolojik ayak izi**, bir insanın tükettiklerini üretmek ve atıklarını gidermek için gereken doğa alanıdır. Çok tüketenin ayak izi büyüktür.",
+     "sekil": "<svg viewBox='0 0 320 104'><ellipse class='c-dolu2' cx='84' cy='46' rx='54' ry='30'/><ellipse class='c-dolu3' cx='240' cy='46' rx='26' ry='15'/><text class='c-yazi' x='84' y='51' font-size='13' text-anchor='middle'>çok tüketim</text><text class='c-yazi' x='240' y='50' font-size='13' text-anchor='middle'>az</text><text class='c-yazi' x='84' y='96' font-size='13' text-anchor='middle'>büyük ayak izi</text><text class='c-yazi' x='240' y='96' font-size='13' text-anchor='middle'>küçük ayak izi</text></svg>"
+    }
+   ],
+   "soru": {
+    "kok": "Hangisi ekolojik ayak izini küçültür?",
+    "sik": [
+     "Kısa yola arabayla gitmek",
+     "Kısa yolları yürümek",
+     "Kullanılmayan odada ışığı açık bırakmak"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Araba yakıt harcar, ayak izi büyür.",
+     null,
+     "Boşa harcanan enerji ayak izini büyütür."
+    ],
+    "evet": "Evet: yakıt harcanmaz, ayak izi küçülür."
+   },
+   "yine": [
+    {
+     "yaz": "Altı delik kovayla su taşımak gibi. Daha çok su taşımak yerine deliği kapat. Tasarruf, deliği kapatmaktır."
+    }
+   ],
+   "soru2": {
+    "kok": "Damlatan musluk günde 20 litre su kaybettiriyor. 30 günde kaç litre boşa gider?",
+    "sik": [
+     "600",
+     "50",
+     "60"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Toplanmış. Her gün 20 litre: 30 kez 20.",
+     "Sıfırlardan biri eksik kalmış: 30 × 20’yi yeniden yap."
+    ],
+    "evet": "Evet: 30 × 20 = 600 litre."
+   }
+  },
+  {
+   "bolum": "Sürdürülebilir yaşam",
+   "baslik": "Geri dönüşüm: çöp değil ham madde",
+   "adim": [
+    {
+     "yaz": "Cam şişe çöpe giderse doğada çok uzun yıllar kalır. Geri dönüşüm kutusuna giderse eritilip yeniden cam olur."
+    },
+    {
+     "yaz": "Kullanılmış maddelerin işlenip **yeniden ham madde ya da ürün** hâline getirilmesine **geri dönüşüm** denir."
+    },
+    {
+     "yaz": "Geri dönüştürülebilenler: **kâğıt, cam, plastik, metal**. Pil ve elektronik atıklar da ayrı toplanır, çünkü zehirli maddeler içerir.",
+     "sekil": "<svg viewBox='0 0 320 104'><rect class='c-dolu' x='10' y='16' width='68' height='36' rx='5'/><text class='c-yazi' x='44' y='39' font-size='13' text-anchor='middle'>kâğıt</text><rect class='c-dolu3' x='88' y='16' width='68' height='36' rx='5'/><text class='c-yazi' x='122' y='39' font-size='13' text-anchor='middle'>cam</text><rect class='c-dolu2' x='166' y='16' width='68' height='36' rx='5'/><text class='c-yazi' x='200' y='39' font-size='13' text-anchor='middle'>plastik</text><rect class='c-dolu' x='244' y='16' width='68' height='36' rx='5'/><text class='c-yazi' x='278' y='39' font-size='13' text-anchor='middle'>metal</text><rect class='c-dolu2' x='85' y='69' width='150' height='30' rx='5'/><text class='c-yazi' x='160' y='89' font-size='13' text-anchor='middle'>atık pil: ayrı kutu</text></svg>"
+    },
+    {
+     "yaz": "Ne kazandırır?",
+     "satir": [
+      "ham madde az kullanılır",
+      "enerji çoğunlukla azalır",
+      "çöp alanı küçülür",
+      "ağaç, maden korunur"
+     ]
+    },
+    {
+     "yaz": "**Yeniden kullanım** farklıdır: cam kavanozu yıkayıp turşu kurarsan şeklini değiştirmeden bir daha kullanmış olursun. İşleme gerekmez."
+    },
+    {
+     "yaz": "Yemek artıkları ve kabuklar da işe yarar: ayrıştırıcılar onları gübreye (**kompost**) çevirir. Sıralama şu: önce az tüket, sonra yeniden kullan, sonra geri dönüştür."
+    }
+   ],
+   "soru": {
+    "kok": "Hangisi geri dönüşümdür?",
+    "sik": [
+     "Kavanoza düğme konması",
+     "Eski gazeteden yeni kâğıt yapılması",
+     "Gazetenin sobada yakılması"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Kavanoz işlenmeden kullanılmış; bu yeniden kullanım.",
+     null,
+     "Yakınca yeni ürün oluşmaz, havaya gaz karışır."
+    ],
+    "evet": "Evet: atık işlenip yeni ürüne dönmüş."
+   },
+   "yine": [
+    {
+     "yaz": "Eski kazağı küçük kardeşine vermek yeniden kullanımdır. Söküp ipinden atkı örmek geri dönüşüme benzer: önce ham maddeye dönmüştür."
+    }
+   ],
+   "soru2": {
+    "kok": "Biten pil nereye atılmalıdır?",
+    "sik": [
+     "Atık pil kutusuna",
+     "Sebze artıklarının yanına",
+     "Cam kutusuna"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Pildeki zehirli maddeler toprağa ve suya karışabilir.",
+     "Pil cam değildir; ayrı toplanması gerekir."
+    ],
+    "evet": "Evet: zehirli madde içerdiği için ayrı toplanır."
+   }
+  },
+  {
+   "bolum": "Son adımlar",
+   "baslik": "Hepsi birlikte: soruya nereden başlarım?",
+   "adim": [
+    {
+     "yaz": "Önce sor: Soru **hangi madde** hakkında? Su mu, karbon mu, oksijen mi, azot mu? Sonra: madde **nereden nereye** gidiyor?"
+    },
+    {
+     "yaz": "Bir bölgede bir yılda havaya verilen ve havadan alınan karbondioksit şöyle olsun:",
+     "sekil": "<svg viewBox='0 0 320 162'><rect class='c-dolu' x='15' y='6' width='110' height='30' rx='0'/><text class='c-yazi' x='70' y='26.5' font-size='14' text-anchor='middle'>olay</text><rect class='c-dolu' x='125' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='170' y='26.5' font-size='14' text-anchor='middle'>yön</text><rect class='c-dolu' x='215' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='260' y='26.5' font-size='14' text-anchor='middle'>miktar</text><rect class='c-cizgi' x='15' y='36' width='110' height='30' rx='0'/><text class='c-yazi' x='70' y='56.5' font-size='14' text-anchor='middle'>fotosentez</text><rect class='c-cizgi' x='125' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='170' y='56.5' font-size='14' text-anchor='middle'>alınan</text><rect class='c-cizgi' x='215' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='260' y='56.5' font-size='14' text-anchor='middle'>90 ton</text><rect class='c-cizgi' x='15' y='66' width='110' height='30' rx='0'/><text class='c-yazi' x='70' y='86.5' font-size='14' text-anchor='middle'>solunum</text><rect class='c-cizgi' x='125' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='170' y='86.5' font-size='14' text-anchor='middle'>verilen</text><rect class='c-cizgi' x='215' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='260' y='86.5' font-size='14' text-anchor='middle'>50 ton</text><rect class='c-cizgi' x='15' y='96' width='110' height='30' rx='0'/><text class='c-yazi' x='70' y='116.5' font-size='14' text-anchor='middle'>ayrıştırma</text><rect class='c-cizgi' x='125' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='170' y='116.5' font-size='14' text-anchor='middle'>verilen</text><rect class='c-cizgi' x='215' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='260' y='116.5' font-size='14' text-anchor='middle'>35 ton</text><rect class='c-cizgi' x='15' y='126' width='110' height='30' rx='0'/><text class='c-yazi' x='70' y='146.5' font-size='14' text-anchor='middle'>yakıt</text><rect class='c-cizgi' x='125' y='126' width='90' height='30' rx='0'/><text class='c-yazi' x='170' y='146.5' font-size='14' text-anchor='middle'>verilen</text><rect class='c-cizgi' x='215' y='126' width='90' height='30' rx='0'/><text class='c-yazi' x='260' y='146.5' font-size='14' text-anchor='middle'>15 ton</text></svg>"
+    },
+    {
+     "yaz": "Hesaplayalım.",
+     "satir": [
+      "verilen: 50 + 35 + 15 = 100 ton",
+      "alınan: 90 ton",
+      "fark: 100 − 90 = 10 ton artış"
+     ]
+    },
+    {
+     "yaz": "Yakıt hiç yakılmasaydı?",
+     "satir": [
+      "verilen: 50 + 35 = 85 ton",
+      "alınan: 90 ton",
+      "havadaki karbondioksit 5 ton azalırdı"
+     ]
+    },
+    {
+     "yaz": "Bu örnekte doğal olaylar havadakini azaltırken, yakıtın eklediği miktar sonucu artışa çeviriyor."
+    },
+    {
+     "yaz": "Tablo ya da grafik sorusunda **yalnız gördüğünü** söyle. Bu tabloda ozon yok; ozonla ilgili bir yargı doğru bile olsa bu tablodan çıkarılamaz."
+    },
+    {
+     "yaz": "Şıklarda iki tuzağa bak: ozon incelmesini küresel ısınmayla karıştıran cümle ve “bitki azotu yaprağıyla havadan alır” diyen cümle."
+    }
+   ],
+   "soru": {
+    "kok": "Bir bölgede fotosentez 60 ton CO₂ alıyor; solunum, ayrıştırma ve yanma toplam 70 ton veriyor. Havadaki CO₂ ne olur?",
+    "sik": [
+     "10 ton azalır",
+     "130 ton artar",
+     "10 ton artar"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Verilen, alınandan büyük; havada birikir.",
+     "İkisi toplanmış; biri alıyor, öteki veriyor. Farkı bul.",
+     null
+    ],
+    "evet": "Evet: 70 − 60 = 10 ton artış."
+   },
+   "yine": [
+    {
+     "yaz": "Cüzdan hesabı gibi.",
+     "satir": [
+      "giren para: havaya verilen",
+      "çıkan para: havadan alınan",
+      "giren çoksa cüzdan kabarır"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Aynı bölgede ağaçlandırma yapılırsa hangi miktar artar?",
+    "sik": [
+     "Yakıttan çıkan CO₂",
+     "Havadaki azot oranı",
+     "Fotosentezle alınan CO₂"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Ağaç dikmek yakıt yakmaz.",
+     "Ağaçlandırmanın doğrudan etkisi karbondioksit üzerinedir.",
+     null
+    ],
+    "evet": "Evet: daha çok yaprak, daha çok fotosentez."
+   }
+  }
+ ]
+}

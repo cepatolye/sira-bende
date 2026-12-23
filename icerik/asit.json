@@ -1,0 +1,1035 @@
+{
+ "id": "asit",
+ "ders": "fen",
+ "ad": "Asitler ve bazlar",
+ "soz": "Bu konu bitince bir maddenin asit mi baz mı olduğunu pH değerinden ve ayıraç renginden söyleyebileceksin.",
+ "nerede": "Mermeri neyle silmeyeceğini, hangi temizlik ürünlerini asla karıştırmayacağını, turşuyu hangi kapta saklayacağını bu konu öğretir.",
+ "onkosul": [
+  "tepkime"
+ ],
+ "temel": [
+  {
+   "baslik": "İyon",
+   "metin": "Elektrik yüklü taneciğe iyon denir. Artı yüklüler +, eksi yüklüler − ile gösterilir.",
+   "ornek": "H⁺ hidrojen iyonu, OH⁻ hidroksit iyonu"
+  },
+  {
+   "baslik": "Çözelti",
+   "metin": "Bir maddenin başka bir madde içinde gözle görülmeyecek biçimde dağılmasıyla oluşan karışımdır.",
+   "ornek": "Tuzlu su, sirke"
+  },
+  {
+   "baslik": "Kimyasal tepkime",
+   "metin": "Yeni madde oluşan değişimdir. Asidin mermeri aşındırması da bir kimyasal tepkimedir.",
+   "ornek": "mermer + asit: gaz çıkar"
+  }
+ ],
+ "hap": [
+  {
+   "baslik": "Asit: ekşi, H⁺ verir",
+   "metin": "Asitler suda H⁺ iyonu verir, tatları ekşidir. Limon, sirke, yoğurt ve gazozda asit bulunur. Tuz ruhu, zaç yağı ve kezzap kuvvetli asitlerdir.",
+   "ornek": "HCl, H₂SO₄, HNO₃",
+   "tuzak": "Bilinmeyen maddeyi tadarak anlamaya çalışmak; asla yapılmaz."
+  },
+  {
+   "baslik": "Baz: kaygan, OH⁻ verir",
+   "metin": "Bazlar suda OH⁻ iyonu verir, ele kayganlık verir, tatları acıdır. Sabun, diş macunu ve çamaşır suyu bazdır.",
+   "ornek": "NaOH, KOH, Ca(OH)₂, NH₃",
+   "tuzak": "NH₃’ü formülünde OH yok diye baz saymamak."
+  },
+  {
+   "baslik": "pH ölçeği 0-14",
+   "metin": "7’den küçük asit, 7 nötr, 7’den büyük baz. 0’a yaklaştıkça asitlik, 14’e yaklaştıkça bazlık artar.",
+   "ornek": "limon 2, saf su 7, sabunlu su 10",
+   "tuzak": "pH büyüdükçe asitlik artar sanmak; tam tersidir."
+  },
+  {
+   "baslik": "Ayıraç renk değiştirir",
+   "metin": "Turnusol asitte kırmızı, bazda mavidir. Fenolftalein asitte renksiz, bazda pembedir. Metil oranj asitte kırmızı, bazda sarıdır.",
+   "ornek": "mavi turnusol + limon suyu → kırmızı",
+   "tuzak": "Rengi değişmeyen tek kâğıda bakıp kesin karar vermek."
+  },
+  {
+   "baslik": "Eşyaya zararı",
+   "metin": "Asitler mermeri ve birçok metali aşındırır. Kuvvetli bazlar camı ve porseleni zamanla matlaştırır.",
+   "ornek": "Turşu cam kapta saklanır.",
+   "tuzak": "Mermeri sirkeyle ya da tuz ruhuyla silmek."
+  },
+  {
+   "baslik": "Karıştırma, asit yağmurunu tanı",
+   "metin": "Çamaşır suyu ile tuz ruhu karışırsa zehirli gaz çıkar. Asit yağmuru, yakıtlardan çıkan kükürtlü ve azotlu gazların su buharıyla birleşmesiyle oluşur.",
+   "ornek": "Baca filtresi asit yağmurunu azaltır.",
+   "tuzak": "İki temizlik ürünü birlikte daha iyi temizler sanmak."
+  }
+ ],
+ "gorsel": [
+  {
+   "baslik": "pH ölçeğinde kim nerede?",
+   "svg": "<svg viewBox='0 0 320 190'><line class='c-ince' x1='60' y1='10' x2='60' y2='98'/><text class='c-yazi' x='65' y='14' font-size='13' text-anchor='start'>limon</text><path class='c-vurgu' d='M56 93 L60 99 L64 93'/><line class='c-ince' x1='140' y1='30' x2='140' y2='98'/><text class='c-yazi' x='145' y='34' font-size='13' text-anchor='start'>süt</text><path class='c-vurgu' d='M136 93 L140 99 L144 93'/><line class='c-ince' x1='260' y1='50' x2='260' y2='98'/><text class='c-yazi' x='255' y='54' font-size='13' text-anchor='end'>çamaşır suyu</text><path class='c-vurgu' d='M256 93 L260 99 L264 93'/><line class='c-ince' x1='220' y1='70' x2='220' y2='98'/><text class='c-yazi' x='215' y='74' font-size='13' text-anchor='end'>sabunlu su</text><path class='c-vurgu' d='M216 93 L220 99 L224 93'/><rect class='c-dolu2' x='10' y='102' width='140' height='22' rx='0'/><rect class='c-cizgi' x='150' y='102' width='20' height='22' rx='0'/><rect class='c-dolu' x='170' y='102' width='140' height='22' rx='0'/><line class='c-cizgi' x1='20' y1='124' x2='20' y2='129'/><text class='c-yazi' x='20' y='143' font-size='12' text-anchor='middle'>0</text><line class='c-cizgi' x1='40' y1='124' x2='40' y2='129'/><text class='c-yazi' x='40' y='143' font-size='12' text-anchor='middle'>1</text><line class='c-cizgi' x1='60' y1='124' x2='60' y2='129'/><text class='c-yazi' x='60' y='143' font-size='12' text-anchor='middle'>2</text><line class='c-cizgi' x1='80' y1='124' x2='80' y2='129'/><text class='c-yazi' x='80' y='143' font-size='12' text-anchor='middle'>3</text><line class='c-cizgi' x1='100' y1='124' x2='100' y2='129'/><text class='c-yazi' x='100' y='143' font-size='12' text-anchor='middle'>4</text><line class='c-cizgi' x1='120' y1='124' x2='120' y2='129'/><text class='c-yazi' x='120' y='143' font-size='12' text-anchor='middle'>5</text><line class='c-cizgi' x1='140' y1='124' x2='140' y2='129'/><text class='c-yazi' x='140' y='143' font-size='12' text-anchor='middle'>6</text><line class='c-cizgi' x1='160' y1='124' x2='160' y2='129'/><text class='c-yazi' x='160' y='143' font-size='12' text-anchor='middle'>7</text><line class='c-cizgi' x1='180' y1='124' x2='180' y2='129'/><text class='c-yazi' x='180' y='143' font-size='12' text-anchor='middle'>8</text><line class='c-cizgi' x1='200' y1='124' x2='200' y2='129'/><text class='c-yazi' x='200' y='143' font-size='12' text-anchor='middle'>9</text><line class='c-cizgi' x1='220' y1='124' x2='220' y2='129'/><text class='c-yazi' x='220' y='143' font-size='12' text-anchor='middle'>10</text><line class='c-cizgi' x1='240' y1='124' x2='240' y2='129'/><text class='c-yazi' x='240' y='143' font-size='12' text-anchor='middle'>11</text><line class='c-cizgi' x1='260' y1='124' x2='260' y2='129'/><text class='c-yazi' x='260' y='143' font-size='12' text-anchor='middle'>12</text><line class='c-cizgi' x1='280' y1='124' x2='280' y2='129'/><text class='c-yazi' x='280' y='143' font-size='12' text-anchor='middle'>13</text><line class='c-cizgi' x1='300' y1='124' x2='300' y2='129'/><text class='c-yazi' x='300' y='143' font-size='12' text-anchor='middle'>14</text><text class='c-yazi' x='78' y='118' font-size='13' text-anchor='middle'>asit</text><text class='c-yazi' x='242' y='118' font-size='13' text-anchor='middle'>baz</text><text class='c-yazi' x='160' y='162' font-size='13' text-anchor='middle'>7: nötr</text><text class='c-yazi' x='160' y='182' font-size='13' text-anchor='middle'>değerler yaklaşıktır</text></svg>",
+   "balon": [
+    {
+     "x": 3,
+     "y": 46,
+     "metin": "Sola gittikçe asitlik artar."
+    },
+    {
+     "x": 97,
+     "y": 46,
+     "metin": "Sağa gittikçe bazlık artar."
+    },
+    {
+     "x": 66,
+     "y": 77,
+     "metin": "Tam ortası 7: saf su, nötr."
+    }
+   ]
+  },
+  {
+   "baslik": "Turnusol ne söyler?",
+   "svg": "<svg viewBox='0 0 320 100'><rect class='c-dolu' x='10' y='8' width='74' height='30' rx='5'/><text class='c-yazi' x='47' y='28' font-size='13' text-anchor='middle'>mavi</text><line class='c-vurgu' x1='90' y1='23' x2='190' y2='23'/><text class='c-yazi' x='140' y='17' font-size='13' text-anchor='middle'>asit</text><path class='c-vurgu' d='M182 17 L190 23 L182 29'/><rect class='c-cizgi' x='198' y='8' width='112' height='30' rx='5'/><text class='c-yazi' x='254' y='28' font-size='13' text-anchor='middle'>kırmızı oldu</text><rect class='c-cizgi' x='10' y='60' width='74' height='30' rx='5'/><text class='c-yazi' x='47' y='80' font-size='13' text-anchor='middle'>kırmızı</text><line class='c-vurgu' x1='90' y1='75' x2='190' y2='75'/><text class='c-yazi' x='140' y='69' font-size='13' text-anchor='middle'>baz</text><path class='c-vurgu' d='M182 69 L190 75 L182 81'/><rect class='c-dolu' x='198' y='60' width='112' height='30' rx='5'/><text class='c-yazi' x='254' y='80' font-size='13' text-anchor='middle'>mavi oldu</text></svg>",
+   "balon": [
+    {
+     "x": 29,
+     "y": 8,
+     "metin": "Asit, mavi kâğıdı kırmızı yapar."
+    },
+    {
+     "x": 29,
+     "y": 60,
+     "metin": "Baz, kırmızı kâğıdı mavi yapar."
+    },
+    {
+     "x": 80,
+     "y": 46,
+     "metin": "Renk değiştiyse karar kesindir."
+    }
+   ]
+  }
+ ],
+ "kagit": [
+  {
+   "soru": "Bir sıvı kırmızı turnusolu değiştirmiyor, mavi turnusolu kırmızıya çeviriyor. pH değeri için ne söylenir?",
+   "satir": [
+    {
+     "yaz": "kırmızı → kırmızı: baz değil",
+     "balon": "Baz olsaydı maviye dönerdi."
+    },
+    {
+     "yaz": "mavi → kırmızı: asit",
+     "balon": "Değişen kâğıt kesin bilgi verir."
+    },
+    {
+     "yaz": "asit ise pH < 7",
+     "balon": "Ölçekte 7’nin solunda kalır."
+    }
+   ],
+   "sonuc": "pH 7’den küçüktür"
+  },
+  {
+   "soru": "pH değerleri: A 3, B 11, C 7, D 5. En asidikten en baziğe sırala.",
+   "satir": [
+    {
+     "yaz": "Asit: A (3), D (5)",
+     "balon": "7’den küçük olanları ayırdım."
+    },
+    {
+     "yaz": "Nötr: C (7) · Baz: B (11)",
+     "balon": "Geri kalanları yerleştirdim."
+    },
+    {
+     "yaz": "A, D’den daha asidik",
+     "balon": "3, 0’a daha yakın."
+    },
+    {
+     "yaz": "A, D, C, B",
+     "balon": "pH’si küçükten büyüğe dizmek yetti."
+    }
+   ],
+   "sonuc": "A, D, C, B"
+  }
+ ],
+ "sorular": [
+  {
+   "id": "asit-01",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "Aşağıdakilerden hangisi asitlerin özelliklerinden biridir?",
+   "sik": [
+    "Ele kayganlık vermeleri",
+    "Kırmızı turnusolu maviye çevirmeleri",
+    "Suda H⁺ iyonu vermeleri",
+    "pH değerlerinin 7’den büyük olması"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Kayganlık bazların özelliğidir; sabunu düşün.",
+    "Bunu yapan bazlardır.",
+    null,
+    "7’den büyük pH bazları gösterir."
+   ],
+   "ipucu": [
+    "Limonun içindeki maddeyi düşün.",
+    "Asitlerin formülü çoğunlukla H ile başlar."
+   ],
+   "cozum": [
+    "Asitler suda hidrojen iyonu (H⁺) verir."
+   ],
+   "sure": 35
+  },
+  {
+   "id": "asit-02",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "pH değeri 7 olan bir madde için hangisi söylenir?",
+   "sik": [
+    "Nötrdür.",
+    "Asittir.",
+    "Bazdır.",
+    "Hem asit hem bazdır."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Asit için pH 7’den küçük olmalıdır.",
+    "Baz için pH 7’den büyük olmalıdır.",
+    "7, ne asit ne baz olduğunu gösterir."
+   ],
+   "ipucu": [
+    "pH ölçeğinin tam ortasını düşün.",
+    "Saf suyun pH değeri de 7’dir."
+   ],
+   "cozum": [
+    "pH = 7 olan maddeler nötrdür."
+   ],
+   "sure": 30
+  },
+  {
+   "id": "asit-03",
+   "rol": "yoklama",
+   "basamak": 2,
+   "kok": "Sabunlu suya kırmızı turnusol kâğıdı batırılırsa ne gözlenir?",
+   "sik": [
+    "Kâğıt kırmızı kalır.",
+    "Kâğıt pembeye döner.",
+    "Kâğıt renksiz olur.",
+    "Kâğıt maviye döner."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Kırmızı kalması için sıvının asit ya da nötr olması gerekirdi.",
+    "Pembe, fenolftaleinin bazdaki rengidir.",
+    "Renksizlik, fenolftaleinin asitteki görünümüdür.",
+    null
+   ],
+   "ipucu": [
+    "Önce sabunun asit mi baz mı olduğuna karar ver.",
+    "Baz ile başlayan iki kelimeyi eşle: baz, mavi."
+   ],
+   "cozum": [
+    "Sabunlu su bazdır.",
+    "Baz, kırmızı turnusolu maviye çevirir."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "asit-04",
+   "rol": "yoklama",
+   "basamak": 3,
+   "metin": "Yusuf, mermer tezgâhın üstünde limon kesiyor ve suyunu silmeden bırakıyor. Ertesi gün o noktada parlaklığın gittiğini, mat bir iz kaldığını görüyor. Annesi, “Limonu tezgâhta bekletme, kesme tahtası kullan.” diyor.",
+   "kok": "Annesinin uyarısının nedeni hangisidir?",
+   "sik": [
+    "Limonun içindeki baz mermeri matlaştırır.",
+    "Limonun içindeki asit mermeri aşındırır.",
+    "Mermer, limonun suyunu asitli yapar.",
+    "Limon suyu mermerin üstünde donar."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Limonda baz değil, asit bulunur.",
+    null,
+    "Limon suyu zaten asitlidir; zarar gören mermerdir.",
+    "Oda sıcaklığında donma olmaz; burada tepkime vardır."
+   ],
+   "ipucu": [
+    "Limon hangi gruptan bir madde içerir?",
+    "Bu grubun zarar verdiği iki malzemeyi hatırla."
+   ],
+   "cozum": [
+    "Limonda sitrik asit bulunur.",
+    "Asit mermerle tepkimeye girip onu aşındırır; leke gibi görünen yer matlaşmıştır."
+   ],
+   "sure": 60
+  },
+  {
+   "id": "asit-05",
+   "rol": "yoklama",
+   "basamak": 4,
+   "metin": "K, L, M ve N çözeltilerinin pH değerleri ölçekte gösterilmiştir.\nI. Asitliği en fazla olan K’dir.\nII. N çözeltisine damlatılan fenolftalein pembe renk alır.\nIII. L çözeltisi kırmızı turnusolu maviye çevirir.",
+   "kok": "Buna göre hangi yargılar doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 170'><line class='c-ince' x1='60' y1='10' x2='60' y2='98'/><text class='c-yazi' x='65' y='14' font-size='13' text-anchor='start'>K</text><path class='c-vurgu' d='M56 93 L60 99 L64 93'/><line class='c-ince' x1='120' y1='30' x2='120' y2='98'/><text class='c-yazi' x='125' y='34' font-size='13' text-anchor='start'>L</text><path class='c-vurgu' d='M116 93 L120 99 L124 93'/><line class='c-ince' x1='280' y1='50' x2='280' y2='98'/><text class='c-yazi' x='275' y='54' font-size='13' text-anchor='end'>N</text><path class='c-vurgu' d='M276 93 L280 99 L284 93'/><line class='c-ince' x1='200' y1='70' x2='200' y2='98'/><text class='c-yazi' x='195' y='74' font-size='13' text-anchor='end'>M</text><path class='c-vurgu' d='M196 93 L200 99 L204 93'/><rect class='c-dolu2' x='10' y='102' width='140' height='22' rx='0'/><rect class='c-cizgi' x='150' y='102' width='20' height='22' rx='0'/><rect class='c-dolu' x='170' y='102' width='140' height='22' rx='0'/><line class='c-cizgi' x1='20' y1='124' x2='20' y2='129'/><text class='c-yazi' x='20' y='143' font-size='12' text-anchor='middle'>0</text><line class='c-cizgi' x1='40' y1='124' x2='40' y2='129'/><text class='c-yazi' x='40' y='143' font-size='12' text-anchor='middle'>1</text><line class='c-cizgi' x1='60' y1='124' x2='60' y2='129'/><text class='c-yazi' x='60' y='143' font-size='12' text-anchor='middle'>2</text><line class='c-cizgi' x1='80' y1='124' x2='80' y2='129'/><text class='c-yazi' x='80' y='143' font-size='12' text-anchor='middle'>3</text><line class='c-cizgi' x1='100' y1='124' x2='100' y2='129'/><text class='c-yazi' x='100' y='143' font-size='12' text-anchor='middle'>4</text><line class='c-cizgi' x1='120' y1='124' x2='120' y2='129'/><text class='c-yazi' x='120' y='143' font-size='12' text-anchor='middle'>5</text><line class='c-cizgi' x1='140' y1='124' x2='140' y2='129'/><text class='c-yazi' x='140' y='143' font-size='12' text-anchor='middle'>6</text><line class='c-cizgi' x1='160' y1='124' x2='160' y2='129'/><text class='c-yazi' x='160' y='143' font-size='12' text-anchor='middle'>7</text><line class='c-cizgi' x1='180' y1='124' x2='180' y2='129'/><text class='c-yazi' x='180' y='143' font-size='12' text-anchor='middle'>8</text><line class='c-cizgi' x1='200' y1='124' x2='200' y2='129'/><text class='c-yazi' x='200' y='143' font-size='12' text-anchor='middle'>9</text><line class='c-cizgi' x1='220' y1='124' x2='220' y2='129'/><text class='c-yazi' x='220' y='143' font-size='12' text-anchor='middle'>10</text><line class='c-cizgi' x1='240' y1='124' x2='240' y2='129'/><text class='c-yazi' x='240' y='143' font-size='12' text-anchor='middle'>11</text><line class='c-cizgi' x1='260' y1='124' x2='260' y2='129'/><text class='c-yazi' x='260' y='143' font-size='12' text-anchor='middle'>12</text><line class='c-cizgi' x1='280' y1='124' x2='280' y2='129'/><text class='c-yazi' x='280' y='143' font-size='12' text-anchor='middle'>13</text><line class='c-cizgi' x1='300' y1='124' x2='300' y2='129'/><text class='c-yazi' x='300' y='143' font-size='12' text-anchor='middle'>14</text><text class='c-yazi' x='78' y='118' font-size='13' text-anchor='middle'>asit</text><text class='c-yazi' x='242' y='118' font-size='13' text-anchor='middle'>baz</text><text class='c-yazi' x='160' y='162' font-size='13' text-anchor='middle'>7: nötr</text></svg>",
+   "sik": [
+    "I ve II",
+    "Yalnız II",
+    "II ve III",
+    "I, II ve III"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "II doğru, ama 0’a en yakın olan K’nin en asidik olduğu da doğru.",
+    "III yanlış: L asittir; kırmızı turnusol onda kırmızı kalır.",
+    "III yanlış: L’nin pH’si 5, yani asit; kırmızı turnusolu değiştirmez."
+   ],
+   "ipucu": [
+    "Her harfin yanına asit ya da baz yaz.",
+    "Kırmızı turnusolu değiştiren, 7’nin hangi yanındadır?"
+   ],
+   "cozum": [
+    "K = 2, 0’a en yakın: en asidik. I doğru.",
+    "N = 13 baz: fenolftalein pembe olur. II doğru.",
+    "L = 5 asit: kırmızı turnusol kırmızı kalır. III yanlış."
+   ],
+   "sure": 110
+  },
+  {
+   "id": "asit-06",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Aşağıdakilerden hangisi baz özelliği gösterir?",
+   "sik": [
+    "Sirke",
+    "Yoğurt",
+    "Diş macunu",
+    "Gazoz"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Sirkede asetik asit bulunur.",
+    "Yoğurtta laktik asit bulunur.",
+    null,
+    "Gazozda karbonik asit bulunur."
+   ],
+   "ipucu": [
+    "Ekşi olanları ele.",
+    "Temizlikte kullanılan maddeyi ara."
+   ],
+   "cozum": [
+    "Sirke, yoğurt ve gazoz asit içerir.",
+    "Diş macunu bazik özelliktedir."
+   ],
+   "sure": 30
+  },
+  {
+   "id": "asit-07",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Aşağıdaki formüllerden hangisi bir baza aittir?",
+   "sik": [
+    "HCl",
+    "Ca(OH)₂",
+    "H₂SO₄",
+    "HNO₃"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Hidroklorik asit; H ile başlar.",
+    null,
+    "Sülfürik asit; H ile başlar.",
+    "Nitrik asit; H ile başlar."
+   ],
+   "ipucu": [
+    "Hidroksit grubu olan formülü ara.",
+    "OH bulunan formüle bak."
+   ],
+   "cozum": [
+    "Ca(OH)₂ kalsiyum hidroksittir, suda OH⁻ verir."
+   ],
+   "sure": 30
+  },
+  {
+   "id": "asit-08",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Asit ya da baz ile karşılaşınca renk değiştiren maddelere ne ad verilir?",
+   "sik": [
+    "Çözücü",
+    "Bileşik",
+    "Nötr madde",
+    "Ayıraç"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Çözücü, başka maddeyi içinde dağıtan maddedir.",
+    "Bileşik, farklı atomların bağlanmasıyla oluşur; ad renkle ilgili değil.",
+    "Nötr madde, pH değeri 7 olan maddedir.",
+    null
+   ],
+   "ipucu": [
+    "Turnusol kâğıdı bunun bir örneğidir.",
+    "Asit ile bazı birbirinden “ayırmaya” yarar."
+   ],
+   "cozum": [
+    "Turnusol, fenolftalein ve metil oranj birer ayıraçtır."
+   ],
+   "sure": 30
+  },
+  {
+   "id": "asit-09",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "pH değerleri 1, 6, 8 ve 13 olan sıvılardan asitliği en fazla olan hangisidir?",
+   "sik": [
+    "pH değeri 13 olan",
+    "pH değeri 6 olan",
+    "pH değeri 8 olan",
+    "pH değeri 1 olan"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "13, en bazik olandır; büyük pH çok asit demek değildir.",
+    "6 asittir ama 7’ye çok yakın, asitliği az.",
+    "8, 7’den büyük: bazdır.",
+    null
+   ],
+   "ipucu": [
+    "Önce 7’den küçük olanları ayır.",
+    "Kalanlardan 0’a en yakın olanı seç."
+   ],
+   "cozum": [
+    "Asit olanlar: 1 ve 6.",
+    "0’a yakın olan 1 daha asidiktir."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "asit-10",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "Bir sıvıya metil oranj damlatılınca sarı, fenolftalein damlatılınca pembe renk görülüyor. Bu sıvı hangisi olabilir?",
+   "sik": [
+    "Sabunlu su",
+    "Limon suyu",
+    "Tuz ruhu",
+    "Saf su"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Asitte metil oranj kırmızı, fenolftalein renksiz olurdu.",
+    "Tuz ruhu asittir; fenolftalein renksiz kalırdı.",
+    "Saf suda fenolftalein pembe olmaz, renksiz kalır."
+   ],
+   "ipucu": [
+    "Fenolftalein hangi grupta pembe olur?",
+    "İki renk de aynı grubu gösteriyor: baz."
+   ],
+   "cozum": [
+    "Metil oranj bazda sarı, fenolftalein bazda pembedir.",
+    "Verilenlerden baz olan sabunlu sudur."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "asit-11",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "Turşu suyunu uzun süre saklamak için en uygun kap hangisidir?",
+   "sik": [
+    "Mermer kap",
+    "Demir kutu",
+    "Cam kavanoz",
+    "Çinko kova"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Asit mermeri aşındırır.",
+    "Asit demiri aşındırır, yiyeceğe metal karışır.",
+    null,
+    "Asit çinkoyla tepkimeye girer."
+   ],
+   "ipucu": [
+    "Turşu suyu ekşidir: asit mi, baz mı?",
+    "Asidin aşındırmadığı malzemeyi seç."
+   ],
+   "cozum": [
+    "Turşu suyu asitlidir.",
+    "Asitler mermeri ve birçok metali aşındırır; cam dayanır."
+   ],
+   "sure": 45
+  },
+  {
+   "id": "asit-12",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Bir iş yerinde temizlik yapan kişi, lekeler daha çabuk çıksın diye çamaşır suyunun üstüne tuz ruhu döküyor. Birkaç saniye içinde keskin bir koku yayılıyor, kişinin gözleri ve boğazı yanıyor. Hemen dışarı çıkıp yardım istiyor.",
+   "kok": "Bu olayla ilgili hangi açıklama doğrudur?",
+   "sik": [
+    "Çamaşır suyu buharlaşmıştır; bu yalnız fiziksel bir değişimdir.",
+    "İki ürün karışınca zehirli bir gaz oluşmuştur.",
+    "Ürünler yeterince karıştırılmadığı için koku çıkmıştır.",
+    "İki ürün de baz olduğu için etkileri birbirine eklenmiştir."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Yeni ve zararlı bir gaz oluşmuş: değişim kimyasaldır.",
+    null,
+    "Karıştırmak tehlikeyi artırır; sorun karışmalarıdır.",
+    "Tuz ruhu asittir; ikisi aynı grupta değildir."
+   ],
+   "ipucu": [
+    "Tuz ruhu ile çamaşır suyu bir araya gelince ne çıkar?",
+    "Boğazı yakan şey havaya karışan bir madde."
+   ],
+   "cozum": [
+    "Tuz ruhu asit, çamaşır suyu bazdır.",
+    "Karışınca tepkimeye girip zehirli klor gazı oluşturur.",
+    "Temizlik ürünleri asla karıştırılmaz; ortam hemen terk edilip havalandırılır."
+   ],
+   "sure": 65
+  },
+  {
+   "id": "asit-13",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Sanayi bölgesine yakın bir okulda öğrenciler yağmur suyunun pH değerini ölçüyor. Öğretmen, temiz yağmurun pH değerinin yaklaşık 5,6 olduğunu, 5’in altındaki değerlerin asit yağmurunu gösterdiğini söylüyor.",
+   "kok": "Tabloya göre hangi sonuca ulaşılır?",
+   "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='20' y='6' width='110' height='30' rx='0'/><text class='c-yazi' x='75' y='26' font-size='13' text-anchor='middle'>gün</text><rect class='c-dolu' x='130' y='6' width='170' height='30' rx='0'/><text class='c-yazi' x='215' y='26' font-size='13' text-anchor='middle'>yağmurun pH değeri</text><rect class='c-cizgi' x='20' y='36' width='110' height='30' rx='0'/><text class='c-yazi' x='75' y='56' font-size='13' text-anchor='middle'>pazartesi</text><rect class='c-cizgi' x='130' y='36' width='170' height='30' rx='0'/><text class='c-yazi' x='215' y='56' font-size='13' text-anchor='middle'>5,6</text><rect class='c-cizgi' x='20' y='66' width='110' height='30' rx='0'/><text class='c-yazi' x='75' y='86' font-size='13' text-anchor='middle'>çarşamba</text><rect class='c-cizgi' x='130' y='66' width='170' height='30' rx='0'/><text class='c-yazi' x='215' y='86' font-size='13' text-anchor='middle'>5,4</text><rect class='c-cizgi' x='20' y='96' width='110' height='30' rx='0'/><text class='c-yazi' x='75' y='116' font-size='13' text-anchor='middle'>cuma</text><rect class='c-cizgi' x='130' y='96' width='170' height='30' rx='0'/><text class='c-yazi' x='215' y='116' font-size='13' text-anchor='middle'>4,1</text></svg>",
+   "sik": [
+    "Pazartesi günü yağan yağmur bazdır.",
+    "Cuma günü yağan yağmur, asit yağmurudur.",
+    "Çarşamba yağmuru cuma yağmurundan daha asidiktir.",
+    "Üç günde de yağan yağmur nötrdür."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "5,6, 7’den küçüktür; temiz yağmur da hafif asidiktir.",
+    null,
+    "5,4 > 4,1: pH’si küçük olan cuma yağmuru daha asidiktir.",
+    "Nötr olması için pH 7 olmalıydı."
+   ],
+   "ipucu": [
+    "Temiz yağmurun pH’siyle karşılaştır.",
+    "Hangi günün değeri 5,6’nın çok altında?"
+   ],
+   "cozum": [
+    "Temiz yağmur yaklaşık 5,6.",
+    "Cuma günkü 4,1 bundan çok küçük: daha asidik, asit yağmuru."
+   ],
+   "sure": 70
+  },
+  {
+   "id": "asit-14",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Bir öğrenci etiketi olmayan sıvıya kırmızı turnusol kâğıdı batırıyor. Kâğıdın rengi değişmiyor. Defterine şunu yazıyor: “Kâğıt kırmızı kaldı. Sıvı baz değil, demek ki kesinlikle asit.”",
+   "kok": "Öğrencinin yanlışı hangisidir?",
+   "sik": [
+    "Kırmızı turnusol kullanması; bu kâğıt hiçbir sıvıda renk değiştirmez",
+    "Kâğıdın kırmızı kalmasından sıvının baz olmadığını anlaması",
+    "Sıvıyı tatmadan incelemesi",
+    "Rengi değişmeyen tek kâğıda bakarak kesin karar vermesi"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Kırmızı turnusol bazda maviye döner.",
+    "Bu çıkarım doğru: baz olsaydı kâğıt maviye dönerdi.",
+    "Tatmamak doğru davranıştır; bilinmeyen madde tadılmaz.",
+    null
+   ],
+   "ipucu": [
+    "Kırmızı kâğıt hangi sıvılarda kırmızı kalır? İkisini de yaz.",
+    "Nötr bir sıvıda ne olurdu?"
+   ],
+   "cozum": [
+    "Kırmızı turnusol hem asitte hem nötr sıvıda kırmızı kalır.",
+    "Asit demek için mavi turnusolu da deneyip kırmızıya döndüğünü görmek gerekir."
+   ],
+   "sure": 75
+  },
+  {
+   "id": "asit-15",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "X, Y ve Z sıvılarının her birine bir mavi, bir kırmızı turnusol kâğıdı batırılmış; kâğıtların son renkleri tabloya yazılmıştır.",
+   "kok": "Tabloya göre hangisi yanlıştır?",
+   "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='15' y='6' width='70' height='30' rx='0'/><text class='c-yazi' x='50' y='26' font-size='13' text-anchor='middle'>sıvı</text><rect class='c-dolu' x='85' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='135' y='26' font-size='13' text-anchor='middle'>mavi kâğıt</text><rect class='c-dolu' x='185' y='6' width='120' height='30' rx='0'/><text class='c-yazi' x='245' y='26' font-size='13' text-anchor='middle'>kırmızı kâğıt</text><rect class='c-cizgi' x='15' y='36' width='70' height='30' rx='0'/><text class='c-yazi' x='50' y='56' font-size='13' text-anchor='middle'>X</text><rect class='c-cizgi' x='85' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='135' y='56' font-size='13' text-anchor='middle'>kırmızı</text><rect class='c-cizgi' x='185' y='36' width='120' height='30' rx='0'/><text class='c-yazi' x='245' y='56' font-size='13' text-anchor='middle'>kırmızı</text><rect class='c-cizgi' x='15' y='66' width='70' height='30' rx='0'/><text class='c-yazi' x='50' y='86' font-size='13' text-anchor='middle'>Y</text><rect class='c-cizgi' x='85' y='66' width='100' height='30' rx='0'/><text class='c-yazi' x='135' y='86' font-size='13' text-anchor='middle'>mavi</text><rect class='c-cizgi' x='185' y='66' width='120' height='30' rx='0'/><text class='c-yazi' x='245' y='86' font-size='13' text-anchor='middle'>mavi</text><rect class='c-cizgi' x='15' y='96' width='70' height='30' rx='0'/><text class='c-yazi' x='50' y='116' font-size='13' text-anchor='middle'>Z</text><rect class='c-cizgi' x='85' y='96' width='100' height='30' rx='0'/><text class='c-yazi' x='135' y='116' font-size='13' text-anchor='middle'>mavi</text><rect class='c-cizgi' x='185' y='96' width='120' height='30' rx='0'/><text class='c-yazi' x='245' y='116' font-size='13' text-anchor='middle'>kırmızı</text></svg>",
+   "sik": [
+    "Z sıvısının pH değeri 7’den küçüktür.",
+    "X sıvısı limon suyu olabilir.",
+    "Y sıvısı fenolftaleini pembe yapar.",
+    "Y sıvısının pH değeri X’inkinden büyüktür."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Bu doğru: X mavi kâğıdı kırmızı yapmış, asit.",
+    "Bu doğru: Y bazdır, fenolftalein bazda pembedir.",
+    "Bu doğru: Y baz, X asit."
+   ],
+   "ipucu": [
+    "Her satırda rengi değişen kâğıdı bul.",
+    "Z’de hiçbir kâğıt değişmemiş. Bu ne demek?"
+   ],
+   "cozum": [
+    "X: mavi → kırmızı: asit.",
+    "Y: kırmızı → mavi: baz.",
+    "Z: ikisi de değişmemiş: nötr, pH 7’dir. 7’den küçük değildir."
+   ],
+   "sure": 110
+  },
+  {
+   "id": "asit-16",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Öğretmen, X ve Y çözeltilerine yavaş yavaş saf su ekliyor ve pH değerlerini ölçüyor. Sonuçlar grafikte verilmiştir.\nI. Başlangıçta X baz, Y asittir.\nII. Su eklendikçe Y’nin asitliği artmıştır.\nIII. Su eklendikçe iki çözeltinin de pH değeri 7’ye yaklaşmıştır.",
+   "kok": "Grafiğe göre hangi yargılar doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 192'><text class='c-yazi' x='6' y='14' font-size='12' text-anchor='start'>pH</text><line class='c-ince' x1='36' y1='166' x2='250' y2='166'/><text class='c-yazi' x='30' y='170' font-size='12' text-anchor='end'>0</text><line class='c-ince' x1='36' y1='146' x2='250' y2='146'/><text class='c-yazi' x='30' y='150' font-size='12' text-anchor='end'>2</text><line class='c-ince' x1='36' y1='126' x2='250' y2='126'/><text class='c-yazi' x='30' y='130' font-size='12' text-anchor='end'>4</text><line class='c-ince' x1='36' y1='106' x2='250' y2='106'/><text class='c-yazi' x='30' y='110' font-size='12' text-anchor='end'>6</text><line class='c-ince' x1='36' y1='86' x2='250' y2='86'/><text class='c-yazi' x='30' y='90' font-size='12' text-anchor='end'>8</text><line class='c-ince' x1='36' y1='66' x2='250' y2='66'/><text class='c-yazi' x='30' y='70' font-size='12' text-anchor='end'>10</text><line class='c-ince' x1='36' y1='46' x2='250' y2='46'/><text class='c-yazi' x='30' y='50' font-size='12' text-anchor='end'>12</text><line class='c-ince' x1='36' y1='26' x2='250' y2='26'/><text class='c-yazi' x='30' y='30' font-size='12' text-anchor='end'>14</text><path class='c-vurgu' d='M36 46 Q96 70 250 80'/><text class='c-yazi' x='258' y='84' font-size='14' text-anchor='start'>X</text><path class='c-vurgu' d='M36 146 Q96 122 250 112'/><text class='c-yazi' x='258' y='116' font-size='14' text-anchor='start'>Y</text><line class='c-cizgi' x1='36' y1='20' x2='36' y2='166'/><line class='c-cizgi' x1='36' y1='166' x2='256' y2='166'/><text class='c-yazi' x='150' y='184' font-size='12' text-anchor='middle'>eklenen su miktarı →</text></svg>",
+   "sik": [
+    "Yalnız I",
+    "I ve II",
+    "I ve III",
+    "II ve III"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "I doğru, ama Y’nin su eklendikçe 7’ye yaklaştığı da grafikte görülüyor.",
+    "II yanlış: Y’nin pH’si artarken asitliği azalır.",
+    null,
+    "II yanlış: pH artıyorsa asitlik azalıyordur."
+   ],
+   "ipucu": [
+    "Başlangıçta X ve Y ölçeğin hangi yanında?",
+    "pH yükselirse asitlik artar mı, azalır mı?"
+   ],
+   "cozum": [
+    "X 12’den başlıyor: baz. I doğru.",
+    "Y’nin pH’si 2’den yukarı çıkıyor: asitliği azalıyor. II yanlış.",
+    "İki eğri de 7’ye yaklaşıyor, hiçbiri 7’yi geçmiyor. III doğru."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "asit-17",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Bir öğrenci, öğretmeninin gözetiminde özdeş üç kaba eşit hacimde sirke, saf su ve karbonatlı su koyuyor. Her kaba kütleleri ve biçimleri aynı birer mermer parçası atıyor. Aynı sıcaklıkta iki gün bekletiyor, sonra mermerleri kurutup tartarak kütle kayıplarını karşılaştırıyor.",
+   "kok": "Bu deneyin değişkenleri için hangisi doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 128'><text class='c-yazi' x='53.3333' y='16' font-size='13' text-anchor='middle'>1. kap</text><rect class='c-dolu2' x='21.3333' y='54' width='64' height='46' rx='3'/><line class='c-cizgi' x1='21.3333' y1='28' x2='21.3333' y2='100'/><line class='c-cizgi' x1='85.3333' y1='28' x2='85.3333' y2='100'/><line class='c-cizgi' x1='21.3333' y1='100' x2='85.3333' y2='100'/><text class='c-yazi' x='53.3333' y='82' font-size='13' text-anchor='middle'>sirke</text><text class='c-yazi' x='53.3333' y='120' font-size='13' text-anchor='middle'>mermer</text><text class='c-yazi' x='160' y='16' font-size='13' text-anchor='middle'>2. kap</text><rect class='c-cizgi' x='128' y='54' width='64' height='46' rx='3'/><line class='c-cizgi' x1='128' y1='28' x2='128' y2='100'/><line class='c-cizgi' x1='192' y1='28' x2='192' y2='100'/><line class='c-cizgi' x1='128' y1='100' x2='192' y2='100'/><text class='c-yazi' x='160' y='82' font-size='13' text-anchor='middle'>saf su</text><text class='c-yazi' x='160' y='120' font-size='13' text-anchor='middle'>mermer</text><text class='c-yazi' x='266.667' y='16' font-size='13' text-anchor='middle'>3. kap</text><rect class='c-dolu' x='234.667' y='54' width='64' height='46' rx='3'/><line class='c-cizgi' x1='234.667' y1='28' x2='234.667' y2='100'/><line class='c-cizgi' x1='298.667' y1='28' x2='298.667' y2='100'/><line class='c-cizgi' x1='234.667' y1='100' x2='298.667' y2='100'/><text class='c-yazi' x='266.667' y='82' font-size='13' text-anchor='middle'>karbonat</text><text class='c-yazi' x='266.667' y='120' font-size='13' text-anchor='middle'>mermer</text></svg>",
+   "sik": [
+    "Bağımsız değişken, kaplardaki sıvının cinsidir.",
+    "Bağımsız değişken, mermerin kütlesindeki azalmadır.",
+    "Bağımlı değişken, sıvının hacmidir.",
+    "Kontrol edilen değişken, sıvının cinsidir."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Kütledeki azalma ölçülen sonuçtur; bağımlı değişkendir.",
+    "Hacim bütün kaplarda aynı; kontrol edilen değişkendir.",
+    "Sıvının cinsi kaptan kaba değişiyor, aynı tutulmamış."
+   ],
+   "ipucu": [
+    "Kaplar arasında tek fark ne?",
+    "Bekleme sonunda ölçülen şey ne?"
+   ],
+   "cozum": [
+    "Değiştirilen: sıvının cinsi, bağımsız.",
+    "Ölçülen: mermerdeki kütle kaybı, bağımlı.",
+    "Sıvının hacmi, mermerin kütlesi, bekleme süresi, sıcaklık: kontrol edilen."
+   ],
+   "sure": 110
+  },
+  {
+   "id": "asit-18",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "Amonyak (NH₃) hangi gruptandır ve mavi turnusola etkisi nedir?",
+   "sik": [
+    "Asittir; mavi turnusol kırmızıya döner.",
+    "Bazdır; mavi turnusol mavi kalır.",
+    "Nötrdür; mavi turnusol mavi kalır.",
+    "Bazdır; mavi turnusol kırmızıya döner."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Formülde H var ama amonyak bazdır; bu bir istisnadır.",
+    null,
+    "Kâğıt için söylenen doğru, ama amonyak nötr değil bazdır.",
+    "Grubu doğru, ama kırmızıya çeviren asitlerdir."
+   ],
+   "ipucu": [
+    "Amonyak, formülünde OH görünmeyen istisnaydı.",
+    "Baz, zaten mavi olan kâğıdı değiştirir mi?"
+   ],
+   "cozum": [
+    "Amonyak bazdır.",
+    "Bazlar turnusolu mavi yapar; mavi kâğıt mavi kalır."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "asit-19",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "pH değeri 3 olan çözeltiye saf su eklenirse yeni pH değeri hangisi olabilir?",
+   "sik": [
+    "2",
+    "10",
+    "1",
+    "4"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "2 daha asidik demektir; su asitliği azaltır.",
+    "10 bazdır; su eklemek asidi baza çevirmez.",
+    "1 çok daha asidik demektir; su eklemek bunu yapmaz.",
+    null
+   ],
+   "ipucu": [
+    "Ekşi limonataya su katınca ne olur?",
+    "pH, 7’ye doğru gider ama 7’yi geçmez."
+   ],
+   "cozum": [
+    "Asit seyreltilince pH 7’ye doğru yükselir.",
+    "3 ile 7 arasında bir değer olmalı: 4."
+   ],
+   "sure": 45
+  },
+  {
+   "id": "asit-20",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Zeynep, öğretmeninin yardımıyla kırmızı lahanayı haşlayıp mor suyunu ayıraç olarak kullanıyor. Bu ayıraç asitte kırmızı-pembe, bazda yeşil renk alıyor. Zeynep dört bardağa sabunlu su, limon suyu, karbonatlı su ve saf su koyup her birine lahana suyu damlatıyor.",
+   "kok": "Lahana suyunun hangi bardakta kırmızı-pembe renk alması beklenir?",
+   "sik": [
+    "Sabunlu su bulunan bardakta",
+    "Karbonatlı su bulunan bardakta",
+    "Limon suyu bulunan bardakta",
+    "Saf su bulunan bardakta"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Sabunlu su bazdır; lahana suyu yeşile döner.",
+    "Karbonatlı su bazdır; kırmızı-pembe olmaz.",
+    null,
+    "Saf su nötrdür; lahana suyu kendi moruna yakın kalır."
+   ],
+   "ipucu": [
+    "Metinde kırmızı-pembe hangi grubu gösteriyor?",
+    "Dört sıvıdan asit olan yalnız biri."
+   ],
+   "cozum": [
+    "Kırmızı-pembe renk asidi gösterir.",
+    "Limon suyu asit; sabunlu ve karbonatlı su baz; saf su nötrdür."
+   ],
+   "sure": 65
+  },
+  {
+   "id": "asit-21",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Bir köyde tarlanın toprağı ölçülüyor, pH değeri 4,8 çıkıyor. Ekilecek bitki en iyi, pH’si 6,5 dolayında olan toprakta yetişiyor. Ziraat mühendisi, toprağa ölçülü miktarda sönmüş kireç, yani kalsiyum hidroksit karıştırılmasını öneriyor.",
+   "kok": "Köylülerin tarlaya sönmüş kireç dökmesinin amacı hangisidir?",
+   "sik": [
+    "Toprağın asitliğini artırıp pH değerini düşürmek",
+    "Toprağın pH değerini 4,8’de sabit tutmak",
+    "Toprağın asitliğini azaltıp pH değerini yükseltmek",
+    "Topraktaki suyu asitli hâle getirmek"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Kireç bazdır; asitliği artırmaz.",
+    "4,8 bu bitki için uygun değil; değerin 6,5’e çıkması isteniyor.",
+    null,
+    "Sönmüş kireç suda OH⁻ verir, asit yapmaz."
+   ],
+   "ipucu": [
+    "4,8’den 6,5’e gidiş ölçekte hangi yöne?",
+    "Kalsiyum hidroksit, adından da belli: baz."
+   ],
+   "cozum": [
+    "Toprak asidik: 4,8.",
+    "Baz eklemek asitliği azaltır, pH değerini 7’ye doğru yükseltir.",
+    "Hedef 6,5: bitki için uygun değer."
+   ],
+   "sure": 75
+  },
+  {
+   "id": "asit-22",
+   "rol": "kanit7",
+   "basamak": 4,
+   "metin": "Laboratuvarda üç kabın etiketi düşmüş. Kaplarda tuz ruhu (asit), saf su ve lavabo açıcı (baz) olduğu biliniyor, ama hangisinin nerede olduğu bilinmiyor. Öğretmen her kaptan küçük örnekler alıp iki ayıraçla deniyor.",
+   "kok": "Kaplar hangi sırayla etiketlenmelidir?",
+   "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='10' y='6' width='60' height='30' rx='0'/><text class='c-yazi' x='40' y='26' font-size='13' text-anchor='middle'>kap</text><rect class='c-dolu' x='70' y='6' width='120' height='30' rx='0'/><text class='c-yazi' x='130' y='26' font-size='13' text-anchor='middle'>mavi turnusol</text><rect class='c-dolu' x='190' y='6' width='120' height='30' rx='0'/><text class='c-yazi' x='250' y='26' font-size='13' text-anchor='middle'>fenolftalein</text><rect class='c-cizgi' x='10' y='36' width='60' height='30' rx='0'/><text class='c-yazi' x='40' y='56' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='70' y='36' width='120' height='30' rx='0'/><text class='c-yazi' x='130' y='56' font-size='13' text-anchor='middle'>kırmızı</text><rect class='c-cizgi' x='190' y='36' width='120' height='30' rx='0'/><text class='c-yazi' x='250' y='56' font-size='13' text-anchor='middle'>renksiz</text><rect class='c-cizgi' x='10' y='66' width='60' height='30' rx='0'/><text class='c-yazi' x='40' y='86' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='70' y='66' width='120' height='30' rx='0'/><text class='c-yazi' x='130' y='86' font-size='13' text-anchor='middle'>mavi</text><rect class='c-cizgi' x='190' y='66' width='120' height='30' rx='0'/><text class='c-yazi' x='250' y='86' font-size='13' text-anchor='middle'>renksiz</text><rect class='c-cizgi' x='10' y='96' width='60' height='30' rx='0'/><text class='c-yazi' x='40' y='116' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='70' y='96' width='120' height='30' rx='0'/><text class='c-yazi' x='130' y='116' font-size='13' text-anchor='middle'>mavi</text><rect class='c-cizgi' x='190' y='96' width='120' height='30' rx='0'/><text class='c-yazi' x='250' y='116' font-size='13' text-anchor='middle'>pembe</text></svg>",
+   "sik": [
+    "1: lavabo açıcı · 2: saf su · 3: tuz ruhu",
+    "1: tuz ruhu · 2: lavabo açıcı · 3: saf su",
+    "1: saf su · 2: tuz ruhu · 3: lavabo açıcı",
+    "1: tuz ruhu · 2: saf su · 3: lavabo açıcı"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Asit ile baz yer değiştirmiş; 3. kapta fenolftalein pembe.",
+    "2. kapta fenolftalein renksiz; baz olsaydı pembe olurdu.",
+    "Mavi turnusolu kırmızı yapan 1. kap; saf su bunu yapmaz.",
+    null
+   ],
+   "ipucu": [
+    "Pembe rengi hangi kap vermiş? Önce onu ayır.",
+    "Kalan iki kaptan mavi turnusolu değiştiren hangisi?"
+   ],
+   "cozum": [
+    "3. kap: fenolftalein pembe: baz, lavabo açıcı.",
+    "1. kap: mavi turnusol kırmızı: asit, tuz ruhu.",
+    "2. kap: iki ayıraç da değişmemiş: saf su."
+   ],
+   "sure": 130
+  },
+  {
+   "id": "asit-23",
+   "rol": "kanit21",
+   "basamak": 2,
+   "kok": "Asit yağmurlarının oluşmasına en çok hangisi yol açar?",
+   "sik": [
+    "Göllerden buharlaşan su",
+    "Fosil yakıtların yakılmasıyla çıkan gazlar",
+    "Bitkilerin havaya verdiği oksijen",
+    "Güneş panellerinin elektrik üretmesi"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Su buharı tek başına asit yağmuru yapmaz.",
+    null,
+    "Oksijen bu yağmurun nedeni değildir.",
+    "Güneş paneli çalışırken yakıt yakmaz."
+   ],
+   "ipucu": [
+    "Fabrika bacasını ve egzozu düşün.",
+    "Kömür ve petrol yanınca kükürtlü ve azotlu gazlar çıkar."
+   ],
+   "cozum": [
+    "Bu gazlar havadaki su buharıyla birleşip asit oluşturur, yağmurla yere iner."
+   ],
+   "sure": 45
+  },
+  {
+   "id": "asit-24",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Bir apartmanın yöneticisi, bahar temizliği için plan hazırlayıp girişe asıyor.",
+   "kok": "Tablodaki temizlik planının hangi adımı değiştirilmelidir?",
+   "sekil": "<svg viewBox='0 0 320 162'><rect class='c-dolu' x='3' y='6' width='46' height='30' rx='0'/><text class='c-yazi' x='26' y='26' font-size='12' text-anchor='middle'>adım</text><rect class='c-dolu' x='49' y='6' width='268' height='30' rx='0'/><text class='c-yazi' x='183' y='26' font-size='12' text-anchor='middle'>yapılacak iş</text><rect class='c-cizgi' x='3' y='36' width='46' height='30' rx='0'/><text class='c-yazi' x='26' y='56' font-size='12' text-anchor='middle'>1</text><rect class='c-cizgi' x='49' y='36' width='268' height='30' rx='0'/><text class='c-yazi' x='183' y='56' font-size='12' text-anchor='middle'>çalışırken eldiven takılacak</text><rect class='c-cizgi' x='3' y='66' width='46' height='30' rx='0'/><text class='c-yazi' x='26' y='86' font-size='12' text-anchor='middle'>2</text><rect class='c-cizgi' x='49' y='66' width='268' height='30' rx='0'/><text class='c-yazi' x='183' y='86' font-size='12' text-anchor='middle'>camlar arap sabunlu suyla silinecek</text><rect class='c-cizgi' x='3' y='96' width='46' height='30' rx='0'/><text class='c-yazi' x='26' y='116' font-size='12' text-anchor='middle'>3</text><rect class='c-cizgi' x='49' y='96' width='268' height='30' rx='0'/><text class='c-yazi' x='183' y='116' font-size='12' text-anchor='middle'>mermer basamaklar tuz ruhuyla silinecek</text><rect class='c-cizgi' x='3' y='126' width='46' height='30' rx='0'/><text class='c-yazi' x='26' y='146' font-size='12' text-anchor='middle'>4</text><rect class='c-cizgi' x='49' y='126' width='268' height='30' rx='0'/><text class='c-yazi' x='183' y='146' font-size='12' text-anchor='middle'>iş bitince eller sabunla yıkanacak</text></svg>",
+   "sik": [
+    "Mermer basamakların tuz ruhuyla silinmesi",
+    "Ellerin sabunla yıkanması",
+    "Camların arap sabunlu suyla silinmesi",
+    "Çalışırken eldiven takılması"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Sabun hafif bazdır, el yıkamak için uygundur.",
+    "Çok sulu arap sabunu cama zarar vermez.",
+    "Eldiven doğru bir önlemdir."
+   ],
+   "ipucu": [
+    "Tuz ruhu hangi gruptan? Neyi aşındırır?",
+    "Planda asit ile mermer nerede buluşuyor?"
+   ],
+   "cozum": [
+    "Tuz ruhu hidroklorik asit çözeltisidir.",
+    "Asit mermerle tepkimeye girer, basamakları aşındırır."
+   ],
+   "sure": 65
+  },
+  {
+   "id": "asit-25",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Bir mutfakta bulunan dört sıvının pH değerleri sütun grafiğinde gösterilmiştir.",
+   "kok": "Grafiğe göre hangi iki madde mavi turnusolu kırmızıya çevirir?",
+   "sekil": "<svg viewBox='0 0 320 192'><text class='c-yazi' x='6' y='14' font-size='12' text-anchor='start'>pH</text><line class='c-ince' x1='36' y1='166' x2='310' y2='166'/><text class='c-yazi' x='30' y='170' font-size='12' text-anchor='end'>0</text><line class='c-ince' x1='36' y1='146' x2='310' y2='146'/><text class='c-yazi' x='30' y='150' font-size='12' text-anchor='end'>2</text><line class='c-ince' x1='36' y1='126' x2='310' y2='126'/><text class='c-yazi' x='30' y='130' font-size='12' text-anchor='end'>4</text><line class='c-ince' x1='36' y1='106' x2='310' y2='106'/><text class='c-yazi' x='30' y='110' font-size='12' text-anchor='end'>6</text><line class='c-ince' x1='36' y1='86' x2='310' y2='86'/><text class='c-yazi' x='30' y='90' font-size='12' text-anchor='end'>8</text><line class='c-ince' x1='36' y1='66' x2='310' y2='66'/><text class='c-yazi' x='30' y='70' font-size='12' text-anchor='end'>10</text><line class='c-ince' x1='36' y1='46' x2='310' y2='46'/><text class='c-yazi' x='30' y='50' font-size='12' text-anchor='end'>12</text><line class='c-ince' x1='36' y1='26' x2='310' y2='26'/><text class='c-yazi' x='30' y='30' font-size='12' text-anchor='end'>14</text><rect class='c-dolu' x='53.25' y='136' width='34' height='30' rx='0'/><text class='c-yazi' x='70.25' y='184' font-size='13' text-anchor='middle'>P</text><rect class='c-dolu' x='121.75' y='76' width='34' height='90' rx='0'/><text class='c-yazi' x='138.75' y='184' font-size='13' text-anchor='middle'>Q</text><rect class='c-dolu' x='190.25' y='46' width='34' height='120' rx='0'/><text class='c-yazi' x='207.25' y='184' font-size='13' text-anchor='middle'>R</text><rect class='c-dolu' x='258.75' y='116' width='34' height='50' rx='0'/><text class='c-yazi' x='275.75' y='184' font-size='13' text-anchor='middle'>S</text><line class='c-cizgi' x1='36' y1='20' x2='36' y2='166'/><line class='c-cizgi' x1='36' y1='166' x2='310' y2='166'/></svg>",
+   "sik": [
+    "Q ve R",
+    "P ve S",
+    "P ve R",
+    "Q ve S"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "İkisinin de pH’si 7’den büyük: baz.",
+    null,
+    "P asit, ama R’nin pH’si 12: baz.",
+    "S asit, ama Q’nun pH’si 9: baz."
+   ],
+   "ipucu": [
+    "Mavi turnusolu kırmızı yapan grup hangisi?",
+    "Sütunu 7’nin altında kalanları seç."
+   ],
+   "cozum": [
+    "Mavi turnusolu asitler kırmızı yapar: pH < 7.",
+    "P = 3 ve S = 5 asit; Q = 9 ve R = 12 baz."
+   ],
+   "sure": 65
+  },
+  {
+   "id": "asit-26",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Bir termik santralin yakınındaki gölün pH değeri yıllarca ölçülüyor. Santralin bacasına 2016 ölçümünden hemen sonra kükürtlü gazları tutan filtre takılıyor. Bölgede gölü etkileyecek başka bir değişiklik olmuyor.",
+   "kok": "Öğrenciler hangi sonuca ulaşabilir?",
+   "sekil": "<svg viewBox='0 0 320 192'><rect class='c-dolu' x='25' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='65' y='26' font-size='13' text-anchor='middle'>yıl</text><rect class='c-dolu' x='105' y='6' width='190' height='30' rx='0'/><text class='c-yazi' x='200' y='26' font-size='13' text-anchor='middle'>göl suyunun pH değeri</text><rect class='c-cizgi' x='25' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='65' y='56' font-size='13' text-anchor='middle'>2008</text><rect class='c-cizgi' x='105' y='36' width='190' height='30' rx='0'/><text class='c-yazi' x='200' y='56' font-size='13' text-anchor='middle'>6,4</text><rect class='c-cizgi' x='25' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='65' y='86' font-size='13' text-anchor='middle'>2012</text><rect class='c-cizgi' x='105' y='66' width='190' height='30' rx='0'/><text class='c-yazi' x='200' y='86' font-size='13' text-anchor='middle'>5,6</text><rect class='c-cizgi' x='25' y='96' width='80' height='30' rx='0'/><text class='c-yazi' x='65' y='116' font-size='13' text-anchor='middle'>2016</text><rect class='c-cizgi' x='105' y='96' width='190' height='30' rx='0'/><text class='c-yazi' x='200' y='116' font-size='13' text-anchor='middle'>4,9</text><rect class='c-cizgi' x='25' y='126' width='80' height='30' rx='0'/><text class='c-yazi' x='65' y='146' font-size='13' text-anchor='middle'>2020</text><rect class='c-cizgi' x='105' y='126' width='190' height='30' rx='0'/><text class='c-yazi' x='200' y='146' font-size='13' text-anchor='middle'>5,5</text><rect class='c-cizgi' x='25' y='156' width='80' height='30' rx='0'/><text class='c-yazi' x='65' y='176' font-size='13' text-anchor='middle'>2024</text><rect class='c-cizgi' x='105' y='156' width='190' height='30' rx='0'/><text class='c-yazi' x='200' y='176' font-size='13' text-anchor='middle'>6,1</text></svg>",
+   "sik": [
+    "Filtre takıldıktan sonra göl suyunun asitliği azalmıştır.",
+    "Filtre takıldıktan sonra göl suyu baz olmuştur.",
+    "Göl suyu en çok 2016 yılında nötre yakındır.",
+    "Filtreden sonra göl suyunun asitliği artmıştır."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "6,1 hâlâ 7’den küçük: su asidik tarafta.",
+    "2016’da 4,9: 7’ye en uzak değer o yıl.",
+    "pH 4,9’dan 6,1’e çıkmış; asitlik azalmıştır."
+   ],
+   "ipucu": [
+    "2016’ya kadar pH ne yöne gidiyor, sonra ne yöne?",
+    "pH’nin artması, asitliğin azalması demektir."
+   ],
+   "cozum": [
+    "2008-2016: pH 6,4’ten 4,9’a düşmüş; su asitleşmiş.",
+    "Filtre 2016’da takılmış; sonra pH 6,1’e yükselmiş.",
+    "Başka koşullar değişmediğine göre asitlik filtreyle azalmıştır."
+   ],
+   "sure": 130
+  },
+  {
+   "id": "asit-27",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Mermer bir heykelin hangi ortamda zarar gördüğünü araştıran ekip, özdeş mermer parçalarını üç sıvıda eşit süre bekletiyor.\nI. Asidik sıvılar mermeri aşındırmıştır.\nII. Bu deneyde asitlik arttıkça mermerin kütle kaybı artmıştır.\nIII. Bazik sıvı mermeri en çok aşındıran sıvıdır.",
+   "kok": "Buna göre hangi yargılar doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='20' y='6' width='70' height='30' rx='0'/><text class='c-yazi' x='55' y='26' font-size='13' text-anchor='middle'>sıvı</text><rect class='c-dolu' x='90' y='6' width='70' height='30' rx='0'/><text class='c-yazi' x='125' y='26' font-size='13' text-anchor='middle'>pH</text><rect class='c-dolu' x='160' y='6' width='140' height='30' rx='0'/><text class='c-yazi' x='230' y='26' font-size='13' text-anchor='middle'>kütle kaybı (g)</text><rect class='c-cizgi' x='20' y='36' width='70' height='30' rx='0'/><text class='c-yazi' x='55' y='56' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='90' y='36' width='70' height='30' rx='0'/><text class='c-yazi' x='125' y='56' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='160' y='36' width='140' height='30' rx='0'/><text class='c-yazi' x='230' y='56' font-size='13' text-anchor='middle'>6</text><rect class='c-cizgi' x='20' y='66' width='70' height='30' rx='0'/><text class='c-yazi' x='55' y='86' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='90' y='66' width='70' height='30' rx='0'/><text class='c-yazi' x='125' y='86' font-size='13' text-anchor='middle'>5</text><rect class='c-cizgi' x='160' y='66' width='140' height='30' rx='0'/><text class='c-yazi' x='230' y='86' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='20' y='96' width='70' height='30' rx='0'/><text class='c-yazi' x='55' y='116' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='90' y='96' width='70' height='30' rx='0'/><text class='c-yazi' x='125' y='116' font-size='13' text-anchor='middle'>9</text><rect class='c-cizgi' x='160' y='96' width='140' height='30' rx='0'/><text class='c-yazi' x='230' y='116' font-size='13' text-anchor='middle'>0</text></svg>",
+   "sik": [
+    "Yalnız I",
+    "II ve III",
+    "I, II ve III",
+    "I ve II"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "I doğru, ama asitliği çok olan sıvıda kaybın daha çok olduğu da tabloda var.",
+    "III yanlış: 3. sıvının pH’si 9, baz; kayıp yok, bu mermerin bazda eridiğini göstermez.",
+    "III yanlış: pH’si 9 olan sıvıda mermer kütle kaybetmemiş.",
+    null
+   ],
+   "ipucu": [
+    "Kütle kaybı olan sıvıların pH değerlerine bak.",
+    "1. ve 2. sıvıyı karşılaştır: pH küçülünce kayıp ne olmuş?"
+   ],
+   "cozum": [
+    "Kayıp yalnız pH’si 7’den küçük sıvılarda var: I doğru.",
+    "pH 2’de 6 g, pH 5’te 1 g: asitlik arttıkça kayıp artmış. II doğru.",
+    "pH 9’da kayıp 0 g: III yanlış."
+   ],
+   "sure": 130
+  }
+ ],
+ "hata": [
+  {
+   "soru": "pH değerleri 3 ve 6 olan iki sıvıdan hangisi daha asidiktir?",
+   "satir": [
+    "İkisi de 7’den küçük, yani asit.",
+    "6 sayısı 3’ten büyüktür.",
+    "Sayı büyükse asitlik de büyüktür.",
+    "Daha asidik olan, pH’si 6 olandır."
+   ],
+   "yanlis": 2,
+   "neden": "pH ile asitlik ters yöndedir: pH küçüldükçe asitlik artar.",
+   "dogrusu": "0’a daha yakın olan 3 daha asidiktir."
+  },
+  {
+   "soru": "Mavi turnusol bir sıvıda mavi kalıyor. Sıvı için ne söylenir?",
+   "satir": [
+    "Sıvı asit olsaydı kâğıt kırmızı olurdu.",
+    "Kâğıt mavi kaldığına göre sıvı asit değildir.",
+    "Öyleyse sıvı kesinlikle bazdır."
+   ],
+   "yanlis": 2,
+   "neden": "Nötr bir sıvıda da mavi turnusol mavi kalır; tek kâğıt yetmez.",
+   "dogrusu": "Sıvı baz ya da nötrdür. Kırmızı turnusolla da denemek gerekir."
+  },
+  {
+   "soru": "Mermer lavabodaki kireç lekesi için hangi madde seçilmeli?",
+   "satir": [
+    "Kireç lekesi asitle çözülür.",
+    "Mermer de asitle tepkimeye girer.",
+    "Asit yalnız lekeyi etkiler, mermere dokunmaz.",
+    "Tuz ruhu dökülebilir."
+   ],
+   "yanlis": 2,
+   "neden": "Asit lekeyi mermerden ayırt etmez; mermeri de aşındırır.",
+   "dogrusu": "Mermerde asitli ürün kullanılmaz; mermere uygun, asitsiz bir temizleyici seçilir."
+  }
+ ],
+ "soy": [
+  {
+   "cumle": [
+    {
+     "t": "İdil, bayramdan önce evi toparlıyor.",
+     "g": false
+    },
+    {
+     "t": "Radyoda sevdiği program var.",
+     "g": false
+    },
+    {
+     "t": "Elinde sirkeli su dolu bir kova bulunuyor.",
+     "g": true
+    },
+    {
+     "t": "Cam pencereyi, porselen tabakları ve mermer tezgâhı silmeyi düşünüyor.",
+     "g": true
+    },
+    {
+     "t": "Kardeşi de halıyı süpürüyor.",
+     "g": false
+    },
+    {
+     "t": "Sirkeli su bunlardan hangisine zarar verir?",
+     "g": true
+    }
+   ],
+   "asil": "Asit (sirke) hangi yüzeye zarar verir? (mermer tezgâh)"
+  },
+  {
+   "cumle": [
+    {
+     "t": "Okulun doğa kulübü her cuma toplanıyor.",
+     "g": false
+    },
+    {
+     "t": "Öğrenciler yağmur suyunun pH değerini 4,2 ölçüyor.",
+     "g": true
+    },
+    {
+     "t": "Ölçümü yapan Kaan yeni bir defter almış.",
+     "g": false
+    },
+    {
+     "t": "Temiz yağmurun pH değeri yaklaşık 5,6’dır.",
+     "g": true
+    },
+    {
+     "t": "Kulüpte on iki öğrenci var.",
+     "g": false
+    },
+    {
+     "t": "Bu yağmur, asit yağmuru sayılır mı?",
+     "g": true
+    }
+   ],
+   "asil": "pH’si 4,2 olan yağmur, 5,6’dan daha mı asidik? (evet: asit yağmuru)"
+  }
+ ]
+}

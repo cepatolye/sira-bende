@@ -1,0 +1,1216 @@
+{
+ "konu": "elektrik",
+ "parca": [
+  {
+   "bolum": "Elektrik yükleri",
+   "baslik": "Kazaktan gelen çıtırtı",
+   "adim": [
+    {
+     "yaz": "Kuru bir kış günü yün kazağını çıkarırken çıtırtı duyarsın, saçların havaya kalkar."
+    },
+    {
+     "yaz": "Plastik tarağı saçına sürtüp küçük kâğıt parçalarına yaklaştır. Kâğıtlar tarağa doğru sıçrar.",
+     "sekil": "<svg viewBox='0 0 320 96'><rect class='c-dolu2' x='30' y='16' width='150' height='16' rx='5'/><line class='c-cizgi' x1='40' y1='32' x2='40' y2='44'/><line class='c-cizgi' x1='50' y1='32' x2='50' y2='44'/><line class='c-cizgi' x1='60' y1='32' x2='60' y2='44'/><line class='c-cizgi' x1='70' y1='32' x2='70' y2='44'/><line class='c-cizgi' x1='80' y1='32' x2='80' y2='44'/><line class='c-cizgi' x1='90' y1='32' x2='90' y2='44'/><line class='c-cizgi' x1='100' y1='32' x2='100' y2='44'/><line class='c-cizgi' x1='110' y1='32' x2='110' y2='44'/><line class='c-cizgi' x1='120' y1='32' x2='120' y2='44'/><line class='c-cizgi' x1='130' y1='32' x2='130' y2='44'/><line class='c-cizgi' x1='140' y1='32' x2='140' y2='44'/><line class='c-cizgi' x1='150' y1='32' x2='150' y2='44'/><line class='c-cizgi' x1='160' y1='32' x2='160' y2='44'/><line class='c-cizgi' x1='170' y1='32' x2='170' y2='44'/><rect class='c-dolu' x='60' y='80' width='12' height='7' rx='1'/><rect class='c-dolu' x='92' y='74' width='12' height='7' rx='1'/><rect class='c-dolu' x='118' y='82' width='12' height='7' rx='1'/><rect class='c-dolu' x='146' y='76' width='12' height='7' rx='1'/><rect class='c-dolu' x='80' y='64' width='12' height='7' rx='1'/><rect class='c-dolu' x='130' y='62' width='12' height='7' rx='1'/><path class='c-vurgu' d='M200.0 82.0 L200.0 52.0 M196.6 58.1 L200.0 52.0 L203.4 58.1'/><text class='c-yazi' x='212' y='70' font-size='12' text-anchor='start'>kâğıtlar tarağa</text><text class='c-yazi' x='212' y='85' font-size='12' text-anchor='start'>çekilir</text></svg>"
+    },
+    {
+     "yaz": "Tarak, sürtmeden önce bunu yapmıyordu. Sürtününce **elektriklendi**, yani **yük** kazandı."
+    },
+    {
+     "yaz": "Bu derste önce yükün ne olduğunu, sonra elektrik enerjisinin evde ne işe yaradığını göreceğiz."
+    }
+   ],
+   "soru": {
+    "kok": "Tarak kâğıtları neden çekmeye başladı?",
+    "sik": [
+     "Isındığı için",
+     "Sürtününce elektriklendiği için",
+     "Ağırlaştığı için"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Sıcak bir kaşık kâğıtları çekmez. Neden ısı değil.",
+     null,
+     "Tarağın ağırlığı kâğıtları çekmeye yetmez, zaten değişmedi."
+    ],
+    "evet": "Evet: sürtünme tarağı yüklü hâle getirdi."
+   },
+   "yine": [
+    {
+     "yaz": "Balonu yün kazağına sürtüp duvara değdir. Balon düşmeden durur. Sürtmeden denersen kayıp düşer. Fark, sürtünmeyle gelen yük."
+    }
+   ],
+   "soru2": {
+    "kok": "Hangi olay elektriklenmeyle ilgilidir?",
+    "sik": [
+     "Buzun erimesi",
+     "Taşın suda batması",
+     "Sürtülen balonun duvara tutunması"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Erime ısı ile ilgilidir.",
+     "Batma yoğunlukla ilgilidir.",
+     null
+    ],
+    "evet": "Evet: balon sürtünerek yüklenmiştir."
+   }
+  },
+  {
+   "bolum": "Elektrik yükleri",
+   "baslik": "İki tür yük: artı ve eksi",
+   "adim": [
+    {
+     "yaz": "Her madde **atom** denen çok küçük taneciklerden oluşur. Atomun içinde de daha küçük parçalar vardır."
+    },
+    {
+     "yaz": "**Proton**: atomun ortasındaki çekirdektedir, yükü **artıdır (+)**."
+    },
+    {
+     "yaz": "**Elektron**: çekirdeğin çevresindedir, yükü **eksidir (−)**.",
+     "sekil": "<svg viewBox='0 0 320 130'><circle class='c-ince' cx='110' cy='64' r='52'/><circle class='c-dolu2' cx='110.0' cy='64.0' r='18'/><text class='c-yazi' x='104' y='60' font-size='14' text-anchor='middle'>+</text><text class='c-yazi' x='117' y='60' font-size='14' text-anchor='middle'>+</text><text class='c-yazi' x='110' y='76' font-size='14' text-anchor='middle'>+</text><circle class='c-dolu' cx='157.9' cy='84.2' r='9'/><circle class='c-dolu' cx='68.3' cy='95.1' r='9'/><circle class='c-dolu' cx='104.2' cy='12.3' r='9'/><text class='c-yazi' x='157.895' y='89.2498' font-size='15' text-anchor='middle'>−</text><text class='c-yazi' x='68.3405' y='100.121' font-size='15' text-anchor='middle'>−</text><text class='c-yazi' x='104.168' y='17.3281' font-size='15' text-anchor='middle'>−</text><text class='c-yazi' x='182' y='42' font-size='13' text-anchor='start'>elektron (−)</text><text class='c-yazi' x='182' y='64' font-size='12' text-anchor='start'>çekirdekte proton (+)</text><text class='c-yazi' x='182' y='96' font-size='12' text-anchor='start'>ölçekli değildir</text></svg>"
+    },
+    {
+     "yaz": "Çok önemli: Cisimler elektriklenirken **yalnız elektronlar** yer değiştirir. Protonlar çekirdekte sıkıca durur, bir cisimden ötekine geçmez."
+    },
+    {
+     "yaz": "Aklında kalsın:",
+     "satir": [
+      "proton: +, yerinde durur",
+      "elektron: −, geçebilir"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Sürtünme sırasında bir cisimden ötekine ne geçer?",
+    "sik": [
+     "Elektron",
+     "Proton",
+     "Çekirdek"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Proton çekirdektedir, yerinden ayrılmaz.",
+     "Çekirdek atomun merkezidir, taşınmaz."
+    ],
+    "evet": "Evet: yalnız elektronlar geçer."
+   },
+   "yine": [
+    {
+     "yaz": "Atomu bir ev gibi düşün. Protonlar evin duvarı, elektronlar evden çıkabilen kişiler. Eve giren çıkan hep elektrondur."
+    }
+   ],
+   "soru2": {
+    "kok": "Protonun yükü hangisidir?",
+    "sik": [
+     "Eksi",
+     "Artı",
+     "Yüksüz"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Eksi yüklü olan elektrondur.",
+     null,
+     "Protonun bir yükü vardır."
+    ],
+    "evet": "Evet: proton artı, elektron eksi."
+   }
+  },
+  {
+   "bolum": "Elektrik yükleri",
+   "baslik": "Say ve karar ver: nötr mü, yüklü mü?",
+   "adim": [
+    {
+     "yaz": "Bir cisimde artı ve eksi yükleri sayıp karşılaştırırız.",
+     "sekil": "<svg viewBox='0 0 320 116'><circle class='c-cizgi' cx='56.0' cy='46.0' r='40'/><line class='c-cizgi' x1='41.2' y1='29.2' x2='51.6' y2='29.2'/><line class='c-cizgi' x1='46.4' y1='24' x2='46.4' y2='34.4'/><line class='c-cizgi' x1='41.2' y1='46' x2='51.6' y2='46'/><line class='c-cizgi' x1='46.4' y1='40.8' x2='46.4' y2='51.2'/><line class='c-cizgi' x1='41.2' y1='62.8' x2='51.6' y2='62.8'/><line class='c-cizgi' x1='46.4' y1='57.6' x2='46.4' y2='68'/><line class='c-cizgi' x1='60.4' y1='29.2' x2='70.8' y2='29.2'/><line class='c-cizgi' x1='60.4' y1='46' x2='70.8' y2='46'/><line class='c-cizgi' x1='60.4' y1='62.8' x2='70.8' y2='62.8'/><text class='c-yazi' x='56' y='106' font-size='13' text-anchor='middle'>eşit: nötr</text><circle class='c-cizgi' cx='160.0' cy='46.0' r='40'/><line class='c-cizgi' x1='145.2' y1='37.6' x2='155.6' y2='37.6'/><line class='c-cizgi' x1='150.4' y1='32.4' x2='150.4' y2='42.8'/><line class='c-cizgi' x1='130.8' y1='37.6' x2='141.2' y2='37.6'/><line class='c-cizgi' x1='136' y1='32.4' x2='136' y2='42.8'/><line class='c-cizgi' x1='145.2' y1='54.4' x2='155.6' y2='54.4'/><line class='c-cizgi' x1='150.4' y1='49.2' x2='150.4' y2='59.6'/><line class='c-cizgi' x1='130.8' y1='54.4' x2='141.2' y2='54.4'/><line class='c-cizgi' x1='136' y1='49.2' x2='136' y2='59.6'/><line class='c-cizgi' x1='164.4' y1='37.6' x2='174.8' y2='37.6'/><line class='c-cizgi' x1='164.4' y1='54.4' x2='174.8' y2='54.4'/><text class='c-yazi' x='160' y='106' font-size='13' text-anchor='middle'>+ fazla</text><circle class='c-cizgi' cx='264.0' cy='46.0' r='40'/><line class='c-cizgi' x1='249.2' y1='37.6' x2='259.6' y2='37.6'/><line class='c-cizgi' x1='254.4' y1='32.4' x2='254.4' y2='42.8'/><line class='c-cizgi' x1='249.2' y1='54.4' x2='259.6' y2='54.4'/><line class='c-cizgi' x1='254.4' y1='49.2' x2='254.4' y2='59.6'/><line class='c-cizgi' x1='268.4' y1='37.6' x2='278.8' y2='37.6'/><line class='c-cizgi' x1='282.8' y1='37.6' x2='293.2' y2='37.6'/><line class='c-cizgi' x1='268.4' y1='54.4' x2='278.8' y2='54.4'/><line class='c-cizgi' x1='282.8' y1='54.4' x2='293.2' y2='54.4'/><text class='c-yazi' x='264' y='106' font-size='13' text-anchor='middle'>− fazla</text></svg>"
+    },
+    {
+     "yaz": "Artı ile eksi sayısı **eşitse** cisim **nötrdür**. Dikkat: Nötr, “içinde yük yok” demek değildir. Yük var ama dengede."
+    },
+    {
+     "yaz": "Artı fazlaysa cisim **pozitif (+) yüklüdür**. Bu, cisim **elektron kaybetmiş** demektir."
+    },
+    {
+     "yaz": "Eksi fazlaysa cisim **negatif (−) yüklüdür**. Bu, cisim **elektron kazanmış** demektir."
+    },
+    {
+     "yaz": "Birlikte: 10 protonu, 7 elektronu olan cisim.",
+     "satir": [
+      "+ : 10, − : 7",
+      "+ daha fazla: 10 − 7 = 3",
+      "Cisim pozitif yüklü",
+      "3 elektron kaybetmiş"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "8 protonu ve 11 elektronu olan cisim nasıldır?",
+    "sik": [
+     "Pozitif yüklü",
+     "Nötr",
+     "Negatif yüklü"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Pozitif olması için proton sayısı daha büyük olmalıydı.",
+     "Nötr olması için sayılar eşit olmalıydı.",
+     null
+    ],
+    "evet": "Evet: 3 elektron fazla, cisim negatif."
+   },
+   "yine": [
+    {
+     "yaz": "Halat çekme oyunu gibi: Bir yanda artılar, öbür yanda eksiler var. Sayılar eşitse berabere, yani nötr. Hangisi çoksa cisim onun adını alır."
+    }
+   ],
+   "soru2": {
+    "kok": "Nötr bir cisim için hangisi doğrudur?",
+    "sik": [
+     "Artı ve eksi yük sayısı eşittir",
+     "İçinde hiç yük yoktur",
+     "Yalnız artı yükü vardır"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Nötr cismin içinde de proton ve elektron bulunur.",
+     "Yalnız artı olsa cisim pozitif yüklü olurdu."
+    ],
+    "evet": "Evet: yük var ama dengede."
+   }
+  },
+  {
+   "bolum": "Elektrik yükleri",
+   "baslik": "Aynılar iter, zıtlar çeker",
+   "adim": [
+    {
+     "yaz": "İki küçük topu iple yan yana asalım ve yükleyelim.",
+     "sekil": "<svg viewBox='0 0 320 116'><line class='c-cizgi' x1='10' y1='10' x2='102' y2='10'/><line class='c-cizgi' x1='38' y1='10' x2='26' y2='64'/><circle class='c-dolu' cx='26.0' cy='74.0' r='12'/><text class='c-yazi' x='26' y='79.5' font-size='15' text-anchor='middle'>+</text><line class='c-cizgi' x1='74' y1='10' x2='86' y2='64'/><circle class='c-dolu' cx='86.0' cy='74.0' r='12'/><text class='c-yazi' x='86' y='79.5' font-size='15' text-anchor='middle'>+</text><text class='c-yazi' x='56' y='110' font-size='13' text-anchor='middle'>iter</text><line class='c-cizgi' x1='114' y1='10' x2='206' y2='10'/><line class='c-cizgi' x1='142' y1='10' x2='130' y2='64'/><circle class='c-dolu' cx='130.0' cy='74.0' r='12'/><text class='c-yazi' x='130' y='79.5' font-size='15' text-anchor='middle'>−</text><line class='c-cizgi' x1='178' y1='10' x2='190' y2='64'/><circle class='c-dolu' cx='190.0' cy='74.0' r='12'/><text class='c-yazi' x='190' y='79.5' font-size='15' text-anchor='middle'>−</text><text class='c-yazi' x='160' y='110' font-size='13' text-anchor='middle'>iter</text><line class='c-cizgi' x1='218' y1='10' x2='310' y2='10'/><line class='c-cizgi' x1='234' y1='10' x2='249' y2='64'/><circle class='c-dolu' cx='249.0' cy='74.0' r='12'/><text class='c-yazi' x='249' y='79.5' font-size='15' text-anchor='middle'>+</text><line class='c-cizgi' x1='294' y1='10' x2='279' y2='64'/><circle class='c-dolu2' cx='279.0' cy='74.0' r='12'/><text class='c-yazi' x='279' y='79.5' font-size='15' text-anchor='middle'>−</text><text class='c-yazi' x='264' y='110' font-size='13' text-anchor='middle'>çeker</text></svg>"
+    },
+    {
+     "yaz": "**Aynı** cins yükler birbirini **iter**: + ile +, − ile −."
+    },
+    {
+     "yaz": "**Zıt** cins yükler birbirini **çeker**: + ile −."
+    },
+    {
+     "yaz": "Birlikte: K topu +. K, L’yi itiyor. L, M’yi çekiyor. M de yüklü.",
+     "satir": [
+      "K +, itiyor: L de +",
+      "L +, çekiyor: M ters, yani −"
+     ]
+    },
+    {
+     "yaz": "Uyarı: Yüklü bir cisim **nötr** bir cismi de çeker; tarağın kâğıdı çekmesi gibi. Bu yüzden “çekiyorsa zıt yüklüdür” demek için ikisinin de yüklü olduğunu bilmelisin."
+    },
+    {
+     "yaz": "**İtme** ise kesin kanıttır: Birbirini itiyorlarsa ikisi de yüklüdür ve yükleri aynı cinstir."
+    }
+   ],
+   "soru": {
+    "kok": "Negatif yüklü bir balon, yüklü bir çubuğu itiyor. Çubuğun yükü nedir?",
+    "sik": [
+     "Artı",
+     "Eksi",
+     "Çubuk nötrdür"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Artı olsaydı çekerdi. Burada itme var.",
+     null,
+     "Nötr cisim itilmez."
+    ],
+    "evet": "Evet: itiyorsa aynı cins, yani eksi."
+   },
+   "yine": [
+    {
+     "yaz": "Mıknatısı hatırla: aynı uçlar iter, farklı uçlar çeker. Yüklerde de kural buna benzer; yalnız burada uç değil, artı ve eksi var."
+    }
+   ],
+   "soru2": {
+    "kok": "Hangi ikili birbirini çeker?",
+    "sik": [
+     "+ ile +",
+     "− ile −",
+     "+ ile −"
+    ],
+    "dogru": 2,
+    "neden": [
+     "İkisi de artı: aynı cins, iterler.",
+     "İkisi de eksi: aynı cins, iterler.",
+     null
+    ],
+    "evet": "Evet: zıt yükler çeker."
+   }
+  },
+  {
+   "bolum": "Cisimler nasıl yüklenir?",
+   "baslik": "Birinci yol: sürtünme ile",
+   "adim": [
+    {
+     "yaz": "İki nötr cismi birbirine sürtersek birinden ötekine **elektron** geçer."
+    },
+    {
+     "yaz": "Elektron **veren** cisim pozitif, **alan** cisim negatif olur. İkisi **zıt** cins yüklenir.",
+     "sekil": "<svg viewBox='0 0 320 116'><circle class='c-cizgi' cx='82.0' cy='46.0' r='40'/><line class='c-cizgi' x1='67.2' y1='29.2' x2='77.6' y2='29.2'/><line class='c-cizgi' x1='72.4' y1='24' x2='72.4' y2='34.4'/><line class='c-cizgi' x1='67.2' y1='46' x2='77.6' y2='46'/><line class='c-cizgi' x1='72.4' y1='40.8' x2='72.4' y2='51.2'/><line class='c-cizgi' x1='67.2' y1='62.8' x2='77.6' y2='62.8'/><line class='c-cizgi' x1='72.4' y1='57.6' x2='72.4' y2='68'/><line class='c-cizgi' x1='86.4' y1='37.6' x2='96.8' y2='37.6'/><line class='c-cizgi' x1='86.4' y1='54.4' x2='96.8' y2='54.4'/><text class='c-yazi' x='82' y='106' font-size='13' text-anchor='middle'>veren: +</text><circle class='c-cizgi' cx='238.0' cy='46.0' r='40'/><line class='c-cizgi' x1='223.2' y1='29.2' x2='233.6' y2='29.2'/><line class='c-cizgi' x1='228.4' y1='24' x2='228.4' y2='34.4'/><line class='c-cizgi' x1='223.2' y1='46' x2='233.6' y2='46'/><line class='c-cizgi' x1='228.4' y1='40.8' x2='228.4' y2='51.2'/><line class='c-cizgi' x1='223.2' y1='62.8' x2='233.6' y2='62.8'/><line class='c-cizgi' x1='228.4' y1='57.6' x2='228.4' y2='68'/><line class='c-cizgi' x1='242.4' y1='37.6' x2='252.8' y2='37.6'/><line class='c-cizgi' x1='256.8' y1='37.6' x2='267.2' y2='37.6'/><line class='c-cizgi' x1='242.4' y1='54.4' x2='252.8' y2='54.4'/><line class='c-cizgi' x1='256.8' y1='54.4' x2='267.2' y2='54.4'/><text class='c-yazi' x='238' y='106' font-size='13' text-anchor='middle'>alan: −</text></svg>"
+    },
+    {
+     "yaz": "Birlikte say. İkisi de başta 3 artı, 3 eksi. 1 elektron geçti.",
+     "satir": [
+      "Veren: 3 artı, 2 eksi",
+      "Alan: 3 artı, 4 eksi",
+      "Kaç elektron verildiyse o kadar alındı"
+     ]
+    },
+    {
+     "yaz": "Kitaplarda hep geçen iki örnek var. Hangisinin elektron aldığını tablodan öğren.",
+     "sekil": "<svg viewBox='0 0 320 94'><rect class='c-dolu' x='4' y='5' width='94' height='28' rx='0'/><text class='c-yazi' x='51' y='23.5' font-size='12' text-anchor='middle'>Sürtülenler</text><rect class='c-dolu' x='98' y='5' width='112' height='28' rx='0'/><text class='c-yazi' x='154' y='23.5' font-size='12' text-anchor='middle'>Elektron veren (+)</text><rect class='c-dolu' x='210' y='5' width='106' height='28' rx='0'/><text class='c-yazi' x='263' y='23.5' font-size='12' text-anchor='middle'>Elektron alan (−)</text><rect class='c-cizgi' x='4' y='33' width='94' height='28' rx='0'/><text class='c-yazi' x='51' y='51.5' font-size='12' text-anchor='middle'>cam ile ipek</text><rect class='c-cizgi' x='98' y='33' width='112' height='28' rx='0'/><text class='c-yazi' x='154' y='51.5' font-size='12' text-anchor='middle'>cam</text><rect class='c-cizgi' x='210' y='33' width='106' height='28' rx='0'/><text class='c-yazi' x='263' y='51.5' font-size='12' text-anchor='middle'>ipek</text><rect class='c-cizgi' x='4' y='61' width='94' height='28' rx='0'/><text class='c-yazi' x='51' y='79.5' font-size='12' text-anchor='middle'>ebonit ile yün</text><rect class='c-cizgi' x='98' y='61' width='112' height='28' rx='0'/><text class='c-yazi' x='154' y='79.5' font-size='12' text-anchor='middle'>yün</text><rect class='c-cizgi' x='210' y='61' width='106' height='28' rx='0'/><text class='c-yazi' x='263' y='79.5' font-size='12' text-anchor='middle'>ebonit</text></svg>"
+    },
+    {
+     "yaz": "**Ebonit**, sert ve siyah bir plastik gibidir. Aynı şekilde yüne ya da saça sürtülen plastik balon da negatif yüklenir."
+    },
+    {
+     "yaz": "Dikkat: “Cam artı yük kazandı” demek yanlıştır. Cam **eksi yük kaybetti**, bu yüzden artısı fazla kaldı."
+    }
+   ],
+   "soru": {
+    "kok": "Cam çubuk ipeğe sürtülünce ne olur?",
+    "sik": [
+     "Cam elektron verir, + yüklenir",
+     "Cam proton alır, + yüklenir",
+     "Cam ve ipek − yüklenir"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Proton yerinden ayrılmaz. Cam artıyı almadı, eksiyi verdi.",
+     "Sürtünmede ikisi aynı cins yüklenmez; biri verir, öteki alır."
+    ],
+    "evet": "Evet: ipek de o elektronları alıp − olur."
+   },
+   "yine": [
+    {
+     "yaz": "İki kişinin cebinde eşit para ve borç olduğunu düşün. Biri borcunu ötekine verirse kendisi artıya geçer, öteki eksiye. Eksi yük, borç gibidir."
+    }
+   ],
+   "soru2": {
+    "kok": "Ebonit çubuk yüne sürtülüyor. Yünün yükü ne olur?",
+    "sik": [
+     "Negatif",
+     "Pozitif",
+     "Nötr kalır"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Negatif olan elektron alandır; burada ebonit alır.",
+     null,
+     "Yün elektron verdi; dengesi bozuldu."
+    ],
+    "evet": "Evet: yün elektron verir, + olur."
+   }
+  },
+  {
+   "bolum": "Cisimler nasıl yüklenir?",
+   "baslik": "İkinci yol: dokunma ile",
+   "adim": [
+    {
+     "yaz": "Yüklü bir küreyi nötr bir küreye **dokundurursak** yük paylaşılır."
+    },
+    {
+     "yaz": "Dokunduktan sonra ikisi de **aynı cins** yüklenir.",
+     "sekil": "<svg viewBox='0 0 320 130'><circle class='c-cizgi' cx='50.0' cy='42.0' r='30'/><line class='c-cizgi' x1='53.3' y1='35.7' x2='61.1' y2='35.7'/><line class='c-cizgi' x1='64.1' y1='35.7' x2='71.9' y2='35.7'/><line class='c-cizgi' x1='53.3' y1='48.3' x2='61.1' y2='48.3'/><line class='c-cizgi' x1='64.1' y1='48.3' x2='71.9' y2='48.3'/><circle class='c-cizgi' cx='120.0' cy='42.0' r='30'/><text class='c-yazi' x='50' y='92' font-size='12' text-anchor='middle'>− yüklü</text><text class='c-yazi' x='120' y='92' font-size='12' text-anchor='middle'>nötr</text><path class='c-vurgu' d='M162.0 42.0 L188.0 42.0 M181.9 38.6 L188.0 42.0 L181.9 45.4'/><circle class='c-cizgi' cx='226.0' cy='42.0' r='26'/><circle class='c-cizgi' cx='284.0' cy='42.0' r='26'/><line class='c-cizgi' x1='212' y1='42' x2='222' y2='42'/><line class='c-cizgi' x1='230' y1='42' x2='240' y2='42'/><line class='c-cizgi' x1='270' y1='42' x2='280' y2='42'/><line class='c-cizgi' x1='288' y1='42' x2='298' y2='42'/><text class='c-yazi' x='255' y='92' font-size='12' text-anchor='middle'>ikisi de −</text><text class='c-yazi' x='160' y='120' font-size='12' text-anchor='middle'>yalnız fazla olan yükler çizildi</text></svg>"
+    },
+    {
+     "yaz": "Küreler **özdeşse** (aynı büyüklükte, aynı maddeden) toplam yükü **eşit** paylaşırlar."
+    },
+    {
+     "yaz": "Özdeş küreler: biri +8, öteki −2.",
+     "satir": [
+      "Önce topla: +8 ile −2 birleşir, +6 kalır",
+      "İkiye böl: 6 ÷ 2 = 3",
+      "Her biri +3 olur"
+     ]
+    },
+    {
+     "yaz": "Yüklerin büyüklüğü eşit ve cinsleri zıtsa, örneğin +5 ile −5, birbirini dengeler; ikisi de nötr olur."
+    }
+   ],
+   "soru": {
+    "kok": "Yükü −10 olan küre, özdeşi nötr küreye dokundurulup ayrılıyor. Her birinin yükü ne olur?",
+    "sik": [
+     "−10",
+     "+5",
+     "−5"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Yük çoğalmaz; −10 iki küreye paylaşılır.",
+     "İşaret değişmez; paylaşılan yük eksidir.",
+     null
+    ],
+    "evet": "Evet: −10 ikiye bölündü."
+   },
+   "yine": [
+    {
+     "yaz": "Bir sürahi suyu boş bir eş sürahiyle paylaşırsan ikisinde de yarım kalır. Su çoğalmaz, yalnız paylaşılır."
+    }
+   ],
+   "soru2": {
+    "kok": "Pozitif yüklü küre nötr bir küreye dokundurulursa nötr olan nasıl yüklenir?",
+    "sik": [
+     "Pozitif",
+     "Negatif",
+     "Yine nötr kalır"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Dokunmada zıt değil, aynı cins yük oluşur.",
+     "Yük paylaşılır; nötr küre artık yüklüdür."
+    ],
+    "evet": "Evet: dokunmada ikisi aynı cins olur."
+   }
+  },
+  {
+   "bolum": "Cisimler nasıl yüklenir?",
+   "baslik": "Üçüncü yol: etki ile",
+   "adim": [
+    {
+     "yaz": "Bu kez **dokundurmuyoruz**, yalnız yaklaştırıyoruz. Negatif çubuğu nötr bir metal küreye yaklaştıralım.",
+     "sekil": "<svg viewBox='0 0 320 118'><rect class='c-dolu2' x='10' y='46' width='120' height='20' rx='5'/><text class='c-yazi' x='25' y='61.5' font-size='16' text-anchor='middle'>−</text><text class='c-yazi' x='55' y='61.5' font-size='16' text-anchor='middle'>−</text><text class='c-yazi' x='85' y='61.5' font-size='16' text-anchor='middle'>−</text><text class='c-yazi' x='115' y='61.5' font-size='16' text-anchor='middle'>−</text><text class='c-yazi' x='70' y='40' font-size='12' text-anchor='middle'>yüklü çubuk</text><circle class='c-cizgi' cx='220.0' cy='56.0' r='38'/><line class='c-cizgi' x1='191' y1='38' x2='201' y2='38'/><line class='c-cizgi' x1='196' y1='33' x2='196' y2='43'/><line class='c-cizgi' x1='239' y1='38' x2='249' y2='38'/><line class='c-cizgi' x1='186' y1='56' x2='196' y2='56'/><line class='c-cizgi' x1='191' y1='51' x2='191' y2='61'/><line class='c-cizgi' x1='244' y1='56' x2='254' y2='56'/><line class='c-cizgi' x1='191' y1='74' x2='201' y2='74'/><line class='c-cizgi' x1='196' y1='69' x2='196' y2='79'/><line class='c-cizgi' x1='239' y1='74' x2='249' y2='74'/><text class='c-yazi' x='220' y='112' font-size='12' text-anchor='middle'>nötr küre</text></svg>"
+    },
+    {
+     "yaz": "Çubuktaki eksiler küredeki elektronları **iter**. Elektronlar kürenin uzak tarafına kaçar. Yakın tarafta artı fazla kalır."
+    },
+    {
+     "yaz": "Kürenin toplam yükü değişmedi, hâlâ nötr. Yalnız yükler **ayrıldı**. Çubuk uzaklaşınca eski hâline döner."
+    },
+    {
+     "yaz": "Yaklaşan cisim + olsaydı:",
+     "satir": [
+      "Elektronları çekerdi",
+      "Yakın taraf −, uzak taraf + olurdu",
+      "Kural: yakın taraf hep zıt"
+     ]
+    },
+    {
+     "yaz": "Kâğıdın tarağa çekilmesi de buna benzer: yakın taraf zıt yüklü olduğu için çekilir."
+    },
+    {
+     "yaz": "İki küre birbirine değerken çubuk yaklaştırılıp küreler **çubuk yakındayken** ayrılırsa, yakındaki çubuğa zıt, uzaktaki çubukla aynı cins yüklü kalır."
+    }
+   ],
+   "soru": {
+    "kok": "+ yüklü çubuk nötr metal küreye yaklaştırılıyor. Kürenin çubuğa yakın tarafı nasıl olur?",
+    "sik": [
+     "+ yüklü",
+     "− yüklü",
+     "Hiç yük kalmaz"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Aynı cins yük yakında toplanmaz.",
+     null,
+     "Yükler kaybolmaz, yalnız yer değiştirir."
+    ],
+    "evet": "Evet: elektronlar + çubuğa doğru toplanır."
+   },
+   "yine": [
+    {
+     "yaz": "Sınıfta sevmediğin bir ses arkadan gelirse öne kaçarsın. Kişi sayısı değişmez, yalnız yerler değişir. Elektronlar da böyle yer değiştirir."
+    }
+   ],
+   "soru2": {
+    "kok": "Etki ile elektriklenmede cisimler nasıldır?",
+    "sik": [
+     "Birbirine sürtülür",
+     "Birbirine dokunur",
+     "Birbirine yalnız yaklaştırılır"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Sürtmek birinci yoldu.",
+     "Dokunmak ikinci yoldu.",
+     null
+    ],
+    "evet": "Evet: dokunma yok, yalnız yaklaştırma var."
+   }
+  },
+  {
+   "bolum": "Elektroskop ve topraklama",
+   "baslik": "Elektroskop: yük var mı?",
+   "adim": [
+    {
+     "yaz": "**Elektroskop**, bir cismin yüklü olup olmadığını anlamaya yarayan alettir. Üstte metal **topuz**, altta iki ince metal **yaprak** vardır.",
+     "sekil": "<svg viewBox='0 0 320 150'><rect class='c-cizgi' x='64' y='50' width='92' height='66' rx='5'/><circle class='c-dolu' cx='110.0' cy='24.0' r='10'/><line class='c-cizgi' x1='110' y1='34' x2='110' y2='66'/><line class='c-vurgu' x1='110' y1='66' x2='108.5' y2='100'/><line class='c-vurgu' x1='110' y1='66' x2='111.5' y2='100'/><text class='c-yazi' x='110' y='133' font-size='12' text-anchor='middle'>nötr: yapraklar kapalı</text><text class='c-yazi' x='132' y='28' font-size='12' text-anchor='start'>topuz</text><line class='c-ince' x1='114' y1='92' x2='166' y2='92'/><text class='c-yazi' x='170' y='96' font-size='12' text-anchor='start'>yapraklar</text></svg>"
+    },
+    {
+     "yaz": "Yüklü bir cismi topuza dokundurursak yük yapraklara da yayılır. İki yaprak **aynı** cins yüklenir."
+    },
+    {
+     "yaz": "Aynı cins yükler birbirini iter. Bu yüzden yapraklar **açılır**.",
+     "sekil": "<svg viewBox='0 0 320 152'><rect class='c-cizgi' x='34' y='50' width='92' height='66' rx='5'/><circle class='c-dolu' cx='80.0' cy='24.0' r='10'/><line class='c-cizgi' x1='80' y1='34' x2='80' y2='66'/><line class='c-vurgu' x1='80' y1='66' x2='66.2' y2='97.1'/><text class='c-yazi' x='57.171' y='99.0605' font-size='16' text-anchor='middle'>−</text><line class='c-vurgu' x1='80' y1='66' x2='93.8' y2='97.1'/><text class='c-yazi' x='102.829' y='99.0605' font-size='16' text-anchor='middle'>−</text><text class='c-yazi' x='80' y='29.5' font-size='15' text-anchor='middle'>−</text><text class='c-yazi' x='80' y='133' font-size='12' text-anchor='middle'>az yük: az açık</text><rect class='c-cizgi' x='190' y='50' width='92' height='66' rx='5'/><circle class='c-dolu' cx='236.0' cy='24.0' r='10'/><line class='c-cizgi' x1='236' y1='34' x2='236' y2='66'/><line class='c-vurgu' x1='236' y1='66' x2='210' y2='87.9'/><text class='c-yazi' x='200.954' y='89.8548' font-size='16' text-anchor='middle'>−</text><line class='c-vurgu' x1='236' y1='66' x2='262' y2='87.9'/><text class='c-yazi' x='271.046' y='89.8548' font-size='16' text-anchor='middle'>−</text><text class='c-yazi' x='236' y='29.5' font-size='15' text-anchor='middle'>−</text><text class='c-yazi' x='236' y='133' font-size='12' text-anchor='middle'>çok yük: çok açık</text></svg>"
+    },
+    {
+     "yaz": "Okuması:",
+     "satir": [
+      "Kapalı: elektroskop nötr",
+      "Açık: elektroskop yüklü",
+      "Çok açık: yükü daha fazla"
+     ]
+    },
+    {
+     "yaz": "Dikkat: Açık yapraklar yükün **cinsini söylemez**. Artıyla da eksiyle de aynı biçimde açılır."
+    }
+   ],
+   "soru": {
+    "kok": "Elektroskobun yaprakları açık duruyor. Kesin olarak ne söylenir?",
+    "sik": [
+     "Elektroskop yüklüdür",
+     "Yükü artıdır",
+     "Yükü eksidir"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Artı yükle de eksi yükle de açılır; cinsini bu görüntüden bilemeyiz.",
+     "Eksi yükle de artı yükle de açılır; cinsini bu görüntüden bilemeyiz."
+    ],
+    "evet": "Evet: açıksa yük var, cinsi belli değil."
+   },
+   "yine": [
+    {
+     "yaz": "Birbirine küsmüş iki kişi yan yana durmaz, uzaklaşır. Aynı cins yüklenen yapraklar da birbirinden uzaklaşır."
+    }
+   ],
+   "soru2": {
+    "kok": "Yapraklar neden açılır?",
+    "sik": [
+     "Isınıp genleştikleri için",
+     "Aynı cins yüklenip birbirini ittikleri için",
+     "Zıt yüklenip çekiştikleri için"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Burada ısı yok, yük var.",
+     null,
+     "Zıt yükler çekerdi; yapraklar kapanırdı."
+    ],
+    "evet": "Evet: aynı cins yükler iter."
+   }
+  },
+  {
+   "bolum": "Elektroskop ve topraklama",
+   "baslik": "Elektroskop: yükün cinsi ne?",
+   "adim": [
+    {
+     "yaz": "Cinsi bulmak için yükünü **bildiğimiz** bir elektroskop gerekir. Negatif yüklü bir elektroskop alalım, yüklü bir çubuğu **dokundurmadan** yaklaştıralım."
+    },
+    {
+     "yaz": "**− çubuk yaklaşırsa** topuzdaki elektronları aşağı iter. Yapraklarda eksi artar, yapraklar **daha çok açılır**.",
+     "sekil": "<svg viewBox='0 0 320 176'><rect class='c-cizgi' x='34' y='76' width='92' height='66' rx='5'/><circle class='c-dolu' cx='80.0' cy='50.0' r='10'/><line class='c-cizgi' x1='80' y1='60' x2='80' y2='92'/><line class='c-vurgu' x1='80' y1='92' x2='65.1' y2='122.6'/><text class='c-yazi' x='56.0954' y='124.559' font-size='16' text-anchor='middle'>−</text><line class='c-vurgu' x1='80' y1='92' x2='94.9' y2='122.6'/><text class='c-yazi' x='103.905' y='124.559' font-size='16' text-anchor='middle'>−</text><text class='c-yazi' x='80' y='159' font-size='12' text-anchor='middle'>önce</text><rect class='c-cizgi' x='190' y='76' width='92' height='66' rx='5'/><circle class='c-dolu' cx='236.0' cy='50.0' r='10'/><line class='c-cizgi' x1='236' y1='60' x2='236' y2='92'/><line class='c-vurgu' x1='236' y1='92' x2='208.5' y2='112'/><text class='c-yazi' x='199.493' y='113.985' font-size='16' text-anchor='middle'>−</text><line class='c-vurgu' x1='236' y1='92' x2='263.5' y2='112'/><text class='c-yazi' x='272.507' y='113.985' font-size='16' text-anchor='middle'>−</text><text class='c-yazi' x='236' y='159' font-size='12' text-anchor='middle'>− çubuk yaklaşınca</text><rect class='c-dolu2' x='186' y='6' width='100' height='20' rx='5'/><text class='c-yazi' x='198.5' y='21.5' font-size='16' text-anchor='middle'>−</text><text class='c-yazi' x='223.5' y='21.5' font-size='16' text-anchor='middle'>−</text><text class='c-yazi' x='248.5' y='21.5' font-size='16' text-anchor='middle'>−</text><text class='c-yazi' x='273.5' y='21.5' font-size='16' text-anchor='middle'>−</text></svg>"
+    },
+    {
+     "yaz": "**+ çubuk yaklaşırsa** elektronları yukarı, topuza çeker. Yapraklarda eksi azalır, yapraklar **biraz kapanır**.",
+     "sekil": "<svg viewBox='0 0 320 176'><rect class='c-cizgi' x='34' y='76' width='92' height='66' rx='5'/><circle class='c-dolu' cx='80.0' cy='50.0' r='10'/><line class='c-cizgi' x1='80' y1='60' x2='80' y2='92'/><line class='c-vurgu' x1='80' y1='92' x2='58.1' y2='118'/><text class='c-yazi' x='49.1452' y='120.046' font-size='16' text-anchor='middle'>−</text><line class='c-vurgu' x1='80' y1='92' x2='101.9' y2='118'/><text class='c-yazi' x='110.855' y='120.046' font-size='16' text-anchor='middle'>−</text><text class='c-yazi' x='80' y='159' font-size='12' text-anchor='middle'>önce</text><rect class='c-cizgi' x='190' y='76' width='92' height='66' rx='5'/><circle class='c-dolu' cx='236.0' cy='50.0' r='10'/><line class='c-cizgi' x1='236' y1='60' x2='236' y2='92'/><line class='c-vurgu' x1='236' y1='92' x2='227.8' y2='125'/><text class='c-yazi' x='218.775' y='126.99' font-size='16' text-anchor='middle'>−</text><line class='c-vurgu' x1='236' y1='92' x2='244.2' y2='125'/><text class='c-yazi' x='253.225' y='126.99' font-size='16' text-anchor='middle'>−</text><text class='c-yazi' x='236' y='159' font-size='12' text-anchor='middle'>+ çubuk yaklaşınca</text><rect class='c-dolu2' x='186' y='6' width='100' height='20' rx='5'/><text class='c-yazi' x='198.5' y='21.5' font-size='16' text-anchor='middle'>+</text><text class='c-yazi' x='223.5' y='21.5' font-size='16' text-anchor='middle'>+</text><text class='c-yazi' x='248.5' y='21.5' font-size='16' text-anchor='middle'>+</text><text class='c-yazi' x='273.5' y='21.5' font-size='16' text-anchor='middle'>+</text></svg>"
+    },
+    {
+     "yaz": "Kural, yüklü çubuklar için:",
+     "satir": [
+      "Açıklık arttı: aynı cins",
+      "Açıklık azaldı: zıt cins"
+     ]
+    },
+    {
+     "yaz": "Nötr bir elektroskoba yüklü cisim yaklaştırılırsa yapraklar açılır, uzaklaştırılınca yeniden kapanır. Bu, etki ile elektriklenmedir."
+    }
+   ],
+   "soru": {
+    "kok": "+ yüklü elektroskoba yaklaştırılan yüklü çubuk yaprakları daha çok açıyor. Çubuğun yükü nedir?",
+    "sik": [
+     "Eksi",
+     "Bilinemez",
+     "Artı"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Eksi olsaydı yapraklar kapanmaya başlardı.",
+     "Elektroskobun yükü verilmiş; değişime bakarak bulunur.",
+     null
+    ],
+    "evet": "Evet: açıklık arttı, aynı cins."
+   },
+   "yine": [
+    {
+     "yaz": "Aynı cins gelince yaprakların yükü güçlenir, zıt cins gelince zayıflar. Yalnız “arttı mı, azaldı mı” diye bak.",
+     "sekil": "<svg viewBox='0 0 320 150'><rect class='c-dolu' x='10' y='5' width='100' height='28' rx='0'/><text class='c-yazi' x='60' y='23.5' font-size='13' text-anchor='middle'>Elektroskop</text><rect class='c-dolu' x='110' y='5' width='80' height='28' rx='0'/><text class='c-yazi' x='150' y='23.5' font-size='13' text-anchor='middle'>Çubuk</text><rect class='c-dolu' x='190' y='5' width='120' height='28' rx='0'/><text class='c-yazi' x='250' y='23.5' font-size='13' text-anchor='middle'>Yapraklar</text><rect class='c-cizgi' x='10' y='33' width='100' height='28' rx='0'/><text class='c-yazi' x='60' y='51.5' font-size='13' text-anchor='middle'>−</text><rect class='c-cizgi' x='110' y='33' width='80' height='28' rx='0'/><text class='c-yazi' x='150' y='51.5' font-size='13' text-anchor='middle'>−</text><rect class='c-cizgi' x='190' y='33' width='120' height='28' rx='0'/><text class='c-yazi' x='250' y='51.5' font-size='13' text-anchor='middle'>daha açık</text><rect class='c-cizgi' x='10' y='61' width='100' height='28' rx='0'/><text class='c-yazi' x='60' y='79.5' font-size='13' text-anchor='middle'>−</text><rect class='c-cizgi' x='110' y='61' width='80' height='28' rx='0'/><text class='c-yazi' x='150' y='79.5' font-size='13' text-anchor='middle'>+</text><rect class='c-cizgi' x='190' y='61' width='120' height='28' rx='0'/><text class='c-yazi' x='250' y='79.5' font-size='13' text-anchor='middle'>daha kapalı</text><rect class='c-cizgi' x='10' y='89' width='100' height='28' rx='0'/><text class='c-yazi' x='60' y='107.5' font-size='13' text-anchor='middle'>+</text><rect class='c-cizgi' x='110' y='89' width='80' height='28' rx='0'/><text class='c-yazi' x='150' y='107.5' font-size='13' text-anchor='middle'>+</text><rect class='c-cizgi' x='190' y='89' width='120' height='28' rx='0'/><text class='c-yazi' x='250' y='107.5' font-size='13' text-anchor='middle'>daha açık</text><rect class='c-cizgi' x='10' y='117' width='100' height='28' rx='0'/><text class='c-yazi' x='60' y='135.5' font-size='13' text-anchor='middle'>+</text><rect class='c-cizgi' x='110' y='117' width='80' height='28' rx='0'/><text class='c-yazi' x='150' y='135.5' font-size='13' text-anchor='middle'>−</text><rect class='c-cizgi' x='190' y='117' width='120' height='28' rx='0'/><text class='c-yazi' x='250' y='135.5' font-size='13' text-anchor='middle'>daha kapalı</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "− yüklü elektroskoba + yüklü çubuk yaklaştırılırsa yapraklar ne yapar?",
+    "sik": [
+     "Biraz kapanır",
+     "Daha çok açılır",
+     "Hiç değişmez"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Daha çok açılması için aynı cins gerekirdi.",
+     "Çubuk yüklü; yapraklardaki yükü etkiler."
+    ],
+    "evet": "Evet: zıt cins yaklaşınca açıklık azalır."
+   }
+  },
+  {
+   "bolum": "Elektroskop ve topraklama",
+   "baslik": "Topraklama: fazla yükü boşaltmak",
+   "adim": [
+    {
+     "yaz": "Yüklü bir cismi iletken bir telle toprağa bağlarsak cisim nötrleşir. Buna **topraklama** denir."
+    },
+    {
+     "yaz": "Dünya o kadar büyüktür ki elektron alsa da verse de durumu değişmez.",
+     "sekil": "<svg viewBox='0 0 320 150'><circle class='c-cizgi' cx='76.0' cy='38.0' r='26'/><line class='c-cizgi' x1='62' y1='30' x2='72' y2='30'/><line class='c-cizgi' x1='80' y1='30' x2='90' y2='30'/><line class='c-cizgi' x1='71' y1='48' x2='81' y2='48'/><line class='c-cizgi' x1='76' y1='64' x2='76' y2='112'/><line class='c-cizgi' x1='58' y1='112' x2='94' y2='112'/><line class='c-cizgi' x1='65' y1='118' x2='87' y2='118'/><line class='c-cizgi' x1='71' y1='124' x2='81' y2='124'/><path class='c-vurgu' d='M92.0 72.0 L92.0 104.0 M95.4 97.9 L92.0 104.0 L88.6 97.9'/><text class='c-yazi' x='102' y='92' font-size='12' text-anchor='start'>elektron</text><text class='c-yazi' x='76' y='144' font-size='12' text-anchor='middle'>− yüklü: elektron verir</text><circle class='c-cizgi' cx='236.0' cy='38.0' r='26'/><line class='c-cizgi' x1='222' y1='30' x2='232' y2='30'/><line class='c-cizgi' x1='227' y1='25' x2='227' y2='35'/><line class='c-cizgi' x1='240' y1='30' x2='250' y2='30'/><line class='c-cizgi' x1='245' y1='25' x2='245' y2='35'/><line class='c-cizgi' x1='231' y1='48' x2='241' y2='48'/><line class='c-cizgi' x1='236' y1='43' x2='236' y2='53'/><line class='c-cizgi' x1='236' y1='64' x2='236' y2='112'/><line class='c-cizgi' x1='218' y1='112' x2='254' y2='112'/><line class='c-cizgi' x1='225' y1='118' x2='247' y2='118'/><line class='c-cizgi' x1='231' y1='124' x2='241' y2='124'/><path class='c-vurgu' d='M252.0 104.0 L252.0 72.0 M248.6 78.1 L252.0 72.0 L255.4 78.1'/><text class='c-yazi' x='262' y='92' font-size='12' text-anchor='start'>elektron</text><text class='c-yazi' x='236' y='144' font-size='12' text-anchor='middle'>+ yüklü: elektron alır</text></svg>"
+    },
+    {
+     "yaz": "**Negatif** cisim fazla elektronlarını **toprağa verir**. **Pozitif** cisim eksik elektronlarını **topraktan alır**."
+    },
+    {
+     "yaz": "Sık yapılan yanlış: “Pozitif cisim artılarını toprağa verir.” Hayır, artılar hareket etmez. Hareket eden hep elektrondur."
+    },
+    {
+     "yaz": "Birlikte: + yüklü metal küre toprağa bağlandı.",
+     "satir": [
+      "Artısı fazla, elektronu eksik",
+      "Topraktan elektron gelir",
+      "Artı ile eksi eşitlenir: nötr"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Negatif yüklü küre topraklanınca ne olur?",
+    "sik": [
+     "Topraktan küreye proton geçer",
+     "Küreden toprağa elektron geçer",
+     "Topraktan küreye elektron geçer"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Protonlar bir cisimden ötekine geçmez.",
+     null,
+     "Kürede zaten elektron fazlası var, almasına gerek yok."
+    ],
+    "evet": "Evet: fazla elektronlar toprağa akar."
+   },
+   "yine": [
+    {
+     "yaz": "Dünyayı bir deniz gibi düşün. Dolu bardağı denize boşaltırsın ya da boş bardağı denizden doldurursun. Denizin seviyesi değişmiş görünmez."
+    }
+   ],
+   "soru2": {
+    "kok": "Topraklanan yüklü küre sonunda nasıl olur?",
+    "sik": [
+     "Daha çok yüklü",
+     "Toprakla zıt yüklü",
+     "Nötr"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Topraklama yükü artırmaz, dengeler.",
+     "Yük dengelendiği için cismin fazlası kalmaz.",
+     null
+    ],
+    "evet": "Evet: artı ile eksi eşitlenir."
+   }
+  },
+  {
+   "bolum": "Elektroskop ve topraklama",
+   "baslik": "Yıldırım, paratoner ve tanker",
+   "adim": [
+    {
+     "yaz": "Bulutlar hareket ederken yüklenir. Bulut ile yer arasında büyük bir yük akışı olursa buna **yıldırım** denir. Bulutlar arasında ya da bulutun içinde olursa **şimşektir**."
+    },
+    {
+     "yaz": "**Paratoner (yıldırımsavar)**, binanın en üstündeki sivri metal çubuktur. Yıldırımın yükünü bir iletkenle toprağa aktarır.",
+     "sekil": "<svg viewBox='0 0 320 140'><rect class='c-dolu' x='110' y='60' width='80' height='66' rx='5'/><line class='c-vurgu' x1='150' y1='60' x2='150' y2='30'/><line class='c-vurgu' x1='150' y1='60' x2='196' y2='60'/><line class='c-vurgu' x1='196' y1='60' x2='196' y2='132'/><line class='c-cizgi' x1='40' y1='126' x2='290' y2='126'/><text class='c-yazi' x='160' y='30' font-size='12' text-anchor='start'>paratoner</text><text class='c-yazi' x='204' y='96' font-size='12' text-anchor='start'>iletken tel</text><text class='c-yazi' x='204' y='111' font-size='12' text-anchor='start'>toprağa gider</text><text class='c-yazi' x='150' y='98' font-size='13' text-anchor='middle'>bina</text></svg>"
+    },
+    {
+     "yaz": "Yakıt tankerleri yolda sürtünmeyle yüklenir. Kıvılcım çıkarsa yakıt tutuşabilir. Yere değen metal zincir ya da topraklama kablosu yükü toprağa boşaltır."
+    },
+    {
+     "yaz": "Evdeki **topraklı prizler** de aynı işi görür: aletin gövdesine kaçan akımı toprağa yönlendirir."
+    },
+    {
+     "yaz": "Yıldırımlı havada:",
+     "satir": [
+      "Tek ağacın altına girme",
+      "Açık alanda, denizde kalma",
+      "Kapalı bir binaya ya da arabaya gir"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Paratonerin görevi nedir?",
+    "sik": [
+     "Yıldırımın yükünü toprağa aktarmak",
+     "Yıldırımı tamamen önlemek",
+     "Elektrik üretmek"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Yıldırım yine düşebilir; paratoner onu zararsız yoldan indirir.",
+     "Paratoner elektrik üretmez, yükü iletir."
+    ],
+    "evet": "Evet: binayı topraklama ile korur."
+   },
+   "yine": [
+    {
+     "yaz": "Çatıdaki yağmur oluğu yağmuru durdurmaz ama suyu duvara zarar vermeden yere indirir. Paratoner de yıldırım için böyledir."
+    }
+   ],
+   "soru2": {
+    "kok": "Tankerin yere değen zinciri ne işe yarar?",
+    "sik": [
+     "Tankeri yavaşlatır",
+     "Biriken yükü toprağa aktarır",
+     "Tankeri dengede tutar"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Zincir fren değildir.",
+     null,
+     "İnce bir zincir koca tankeri dengeleyemez."
+    ],
+    "evet": "Evet: topraklama yapar, kıvılcımı önler."
+   }
+  },
+  {
+   "bolum": "Elektrik enerjisi neye dönüşür?",
+   "baslik": "Elektrik ısıya dönüşür",
+   "adim": [
+    {
+     "yaz": "Şimdi prizdeki elektriğe geçiyoruz. Elektrik enerjisi bir alete girince başka bir enerjiye **dönüşür**."
+    },
+    {
+     "yaz": "Ütü, elektrik sobası, fırın, tost makinesi, su ısıtıcısı ve saç kurutma makinesinde elektrik **ısıya** dönüşür.",
+     "sekil": "<svg viewBox='0 0 320 54'><rect class='c-dolu' x='4' y='4' width='90.6667' height='44' rx='5'/><text class='c-yazi' x='49.3333' y='22.5' font-size='12' text-anchor='middle'>elektrik</text><text class='c-yazi' x='49.3333' y='37.5' font-size='12' text-anchor='middle'>enerjisi</text><path class='c-vurgu' d='M96.7 26.0 L111.7 26.0 M106.4 23.1 L111.7 26.0 L106.4 28.9'/><rect class='c-dolu2' x='114.667' y='4' width='90.6667' height='44' rx='5'/><text class='c-yazi' x='160' y='30' font-size='12' text-anchor='middle'>direnç teli</text><path class='c-vurgu' d='M207.3 26.0 L222.3 26.0 M217.1 23.1 L222.3 26.0 L217.1 28.9'/><rect class='c-dolu3' x='225.333' y='4' width='90.6667' height='44' rx='5'/><text class='c-yazi' x='270.667' y='22.5' font-size='12' text-anchor='middle'>ısı</text><text class='c-yazi' x='270.667' y='37.5' font-size='12' text-anchor='middle'>enerjisi</text></svg>"
+    },
+    {
+     "yaz": "Bu işi içerideki **direnç teli** yapar. **Direnç**, elektrik akımına gösterilen zorluktur. Akım bu telden geçerken tel ısınır."
+    },
+    {
+     "yaz": "Deneyelim: iki kapta eşit su, aynı direnç teli, aynı süre. Yalnız **pil sayısı** farklı. Çok pilli kaptaki su daha çok ısındı.",
+     "sekil": "<svg viewBox='0 0 320 94'><rect class='c-dolu' x='25' y='5' width='110' height='28' rx='0'/><text class='c-yazi' x='80' y='23.5' font-size='13' text-anchor='middle'>Pil sayısı</text><rect class='c-dolu' x='135' y='5' width='80' height='28' rx='0'/><text class='c-yazi' x='175' y='23.5' font-size='13' text-anchor='middle'>İlk</text><rect class='c-dolu' x='215' y='5' width='80' height='28' rx='0'/><text class='c-yazi' x='255' y='23.5' font-size='13' text-anchor='middle'>Son</text><rect class='c-cizgi' x='25' y='33' width='110' height='28' rx='0'/><text class='c-yazi' x='80' y='51.5' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='135' y='33' width='80' height='28' rx='0'/><text class='c-yazi' x='175' y='51.5' font-size='13' text-anchor='middle'>20 °C</text><rect class='c-cizgi' x='215' y='33' width='80' height='28' rx='0'/><text class='c-yazi' x='255' y='51.5' font-size='13' text-anchor='middle'>22 °C</text><rect class='c-cizgi' x='25' y='61' width='110' height='28' rx='0'/><text class='c-yazi' x='80' y='79.5' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='135' y='61' width='80' height='28' rx='0'/><text class='c-yazi' x='175' y='79.5' font-size='13' text-anchor='middle'>20 °C</text><rect class='c-cizgi' x='215' y='61' width='80' height='28' rx='0'/><text class='c-yazi' x='255' y='79.5' font-size='13' text-anchor='middle'>28 °C</text></svg>"
+    },
+    {
+     "yaz": "Bilerek değiştirdiğimiz pil sayısı **bağımsız değişkendir**. Ölçtüğümüz sıcaklık artışı **bağımlı değişkendir**. Aynı tuttuğumuz su miktarı, ilk sıcaklık, tel ve süre **kontrol edilen değişkenlerdir**."
+    },
+    {
+     "yaz": "**Sigorta** da ısıdan yararlanır. Eriyen telli sigortada akım çok artarsa ince tel erir ve akımı keser. Böylece ev ve alet korunur."
+    },
+    {
+     "yaz": "Birlikte: su ısıtıcısı.",
+     "satir": [
+      "Giren: elektrik enerjisi",
+      "Dönüşen yer: direnç",
+      "Çıkan: ısı enerjisi, su ısınır"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Hangi alette elektrik enerjisi asıl olarak ısıya dönüşür?",
+    "sik": [
+     "Vantilatör",
+     "Çamaşır makinesinin motoru",
+     "Ütü"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Vantilatörün asıl işi pervaneyi döndürmek.",
+     "Motor hareket üretir.",
+     null
+    ],
+    "evet": "Evet: ütünün tabanı direnç teliyle ısınır."
+   },
+   "yine": [
+    {
+     "yaz": "Ellerini hızla birbirine sürtersen ısınırlar. Elektronlar da telde ilerlerken zorlanır ve teli ısıtır."
+    }
+   ],
+   "soru2": {
+    "kok": "Sigortanın görevi nedir?",
+    "sik": [
+     "Akım aşırı artınca devreyi kesmek",
+     "Elektriği depolamak",
+     "Işık vermek"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Elektriği depolayan araç bataryadır.",
+     "Işık veren ampuldür."
+    ],
+    "evet": "Evet: aşırı akımda evi ve aletleri korur."
+   }
+  },
+  {
+   "bolum": "Elektrik enerjisi neye dönüşür?",
+   "baslik": "Elektrik ışığa dönüşür",
+   "adim": [
+    {
+     "yaz": "Ampul, floresan lamba ve LED’de elektrik enerjisi **ışığa** dönüşür. Ama hepsi enerjiyi aynı iyi kullanmaz."
+    },
+    {
+     "yaz": "Eski tip telli (akkor) ampulde ince bir tel ısınıp parlar. Enerjinin çoğu ışığa değil, **ısıya** gider."
+    },
+    {
+     "yaz": "**LED lamba** aynı ışığı çok daha az enerjiyle verir. Yaklaşık değerlere bak.",
+     "sekil": "<svg viewBox='0 0 320 94'><rect class='c-dolu' x='10' y='5' width='150' height='28' rx='0'/><text class='c-yazi' x='85' y='23.5' font-size='13' text-anchor='middle'>Aynı parlaklıkta</text><rect class='c-dolu' x='160' y='5' width='150' height='28' rx='0'/><text class='c-yazi' x='235' y='23.5' font-size='13' text-anchor='middle'>1 saniyede harcanan</text><rect class='c-cizgi' x='10' y='33' width='150' height='28' rx='0'/><text class='c-yazi' x='85' y='51.5' font-size='13' text-anchor='middle'>akkor ampul</text><rect class='c-cizgi' x='160' y='33' width='150' height='28' rx='0'/><text class='c-yazi' x='235' y='51.5' font-size='13' text-anchor='middle'>60 birim</text><rect class='c-cizgi' x='10' y='61' width='150' height='28' rx='0'/><text class='c-yazi' x='85' y='79.5' font-size='13' text-anchor='middle'>LED lamba</text><rect class='c-cizgi' x='160' y='61' width='150' height='28' rx='0'/><text class='c-yazi' x='235' y='79.5' font-size='13' text-anchor='middle'>9 birim</text></svg>"
+    },
+    {
+     "yaz": "Okuyalım:",
+     "satir": [
+      "Verilen ışık aynı",
+      "60 ile 9’u karşılaştır",
+      "LED çok daha az harcıyor: tasarruf"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Akkor ampul yanınca neden elini yakacak kadar ısınır?",
+    "sik": [
+     "İçinde ateş olduğu için",
+     "Enerjinin çoğu ısıya dönüştüğü için",
+     "Güneş ışığını topladığı için"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Ampulün içinde alev yoktur, parlayan teldir.",
+     null,
+     "Ampul gece de ısınır; Güneş’le ilgisi yok."
+    ],
+    "evet": "Evet: ışık için verilen enerjinin çoğu ısı olur."
+   },
+   "yine": [
+    {
+     "yaz": "İki işçi aynı duvarı örüyor. Biri 9 tabak, öteki 60 tabak yemekle. Aynı işi az yemekle yapan daha verimlidir. LED de öyle."
+    }
+   ],
+   "soru2": {
+    "kok": "Aynı ışığı daha az elektrikle veren hangisidir?",
+    "sik": [
+     "Akkor ampul",
+     "İkisi de aynı",
+     "LED lamba"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Akkor ampulde enerjinin çoğu ısıya gider.",
+     "Tablodaki sayılar farklı: 60 ve 9.",
+     null
+    ],
+    "evet": "Evet: LED daha verimlidir."
+   }
+  },
+  {
+   "bolum": "Elektrik enerjisi neye dönüşür?",
+   "baslik": "Elektrik harekete dönüşür",
+   "adim": [
+    {
+     "yaz": "Vantilatör, mikser, çamaşır makinesi, matkap, asansör ve elektrikli otomobilde **elektrik motoru** vardır."
+    },
+    {
+     "yaz": "Elektrik motoru, elektrik enerjisini **hareket enerjisine** dönüştürür.",
+     "sekil": "<svg viewBox='0 0 320 54'><rect class='c-dolu' x='4' y='4' width='90.6667' height='44' rx='5'/><text class='c-yazi' x='49.3333' y='22.5' font-size='12' text-anchor='middle'>elektrik</text><text class='c-yazi' x='49.3333' y='37.5' font-size='12' text-anchor='middle'>enerjisi</text><path class='c-vurgu' d='M96.7 26.0 L111.7 26.0 M106.4 23.1 L111.7 26.0 L106.4 28.9'/><rect class='c-dolu2' x='114.667' y='4' width='90.6667' height='44' rx='5'/><text class='c-yazi' x='160' y='22.5' font-size='12' text-anchor='middle'>elektrik</text><text class='c-yazi' x='160' y='37.5' font-size='12' text-anchor='middle'>motoru</text><path class='c-vurgu' d='M207.3 26.0 L222.3 26.0 M217.1 23.1 L222.3 26.0 L217.1 28.9'/><rect class='c-dolu3' x='225.333' y='4' width='90.6667' height='44' rx='5'/><text class='c-yazi' x='270.667' y='22.5' font-size='12' text-anchor='middle'>hareket</text><text class='c-yazi' x='270.667' y='37.5' font-size='12' text-anchor='middle'>enerjisi</text></svg>"
+    },
+    {
+     "yaz": "Bazı aletler birden çok dönüşüm yapar. Saç kurutma makinesinin direnci ısıtır, motoru havayı üfler.",
+     "sekil": "<svg viewBox='0 0 320 150'><rect class='c-dolu' x='10' y='5' width='130' height='28' rx='0'/><text class='c-yazi' x='75' y='23.5' font-size='12' text-anchor='middle'>Alet</text><rect class='c-dolu' x='140' y='5' width='170' height='28' rx='0'/><text class='c-yazi' x='225' y='23.5' font-size='12' text-anchor='middle'>Asıl dönüşüm</text><rect class='c-cizgi' x='10' y='33' width='130' height='28' rx='0'/><text class='c-yazi' x='75' y='51.5' font-size='12' text-anchor='middle'>ütü, ısıtıcı</text><rect class='c-cizgi' x='140' y='33' width='170' height='28' rx='0'/><text class='c-yazi' x='225' y='51.5' font-size='12' text-anchor='middle'>elektrik → ısı</text><rect class='c-cizgi' x='10' y='61' width='130' height='28' rx='0'/><text class='c-yazi' x='75' y='79.5' font-size='12' text-anchor='middle'>lamba</text><rect class='c-cizgi' x='140' y='61' width='170' height='28' rx='0'/><text class='c-yazi' x='225' y='79.5' font-size='12' text-anchor='middle'>elektrik → ışık</text><rect class='c-cizgi' x='10' y='89' width='130' height='28' rx='0'/><text class='c-yazi' x='75' y='107.5' font-size='12' text-anchor='middle'>mikser, vantilatör</text><rect class='c-cizgi' x='140' y='89' width='170' height='28' rx='0'/><text class='c-yazi' x='225' y='107.5' font-size='12' text-anchor='middle'>elektrik → hareket</text><rect class='c-cizgi' x='10' y='117' width='130' height='28' rx='0'/><text class='c-yazi' x='75' y='135.5' font-size='12' text-anchor='middle'>saç kurutma</text><rect class='c-cizgi' x='140' y='117' width='170' height='28' rx='0'/><text class='c-yazi' x='225' y='135.5' font-size='12' text-anchor='middle'>elektrik → ısı ve hareket</text></svg>"
+    },
+    {
+     "yaz": "Karar vermek için sor:",
+     "satir": [
+      "Bu aleti ne için kullanıyorum?",
+      "Isınsın diye mi, aydınlatsın diye mi?",
+      "Dönsün, hareket etsin diye mi?"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Elektrik motoru hangi dönüşümü yapar?",
+    "sik": [
+     "Elektrikten harekete",
+     "Hareketten elektriğe",
+     "Elektrikten ışığa"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Bu, elektrik üreten jeneratörün işidir; motorun tersi.",
+     "Işık veren lambadır."
+    ],
+    "evet": "Evet: motora elektrik girer, hareket çıkar."
+   },
+   "yine": [
+    {
+     "yaz": "Oyuncak arabaya pil tak, düğmeye bas: tekerlek döner. Giren elektrik, çıkan harekettir. İçindeki küçük parça elektrik motorudur."
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisinde elektrik hem ısıya hem harekete dönüştürülür?",
+    "sik": [
+     "Masa lambası",
+     "Saç kurutma makinesi",
+     "Ütü"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Lambada amaç ışıktır, dönen parça yoktur.",
+     null,
+     "Ütü yalnız ısıtır, motoru yoktur."
+    ],
+    "evet": "Evet: hem ısıtır hem hava üfler."
+   }
+  },
+  {
+   "bolum": "Üretim, tasarruf, güvenlik",
+   "baslik": "Elektrik nasıl üretilir?",
+   "adim": [
+    {
+     "yaz": "Elektrik hazır bulunmaz, başka bir enerjiden üretilir. Üretildiği yere **elektrik santrali** denir."
+    },
+    {
+     "yaz": "Santrallerin çoğunda iki parça vardır: **Türbin** su, buhar ya da rüzgârla dönen büyük çarktır. **Jeneratör** bu dönmeyi elektriğe çevirir.",
+     "sekil": "<svg viewBox='0 0 320 54'><rect class='c-dolu' x='4' y='4' width='90.6667' height='44' rx='5'/><text class='c-yazi' x='49.3333' y='22.5' font-size='12' text-anchor='middle'>su, buhar</text><text class='c-yazi' x='49.3333' y='37.5' font-size='12' text-anchor='middle'>ya da rüzgâr</text><path class='c-vurgu' d='M96.7 26.0 L111.7 26.0 M106.4 23.1 L111.7 26.0 L106.4 28.9'/><rect class='c-dolu2' x='114.667' y='4' width='90.6667' height='44' rx='5'/><text class='c-yazi' x='160' y='22.5' font-size='12' text-anchor='middle'>türbin</text><text class='c-yazi' x='160' y='37.5' font-size='12' text-anchor='middle'>döner</text><path class='c-vurgu' d='M207.3 26.0 L222.3 26.0 M217.1 23.1 L222.3 26.0 L217.1 28.9'/><rect class='c-dolu3' x='225.333' y='4' width='90.6667' height='44' rx='5'/><text class='c-yazi' x='270.667' y='22.5' font-size='12' text-anchor='middle'>jeneratör</text><text class='c-yazi' x='270.667' y='37.5' font-size='12' text-anchor='middle'>elektrik</text></svg>"
+    },
+    {
+     "yaz": "Jeneratör, motorun tersidir: **hareket** girer, **elektrik** çıkar."
+    },
+    {
+     "yaz": "Baraj (hidroelektrik santral) örneği:",
+     "satir": [
+      "Yüksekte su: çekim potansiyel enerjisi",
+      "Su akar: hareket enerjisi",
+      "Türbin ve jeneratör: elektrik"
+     ]
+    },
+    {
+     "yaz": "Kömürle çalışan termik santral örneği:",
+     "satir": [
+      "Kömür yanar: ısı çıkar",
+      "Su buhar olur, türbini döndürür",
+      "Jeneratör: elektrik"
+     ]
+    },
+    {
+     "yaz": "Güneş panellerinde türbin yoktur. Panel, ışığı **doğrudan** elektriğe çevirir."
+    }
+   ],
+   "soru": {
+    "kok": "Jeneratörün yaptığı dönüşüm hangisidir?",
+    "sik": [
+     "Elektrikten harekete",
+     "Işıktan ısıya",
+     "Hareketten elektriğe"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Bu, elektrik motorunun işidir.",
+     "Jeneratörün içinde dönen parçalar vardır; ışıkla ilgisi yok.",
+     null
+    ],
+    "evet": "Evet: dönme hareketi elektriğe dönüşür."
+   },
+   "yine": [
+    {
+     "yaz": "Bisikletin tekerleğine bağlı küçük lambayı düşün: pedal çevirince lamba yanar, durunca söner. Dönme hareketi elektriğe dönüşmüştür."
+    }
+   ],
+   "soru2": {
+    "kok": "Hidroelektrik santralde türbini döndüren nedir?",
+    "sik": [
+     "Akan su",
+     "Yanan kömür",
+     "Güneş ışığı"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Kömür termik santralde yakılır.",
+     "Güneş ışığı panellerde kullanılır."
+    ],
+    "evet": "Evet: yüksekten inen su türbini çevirir."
+   }
+  },
+  {
+   "bolum": "Üretim, tasarruf, güvenlik",
+   "baslik": "Santral çeşitleri: hangisi neyle çalışır?",
+   "adim": [
+    {
+     "yaz": "**Yenilenebilir** kaynak, kullanıldıkça doğada kendini yenileyen kaynaktır: su, rüzgâr, Güneş, yer altı ısısı."
+    },
+    {
+     "yaz": "**Yenilenemez** kaynak, kullandıkça biter: kömür, petrol, doğal gaz, uranyum."
+    },
+    {
+     "yaz": "Santralleri tabloda toplayalım.",
+     "sekil": "<svg viewBox='0 0 320 192'><rect class='c-dolu' x='6' y='5' width='100' height='26' rx='0'/><text class='c-yazi' x='56' y='22.5' font-size='12' text-anchor='middle'>Santral</text><rect class='c-dolu' x='106' y='5' width='116' height='26' rx='0'/><text class='c-yazi' x='164' y='22.5' font-size='12' text-anchor='middle'>Kaynağı</text><rect class='c-dolu' x='222' y='5' width='92' height='26' rx='0'/><text class='c-yazi' x='268' y='22.5' font-size='12' text-anchor='middle'>Yenilenir mi?</text><rect class='c-cizgi' x='6' y='31' width='100' height='26' rx='0'/><text class='c-yazi' x='56' y='48.5' font-size='12' text-anchor='middle'>hidroelektrik</text><rect class='c-cizgi' x='106' y='31' width='116' height='26' rx='0'/><text class='c-yazi' x='164' y='48.5' font-size='12' text-anchor='middle'>akan su</text><rect class='c-cizgi' x='222' y='31' width='92' height='26' rx='0'/><text class='c-yazi' x='268' y='48.5' font-size='12' text-anchor='middle'>evet</text><rect class='c-cizgi' x='6' y='57' width='100' height='26' rx='0'/><text class='c-yazi' x='56' y='74.5' font-size='12' text-anchor='middle'>rüzgâr</text><rect class='c-cizgi' x='106' y='57' width='116' height='26' rx='0'/><text class='c-yazi' x='164' y='74.5' font-size='12' text-anchor='middle'>rüzgâr</text><rect class='c-cizgi' x='222' y='57' width='92' height='26' rx='0'/><text class='c-yazi' x='268' y='74.5' font-size='12' text-anchor='middle'>evet</text><rect class='c-cizgi' x='6' y='83' width='100' height='26' rx='0'/><text class='c-yazi' x='56' y='100.5' font-size='12' text-anchor='middle'>güneş</text><rect class='c-cizgi' x='106' y='83' width='116' height='26' rx='0'/><text class='c-yazi' x='164' y='100.5' font-size='12' text-anchor='middle'>Güneş ışığı</text><rect class='c-cizgi' x='222' y='83' width='92' height='26' rx='0'/><text class='c-yazi' x='268' y='100.5' font-size='12' text-anchor='middle'>evet</text><rect class='c-cizgi' x='6' y='109' width='100' height='26' rx='0'/><text class='c-yazi' x='56' y='126.5' font-size='12' text-anchor='middle'>jeotermal</text><rect class='c-cizgi' x='106' y='109' width='116' height='26' rx='0'/><text class='c-yazi' x='164' y='126.5' font-size='12' text-anchor='middle'>yer altı ısısı</text><rect class='c-cizgi' x='222' y='109' width='92' height='26' rx='0'/><text class='c-yazi' x='268' y='126.5' font-size='12' text-anchor='middle'>evet</text><rect class='c-cizgi' x='6' y='135' width='100' height='26' rx='0'/><text class='c-yazi' x='56' y='152.5' font-size='12' text-anchor='middle'>termik</text><rect class='c-cizgi' x='106' y='135' width='116' height='26' rx='0'/><text class='c-yazi' x='164' y='152.5' font-size='12' text-anchor='middle'>kömür, doğal gaz</text><rect class='c-cizgi' x='222' y='135' width='92' height='26' rx='0'/><text class='c-yazi' x='268' y='152.5' font-size='12' text-anchor='middle'>hayır</text><rect class='c-cizgi' x='6' y='161' width='100' height='26' rx='0'/><text class='c-yazi' x='56' y='178.5' font-size='12' text-anchor='middle'>nükleer</text><rect class='c-cizgi' x='106' y='161' width='116' height='26' rx='0'/><text class='c-yazi' x='164' y='178.5' font-size='12' text-anchor='middle'>uranyum</text><rect class='c-cizgi' x='222' y='161' width='92' height='26' rx='0'/><text class='c-yazi' x='268' y='178.5' font-size='12' text-anchor='middle'>hayır</text></svg>"
+    },
+    {
+     "yaz": "Her birinin iyi ve zor yanı var. Termik santral havaya ve mevsime bağlı kalmadan çalışır ama havayı kirletir, karbondioksit çıkarır."
+    },
+    {
+     "yaz": "Rüzgâr santrali çalışırken yakıt yakmaz ama rüzgâr yoksa üretemez. Baraj temiz çalışır ama geniş alan su altında kalır."
+    },
+    {
+     "yaz": "Nükleer santral az yakıtla çok enerji verir; ama atıkları tehlikelidir, dikkatle saklanmalıdır."
+    }
+   ],
+   "soru": {
+    "kok": "Hangisi yenilenebilir kaynakla çalışır?",
+    "sik": [
+     "Termik santral",
+     "Jeotermal santral",
+     "Nükleer santral"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Kömür ve doğal gaz kullandıkça biter.",
+     null,
+     "Uranyum yer altından çıkarılır, kullandıkça biter."
+    ],
+    "evet": "Evet: yer altı ısısı yenilenebilir sayılır."
+   },
+   "yine": [
+    {
+     "yaz": "Kumbaradaki parayı harcarsan biter: yenilenemez. Her sabah doğan Güneş ise harcamakla bitmez: yenilenebilir."
+    }
+   ],
+   "soru2": {
+    "kok": "Rüzgâr santralinin zayıf yanı hangisidir?",
+    "sik": [
+     "Çok kömür yakması",
+     "Tehlikeli atık bırakması",
+     "Rüzgâr kesilince üretimin durması"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Rüzgâr santrali yakıt yakmaz.",
+     "Tehlikeli atık sorunu nükleer santrallerle anılır.",
+     null
+    ],
+    "evet": "Evet: üretimi rüzgâra bağlıdır."
+   }
+  },
+  {
+   "bolum": "Üretim, tasarruf, güvenlik",
+   "baslik": "Elektriği tasarruflu kullanmak",
+   "adim": [
+    {
+     "yaz": "**Tasarruf**, ihtiyacından vazgeçmek değil, boşa harcamamaktır. Hem aile bütçesine hem ülkeye yarar."
+    },
+    {
+     "yaz": "Sayaçta yazan birim **kilovatsaat** (kWh). Ne kadar çok kWh, o kadar yüksek fatura."
+    },
+    {
+     "yaz": "Birlikte: 1 kWh 3 TL olsun. Aylık kullanım 200’den 150’ye indi.",
+     "satir": [
+      "200 − 150 = 50 kWh az",
+      "50 × 3 = 150",
+      "Ayda 150 TL tasarruf"
+     ]
+    },
+    {
+     "yaz": "Yeni alet alırken **enerji etiketine** bak. A, en verimli sınıftır; G’ye doğru gidildikçe aynı iş için daha çok elektrik harcanır.",
+     "sekil": "<svg viewBox='0 0 320 136'><rect class='c-dolu3' x='20' y='6' width='60' height='16' rx='2'/><text class='c-yazi' x='32' y='19' font-size='13' text-anchor='middle'>A</text><rect class='c-dolu3' x='20' y='24' width='80' height='16' rx='2'/><text class='c-yazi' x='32' y='37' font-size='13' text-anchor='middle'>B</text><rect class='c-dolu3' x='20' y='42' width='100' height='16' rx='2'/><text class='c-yazi' x='32' y='55' font-size='13' text-anchor='middle'>C</text><rect class='c-dolu2' x='20' y='60' width='120' height='16' rx='2'/><text class='c-yazi' x='32' y='73' font-size='13' text-anchor='middle'>D</text><rect class='c-dolu2' x='20' y='78' width='140' height='16' rx='2'/><text class='c-yazi' x='32' y='91' font-size='13' text-anchor='middle'>E</text><rect class='c-dolu2' x='20' y='96' width='160' height='16' rx='2'/><text class='c-yazi' x='32' y='109' font-size='13' text-anchor='middle'>F</text><rect class='c-dolu2' x='20' y='114' width='180' height='16' rx='2'/><text class='c-yazi' x='32' y='127' font-size='13' text-anchor='middle'>G</text><text class='c-yazi' x='212' y='20' font-size='13' text-anchor='start'>az harcar</text><text class='c-yazi' x='212' y='128' font-size='13' text-anchor='start'>çok harcar</text><path class='c-vurgu' d='M240.0 32.0 L240.0 108.0 M243.4 101.9 L240.0 108.0 L236.6 101.9'/></svg>"
+    },
+    {
+     "yaz": "Evde yapılabilecekler: LED kullanmak, boş odanın ışığını söndürmek, makineyi dolunca çalıştırmak, aletleri bekleme konumunda bırakmamak, gün ışığından yararlanmak."
+    }
+   ],
+   "soru": {
+    "kok": "Hangisi elektrik tasarrufudur?",
+    "sik": [
+     "Çamaşır makinesini tam dolunca çalıştırmak",
+     "Televizyonu bekleme konumunda bırakmak",
+     "Buzdolabının kapağını açık tutmak"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Bekleme konumunda alet az da olsa elektrik çeker.",
+     "Kapak açık kalırsa dolap daha çok çalışır."
+    ],
+    "evet": "Evet: yarım yıkamalar yerine tek yıkama yapılır."
+   },
+   "yine": [
+    {
+     "yaz": "Damlayan musluğu düşün. Bir damla azdır ama bütün gece damlarsa kova dolar. Açık unutulan lamba da böyledir."
+    }
+   ],
+   "soru2": {
+    "kok": "1 kWh 3 TL ise ayda 40 kWh az kullanan aile kaç TL tasarruf eder?",
+    "sik": [
+     "43",
+     "120",
+     "37"
+    ],
+    "dogru": 1,
+    "neden": [
+     "40 ile 3 toplanınca 43 çıkar. Her kWh için 3 TL var, çarp.",
+     null,
+     "40’tan 3 çıkarılınca 37 çıkar. Her kWh için 3 TL var, çarp."
+    ],
+    "evet": "Evet: 40 × 3 = 120 TL."
+   }
+  },
+  {
+   "bolum": "Üretim, tasarruf, güvenlik",
+   "baslik": "Elektrikle güvenli yaşamak",
+   "adim": [
+    {
+     "yaz": "Vücudumuz elektriği iletir. Musluk suyu da iletir. Bu yüzden **ıslak el ve elektrik** çok tehlikelidir."
+    },
+    {
+     "yaz": "Güvenli ve tehlikeli davranışları ayıralım.",
+     "sekil": "<svg viewBox='0 0 320 150'><rect class='c-dolu' x='6' y='5' width='156' height='28' rx='0'/><text class='c-yazi' x='84' y='23.5' font-size='12' text-anchor='middle'>Güvenli</text><rect class='c-dolu' x='162' y='5' width='152' height='28' rx='0'/><text class='c-yazi' x='238' y='23.5' font-size='12' text-anchor='middle'>Tehlikeli</text><rect class='c-cizgi' x='6' y='33' width='156' height='28' rx='0'/><text class='c-yazi' x='84' y='51.5' font-size='12' text-anchor='middle'>kuru elle fişe dokunmak</text><rect class='c-cizgi' x='162' y='33' width='152' height='28' rx='0'/><text class='c-yazi' x='238' y='51.5' font-size='12' text-anchor='middle'>ıslak elle dokunmak</text><rect class='c-cizgi' x='6' y='61' width='156' height='28' rx='0'/><text class='c-yazi' x='84' y='79.5' font-size='12' text-anchor='middle'>fişi gövdesinden çekmek</text><rect class='c-cizgi' x='162' y='61' width='152' height='28' rx='0'/><text class='c-yazi' x='238' y='79.5' font-size='12' text-anchor='middle'>kablosundan çekmek</text><rect class='c-cizgi' x='6' y='89' width='156' height='28' rx='0'/><text class='c-yazi' x='84' y='107.5' font-size='12' text-anchor='middle'>topraklı priz</text><rect class='c-cizgi' x='162' y='89' width='152' height='28' rx='0'/><text class='c-yazi' x='238' y='107.5' font-size='12' text-anchor='middle'>çatlak, açık kablo</text><rect class='c-cizgi' x='6' y='117' width='156' height='28' rx='0'/><text class='c-yazi' x='84' y='135.5' font-size='12' text-anchor='middle'>tek prize tek ağır alet</text><rect class='c-cizgi' x='162' y='117' width='152' height='28' rx='0'/><text class='c-yazi' x='238' y='135.5' font-size='12' text-anchor='middle'>çok fişli üst üste priz</text></svg>"
+    },
+    {
+     "yaz": "Elektrik çarpan birine **çıplak elle dokunma**. Önce akım kesilir: sigorta kapatılır. Sonra 112 aranır ve büyüklere haber verilir."
+    },
+    {
+     "yaz": "**Kaçak akım rölesi**, akım istenmeyen bir yoldan kaçarsa elektriği çok hızlı keser ve insanı çarpılmaya karşı korur."
+    },
+    {
+     "yaz": "Üç koruyucuyu ayır:",
+     "satir": [
+      "Sigorta: aşırı akımda keser",
+      "Kaçak akım rölesi: kaçakta keser",
+      "Topraklama: kaçağı toprağa yollar"
+     ]
+    },
+    {
+     "yaz": "Sigorta atıyorsa bu bir uyarıdır: kablodan fazla akım geçiyor. Yerine daha yüksek akımda atan sigorta **takılmaz**; kablo aşırı ısınıp yangın çıkarabilir. Ağır aletler ayrı prizlere takılır."
+    },
+    {
+     "yaz": "Prizle, şehir elektriğiyle deney yapılmaz. Okuldaki deneyler pille ve öğretmeninle yapılır. Arızayı elektrikçi onarır."
+    }
+   ],
+   "soru": {
+    "kok": "Elektrik çarpan birini görünce ilk ne yapılmalıdır?",
+    "sik": [
+     "Elinden tutup çekmek",
+     "Üstüne su dökmek",
+     "Sigortadan akımı kesmek"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Dokunursan akım sana da geçer.",
+     "Su elektriği iletir, tehlikeyi büyütür.",
+     null
+    ],
+    "evet": "Evet: önce akım kesilir, sonra 112 aranır."
+   },
+   "yine": [
+    {
+     "yaz": "Yangında önce gazı kapatmak gibi düşün: önce kaynağı kes, sonra yardım et. Elektrikte kaynak sigortadan kesilir."
+    }
+   ],
+   "soru2": {
+    "kok": "Tek prize üst üste çok sayıda alet takmak neden tehlikelidir?",
+    "sik": [
+     "Kablo aşırı ısınıp yangın çıkarabilir",
+     "Aletler yavaş çalıştığı için",
+     "Prizin rengi solduğu için"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Asıl tehlike hız değil, kablodan geçen akımın artmasıdır.",
+     "Renk değişimi tehlikenin nedeni değildir."
+    ],
+    "evet": "Evet: çok akım kabloyu ısıtır."
+   }
+  },
+  {
+   "bolum": "Üretim, tasarruf, güvenlik",
+   "baslik": "Hepsi birlikte: adım adım bir soru",
+   "adim": [
+    {
+     "yaz": "Soru: Nötr K ve L cisimleri birbirine sürtülüyor. Sonra K, **negatif** yüklü elektroskoba yaklaştırılıyor ve yapraklar **daha çok açılıyor**. L’nin yükü nedir?",
+     "sekil": "<svg viewBox='0 0 320 176'><rect class='c-cizgi' x='34' y='76' width='92' height='66' rx='5'/><circle class='c-dolu' cx='80.0' cy='50.0' r='10'/><line class='c-cizgi' x1='80' y1='60' x2='80' y2='92'/><line class='c-vurgu' x1='80' y1='92' x2='65.1' y2='122.6'/><text class='c-yazi' x='56.0954' y='124.559' font-size='16' text-anchor='middle'>−</text><line class='c-vurgu' x1='80' y1='92' x2='94.9' y2='122.6'/><text class='c-yazi' x='103.905' y='124.559' font-size='16' text-anchor='middle'>−</text><text class='c-yazi' x='80' y='159' font-size='12' text-anchor='middle'>önce</text><rect class='c-cizgi' x='190' y='76' width='92' height='66' rx='5'/><circle class='c-dolu' cx='236.0' cy='50.0' r='10'/><line class='c-cizgi' x1='236' y1='60' x2='236' y2='92'/><line class='c-vurgu' x1='236' y1='92' x2='208.5' y2='112'/><text class='c-yazi' x='199.493' y='113.985' font-size='16' text-anchor='middle'>−</text><line class='c-vurgu' x1='236' y1='92' x2='263.5' y2='112'/><text class='c-yazi' x='272.507' y='113.985' font-size='16' text-anchor='middle'>−</text><text class='c-yazi' x='236' y='159' font-size='12' text-anchor='middle'>K yaklaşınca</text><rect class='c-dolu2' x='186' y='6' width='100' height='20' rx='5'/><text class='c-yazi' x='236' y='21' font-size='14' text-anchor='middle'>K</text></svg>"
+    },
+    {
+     "yaz": "Önce K’yi bul.",
+     "satir": [
+      "Açıklık arttı: aynı cins",
+      "Elektroskop −, öyleyse K de −"
+     ]
+    },
+    {
+     "yaz": "Sonra L’yi bul.",
+     "satir": [
+      "Sürtünmede ikisi zıt yüklenir",
+      "K −, öyleyse L +",
+      "L elektron vermiş, K almış"
+     ]
+    },
+    {
+     "yaz": "L topraklanırsa?",
+     "satir": [
+      "L’de elektron eksik",
+      "Topraktan L’ye elektron gelir",
+      "L nötr olur"
+     ]
+    },
+    {
+     "yaz": "Soruya nereden başlarım?",
+     "satir": [
+      "Yükü verilen cismi bul",
+      "Olayı bul: sürtünme, dokunma, etki",
+      "Sürtünme: zıt. Dokunma: aynı",
+      "Hareket eden yalnız elektron"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Aynı soruda yapraklar biraz kapansaydı K’nin yükü ne olurdu?",
+    "sik": [
+     "Eksi",
+     "Artı",
+     "Nötr"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Eksi olsaydı açıklık artardı.",
+     null,
+     "K sürtünerek yüklendi, nötr değil."
+    ],
+    "evet": "Evet: açıklık azaldı, zıt cins."
+   },
+   "yine": [
+    {
+     "yaz": "Tek tek ilerle ve her bulduğunu yaz.",
+     "sekil": "<svg viewBox='0 0 320 150'><rect class='c-dolu' x='20' y='5' width='110' height='28' rx='0'/><text class='c-yazi' x='75' y='23.5' font-size='13' text-anchor='middle'>Olay</text><rect class='c-dolu' x='130' y='5' width='170' height='28' rx='0'/><text class='c-yazi' x='215' y='23.5' font-size='13' text-anchor='middle'>Sonuç</text><rect class='c-cizgi' x='20' y='33' width='110' height='28' rx='0'/><text class='c-yazi' x='75' y='51.5' font-size='13' text-anchor='middle'>sürtünme</text><rect class='c-cizgi' x='130' y='33' width='170' height='28' rx='0'/><text class='c-yazi' x='215' y='51.5' font-size='13' text-anchor='middle'>iki cisim zıt yüklü</text><rect class='c-cizgi' x='20' y='61' width='110' height='28' rx='0'/><text class='c-yazi' x='75' y='79.5' font-size='13' text-anchor='middle'>dokunma</text><rect class='c-cizgi' x='130' y='61' width='170' height='28' rx='0'/><text class='c-yazi' x='215' y='79.5' font-size='13' text-anchor='middle'>iki cisim aynı yüklü</text><rect class='c-cizgi' x='20' y='89' width='110' height='28' rx='0'/><text class='c-yazi' x='75' y='107.5' font-size='13' text-anchor='middle'>etki</text><rect class='c-cizgi' x='130' y='89' width='170' height='28' rx='0'/><text class='c-yazi' x='215' y='107.5' font-size='13' text-anchor='middle'>yakın taraf zıt</text><rect class='c-cizgi' x='20' y='117' width='110' height='28' rx='0'/><text class='c-yazi' x='75' y='135.5' font-size='13' text-anchor='middle'>topraklama</text><rect class='c-cizgi' x='130' y='117' width='170' height='28' rx='0'/><text class='c-yazi' x='215' y='135.5' font-size='13' text-anchor='middle'>cisim nötr</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "M ile N sürtülüyor, M elektron veriyor. Sonra ikisi yaklaştırılıyor. Ne olur?",
+    "sik": [
+     "Birbirini çekerler",
+     "Birbirini iterler",
+     "İkisi de nötr kalır"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "İtmek için aynı cins yüklenmeleri gerekirdi.",
+     "Elektron geçtiği için ikisinin de dengesi bozuldu."
+    ],
+    "evet": "Evet: M +, N −; zıtlar çeker."
+   }
+  }
+ ]
+}

@@ -1,0 +1,1064 @@
+{
+ "id": "dna",
+ "ders": "fen",
+ "ad": "DNA ve genetik kod",
+ "soz": "Bu konu bitince DNA’nın yapısını çizebilecek, karşı zinciri yazabilecek ve DNA’nın kendini nasıl eşlediğini anlatabileceksin.",
+ "nerede": "Hastalıkların araştırılmasında, dayanıklı tohum geliştirmede ve kimlik belirlemede DNA okunur. Yaran kapanırken bile hücrelerinde DNA kopyalanır.",
+ "onkosul": [],
+ "temel": [
+  {
+   "baslik": "Hücre ve çekirdek",
+   "metin": "Canlılar hücrelerden oluşur. İnsan, hayvan ve bitki hücrelerinin çoğunda çekirdek bulunur. Çekirdek hücreyi yönetir; DNA’nın büyük bölümü oradadır.",
+   "ornek": "hücre → çekirdek → DNA"
+  },
+  {
+   "baslik": "Hücre bölünmesi",
+   "metin": "Büyürken ve yara kapanırken hücreler bölünür. Bir hücreden yeni hücreler oluşur; yeni hücrelerin de aynı bilgiye ihtiyacı vardır.",
+   "ornek": "1 hücre → 2 hücre"
+  }
+ ],
+ "hap": [
+  {
+   "baslik": "Büyükten küçüğe dört yapı",
+   "metin": "Kromozomun yapısında DNA ve özel proteinler bulunur. DNA’nın bir özellikle ilgili bölümü gendir. DNA nükleotitlerden yapılmıştır.",
+   "ornek": "kromozom > DNA > gen > nükleotit",
+   "tuzak": "Kromozom sayısı çok olan canlı daha gelişmiş demek değildir."
+  },
+  {
+   "baslik": "Nükleotit üç parçadır",
+   "metin": "Her nükleotitte bir fosfat, bir deoksiriboz şekeri, bir organik baz vardır. Nükleotit adını organik bazdan alır. DNA’da dört çeşidi bulunur: A, T, G, C.",
+   "ornek": "fosfat · şeker · baz",
+   "tuzak": "“Üç parça” ile “dört çeşit” karışır: parça üç, çeşit dörttür."
+  },
+  {
+   "baslik": "A ile T, G ile C",
+   "metin": "DNA iki zincirlidir. Adenin timinle, guanin sitozinle karşı karşıya gelir. Bir zinciri bilen, karşısını yazabilir.",
+   "ornek": "A T G C → T A C G",
+   "tuzak": "Karşı zincir, verilen zincirin kopyası değildir; eşleri yazılır."
+  },
+  {
+   "baslik": "Sayılarda iki eşitlik",
+   "metin": "İki zincirin toplamında A sayısı T’ye, G sayısı C’ye eşittir. Nükleotit sayısı fosfat, şeker ve toplam baz sayısına eşittir.",
+   "ornek": "A 30, G 20 → 30 + 30 + 20 + 20 = 100",
+   "tuzak": "Tek zincirde A ile T eşit olmak zorunda değildir."
+  },
+  {
+   "baslik": "DNA kendini eşler",
+   "metin": "Hücre bölünmeden önce iki zincir ayrılır, her birinin karşısına uygun nükleotitler yerleşir. Aynı bilgiyi taşıyan iki DNA oluşur.",
+   "ornek": "her yeni DNA: 1 eski + 1 yeni zincir",
+   "tuzak": "Oluşan DNA’lardan biri tamamen eski, öteki tamamen yeni değildir."
+  },
+  {
+   "baslik": "Hasar ne zaman onarılır?",
+   "metin": "Bir zincirde kopan nükleotit, karşı zincire bakılarak onarılabilir. Karşılıklı iki nükleotit birden koparsa bakılacak kalıp kalmaz.",
+   "ornek": "karşıda G varsa eksik olan C",
+   "tuzak": "Karşılıklı kopma onarılamaz; farklı yerlerdeki eksikler onarılabilir."
+  }
+ ],
+ "gorsel": [
+  {
+   "baslik": "DNA merdivenini oku",
+   "svg": "<svg viewBox='0 0 320 112'><text class='c-yazi' x='160' y='13' font-size='12' text-anchor='middle'>1. zincir</text><line class='c-vurgu' x1='80' y1='21' x2='240' y2='21'/><rect class='c-dolu' x='82' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='96' y='42.5' font-size='15' text-anchor='middle'>A</text><rect class='c-dolu2' x='114' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='128' y='42.5' font-size='15' text-anchor='middle'>T</text><rect class='c-dolu3' x='146' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='160' y='42.5' font-size='15' text-anchor='middle'>G</text><rect class='c-cizgi' x='178' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='192' y='42.5' font-size='15' text-anchor='middle'>C</text><rect class='c-dolu' x='210' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='224' y='42.5' font-size='15' text-anchor='middle'>A</text><line class='c-ince' x1='96' y1='50' x2='96' y2='60'/><line class='c-ince' x1='128' y1='50' x2='128' y2='60'/><line class='c-ince' x1='160' y1='50' x2='160' y2='60'/><line class='c-ince' x1='192' y1='50' x2='192' y2='60'/><line class='c-ince' x1='224' y1='50' x2='224' y2='60'/><line class='c-vurgu' x1='80' y1='89' x2='240' y2='89'/><rect class='c-dolu2' x='82' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='96' y='78.5' font-size='15' text-anchor='middle'>T</text><rect class='c-dolu' x='114' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='128' y='78.5' font-size='15' text-anchor='middle'>A</text><rect class='c-cizgi' x='146' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='160' y='78.5' font-size='15' text-anchor='middle'>C</text><rect class='c-dolu3' x='178' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='192' y='78.5' font-size='15' text-anchor='middle'>G</text><rect class='c-dolu2' x='210' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='224' y='78.5' font-size='15' text-anchor='middle'>T</text><text class='c-yazi' x='160' y='106' font-size='12' text-anchor='middle'>2. zincir</text></svg>",
+   "balon": [
+    {
+     "x": 22,
+     "y": 8,
+     "metin": "Kalın kenarlar: şeker ve fosfat."
+    },
+    {
+     "x": 78,
+     "y": 30,
+     "metin": "Her harf bir organik baz."
+    },
+    {
+     "x": 50,
+     "y": 50,
+     "metin": "Karşılıklı: A ile T, G ile C."
+    },
+    {
+     "x": 20,
+     "y": 92,
+     "metin": "İkinci zincir, birincinin eşlerinden oluşur."
+    }
+   ]
+  },
+  {
+   "baslik": "Bir DNA’dan iki DNA",
+   "svg": "<svg viewBox='0 0 320 154'><rect class='c-dolu' x='10' y='22' width='30' height='24' rx='3'/><text class='c-yazi' x='25' y='39' font-size='14' text-anchor='middle'>A</text><line class='c-ince' x1='40' y1='34' x2='48' y2='34'/><rect class='c-dolu2' x='48' y='22' width='30' height='24' rx='3'/><text class='c-yazi' x='63' y='39' font-size='14' text-anchor='middle'>T</text><rect class='c-dolu2' x='10' y='50' width='30' height='24' rx='3'/><text class='c-yazi' x='25' y='67' font-size='14' text-anchor='middle'>T</text><line class='c-ince' x1='40' y1='62' x2='48' y2='62'/><rect class='c-dolu' x='48' y='50' width='30' height='24' rx='3'/><text class='c-yazi' x='63' y='67' font-size='14' text-anchor='middle'>A</text><rect class='c-dolu3' x='10' y='78' width='30' height='24' rx='3'/><text class='c-yazi' x='25' y='95' font-size='14' text-anchor='middle'>G</text><line class='c-ince' x1='40' y1='90' x2='48' y2='90'/><rect class='c-cizgi' x='48' y='78' width='30' height='24' rx='3'/><text class='c-yazi' x='63' y='95' font-size='14' text-anchor='middle'>C</text><rect class='c-cizgi' x='10' y='106' width='30' height='24' rx='3'/><text class='c-yazi' x='25' y='123' font-size='14' text-anchor='middle'>C</text><line class='c-ince' x1='40' y1='118' x2='48' y2='118'/><rect class='c-dolu3' x='48' y='106' width='30' height='24' rx='3'/><text class='c-yazi' x='63' y='123' font-size='14' text-anchor='middle'>G</text><text class='c-yazi' x='23' y='148' font-size='12' text-anchor='middle'>eski</text><text class='c-yazi' x='65' y='148' font-size='12' text-anchor='middle'>eski</text><line class='c-cizgi' x1='92' y1='78' x2='118' y2='78'/><polyline class='c-cizgi' points='111.0,73.8 118,78 111.0,82.2'/><rect class='c-dolu' x='134' y='22' width='30' height='24' rx='3'/><text class='c-yazi' x='149' y='39' font-size='14' text-anchor='middle'>A</text><line class='c-ince' x1='164' y1='34' x2='172' y2='34'/><rect class='c-dolu2' x='172' y='22' width='30' height='24' rx='3'/><text class='c-yazi' x='187' y='39' font-size='14' text-anchor='middle'>T</text><rect class='c-dolu2' x='134' y='50' width='30' height='24' rx='3'/><text class='c-yazi' x='149' y='67' font-size='14' text-anchor='middle'>T</text><line class='c-ince' x1='164' y1='62' x2='172' y2='62'/><rect class='c-dolu' x='172' y='50' width='30' height='24' rx='3'/><text class='c-yazi' x='187' y='67' font-size='14' text-anchor='middle'>A</text><rect class='c-dolu3' x='134' y='78' width='30' height='24' rx='3'/><text class='c-yazi' x='149' y='95' font-size='14' text-anchor='middle'>G</text><line class='c-ince' x1='164' y1='90' x2='172' y2='90'/><rect class='c-cizgi' x='172' y='78' width='30' height='24' rx='3'/><text class='c-yazi' x='187' y='95' font-size='14' text-anchor='middle'>C</text><rect class='c-cizgi' x='134' y='106' width='30' height='24' rx='3'/><text class='c-yazi' x='149' y='123' font-size='14' text-anchor='middle'>C</text><line class='c-ince' x1='164' y1='118' x2='172' y2='118'/><rect class='c-dolu3' x='172' y='106' width='30' height='24' rx='3'/><text class='c-yazi' x='187' y='123' font-size='14' text-anchor='middle'>G</text><text class='c-yazi' x='147' y='148' font-size='12' text-anchor='middle'>eski</text><text class='c-yazi' x='189' y='148' font-size='12' text-anchor='middle'>yeni</text><rect class='c-dolu' x='236' y='22' width='30' height='24' rx='3'/><text class='c-yazi' x='251' y='39' font-size='14' text-anchor='middle'>A</text><line class='c-ince' x1='266' y1='34' x2='274' y2='34'/><rect class='c-dolu2' x='274' y='22' width='30' height='24' rx='3'/><text class='c-yazi' x='289' y='39' font-size='14' text-anchor='middle'>T</text><rect class='c-dolu2' x='236' y='50' width='30' height='24' rx='3'/><text class='c-yazi' x='251' y='67' font-size='14' text-anchor='middle'>T</text><line class='c-ince' x1='266' y1='62' x2='274' y2='62'/><rect class='c-dolu' x='274' y='50' width='30' height='24' rx='3'/><text class='c-yazi' x='289' y='67' font-size='14' text-anchor='middle'>A</text><rect class='c-dolu3' x='236' y='78' width='30' height='24' rx='3'/><text class='c-yazi' x='251' y='95' font-size='14' text-anchor='middle'>G</text><line class='c-ince' x1='266' y1='90' x2='274' y2='90'/><rect class='c-cizgi' x='274' y='78' width='30' height='24' rx='3'/><text class='c-yazi' x='289' y='95' font-size='14' text-anchor='middle'>C</text><rect class='c-cizgi' x='236' y='106' width='30' height='24' rx='3'/><text class='c-yazi' x='251' y='123' font-size='14' text-anchor='middle'>C</text><line class='c-ince' x1='266' y1='118' x2='274' y2='118'/><rect class='c-dolu3' x='274' y='106' width='30' height='24' rx='3'/><text class='c-yazi' x='289' y='123' font-size='14' text-anchor='middle'>G</text><text class='c-yazi' x='249' y='148' font-size='12' text-anchor='middle'>yeni</text><text class='c-yazi' x='291' y='148' font-size='12' text-anchor='middle'>eski</text><text class='c-yazi' x='44' y='14' font-size='12' text-anchor='middle'>başta</text><text class='c-yazi' x='168' y='14' font-size='12' text-anchor='middle'>1. DNA</text><text class='c-yazi' x='270' y='14' font-size='12' text-anchor='middle'>2. DNA</text></svg>",
+   "balon": [
+    {
+     "x": 14,
+     "y": 60,
+     "metin": "Başta iki zincir de eski."
+    },
+    {
+     "x": 52,
+     "y": 30,
+     "metin": "Bir eski, bir yeni zincir."
+    },
+    {
+     "x": 85,
+     "y": 75,
+     "metin": "Burada da bir eski, bir yeni."
+    }
+   ]
+  }
+ ],
+ "kagit": [
+  {
+   "soru": "120 nükleotitlik bir DNA’da 35 timin var. Guanin sayısını bul.",
+   "satir": [
+    {
+     "yaz": "T = 35 → A = 35",
+     "balon": "A ile T karşılıklı, sayıları eşit."
+    },
+    {
+     "yaz": "35 + 35 = 70",
+     "balon": "A ve T birlikte 70 nükleotit eder."
+    },
+    {
+     "yaz": "120 − 70 = 50",
+     "balon": "Kalanlar guanin ve sitozin."
+    },
+    {
+     "yaz": "50 ÷ 2 = 25",
+     "balon": "G ile C eşit, ikiye böldüm."
+    },
+    {
+     "yaz": "35 + 35 + 25 + 25 = 120",
+     "balon": "Topladım, tuttu."
+    }
+   ],
+   "sonuc": "25"
+  },
+  {
+   "soru": "Bir zinciri A C C T G olan DNA’nın tamamında kaç guanin var?",
+   "satir": [
+    {
+     "yaz": "üst: A C C T G",
+     "balon": "Verilen zinciri yazdım."
+    },
+    {
+     "yaz": "alt: T G G A C",
+     "balon": "Her harfin altına eşini koydum."
+    },
+    {
+     "yaz": "üstte 1 G, altta 2 G",
+     "balon": "Molekül dediği için iki zinciri de saydım."
+    },
+    {
+     "yaz": "1 + 2 = 3",
+     "balon": "Toplam guanin sayısı."
+    }
+   ],
+   "sonuc": "3"
+  }
+ ],
+ "sorular": [
+  {
+   "id": "dna-01",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "Bir nükleotidin yapısında hangileri birlikte bulunur?",
+   "sik": [
+    "Protein, şeker, organik baz",
+    "Fosfat, şeker, organik baz",
+    "Fosfat, protein, yağ",
+    "Gen, fosfat, şeker"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Protein, DNA ile birlikte kromozomu oluşturur; nükleotidin parçası değildir.",
+    null,
+    "Protein ve yağ nükleotitte yer almaz.",
+    "Gen nükleotitlerden oluşur; nükleotidin içinde gen olmaz."
+   ],
+   "ipucu": [
+    "Nükleotidin üç parçası var.",
+    "Ortada deoksiriboz şekeri durur; iki yanında ne olduğunu düşün."
+   ],
+   "cozum": [
+    "Her nükleotitte 1 fosfat, 1 deoksiriboz şekeri ve 1 organik baz vardır."
+   ],
+   "sure": 30
+  },
+  {
+   "id": "dna-02",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "DNA’nın, bir özellikle ilgili bilgi taşıyan bölümüne ne denir?",
+   "sik": [
+    "Kromozom",
+    "Nükleotit",
+    "Gen",
+    "Çekirdek"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Kromozom, DNA ile özel proteinlerin birlikte oluşturduğu yapıdır.",
+    "Nükleotit DNA’nın yapı birimidir; tek başına bir özelliği anlatmaz.",
+    null,
+    "Çekirdek, DNA’nın bulunduğu hücre bölümüdür."
+   ],
+   "ipucu": [
+    "Bir kitaptaki tek bir tarif gibi düşün.",
+    "Çok sayıda nükleotitten oluşur, DNA’nın bir parçasıdır."
+   ],
+   "cozum": [
+    "DNA’nın belli bir özellikle ilgili bilgi taşıyan bölümleri gendir."
+   ],
+   "sure": 30
+  },
+  {
+   "id": "dna-03",
+   "rol": "yoklama",
+   "basamak": 2,
+   "metin": "Bir DNA zincirinin bir bölümü şekilde verilmiştir.",
+   "kok": "Bu bölümün karşısındaki zincirde nükleotitler soldan sağa hangi sırayla bulunur?",
+   "sekil": "<svg viewBox='0 0 320 112'><text class='c-yazi' x='160' y='13' font-size='12' text-anchor='middle'>1. zincir</text><line class='c-vurgu' x1='80' y1='21' x2='240' y2='21'/><rect class='c-dolu3' x='82' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='96' y='42.5' font-size='15' text-anchor='middle'>G</text><rect class='c-dolu' x='114' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='128' y='42.5' font-size='15' text-anchor='middle'>A</text><rect class='c-dolu2' x='146' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='160' y='42.5' font-size='15' text-anchor='middle'>T</text><rect class='c-cizgi' x='178' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='192' y='42.5' font-size='15' text-anchor='middle'>C</text><rect class='c-dolu' x='210' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='224' y='42.5' font-size='15' text-anchor='middle'>A</text><line class='c-ince' x1='96' y1='50' x2='96' y2='60'/><line class='c-ince' x1='128' y1='50' x2='128' y2='60'/><line class='c-ince' x1='160' y1='50' x2='160' y2='60'/><line class='c-ince' x1='192' y1='50' x2='192' y2='60'/><line class='c-ince' x1='224' y1='50' x2='224' y2='60'/><line class='c-vurgu' x1='80' y1='89' x2='240' y2='89'/><rect class='c-ince' x='82' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='96' y='78.5' font-size='15' text-anchor='middle'>?</text><rect class='c-ince' x='114' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='128' y='78.5' font-size='15' text-anchor='middle'>?</text><rect class='c-ince' x='146' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='160' y='78.5' font-size='15' text-anchor='middle'>?</text><rect class='c-ince' x='178' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='192' y='78.5' font-size='15' text-anchor='middle'>?</text><rect class='c-ince' x='210' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='224' y='78.5' font-size='15' text-anchor='middle'>?</text><text class='c-yazi' x='160' y='106' font-size='12' text-anchor='middle'>2. zincir</text></svg>",
+   "sik": [
+    "C T A G T",
+    "G A T C A",
+    "T G A T C",
+    "C T A C T"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Bu, verilen zincirin aynısı; karşı zincirde eşler bulunur.",
+    "Eşler doğru ama sıra ters çevrilmiş. Her eş tam karşıya yazılır.",
+    "Dördüncü sırada C var; karşısına C değil, eşi gelir."
+   ],
+   "ipucu": [
+    "A ile T, G ile C eşleşir.",
+    "İlk harften başla: G’nin karşısına ne gelir?"
+   ],
+   "cozum": [
+    "G → C",
+    "A → T",
+    "T → A",
+    "C → G",
+    "A → T; karşı zincir C T A G T"
+   ],
+   "sure": 45
+  },
+  {
+   "id": "dna-04",
+   "rol": "yoklama",
+   "basamak": 3,
+   "metin": "Öğretmen bir DNA modelini torbaya koyup karıştırmış. Öğrenciler torbadan çıkan organik baz kartlarını sayıp tabloyu doldurmaya başlamış. Model, eksiksiz ve iki zincirlidir.",
+   "kok": "Tablodaki K ve L yerine hangi sayılar yazılmalıdır?",
+   "sekil": "<svg viewBox='0 0 320 143'><rect class='c-dolu' x='35' y='4' width='130' height='27' rx='0'/><text class='c-yazi' x='100' y='22' font-size='13' text-anchor='middle'>Organik baz</text><rect class='c-dolu' x='165' y='4' width='120' height='27' rx='0'/><text class='c-yazi' x='225' y='22' font-size='13' text-anchor='middle'>Kart sayısı</text><rect class='c-cizgi' x='35' y='31' width='130' height='27' rx='0'/><text class='c-yazi' x='100' y='49' font-size='13' text-anchor='middle'>Adenin</text><rect class='c-cizgi' x='165' y='31' width='120' height='27' rx='0'/><text class='c-yazi' x='225' y='49' font-size='13' text-anchor='middle'>K</text><rect class='c-cizgi' x='35' y='58' width='130' height='27' rx='0'/><text class='c-yazi' x='100' y='76' font-size='13' text-anchor='middle'>Timin</text><rect class='c-cizgi' x='165' y='58' width='120' height='27' rx='0'/><text class='c-yazi' x='225' y='76' font-size='13' text-anchor='middle'>9</text><rect class='c-cizgi' x='35' y='85' width='130' height='27' rx='0'/><text class='c-yazi' x='100' y='103' font-size='13' text-anchor='middle'>Guanin</text><rect class='c-cizgi' x='165' y='85' width='120' height='27' rx='0'/><text class='c-yazi' x='225' y='103' font-size='13' text-anchor='middle'>6</text><rect class='c-cizgi' x='35' y='112' width='130' height='27' rx='0'/><text class='c-yazi' x='100' y='130' font-size='13' text-anchor='middle'>Sitozin</text><rect class='c-cizgi' x='165' y='112' width='120' height='27' rx='0'/><text class='c-yazi' x='225' y='130' font-size='13' text-anchor='middle'>L</text></svg>",
+   "sik": [
+    "K: 6, L: 9",
+    "K: 9, L: 9",
+    "K: 15, L: 15",
+    "K: 9, L: 6"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Eşler karışmış: adeninin eşi timin, guaninin eşi sitozindir.",
+    "Dört bazın hepsinin eşit olması gerekmez; eşitlik eşler arasındadır.",
+    "Verilen iki sayı toplanmış; oysa her baz yalnız kendi eşiyle eşitlenir.",
+    null
+   ],
+   "ipucu": [
+    "Hangi baz hangi bazla eşleşiyor?",
+    "Eksiksiz modelde her adeninin karşısında bir timin vardır."
+   ],
+   "cozum": [
+    "A ile T eşleşir: timin 9 ise adenin 9 (K)",
+    "G ile C eşleşir: guanin 6 ise sitozin 6 (L)"
+   ],
+   "sure": 60
+  },
+  {
+   "id": "dna-05",
+   "rol": "yoklama",
+   "basamak": 4,
+   "metin": "Bir araştırmacı, içinde yalnız işaretli nükleotitler bulunan bir ortama işaretsiz bir DNA molekülü koyuyor. DNA burada kendini bir kez eşliyor. Araştırmacı oluşan DNA’ların zincirlerini inceleyip sonucu çizmek istiyor.\nŞekillerde boş şeritler işaretsiz, içinde “İ” yazan şeritler işaretli zinciri gösteriyor.",
+   "kok": "Oluşan iki DNA molekülünü hangi gösterim doğru anlatır?",
+   "sekil": "<svg viewBox='0 0 320 190'><rect class='c-ince' x='4' y='4' width='150' height='86' rx='5'/><text class='c-yazi' x='79' y='22' font-size='13' text-anchor='middle'>I</text><rect class='c-cizgi' x='34' y='32' width='16' height='50' rx='2'/><rect class='c-dolu2' x='54' y='32' width='16' height='50' rx='2'/><text class='c-yazi' x='62' y='62' font-size='13' text-anchor='middle'>İ</text><rect class='c-dolu2' x='86' y='32' width='16' height='50' rx='2'/><text class='c-yazi' x='94' y='62' font-size='13' text-anchor='middle'>İ</text><rect class='c-cizgi' x='106' y='32' width='16' height='50' rx='2'/><rect class='c-ince' x='162' y='4' width='150' height='86' rx='5'/><text class='c-yazi' x='237' y='22' font-size='13' text-anchor='middle'>II</text><rect class='c-cizgi' x='192' y='32' width='16' height='50' rx='2'/><rect class='c-cizgi' x='212' y='32' width='16' height='50' rx='2'/><rect class='c-dolu2' x='244' y='32' width='16' height='50' rx='2'/><text class='c-yazi' x='252' y='62' font-size='13' text-anchor='middle'>İ</text><rect class='c-dolu2' x='264' y='32' width='16' height='50' rx='2'/><text class='c-yazi' x='272' y='62' font-size='13' text-anchor='middle'>İ</text><rect class='c-ince' x='4' y='96' width='150' height='86' rx='5'/><text class='c-yazi' x='79' y='114' font-size='13' text-anchor='middle'>III</text><rect class='c-dolu2' x='34' y='124' width='16' height='50' rx='2'/><text class='c-yazi' x='42' y='154' font-size='13' text-anchor='middle'>İ</text><rect class='c-dolu2' x='54' y='124' width='16' height='50' rx='2'/><text class='c-yazi' x='62' y='154' font-size='13' text-anchor='middle'>İ</text><rect class='c-dolu2' x='86' y='124' width='16' height='50' rx='2'/><text class='c-yazi' x='94' y='154' font-size='13' text-anchor='middle'>İ</text><rect class='c-dolu2' x='106' y='124' width='16' height='50' rx='2'/><text class='c-yazi' x='114' y='154' font-size='13' text-anchor='middle'>İ</text><rect class='c-ince' x='162' y='96' width='150' height='86' rx='5'/><text class='c-yazi' x='237' y='114' font-size='13' text-anchor='middle'>IV</text><rect class='c-cizgi' x='192' y='124' width='16' height='50' rx='2'/><rect class='c-cizgi' x='212' y='124' width='16' height='50' rx='2'/><rect class='c-cizgi' x='244' y='124' width='16' height='50' rx='2'/><rect class='c-cizgi' x='264' y='124' width='16' height='50' rx='2'/></svg>",
+   "sik": [
+    "II. gösterim",
+    "I. gösterim",
+    "III. gösterim",
+    "IV. gösterim"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Eski zincirler birlikte kalmış gibi. Oysa eşlenirken birbirinden ayrılırlar.",
+    null,
+    "Eski zincirler yok olmaz, her biri kalıp olarak yeni moleküllerde kalır.",
+    "Ortamda işaretli nükleotit var; yeni zincirler işaretsiz olamaz."
+   ],
+   "ipucu": [
+    "Eşlenme başlarken iki eski zincire ne olur?",
+    "Her eski zincirin karşısına ortamdaki nükleotitlerden yeni bir zincir yapılır."
+   ],
+   "cozum": [
+    "Eski DNA’nın iki işaretsiz zinciri ayrılır.",
+    "Her birinin karşısına işaretli nükleotitlerden yeni zincir yapılır.",
+    "İki molekülde de bir işaretsiz, bir işaretli zincir olur: I. gösterim."
+   ],
+   "sure": 110
+  },
+  {
+   "id": "dna-06",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Aşağıdakilerin hangisinde yapılar büyükten küçüğe doğru sıralanmıştır?",
+   "sik": [
+    "Kromozom, DNA, gen, nükleotit",
+    "DNA, kromozom, nükleotit, gen",
+    "Kromozom, gen, DNA, nükleotit",
+    "Nükleotit, gen, DNA, kromozom"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "DNA kromozomun yapısındadır; kromozom daha büyüktür.",
+    "Gen, DNA’nın bir bölümüdür; DNA’dan büyük olamaz.",
+    "Bu sıra küçükten büyüğe; soru tersini istiyor."
+   ],
+   "ipucu": [
+    "Hangisi hangisinin içinde, onu düşün.",
+    "Kromozomun içinde DNA var, DNA’nın bir bölümü gen."
+   ],
+   "cozum": [
+    "Kromozom DNA’yı içerir.",
+    "DNA’nın bölümleri genlerdir.",
+    "Genler nükleotitlerden oluşur."
+   ],
+   "sure": 35
+  },
+  {
+   "id": "dna-07",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "DNA molekülünde guaninin karşısında hangi organik baz bulunur?",
+   "sik": [
+    "Adenin",
+    "Timin",
+    "Sitozin",
+    "Guanin"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Adeninin eşi timindir.",
+    "Timinin eşi adenindir.",
+    null,
+    "Bir baz DNA’da kendisiyle eşleşmez."
+   ],
+   "ipucu": [
+    "İki ikiliyi hatırla: A ile …, G ile …",
+    "A ile T eşleştiğine göre geriye kalan ikiliyi düşün."
+   ],
+   "cozum": [
+    "A ile T, G ile C eşleşir.",
+    "Guaninin karşısında sitozin vardır."
+   ],
+   "sure": 30
+  },
+  {
+   "id": "dna-08",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "DNA’nın kendini eşlemesi hücre için neden gereklidir?",
+   "sik": [
+    "Hücrenin besinlerden enerji elde etmesi için",
+    "Kromozom sayısının her bölünmede artması için",
+    "DNA’nın çekirdekten dışarı çıkması için",
+    "Bölünme sonunda oluşan hücrelere aynı bilginin aktarılması için"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Enerji elde edilmesi solunumla ilgilidir; eşlenmenin amacı bilgiyi çoğaltmaktır.",
+    "Eşlenme sayıyı arttırmak için değil, bilginin aynen aktarılması içindir.",
+    "Eşlenme çekirdeğin içinde olur; amacı DNA’yı dışarı çıkarmak değildir.",
+    null
+   ],
+   "ipucu": [
+    "Bir hücreden iki hücre oluşunca bilgi ne olmalı?",
+    "Defteri iki kişiye vermeden önce fotokopi çekmeyi düşün."
+   ],
+   "cozum": [
+    "DNA, hücre bölünmesinden önce kendini eşler.",
+    "Böylece yeni hücrelerin her biri aynı kalıtsal bilgiyi alır."
+   ],
+   "sure": 35
+  },
+  {
+   "id": "dna-09",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "60 nükleotitten oluşan bir DNA parçasında kaç fosfat ve kaç şeker vardır?",
+   "sik": [
+    "20 fosfat, 20 şeker",
+    "60 fosfat, 60 şeker",
+    "30 fosfat, 30 şeker",
+    "60 fosfat, 120 şeker"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "60, üç parçaya bölünmüş. Oysa her nükleotitte zaten birer fosfat ve şeker var.",
+    null,
+    "Yalnız bir zincir sayılmış; 60 iki zincirin toplamıdır.",
+    "Bir nükleotitte bir tane şeker bulunur."
+   ],
+   "ipucu": [
+    "Bir nükleotitte kaç fosfat, kaç şeker var?",
+    "Nükleotit sayısı ile fosfat ve şeker sayıları arasındaki ilişkiyi düşün."
+   ],
+   "cozum": [
+    "Her nükleotitte 1 fosfat ve 1 şeker var.",
+    "60 nükleotit → 60 fosfat, 60 şeker"
+   ],
+   "sure": 40
+  },
+  {
+   "id": "dna-10",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "200 nükleotitlik bir DNA molekülünde 60 adenin vardır. Bu molekülde kaç sitozin bulunur?",
+   "sik": [
+    "40",
+    "60",
+    "80",
+    "140"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Sitozin adenine değil, guanine eşittir.",
+    "80, guanin ile sitozinin toplamıdır; ikisi eşit paylaşır.",
+    "200’den yalnız adenin çıkarılmış; timin de 60 tanedir."
+   ],
+   "ipucu": [
+    "Önce timin sayısını yaz.",
+    "A ile T’nin toplamını çıkar, kalanı G ile C eşit paylaşır."
+   ],
+   "cozum": [
+    "T = A = 60, toplam 120",
+    "200 − 120 = 80",
+    "C = G = 80 ÷ 2 = 40"
+   ],
+   "sure": 55
+  },
+  {
+   "id": "dna-11",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "Bir DNA’nın zincirlerinde bazı nükleotitler kopmuştur. Kopan yerler şekilde boş bırakılmıştır.",
+   "kok": "Hangi numaralı yerdeki hasar, karşı zincire bakılarak onarılamaz?",
+   "sekil": "<svg viewBox='0 0 320 132'><text class='c-yazi' x='160' y='13' font-size='12' text-anchor='middle'>1. zincir</text><line class='c-vurgu' x1='64' y1='21' x2='288' y2='21'/><rect class='c-cizgi' x='66' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='80' y='42.5' font-size='15' text-anchor='middle'>C</text><rect class='c-dolu3' x='98' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='112' y='42.5' font-size='15' text-anchor='middle'>G</text><rect class='c-dolu' x='130' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='144' y='42.5' font-size='15' text-anchor='middle'>A</text><rect class='c-dolu2' x='194' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='208' y='42.5' font-size='15' text-anchor='middle'>T</text><rect class='c-dolu3' x='258' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='272' y='42.5' font-size='15' text-anchor='middle'>G</text><line class='c-ince' x1='80' y1='50' x2='80' y2='60'/><line class='c-ince' x1='144' y1='50' x2='144' y2='60'/><line class='c-ince' x1='208' y1='50' x2='208' y2='60'/><line class='c-ince' x1='272' y1='50' x2='272' y2='60'/><line class='c-vurgu' x1='32' y1='89' x2='288' y2='89'/><rect class='c-dolu2' x='34' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='48' y='78.5' font-size='15' text-anchor='middle'>T</text><rect class='c-dolu3' x='66' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='80' y='78.5' font-size='15' text-anchor='middle'>G</text><rect class='c-dolu2' x='130' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='144' y='78.5' font-size='15' text-anchor='middle'>T</text><rect class='c-dolu' x='194' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='208' y='78.5' font-size='15' text-anchor='middle'>A</text><rect class='c-dolu' x='226' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='240' y='78.5' font-size='15' text-anchor='middle'>A</text><rect class='c-cizgi' x='258' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='272' y='78.5' font-size='15' text-anchor='middle'>C</text><text class='c-yazi' x='160' y='106' font-size='12' text-anchor='middle'>2. zincir</text><text class='c-yazi' x='48' y='124' font-size='14' text-anchor='middle'>1</text><text class='c-yazi' x='112' y='124' font-size='14' text-anchor='middle'>2</text><text class='c-yazi' x='176' y='124' font-size='14' text-anchor='middle'>3</text><text class='c-yazi' x='240' y='124' font-size='14' text-anchor='middle'>4</text></svg>",
+   "sik": [
+    "1",
+    "2",
+    "4",
+    "3"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Bu yerde alt zincir sağlam: karşısındaki T, eksik olanın A olduğunu söyler.",
+    "Bu yerde üst zincir sağlam: G’ye bakılarak eksik C bulunur.",
+    "Bu yerde alt zincir sağlam: A’ya bakılarak eksik T bulunur.",
+    null
+   ],
+   "ipucu": [
+    "Onarım için karşıdaki nükleotidin durması gerekir.",
+    "Üstü de altı da boş olan yeri bul."
+   ],
+   "cozum": [
+    "1, 2 ve 4’te karşı nükleotit duruyor; onarılabilir.",
+    "3’te karşılıklı iki nükleotit de yok; bakılacak kalıp kalmamış."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "dna-12",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Doğa kulübü, dört canlının vücut hücrelerindeki kromozom sayılarını grafiğe aktarmıştır.",
+   "kok": "Yalnız bu grafiğe bakarak hangi yargıya ulaşılır?",
+   "sekil": "<svg viewBox='0 0 320 198'><text class='c-yazi' x='6' y='14' font-size='12' text-anchor='start'>Kromozom sayısı</text><line class='c-ince' x1='44' y1='156' x2='310' y2='156'/><text class='c-yazi' x='38' y='160' font-size='12' text-anchor='end'>0</text><line class='c-ince' x1='44' y1='123.5' x2='310' y2='123.5'/><text class='c-yazi' x='38' y='127.5' font-size='12' text-anchor='end'>20</text><line class='c-ince' x1='44' y1='91' x2='310' y2='91'/><text class='c-yazi' x='38' y='95' font-size='12' text-anchor='end'>40</text><line class='c-ince' x1='44' y1='58.5' x2='310' y2='58.5'/><text class='c-yazi' x='38' y='62.5' font-size='12' text-anchor='end'>60</text><line class='c-ince' x1='44' y1='26' x2='310' y2='26'/><text class='c-yazi' x='38' y='30' font-size='12' text-anchor='end'>80</text><line class='c-cizgi' x1='44' y1='20' x2='44' y2='156'/><line class='c-cizgi' x1='44' y1='156' x2='310' y2='156'/><rect class='c-dolu' x='57.3' y='130' width='39.9' height='26' rx='0'/><rect class='c-dolu' x='123.8' y='81.25' width='39.9' height='74.75' rx='0'/><rect class='c-dolu' x='190.3' y='81.25' width='39.9' height='74.75' rx='0'/><rect class='c-dolu' x='256.8' y='29.25' width='39.9' height='126.75' rx='0'/><text class='c-yazi' x='77.25' y='173' font-size='12' text-anchor='middle'>soğan</text><text class='c-yazi' x='143.75' y='173' font-size='12' text-anchor='middle'>insan</text><text class='c-yazi' x='210.25' y='173' font-size='12' text-anchor='middle'>moli</text><text class='c-yazi' x='210.25' y='187' font-size='12' text-anchor='middle'>balığı</text><text class='c-yazi' x='276.75' y='173' font-size='12' text-anchor='middle'>köpek</text></svg>",
+   "sik": [
+    "Kromozom sayısı arttıkça canlının gelişmişliği artar.",
+    "Moli balığı ile insanın DNA’sı aynıdır.",
+    "Farklı türlerin kromozom sayıları eşit olabilir.",
+    "Kromozom sayısı en az olan canlı en küçüktür."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Grafik gelişmişlik bilgisi vermez; kromozom sayısı da bunu göstermez.",
+    "Sayıların eşit olması, nükleotit dizilişlerinin aynı olduğunu göstermez.",
+    null,
+    "Grafikte canlıların büyüklüğü yok; sayı ile boy arasında böyle bir kural da yoktur."
+   ],
+   "ipucu": [
+    "Grafikte yalnız hangi bilgi var?",
+    "İnsan ile moli balığının sütunlarını karşılaştır."
+   ],
+   "cozum": [
+    "İnsan 46, moli balığı 46: sayılar eşit, türler farklı.",
+    "Gelişmişlik, büyüklük ve DNA’nın içeriği grafikte yer almıyor."
+   ],
+   "sure": 75
+  },
+  {
+   "id": "dna-13",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Elif, DNA modeli için kırtasiyeden malzeme alacak. Modelinde 12 nükleotit bulunacak ve bunların 4’ü timin nükleotidi olacak. Kullanacağı malzemeler tabloda verilmiştir.",
+   "kok": "Elif’in kaç mavi boncuğa ve kaç yeşil karta ihtiyacı vardır?",
+   "sekil": "<svg viewBox='0 0 320 197'><rect class='c-dolu' x='30' y='4' width='130' height='27' rx='0'/><text class='c-yazi' x='95' y='22' font-size='13' text-anchor='middle'>Malzeme</text><rect class='c-dolu' x='160' y='4' width='130' height='27' rx='0'/><text class='c-yazi' x='225' y='22' font-size='13' text-anchor='middle'>Neyi gösterir?</text><rect class='c-cizgi' x='30' y='31' width='130' height='27' rx='0'/><text class='c-yazi' x='95' y='49' font-size='13' text-anchor='middle'>mavi boncuk</text><rect class='c-cizgi' x='160' y='31' width='130' height='27' rx='0'/><text class='c-yazi' x='225' y='49' font-size='13' text-anchor='middle'>fosfat</text><rect class='c-cizgi' x='30' y='58' width='130' height='27' rx='0'/><text class='c-yazi' x='95' y='76' font-size='13' text-anchor='middle'>beyaz boncuk</text><rect class='c-cizgi' x='160' y='58' width='130' height='27' rx='0'/><text class='c-yazi' x='225' y='76' font-size='13' text-anchor='middle'>şeker</text><rect class='c-cizgi' x='30' y='85' width='130' height='27' rx='0'/><text class='c-yazi' x='95' y='103' font-size='13' text-anchor='middle'>kırmızı kart</text><rect class='c-cizgi' x='160' y='85' width='130' height='27' rx='0'/><text class='c-yazi' x='225' y='103' font-size='13' text-anchor='middle'>timin</text><rect class='c-cizgi' x='30' y='112' width='130' height='27' rx='0'/><text class='c-yazi' x='95' y='130' font-size='13' text-anchor='middle'>sarı kart</text><rect class='c-cizgi' x='160' y='112' width='130' height='27' rx='0'/><text class='c-yazi' x='225' y='130' font-size='13' text-anchor='middle'>adenin</text><rect class='c-cizgi' x='30' y='139' width='130' height='27' rx='0'/><text class='c-yazi' x='95' y='157' font-size='13' text-anchor='middle'>yeşil kart</text><rect class='c-cizgi' x='160' y='139' width='130' height='27' rx='0'/><text class='c-yazi' x='225' y='157' font-size='13' text-anchor='middle'>guanin</text><rect class='c-cizgi' x='30' y='166' width='130' height='27' rx='0'/><text class='c-yazi' x='95' y='184' font-size='13' text-anchor='middle'>mor kart</text><rect class='c-cizgi' x='160' y='166' width='130' height='27' rx='0'/><text class='c-yazi' x='225' y='184' font-size='13' text-anchor='middle'>sitozin</text></svg>",
+   "sik": [
+    "12 mavi boncuk, 2 yeşil kart",
+    "12 mavi boncuk, 4 yeşil kart",
+    "6 mavi boncuk, 2 yeşil kart",
+    "4 mavi boncuk, 4 yeşil kart"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "4, guanin ile sitozinin toplamıdır; yeşil kart yalnız guanindir.",
+    "Fosfat yalnız bir zincir için sayılmış; iki zincirde 12 nükleotit var.",
+    "Fosfat timine göre sayılmış; her nükleotitte bir fosfat bulunur."
+   ],
+   "ipucu": [
+    "Mavi boncuk fosfatın yerine geçiyor; her nükleotitte kaç fosfat var?",
+    "Timin 4 ise adenin de 4. Kalanı guanin ile sitozin eşit paylaşır."
+   ],
+   "cozum": [
+    "Fosfat sayısı = nükleotit sayısı = 12",
+    "T = A = 4, toplam 8",
+    "12 − 8 = 4; G = C = 2"
+   ],
+   "sure": 80
+  },
+  {
+   "id": "dna-14",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Dizini yaralayan Mert’in yarası bir hafta sonra kapandı. Öğretmeni, bu sırada deri hücrelerinde olanları üç kutuyla anlattı ama kutuları karıştırdı.",
+   "kok": "Kutuların doğru sırası hangisidir?",
+   "sekil": "<svg viewBox='0 0 320 148'><rect class='c-dolu' x='35' y='4' width='250' height='42' rx='5'/><text class='c-yazi' x='160' y='24' font-size='13' text-anchor='middle'>I. Açılan zincirlerin karşısına</text><text class='c-yazi' x='160' y='39' font-size='13' text-anchor='middle'>uygun nükleotitler yerleşir.</text><rect class='c-dolu' x='35' y='54' width='250' height='30' rx='5'/><text class='c-yazi' x='160' y='74' font-size='13' text-anchor='middle'>II. Hücre ikiye bölünür.</text><rect class='c-dolu' x='35' y='92' width='250' height='42' rx='5'/><text class='c-yazi' x='160' y='112' font-size='13' text-anchor='middle'>III. DNA’nın iki zinciri</text><text class='c-yazi' x='160' y='127' font-size='13' text-anchor='middle'>birbirinden ayrılır.</text></svg>",
+   "sik": [
+    "I, III, II",
+    "III, I, II",
+    "II, III, I",
+    "III, II, I"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Yeni nükleotitler yerleşmeden önce zincirlerin ayrılması gerekir.",
+    null,
+    "Hücre bölünmesi en sonda olur; önce DNA eşlenir.",
+    "Hücre, eşlenme tamamlanmadan bölünmez."
+   ],
+   "ipucu": [
+    "DNA hücre bölünmesinden önce mi, sonra mı eşlenir?",
+    "Eşlenmenin ilk işi fermuarın açılmasıdır."
+   ],
+   "cozum": [
+    "Önce zincirler ayrılır (III).",
+    "Sonra karşılarına uygun nükleotitler yerleşir (I).",
+    "En son hücre bölünür (II)."
+   ],
+   "sure": 70
+  },
+  {
+   "id": "dna-15",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Bir laboratuvarda dört DNA parçasının nükleotit sayıları ölçülüyor. Parçaların hepsi iki zincirli ve eksiksizdir. Ancak tabloyu dolduran görevli, satırların birinde yanlış sayı yazmıştır.",
+   "kok": "Görevli hangi parçanın sayılarını yanlış yazmıştır?",
+   "sekil": "<svg viewBox='0 0 320 158'><rect class='c-dolu' x='12.5' y='4' width='60' height='42' rx='0'/><text class='c-yazi' x='42.5' y='29.5' font-size='13' text-anchor='middle'>Parça</text><rect class='c-dolu' x='72.5' y='4' width='75' height='42' rx='0'/><text class='c-yazi' x='110' y='29.5' font-size='13' text-anchor='middle'>Adenin</text><rect class='c-dolu' x='147.5' y='4' width='75' height='42' rx='0'/><text class='c-yazi' x='185' y='29.5' font-size='13' text-anchor='middle'>Guanin</text><rect class='c-dolu' x='222.5' y='4' width='85' height='42' rx='0'/><text class='c-yazi' x='265' y='22' font-size='13' text-anchor='middle'>Toplam</text><text class='c-yazi' x='265' y='37' font-size='13' text-anchor='middle'>nükleotit</text><rect class='c-cizgi' x='12.5' y='46' width='60' height='27' rx='0'/><text class='c-yazi' x='42.5' y='64' font-size='13' text-anchor='middle'>X</text><rect class='c-cizgi' x='72.5' y='46' width='75' height='27' rx='0'/><text class='c-yazi' x='110' y='64' font-size='13' text-anchor='middle'>15</text><rect class='c-cizgi' x='147.5' y='46' width='75' height='27' rx='0'/><text class='c-yazi' x='185' y='64' font-size='13' text-anchor='middle'>10</text><rect class='c-cizgi' x='222.5' y='46' width='85' height='27' rx='0'/><text class='c-yazi' x='265' y='64' font-size='13' text-anchor='middle'>50</text><rect class='c-cizgi' x='12.5' y='73' width='60' height='27' rx='0'/><text class='c-yazi' x='42.5' y='91' font-size='13' text-anchor='middle'>Y</text><rect class='c-cizgi' x='72.5' y='73' width='75' height='27' rx='0'/><text class='c-yazi' x='110' y='91' font-size='13' text-anchor='middle'>20</text><rect class='c-cizgi' x='147.5' y='73' width='75' height='27' rx='0'/><text class='c-yazi' x='185' y='91' font-size='13' text-anchor='middle'>20</text><rect class='c-cizgi' x='222.5' y='73' width='85' height='27' rx='0'/><text class='c-yazi' x='265' y='91' font-size='13' text-anchor='middle'>80</text><rect class='c-cizgi' x='12.5' y='100' width='60' height='27' rx='0'/><text class='c-yazi' x='42.5' y='118' font-size='13' text-anchor='middle'>Z</text><rect class='c-cizgi' x='72.5' y='100' width='75' height='27' rx='0'/><text class='c-yazi' x='110' y='118' font-size='13' text-anchor='middle'>25</text><rect class='c-cizgi' x='147.5' y='100' width='75' height='27' rx='0'/><text class='c-yazi' x='185' y='118' font-size='13' text-anchor='middle'>20</text><rect class='c-cizgi' x='222.5' y='100' width='85' height='27' rx='0'/><text class='c-yazi' x='265' y='118' font-size='13' text-anchor='middle'>100</text><rect class='c-cizgi' x='12.5' y='127' width='60' height='27' rx='0'/><text class='c-yazi' x='42.5' y='145' font-size='13' text-anchor='middle'>V</text><rect class='c-cizgi' x='72.5' y='127' width='75' height='27' rx='0'/><text class='c-yazi' x='110' y='145' font-size='13' text-anchor='middle'>30</text><rect class='c-cizgi' x='147.5' y='127' width='75' height='27' rx='0'/><text class='c-yazi' x='185' y='145' font-size='13' text-anchor='middle'>30</text><rect class='c-cizgi' x='222.5' y='127' width='85' height='27' rx='0'/><text class='c-yazi' x='265' y='145' font-size='13' text-anchor='middle'>120</text></svg>",
+   "sik": [
+    "X",
+    "Y",
+    "V",
+    "Z"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "50 toplamın 30’u A ve T olabilir: 15 + 15. Kalan 20, G ve C’ye 10 + 10 dağılır; satır tutarlı.",
+    "A 20 ise T 20 olur, kalan 40 G ve C’ye 20 + 20 dağılır; satır tutarlı.",
+    "A 30 ise T 30, kalan 60 G ve C’ye 30 + 30 dağılır; satır tutarlı.",
+    null
+   ],
+   "ipucu": [
+    "Her satırda A’yı ve G’yi ikiyle çarpıp topla.",
+    "2 × A + 2 × G, toplam nükleotit sayısını vermeli."
+   ],
+   "cozum": [
+    "X: 2 × 15 + 2 × 10 = 50, uygun",
+    "Y: 2 × 20 + 2 × 20 = 80, uygun",
+    "Z: 2 × 25 + 2 × 20 = 90, tabloda 100 yazıyor",
+    "V: 2 × 30 + 2 × 30 = 120, uygun"
+   ],
+   "sure": 110
+  },
+  {
+   "id": "dna-16",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Bir DNA parçasının üst zinciri şekilde verilmiştir. Bu parça kendini bir kez eşliyor. Eşlenme sırasında kullanılan yeni nükleotitlerin hepsi hücredeki serbest nükleotitlerden karşılanıyor.",
+   "kok": "Bu eşlenmede kaç tane yeni adenin nükleotidi kullanılır?",
+   "sekil": "<svg viewBox='0 0 320 112'><text class='c-yazi' x='160' y='13' font-size='12' text-anchor='middle'>üst zincir</text><line class='c-vurgu' x1='64' y1='21' x2='256' y2='21'/><rect class='c-dolu' x='66' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='80' y='42.5' font-size='15' text-anchor='middle'>A</text><rect class='c-dolu' x='98' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='112' y='42.5' font-size='15' text-anchor='middle'>A</text><rect class='c-dolu3' x='130' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='144' y='42.5' font-size='15' text-anchor='middle'>G</text><rect class='c-dolu2' x='162' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='176' y='42.5' font-size='15' text-anchor='middle'>T</text><rect class='c-dolu' x='194' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='208' y='42.5' font-size='15' text-anchor='middle'>A</text><rect class='c-cizgi' x='226' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='240' y='42.5' font-size='15' text-anchor='middle'>C</text><line class='c-ince' x1='80' y1='50' x2='80' y2='60'/><line class='c-ince' x1='112' y1='50' x2='112' y2='60'/><line class='c-ince' x1='144' y1='50' x2='144' y2='60'/><line class='c-ince' x1='176' y1='50' x2='176' y2='60'/><line class='c-ince' x1='208' y1='50' x2='208' y2='60'/><line class='c-ince' x1='240' y1='50' x2='240' y2='60'/><line class='c-vurgu' x1='64' y1='89' x2='256' y2='89'/><rect class='c-ince' x='66' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='80' y='78.5' font-size='15' text-anchor='middle'>?</text><rect class='c-ince' x='98' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='112' y='78.5' font-size='15' text-anchor='middle'>?</text><rect class='c-ince' x='130' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='144' y='78.5' font-size='15' text-anchor='middle'>?</text><rect class='c-ince' x='162' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='176' y='78.5' font-size='15' text-anchor='middle'>?</text><rect class='c-ince' x='194' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='208' y='78.5' font-size='15' text-anchor='middle'>?</text><rect class='c-ince' x='226' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='240' y='78.5' font-size='15' text-anchor='middle'>?</text><text class='c-yazi' x='160' y='106' font-size='12' text-anchor='middle'>alt zincir</text></svg>",
+   "sik": [
+    "3",
+    "1",
+    "4",
+    "8"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Yalnız verilen zincirdeki adeninler sayılmış. İki yeni zincir yapıldığını düşün.",
+    "Yalnız üst zincirin karşısındaki yeni zincir sayılmış; alt zincir de kendine eş yapar.",
+    null,
+    "Oluşan iki DNA’daki bütün adeninler sayılmış; yarısı eski zincirlerdedir."
+   ],
+   "ipucu": [
+    "Önce alt zinciri yaz.",
+    "İki yeni zincir yapılır: biri üsttekinin, biri alttakinin karşısına. Birlikte bütün DNA kadar nükleotit eder."
+   ],
+   "cozum": [
+    "Üst: A A G T A C, alt: T T C A T G",
+    "Moleküldeki adenin: 3 + 1 = 4",
+    "Yeni yapılan iki zincir, birlikte bu molekülün aynısı kadardır.",
+    "Kullanılan yeni adenin: 4"
+   ],
+   "sure": 120
+  },
+  {
+   "id": "dna-17",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Biyoloji müzesindeki bir oyunda, ziyaretçi yapıları doğru kutuya koyunca ışık yanıyor. Kutularda P, R, S, T harfleri var ve her okun yanında ilişki yazıyor. Kutulardaki yapılar gen, kromozom, nükleotit ve DNA’dır. Üç ziyaretçi şunları söylüyor:\nI. P, özel proteinler de içerir.\nII. S’nin çeşidini organik baz belirler.\nIII. T, S’den daha küçüktür.",
+   "kok": "Ziyaretçilerden hangilerinin söylediği doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 196'><rect class='c-dolu' x='20' y='4' width='56' height='34' rx='5'/><text class='c-yazi' x='48' y='26' font-size='17' text-anchor='middle'>P</text><rect class='c-dolu' x='20' y='56' width='56' height='34' rx='5'/><text class='c-yazi' x='48' y='78' font-size='17' text-anchor='middle'>R</text><rect class='c-dolu' x='20' y='108' width='56' height='34' rx='5'/><text class='c-yazi' x='48' y='130' font-size='17' text-anchor='middle'>T</text><rect class='c-dolu' x='20' y='160' width='56' height='34' rx='5'/><text class='c-yazi' x='48' y='182' font-size='17' text-anchor='middle'>S</text><line class='c-cizgi' x1='48' y1='40' x2='48' y2='54'/><polyline class='c-cizgi' points='52.2,47.0 48,54 43.8,47.0'/><text class='c-yazi' x='92' y='51' font-size='13' text-anchor='start'>yapısında R bulunur</text><line class='c-cizgi' x1='48' y1='92' x2='48' y2='106'/><polyline class='c-cizgi' points='52.2,99.0 48,106 43.8,99.0'/><text class='c-yazi' x='92' y='103' font-size='13' text-anchor='start'>T, R’nin bir bölümüdür</text><line class='c-cizgi' x1='48' y1='144' x2='48' y2='158'/><polyline class='c-cizgi' points='52.2,151.0 48,158 43.8,151.0'/><text class='c-yazi' x='92' y='155' font-size='13' text-anchor='start'>T’nin yapı birimi S’dir</text></svg>",
+   "sik": [
+    "Yalnız I",
+    "I ve II",
+    "II ve III",
+    "I, II ve III"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "II de doğru: S nükleotittir ve adını, çeşidini bazından alır.",
+    null,
+    "T gendir ve nükleotitlerden oluşur; S’den küçük olamaz.",
+    "III yanlış: gen, nükleotitlerden oluşur ve ondan büyüktür."
+   ],
+   "ipucu": [
+    "Önce harflerin yerine yapıları yaz. “Bölümüdür” sözü geni gösterir.",
+    "P en büyük yapı. R onun içinde, T, R’nin bölümü, S ise T’nin yapı birimi."
+   ],
+   "cozum": [
+    "P kromozom, R DNA, T gen, S nükleotit",
+    "I doğru: kromozom DNA ve özel proteinlerden oluşur.",
+    "II doğru: nükleotidin çeşidini baz belirler.",
+    "III yanlış: gen nükleotitlerden oluşur, daha büyüktür."
+   ],
+   "sure": 130
+  },
+  {
+   "id": "dna-18",
+   "rol": "kanit7",
+   "basamak": 2,
+   "metin": "Bir DNA’nın eksiksiz iki zincirinden kesit şekilde verilmiştir. Soru işaretli yerler silinmiştir.",
+   "kok": "Silinen yerlere soldan sağa hangi nükleotitler gelmelidir?",
+   "sekil": "<svg viewBox='0 0 320 112'><text class='c-yazi' x='160' y='13' font-size='12' text-anchor='middle'>1. zincir</text><line class='c-vurgu' x1='64' y1='21' x2='256' y2='21'/><rect class='c-dolu2' x='66' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='80' y='42.5' font-size='15' text-anchor='middle'>T</text><rect class='c-ince' x='98' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='112' y='42.5' font-size='15' text-anchor='middle'>?</text><rect class='c-cizgi' x='130' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='144' y='42.5' font-size='15' text-anchor='middle'>C</text><rect class='c-ince' x='162' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='176' y='42.5' font-size='15' text-anchor='middle'>?</text><rect class='c-dolu3' x='194' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='208' y='42.5' font-size='15' text-anchor='middle'>G</text><rect class='c-ince' x='226' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='240' y='42.5' font-size='15' text-anchor='middle'>?</text><line class='c-ince' x1='80' y1='50' x2='80' y2='60'/><line class='c-ince' x1='112' y1='50' x2='112' y2='60'/><line class='c-ince' x1='144' y1='50' x2='144' y2='60'/><line class='c-ince' x1='176' y1='50' x2='176' y2='60'/><line class='c-ince' x1='208' y1='50' x2='208' y2='60'/><line class='c-ince' x1='240' y1='50' x2='240' y2='60'/><line class='c-vurgu' x1='64' y1='89' x2='256' y2='89'/><rect class='c-dolu' x='66' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='80' y='78.5' font-size='15' text-anchor='middle'>A</text><rect class='c-dolu3' x='98' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='112' y='78.5' font-size='15' text-anchor='middle'>G</text><rect class='c-dolu3' x='130' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='144' y='78.5' font-size='15' text-anchor='middle'>G</text><rect class='c-dolu2' x='162' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='176' y='78.5' font-size='15' text-anchor='middle'>T</text><rect class='c-cizgi' x='194' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='208' y='78.5' font-size='15' text-anchor='middle'>C</text><rect class='c-cizgi' x='226' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='240' y='78.5' font-size='15' text-anchor='middle'>C</text><text class='c-yazi' x='160' y='106' font-size='12' text-anchor='middle'>2. zincir</text></svg>",
+   "sik": [
+    "G, T, C",
+    "C, T, G",
+    "A, A, G",
+    "C, A, G"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Silinen yerin karşısındaki harfler aynen yazılmış; onların eşleri gerekir.",
+    "Ortadaki soru işaretinin karşısında T var; eşi T değildir.",
+    "İlk soru işaretinin karşısında G var; G’nin eşi A değildir.",
+    null
+   ],
+   "ipucu": [
+    "Her soru işaretinin karşısındaki harfe bak.",
+    "G’nin eşi ne, T’nin eşi ne, C’nin eşi ne?"
+   ],
+   "cozum": [
+    "1. yerin karşısında G → C",
+    "2. yerin karşısında T → A",
+    "3. yerin karşısında C → G"
+   ],
+   "sure": 45
+  },
+  {
+   "id": "dna-19",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "Bir DNA molekülünde 18 timin ve 22 guanin nükleotidi vardır. Molekülde toplam kaç şeker bulunur?",
+   "sik": [
+    "80",
+    "40",
+    "58",
+    "240"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Yalnız verilen iki sayı toplanmış; adenin ve sitozin de sayılmalı.",
+    "Eşlerden yalnız timininki eklenmiş; guaninin eşi sitozin de 22 tanedir.",
+    "80 nükleotit üçle çarpılmış; her nükleotitte yalnız bir şeker var."
+   ],
+   "ipucu": [
+    "Önce dört bazın sayısını da yaz.",
+    "Toplam nükleotit sayısı şeker sayısına eşittir."
+   ],
+   "cozum": [
+    "A = T = 18, G = C = 22",
+    "18 + 18 + 22 + 22 = 80 nükleotit",
+    "Her nükleotitte 1 şeker: 80"
+   ],
+   "sure": 55
+  },
+  {
+   "id": "dna-20",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Ahmet, 20 sayfalık bir ansiklopedinin içindekilerle kromozomu karşılaştırıp aşağıdaki benzetmeyi yaptı. Arkadaşı bir eşleştirmenin uygun olmadığını söyledi.",
+   "kok": "Hangi satırdaki eşleştirme uygun değildir?",
+   "sekil": "<svg viewBox='0 0 320 158'><rect class='c-dolu' x='13' y='4' width='54' height='27' rx='0'/><text class='c-yazi' x='40' y='22' font-size='13' text-anchor='middle'>Satır</text><rect class='c-dolu' x='67' y='4' width='125' height='27' rx='0'/><text class='c-yazi' x='129.5' y='22' font-size='13' text-anchor='middle'>Ansiklopedide</text><rect class='c-dolu' x='192' y='4' width='115' height='27' rx='0'/><text class='c-yazi' x='249.5' y='22' font-size='13' text-anchor='middle'>Hücrede</text><rect class='c-cizgi' x='13' y='31' width='54' height='27' rx='0'/><text class='c-yazi' x='40' y='49' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='67' y='31' width='125' height='27' rx='0'/><text class='c-yazi' x='129.5' y='49' font-size='13' text-anchor='middle'>ciltli kitap</text><rect class='c-cizgi' x='192' y='31' width='115' height='27' rx='0'/><text class='c-yazi' x='249.5' y='49' font-size='13' text-anchor='middle'>kromozom</text><rect class='c-cizgi' x='13' y='58' width='54' height='27' rx='0'/><text class='c-yazi' x='40' y='76' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='67' y='58' width='125' height='27' rx='0'/><text class='c-yazi' x='129.5' y='76' font-size='13' text-anchor='middle'>bütün yazılar</text><rect class='c-cizgi' x='192' y='58' width='115' height='27' rx='0'/><text class='c-yazi' x='249.5' y='76' font-size='13' text-anchor='middle'>DNA</text><rect class='c-cizgi' x='13' y='85' width='54' height='42' rx='0'/><text class='c-yazi' x='40' y='110.5' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='67' y='85' width='125' height='42' rx='0'/><text class='c-yazi' x='129.5' y='103' font-size='13' text-anchor='middle'>bir konuyu</text><text class='c-yazi' x='129.5' y='118' font-size='13' text-anchor='middle'>anlatan madde</text><rect class='c-cizgi' x='192' y='85' width='115' height='42' rx='0'/><text class='c-yazi' x='249.5' y='110.5' font-size='13' text-anchor='middle'>organik baz</text><rect class='c-cizgi' x='13' y='127' width='54' height='27' rx='0'/><text class='c-yazi' x='40' y='145' font-size='13' text-anchor='middle'>4</text><rect class='c-cizgi' x='67' y='127' width='125' height='27' rx='0'/><text class='c-yazi' x='129.5' y='145' font-size='13' text-anchor='middle'>harf</text><rect class='c-cizgi' x='192' y='127' width='115' height='27' rx='0'/><text class='c-yazi' x='249.5' y='145' font-size='13' text-anchor='middle'>nükleotit</text></svg>",
+   "sik": [
+    "1. satır",
+    "2. satır",
+    "3. satır",
+    "4. satır"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Kromozom DNA’yı paket hâlinde taşır; cildin yazıları bir arada tutmasına benzer.",
+    "DNA bilginin tamamını taşır; kitaptaki bütün yazıya benzer.",
+    null,
+    "Nükleotitler art arda dizilip bilgiyi oluşturur; harflere benzer."
+   ],
+   "ipucu": [
+    "Bir bilgi bölümünü anlatan yapı hangisiydi?",
+    "Bir konuyu anlatan madde, tek bir harften çok daha uzundur. Baz bu kadar büyük mü?"
+   ],
+   "cozum": [
+    "Bir konuyu anlatan madde, bir özellikle ilgili bölüme yani gene benzer.",
+    "Organik baz ise harfin de bir parçasıdır; 3. satır uygun değildir."
+   ],
+   "sure": 75
+  },
+  {
+   "id": "dna-21",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Bir öğrenci, DNA’nın eşlenmesini kapıları fermuarlı bir çadıra benzeterek dört cümle yazıyor:\n1. Fermuar açılınca iki yarım ayrılır.\n2. Her yarıma, dişlerine uyan yeni bir yarım dikilir.\n3. Sonunda iki tam fermuar olur.\n4. Fermuarlardan biri tamamen eski, öteki tamamen yenidir.",
+   "kok": "Hangi cümle DNA’nın eşlenmesine uymaz?",
+   "sekil": "<svg viewBox='0 0 320 184'><rect class='c-dolu' x='86' y='10' width='32' height='24' rx='3'/><text class='c-yazi' x='102' y='27' font-size='14' text-anchor='middle'>A</text><rect class='c-dolu2' x='202' y='10' width='32' height='24' rx='3'/><text class='c-yazi' x='218' y='27' font-size='14' text-anchor='middle'>T</text><rect class='c-dolu2' x='100' y='40' width='32' height='24' rx='3'/><text class='c-yazi' x='116' y='57' font-size='14' text-anchor='middle'>T</text><rect class='c-dolu' x='188' y='40' width='32' height='24' rx='3'/><text class='c-yazi' x='204' y='57' font-size='14' text-anchor='middle'>A</text><rect class='c-dolu3' x='112' y='70' width='32' height='24' rx='3'/><text class='c-yazi' x='128' y='87' font-size='14' text-anchor='middle'>G</text><rect class='c-cizgi' x='176' y='70' width='32' height='24' rx='3'/><text class='c-yazi' x='192' y='87' font-size='14' text-anchor='middle'>C</text><rect class='c-cizgi' x='120' y='100' width='32' height='24' rx='3'/><text class='c-yazi' x='136' y='117' font-size='14' text-anchor='middle'>C</text><rect class='c-dolu3' x='168' y='100' width='32' height='24' rx='3'/><text class='c-yazi' x='184' y='117' font-size='14' text-anchor='middle'>G</text><line class='c-ince' x1='152' y1='112' x2='168' y2='112'/><rect class='c-dolu' x='120' y='130' width='32' height='24' rx='3'/><text class='c-yazi' x='136' y='147' font-size='14' text-anchor='middle'>A</text><rect class='c-dolu2' x='168' y='130' width='32' height='24' rx='3'/><text class='c-yazi' x='184' y='147' font-size='14' text-anchor='middle'>T</text><line class='c-ince' x1='152' y1='142' x2='168' y2='142'/><text class='c-yazi' x='160' y='176' font-size='13' text-anchor='middle'>fermuar gibi açılan zincirler</text></svg>",
+   "sik": [
+    "1. cümle",
+    "4. cümle",
+    "2. cümle",
+    "3. cümle"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Eşlenmede de iki zincir birbirinden ayrılır; bu cümle uyar.",
+    null,
+    "Her eski zincirin karşısına uygun nükleotitlerle yeni zincir yapılır; bu cümle uyar.",
+    "Bir DNA’dan iki DNA oluşur; bu cümle uyar."
+   ],
+   "ipucu": [
+    "Eski iki yarım sonunda aynı fermuarda mı?",
+    "Her yeni DNA’nın zincirlerinden kaçı eskidir?"
+   ],
+   "cozum": [
+    "Zincirler ayrılır, her biri yeni bir eş kazanır.",
+    "Oluşan iki DNA’da da bir eski, bir yeni zincir vardır.",
+    "4. cümle buna uymaz."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "dna-22",
+   "rol": "kanit7",
+   "basamak": 4,
+   "metin": "Bir seradaki üç domates fidesinden alınan DNA örneklerinde aynı genin aynı bölümü okunuyor. Okunan zincir parçaları tabloda verilmiştir. Araştırmacı şu yargıları yazıyor:\nI. Üç fidenin bu bölümde nükleotit çeşitleri aynıdır.\nII. 1. ve 3. fidenin bu bölümdeki dizilişi aynıdır.\nIII. 2. fidenin bu bölümünün karşı zincirinde 3 timin bulunur.",
+   "kok": "Bu yargılardan hangileri doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 116'><rect class='c-dolu' x='40' y='4' width='70' height='27' rx='0'/><text class='c-yazi' x='75' y='22' font-size='14' text-anchor='middle'>Fide</text><rect class='c-dolu' x='110' y='4' width='170' height='27' rx='0'/><text class='c-yazi' x='195' y='22' font-size='14' text-anchor='middle'>Okunan zincir</text><rect class='c-cizgi' x='40' y='31' width='70' height='27' rx='0'/><text class='c-yazi' x='75' y='49' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='110' y='31' width='170' height='27' rx='0'/><text class='c-yazi' x='195' y='49' font-size='14' text-anchor='middle'>A T G G C A</text><rect class='c-cizgi' x='40' y='58' width='70' height='27' rx='0'/><text class='c-yazi' x='75' y='76' font-size='14' text-anchor='middle'>2</text><rect class='c-cizgi' x='110' y='58' width='170' height='27' rx='0'/><text class='c-yazi' x='195' y='76' font-size='14' text-anchor='middle'>A T A G C A</text><rect class='c-cizgi' x='40' y='85' width='70' height='27' rx='0'/><text class='c-yazi' x='75' y='103' font-size='14' text-anchor='middle'>3</text><rect class='c-cizgi' x='110' y='85' width='170' height='27' rx='0'/><text class='c-yazi' x='195' y='103' font-size='14' text-anchor='middle'>A T G G A C</text></svg>",
+   "sik": [
+    "I ve III",
+    "I ve II",
+    "Yalnız III",
+    "II ve III"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "3. fidede son iki harfin yeri farklı; diziliş aynı değildir.",
+    "I de doğru: üç parçada da A, T, G, C çeşitlerinin hepsi var.",
+    "1. ve 3. fide aynı harfleri taşır ama sıraları farklıdır; II yanlıştır."
+   ],
+   "ipucu": [
+    "Çeşit ile dizilişi ayır: harfler aynı mı, sıraları aynı mı?",
+    "2. fidenin karşı zincirindeki timin sayısı, bu zincirdeki adenin sayısı kadardır."
+   ],
+   "cozum": [
+    "I: Üç parçada da A, T, G, C var, doğru.",
+    "II: Son iki harf 1. fidede C A, 3. fidede A C; yanlış.",
+    "III: 2. fidede 3 adenin var, karşısında 3 timin olur; doğru."
+   ],
+   "sure": 130
+  },
+  {
+   "id": "dna-23",
+   "rol": "kanit21",
+   "basamak": 2,
+   "kok": "Bir DNA’nın tek bir zincirinde 7 adenin, 5 timin, 4 guanin, 6 sitozin vardır. Karşı zincirde kaç timin bulunur?",
+   "sik": [
+    "5",
+    "12",
+    "6",
+    "7"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Verilen zincirdeki timin yazılmış; karşı zincirdeki timin adeninin karşısına gelir.",
+    "İki zincirdeki toplam timin bulunmuş; yalnız karşı zincir soruluyor.",
+    "Sitozin sayısı alınmış; timinin eşi adenindir.",
+    null
+   ],
+   "ipucu": [
+    "Timin hangi bazın karşısında durur?",
+    "Verilen zincirde o bazdan kaç tane var?"
+   ],
+   "cozum": [
+    "Karşı zincirde timin, bu zincirdeki adeninin karşısına gelir.",
+    "Adenin 7 ise karşıda 7 timin vardır."
+   ],
+   "sure": 45
+  },
+  {
+   "id": "dna-24",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Üç arkadaş, kasa şifresi yerine DNA kullanılan bir kaçış oyununda. Kapıdaki ekranda bir zincir yazıyor. Kapı, bu zincirin karşı zinciri girilince açılıyor. Her nükleotit için tuş takımındaki sayı basılacak.",
+   "kok": "Kapıyı açan sayı hangisidir?",
+   "sekil": "<svg viewBox='0 0 320 150'><text class='c-yazi' x='160' y='13' font-size='12' text-anchor='middle'>kapı ekranı</text><line class='c-vurgu' x1='80' y1='21' x2='240' y2='21'/><rect class='c-dolu' x='82' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='96' y='42.5' font-size='15' text-anchor='middle'>A</text><rect class='c-dolu3' x='114' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='128' y='42.5' font-size='15' text-anchor='middle'>G</text><rect class='c-dolu2' x='146' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='160' y='42.5' font-size='15' text-anchor='middle'>T</text><rect class='c-cizgi' x='178' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='192' y='42.5' font-size='15' text-anchor='middle'>C</text><rect class='c-dolu2' x='210' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='224' y='42.5' font-size='15' text-anchor='middle'>T</text><rect class='c-cizgi' x='40' y='76' width='54' height='54' rx='5'/><text class='c-yazi' x='67' y='99' font-size='16' text-anchor='middle'>A</text><text class='c-yazi' x='67' y='121' font-size='16' text-anchor='middle'>1</text><rect class='c-cizgi' x='102' y='76' width='54' height='54' rx='5'/><text class='c-yazi' x='129' y='99' font-size='16' text-anchor='middle'>T</text><text class='c-yazi' x='129' y='121' font-size='16' text-anchor='middle'>2</text><rect class='c-cizgi' x='164' y='76' width='54' height='54' rx='5'/><text class='c-yazi' x='191' y='99' font-size='16' text-anchor='middle'>G</text><text class='c-yazi' x='191' y='121' font-size='16' text-anchor='middle'>3</text><rect class='c-cizgi' x='226' y='76' width='54' height='54' rx='5'/><text class='c-yazi' x='253' y='99' font-size='16' text-anchor='middle'>C</text><text class='c-yazi' x='253' y='121' font-size='16' text-anchor='middle'>4</text></svg>",
+   "sik": [
+    "1 3 2 4 2",
+    "1 3 1 4 2",
+    "2 4 1 3 1",
+    "2 3 1 4 1"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Ekrandaki zincirin kendisi tuşlanmış; kapı karşı zinciri istiyor.",
+    "Karşı zincir doğru bulunmuş ama ters sırada tuşlanmış.",
+    null,
+    "G ve C kendisiyle eşleştirilmiş; G’nin karşısına C gelir."
+   ],
+   "ipucu": [
+    "Önce karşı zinciri harflerle yaz.",
+    "A’nın karşısı T: tuşu 2. Sonra G’nin karşısına geç."
+   ],
+   "cozum": [
+    "Ekran: A G T C T",
+    "Karşı zincir: T C A G A",
+    "Tuşlar: T 2, C 4, A 1, G 3, A 1"
+   ],
+   "sure": 85
+  },
+  {
+   "id": "dna-25",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Bir sınıfta öğrenciler, çubuk şekerlerle dört DNA modeli yapıyor. Modellerde kullanılan guanin sayısı ve toplam nükleotit sayısı tabloda verilmiştir.",
+   "kok": "Hangi modelde adenin sayısı en fazladır?",
+   "sekil": "<svg viewBox='0 0 320 143'><rect class='c-dolu' x='10' y='4' width='70' height='27' rx='0'/><text class='c-yazi' x='45' y='22' font-size='13' text-anchor='middle'>Model</text><rect class='c-dolu' x='80' y='4' width='90' height='27' rx='0'/><text class='c-yazi' x='125' y='22' font-size='13' text-anchor='middle'>Guanin</text><rect class='c-dolu' x='170' y='4' width='140' height='27' rx='0'/><text class='c-yazi' x='240' y='22' font-size='13' text-anchor='middle'>Toplam nükleotit</text><rect class='c-cizgi' x='10' y='31' width='70' height='27' rx='0'/><text class='c-yazi' x='45' y='49' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='80' y='31' width='90' height='27' rx='0'/><text class='c-yazi' x='125' y='49' font-size='13' text-anchor='middle'>12</text><rect class='c-cizgi' x='170' y='31' width='140' height='27' rx='0'/><text class='c-yazi' x='240' y='49' font-size='13' text-anchor='middle'>40</text><rect class='c-cizgi' x='10' y='58' width='70' height='27' rx='0'/><text class='c-yazi' x='45' y='76' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='80' y='58' width='90' height='27' rx='0'/><text class='c-yazi' x='125' y='76' font-size='13' text-anchor='middle'>5</text><rect class='c-cizgi' x='170' y='58' width='140' height='27' rx='0'/><text class='c-yazi' x='240' y='76' font-size='13' text-anchor='middle'>34</text><rect class='c-cizgi' x='10' y='85' width='70' height='27' rx='0'/><text class='c-yazi' x='45' y='103' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='80' y='85' width='90' height='27' rx='0'/><text class='c-yazi' x='125' y='103' font-size='13' text-anchor='middle'>15</text><rect class='c-cizgi' x='170' y='85' width='140' height='27' rx='0'/><text class='c-yazi' x='240' y='103' font-size='13' text-anchor='middle'>50</text><rect class='c-cizgi' x='10' y='112' width='70' height='27' rx='0'/><text class='c-yazi' x='45' y='130' font-size='13' text-anchor='middle'>4</text><rect class='c-cizgi' x='80' y='112' width='90' height='27' rx='0'/><text class='c-yazi' x='125' y='130' font-size='13' text-anchor='middle'>8</text><rect class='c-cizgi' x='170' y='112' width='140' height='27' rx='0'/><text class='c-yazi' x='240' y='130' font-size='13' text-anchor='middle'>36</text></svg>",
+   "sik": [
+    "2. model",
+    "1. model",
+    "3. model",
+    "4. model"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Toplam 40’ın 24’ü G ve C; kalan 16’nın yarısı 8 adenin eder.",
+    "En çok guanin burada; ama kalan 20’nin yarısı 10 adenin eder.",
+    "Toplam 36’nın 16’sı G ve C; kalan 20’nin yarısı 10 adenin eder."
+   ],
+   "ipucu": [
+    "Her modelde guanin kadar sitozin var.",
+    "Toplamdan G ve C’yi çıkar, kalanı ikiye böl."
+   ],
+   "cozum": [
+    "1: 40 − 24 = 16, A = 8",
+    "2: 34 − 10 = 24, A = 12",
+    "3: 50 − 30 = 20, A = 10",
+    "4: 36 − 16 = 20, A = 10"
+   ],
+   "sure": 90
+  },
+  {
+   "id": "dna-26",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Bir hücredeki 100 nükleotitlik bir DNA parçası kendini eşliyor. Ortamdaki serbest nükleotit sayısının zamanla değişimi grafikte gösterilmiştir. Ortama dışarıdan nükleotit girmiyor ve nükleotitler başka işte kullanılmıyor. Bir öğrenci grafiğe bakıp şunları söylüyor:\nI. DNA 2. dakikada eşlenmeye başlamıştır.\nII. 6. dakikada DNA’nın tamamı kendini bir kez eşlemiştir.\nIII. 6. dakikadan sonra eşlenme durmuştur.",
+   "kok": "Öğrencinin söylediklerinden hangileri doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 184'><text class='c-yazi' x='6' y='14' font-size='12' text-anchor='start'>Serbest nükleotit sayısı</text><line class='c-ince' x1='44' y1='156' x2='310' y2='156'/><text class='c-yazi' x='38' y='160' font-size='12' text-anchor='end'>0</text><line class='c-ince' x1='44' y1='134.333' x2='310' y2='134.333'/><text class='c-yazi' x='38' y='138.333' font-size='12' text-anchor='end'>50</text><line class='c-ince' x1='44' y1='112.667' x2='310' y2='112.667'/><text class='c-yazi' x='38' y='116.667' font-size='12' text-anchor='end'>100</text><line class='c-ince' x1='44' y1='91' x2='310' y2='91'/><text class='c-yazi' x='38' y='95' font-size='12' text-anchor='end'>150</text><line class='c-ince' x1='44' y1='69.3333' x2='310' y2='69.3333'/><text class='c-yazi' x='38' y='73.3333' font-size='12' text-anchor='end'>200</text><line class='c-ince' x1='44' y1='47.6667' x2='310' y2='47.6667'/><text class='c-yazi' x='38' y='51.6667' font-size='12' text-anchor='end'>250</text><line class='c-ince' x1='44' y1='26' x2='310' y2='26'/><text class='c-yazi' x='38' y='30' font-size='12' text-anchor='end'>300</text><line class='c-cizgi' x1='44' y1='20' x2='44' y2='156'/><line class='c-cizgi' x1='44' y1='156' x2='310' y2='156'/><polyline class='c-vurgu' points='70.6,26.0 123.8,26.0 177.0,47.7 230.2,69.3 283.4,69.3'/><circle class='c-dolu' cx='70.6' cy='26' r='4'/><circle class='c-dolu' cx='123.8' cy='26' r='4'/><circle class='c-dolu' cx='177' cy='47.6667' r='4'/><circle class='c-dolu' cx='230.2' cy='69.3333' r='4'/><circle class='c-dolu' cx='283.4' cy='69.3333' r='4'/><text class='c-yazi' x='70.6' y='173' font-size='12' text-anchor='middle'>0</text><text class='c-yazi' x='123.8' y='173' font-size='12' text-anchor='middle'>2</text><text class='c-yazi' x='177' y='173' font-size='12' text-anchor='middle'>4</text><text class='c-yazi' x='230.2' y='173' font-size='12' text-anchor='middle'>6</text><text class='c-yazi' x='283.4' y='173' font-size='12' text-anchor='middle'>8 dk</text></svg>",
+   "sik": [
+    "Yalnız I",
+    "I, II ve III",
+    "I ve II",
+    "II ve III"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "6. dakikaya kadar 100 nükleotit kullanılmış; bu, parçanın bir kez eşlendiğini gösterir.",
+    null,
+    "6. dakikadan sonra sayı değişmiyor; yeni nükleotit kullanılmıyor, yani III de doğru.",
+    "Sayı ilk kez 2. dakikadan sonra azalıyor; I de doğru."
+   ],
+   "ipucu": [
+    "Eşlenme sırasında serbest nükleotitler azalır.",
+    "100 nükleotitlik parçanın bir kez eşlenmesi için kaç yeni nükleotit gerekir?"
+   ],
+   "cozum": [
+    "Sayı 2. dakikada azalmaya başlıyor: I doğru.",
+    "300 − 200 = 100 nükleotit kullanılmış; parça 100 nükleotitlik: II doğru.",
+    "6. dakikadan sonra sayı sabit: III doğru."
+   ],
+   "sure": 130
+  },
+  {
+   "id": "dna-27",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Bir DNA parçasının bir zincirinden bazı nükleotitler kopmuş, hücre bunları karşı zincire bakarak onarmıştır. Onarım için kullanılan nükleotitler sayılmış ve tabloya yazılmıştır. Parçanın onarımdan önceki hâli şekildedir; şekildeki boşluklar kopan yerleri göstermektedir. Onarımda bir yere yanlış nükleotit yerleşmiştir.",
+   "kok": "Yanlış yerleşen nükleotit ile ilgili hangisi doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 180'><text class='c-yazi' x='160' y='13' font-size='12' text-anchor='middle'>sağlam zincir</text><line class='c-vurgu' x1='32' y1='21' x2='288' y2='21'/><rect class='c-dolu' x='34' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='48' y='42.5' font-size='15' text-anchor='middle'>A</text><rect class='c-cizgi' x='66' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='80' y='42.5' font-size='15' text-anchor='middle'>C</text><rect class='c-dolu3' x='98' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='112' y='42.5' font-size='15' text-anchor='middle'>G</text><rect class='c-dolu2' x='130' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='144' y='42.5' font-size='15' text-anchor='middle'>T</text><rect class='c-dolu2' x='162' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='176' y='42.5' font-size='15' text-anchor='middle'>T</text><rect class='c-dolu' x='194' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='208' y='42.5' font-size='15' text-anchor='middle'>A</text><rect class='c-dolu3' x='226' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='240' y='42.5' font-size='15' text-anchor='middle'>G</text><rect class='c-dolu' x='258' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='272' y='42.5' font-size='15' text-anchor='middle'>A</text><line class='c-ince' x1='80' y1='50' x2='80' y2='60'/><line class='c-ince' x1='176' y1='50' x2='176' y2='60'/><line class='c-ince' x1='240' y1='50' x2='240' y2='60'/><line class='c-ince' x1='272' y1='50' x2='272' y2='60'/><line class='c-vurgu' x1='64' y1='89' x2='288' y2='89'/><rect class='c-dolu3' x='66' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='80' y='78.5' font-size='15' text-anchor='middle'>G</text><rect class='c-dolu' x='162' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='176' y='78.5' font-size='15' text-anchor='middle'>A</text><rect class='c-cizgi' x='226' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='240' y='78.5' font-size='15' text-anchor='middle'>C</text><rect class='c-dolu2' x='258' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='272' y='78.5' font-size='15' text-anchor='middle'>T</text><text class='c-yazi' x='160' y='106' font-size='12' text-anchor='middle'>eksik zincir</text><rect class='c-dolu' x='19' y='120' width='130' height='27' rx='0'/><text class='c-yazi' x='84' y='138' font-size='13' text-anchor='middle'>Nükleotit</text><rect class='c-dolu' x='149' y='120' width='38' height='27' rx='0'/><text class='c-yazi' x='168' y='138' font-size='13' text-anchor='middle'>A</text><rect class='c-dolu' x='187' y='120' width='38' height='27' rx='0'/><text class='c-yazi' x='206' y='138' font-size='13' text-anchor='middle'>T</text><rect class='c-dolu' x='225' y='120' width='38' height='27' rx='0'/><text class='c-yazi' x='244' y='138' font-size='13' text-anchor='middle'>G</text><rect class='c-dolu' x='263' y='120' width='38' height='27' rx='0'/><text class='c-yazi' x='282' y='138' font-size='13' text-anchor='middle'>C</text><rect class='c-cizgi' x='19' y='147' width='130' height='27' rx='0'/><text class='c-yazi' x='84' y='165' font-size='13' text-anchor='middle'>Onarımda kullanılan</text><rect class='c-cizgi' x='149' y='147' width='38' height='27' rx='0'/><text class='c-yazi' x='168' y='165' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='187' y='147' width='38' height='27' rx='0'/><text class='c-yazi' x='206' y='165' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='225' y='147' width='38' height='27' rx='0'/><text class='c-yazi' x='244' y='165' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='263' y='147' width='38' height='27' rx='0'/><text class='c-yazi' x='282' y='165' font-size='13' text-anchor='middle'>1</text></svg>",
+   "sik": [
+    "Guanin gelmesi gereken yere timin gelmiştir.",
+    "Adenin gelmesi gereken yere sitozin gelmiştir.",
+    "Timin gelmesi gereken yere guanin gelmiştir.",
+    "Sitozin gelmesi gereken yere guanin gelmiştir."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Yönü ters: tabloda guanin fazla, timin eksik.",
+    "Boşluklara 1 adenin gerekiyor, tabloda da 1 adenin var; adenin eksik değil.",
+    null,
+    "Boşluklara 1 sitozin gerekiyor, tabloda da 1 sitozin var; sitozin eksik değil."
+   ],
+   "ipucu": [
+    "Önce her boşluğa hangi nükleotidin gelmesi gerektiğini yaz.",
+    "Gereken sayıları tablodaki sayılarla karşılaştır: hangisi eksik, hangisi fazla?"
+   ],
+   "cozum": [
+    "Boşlukların karşısı: A, G, T, A",
+    "Gerekenler: T, C, A, T, yani 2 T, 1 C, 1 A",
+    "Kullanılan: 1 T, 1 C, 1 A, 1 G",
+    "T bir eksik, G bir fazla: T yerine G gelmiş."
+   ],
+   "sure": 140
+  }
+ ],
+ "hata": [
+  {
+   "soru": "80 nükleotitlik DNA’da 10 adenin var. Kaç sitozin bulunur?",
+   "satir": [
+    "A = 10, T = 10",
+    "80 − 20 = 60",
+    "G ve C toplamı 60, o hâlde C = 60"
+   ],
+   "yanlis": 2,
+   "neden": "60, guanin ile sitozinin toplamıdır. İkisi eşit sayıda olduğu için ikiye bölünmeliydi.",
+   "dogrusu": "C = 60 ÷ 2 = 30"
+  },
+  {
+   "soru": "T T G C zincirinin karşı zincirini yaz.",
+   "satir": [
+    "T’nin karşısına A: A A",
+    "G’nin karşısına G: A A G",
+    "C’nin karşısına G: A A G G"
+   ],
+   "yanlis": 1,
+   "neden": "Guanin kendisiyle eşleştirilmiş. Guaninin karşısına sitozin gelir.",
+   "dogrusu": "Karşı zincir A A C G olur."
+  },
+  {
+   "soru": "DNA kendini bir kez eşleyince oluşan moleküllerin zincirlerini söyle.",
+   "satir": [
+    "DNA’nın iki zinciri birbirinden ayrılır.",
+    "Her zincirin karşısına uygun nükleotitler yerleşir.",
+    "Oluşan DNA’lardan biri eski iki zinciri, öteki yeni iki zinciri taşır."
+   ],
+   "yanlis": 2,
+   "neden": "Eski zincirler ayrıldıktan sonra yeniden birleşmez. Her biri kendi yeni eşiyle kalır.",
+   "dogrusu": "Oluşan iki DNA’da da bir eski, bir yeni zincir bulunur."
+  }
+ ],
+ "soy": [
+  {
+   "cumle": [
+    {
+     "t": "Okulun bilim şenliği cuma günü başlıyor.",
+     "g": false
+    },
+    {
+     "t": "Zeynep’in grubu 90 nükleotitlik bir DNA modeli yaptı.",
+     "g": true
+    },
+    {
+     "t": "Modeli taşımak için iki kutu gerekti.",
+     "g": false
+    },
+    {
+     "t": "Modelde 20 adenin nükleotidi var.",
+     "g": true
+    },
+    {
+     "t": "Adeninler kırmızı kartondan kesildi.",
+     "g": false
+    },
+    {
+     "t": "Modelde kaç guanin nükleotidi vardır?",
+     "g": true
+    }
+   ],
+   "asil": "90 nükleotitte 20 adenin varsa guanin kaçtır? (25)"
+  },
+  {
+   "cumle": [
+    {
+     "t": "Araştırma ekibi dağdan bir çiçek örneği topladı.",
+     "g": false
+    },
+    {
+     "t": "Çiçeğin DNA’sının küçük bir bölümü okundu.",
+     "g": false
+    },
+    {
+     "t": "Okunan zincir G A T sırasındadır.",
+     "g": true
+    },
+    {
+     "t": "Örnek, soğuk bir kutuda taşındı.",
+     "g": false
+    },
+    {
+     "t": "Karşı zincirin sırası nedir?",
+     "g": true
+    }
+   ],
+   "asil": "G A T zincirinin karşı zinciri nedir? (C T A)"
+  }
+ ]
+}

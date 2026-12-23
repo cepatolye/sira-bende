@@ -1,0 +1,1045 @@
+{
+ "id": "dongu",
+ "ders": "fen",
+ "ad": "Madde döngüleri ve çevre",
+ "soz": "Bu konu bitince suyun, karbonun, oksijenin ve azotun doğadaki yolunu izleyecek, çevre sorunlarının nedenini ve çözümünü açıklayacaksın.",
+ "nerede": "Yağmur, tarlaya nohut ekmek, su faturası, geri dönüşüm kutusu, iklim haberleri. Hepsi aynı döngülere bağlıdır.",
+ "onkosul": [
+  "besin"
+ ],
+ "temel": [
+  {
+   "baslik": "Fotosentez ve solunum",
+   "metin": "Fotosentez karbondioksit alır, oksijen verir. Oksijenli solunum oksijen alır, karbondioksit verir.",
+   "ornek": "Yaprak ışıkta oksijen çıkarır."
+  },
+  {
+   "baslik": "Ayrıştırıcılar",
+   "metin": "Bazı bakteriler ve mantarların çoğu, ölü canlıları ve atıkları parçalar; maddeleri toprağa ve havaya geri kazandırır.",
+   "ornek": "Çürüyen yaprak toprağa karışır."
+  }
+ ],
+ "hap": [
+  {
+   "baslik": "Su döngüsü",
+   "metin": "Su buharlaşma ve terlemeyle havaya çıkar, yoğuşup bulut olur, yağışla iner. Bir bölümü yer altına sızar, bir bölümü denize akar.",
+   "ornek": "buharlaşma → yoğuşma → yağış",
+   "tuzak": "Yoğuşma ile buharlaşma karışır; bulutu yoğuşma oluşturur."
+  },
+  {
+   "baslik": "Karbon döngüsü",
+   "metin": "Havadaki karbondioksidi fotosentez azaltır. Solunum, ayrıştırma ve yanma artırır. Karbon canlıdan canlıya beslenmeyle geçer.",
+   "ornek": "1 yol alır, 3 yol verir",
+   "tuzak": "Bitki de solunum yapar, karbondioksit verir."
+  },
+  {
+   "baslik": "Oksijen döngüsü",
+   "metin": "Oksijeni havaya fotosentez verir. Oksijenli solunum ve yanma kullanır. Karbon döngüsüyle birlikte yürür.",
+   "ornek": "fotosentez + · yanma −",
+   "tuzak": "Oksijenli solunum oksijen üretmez, harcar."
+  },
+  {
+   "baslik": "Azot döngüsü",
+   "metin": "Havanın yaklaşık %78’i azottur ama bitki onu havadan alamaz. Yıldırım ve bazı bakteriler toprağa bağlar, bitki kökle alır. Ayrıştırıcılar toprağa, başka bakteriler havaya döndürür.",
+   "ornek": "nohut kökü: azot bağlayan bakteri",
+   "tuzak": "Bitki azotu yaprağıyla değil, köküyle alır."
+  },
+  {
+   "baslik": "Ozon ve sera etkisi",
+   "metin": "Ozon tabakası zararlı mor ötesi ışınları tutar; CFC gazları onu inceltir. Sera gazları ısıyı tutar; aşırı artışları küresel ısınmaya yol açar.",
+   "ornek": "ozon: ışın · sera gazı: ısı",
+   "tuzak": "Küresel ısınmanın başlıca nedeni ozon incelmesi değildir."
+  },
+  {
+   "baslik": "Sürdürülebilir yaşam",
+   "metin": "Kaynakları gelecek kuşakları düşünerek kullanmaktır. Az tüket, yeniden kullan, geri dönüştür. Yenilenebilir enerji: güneş, rüzgâr, akarsu, jeotermal.",
+   "ornek": "kâğıt, cam, plastik, metal ayrı",
+   "tuzak": "Kavanozu yıkayıp kullanmak geri dönüşüm değil, yeniden kullanımdır."
+  }
+ ],
+ "gorsel": [
+  {
+   "baslik": "Su döngüsü",
+   "svg": "<svg viewBox='0 0 320 200'><rect class='c-dolu' x='8' y='164' width='120' height='26' rx='2'/><text class='c-yazi' x='68' y='182' font-size='13' text-anchor='middle'>deniz</text><polygon class='c-dolu3' points='128,190 128,166 312,150 312,190'/><text class='c-yazi' x='252' y='178' font-size='13' text-anchor='middle'>kara</text><path class='c-cizgi' d='M86 58 A14 14 0 0 1 90 32 A20 20 0 0 1 126 26 A16 16 0 0 1 152 38 A11 11 0 0 1 154 58 Z'/><path class='c-cizgi' d='M202 58 A14 14 0 0 1 206 32 A20 20 0 0 1 242 26 A16 16 0 0 1 268 38 A11 11 0 0 1 270 58 Z'/><line class='c-cizgi' x1='56' y1='158' x2='56' y2='82'/><polyline class='c-cizgi' points='52.6,88.1 56,82 59.4,88.1'/><text class='c-yazi' x='64' y='118' font-size='13' text-anchor='start'>buharlaşma</text><polygon class='c-dolu3' points='182,158 168,130 196,130'/><circle class='c-dolu3' cx='182' cy='118' r='18'/><line class='c-cizgi' x1='182' y1='96' x2='182' y2='72'/><polyline class='c-cizgi' points='178.6,78.1 182,72 185.4,78.1'/><text class='c-yazi' x='176' y='94' font-size='13' text-anchor='end'>terleme</text><line class='c-cizgi' x1='56' y1='72' x2='80' y2='54'/><polyline class='c-cizgi' points='73.1,55.0 80,54 77.1,60.4'/><text class='c-yazi' x='44' y='34' font-size='13' text-anchor='middle'>yoğuşma</text><line class='c-cizgi' x1='222' y1='68' x2='216' y2='128'/><polyline class='c-cizgi' points='220.0,122.2 216,128 213.3,121.6'/><line class='c-cizgi' x1='238' y1='68' x2='232' y2='128'/><polyline class='c-cizgi' points='236.0,122.2 232,128 229.3,121.6'/><line class='c-cizgi' x1='254' y1='68' x2='248' y2='128'/><polyline class='c-cizgi' points='252.0,122.2 248,128 245.3,121.6'/><text class='c-yazi' x='266' y='106' font-size='13' text-anchor='start'>yağış</text></svg>",
+   "balon": [
+    {
+     "x": 17,
+     "y": 58,
+     "metin": "Su ısı alır, gaz olur."
+    },
+    {
+     "x": 24,
+     "y": 10,
+     "metin": "Buhar soğur, damlacık olur."
+    },
+    {
+     "x": 88,
+     "y": 62,
+     "metin": "Damlalar büyür, yere iner."
+    }
+   ]
+  },
+  {
+   "baslik": "Azot döngüsü",
+   "svg": "<svg viewBox='0 0 320 212'><rect class='c-dolu' x='10' y='8' width='300' height='30' rx='5'/><text class='c-yazi' x='160' y='28' font-size='14' text-anchor='middle'>havadaki azot</text><rect class='c-dolu2' x='6' y='168' width='120' height='40' rx='5'/><text class='c-yazi' x='66' y='185.5' font-size='13' text-anchor='middle'>topraktaki</text><text class='c-yazi' x='66' y='200.5' font-size='13' text-anchor='middle'>azotlu maddeler</text><rect class='c-dolu3' x='74' y='93' width='60' height='30' rx='5'/><text class='c-yazi' x='104' y='113' font-size='13' text-anchor='middle'>bitki</text><rect class='c-dolu' x='177' y='93' width='70' height='30' rx='5'/><text class='c-yazi' x='212' y='113' font-size='13' text-anchor='middle'>hayvan</text><rect class='c-dolu' x='194' y='173' width='84' height='30' rx='5'/><text class='c-yazi' x='236' y='193' font-size='13' text-anchor='middle'>ayrıştırıcı</text><line class='c-cizgi' x1='16' y1='42' x2='16' y2='164'/><polyline class='c-cizgi' points='19.4,157.9 16,164 12.6,157.9'/><text class='c-yazi' x='21' y='74' font-size='13' text-anchor='start'>1</text><line class='c-cizgi' x1='104' y1='166' x2='104' y2='126'/><polyline class='c-cizgi' points='100.6,132.1 104,126 107.4,132.1'/><text class='c-yazi' x='111' y='150' font-size='13' text-anchor='start'>2</text><line class='c-cizgi' x1='136' y1='108' x2='175' y2='108'/><polyline class='c-cizgi' points='168.9,104.6 175,108 168.9,111.4'/><text class='c-yazi' x='155' y='100' font-size='13' text-anchor='middle'>3</text><line class='c-cizgi' x1='218' y1='126' x2='232' y2='170'/><polyline class='c-cizgi' points='233.3,163.1 232,170 226.9,165.2'/><text class='c-yazi' x='234' y='146' font-size='13' text-anchor='start'>4</text><line class='c-cizgi' x1='192' y1='188' x2='130' y2='188'/><polyline class='c-cizgi' points='136.1,191.4 130,188 136.1,184.6'/><line class='c-cizgi' x1='48' y1='166' x2='48' y2='42'/><polyline class='c-cizgi' points='44.6,48.1 48,42 51.4,48.1'/><text class='c-yazi' x='54' y='74' font-size='13' text-anchor='start'>5</text></svg>",
+   "balon": [
+    {
+     "x": 12,
+     "y": 34,
+     "metin": "1 iner: bağlanma. 5 çıkar: havaya dönüş."
+    },
+    {
+     "x": 44,
+     "y": 72,
+     "metin": "2: bitki kökleriyle alır."
+    },
+    {
+     "x": 49,
+     "y": 40,
+     "metin": "3: beslenmeyle hayvana geçer."
+    },
+    {
+     "x": 82,
+     "y": 70,
+     "metin": "4: ölü canlı ve atıklar ayrıştırılır."
+    }
+   ]
+  }
+ ],
+ "kagit": [
+  {
+   "soru": "Bir bölgede yılda fotosentezle 120 ton CO₂ alınıyor; solunumla 70, ayrıştırmayla 40, yanmayla 25 ton veriliyor. Havadaki CO₂ nasıl değişir?",
+   "satir": [
+    {
+     "yaz": "verilen: 70 + 40 + 25 = 135 ton",
+     "balon": "Havaya veren üç olayı topladım."
+    },
+    {
+     "yaz": "alınan: 120 ton",
+     "balon": "Bu örnekte havadan alan olay fotosentez."
+    },
+    {
+     "yaz": "135 − 120 = 15 ton",
+     "balon": "Verilen daha çok, havada birikir."
+    }
+   ],
+   "sonuc": "15 ton artar"
+  },
+  {
+   "soru": "Damlatan musluk saatte 2 litre su kaybettiriyor. 30 günde kaç litre boşa gider?",
+   "satir": [
+    {
+     "yaz": "1 gün = 24 saat",
+     "balon": "Saatlik kaybı güne çevireceğim."
+    },
+    {
+     "yaz": "24 × 2 = 48 litre",
+     "balon": "Bir gündeki kayıp."
+    },
+    {
+     "yaz": "48 × 30 = 1440 litre",
+     "balon": "Otuz gündeki kayıp."
+    }
+   ],
+   "sonuc": "1440 litre"
+  }
+ ],
+ "hata": [
+  {
+   "soru": "Bitkiler protein yapmak için gereken azotu nasıl alır?",
+   "satir": [
+    "Havanın yaklaşık %78’i azottur.",
+    "Bitki azotu yapraklarıyla havadan alır.",
+    "Bu yüzden toprakta azot bulunması önemli değildir."
+   ],
+   "yanlis": 1,
+   "neden": "Bitkiler havadaki azot gazını doğrudan kullanamaz.",
+   "dogrusu": "Bitki azotu, toprakta bağlanmış maddeler hâlinde kökleriyle alır."
+  },
+  {
+   "soru": "Sera etkisi yararlı mı, zararlı mı?",
+   "satir": [
+    "Sera gazları ısının bir bölümünü tutar.",
+    "Tutulan ısı Dünya’yı ısıtır.",
+    "Öyleyse sera etkisi hiç olmamalıdır."
+   ],
+   "yanlis": 2,
+   "neden": "Doğal sera etkisi yaşam için gereklidir; sorun sera gazlarının aşırı artmasıdır.",
+   "dogrusu": "Sera etkisi olmasaydı Dünya çok soğuk olurdu; azaltılması gereken fazla sera gazıdır."
+  },
+  {
+   "soru": "Cam kavanozu yıkayıp içine düğme koymak hangi davranıştır?",
+   "satir": [
+    "Kavanoz çöpe atılmamış.",
+    "Kavanoz eritilmeden, olduğu gibi kullanılmış.",
+    "Atık değerlendirildiği için bu geri dönüşümdür."
+   ],
+   "yanlis": 2,
+   "neden": "Geri dönüşümde atık işlenip yeni ürüne çevrilir. Burada işlem yok.",
+   "dogrusu": "Bu davranış yeniden kullanımdır."
+  }
+ ],
+ "soy": [
+  {
+   "cumle": [
+    {
+     "t": "Rüya, yaz tatilinde halasının köyüne gitti.",
+     "g": false
+    },
+    {
+     "t": "Köyün girişinde eski bir değirmen vardı.",
+     "g": false
+    },
+    {
+     "t": "Halası üç yıl üst üste buğday ektiği tarlaya bu yıl mercimek ekti.",
+     "g": true
+    },
+    {
+     "t": "Komşular akşam çay içmeye geldi.",
+     "g": false
+    },
+    {
+     "t": "Halası, mercimeğin köklerinde yararlı bakteriler yaşadığını söyledi.",
+     "g": true
+    },
+    {
+     "t": "Bu bakteriler toprağı hangi madde bakımından zenginleştirir?",
+     "g": true
+    }
+   ],
+   "asil": "Baklagil köklerindeki bakteriler toprağa hangi maddeyi bağlar?"
+  },
+  {
+   "cumle": [
+    {
+     "t": "Belediye meydana yeni banklar koydu.",
+     "g": false
+    },
+    {
+     "t": "Kentte bir yılda kullanılan kömür iki katına çıktı.",
+     "g": true
+    },
+    {
+     "t": "Aynı yıl kütüphane de boyandı.",
+     "g": false
+    },
+    {
+     "t": "Kentin ağaç sayısı değişmedi.",
+     "g": true
+    },
+    {
+     "t": "Öğrenciler bunları duvar gazetesine yazdı.",
+     "g": false
+    },
+    {
+     "t": "Kentin havaya verdiği karbondioksit nasıl değişir?",
+     "g": true
+    }
+   ],
+   "asil": "Daha çok kömür yakılırsa havaya verilen karbondioksit artar mı, azalır mı?"
+  }
+ ],
+ "sorular": [
+  {
+   "id": "dongu-01",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "Bitkilerin yapraklarından havaya su buharı vermesine ne denir?",
+   "sik": [
+    "Yoğuşma",
+    "Terleme",
+    "Yağış",
+    "Fotosentez"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Yoğuşma, buharın sıvı hâle geçmesidir.",
+    null,
+    "Yağış, bulutlardan yeryüzüne su inmesidir.",
+    "Fotosentezde bitki besin yapar, oksijen verir."
+   ],
+   "ipucu": [
+    "İnsan da sıcakta aynı adla anılan bir olay yaşar.",
+    "Su, yapraktan gaz hâlinde çıkıyor."
+   ],
+   "cozum": [
+    "Yapraktan su buharı çıkması terlemedir.",
+    "Terleme su döngüsünün bir parçasıdır."
+   ],
+   "sure": 25
+  },
+  {
+   "id": "dongu-02",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "Ozon tabakasının canlılar için önemi hangisidir?",
+   "sik": [
+    "Bitkilere gereken karbondioksidi üretmesi",
+    "Bulutları oluşturarak yağış getirmesi",
+    "Yerden yayılan ısıyı tutup Dünya’yı ısıtması",
+    "Zararlı mor ötesi ışınların çoğunu tutması"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Karbondioksidi solunum, ayrıştırma ve yanma verir.",
+    "Bulutlar su buharının yoğuşmasıyla, daha alçakta oluşur.",
+    "Bu, sera gazlarının etkisidir.",
+    null
+   ],
+   "ipucu": [
+    "Ozon tabakasını güneş gözlüğüne benzetmiştik.",
+    "Güneş’ten gelen ama gözle görülmeyen ışınları düşün."
+   ],
+   "cozum": [
+    "Ozon tabakası zararlı mor ötesi ışınların büyük bölümünü tutar."
+   ],
+   "sure": 30
+  },
+  {
+   "id": "dongu-03",
+   "rol": "yoklama",
+   "basamak": 2,
+   "metin": "Karbon döngüsünün bir bölümü şekilde gösterilmiştir.",
+   "kok": "Şekildeki oklardan hangisi havadaki karbondioksidi azaltan olayı gösterir?",
+   "sekil": "<svg viewBox='0 0 320 168'><rect class='c-dolu' x='10' y='10' width='300' height='32' rx='5'/><text class='c-yazi' x='160' y='31' font-size='14' text-anchor='middle'>havadaki karbondioksit</text><rect class='c-dolu3' x='14' y='120' width='64' height='40' rx='5'/><text class='c-yazi' x='46' y='145' font-size='13' text-anchor='middle'>bitki</text><line class='c-cizgi' x1='46' y1='48' x2='46' y2='116'/><polyline class='c-cizgi' points='49.4,109.9 46,116 42.6,109.9'/><text class='c-yazi' x='52' y='78' font-size='12' text-anchor='start'>1</text><rect class='c-dolu' x='90' y='120' width='64' height='40' rx='5'/><text class='c-yazi' x='122' y='145' font-size='13' text-anchor='middle'>canlılar</text><line class='c-cizgi' x1='122' y1='116' x2='122' y2='48'/><polyline class='c-cizgi' points='118.6,54.1 122,48 125.4,54.1'/><text class='c-yazi' x='128' y='78' font-size='12' text-anchor='start'>2</text><rect class='c-dolu2' x='166' y='120' width='64' height='40' rx='5'/><text class='c-yazi' x='198' y='137.5' font-size='13' text-anchor='middle'>ölü</text><text class='c-yazi' x='198' y='152.5' font-size='13' text-anchor='middle'>canlılar</text><line class='c-cizgi' x1='198' y1='116' x2='198' y2='48'/><polyline class='c-cizgi' points='194.6,54.1 198,48 201.4,54.1'/><text class='c-yazi' x='204' y='78' font-size='12' text-anchor='start'>3</text><rect class='c-dolu2' x='242' y='120' width='64' height='40' rx='5'/><text class='c-yazi' x='274' y='137.5' font-size='13' text-anchor='middle'>odun,</text><text class='c-yazi' x='274' y='152.5' font-size='13' text-anchor='middle'>kömür</text><line class='c-cizgi' x1='274' y1='116' x2='274' y2='48'/><polyline class='c-cizgi' points='270.6,54.1 274,48 277.4,54.1'/><text class='c-yazi' x='280' y='78' font-size='12' text-anchor='start'>4</text></svg>",
+   "sik": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "2, canlılardan havaya gidiyor: solunum. Artırır.",
+    "3, ölü canlıların ayrıştırılması: havaya karbondioksit verir.",
+    "4, yakıtın yanması: havaya karbondioksit verir."
+   ],
+   "ipucu": [
+    "Okların uçlarına bak: hangisi havadan ayrılıyor?",
+    "Bitkinin havadaki karbondioksidi kullandığı olay hangisi?"
+   ],
+   "cozum": [
+    "1 numaralı ok havadan bitkiye iniyor: fotosentez.",
+    "Öteki üç ok havaya karbondioksit veriyor."
+   ],
+   "sure": 45
+  },
+  {
+   "id": "dongu-04",
+   "rol": "yoklama",
+   "basamak": 3,
+   "metin": "Poyraz’ın dedesi her yıl buğday ektiği tarlaya bu yıl nohut ekti. “Seneye yine buğday ekeceğim, o zaman daha az gübre atarım.” dedi. Ertesi yıl buğday gerçekten iyi gelişti.",
+   "kok": "Dedesinin nohut ekmesinin toprağa yararı hangisidir?",
+   "sik": [
+    "Yapraklarının havadaki azotu besin olarak yemesi",
+    "Köklerindeki bakterilerin topraktaki azotu bitirmesi",
+    "Köklerindeki bakterilerin toprağa azot bağlaması",
+    "Nohudun fotosentez yapmadan büyümesi"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Bitkiler havadaki azotu doğrudan kullanamaz.",
+    "Tam tersi: toprak azotça zenginleşir.",
+    null,
+    "Nohut yeşil bir bitkidir, fotosentez yapar."
+   ],
+   "ipucu": [
+    "Nohut hangi bitki grubundandır?",
+    "Bu grubun köklerinde özel bakteriler yaşar."
+   ],
+   "cozum": [
+    "Nohut bir baklagildir.",
+    "Köklerinde havadaki azotu bağlayan bakteriler yaşar.",
+    "Toprak azotlu maddelerce zenginleşir, buğday bundan yararlanır."
+   ],
+   "sure": 65
+  },
+  {
+   "id": "dongu-05",
+   "rol": "yoklama",
+   "basamak": 4,
+   "metin": "Bir araştırmada, uzun aralıklarla seçilen dört yılda havadaki karbondioksit miktarı ve ortalama sıcaklık kaydedilmiştir. Değerler örnektir.",
+   "kok": "Yalnız bu tabloya göre,\nI. Karbondioksit miktarı arttıkça ortalama sıcaklık da artmıştır.\nII. Sıcaklık 1. yıldan 4. yıla 0,6 °C artmıştır.\nIII. Artışın nedeni ozon tabakasının incelmesidir.\nyargılarından hangilerine ulaşılır?",
+   "sekil": "<svg viewBox='0 0 320 162'><rect class='c-dolu' x='15' y='6' width='60' height='30' rx='0'/><text class='c-yazi' x='45' y='26.5' font-size='14' text-anchor='middle'>yıl</text><rect class='c-dolu' x='75' y='6' width='110' height='30' rx='0'/><text class='c-yazi' x='130' y='26.5' font-size='14' text-anchor='middle'>CO₂ (birim)</text><rect class='c-dolu' x='185' y='6' width='120' height='30' rx='0'/><text class='c-yazi' x='245' y='26.5' font-size='14' text-anchor='middle'>sıcaklık (°C)</text><rect class='c-cizgi' x='15' y='36' width='60' height='30' rx='0'/><text class='c-yazi' x='45' y='56.5' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='75' y='36' width='110' height='30' rx='0'/><text class='c-yazi' x='130' y='56.5' font-size='14' text-anchor='middle'>320</text><rect class='c-cizgi' x='185' y='36' width='120' height='30' rx='0'/><text class='c-yazi' x='245' y='56.5' font-size='14' text-anchor='middle'>14,0</text><rect class='c-cizgi' x='15' y='66' width='60' height='30' rx='0'/><text class='c-yazi' x='45' y='86.5' font-size='14' text-anchor='middle'>2</text><rect class='c-cizgi' x='75' y='66' width='110' height='30' rx='0'/><text class='c-yazi' x='130' y='86.5' font-size='14' text-anchor='middle'>345</text><rect class='c-cizgi' x='185' y='66' width='120' height='30' rx='0'/><text class='c-yazi' x='245' y='86.5' font-size='14' text-anchor='middle'>14,2</text><rect class='c-cizgi' x='15' y='96' width='60' height='30' rx='0'/><text class='c-yazi' x='45' y='116.5' font-size='14' text-anchor='middle'>3</text><rect class='c-cizgi' x='75' y='96' width='110' height='30' rx='0'/><text class='c-yazi' x='130' y='116.5' font-size='14' text-anchor='middle'>380</text><rect class='c-cizgi' x='185' y='96' width='120' height='30' rx='0'/><text class='c-yazi' x='245' y='116.5' font-size='14' text-anchor='middle'>14,4</text><rect class='c-cizgi' x='15' y='126' width='60' height='30' rx='0'/><text class='c-yazi' x='45' y='146.5' font-size='14' text-anchor='middle'>4</text><rect class='c-cizgi' x='75' y='126' width='110' height='30' rx='0'/><text class='c-yazi' x='130' y='146.5' font-size='14' text-anchor='middle'>410</text><rect class='c-cizgi' x='185' y='126' width='120' height='30' rx='0'/><text class='c-yazi' x='245' y='146.5' font-size='14' text-anchor='middle'>14,6</text></svg>",
+   "sik": [
+    "Yalnız I",
+    "I ve III",
+    "I ve II",
+    "II ve III"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "II de doğru: 14,6 − 14,0 = 0,6.",
+    "III için tabloda bilgi yok; ayrıca ozon incelmesi ayrı bir olaydır.",
+    null,
+    "III’e ulaşılamaz; I ise satırlardan okunuyor."
+   ],
+   "ipucu": [
+    "Her yargı için tabloda kanıt ara. Kanıtı yoksa ulaşılamaz.",
+    "Tabloda ozonla ilgili bir sütun var mı?"
+   ],
+   "cozum": [
+    "Karbondioksit 320’den 410’a, sıcaklık 14,0’dan 14,6’ya çıkıyor: I doğru.",
+    "14,6 − 14,0 = 0,6 °C: II doğru.",
+    "Ozonla ilgili veri yok: III’e ulaşılamaz."
+   ],
+   "sure": 110
+  },
+  {
+   "id": "dongu-06",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Atmosferde miktarı en çok olan gaz hangisidir?",
+   "sik": [
+    "Azot",
+    "Oksijen",
+    "Karbondioksit",
+    "Su buharı"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Oksijen yaklaşık %21’dir, ikinci sıradadır.",
+    "Karbondioksit %1’den bile azdır.",
+    "Miktarı yere göre değişir ama azottan çok azdır."
+   ],
+   "ipucu": [
+    "Soluduğumuz havanın çoğu, soluyup aynen geri verdiğimiz bir gazdır.",
+    "Payı yaklaşık %78."
+   ],
+   "cozum": [
+    "Havanın yaklaşık %78’i azottur."
+   ],
+   "sure": 25
+  },
+  {
+   "id": "dongu-07",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Aşağıdaki gazlardan hangisi sera etkisine neden olur?",
+   "sik": [
+    "Oksijen",
+    "Azot",
+    "Helyum",
+    "Karbondioksit"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Oksijen sera gazı sayılmaz.",
+    "Havada en çok bulunan gazdır ama sera gazı sayılmaz.",
+    "Balonları uçuran bu gaz sera gazı sayılmaz.",
+    null
+   ],
+   "ipucu": [
+    "Kömür ve petrol yanınca çıkan gazı düşün.",
+    "Dünya’nın yaydığı ısının bir bölümünü tutan gaz."
+   ],
+   "cozum": [
+    "Su buharı, karbondioksit ve metan sera gazıdır.",
+    "Seçeneklerde bunlardan karbondioksit var."
+   ],
+   "sure": 25
+  },
+  {
+   "id": "dongu-08",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Aşağıdakilerden hangisi geri dönüşüme örnektir?",
+   "sik": [
+    "Cam kavanozun yıkanıp turşu kurulması",
+    "Cam şişelerin eritilip yeni şişe yapılması",
+    "Çöplerin boş bir alana gömülmesi",
+    "Kışlık kıyafetin seneye yine giyilmesi"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Kavanoz işlenmeden kullanılıyor; bu yeniden kullanımdır.",
+    null,
+    "Yeni ürün elde edilmiyor.",
+    "Bu, eşyayı uzun süre kullanmaktır."
+   ],
+   "ipucu": [
+    "Geri dönüşümde atık işlenir ve yeni ürüne dönüşür.",
+    "Eritme, hamur yapma gibi bir işlem ara."
+   ],
+   "cozum": [
+    "Şişe eritiliyor, yani ham maddeye dönüyor.",
+    "Ondan yeni ürün yapılıyor: geri dönüşüm."
+   ],
+   "sure": 35
+  },
+  {
+   "id": "dongu-09",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "Su döngüsü şeklinde 3 numarayla gösterilen olay hangisidir?",
+   "sekil": "<svg viewBox='0 0 320 200'><rect class='c-dolu' x='8' y='164' width='120' height='26' rx='2'/><text class='c-yazi' x='68' y='182' font-size='13' text-anchor='middle'>deniz</text><polygon class='c-dolu3' points='128,190 128,166 312,150 312,190'/><text class='c-yazi' x='252' y='178' font-size='13' text-anchor='middle'>kara</text><path class='c-cizgi' d='M86 58 A14 14 0 0 1 90 32 A20 20 0 0 1 126 26 A16 16 0 0 1 152 38 A11 11 0 0 1 154 58 Z'/><path class='c-cizgi' d='M202 58 A14 14 0 0 1 206 32 A20 20 0 0 1 242 26 A16 16 0 0 1 268 38 A11 11 0 0 1 270 58 Z'/><line class='c-cizgi' x1='56' y1='158' x2='56' y2='82'/><polyline class='c-cizgi' points='52.6,88.1 56,82 59.4,88.1'/><text class='c-yazi' x='50' y='118' font-size='13' text-anchor='end'>1</text><polygon class='c-dolu3' points='182,158 168,130 196,130'/><circle class='c-dolu3' cx='182' cy='118' r='18'/><line class='c-cizgi' x1='182' y1='96' x2='182' y2='72'/><polyline class='c-cizgi' points='178.6,78.1 182,72 185.4,78.1'/><text class='c-yazi' x='190' y='90' font-size='13' text-anchor='start'>2</text><line class='c-cizgi' x1='56' y1='72' x2='80' y2='54'/><polyline class='c-cizgi' points='73.1,55.0 80,54 77.1,60.4'/><text class='c-yazi' x='48' y='40' font-size='13' text-anchor='middle'>3</text><line class='c-cizgi' x1='222' y1='68' x2='216' y2='128'/><polyline class='c-cizgi' points='220.0,122.2 216,128 213.3,121.6'/><line class='c-cizgi' x1='238' y1='68' x2='232' y2='128'/><polyline class='c-cizgi' points='236.0,122.2 232,128 229.3,121.6'/><line class='c-cizgi' x1='254' y1='68' x2='248' y2='128'/><polyline class='c-cizgi' points='252.0,122.2 248,128 245.3,121.6'/><text class='c-yazi' x='266' y='106' font-size='13' text-anchor='start'>4</text></svg>",
+   "sik": [
+    "Buharlaşma",
+    "Terleme",
+    "Yağış",
+    "Yoğuşma"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Buharlaşma denizden yukarı çıkan oktur: 1.",
+    "Terleme ağaçtan yukarı çıkan oktur: 2.",
+    "Yağış buluttan yere inen oklardır: 4.",
+    null
+   ],
+   "ipucu": [
+    "3 numaralı ok bulutun oluştuğu yeri gösteriyor.",
+    "Bulut, buharın hangi hâle dönmesiyle oluşur?"
+   ],
+   "cozum": [
+    "1 buharlaşma, 2 terleme, 4 yağış.",
+    "3’te buhar soğuyup damlacıklara dönüyor: yoğuşma."
+   ],
+   "sure": 45
+  },
+  {
+   "id": "dongu-10",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "Aşağıdaki olayların hangisinde havadaki oksijen kullanılmaz?",
+   "sik": [
+    "Mumun yanması",
+    "Yaprağın ışıkta besin yapması",
+    "Kuşun hücrelerinde oksijenli solunum olması",
+    "Orman yangınının büyümesi"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Yanma oksijen kullanır.",
+    null,
+    "Oksijenli solunumda oksijen kullanılır.",
+    "Yangın bir yanma olayıdır, oksijen harcar."
+   ],
+   "ipucu": [
+    "Kökte “kullanılmaz” yazıyor.",
+    "Oksijen kullanan iki olay: yanma ve oksijenli solunum."
+   ],
+   "cozum": [
+    "Yaprağın ışıkta besin yapması fotosentezdir.",
+    "Fotosentezde karbondioksit ve su kullanılır, oksijen çıkar."
+   ],
+   "sure": 45
+  },
+  {
+   "id": "dongu-11",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "Çevre sorunu ile başlıca nedeni hangisinde doğru eşleştirilmiştir?",
+   "sik": [
+    "Ozon tabakasının incelmesi: ağaç dikilmesi",
+    "Küresel ısınma: rüzgâr enerjisi kullanımı",
+    "Ozon tabakasının incelmesi: CFC gazları",
+    "Küresel ısınma: ozon tabakasının kalınlaşması"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Ağaç dikmenin ozona zararı yoktur.",
+    "Rüzgâr enerjisi, fosil yakıt kullanımını azaltmaya yarar.",
+    null,
+    "Başlıca neden, sera gazlarının artmasıdır."
+   ],
+   "ipucu": [
+    "İki sorunu ayır: biri zararlı ışınla, öteki ısıyla ilgili.",
+    "Eski soğutucu ve spreylerdeki gazlar hangisine yol açıyordu?"
+   ],
+   "cozum": [
+    "CFC gazları ozonu parçalar: tabaka incelir.",
+    "Küresel ısınmanın başlıca nedeni sera gazlarının artmasıdır."
+   ],
+   "sure": 45
+  },
+  {
+   "id": "dongu-12",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Nisa, güneşte camları kapalı duran arabaya bindiğinde içerinin dışarıdan çok daha sıcak olduğunu fark etti. Babası, “Işık camdan giriyor ama içerideki ısı kolay çıkamıyor.” dedi.",
+   "kok": "Arabanın içinin ısınması hangi olayı anlamaya yardım eder?",
+   "sik": [
+    "Sera etkisini",
+    "Ozon tabakasının incelmesini",
+    "Azotun toprağa bağlanmasını",
+    "Yer altı sularının oluşmasını"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Orada konu ısı değil, zararlı ışınların geçmesidir.",
+    "Bunu yıldırım ve bazı bakteriler yapar; ısının tutulmasıyla ilgisi yok.",
+    "Bu, yağışın toprağa sızmasıdır."
+   ],
+   "ipucu": [
+    "Cam ışığa ve ısıya aynı şekilde mi davranıyor?",
+    "Dünya’da camın yerini bazı gazlar tutar."
+   ],
+   "cozum": [
+    "Işık camdan girer, içeriyi ısıtır.",
+    "Isının dışarı çıkması zorlaşır, içerisi ısınır.",
+    "Atmosferde sera gazları benzer bir sonuç doğurur: sera etkisi."
+   ],
+   "sure": 60
+  },
+  {
+   "id": "dongu-13",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Çınar ailesi 30 günlük su tasarrufu planı yaptı. Onarılan musluk günde 20 litre, kısalan duşlar günde toplam 60 litre, kapta yıkanan sebzeler günde 30 litre su kazandırıyor. Bulaşık makinesi yalnız doluyken çalıştırılınca ayda 15 çalıştırmanın her birinde 12 litre su kazanılıyor.",
+   "kok": "Çınar ailesinin en çok su tasarrufu sağladığı değişiklik hangisidir?",
+   "sik": [
+    "Duş süresinin kısaltılması",
+    "Damlatan musluğun onarılması",
+    "Sebzelerin kapta yıkanması",
+    "Bulaşık makinesinin dolu çalıştırılması"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Ayda 20 × 30 = 600 litre; en çok değil.",
+    "Ayda 900 litre; en çok değil.",
+    "Ayda 12 × 15 = 180 litre; en az tasarruf bu."
+   ],
+   "ipucu": [
+    "Hepsini aynı süreye çevir: 30 gün.",
+    "Günlük kazançları 30 ile, makineninkini çalıştırma sayısıyla çarp."
+   ],
+   "cozum": [
+    "Musluk: 20 × 30 = 600 litre",
+    "Duş: 60 × 30 = 1800 litre",
+    "Sebze: 30 × 30 = 900 litre",
+    "Makine: 12 × 15 = 180 litre",
+    "En çok duştan."
+   ],
+   "sure": 85
+  },
+  {
+   "id": "dongu-14",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Bir okulun koridorundaki kutulara atılanlar tablodadır.",
+   "kok": "Hangi atık yanlış kutuya atılmıştır?",
+   "sekil": "<svg viewBox='0 0 320 162'><rect class='c-dolu' x='30' y='6' width='110' height='30' rx='0'/><text class='c-yazi' x='85' y='26.5' font-size='14' text-anchor='middle'>kutu</text><rect class='c-dolu' x='140' y='6' width='150' height='30' rx='0'/><text class='c-yazi' x='215' y='26.5' font-size='14' text-anchor='middle'>atılan</text><rect class='c-cizgi' x='30' y='36' width='110' height='30' rx='0'/><text class='c-yazi' x='85' y='56.5' font-size='14' text-anchor='middle'>plastik</text><rect class='c-cizgi' x='140' y='36' width='150' height='30' rx='0'/><text class='c-yazi' x='215' y='56.5' font-size='14' text-anchor='middle'>su şişesi</text><rect class='c-cizgi' x='30' y='66' width='110' height='30' rx='0'/><text class='c-yazi' x='85' y='86.5' font-size='14' text-anchor='middle'>kâğıt</text><rect class='c-cizgi' x='140' y='66' width='150' height='30' rx='0'/><text class='c-yazi' x='215' y='86.5' font-size='14' text-anchor='middle'>eski defter</text><rect class='c-cizgi' x='30' y='96' width='110' height='30' rx='0'/><text class='c-yazi' x='85' y='116.5' font-size='14' text-anchor='middle'>cam</text><rect class='c-cizgi' x='140' y='96' width='150' height='30' rx='0'/><text class='c-yazi' x='215' y='116.5' font-size='14' text-anchor='middle'>reçel kavanozu</text><rect class='c-cizgi' x='30' y='126' width='110' height='30' rx='0'/><text class='c-yazi' x='85' y='146.5' font-size='14' text-anchor='middle'>metal</text><rect class='c-cizgi' x='140' y='126' width='150' height='30' rx='0'/><text class='c-yazi' x='215' y='146.5' font-size='14' text-anchor='middle'>bitmiş pil</text></svg>",
+   "sik": [
+    "Su şişesi",
+    "Eski defter",
+    "Bitmiş pil",
+    "Reçel kavanozu"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Plastik şişe plastik kutusuna atılmış, doğru.",
+    "Defter yaprağı kâğıttır, doğru.",
+    null,
+    "Kavanoz cam kutusuna atılmış, doğru."
+   ],
+   "ipucu": [
+    "Her atığın hangi maddeden yapıldığını düşün.",
+    "İçinde zehirli madde bulunan atık ayrı toplanır."
+   ],
+   "cozum": [
+    "Pilde toprağa ve suya zarar verebilecek maddeler vardır.",
+    "Metal kutusuna değil, atık pil kutusuna atılmalıdır."
+   ],
+   "sure": 55
+  },
+  {
+   "id": "dongu-15",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Azot döngüsü şekilde sadeleştirilerek verilmiştir.",
+   "kok": "Buna göre,\nI. 1 numaralı olayda yıldırım ve azot bağlayan bakteriler etkilidir.\nII. 2 numaralı olayda bitki azotu yapraklarıyla havadan alır.\nIII. 4 numaralı olayda ölü canlılar ve atıklar ayrıştırıcılara geçer.\nyargılarından hangileri doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 212'><rect class='c-dolu' x='10' y='8' width='300' height='30' rx='5'/><text class='c-yazi' x='160' y='28' font-size='14' text-anchor='middle'>havadaki azot</text><rect class='c-dolu2' x='6' y='168' width='120' height='40' rx='5'/><text class='c-yazi' x='66' y='185.5' font-size='13' text-anchor='middle'>topraktaki</text><text class='c-yazi' x='66' y='200.5' font-size='13' text-anchor='middle'>azotlu maddeler</text><rect class='c-dolu3' x='74' y='93' width='60' height='30' rx='5'/><text class='c-yazi' x='104' y='113' font-size='13' text-anchor='middle'>bitki</text><rect class='c-dolu' x='177' y='93' width='70' height='30' rx='5'/><text class='c-yazi' x='212' y='113' font-size='13' text-anchor='middle'>hayvan</text><rect class='c-dolu' x='194' y='173' width='84' height='30' rx='5'/><text class='c-yazi' x='236' y='193' font-size='13' text-anchor='middle'>ayrıştırıcı</text><line class='c-cizgi' x1='16' y1='42' x2='16' y2='164'/><polyline class='c-cizgi' points='19.4,157.9 16,164 12.6,157.9'/><text class='c-yazi' x='21' y='74' font-size='13' text-anchor='start'>1</text><line class='c-cizgi' x1='104' y1='166' x2='104' y2='126'/><polyline class='c-cizgi' points='100.6,132.1 104,126 107.4,132.1'/><text class='c-yazi' x='111' y='150' font-size='13' text-anchor='start'>2</text><line class='c-cizgi' x1='136' y1='108' x2='175' y2='108'/><polyline class='c-cizgi' points='168.9,104.6 175,108 168.9,111.4'/><text class='c-yazi' x='155' y='100' font-size='13' text-anchor='middle'>3</text><line class='c-cizgi' x1='218' y1='126' x2='232' y2='170'/><polyline class='c-cizgi' points='233.3,163.1 232,170 226.9,165.2'/><text class='c-yazi' x='234' y='146' font-size='13' text-anchor='start'>4</text><line class='c-cizgi' x1='192' y1='188' x2='130' y2='188'/><polyline class='c-cizgi' points='136.1,191.4 130,188 136.1,184.6'/><line class='c-cizgi' x1='48' y1='166' x2='48' y2='42'/><polyline class='c-cizgi' points='44.6,48.1 48,42 51.4,48.1'/><text class='c-yazi' x='54' y='74' font-size='13' text-anchor='start'>5</text></svg>",
+   "sik": [
+    "Yalnız I",
+    "I ve III",
+    "I ve II",
+    "II ve III"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "III de doğru: ok hayvandan ayrıştırıcıya gidiyor.",
+    null,
+    "II yanlış: 2 numaralı ok topraktan bitkiye çıkıyor.",
+    "II yanlış; I ise doğru."
+   ],
+   "ipucu": [
+    "Her okun nereden çıkıp nereye gittiğini oku.",
+    "2 numaralı ok hangi kutudan çıkıyor? Bitki azotu hangi organıyla alır?"
+   ],
+   "cozum": [
+    "1: havadan toprağa; yıldırım ve bakteriler bağlar, I doğru.",
+    "2: topraktan bitkiye; kökle alınır, II yanlış.",
+    "4: hayvandan ayrıştırıcıya; ölü canlı ve atık geçer, III doğru."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "dongu-16",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Öğrenciler özdeş iki kavanoza eşit miktarda toprak ve birer termometre koyuyor. Birinin ağzını saydam filmle kapatıyor, ötekini açık bırakıyor. İkisini aynı lambadan eşit uzağa koyup 30 dakika bekliyorlar. Başta ikisi de 22 °C iken sonunda sıcaklıklar şekildeki gibi ölçülüyor.",
+   "kok": "Bu deneyle ilgili hangisi doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 150'><line class='c-vurgu' x1='26' y1='30' x2='134' y2='30'/><polyline class='c-cizgi' points='30,32 30,110 130,110 130,32'/><polyline class='c-cizgi' points='190,32 190,110 290,110 290,32'/><rect class='c-dolu2' x='31' y='88' width='98' height='21' rx='1'/><rect class='c-dolu2' x='191' y='88' width='98' height='21' rx='1'/><text class='c-yazi' x='80' y='103' font-size='12' text-anchor='middle'>toprak</text><text class='c-yazi' x='240' y='103' font-size='12' text-anchor='middle'>toprak</text><text class='c-yazi' x='80' y='66' font-size='15' text-anchor='middle'>31 °C</text><text class='c-yazi' x='240' y='66' font-size='15' text-anchor='middle'>26 °C</text><text class='c-yazi' x='80' y='20' font-size='12' text-anchor='middle'>saydam film</text><text class='c-yazi' x='80' y='132' font-size='13' text-anchor='middle'>kapalı</text><text class='c-yazi' x='240' y='132' font-size='13' text-anchor='middle'>açık</text></svg>",
+   "sik": [
+    "Bağımlı değişken kavanozlara konan toprak miktarıdır.",
+    "Deney, ozon tabakasının görevini göstermek için kurulmuştur.",
+    "Kontrol edilen değişken son sıcaklıktır.",
+    "Bağımsız değişken kavanozun kapalı olup olmamasıdır."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Toprak miktarı eşit; kontrol edilen değişken.",
+    "Isının tutulması araştırılıyor; konu sera etkisi.",
+    "Son sıcaklık ölçülen sonuçtur: bağımlı değişken.",
+    null
+   ],
+   "ipucu": [
+    "İki kavanoz arasındaki tek fark ne?",
+    "Ölçülen şey bağımlı, eşit tutulanlar kontrol edilen değişkendir."
+   ],
+   "cozum": [
+    "Fark: birinin ağzı kapalı, ötekinin açık. Bağımsız değişken bu.",
+    "Ölçülen: iç sıcaklık, bağımlı değişken.",
+    "Toprak, kavanoz, ışık, süre: kontrol edilen."
+   ],
+   "sure": 110
+  },
+  {
+   "id": "dongu-17",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Bir geri dönüşüm tesisi, ürünü sıfırdan üretmek yerine atıktan üretince kazanılan enerjiyi hesaplamıştır. Tablodaki değerler bu tesis için örnektir.",
+   "kok": "Tesis bu ay 5 ton kâğıt, 2 ton cam ve 1 ton metal işlediğine göre hangisi doğrudur?",
+   "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='10' y='6' width='70' height='30' rx='0'/><text class='c-yazi' x='45' y='26.5' font-size='14' text-anchor='middle'>atık</text><rect class='c-dolu' x='80' y='6' width='230' height='30' rx='0'/><text class='c-yazi' x='195' y='26.5' font-size='14' text-anchor='middle'>1 tonda kazanılan enerji (birim)</text><rect class='c-cizgi' x='10' y='36' width='70' height='30' rx='0'/><text class='c-yazi' x='45' y='56.5' font-size='14' text-anchor='middle'>kâğıt</text><rect class='c-cizgi' x='80' y='36' width='230' height='30' rx='0'/><text class='c-yazi' x='195' y='56.5' font-size='14' text-anchor='middle'>5</text><rect class='c-cizgi' x='10' y='66' width='70' height='30' rx='0'/><text class='c-yazi' x='45' y='86.5' font-size='14' text-anchor='middle'>cam</text><rect class='c-cizgi' x='80' y='66' width='230' height='30' rx='0'/><text class='c-yazi' x='195' y='86.5' font-size='14' text-anchor='middle'>3</text><rect class='c-cizgi' x='10' y='96' width='70' height='30' rx='0'/><text class='c-yazi' x='45' y='116.5' font-size='14' text-anchor='middle'>metal</text><rect class='c-cizgi' x='80' y='96' width='230' height='30' rx='0'/><text class='c-yazi' x='195' y='116.5' font-size='14' text-anchor='middle'>14</text></svg>",
+   "sik": [
+    "En çok enerji metalden kazanılmıştır.",
+    "En çok enerji kâğıttan kazanılmıştır.",
+    "Cam ile metalden kazanılan toplam enerji, kâğıttan kazanılandan fazladır.",
+    "Toplam 22 birim enerji kazanılmıştır."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Ton başına en büyük değer metalde ama yalnız 1 ton işlenmiş: 14.",
+    null,
+    "Cam 6, metal 14, toplam 20. Kâğıt 5 × 5 = 25.",
+    "Tablodaki 5, 3 ve 14 toplanmış; ton sayıları katılmamış."
+   ],
+   "ipucu": [
+    "Tablodaki değer 1 ton içindir. Ton sayısıyla çarp.",
+    "Üç sonucu bulup şıklardaki cümleleri tek tek dene."
+   ],
+   "cozum": [
+    "Kâğıt: 5 × 5 = 25 birim",
+    "Cam: 2 × 3 = 6 birim",
+    "Metal: 1 × 14 = 14 birim",
+    "Toplam 45. En çoğu kâğıt; cam ile metal 20 birim."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "dongu-18",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "Geniş bir ormanın yanması havadaki karbondioksidi nasıl etkiler?",
+   "sik": [
+    "Hem yanma karbondioksit verir hem fotosentez azalır; miktar artar.",
+    "Yanma karbondioksit kullanır; miktar azalır.",
+    "Yanma karbondioksit verir ama fotosentez artar; miktar değişmez.",
+    "Yalnız oksijen artar; karbondioksit değişmez."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Yanma oksijen kullanır, karbondioksit çıkarır.",
+    "Yanan ağaç fotosentez yapamaz; fotosentez azalır.",
+    "Yanma oksijeni harcar, karbondioksit verir."
+   ],
+   "ipucu": [
+    "Yanma sırasında hangi gaz çıkar?",
+    "Yanmış ağaçlar artık fotosentez yapabilir mi?"
+   ],
+   "cozum": [
+    "Odun yanınca karbonu havaya karbondioksit olarak geçer.",
+    "Ağaçlar azaldığı için fotosentezle alınan miktar düşer.",
+    "İki etki de havadaki karbondioksidi artırır."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "dongu-19",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "Aşağıdakilerden hangisinde yalnız yenilenebilir enerji kaynakları verilmiştir?",
+   "sik": [
+    "Güneş, doğal gaz, rüzgâr",
+    "Kömür, petrol, doğal gaz",
+    "Rüzgâr, akarsu, petrol",
+    "Güneş, rüzgâr, jeotermal"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Doğal gaz fosil yakıttır, yenilenemez.",
+    "Üçü de fosil yakıttır.",
+    "Petrol fosil yakıttır, yenilenemez.",
+    null
+   ],
+   "ipucu": [
+    "Fosil yakıtları listelerden ele.",
+    "Fosil yakıtlar: kömür, petrol, doğal gaz."
+   ],
+   "cozum": [
+    "Güneş, rüzgâr ve yer altındaki sıcak su kullandıkça tükenmez.",
+    "Öteki listelerin hepsinde en az bir fosil yakıt var."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "dongu-20",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Asya, geniş bir cam kavanoza nemli toprak ve küçük bir bitki koyup kapağını sıkıca kapattı. Kavanozu aydınlık bir pencere önüne bıraktı. Haftalarca su vermedi. Sabahları camın iç yüzünde damlacıklar gördü, bitki ise yeşil kaldı.",
+   "kok": "Kavanozdaki bitkinin haftalarca sulanmadan yaşayabilmesinin nedeni hangisidir?",
+   "sik": [
+    "Bitkinin su kullanmadan fotosentez yapabilmesi",
+    "Işığın kavanozun içinde suya dönüşmesi",
+    "Kavanozdaki suyun buharlaşıp yoğuşarak toprağa dönmesi",
+    "Camdan içeriye dışarıdaki suyun sızması"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Fotosentez için su gerekir.",
+    "Işık enerjidir; suya dönüşmez.",
+    null,
+    "Kavanoz kapalı; dışarıdan su girmiyor."
+   ],
+   "ipucu": [
+    "Camın iç yüzündeki damlacıklar nereden geldi?",
+    "Bu küçük kavanozda büyük bir döngünün örneği var."
+   ],
+   "cozum": [
+    "Topraktan buharlaşma, yapraktan terleme ile su havaya geçer.",
+    "Buhar soğuk camda yoğuşur, damla olup toprağa iner.",
+    "Aynı su yeniden kullanılır: su döngüsü."
+   ],
+   "sure": 70
+  },
+  {
+   "id": "dongu-21",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Belediyenin eski eşya toplama merkezinde, çok eski buzdolapları sökülmeden önce içlerindeki CFC gazı özel bir cihazla çekiliyor. Görevli, “Bu gazı havaya bırakmak yasak.” diyor.",
+   "kok": "Eski soğutucuların gazının özel cihazlarla toplanmasının başlıca amacı hangisidir?",
+   "sik": [
+    "Havadaki azot oranının düşmesini önlemek",
+    "Bulutların yağış bırakmasını sağlamak",
+    "Ozon tabakasına zarar veren gazların havaya karışmasını önlemek",
+    "Bitkilerin fotosentezde kullanacağı gazı biriktirmek"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Bu gazların azot oranıyla ilgisi yoktur.",
+    "Soğutucu gazı yağış oluşturmaz.",
+    null,
+    "Fotosentezde karbondioksit kullanılır; CFC kullanılmaz."
+   ],
+   "ipucu": [
+    "Metinde gazın adı geçiyor: CFC.",
+    "CFC atmosferde hangi tabakayı inceltir?"
+   ],
+   "cozum": [
+    "CFC gazları ozonu parçalar.",
+    "Havaya bırakılırsa ozon tabakasına zarar verir.",
+    "Bu yüzden toplanıp güvenle işlenir."
+   ],
+   "sure": 65
+  },
+  {
+   "id": "dongu-22",
+   "rol": "kanit7",
+   "basamak": 4,
+   "metin": "Bir çevre kulübü, üyelerinden iki ailenin ekolojik ayak izini üç başlıkta puanlamıştır. Puan ne kadar büyükse ayak izi o kadar büyüktür. Kulüp, aşağıdaki değişikliklerden yalnız birini önerecektir.",
+   "kok": "Toplam ayak izini en çok küçültmek isteyen kulüp hangi değişikliği önermelidir?",
+   "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='15' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='65' y='26.5' font-size='14' text-anchor='middle'>başlık</text><rect class='c-dolu' x='115' y='6' width='95' height='30' rx='0'/><text class='c-yazi' x='162.5' y='26.5' font-size='14' text-anchor='middle'>K ailesi</text><rect class='c-dolu' x='210' y='6' width='95' height='30' rx='0'/><text class='c-yazi' x='257.5' y='26.5' font-size='14' text-anchor='middle'>L ailesi</text><rect class='c-cizgi' x='15' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='65' y='56.5' font-size='14' text-anchor='middle'>ulaşım</text><rect class='c-cizgi' x='115' y='36' width='95' height='30' rx='0'/><text class='c-yazi' x='162.5' y='56.5' font-size='14' text-anchor='middle'>24</text><rect class='c-cizgi' x='210' y='36' width='95' height='30' rx='0'/><text class='c-yazi' x='257.5' y='56.5' font-size='14' text-anchor='middle'>8</text><rect class='c-cizgi' x='15' y='66' width='100' height='30' rx='0'/><text class='c-yazi' x='65' y='86.5' font-size='14' text-anchor='middle'>elektrik</text><rect class='c-cizgi' x='115' y='66' width='95' height='30' rx='0'/><text class='c-yazi' x='162.5' y='86.5' font-size='14' text-anchor='middle'>10</text><rect class='c-cizgi' x='210' y='66' width='95' height='30' rx='0'/><text class='c-yazi' x='257.5' y='86.5' font-size='14' text-anchor='middle'>5</text><rect class='c-cizgi' x='15' y='96' width='100' height='30' rx='0'/><text class='c-yazi' x='65' y='116.5' font-size='14' text-anchor='middle'>atık</text><rect class='c-cizgi' x='115' y='96' width='95' height='30' rx='0'/><text class='c-yazi' x='162.5' y='116.5' font-size='14' text-anchor='middle'>6</text><rect class='c-cizgi' x='210' y='96' width='95' height='30' rx='0'/><text class='c-yazi' x='257.5' y='116.5' font-size='14' text-anchor='middle'>4</text></svg>",
+   "sik": [
+    "L ailesinin elektrik payını sıfıra indirmesi",
+    "K ailesinin atık payını yarıya indirmesi",
+    "L ailesinin ulaşım payını yarıya indirmesi",
+    "K ailesinin ulaşımda toplu taşımaya geçip ulaşım payını yarıya indirmesi"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Kazanç 5 birim; K’nin ulaşımındaki 12 birimden az.",
+    "Kazanç 6 ÷ 2 = 3 birim.",
+    "Kazanç 8 ÷ 2 = 4 birim.",
+    null
+   ],
+   "ipucu": [
+    "Her değişikliğin kaç birim kazandırdığını hesapla.",
+    "“Yarıya indirmek” büyük sayıda daha çok kazandırır."
+   ],
+   "cozum": [
+    "K ulaşım: 24 ÷ 2 = 12 birim azalır.",
+    "L elektrik: 5 birim azalır.",
+    "K atık: 6 ÷ 2 = 3 birim azalır.",
+    "L ulaşım: 8 ÷ 2 = 4 birim azalır.",
+    "En çok K’nin ulaşımında."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "dongu-23",
+   "rol": "kanit21",
+   "basamak": 2,
+   "kok": "Ayrıştırıcıların azot döngüsündeki görevi hangisidir?",
+   "sik": [
+    "Ölü canlılardaki azotlu maddeleri toprağa kazandırmak",
+    "Havadaki azotu yıldırım yoluyla toprağa indirmek",
+    "Azotu yapraklarıyla alıp besin yapmak",
+    "Bitkilerdeki azotu hayvanlara taşımak"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Yıldırım bir hava olayıdır; ayrıştırıcıların işi değildir.",
+    "Ayrıştırıcıların yaprağı yoktur; bitkiler de azotu kökle alır.",
+    "Azot hayvana beslenmeyle geçer."
+   ],
+   "ipucu": [
+    "Ayrıştırıcılar neyi parçalar?",
+    "Parçalanan maddeler nereye karışır?"
+   ],
+   "cozum": [
+    "Ayrıştırıcılar ölü canlıları ve atıkları parçalar.",
+    "İçlerindeki azotlu maddeler toprağa geçer, bitkiler yeniden kullanır."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "dongu-24",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Bir köyde muhtarlık şu kararları aldı: Ortak binaların çatısına güneş paneli kondu. Kesilen her ağaç için üç fidan dikilmeye başlandı. Mutfaklardan çıkan sebze artıkları gübreye çevrildi. Kuyulardan su çekme sınırı kaldırıldı, isteyen istediği kadar su çekiyor.",
+   "kok": "Muhtarlığın uygulamalarından hangisi sürdürülebilir yaşam anlayışına uymaz?",
+   "sik": [
+    "Çatılara güneş paneli konması",
+    "Kuyulardan sınırsız su çekilmesi",
+    "Kesilen her ağaç için üç fidan dikilmesi",
+    "Sebze artıklarından gübre yapılması"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Güneş yenilenebilir bir kaynaktır; uygundur.",
+    null,
+    "Ormanın sürmesini sağlar; uygundur.",
+    "Atığı değerlendirir; uygundur."
+   ],
+   "ipucu": [
+    "Gelecek kuşaklara da kaynak kalıyor mu, her uygulama için sor.",
+    "Yer altı suyu, dolduğundan hızlı çekilirse ne olur?"
+   ],
+   "cozum": [
+    "Yer altı suyu yağışla yavaş yavaş dolar.",
+    "Sınırsız çekilirse azalır, kuyular kuruyabilir.",
+    "Gelecek kuşakların hakkı korunmamış olur."
+   ],
+   "sure": 65
+  },
+  {
+   "id": "dongu-25",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Bir beldede dört yıl boyunca geri dönüştürülen atık miktarı sütun grafiğinde verilmiştir.",
+   "kok": "Grafiğe göre hangi yargıya ulaşılır?",
+   "sekil": "<svg viewBox='0 0 320 190'><text class='c-yazi' x='6' y='14' font-size='12' text-anchor='start'>geri dönüştürülen atık (ton)</text><line class='c-cizgi' x1='40' y1='150' x2='310' y2='150'/><rect class='c-dolu' x='56.75' y='125.111' width='40' height='24.8889' rx='0'/><text class='c-yazi' x='76.75' y='119.111' font-size='13' text-anchor='middle'>4</text><text class='c-yazi' x='76.75' y='167' font-size='12' text-anchor='middle'>1. yıl</text><rect class='c-dolu' x='122.25' y='112.667' width='40' height='37.3333' rx='0'/><text class='c-yazi' x='142.25' y='106.667' font-size='13' text-anchor='middle'>6</text><text class='c-yazi' x='142.25' y='167' font-size='12' text-anchor='middle'>2. yıl</text><rect class='c-dolu' x='187.75' y='87.7778' width='40' height='62.2222' rx='0'/><text class='c-yazi' x='207.75' y='81.7778' font-size='13' text-anchor='middle'>10</text><text class='c-yazi' x='207.75' y='167' font-size='12' text-anchor='middle'>3. yıl</text><rect class='c-dolu' x='253.25' y='50.4444' width='40' height='99.5556' rx='0'/><text class='c-yazi' x='273.25' y='44.4444' font-size='13' text-anchor='middle'>16</text><text class='c-yazi' x='273.25' y='167' font-size='12' text-anchor='middle'>4. yıl</text></svg>",
+   "sik": [
+    "Beldede üretilen toplam atık her yıl azalmıştır.",
+    "Dördüncü yılda ilk yılın iki katı atık geri dönüştürülmüştür.",
+    "En büyük artış birinci yıldan ikinci yıla olmuştur.",
+    "Geri dönüştürülen atık her yıl artmıştır."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Grafikte yalnız geri dönüştürülen atık var; toplam atık bilinmiyor.",
+    "İlk yıl 4, dördüncü yıl 16 ton: dört katı.",
+    "Artışlar 2, 4 ve 6 ton; en büyüğü üçüncü yıldan dördüncü yıla.",
+    null
+   ],
+   "ipucu": [
+    "Yalnız grafiğin gösterdiğini söyle; göstermediğini ekleme.",
+    "Ardışık yıllar arasındaki farkları yaz."
+   ],
+   "cozum": [
+    "Değerler: 4, 6, 10, 16 ton. Her yıl bir öncekinden büyük.",
+    "Artışlar: 2, 4, 6 ton.",
+    "16 : 4 = 4 katı."
+   ],
+   "sure": 75
+  },
+  {
+   "id": "dongu-26",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Bir bölgede bir yılda havaya verilen ve havadan alınan karbondioksit miktarları tabloda gösterilmiştir. Bölgede başka bir karbondioksit alışverişi olmadığı kabul ediliyor.",
+   "kok": "Fosil yakıt kullanımı yarıya iner, öteki değerler değişmezse havadaki karbondioksit miktarı bir yılda nasıl değişir?",
+   "sekil": "<svg viewBox='0 0 320 162'><rect class='c-dolu' x='7.5' y='6' width='95' height='30' rx='0'/><text class='c-yazi' x='55' y='26.5' font-size='14' text-anchor='middle'>olay</text><rect class='c-dolu' x='102.5' y='6' width='120' height='30' rx='0'/><text class='c-yazi' x='162.5' y='26.5' font-size='14' text-anchor='middle'>yön</text><rect class='c-dolu' x='222.5' y='6' width='90' height='30' rx='0'/><text class='c-yazi' x='267.5' y='26.5' font-size='14' text-anchor='middle'>CO₂ (ton)</text><rect class='c-cizgi' x='7.5' y='36' width='95' height='30' rx='0'/><text class='c-yazi' x='55' y='56.5' font-size='14' text-anchor='middle'>fotosentez</text><rect class='c-cizgi' x='102.5' y='36' width='120' height='30' rx='0'/><text class='c-yazi' x='162.5' y='56.5' font-size='14' text-anchor='middle'>havadan alınan</text><rect class='c-cizgi' x='222.5' y='36' width='90' height='30' rx='0'/><text class='c-yazi' x='267.5' y='56.5' font-size='14' text-anchor='middle'>80</text><rect class='c-cizgi' x='7.5' y='66' width='95' height='30' rx='0'/><text class='c-yazi' x='55' y='86.5' font-size='14' text-anchor='middle'>solunum</text><rect class='c-cizgi' x='102.5' y='66' width='120' height='30' rx='0'/><text class='c-yazi' x='162.5' y='86.5' font-size='14' text-anchor='middle'>havaya verilen</text><rect class='c-cizgi' x='222.5' y='66' width='90' height='30' rx='0'/><text class='c-yazi' x='267.5' y='86.5' font-size='14' text-anchor='middle'>46</text><rect class='c-cizgi' x='7.5' y='96' width='95' height='30' rx='0'/><text class='c-yazi' x='55' y='116.5' font-size='14' text-anchor='middle'>ayrıştırma</text><rect class='c-cizgi' x='102.5' y='96' width='120' height='30' rx='0'/><text class='c-yazi' x='162.5' y='116.5' font-size='14' text-anchor='middle'>havaya verilen</text><rect class='c-cizgi' x='222.5' y='96' width='90' height='30' rx='0'/><text class='c-yazi' x='267.5' y='116.5' font-size='14' text-anchor='middle'>30</text><rect class='c-cizgi' x='7.5' y='126' width='95' height='30' rx='0'/><text class='c-yazi' x='55' y='146.5' font-size='14' text-anchor='middle'>fosil yakıt</text><rect class='c-cizgi' x='102.5' y='126' width='120' height='30' rx='0'/><text class='c-yazi' x='162.5' y='146.5' font-size='14' text-anchor='middle'>havaya verilen</text><rect class='c-cizgi' x='222.5' y='126' width='90' height='30' rx='0'/><text class='c-yazi' x='267.5' y='146.5' font-size='14' text-anchor='middle'>12</text></svg>",
+   "sik": [
+    "2 ton artar",
+    "8 ton artar",
+    "6 ton artar",
+    "4 ton azalır"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Bu, yakıt kullanımı azalmadan önceki değişimdir.",
+    "6, yarıya inen yakıtın değeri. Öteki olayları da hesaba kat.",
+    "Yakıt sıfıra inmiş sayılmış; yarısı hâlâ yakılıyor."
+   ],
+   "ipucu": [
+    "Havaya verenleri bir yana, havadan alanı öteki yana yaz.",
+    "Önce yakıtın yeni değerini bul: 12 ÷ 2."
+   ],
+   "cozum": [
+    "Yeni yakıt değeri: 12 ÷ 2 = 6 ton",
+    "Verilen: 46 + 30 + 6 = 82 ton",
+    "Alınan: 80 ton",
+    "Değişim: 82 − 80 = 2 ton artış"
+   ],
+   "sure": 130
+  },
+  {
+   "id": "dongu-27",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Sınıfta iklim üzerine konuşulurken üç öğrenci söz alıyor.\nDefne: “Sera etkisi hiç olmasaydı Dünya bugünkünden çok daha soğuk olurdu.”\nÖmer: “Küresel ısınmanın başlıca nedeni ozon tabakasının incelmesidir.”\nMert: “Kömür ve petrol yerine rüzgâr ve güneşi kullanmak, havaya verilen karbondioksidi azaltır.”",
+   "kok": "Öğrencilerden hangilerinin söylediği doğrudur?",
+   "sik": [
+    "Yalnız Defne",
+    "Defne ve Ömer",
+    "Defne ve Mert",
+    "Ömer ve Mert"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Mert de doğru söylüyor: fosil yakıt yanınca karbondioksit çıkar.",
+    "Ömer iki ayrı sorunu karıştırmış.",
+    null,
+    "Ömer yanlış söylüyor; Defne ise doğru."
+   ],
+   "ipucu": [
+    "Üç cümleyi ayrı ayrı doğru ya da yanlış diye işaretle.",
+    "Ozon tabakası ne işe yarıyordu: zararlı ışını tutmak mı, ısıyı tutmak mı?"
+   ],
+   "cozum": [
+    "Defne: sera etkisi doğaldır, yaşam için gereklidir. Doğru.",
+    "Ömer: küresel ısınmanın başlıca nedeni ozon incelmesi değil, sera gazlarının artmasıdır. Yanlış.",
+    "Mert: fosil yakıt azalırsa verilen karbondioksit azalır. Doğru."
+   ],
+   "sure": 110
+  }
+ ]
+}

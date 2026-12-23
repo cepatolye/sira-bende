@@ -1,0 +1,1198 @@
+{
+ "konu": "dna",
+ "parca": [
+  {
+   "bolum": "DNA nerede?",
+   "baslik": "Canlının içinde bir yönetici var",
+   "adim": [
+    {
+     "yaz": "Bir kedi yavrusu büyüyünce kedi olur, tavuk olmaz. Buğday ekersen buğday çıkar. Demek ki canlının içinde “ne olacağını” söyleyen bir bilgi var."
+    },
+    {
+     "yaz": "Bu bilgi nerede duruyor? Önce canlıya yakından bakalım. Ev tuğlalardan yapılır. Canlılar da **hücre** denen çok küçük parçalardan yapılır."
+    },
+    {
+     "yaz": "Senin hücrelerinin çoğunda, ortalarda yuvarlak bir bölüm bulunur: **çekirdek**. Hücrenin yönetim odası gibidir.",
+     "sekil": "<svg viewBox='0 0 320 172'><ellipse class='c-dolu' cx='110' cy='86' rx='98' ry='76'/><circle class='c-dolu2' cx='110' cy='90' r='42'/><path class='c-vurgu' d='M88 78 q8 10 0 22 M100 74 q-8 12 2 24 M118 76 q10 10 0 24 M132 80 q-8 10 0 20'/><line class='c-cizgi' x1='196' y1='50' x2='226' y2='40'/><text class='c-yazi' x='230' y='44' font-size='14' text-anchor='start'>hücre</text><line class='c-cizgi' x1='150' y1='80' x2='226' y2='84'/><text class='c-yazi' x='230' y='88' font-size='14' text-anchor='start'>çekirdek</text><line class='c-cizgi' x1='132' y1='98' x2='226' y2='130'/><text class='c-yazi' x='230' y='134' font-size='14' text-anchor='start'>kromozom</text></svg>"
+    },
+    {
+     "yaz": "Çekirdeğin içinde, canlıya ait bilgileri taşıyan bir madde vardır. Adı **DNA**. Hücrede olup biteni DNA yönetir."
+    },
+    {
+     "yaz": "Yolu bir kez birlikte yazalım.",
+     "satir": [
+      "canlı, hücrelerden oluşur",
+      "hücrenin içinde çekirdek var",
+      "çekirdeğin içinde DNA var"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Hücredeki olayları yöneten bilgi hangi maddede bulunur?",
+    "sik": [
+     "DNA’da",
+     "su molekülünde",
+     "hücre zarında"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Su hücrede çok bulunur ama bilgi taşımaz. Yönetim odasındaki maddeyi düşün.",
+     "Hücre zarı hücreyi sarar, giriş çıkışı denetler. Bilgi çekirdekteki maddede durur."
+    ],
+    "evet": "Evet: canlıya ait bilgiyi DNA taşır."
+   },
+   "yine": [
+    {
+     "yaz": "Bir okul düşün. Okul hücre olsun, müdür odası çekirdek olsun. Odadaki yönetmelik defteri de DNA. Okul o deftere göre işler."
+    }
+   ],
+   "soru2": {
+    "kok": "İnsan hücresinde DNA’nın büyük bölümü nerededir?",
+    "sik": [
+     "hücrenin dışında",
+     "çekirdekte",
+     "kanın suyunda"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Yönetim defteri binanın dışında durmaz. Hücrenin içindeki yönetim odasını düşün.",
+     null,
+     "DNA kanın suyunda değil, hücrelerin içindedir."
+    ],
+    "evet": "Evet: çekirdeğin içindedir."
+   }
+  },
+  {
+   "bolum": "DNA nerede?",
+   "baslik": "Kromozom: sarılmış DNA",
+   "adim": [
+    {
+     "yaz": "DNA çok uzun, ipe benzeyen bir moleküldür. Küçücük çekirdeğe nasıl sığıyor?"
+    },
+    {
+     "yaz": "Uzun bir ipi makaraya sararsan az yer kaplar. DNA da özel **proteinlerin** çevresine sarılır, kısalıp kalınlaşır."
+    },
+    {
+     "yaz": "DNA ile proteinin birlikte oluşturduğu bu pakete **kromozom** denir.",
+     "sekil": "<svg viewBox='0 0 320 120'><path class='c-vurgu' d='M14 60 q10 -26 20 0 t20 0 t20 0 t20 0'/><text class='c-yazi' x='54' y='100' font-size='13' text-anchor='middle'>uzun DNA</text><line class='c-cizgi' x1='108' y1='60' x2='136' y2='60'/><polyline class='c-cizgi' points='129.0,55.8 136,60 129.0,64.2'/><circle class='c-dolu3' cx='156' cy='60' r='8'/><circle class='c-dolu3' cx='174' cy='60' r='8'/><circle class='c-dolu3' cx='192' cy='60' r='8'/><path class='c-vurgu' d='M142 60 q14 -28 28 0 t28 0 t14 0'/><text class='c-yazi' x='176' y='100' font-size='13' text-anchor='middle'>proteine sarılı</text><line class='c-cizgi' x1='222' y1='60' x2='246' y2='60'/><polyline class='c-cizgi' points='239.0,55.8 246,60 239.0,64.2'/><rect class='c-dolu' x='264' y='24' width='13' height='60' rx='6'/><rect class='c-dolu' x='281' y='24' width='13' height='60' rx='6'/><text class='c-yazi' x='279' y='102' font-size='13' text-anchor='middle'>kromozom</text></svg>"
+    },
+    {
+     "yaz": "Yani kromozom DNA’dan ayrı bir bilgi değildir. DNA’nın paketlenmiş hâlidir."
+    },
+    {
+     "yaz": "Aklında iki satır kalsın.",
+     "satir": [
+      "kromozom = DNA + özel protein",
+      "insanın vücut hücresinde 46 kromozom var"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Kromozom nelerden oluşur?",
+    "sik": [
+     "yalnız şekerden",
+     "su ve yağdan",
+     "DNA ve proteinden"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Şeker, DNA’nın yapısında bulunan küçük bir parçadır. Paketin tamamını düşün: ip ve makara.",
+     "Su ve yağ hücrede bulunur ama kromozomu oluşturmaz. İp ve makarayı düşün.",
+     null
+    ],
+    "evet": "Evet: DNA, özel proteinlere sarılıdır."
+   },
+   "yine": [
+    {
+     "yaz": "Dikiş ipliğini düşün. Tek başına duran iplik DNA, makara protein. İplik sarılı makaranın tamamı kromozom."
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisi doğrudur?",
+    "sik": [
+     "DNA kromozomun yapısında bulunur.",
+     "Kromozom DNA’nın içinde bulunur.",
+     "Kromozomda DNA yoktur."
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Tersi olmuş. Makara dolusu iplik, ipliğin içinde olamaz.",
+     "Kromozom zaten DNA’nın paketlenmiş hâlidir."
+    ],
+    "evet": "Evet: kromozomun içinde DNA var."
+   }
+  },
+  {
+   "bolum": "DNA nerede?",
+   "baslik": "Kromozom sayısı neyi söylemez?",
+   "adim": [
+    {
+     "yaz": "Her türün hücresinde belli sayıda kromozom vardır. Birkaç canlıya bakalım.",
+     "sekil": "<svg viewBox='0 0 320 197'><rect class='c-dolu' x='30' y='4' width='120' height='27' rx='0'/><text class='c-yazi' x='90' y='22' font-size='13' text-anchor='middle'>Canlı</text><rect class='c-dolu' x='150' y='4' width='140' height='27' rx='0'/><text class='c-yazi' x='220' y='22' font-size='13' text-anchor='middle'>Kromozom sayısı</text><rect class='c-cizgi' x='30' y='31' width='120' height='27' rx='0'/><text class='c-yazi' x='90' y='49' font-size='13' text-anchor='middle'>Bezelye</text><rect class='c-cizgi' x='150' y='31' width='140' height='27' rx='0'/><text class='c-yazi' x='220' y='49' font-size='13' text-anchor='middle'>14</text><rect class='c-cizgi' x='30' y='58' width='120' height='27' rx='0'/><text class='c-yazi' x='90' y='76' font-size='13' text-anchor='middle'>Soğan</text><rect class='c-cizgi' x='150' y='58' width='140' height='27' rx='0'/><text class='c-yazi' x='220' y='76' font-size='13' text-anchor='middle'>16</text><rect class='c-cizgi' x='30' y='85' width='120' height='27' rx='0'/><text class='c-yazi' x='90' y='103' font-size='13' text-anchor='middle'>İnsan</text><rect class='c-cizgi' x='150' y='85' width='140' height='27' rx='0'/><text class='c-yazi' x='220' y='103' font-size='13' text-anchor='middle'>46</text><rect class='c-cizgi' x='30' y='112' width='120' height='27' rx='0'/><text class='c-yazi' x='90' y='130' font-size='13' text-anchor='middle'>Moli balığı</text><rect class='c-cizgi' x='150' y='112' width='140' height='27' rx='0'/><text class='c-yazi' x='220' y='130' font-size='13' text-anchor='middle'>46</text><rect class='c-cizgi' x='30' y='139' width='120' height='27' rx='0'/><text class='c-yazi' x='90' y='157' font-size='13' text-anchor='middle'>Köpek</text><rect class='c-cizgi' x='150' y='139' width='140' height='27' rx='0'/><text class='c-yazi' x='220' y='157' font-size='13' text-anchor='middle'>78</text><rect class='c-cizgi' x='30' y='166' width='120' height='27' rx='0'/><text class='c-yazi' x='90' y='184' font-size='13' text-anchor='middle'>Güvercin</text><rect class='c-cizgi' x='150' y='166' width='140' height='27' rx='0'/><text class='c-yazi' x='220' y='184' font-size='13' text-anchor='middle'>80</text></svg>"
+    },
+    {
+     "yaz": "İnsan 46, güvercin 80. Güvercin insandan daha gelişmiş diyebilir miyiz? Hayır. **Kromozom sayısı gelişmişliği göstermez.**"
+    },
+    {
+     "yaz": "Boyu da göstermez: köpeğin kromozomu bizden çok, ama köpek bizden küçük olabilir."
+    },
+    {
+     "yaz": "İnsan ile moli balığı ikisi de 46. Ama aynı tür değiller. **Sayı aynı olabilir, içindeki bilgi farklıdır.**"
+    },
+    {
+     "yaz": "Tabloyu okurken üç soruyu ayır.",
+     "satir": [
+      "sayı büyük: daha gelişmiş mi? söylenemez",
+      "sayı eşit: aynı tür mü? söylenemez",
+      "bilgi farklı mı? evet, türler farklı"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Bir canlının 78, ötekinin 46 kromozomu var. Hangisi söylenebilir?",
+    "sik": [
+     "78 olan daha gelişmiştir.",
+     "78 olanın kromozomu daha çoktur.",
+     "78 olan daha büyüktür."
+    ],
+    "dogru": 1,
+    "neden": [
+     "Sayı gelişmişliği göstermez. Güvercin 80, insan 46 örneğini hatırla.",
+     null,
+     "Sayı canlının boyunu göstermez. Yalnız sayının kendisini söyleyebiliriz."
+    ],
+    "evet": "Evet: sayı yalnız sayıyı söyler."
+   },
+   "yine": [
+    {
+     "yaz": "İki kitap düşün, ikisi de 46 sayfa. Biri yemek kitabı, öteki atlas. Sayfa sayısı aynı ama içindeki bilgi başka."
+    }
+   ],
+   "soru2": {
+    "kok": "İki canlının da kromozom sayısı 46. Aynı türden olduklarına karar verebilir miyiz?",
+    "sik": [
+     "Evet, sayı aynı.",
+     "Evet, ikisi de insandır.",
+     "Hayır, sayı yetmez."
+    ],
+    "dogru": 2,
+    "neden": [
+     "Sayfa sayısı aynı olan iki kitap aynı kitap olmak zorunda değil.",
+     "Moli balığının da 46 kromozomu var.",
+     null
+    ],
+    "evet": "Evet: moli balığı da 46 kromozomlu."
+   }
+  },
+  {
+   "bolum": "DNA nerede?",
+   "baslik": "Gen: DNA’nın anlamlı parçası",
+   "adim": [
+    {
+     "yaz": "DNA’yı kalın bir yemek kitabı gibi düşün. Kitapta yüzlerce tarif var. Her tarif bir yemeği anlatır."
+    },
+    {
+     "yaz": "DNA’da da her bölüm başka bir işi anlatır. Göz rengiyle ilgili bölüm, kan grubuyla ilgili bölüm gibi."
+    },
+    {
+     "yaz": "DNA’nın bir özellikle ilgili bilgi taşıyan bu bölümlerine **gen** denir.",
+     "sekil": "<svg viewBox='0 0 320 92'><rect class='c-cizgi' x='10' y='28' width='300' height='30' rx='3'/><rect class='c-dolu' x='40' y='28' width='70' height='30' rx='0'/><rect class='c-dolu2' x='150' y='28' width='46' height='30' rx='0'/><rect class='c-dolu3' x='230' y='28' width='60' height='30' rx='0'/><text class='c-yazi' x='75' y='48' font-size='13' text-anchor='middle'>gen 1</text><text class='c-yazi' x='173' y='48' font-size='13' text-anchor='middle'>gen 2</text><text class='c-yazi' x='260' y='48' font-size='13' text-anchor='middle'>gen 3</text><text class='c-yazi' x='160' y='18' font-size='13' text-anchor='middle'>DNA’nın bir parçası</text><text class='c-yazi' x='160' y='80' font-size='13' text-anchor='middle'>her gen başka bir özellikle ilgili</text></svg>"
+    },
+    {
+     "yaz": "Gen, DNA’nın dışında ayrı bir şey değildir. DNA’nın bir **parçasıdır**. Bir DNA’da çok sayıda gen bulunur."
+    },
+    {
+     "yaz": "Kitaba benzetelim.",
+     "satir": [
+      "kitabın tamamı: DNA",
+      "kitaptaki bir tarif: gen"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Gen için hangisi doğrudur?",
+    "sik": [
+     "DNA’dan daha büyüktür.",
+     "DNA’nın bir bölümüdür.",
+     "Her DNA’da bir tane bulunur."
+    ],
+    "dogru": 1,
+    "neden": [
+     "Tarif kitaptan büyük olamaz. Gen, DNA’nın içinden bir bölümdür.",
+     null,
+     "Kitapta tek tarif yoktu. Bir DNA’da çok sayıda gen vardır."
+    ],
+    "evet": "Evet: gen, DNA’nın bir parçasıdır."
+   },
+   "yine": [
+    {
+     "yaz": "Uzun bir tren düşün. Trenin tamamı DNA. Her vagonda başka bir yük var. Vagonlar da genler. Vagon trenin parçasıdır."
+    }
+   ],
+   "soru2": {
+    "kok": "Göz rengiyle ilgili bilgiyi taşıyan DNA bölümüne ne denir?",
+    "sik": [
+     "çekirdek",
+     "protein",
+     "gen"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Çekirdek, DNA’nın durduğu yerdir.",
+     "Protein, DNA’nın sarıldığı makaraydı. Bilgi bölümünü soruyoruz.",
+     null
+    ],
+    "evet": "Evet: özellikle ilgili bölüm gendir."
+   }
+  },
+  {
+   "bolum": "DNA neden yapılmış?",
+   "baslik": "DNA’nın tuğlası: nükleotit",
+   "adim": [
+    {
+     "yaz": "Duvar tuğladan, DNA ise **nükleotit** denen küçük birimlerden yapılır. Sözcüğü hecele: nük-le-o-tit."
+    },
+    {
+     "yaz": "Her nükleotitte **üç parça** vardır: fosfat, şeker ve organik baz.",
+     "sekil": "<svg viewBox='0 0 320 84'><line class='c-cizgi' x1='121' y1='30' x2='140' y2='30'/><line class='c-cizgi' x1='164' y1='30' x2='176' y2='30'/><circle class='c-dolu2' cx='110' cy='30' r='12'/><text class='c-yazi' x='110' y='35' font-size='13' text-anchor='middle'>F</text><polygon class='c-dolu3' points='152.0,16.0 166.3,26.4 160.8,43.1 143.2,43.1 137.7,26.4'/><text class='c-yazi' x='152' y='36' font-size='13' text-anchor='middle'>Ş</text><rect class='c-dolu' x='176' y='17' width='34' height='26' rx='3'/><text class='c-yazi' x='193' y='35' font-size='15' text-anchor='middle'>baz</text><text class='c-yazi' x='110' y='68' font-size='12' text-anchor='middle'>fosfat</text><text class='c-yazi' x='152' y='68' font-size='12' text-anchor='middle'>şeker</text><text class='c-yazi' x='196' y='68' font-size='12' text-anchor='start'>organik baz</text></svg>"
+    },
+    {
+     "yaz": "Buradaki şeker çaya attığın şeker değildir. Adı **deoksiriboz**. DNA’nın “D”si de buradan gelir."
+    },
+    {
+     "yaz": "Sıra hep böyledir: fosfat şekere, şeker organik baza bağlıdır. Şeker **ortadadır**."
+    },
+    {
+     "yaz": "Bir nükleotidi sayalım.",
+     "satir": [
+      "1 fosfat",
+      "1 şeker",
+      "1 organik baz"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Aşağıdakilerden hangisi bir nükleotidin parçası değildir?",
+    "sik": [
+     "fosfat",
+     "protein",
+     "şeker"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Fosfat nükleotidin üç parçasından biridir. Üç parçayı tek tek say.",
+     null,
+     "Deoksiriboz adlı şeker nükleotitte bulunur. Üç parçayı tek tek say."
+    ],
+    "evet": "Evet: protein kromozomda bulunur, nükleotitte değil."
+   },
+   "yine": [
+    {
+     "yaz": "Üç vagonlu bir oyuncak tren düşün. İlk vagon fosfat, orta vagon şeker, son vagon baz.",
+     "sekil": "<svg viewBox='0 0 320 60'><line class='c-cizgi' x1='121' y1='30' x2='140' y2='30'/><line class='c-cizgi' x1='164' y1='30' x2='176' y2='30'/><circle class='c-dolu2' cx='110' cy='30' r='12'/><text class='c-yazi' x='110' y='35' font-size='13' text-anchor='middle'>F</text><polygon class='c-dolu3' points='152.0,16.0 166.3,26.4 160.8,43.1 143.2,43.1 137.7,26.4'/><text class='c-yazi' x='152' y='36' font-size='13' text-anchor='middle'>Ş</text><rect class='c-dolu' x='176' y='17' width='34' height='26' rx='3'/><text class='c-yazi' x='193' y='35' font-size='15' text-anchor='middle'>baz</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Nükleotitte ortadaki parça hangisidir?",
+    "sik": [
+     "organik baz",
+     "fosfat",
+     "şeker"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Baz uçtadır, karşı zincire bakar.",
+     "Fosfat uçtadır. Ortada hem fosfata hem baza bağlı olan parça var.",
+     null
+    ],
+    "evet": "Evet: şeker, ikisinin arasındadır."
+   }
+  },
+  {
+   "bolum": "DNA neden yapılmış?",
+   "baslik": "Dört baz, dört nükleotit",
+   "adim": [
+    {
+     "yaz": "Bütün nükleotitlerde fosfat ve şeker aynıdır. Farkı yaratan **organik bazdır**."
+    },
+    {
+     "yaz": "DNA’da dört çeşit baz var: **adenin** (A), **timin** (T), **guanin** (G), **sitozin** (C). Bazı kaynaklar sitozini S ile gösterir.",
+     "sekil": "<svg viewBox='0 0 320 136'><line class='c-cizgi' x1='121' y1='20' x2='140' y2='20'/><line class='c-cizgi' x1='164' y1='20' x2='176' y2='20'/><circle class='c-dolu2' cx='110' cy='20' r='12'/><text class='c-yazi' x='110' y='25' font-size='13' text-anchor='middle'>F</text><polygon class='c-dolu3' points='152.0,6.0 166.3,16.4 160.8,33.1 143.2,33.1 137.7,16.4'/><text class='c-yazi' x='152' y='26' font-size='13' text-anchor='middle'>Ş</text><rect class='c-dolu' x='176' y='7' width='34' height='26' rx='3'/><text class='c-yazi' x='193' y='25' font-size='15' text-anchor='middle'>A</text><line class='c-cizgi' x1='121' y1='52' x2='140' y2='52'/><line class='c-cizgi' x1='164' y1='52' x2='176' y2='52'/><circle class='c-dolu2' cx='110' cy='52' r='12'/><text class='c-yazi' x='110' y='57' font-size='13' text-anchor='middle'>F</text><polygon class='c-dolu3' points='152.0,38.0 166.3,48.4 160.8,65.1 143.2,65.1 137.7,48.4'/><text class='c-yazi' x='152' y='58' font-size='13' text-anchor='middle'>Ş</text><rect class='c-dolu2' x='176' y='39' width='34' height='26' rx='3'/><text class='c-yazi' x='193' y='57' font-size='15' text-anchor='middle'>T</text><line class='c-cizgi' x1='121' y1='84' x2='140' y2='84'/><line class='c-cizgi' x1='164' y1='84' x2='176' y2='84'/><circle class='c-dolu2' cx='110' cy='84' r='12'/><text class='c-yazi' x='110' y='89' font-size='13' text-anchor='middle'>F</text><polygon class='c-dolu3' points='152.0,70.0 166.3,80.4 160.8,97.1 143.2,97.1 137.7,80.4'/><text class='c-yazi' x='152' y='90' font-size='13' text-anchor='middle'>Ş</text><rect class='c-dolu3' x='176' y='71' width='34' height='26' rx='3'/><text class='c-yazi' x='193' y='89' font-size='15' text-anchor='middle'>G</text><line class='c-cizgi' x1='121' y1='116' x2='140' y2='116'/><line class='c-cizgi' x1='164' y1='116' x2='176' y2='116'/><circle class='c-dolu2' cx='110' cy='116' r='12'/><text class='c-yazi' x='110' y='121' font-size='13' text-anchor='middle'>F</text><polygon class='c-dolu3' points='152.0,102.0 166.3,112.4 160.8,129.1 143.2,129.1 137.7,112.4'/><text class='c-yazi' x='152' y='122' font-size='13' text-anchor='middle'>Ş</text><rect class='c-cizgi' x='176' y='103' width='34' height='26' rx='3'/><text class='c-yazi' x='193' y='121' font-size='15' text-anchor='middle'>C</text></svg>"
+    },
+    {
+     "yaz": "Nükleotit adını bazından alır. Bazı adenin olan nükleotide “adenin nükleotidi” denir."
+    },
+    {
+     "yaz": "Baz dört çeşit olduğu için DNA’daki nükleotit de **dört çeşittir**. Sayısı milyonlarca olabilir, çeşidi dörttür."
+    },
+    {
+     "yaz": "Birlikte ad koyalım.",
+     "satir": [
+      "fosfat + şeker + guanin",
+      "bazı: guanin",
+      "adı: guanin nükleotidi"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Bir nükleotidin adını belirleyen parça hangisidir?",
+    "sik": [
+     "organik baz",
+     "fosfat",
+     "şeker"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Fosfat bütün nükleotitlerde aynıdır, ayırt ettirmez.",
+     "Şeker bütün nükleotitlerde aynıdır, ayırt ettirmez."
+    ],
+    "evet": "Evet: farklı olan tek parça bazdır."
+   },
+   "yine": [
+    {
+     "yaz": "Dört arkadaş aynı ceketi ve aynı pantolonu giymiş, şapkaları farklı. Onları şapkasından tanırsın. Baz, nükleotidin şapkasıdır."
+    }
+   ],
+   "soru2": {
+    "kok": "DNA’da kaç çeşit nükleotit bulunur?",
+    "sik": [
+     "3",
+     "4",
+     "46"
+    ],
+    "dogru": 1,
+    "neden": [
+     "3, bir nükleotidin parça sayısıdır. Çeşidi baz belirler, bazları say.",
+     null,
+     "46, insanın kromozom sayısıydı. Baz çeşitlerini say."
+    ],
+    "evet": "Evet: A, T, G, C."
+   }
+  },
+  {
+   "bolum": "DNA neden yapılmış?",
+   "baslik": "Birini say, hepsini bil",
+   "adim": [
+    {
+     "yaz": "Her nükleotitte 1 fosfat, 1 şeker, 1 baz vardı. Bundan işe yarar bir kural çıkar."
+    },
+    {
+     "yaz": "Üç nükleotit yan yana gelsin. Parçaları say: 3 fosfat, 3 şeker, 3 baz.",
+     "sekil": "<svg viewBox='0 0 320 112'><line class='c-cizgi' x1='121' y1='20' x2='140' y2='20'/><line class='c-cizgi' x1='164' y1='20' x2='176' y2='20'/><circle class='c-dolu2' cx='110' cy='20' r='12'/><text class='c-yazi' x='110' y='25' font-size='13' text-anchor='middle'>F</text><polygon class='c-dolu3' points='152.0,6.0 166.3,16.4 160.8,33.1 143.2,33.1 137.7,16.4'/><text class='c-yazi' x='152' y='26' font-size='13' text-anchor='middle'>Ş</text><rect class='c-dolu' x='176' y='7' width='34' height='26' rx='3'/><text class='c-yazi' x='193' y='25' font-size='15' text-anchor='middle'>A</text><line class='c-cizgi' x1='121' y1='54' x2='140' y2='54'/><line class='c-cizgi' x1='164' y1='54' x2='176' y2='54'/><circle class='c-dolu2' cx='110' cy='54' r='12'/><text class='c-yazi' x='110' y='59' font-size='13' text-anchor='middle'>F</text><polygon class='c-dolu3' points='152.0,40.0 166.3,50.4 160.8,67.1 143.2,67.1 137.7,50.4'/><text class='c-yazi' x='152' y='60' font-size='13' text-anchor='middle'>Ş</text><rect class='c-dolu3' x='176' y='41' width='34' height='26' rx='3'/><text class='c-yazi' x='193' y='59' font-size='15' text-anchor='middle'>G</text><line class='c-cizgi' x1='121' y1='88' x2='140' y2='88'/><line class='c-cizgi' x1='164' y1='88' x2='176' y2='88'/><circle class='c-dolu2' cx='110' cy='88' r='12'/><text class='c-yazi' x='110' y='93' font-size='13' text-anchor='middle'>F</text><polygon class='c-dolu3' points='152.0,74.0 166.3,84.4 160.8,101.1 143.2,101.1 137.7,84.4'/><text class='c-yazi' x='152' y='94' font-size='13' text-anchor='middle'>Ş</text><rect class='c-dolu2' x='176' y='75' width='34' height='26' rx='3'/><text class='c-yazi' x='193' y='93' font-size='15' text-anchor='middle'>T</text></svg>"
+    },
+    {
+     "yaz": "Demek ki DNA’da **nükleotit sayısı = fosfat sayısı = şeker sayısı = baz sayısı**."
+    },
+    {
+     "yaz": "Birlikte: bir DNA parçasında 40 şeker var.",
+     "satir": [
+      "her nükleotitte 1 şeker",
+      "40 şeker → 40 nükleotit",
+      "40 nükleotit → 40 fosfat, 40 baz"
+     ]
+    },
+    {
+     "yaz": "Dikkat: Bu kural **toplam** baz için. Yalnız adeninin sayısı fosfata eşit olmak zorunda değil."
+    }
+   ],
+   "soru": {
+    "kok": "Bir DNA parçasında 24 fosfat var. Kaç nükleotit vardır?",
+    "sik": [
+     "8",
+     "72",
+     "24"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Üçe bölmeye gerek yok. Her nükleotitte bir fosfat var.",
+     "Üçle çarpınca bütün parçaların sayısı bulunur. Bir nükleotitte bir fosfat var.",
+     null
+    ],
+    "evet": "Evet: bir fosfat, bir nükleotit demek."
+   },
+   "yine": [
+    {
+     "yaz": "Her çocuğun bir şapkası, bir atkısı var. 24 şapka saydıysan 24 çocuk var. Atkı da 24."
+    }
+   ],
+   "soru2": {
+    "kok": "50 nükleotitlik DNA parçasında toplam kaç organik baz vardır?",
+    "sik": [
+     "50",
+     "4",
+     "150"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "4, baz çeşididir. Burada baz sayısı soruluyor.",
+     "150, bütün parçaların toplamıdır. Yalnız bazlar soruluyor."
+    ],
+    "evet": "Evet: her nükleotitte bir baz var."
+   }
+  },
+  {
+   "bolum": "DNA neden yapılmış?",
+   "baslik": "Büyükten küçüğe sıralayalım",
+   "adim": [
+    {
+     "yaz": "Şimdiye kadar dört yapı öğrendik: kromozom, DNA, gen, nükleotit. Hangisi hangisinin içinde?"
+    },
+    {
+     "yaz": "Kromozomun içinde DNA var. DNA’nın bir bölümü gen. Gen de nükleotitlerden oluşuyor.",
+     "sekil": "<svg viewBox='0 0 320 144'><rect class='c-dolu' x='15' y='4' width='290' height='30' rx='5'/><text class='c-yazi' x='160' y='24' font-size='14' text-anchor='middle'>kromozom</text><rect class='c-dolu3' x='32' y='38' width='256' height='30' rx='5'/><text class='c-yazi' x='160' y='58' font-size='14' text-anchor='middle'>DNA</text><rect class='c-dolu2' x='49' y='72' width='222' height='30' rx='5'/><text class='c-yazi' x='160' y='92' font-size='14' text-anchor='middle'>gen</text><rect class='c-dolu' x='66' y='106' width='188' height='30' rx='5'/><text class='c-yazi' x='160' y='126' font-size='14' text-anchor='middle'>nükleotit</text></svg>"
+    },
+    {
+     "yaz": "Büyükten küçüğe: **kromozom, DNA, gen, nükleotit**. Ezberleme, “hangisi hangisinin içinde” diye sor."
+    },
+    {
+     "yaz": "Nükleotitten de küçüğü var: nükleotidin parçası olan organik baz, şeker ve fosfat."
+    },
+    {
+     "yaz": "Kitaba benzetelim.",
+     "satir": [
+      "ciltli kitap: kromozom",
+      "yazının tamamı: DNA",
+      "bir tarif: gen",
+      "bir harf: nükleotit"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Hangisi küçükten büyüğe doğru sıralanmıştır?",
+    "sik": [
+     "gen, nükleotit, DNA",
+     "nükleotit, gen, DNA",
+     "DNA, gen, nükleotit"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Gen nükleotitlerden oluşur. O yüzden nükleotit genden küçüktür.",
+     null,
+     "Bu sıra büyükten küçüğe. Soru tersini istiyor."
+    ],
+    "evet": "Evet: harf, tarif, yazının tamamı."
+   },
+   "yine": [
+    {
+     "yaz": "İç içe kutular düşün. En dışta kromozom, onun içinde DNA, onun içinde gen, en içte nükleotit var."
+    }
+   ],
+   "soru2": {
+    "kok": "Hangisi genden büyüktür?",
+    "sik": [
+     "nükleotit",
+     "organik baz",
+     "DNA"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Gen nükleotitlerden oluşur, nükleotit daha küçüktür.",
+     "Baz, nükleotidin bir parçasıdır. En küçüklerden biridir.",
+     null
+    ],
+    "evet": "Evet: gen, DNA’nın bir parçasıdır."
+   }
+  },
+  {
+   "bolum": "Karşılıklı eşleşme",
+   "baslik": "DNA iki zincirden oluşur",
+   "adim": [
+    {
+     "yaz": "Nükleotitler alt alta dizilip bir **zincir** oluşturur. DNA’da böyle **iki zincir** karşı karşıya durur."
+    },
+    {
+     "yaz": "Merdiven düşün. İki yan direk şeker ve fosfattan yapılır. Basamaklar ise karşılıklı bazlardır.",
+     "sekil": "<svg viewBox='0 0 320 168'><line class='c-cizgi' x1='51' y1='16' x2='70' y2='16'/><line class='c-cizgi' x1='94' y1='16' x2='106' y2='16'/><circle class='c-dolu2' cx='40' cy='16' r='12'/><text class='c-yazi' x='40' y='21' font-size='13' text-anchor='middle'>F</text><polygon class='c-dolu3' points='82,2 96.3,12.4 90.8,29.1 73.2,29.1 67.7,12.4'/><text class='c-yazi' x='82' y='22' font-size='13' text-anchor='middle'>Ş</text><rect class='c-dolu' x='106' y='3' width='34' height='26' rx='3'/><text class='c-yazi' x='123' y='21' font-size='15' text-anchor='middle'>A</text><line class='c-ince' x1='140' y1='16' x2='172' y2='16'/><rect class='c-dolu2' x='172' y='3' width='34' height='26' rx='3'/><text class='c-yazi' x='189' y='21' font-size='15' text-anchor='middle'>T</text><line class='c-cizgi' x1='206' y1='16' x2='218' y2='16'/><polygon class='c-dolu3' points='230,2 244.3,12.4 238.8,29.1 221.2,29.1 215.7,12.4'/><text class='c-yazi' x='230' y='22' font-size='13' text-anchor='middle'>Ş</text><line class='c-cizgi' x1='242' y1='16' x2='261' y2='16'/><circle class='c-dolu2' cx='272' cy='16' r='12'/><text class='c-yazi' x='272' y='21' font-size='13' text-anchor='middle'>F</text><line class='c-cizgi' x1='51' y1='52' x2='70' y2='52'/><line class='c-cizgi' x1='94' y1='52' x2='106' y2='52'/><circle class='c-dolu2' cx='40' cy='52' r='12'/><text class='c-yazi' x='40' y='57' font-size='13' text-anchor='middle'>F</text><polygon class='c-dolu3' points='82,38 96.3,48.4 90.8,65.1 73.2,65.1 67.7,48.4'/><text class='c-yazi' x='82' y='58' font-size='13' text-anchor='middle'>Ş</text><rect class='c-dolu3' x='106' y='39' width='34' height='26' rx='3'/><text class='c-yazi' x='123' y='57' font-size='15' text-anchor='middle'>G</text><line class='c-ince' x1='140' y1='52' x2='172' y2='52'/><rect class='c-cizgi' x='172' y='39' width='34' height='26' rx='3'/><text class='c-yazi' x='189' y='57' font-size='15' text-anchor='middle'>C</text><line class='c-cizgi' x1='206' y1='52' x2='218' y2='52'/><polygon class='c-dolu3' points='230,38 244.3,48.4 238.8,65.1 221.2,65.1 215.7,48.4'/><text class='c-yazi' x='230' y='58' font-size='13' text-anchor='middle'>Ş</text><line class='c-cizgi' x1='242' y1='52' x2='261' y2='52'/><circle class='c-dolu2' cx='272' cy='52' r='12'/><text class='c-yazi' x='272' y='57' font-size='13' text-anchor='middle'>F</text><line class='c-cizgi' x1='51' y1='88' x2='70' y2='88'/><line class='c-cizgi' x1='94' y1='88' x2='106' y2='88'/><circle class='c-dolu2' cx='40' cy='88' r='12'/><text class='c-yazi' x='40' y='93' font-size='13' text-anchor='middle'>F</text><polygon class='c-dolu3' points='82,74 96.3,84.4 90.8,101.1 73.2,101.1 67.7,84.4'/><text class='c-yazi' x='82' y='94' font-size='13' text-anchor='middle'>Ş</text><rect class='c-dolu2' x='106' y='75' width='34' height='26' rx='3'/><text class='c-yazi' x='123' y='93' font-size='15' text-anchor='middle'>T</text><line class='c-ince' x1='140' y1='88' x2='172' y2='88'/><rect class='c-dolu' x='172' y='75' width='34' height='26' rx='3'/><text class='c-yazi' x='189' y='93' font-size='15' text-anchor='middle'>A</text><line class='c-cizgi' x1='206' y1='88' x2='218' y2='88'/><polygon class='c-dolu3' points='230,74 244.3,84.4 238.8,101.1 221.2,101.1 215.7,84.4'/><text class='c-yazi' x='230' y='94' font-size='13' text-anchor='middle'>Ş</text><line class='c-cizgi' x1='242' y1='88' x2='261' y2='88'/><circle class='c-dolu2' cx='272' cy='88' r='12'/><text class='c-yazi' x='272' y='93' font-size='13' text-anchor='middle'>F</text><text class='c-yazi' x='156' y='130' font-size='12' text-anchor='middle'>ortada bazlar, kenarlarda şeker ve fosfat</text><text class='c-yazi' x='156' y='150' font-size='12' text-anchor='middle'>F: fosfat  Ş: şeker</text></svg>"
+    },
+    {
+     "yaz": "Bu merdiven düz durmaz, kendi çevresinde kıvrılır. Döner merdivene benzer. Buna **ikili sarmal** yapı denir."
+    },
+    {
+     "yaz": "Merdiveni parçala.",
+     "satir": [
+      "yan direkler: şeker ve fosfat",
+      "basamaklar: karşılıklı iki baz"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "DNA merdiveninin basamaklarını hangisi oluşturur?",
+    "sik": [
+     "fosfatlar",
+     "organik bazlar",
+     "proteinler"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Fosfatlar kenarda, yan direktedir. Ortada karşı karşıya gelenleri düşün.",
+     null,
+     "Protein DNA’nın sarıldığı maddeydi. Merdivenin içinde değil."
+    ],
+    "evet": "Evet: bazlar ortada karşı karşıya durur."
+   },
+   "yine": [
+    {
+     "yaz": "Fermuarı düşün. İki kenardaki kumaş şerit şeker ve fosfat. Ortada birbirine geçen dişler ise bazlar."
+    }
+   ],
+   "soru2": {
+    "kok": "Bir DNA molekülü kaç zincirden oluşur?",
+    "sik": [
+     "1",
+     "2",
+     "4"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Tek direkle merdiven olmaz. Karşısında bir zincir daha var.",
+     null,
+     "4, baz çeşididir. Merdivenin yan direklerini say."
+    ],
+    "evet": "Evet: karşılıklı iki zincir."
+   }
+  },
+  {
+   "bolum": "Karşılıklı eşleşme",
+   "baslik": "Kim kiminle eşleşir?",
+   "adim": [
+    {
+     "yaz": "Karşı karşıya gelen bazlar rastgele değildir. Kilit ile anahtar gibi, her bazın belli bir eşi var."
+    },
+    {
+     "yaz": "**Adenin timinle** eşleşir. **Guanin sitozinle** eşleşir. Başka eşleşme olmaz.",
+     "sekil": "<svg viewBox='0 0 320 90'><rect class='c-dolu' x='30' y='14' width='50' height='40' rx='5'/><text class='c-yazi' x='55' y='40' font-size='20' text-anchor='middle'>A</text><line class='c-cizgi' x1='80' y1='34' x2='100' y2='34'/><rect class='c-dolu2' x='100' y='14' width='50' height='40' rx='5'/><text class='c-yazi' x='125' y='40' font-size='20' text-anchor='middle'>T</text><rect class='c-dolu3' x='172' y='14' width='50' height='40' rx='5'/><text class='c-yazi' x='197' y='40' font-size='20' text-anchor='middle'>G</text><line class='c-cizgi' x1='222' y1='34' x2='242' y2='34'/><rect class='c-cizgi' x='242' y='14' width='50' height='40' rx='5'/><text class='c-yazi' x='267' y='40' font-size='20' text-anchor='middle'>C</text><text class='c-yazi' x='90' y='76' font-size='13' text-anchor='middle'>adenin, timin</text><text class='c-yazi' x='232' y='76' font-size='13' text-anchor='middle'>guanin, sitozin</text></svg>"
+    },
+    {
+     "yaz": "Sıra değişse de olur. Bir zincirde T varsa karşısına A gelir. C varsa karşısına G gelir."
+    },
+    {
+     "yaz": "Birlikte bakalım.",
+     "satir": [
+      "bu zincirde A → karşıda T",
+      "bu zincirde T → karşıda A",
+      "bu zincirde G → karşıda C",
+      "bu zincirde C → karşıda G"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Bir zincirde guanin var. Karşısındaki zincirde ne bulunur?",
+    "sik": [
+     "guanin",
+     "timin",
+     "sitozin"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Baz kendisiyle eşleşmez. Guaninin belli bir eşi var.",
+     "Timinin eşi adenindir. Guaninin eşini düşün.",
+     null
+    ],
+    "evet": "Evet: G ile C eşleşir."
+   },
+   "yine": [
+    {
+     "yaz": "Aklında tutmak için iki ikili ezberle: “A ile T”, “G ile C”. Birini görünce ötekini söyle."
+    }
+   ],
+   "soru2": {
+    "kok": "Hangi ikili DNA’da karşı karşıya gelir?",
+    "sik": [
+     "T ve A",
+     "A ve G",
+     "C ve T"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "A’nın eşi T, G’nin eşi C. İkilileri tekrar söyle.",
+     "C’nin eşi G, T’nin eşi A."
+    ],
+    "evet": "Evet: A ile T, sırası fark etmez."
+   }
+  },
+  {
+   "bolum": "Karşılıklı eşleşme",
+   "baslik": "Karşı zinciri yazalım",
+   "adim": [
+    {
+     "yaz": "Bir zinciri bilirsen ötekini yazabilirsin. Her harfin karşısına eşini koymak yeter."
+    },
+    {
+     "yaz": "Birinci zincir: A T G C. Karşısını harf harf yazalım.",
+     "satir": [
+      "A’nın karşısına T",
+      "T’nin karşısına A",
+      "G’nin karşısına C",
+      "C’nin karşısına G"
+     ]
+    },
+    {
+     "yaz": "Yan yana koyunca böyle görünür. Harflerin **sırasını bozma**, her biri tam karşısına gelsin.",
+     "sekil": "<svg viewBox='0 0 320 112'><text class='c-yazi' x='160' y='13' font-size='12' text-anchor='middle'>1. zincir</text><line class='c-vurgu' x1='96' y1='21' x2='224' y2='21'/><rect class='c-dolu' x='98' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='112' y='42.5' font-size='15' text-anchor='middle'>A</text><rect class='c-dolu2' x='130' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='144' y='42.5' font-size='15' text-anchor='middle'>T</text><rect class='c-dolu3' x='162' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='176' y='42.5' font-size='15' text-anchor='middle'>G</text><rect class='c-cizgi' x='194' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='208' y='42.5' font-size='15' text-anchor='middle'>C</text><line class='c-ince' x1='112' y1='50' x2='112' y2='60'/><line class='c-ince' x1='144' y1='50' x2='144' y2='60'/><line class='c-ince' x1='176' y1='50' x2='176' y2='60'/><line class='c-ince' x1='208' y1='50' x2='208' y2='60'/><line class='c-vurgu' x1='96' y1='89' x2='224' y2='89'/><rect class='c-dolu2' x='98' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='112' y='78.5' font-size='15' text-anchor='middle'>T</text><rect class='c-dolu' x='130' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='144' y='78.5' font-size='15' text-anchor='middle'>A</text><rect class='c-cizgi' x='162' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='176' y='78.5' font-size='15' text-anchor='middle'>C</text><rect class='c-dolu3' x='194' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='208' y='78.5' font-size='15' text-anchor='middle'>G</text><text class='c-yazi' x='160' y='106' font-size='12' text-anchor='middle'>2. zincir</text></svg>"
+    },
+    {
+     "yaz": "Biraz daha uzunu: G G A C T",
+     "satir": [
+      "G G → C C",
+      "A → T",
+      "C → G, T → A",
+      "karşı zincir: C C T G A"
+     ]
+    },
+    {
+     "yaz": "En sık yanlış, aynı zinciri kopyalamaktır. Karşı zincir kopya değil, **eşlerin** sırasıdır."
+    }
+   ],
+   "soru": {
+    "kok": "T A C zincirinin karşısındaki zincir hangisidir?",
+    "sik": [
+     "T A C",
+     "A T G",
+     "C A T"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Bu aynısının kopyası. Her harfin eşini yazmalısın.",
+     null,
+     "Harfler ters sırada yazılmış. T’den başla, eşini tam karşısına yaz."
+    ],
+    "evet": "Evet: T→A, A→T, C→G."
+   },
+   "yine": [
+    {
+     "yaz": "Parmağını ilk harfe koy, eşini yaz. Sonra ikinciye geç. Hepsini bir anda yazmaya çalışma.",
+     "sekil": "<svg viewBox='0 0 320 112'><text class='c-yazi' x='160' y='13' font-size='12' text-anchor='middle'>1. zincir</text><line class='c-vurgu' x1='112' y1='21' x2='208' y2='21'/><rect class='c-cizgi' x='114' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='128' y='42.5' font-size='15' text-anchor='middle'>C</text><rect class='c-dolu3' x='146' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='160' y='42.5' font-size='15' text-anchor='middle'>G</text><rect class='c-dolu' x='178' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='192' y='42.5' font-size='15' text-anchor='middle'>A</text><line class='c-ince' x1='128' y1='50' x2='128' y2='60'/><line class='c-ince' x1='160' y1='50' x2='160' y2='60'/><line class='c-ince' x1='192' y1='50' x2='192' y2='60'/><line class='c-vurgu' x1='112' y1='89' x2='208' y2='89'/><rect class='c-dolu3' x='114' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='128' y='78.5' font-size='15' text-anchor='middle'>G</text><rect class='c-ince' x='146' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='160' y='78.5' font-size='15' text-anchor='middle'>?</text><rect class='c-ince' x='178' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='192' y='78.5' font-size='15' text-anchor='middle'>?</text><text class='c-yazi' x='160' y='106' font-size='12' text-anchor='middle'>2. zincir</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "C G A zincirinin karşısındaki zincir hangisidir?",
+    "sik": [
+     "G C T",
+     "C G A",
+     "G C A"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Bu aynı zincirin kopyası. Eşlerini yaz.",
+     "İlk ikisi doğru. A’nın karşısına A değil, eşi gelir."
+    ],
+    "evet": "Evet: C→G, G→C, A→T."
+   }
+  },
+  {
+   "bolum": "Karşılıklı eşleşme",
+   "baslik": "Eşler eşit sayıdadır",
+   "adim": [
+    {
+     "yaz": "Her A’nın karşısında bir T var. O zaman DNA’nın tamamında **A sayısı T sayısına eşittir**."
+    },
+    {
+     "yaz": "Her G’nin karşısında da bir C var. Yani **G sayısı C sayısına eşittir**.",
+     "sekil": "<svg viewBox='0 0 320 112'><text class='c-yazi' x='160' y='13' font-size='12' text-anchor='middle'>1. zincir</text><line class='c-vurgu' x1='80' y1='21' x2='240' y2='21'/><rect class='c-dolu' x='82' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='96' y='42.5' font-size='15' text-anchor='middle'>A</text><rect class='c-dolu' x='114' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='128' y='42.5' font-size='15' text-anchor='middle'>A</text><rect class='c-dolu3' x='146' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='160' y='42.5' font-size='15' text-anchor='middle'>G</text><rect class='c-cizgi' x='178' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='192' y='42.5' font-size='15' text-anchor='middle'>C</text><rect class='c-dolu2' x='210' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='224' y='42.5' font-size='15' text-anchor='middle'>T</text><line class='c-ince' x1='96' y1='50' x2='96' y2='60'/><line class='c-ince' x1='128' y1='50' x2='128' y2='60'/><line class='c-ince' x1='160' y1='50' x2='160' y2='60'/><line class='c-ince' x1='192' y1='50' x2='192' y2='60'/><line class='c-ince' x1='224' y1='50' x2='224' y2='60'/><line class='c-vurgu' x1='80' y1='89' x2='240' y2='89'/><rect class='c-dolu2' x='82' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='96' y='78.5' font-size='15' text-anchor='middle'>T</text><rect class='c-dolu2' x='114' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='128' y='78.5' font-size='15' text-anchor='middle'>T</text><rect class='c-cizgi' x='146' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='160' y='78.5' font-size='15' text-anchor='middle'>C</text><rect class='c-dolu3' x='178' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='192' y='78.5' font-size='15' text-anchor='middle'>G</text><rect class='c-dolu' x='210' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='224' y='78.5' font-size='15' text-anchor='middle'>A</text><text class='c-yazi' x='160' y='106' font-size='12' text-anchor='middle'>2. zincir</text></svg>"
+    },
+    {
+     "yaz": "Şekildeki bütün harfleri, iki zincirde birden sayalım.",
+     "satir": [
+      "A: 3 tane, T: 3 tane",
+      "G: 2 tane, C: 2 tane",
+      "toplam 3 + 3 + 2 + 2 = 10"
+     ]
+    },
+    {
+     "yaz": "Birlikte: 100 nükleotitlik DNA’da 30 A var. G kaç tane?",
+     "satir": [
+      "T de 30",
+      "A ve T toplamı 60",
+      "kalan 100 − 60 = 40",
+      "G ile C eşit: 40 ÷ 2 = 20"
+     ]
+    },
+    {
+     "yaz": "Dikkat: Eşitlik **iki zincirin toplamı** için geçerli. Tek bir zincirde A ile T eşit olmayabilir."
+    }
+   ],
+   "soru": {
+    "kok": "Bir DNA’da 12 adenin, 8 guanin var. Toplam kaç nükleotit vardır?",
+    "sik": [
+     "20",
+     "40",
+     "32"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Yalnız A ve G toplanmış. T ve C de var, onların sayısını eşlerinden bul.",
+     null,
+     "Eşlerden birinin sayısı eksik kalmış. A, T, G, C sayılarını tek tek yaz."
+    ],
+    "evet": "Evet: 12 + 12 + 8 + 8 = 40."
+   },
+   "yine": [
+    {
+     "yaz": "Eldivenleri düşün. 12 sol tekin varsa 12 sağ tek vardır. 8 mavi solun varsa 8 mavi sağın vardır. Hepsini topla."
+    }
+   ],
+   "soru2": {
+    "kok": "Bir DNA’da 15 sitozin var. Hangisi kesindir?",
+    "sik": [
+     "15 adenin var.",
+     "15 timin var.",
+     "15 guanin var."
+    ],
+    "dogru": 2,
+    "neden": [
+     "Adenin sitozinin eşi değil. Sayısı hakkında bilgi yok.",
+     "Timin sitozinin eşi değil. Sayısı hakkında bilgi yok.",
+     null
+    ],
+    "evet": "Evet: sitozinin eşi guanindir."
+   }
+  },
+  {
+   "bolum": "Karşılıklı eşleşme",
+   "baslik": "Dört harfle bunca farklı canlı",
+   "adim": [
+    {
+     "yaz": "İnsanda, kedide, buğdayda DNA var. Hepsinde aynı dört nükleotit var. Peki neden bu kadar farklılar?"
+    },
+    {
+     "yaz": "Alfabeyi düşün. “KAL” ile “LAK” aynı harflerle yazılır ama aynı şey değildir. Farkı yaratan **harflerin sırasıdır**."
+    },
+    {
+     "yaz": "DNA’da da farkı nükleotitlerin **sayısı ve dizilişi** yaratır. Çeşit hep dörttür.",
+     "sekil": "<svg viewBox='0 0 320 89'><rect class='c-dolu' x='25' y='4' width='100' height='27' rx='0'/><text class='c-yazi' x='75' y='22' font-size='14' text-anchor='middle'>Canlı</text><rect class='c-dolu' x='125' y='4' width='170' height='27' rx='0'/><text class='c-yazi' x='210' y='22' font-size='14' text-anchor='middle'>DNA zincirinden parça</text><rect class='c-cizgi' x='25' y='31' width='100' height='27' rx='0'/><text class='c-yazi' x='75' y='49' font-size='14' text-anchor='middle'>1. canlı</text><rect class='c-cizgi' x='125' y='31' width='170' height='27' rx='0'/><text class='c-yazi' x='210' y='49' font-size='14' text-anchor='middle'>A T G C</text><rect class='c-cizgi' x='25' y='58' width='100' height='27' rx='0'/><text class='c-yazi' x='75' y='76' font-size='14' text-anchor='middle'>2. canlı</text><rect class='c-cizgi' x='125' y='58' width='170' height='27' rx='0'/><text class='c-yazi' x='210' y='76' font-size='14' text-anchor='middle'>G C T A</text></svg>"
+    },
+    {
+     "yaz": "Nükleotitlerin bu dizilişi canlıya özgü bir şifre gibidir. Buna **genetik kod** ya da genetik şifre denir."
+    },
+    {
+     "yaz": "İki insanı karşılaştıralım.",
+     "satir": [
+      "nükleotit çeşidi: aynı, dört",
+      "kromozom sayısı: çoğunlukla aynı, 46",
+      "nükleotit dizilişi: farklı"
+     ]
+    },
+    {
+     "yaz": "Bir istisna var: **tek yumurta ikizleri**. Onların dizilişi neredeyse aynıdır."
+    }
+   ],
+   "soru": {
+    "kok": "Kedi ile köpeğin DNA’sında hangisi aynıdır?",
+    "sik": [
+     "nükleotitlerin dizilişi",
+     "nükleotit çeşitleri",
+     "genlerin tamamı"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Diziliş aynı olsaydı aynı canlı olurlardı. Harfleri düşün, sırayı değil.",
+     null,
+     "Genler dizilişe bağlıdır. Bütün canlılarda ortak olan harfleri düşün."
+    ],
+    "evet": "Evet: hepsinde A, T, G, C var."
+   },
+   "yine": [
+    {
+     "yaz": "Aynı dört renk boncuktan iki kolye yap. Renkler aynı, dizilişleri farklı. İki farklı kolye çıkar."
+    }
+   ],
+   "soru2": {
+    "kok": "İnsanların birbirinden farklı olmasında hangisi etkilidir?",
+    "sik": [
+     "DNA’daki şekerin farklı olması",
+     "bazılarında DNA olmaması",
+     "nükleotit dizilişinin farklı olması"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Şeker bütün nükleotitlerde aynıdır: deoksiriboz.",
+     "Her insanın hücrelerinde DNA vardır.",
+     null
+    ],
+    "evet": "Evet: ikizler dışında diziliş kişiden kişiye değişir."
+   }
+  },
+  {
+   "bolum": "DNA kendini eşler",
+   "baslik": "DNA neden kopyalanır?",
+   "adim": [
+    {
+     "yaz": "Dizindeki yara nasıl kapanır? Hücreler bölünür, yeni hücreler oluşur. Büyürken de böyle olur."
+    },
+    {
+     "yaz": "Bir hücre ikiye bölününce iki hücre çıkar. İkisinin de yönetim bilgisine ihtiyacı var."
+    },
+    {
+     "yaz": "Bu yüzden hücre bölünmeden **önce** DNA kendinin aynısını yapar. Buna DNA’nın **kendini eşlemesi** denir.",
+     "sekil": "<svg viewBox='0 0 320 140'><rect class='c-cizgi' x='45' y='4' width='230' height='27' rx='5'/><text class='c-yazi' x='160' y='24' font-size='13' text-anchor='middle'>1 hücre, DNA’sı 1 takım</text><line class='c-cizgi' x1='160' y1='32' x2='160' y2='46'/><polyline class='c-cizgi' points='164.2,39.0 160,46 155.8,39.0'/><rect class='c-cizgi' x='45' y='49' width='230' height='27' rx='5'/><text class='c-yazi' x='160' y='69' font-size='13' text-anchor='middle'>DNA kendini eşler: 2 takım</text><line class='c-cizgi' x1='160' y1='77' x2='160' y2='91'/><polyline class='c-cizgi' points='164.2,84.0 160,91 155.8,84.0'/><rect class='c-cizgi' x='45' y='94' width='230' height='42' rx='5'/><text class='c-yazi' x='160' y='114' font-size='13' text-anchor='middle'>hücre bölünür: 2 hücre,</text><text class='c-yazi' x='160' y='129' font-size='13' text-anchor='middle'>her birinde 1 takım</text></svg>"
+    },
+    {
+     "yaz": "Sırayı aklında tut.",
+     "satir": [
+      "önce DNA eşlenir",
+      "sonra hücre bölünür",
+      "iki hücrede de aynı bilgi olur"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "DNA kendini ne zaman eşler?",
+    "sik": [
+     "hücre bölünmesinden önce",
+     "hücre öldükten sonra",
+     "yalnız doğumdan önce"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Ölen hücrenin bilgi aktaracağı yeni hücre yoktur.",
+     "Yaran şimdi de kapanıyor. Hücreler hayat boyu bölünür."
+    ],
+    "evet": "Evet: önce kopya, sonra bölünme."
+   },
+   "yine": [
+    {
+     "yaz": "Bir defteri iki kardeşe vereceksin. Ortadan yırtarsan ikisinde de yarım bilgi kalır. Önce fotokopi çekersin, sonra dağıtırsın."
+    }
+   ],
+   "soru2": {
+    "kok": "DNA eşlenmeseydi ne olurdu?",
+    "sik": [
+     "Yeni hücrelerde bilgi eksik kalırdı.",
+     "Hücreler daha hızlı büyürdü.",
+     "Hiçbir şey değişmezdi."
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Bilgi eksikken hücre düzgün çalışamaz. Yırtılan defteri düşün.",
+     "Tek takım bilgi iki hücreye yetmez."
+    ],
+    "evet": "Evet: her hücreye tam bilgi gerekir."
+   }
+  },
+  {
+   "bolum": "DNA kendini eşler",
+   "baslik": "Eşlenme adım adım",
+   "adim": [
+    {
+     "yaz": "Karşı zinciri yazmayı biliyorsun. DNA da kendini aynen bu kuralla kopyalar."
+    },
+    {
+     "yaz": "**1.** İki zincir, fermuar gibi bir uçtan açılmaya başlar.",
+     "sekil": "<svg viewBox='0 0 320 184'><rect class='c-dolu' x='86' y='10' width='32' height='24' rx='3'/><text class='c-yazi' x='102' y='27' font-size='14' text-anchor='middle'>A</text><rect class='c-dolu2' x='202' y='10' width='32' height='24' rx='3'/><text class='c-yazi' x='218' y='27' font-size='14' text-anchor='middle'>T</text><rect class='c-dolu2' x='100' y='40' width='32' height='24' rx='3'/><text class='c-yazi' x='116' y='57' font-size='14' text-anchor='middle'>T</text><rect class='c-dolu' x='188' y='40' width='32' height='24' rx='3'/><text class='c-yazi' x='204' y='57' font-size='14' text-anchor='middle'>A</text><rect class='c-dolu3' x='112' y='70' width='32' height='24' rx='3'/><text class='c-yazi' x='128' y='87' font-size='14' text-anchor='middle'>G</text><rect class='c-cizgi' x='176' y='70' width='32' height='24' rx='3'/><text class='c-yazi' x='192' y='87' font-size='14' text-anchor='middle'>C</text><rect class='c-cizgi' x='120' y='100' width='32' height='24' rx='3'/><text class='c-yazi' x='136' y='117' font-size='14' text-anchor='middle'>C</text><rect class='c-dolu3' x='168' y='100' width='32' height='24' rx='3'/><text class='c-yazi' x='184' y='117' font-size='14' text-anchor='middle'>G</text><line class='c-ince' x1='152' y1='112' x2='168' y2='112'/><rect class='c-dolu' x='120' y='130' width='32' height='24' rx='3'/><text class='c-yazi' x='136' y='147' font-size='14' text-anchor='middle'>A</text><rect class='c-dolu2' x='168' y='130' width='32' height='24' rx='3'/><text class='c-yazi' x='184' y='147' font-size='14' text-anchor='middle'>T</text><line class='c-ince' x1='152' y1='142' x2='168' y2='142'/><text class='c-yazi' x='160' y='176' font-size='13' text-anchor='middle'>zincirler bir uçtan açılıyor</text></svg>"
+    },
+    {
+     "yaz": "**2.** Çekirdekte serbest dolaşan nükleotitler gelir. Açılan bazların karşısına eşleri yerleşir: A’ya T, G’ye C."
+    },
+    {
+     "yaz": "**3.** İş bitince bir DNA’dan **iki DNA** oluşur. İkisi de başlangıçtakinin aynısıdır.",
+     "sekil": "<svg viewBox='0 0 320 154'><rect class='c-dolu' x='10' y='22' width='30' height='24' rx='3'/><text class='c-yazi' x='25' y='39' font-size='14' text-anchor='middle'>A</text><line class='c-ince' x1='40' y1='34' x2='48' y2='34'/><rect class='c-dolu2' x='48' y='22' width='30' height='24' rx='3'/><text class='c-yazi' x='63' y='39' font-size='14' text-anchor='middle'>T</text><rect class='c-dolu2' x='10' y='50' width='30' height='24' rx='3'/><text class='c-yazi' x='25' y='67' font-size='14' text-anchor='middle'>T</text><line class='c-ince' x1='40' y1='62' x2='48' y2='62'/><rect class='c-dolu' x='48' y='50' width='30' height='24' rx='3'/><text class='c-yazi' x='63' y='67' font-size='14' text-anchor='middle'>A</text><rect class='c-dolu3' x='10' y='78' width='30' height='24' rx='3'/><text class='c-yazi' x='25' y='95' font-size='14' text-anchor='middle'>G</text><line class='c-ince' x1='40' y1='90' x2='48' y2='90'/><rect class='c-cizgi' x='48' y='78' width='30' height='24' rx='3'/><text class='c-yazi' x='63' y='95' font-size='14' text-anchor='middle'>C</text><rect class='c-cizgi' x='10' y='106' width='30' height='24' rx='3'/><text class='c-yazi' x='25' y='123' font-size='14' text-anchor='middle'>C</text><line class='c-ince' x1='40' y1='118' x2='48' y2='118'/><rect class='c-dolu3' x='48' y='106' width='30' height='24' rx='3'/><text class='c-yazi' x='63' y='123' font-size='14' text-anchor='middle'>G</text><text class='c-yazi' x='23' y='148' font-size='12' text-anchor='middle'>eski</text><text class='c-yazi' x='65' y='148' font-size='12' text-anchor='middle'>eski</text><line class='c-cizgi' x1='92' y1='78' x2='118' y2='78'/><polyline class='c-cizgi' points='111.0,73.8 118,78 111.0,82.2'/><rect class='c-dolu' x='134' y='22' width='30' height='24' rx='3'/><text class='c-yazi' x='149' y='39' font-size='14' text-anchor='middle'>A</text><line class='c-ince' x1='164' y1='34' x2='172' y2='34'/><rect class='c-dolu2' x='172' y='22' width='30' height='24' rx='3'/><text class='c-yazi' x='187' y='39' font-size='14' text-anchor='middle'>T</text><rect class='c-dolu2' x='134' y='50' width='30' height='24' rx='3'/><text class='c-yazi' x='149' y='67' font-size='14' text-anchor='middle'>T</text><line class='c-ince' x1='164' y1='62' x2='172' y2='62'/><rect class='c-dolu' x='172' y='50' width='30' height='24' rx='3'/><text class='c-yazi' x='187' y='67' font-size='14' text-anchor='middle'>A</text><rect class='c-dolu3' x='134' y='78' width='30' height='24' rx='3'/><text class='c-yazi' x='149' y='95' font-size='14' text-anchor='middle'>G</text><line class='c-ince' x1='164' y1='90' x2='172' y2='90'/><rect class='c-cizgi' x='172' y='78' width='30' height='24' rx='3'/><text class='c-yazi' x='187' y='95' font-size='14' text-anchor='middle'>C</text><rect class='c-cizgi' x='134' y='106' width='30' height='24' rx='3'/><text class='c-yazi' x='149' y='123' font-size='14' text-anchor='middle'>C</text><line class='c-ince' x1='164' y1='118' x2='172' y2='118'/><rect class='c-dolu3' x='172' y='106' width='30' height='24' rx='3'/><text class='c-yazi' x='187' y='123' font-size='14' text-anchor='middle'>G</text><text class='c-yazi' x='147' y='148' font-size='12' text-anchor='middle'>eski</text><text class='c-yazi' x='189' y='148' font-size='12' text-anchor='middle'>yeni</text><rect class='c-dolu' x='236' y='22' width='30' height='24' rx='3'/><text class='c-yazi' x='251' y='39' font-size='14' text-anchor='middle'>A</text><line class='c-ince' x1='266' y1='34' x2='274' y2='34'/><rect class='c-dolu2' x='274' y='22' width='30' height='24' rx='3'/><text class='c-yazi' x='289' y='39' font-size='14' text-anchor='middle'>T</text><rect class='c-dolu2' x='236' y='50' width='30' height='24' rx='3'/><text class='c-yazi' x='251' y='67' font-size='14' text-anchor='middle'>T</text><line class='c-ince' x1='266' y1='62' x2='274' y2='62'/><rect class='c-dolu' x='274' y='50' width='30' height='24' rx='3'/><text class='c-yazi' x='289' y='67' font-size='14' text-anchor='middle'>A</text><rect class='c-dolu3' x='236' y='78' width='30' height='24' rx='3'/><text class='c-yazi' x='251' y='95' font-size='14' text-anchor='middle'>G</text><line class='c-ince' x1='266' y1='90' x2='274' y2='90'/><rect class='c-cizgi' x='274' y='78' width='30' height='24' rx='3'/><text class='c-yazi' x='289' y='95' font-size='14' text-anchor='middle'>C</text><rect class='c-cizgi' x='236' y='106' width='30' height='24' rx='3'/><text class='c-yazi' x='251' y='123' font-size='14' text-anchor='middle'>C</text><line class='c-ince' x1='266' y1='118' x2='274' y2='118'/><rect class='c-dolu3' x='274' y='106' width='30' height='24' rx='3'/><text class='c-yazi' x='289' y='123' font-size='14' text-anchor='middle'>G</text><text class='c-yazi' x='249' y='148' font-size='12' text-anchor='middle'>yeni</text><text class='c-yazi' x='291' y='148' font-size='12' text-anchor='middle'>eski</text><text class='c-yazi' x='44' y='14' font-size='12' text-anchor='middle'>başta</text><text class='c-yazi' x='168' y='14' font-size='12' text-anchor='middle'>1. DNA</text><text class='c-yazi' x='270' y='14' font-size='12' text-anchor='middle'>2. DNA</text></svg>"
+    },
+    {
+     "yaz": "Üç sözcükle hatırla.",
+     "satir": [
+      "açıl",
+      "eşini bul",
+      "iki DNA ol"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "Eşlenme başlarken ilk ne olur?",
+    "sik": [
+     "Yeni nükleotitler bağlanır.",
+     "İki zincir birbirinden ayrılmaya başlar.",
+     "Hücre ikiye bölünür."
+    ],
+    "dogru": 1,
+    "neden": [
+     "Fermuar kapalıyken yeni diş takamazsın. Önce ne olmalı?",
+     null,
+     "Hücre bölünmesi eşlenmeden sonradır."
+    ],
+    "evet": "Evet: önce fermuar açılır."
+   },
+   "yine": [
+    {
+     "yaz": "Kapalı fermuarı aç. Elinde iki yarım kaldı. Her yarıma eksik dişlerini tak. Şimdi iki tam fermuarın var."
+    }
+   ],
+   "soru2": {
+    "kok": "Açılan zincirde A var. Karşısına hangi nükleotit gelir?",
+    "sik": [
+     "adenin",
+     "guanin",
+     "timin"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Baz kendisiyle eşleşmez. A ile T, G ile C.",
+     "Guanin sitozinin eşidir.",
+     null
+    ],
+    "evet": "Evet: A’nın eşi T."
+   }
+  },
+  {
+   "bolum": "DNA kendini eşler",
+   "baslik": "Yeni DNA: yarısı eski, yarısı yeni",
+   "adim": [
+    {
+     "yaz": "Eski DNA’nın iki zinciri ayrılmıştı. Her biri kendine **yeni** bir eş zincir yaptı."
+    },
+    {
+     "yaz": "O zaman oluşan her DNA’da **bir eski, bir yeni zincir** vardır. Biri tamamen eski, öteki tamamen yeni değildir.",
+     "sekil": "<svg viewBox='0 0 320 154'><rect class='c-dolu' x='10' y='22' width='30' height='24' rx='3'/><text class='c-yazi' x='25' y='39' font-size='14' text-anchor='middle'>A</text><line class='c-ince' x1='40' y1='34' x2='48' y2='34'/><rect class='c-dolu2' x='48' y='22' width='30' height='24' rx='3'/><text class='c-yazi' x='63' y='39' font-size='14' text-anchor='middle'>T</text><rect class='c-dolu2' x='10' y='50' width='30' height='24' rx='3'/><text class='c-yazi' x='25' y='67' font-size='14' text-anchor='middle'>T</text><line class='c-ince' x1='40' y1='62' x2='48' y2='62'/><rect class='c-dolu' x='48' y='50' width='30' height='24' rx='3'/><text class='c-yazi' x='63' y='67' font-size='14' text-anchor='middle'>A</text><rect class='c-dolu3' x='10' y='78' width='30' height='24' rx='3'/><text class='c-yazi' x='25' y='95' font-size='14' text-anchor='middle'>G</text><line class='c-ince' x1='40' y1='90' x2='48' y2='90'/><rect class='c-cizgi' x='48' y='78' width='30' height='24' rx='3'/><text class='c-yazi' x='63' y='95' font-size='14' text-anchor='middle'>C</text><rect class='c-cizgi' x='10' y='106' width='30' height='24' rx='3'/><text class='c-yazi' x='25' y='123' font-size='14' text-anchor='middle'>C</text><line class='c-ince' x1='40' y1='118' x2='48' y2='118'/><rect class='c-dolu3' x='48' y='106' width='30' height='24' rx='3'/><text class='c-yazi' x='63' y='123' font-size='14' text-anchor='middle'>G</text><text class='c-yazi' x='23' y='148' font-size='12' text-anchor='middle'>eski</text><text class='c-yazi' x='65' y='148' font-size='12' text-anchor='middle'>eski</text><line class='c-cizgi' x1='92' y1='78' x2='118' y2='78'/><polyline class='c-cizgi' points='111.0,73.8 118,78 111.0,82.2'/><rect class='c-dolu' x='134' y='22' width='30' height='24' rx='3'/><text class='c-yazi' x='149' y='39' font-size='14' text-anchor='middle'>A</text><line class='c-ince' x1='164' y1='34' x2='172' y2='34'/><rect class='c-dolu2' x='172' y='22' width='30' height='24' rx='3'/><text class='c-yazi' x='187' y='39' font-size='14' text-anchor='middle'>T</text><rect class='c-dolu2' x='134' y='50' width='30' height='24' rx='3'/><text class='c-yazi' x='149' y='67' font-size='14' text-anchor='middle'>T</text><line class='c-ince' x1='164' y1='62' x2='172' y2='62'/><rect class='c-dolu' x='172' y='50' width='30' height='24' rx='3'/><text class='c-yazi' x='187' y='67' font-size='14' text-anchor='middle'>A</text><rect class='c-dolu3' x='134' y='78' width='30' height='24' rx='3'/><text class='c-yazi' x='149' y='95' font-size='14' text-anchor='middle'>G</text><line class='c-ince' x1='164' y1='90' x2='172' y2='90'/><rect class='c-cizgi' x='172' y='78' width='30' height='24' rx='3'/><text class='c-yazi' x='187' y='95' font-size='14' text-anchor='middle'>C</text><rect class='c-cizgi' x='134' y='106' width='30' height='24' rx='3'/><text class='c-yazi' x='149' y='123' font-size='14' text-anchor='middle'>C</text><line class='c-ince' x1='164' y1='118' x2='172' y2='118'/><rect class='c-dolu3' x='172' y='106' width='30' height='24' rx='3'/><text class='c-yazi' x='187' y='123' font-size='14' text-anchor='middle'>G</text><text class='c-yazi' x='147' y='148' font-size='12' text-anchor='middle'>eski</text><text class='c-yazi' x='189' y='148' font-size='12' text-anchor='middle'>yeni</text><rect class='c-dolu' x='236' y='22' width='30' height='24' rx='3'/><text class='c-yazi' x='251' y='39' font-size='14' text-anchor='middle'>A</text><line class='c-ince' x1='266' y1='34' x2='274' y2='34'/><rect class='c-dolu2' x='274' y='22' width='30' height='24' rx='3'/><text class='c-yazi' x='289' y='39' font-size='14' text-anchor='middle'>T</text><rect class='c-dolu2' x='236' y='50' width='30' height='24' rx='3'/><text class='c-yazi' x='251' y='67' font-size='14' text-anchor='middle'>T</text><line class='c-ince' x1='266' y1='62' x2='274' y2='62'/><rect class='c-dolu' x='274' y='50' width='30' height='24' rx='3'/><text class='c-yazi' x='289' y='67' font-size='14' text-anchor='middle'>A</text><rect class='c-dolu3' x='236' y='78' width='30' height='24' rx='3'/><text class='c-yazi' x='251' y='95' font-size='14' text-anchor='middle'>G</text><line class='c-ince' x1='266' y1='90' x2='274' y2='90'/><rect class='c-cizgi' x='274' y='78' width='30' height='24' rx='3'/><text class='c-yazi' x='289' y='95' font-size='14' text-anchor='middle'>C</text><rect class='c-cizgi' x='236' y='106' width='30' height='24' rx='3'/><text class='c-yazi' x='251' y='123' font-size='14' text-anchor='middle'>C</text><line class='c-ince' x1='266' y1='118' x2='274' y2='118'/><rect class='c-dolu3' x='274' y='106' width='30' height='24' rx='3'/><text class='c-yazi' x='289' y='123' font-size='14' text-anchor='middle'>G</text><text class='c-yazi' x='249' y='148' font-size='12' text-anchor='middle'>yeni</text><text class='c-yazi' x='291' y='148' font-size='12' text-anchor='middle'>eski</text><text class='c-yazi' x='44' y='14' font-size='12' text-anchor='middle'>başta</text><text class='c-yazi' x='168' y='14' font-size='12' text-anchor='middle'>1. DNA</text><text class='c-yazi' x='270' y='14' font-size='12' text-anchor='middle'>2. DNA</text></svg>"
+    },
+    {
+     "yaz": "Birlikte sayalım: DNA 20 nükleotitli olsun.",
+     "satir": [
+      "her zincirde 10 nükleotit",
+      "iki eski zincir, iki yeni zincir ister",
+      "ortamdan 10 + 10 = 20 nükleotit alınır"
+     ]
+    },
+    {
+     "yaz": "Yani eşlenirken DNA’daki nükleotit sayısı **kadar** yeni nükleotit gerekir. Bu yüzden ortamdaki serbest nükleotitler azalır."
+    }
+   ],
+   "soru": {
+    "kok": "Eşlenme sonunda oluşan iki DNA için hangisi doğrudur?",
+    "sik": [
+     "Biri eski, biri yenidir.",
+     "İkisinde de bir eski, bir yeni zincir vardır.",
+     "İkisi de tamamen yenidir."
+    ],
+    "dogru": 1,
+    "neden": [
+     "Eski zincirler birlikte kalmaz, birbirinden ayrılır. Şekle tekrar bak.",
+     null,
+     "Eski zincirler yok olmaz. Kalıp olarak kullanılır."
+    ],
+    "evet": "Evet: her DNA’nın bir zinciri eskidir."
+   },
+   "yine": [
+    {
+     "yaz": "Bir çift eldivenin tekleri ayrı düşsün. Her tek için yeni bir eş ör. İki çift olur: her çiftte bir eski, bir yeni tek."
+    }
+   ],
+   "soru2": {
+    "kok": "30 nükleotitlik DNA kendini bir kez eşliyor. Ortamdan kaç nükleotit alınır?",
+    "sik": [
+     "30",
+     "15",
+     "60"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "15, bir zincirdeki sayı. Yeni zincirlerin ikisini de say.",
+     "60, sondaki iki DNA’nın toplamı. Bunun 30’u zaten vardı."
+    ],
+    "evet": "Evet: 15 + 15 = 30 yeni nükleotit."
+   }
+  },
+  {
+   "bolum": "DNA kendini eşler",
+   "baslik": "Bir parça koparsa ne olur?",
+   "adim": [
+    {
+     "yaz": "DNA bazen zarar görür. Bir zincirden bir nükleotit kopabilir.",
+     "sekil": "<svg viewBox='0 0 320 112'><text class='c-yazi' x='160' y='13' font-size='12' text-anchor='middle'>sağlam zincir</text><line class='c-vurgu' x1='80' y1='21' x2='240' y2='21'/><rect class='c-dolu' x='82' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='96' y='42.5' font-size='15' text-anchor='middle'>A</text><rect class='c-dolu2' x='114' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='128' y='42.5' font-size='15' text-anchor='middle'>T</text><rect class='c-dolu3' x='146' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='160' y='42.5' font-size='15' text-anchor='middle'>G</text><rect class='c-cizgi' x='178' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='192' y='42.5' font-size='15' text-anchor='middle'>C</text><rect class='c-dolu' x='210' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='224' y='42.5' font-size='15' text-anchor='middle'>A</text><line class='c-ince' x1='96' y1='50' x2='96' y2='60'/><line class='c-ince' x1='128' y1='50' x2='128' y2='60'/><line class='c-ince' x1='192' y1='50' x2='192' y2='60'/><line class='c-ince' x1='224' y1='50' x2='224' y2='60'/><line class='c-vurgu' x1='80' y1='89' x2='240' y2='89'/><rect class='c-dolu2' x='82' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='96' y='78.5' font-size='15' text-anchor='middle'>T</text><rect class='c-dolu' x='114' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='128' y='78.5' font-size='15' text-anchor='middle'>A</text><rect class='c-dolu3' x='178' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='192' y='78.5' font-size='15' text-anchor='middle'>G</text><rect class='c-dolu2' x='210' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='224' y='78.5' font-size='15' text-anchor='middle'>T</text><text class='c-yazi' x='160' y='106' font-size='12' text-anchor='middle'>eksik zincir</text></svg>"
+    },
+    {
+     "yaz": "Hücre bunu çoğunlukla **onarabilir**. Çünkü karşı zincir sağlam. Karşıdaki harf, eksik olanı söyler."
+    },
+    {
+     "yaz": "Birlikte onaralım.",
+     "satir": [
+      "eksik yerin karşısında G var",
+      "G’nin eşi C",
+      "oraya C gelir"
+     ]
+    },
+    {
+     "yaz": "Ama karşılıklı iki nükleotit birden koparsa bakılacak kopya kalmaz. Bu hasar **onarılamaz**.",
+     "sekil": "<svg viewBox='0 0 320 112'><text class='c-yazi' x='160' y='13' font-size='12' text-anchor='middle'>eksik</text><line class='c-vurgu' x1='80' y1='21' x2='240' y2='21'/><rect class='c-dolu' x='82' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='96' y='42.5' font-size='15' text-anchor='middle'>A</text><rect class='c-dolu2' x='114' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='128' y='42.5' font-size='15' text-anchor='middle'>T</text><rect class='c-cizgi' x='178' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='192' y='42.5' font-size='15' text-anchor='middle'>C</text><rect class='c-dolu' x='210' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='224' y='42.5' font-size='15' text-anchor='middle'>A</text><line class='c-ince' x1='96' y1='50' x2='96' y2='60'/><line class='c-ince' x1='128' y1='50' x2='128' y2='60'/><line class='c-ince' x1='192' y1='50' x2='192' y2='60'/><line class='c-ince' x1='224' y1='50' x2='224' y2='60'/><line class='c-vurgu' x1='80' y1='89' x2='240' y2='89'/><rect class='c-dolu2' x='82' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='96' y='78.5' font-size='15' text-anchor='middle'>T</text><rect class='c-dolu' x='114' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='128' y='78.5' font-size='15' text-anchor='middle'>A</text><rect class='c-dolu3' x='178' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='192' y='78.5' font-size='15' text-anchor='middle'>G</text><rect class='c-dolu2' x='210' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='224' y='78.5' font-size='15' text-anchor='middle'>T</text><text class='c-yazi' x='160' y='106' font-size='12' text-anchor='middle'>eksik</text></svg>"
+    },
+    {
+     "yaz": "Demek ki önemli olan hasarın **karşılıklı** olup olmadığıdır. Farklı yerlerdeki eksikler ayrı ayrı onarılabilir."
+    }
+   ],
+   "soru": {
+    "kok": "DNA’daki hangi hasar onarılabilir?",
+    "sik": [
+     "karşılıklı iki nükleotidin kopması",
+     "tek zincirde bir nükleotidin kopması",
+     "karşılıklı üç çiftin kopması"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Karşısı da yoksa neyin eksik olduğunu gösteren kalmaz.",
+     null,
+     "Üç yerde de karşılıklı kopma var. Bakılacak sağlam harf kalmıyor."
+    ],
+    "evet": "Evet: karşı zincir eksik harfi söyler."
+   },
+   "yine": [
+    {
+     "yaz": "Yapbozda bir parça kayıp. Yanındaki parçalar duruyorsa şeklini anlarsın. Karşılıklı iki parça gidince ne olduğunu bilemezsin."
+    }
+   ],
+   "soru2": {
+    "kok": "Eksik nükleotidin karşısında timin duruyor. Boşluğa ne gelmeli?",
+    "sik": [
+     "adenin",
+     "timin",
+     "sitozin"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "Baz kendisiyle eşleşmez.",
+     "Sitozinin eşi guanindir. Timinin eşini düşün."
+    ],
+    "evet": "Evet: T’nin eşi A."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi",
+   "baslik": "Model kuran öğrenciler",
+   "adim": [
+    {
+     "yaz": "Sınavda DNA çoğunlukla bir **modelle** sorulur. Boncuk, düğme, kâğıt parçaları nükleotidin yerine geçer. Birlikte çözelim."
+    },
+    {
+     "yaz": "Soru: Selin 10 nükleotitlik iki zincirli DNA modeli yapıyor. Modelde 3 adenin var. Kaç guanin gerekir?",
+     "sekil": "<svg viewBox='0 0 320 116'><rect class='c-dolu' x='30' y='4' width='130' height='27' rx='0'/><text class='c-yazi' x='95' y='22' font-size='13' text-anchor='middle'>Parça</text><rect class='c-dolu' x='160' y='4' width='130' height='27' rx='0'/><text class='c-yazi' x='225' y='22' font-size='13' text-anchor='middle'>Neyin yerine</text><rect class='c-cizgi' x='30' y='31' width='130' height='27' rx='0'/><text class='c-yazi' x='95' y='49' font-size='13' text-anchor='middle'>pembe düğme</text><rect class='c-cizgi' x='160' y='31' width='130' height='27' rx='0'/><text class='c-yazi' x='225' y='49' font-size='13' text-anchor='middle'>fosfat</text><rect class='c-cizgi' x='30' y='58' width='130' height='27' rx='0'/><text class='c-yazi' x='95' y='76' font-size='13' text-anchor='middle'>beyaz düğme</text><rect class='c-cizgi' x='160' y='58' width='130' height='27' rx='0'/><text class='c-yazi' x='225' y='76' font-size='13' text-anchor='middle'>şeker</text><rect class='c-cizgi' x='30' y='85' width='130' height='27' rx='0'/><text class='c-yazi' x='95' y='103' font-size='13' text-anchor='middle'>renkli kâğıt</text><rect class='c-cizgi' x='160' y='85' width='130' height='27' rx='0'/><text class='c-yazi' x='225' y='103' font-size='13' text-anchor='middle'>organik baz</text></svg>"
+    },
+    {
+     "yaz": "Harfleri yazarak başla.",
+     "satir": [
+      "A = 3, o hâlde T = 3",
+      "3 + 3 = 6",
+      "kalan 10 − 6 = 4",
+      "G ile C eşit: 4 ÷ 2 = 2"
+     ]
+    },
+    {
+     "yaz": "Selin’e kaç pembe düğme gerekir?",
+     "satir": [
+      "pembe düğme fosfat demek",
+      "nükleotit sayısı 10",
+      "fosfat da 10: 10 pembe düğme"
+     ]
+    }
+   ],
+   "soru": {
+    "kok": "16 nükleotitlik modelde 5 timin var. Kaç sitozin vardır?",
+    "sik": [
+     "3",
+     "5",
+     "6"
+    ],
+    "dogru": 0,
+    "neden": [
+     null,
+     "5, timin ve adeninin sayısıdır. Kalanı bul, ikiye böl.",
+     "6, sitozin ve guaninin toplamıdır. İkisi eşit."
+    ],
+    "evet": "Evet: 16 − 10 = 6, 6 ÷ 2 = 3."
+   },
+   "yine": [
+    {
+     "yaz": "Dört kutu çiz, sırayla doldur.",
+     "satir": [
+      "T = 5, eşi A = 5",
+      "ikisi 10 eder",
+      "16’dan 10 çıkar: 6",
+      "6’yı G ve C paylaşır"
+     ]
+    }
+   ],
+   "soru2": {
+    "kok": "Bir modelde 14 nükleotit var. Kaç şeker parçası kullanılmıştır?",
+    "sik": [
+     "7",
+     "14",
+     "28"
+    ],
+    "dogru": 1,
+    "neden": [
+     "7, bir zincirdeki sayı. İki zincirin toplamı soruluyor.",
+     null,
+     "Her nükleotitte iki değil, bir şeker var."
+    ],
+    "evet": "Evet: her nükleotitte bir şeker."
+   }
+  },
+  {
+   "bolum": "Sınavdaki gibi",
+   "baslik": "Soruya nereden başlarım?",
+   "adim": [
+    {
+     "yaz": "DNA sorusu görünce önce kendine şunu sor: **Soru neyi istiyor?** Dört tür var.",
+     "sekil": "<svg viewBox='0 0 320 188'><rect class='c-dolu' x='15' y='4' width='120' height='27' rx='0'/><text class='c-yazi' x='75' y='22' font-size='13' text-anchor='middle'>Soruda ne var?</text><rect class='c-dolu' x='135' y='4' width='170' height='27' rx='0'/><text class='c-yazi' x='220' y='22' font-size='13' text-anchor='middle'>Ne yaparsın?</text><rect class='c-cizgi' x='15' y='31' width='120' height='42' rx='0'/><text class='c-yazi' x='75' y='56.5' font-size='13' text-anchor='middle'>yapılar</text><rect class='c-cizgi' x='135' y='31' width='170' height='42' rx='0'/><text class='c-yazi' x='220' y='49' font-size='13' text-anchor='middle'>“hangisi hangisinin</text><text class='c-yazi' x='220' y='64' font-size='13' text-anchor='middle'>içinde” diye sor</text><rect class='c-cizgi' x='15' y='73' width='120' height='27' rx='0'/><text class='c-yazi' x='75' y='91' font-size='13' text-anchor='middle'>harfler</text><rect class='c-cizgi' x='135' y='73' width='170' height='27' rx='0'/><text class='c-yazi' x='220' y='91' font-size='13' text-anchor='middle'>A ile T, G ile C yaz</text><rect class='c-cizgi' x='15' y='100' width='120' height='42' rx='0'/><text class='c-yazi' x='75' y='125.5' font-size='13' text-anchor='middle'>sayılar</text><rect class='c-cizgi' x='135' y='100' width='170' height='42' rx='0'/><text class='c-yazi' x='220' y='118' font-size='13' text-anchor='middle'>eşleri eşitle,</text><text class='c-yazi' x='220' y='133' font-size='13' text-anchor='middle'>kalanı ikiye böl</text><rect class='c-cizgi' x='15' y='142' width='120' height='42' rx='0'/><text class='c-yazi' x='75' y='167.5' font-size='13' text-anchor='middle'>eşlenme</text><rect class='c-cizgi' x='135' y='142' width='170' height='42' rx='0'/><text class='c-yazi' x='220' y='160' font-size='13' text-anchor='middle'>bir eski, bir yeni</text><text class='c-yazi' x='220' y='175' font-size='13' text-anchor='middle'>zincir çiz</text></svg>"
+    },
+    {
+     "yaz": "Birlikte: “Bir zincir A A G T. Bütün molekülde kaç timin var?”",
+     "satir": [
+      "karşı zincir: T T C A",
+      "üstte timin: 1",
+      "altta timin: 2",
+      "toplam 3"
+     ]
+    },
+    {
+     "yaz": "Tuzak burada: yalnız verilen zinciri sayarsan 1 bulursun. **“Molekülde”** diyorsa iki zinciri de say."
+    },
+    {
+     "yaz": "Bir de şu sözlere dikkat et: “kesinlikle”, “sayısı”, “çeşidi”, “dizilişi”. Çeşit hep dört, sayı ve diziliş değişir."
+    }
+   ],
+   "soru": {
+    "kok": "Bir zinciri G G A T olan DNA’nın tamamında kaç guanin vardır?",
+    "sik": [
+     "3",
+     "4",
+     "2"
+    ],
+    "dogru": 2,
+    "neden": [
+     "Karşı zinciri yaz: C C T A. Orada guanin yok.",
+     "4, guanin ile sitozinin toplamı. Yalnız guanin soruluyor.",
+     null
+    ],
+    "evet": "Evet: üstte 2, altta hiç yok."
+   },
+   "yine": [
+    {
+     "yaz": "Önce karşı zinciri yaz, sonra istenen harfin altını çiz, sonra say.",
+     "sekil": "<svg viewBox='0 0 320 112'><text class='c-yazi' x='160' y='13' font-size='12' text-anchor='middle'>1. zincir</text><line class='c-vurgu' x1='96' y1='21' x2='224' y2='21'/><rect class='c-dolu3' x='98' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='112' y='42.5' font-size='15' text-anchor='middle'>G</text><rect class='c-dolu3' x='130' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='144' y='42.5' font-size='15' text-anchor='middle'>G</text><rect class='c-dolu' x='162' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='176' y='42.5' font-size='15' text-anchor='middle'>A</text><rect class='c-dolu2' x='194' y='24' width='28' height='26' rx='3'/><text class='c-yazi' x='208' y='42.5' font-size='15' text-anchor='middle'>T</text><line class='c-ince' x1='112' y1='50' x2='112' y2='60'/><line class='c-ince' x1='144' y1='50' x2='144' y2='60'/><line class='c-ince' x1='176' y1='50' x2='176' y2='60'/><line class='c-ince' x1='208' y1='50' x2='208' y2='60'/><line class='c-vurgu' x1='96' y1='89' x2='224' y2='89'/><rect class='c-cizgi' x='98' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='112' y='78.5' font-size='15' text-anchor='middle'>C</text><rect class='c-cizgi' x='130' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='144' y='78.5' font-size='15' text-anchor='middle'>C</text><rect class='c-dolu2' x='162' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='176' y='78.5' font-size='15' text-anchor='middle'>T</text><rect class='c-dolu' x='194' y='60' width='28' height='26' rx='3'/><text class='c-yazi' x='208' y='78.5' font-size='15' text-anchor='middle'>A</text><text class='c-yazi' x='160' y='106' font-size='12' text-anchor='middle'>2. zincir</text></svg>"
+    }
+   ],
+   "soru2": {
+    "kok": "Bir zinciri C A C G olan DNA’nın tamamında kaç guanin vardır?",
+    "sik": [
+     "1",
+     "3",
+     "2"
+    ],
+    "dogru": 1,
+    "neden": [
+     "Yalnız verilen zincir sayılmış. Karşı zinciri de yaz: G T G C.",
+     null,
+     "Karşı zincirdeki iki guanine, üstteki guanini de ekle."
+    ],
+    "evet": "Evet: üstte 1, altta 2."
+   }
+  }
+ ]
+}
