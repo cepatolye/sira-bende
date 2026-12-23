@@ -66,18 +66,18 @@
    "svg": "<svg viewBox='0 0 320 200'><rect class='c-dolu' x='90' y='10' width='140' height='36' rx='8'/><text class='c-yazi' x='160' y='33' font-size='14' text-anchor='middle'>de/da'yı çıkar, oku</text><path class='c-cizgi' d='M130 46 L80 90'/><path class='c-cizgi' d='M190 46 L240 90'/><rect class='c-dolu3' x='10' y='90' width='140' height='36' rx='8'/><text class='c-yazi' x='80' y='113' font-size='14' text-anchor='middle'>Cümle ayakta</text><rect class='c-dolu2' x='170' y='90' width='140' height='36' rx='8'/><text class='c-yazi' x='240' y='113' font-size='14' text-anchor='middle'>Cümle bozuldu</text><path class='c-cizgi' d='M80 126 L80 150'/><path class='c-cizgi' d='M240 126 L240 150'/><text class='c-yazi' x='80' y='168' font-size='15' text-anchor='middle'>AYRI: ben de</text><text class='c-yazi' x='240' y='168' font-size='15' text-anchor='middle'>BİTİŞİK: evde</text></svg>",
    "balon": [
     {
-     "x": 50,
-     "y": 14,
+     "x": 51.3,
+     "y": 25.4,
      "metin": "Tahmin etme, gerçekten çıkarıp oku."
     },
     {
-     "x": 25,
-     "y": 54,
+     "x": 26.3,
+     "y": 65.4,
      "metin": "“Ben geldim.” Cümle duruyor, yalnız “dahi” anlamı gitti."
     },
     {
-     "x": 75,
-     "y": 54,
+     "x": 76.3,
+     "y": 65.4,
      "metin": "“Kitap ev kaldı.” Olmadı, demek ki ek."
     }
    ]
@@ -87,18 +87,18 @@
    "svg": "<svg viewBox='0 0 320 180'><rect class='c-dolu3' x='10' y='40' width='130' height='70' rx='10'/><rect class='c-dolu2' x='180' y='40' width='130' height='70' rx='10'/><text class='c-yazi' x='75' y='28' font-size='14' text-anchor='middle'>meyve</text><text class='c-yazi' x='245' y='28' font-size='14' text-anchor='middle'>sebze</text><text class='c-yazi' x='75' y='80' font-size='16' text-anchor='middle'>elma , armut</text><text class='c-yazi' x='245' y='80' font-size='16' text-anchor='middle'>biber , soğan</text><line class='c-vurgu' x1='160' y1='35' x2='160' y2='115'/><text class='c-yazi' x='160' y='138' font-size='16' text-anchor='middle'>;</text><text class='c-yazi' x='160' y='164' font-size='13' text-anchor='middle'>Virgül grubun içinde, noktalı virgül arada.</text></svg>",
    "balon": [
     {
-     "x": 23,
-     "y": 44,
+     "x": 24,
+     "y": 54.5,
      "metin": "Virgül aynı sepettekileri ayırır."
     },
     {
-     "x": 50,
+     "x": 55.4,
      "y": 72,
      "metin": "Noktalı virgül iki sepeti birbirinden ayırır."
     },
     {
-     "x": 77,
-     "y": 44,
+     "x": 78,
+     "y": 54.5,
      "metin": "Bu sepetin içinde yine virgül var."
     }
    ]
@@ -840,7 +840,7 @@
    "id": "yazim-20",
    "rol": "kanit7",
    "basamak": 3,
-   "metin": "Hasat bitince Derin'in ailesi, şehirdeki doktorlarına bir kutu elma göndermeye karar verdi. Kutuyu babası bantladı, etiketi Derin yazdı:\n“Alıcı: Dr. Sema Yıldız\nAdres: Çınar Mah. Gül Sok. Kayseri\nİçerik: 5 kg. elma”\nKargo görevlisi etikete baktı, gülümsedi: “Yazın çok okunaklı. Yalnız kısaltmalardan birinin sonuna nokta konmaz.” dedi. Derin fazla noktayı sildi, kutu akşam kamyonuyla yola çıktı.",
+   "metin": "Hasat bitince Derin'in ailesi, şehirdeki doktorlarına bir kutu elma göndermeye karar verdi. Kutuyu babası bantladı, etiketi Derin yazdı:\n“Alıcı: Dr. Sema Yıldız\nAdres: Çınar Mah. Gül Sok. Kayseri\nİçerik: 5 kg. elma”\nKargo görevlisi etikete baktı, gülümsedi: “Yazın çok okunaklı. Yalnız kısaltmalardan birinin sonuna nokta konmaz.” dedi. Derin fazla noktayı dikkatle sildi, etiketi kutunun üstüne yapıştırdı. Kutu akşam kamyonuyla yola çıktı.",
    "kok": "Derin hangi kısaltmanın noktasını silmiştir?",
    "sik": [
     "kg.",
@@ -857,7 +857,7 @@
    ],
    "ipucu": [
     "Kısaltmalardan biri ötekiler gibi unvan ya da adres sözü değil.",
-    "cm, km, lt gibi ölçü kısaltmalarını düşün. Sonlarında nokta var mı?"
+    "cm, km, g gibi ölçü kısaltmalarını düşün. Sonlarında nokta var mı?"
    ],
    "cozum": [
     "Dr., Mah. ve Sok. noktayla yazılan kısaltmalardır.",
@@ -904,16 +904,16 @@
    "kok": "Numaralanmış yerlerin hangisine, virgülle ayrılmış iki grubu birbirinden ayırmak için noktalı virgül getirilmelidir?",
    "sik": [
     "1",
+    "2",
     "3",
-    "4",
-    "2"
+    "4"
    ],
-   "dogru": 3,
+   "dogru": 1,
    "tuzak": [
     "Burada iki kısa yargı ayrılıyor (gelir, kurar) ve içlerinde virgül yok; virgül yeter.",
+    null,
     "“Kızım” seslenme sözüdür; ardından virgül gelir.",
-    "Art arda gelen işler ayrılıyor (yonttu, zımparaladı, sildi); virgül gelir.",
-    null
+    "Art arda gelen işler ayrılıyor (yonttu, zımparaladı, sildi); virgül gelir."
    ],
    "ipucu": [
     "Noktalı virgülün iki yanında da virgüllü bir sıralama olmalı.",
@@ -934,16 +934,16 @@
    "kok": "Aşağıdaki cümlelerin hangisinde yazım yanlışı yoktur?",
    "sik": [
     "Kimse gelmedi, belkide saati unuttular.",
-    "Söz verdiğin gibi bizi bekledin mi?",
     "Akşama yağmur yağacakmış, öylemi?",
-    "Annem bizi bir kaç kez aradı."
+    "Annem bizi bir kaç kez aradı.",
+    "Söz verdiğin gibi bizi bekledin mi?"
    ],
-   "dogru": 1,
+   "dogru": 3,
    "tuzak": [
     "“De” burada bağlaçtır, ayrı yazılır: “belki de”.",
-    null,
     "Soru eki ayrı yazılır: “öyle mi”.",
-    "“Birkaç” bitişik yazılır."
+    "“Birkaç” bitişik yazılır.",
+    null
    ],
    "ipucu": [
     "Her cümlede de, mi ve “bir” ile başlayan sözlere bak.",
@@ -961,18 +961,18 @@
    "id": "yazim-24",
    "rol": "kanit21",
    "basamak": 3,
-   "metin": "Yaz kampının sorumlusu telefonda hızlı hızlı konuşuyordu. Lina da söylenenleri küçük bir kâğıda not edecekti. Sorumlu iki bilgi verdi: Birincisi, öteki çocuklarla birlikte Can dahi çadırda uyuyacaktı. İkincisi, gece kullanılacak feneri Can taşıyacaktı, yani fener onun yanında duracaktı. Lina bu iki bilgiyi tek cümleye sığdırdı. Notu okuyan herkes kimin nerede uyuyacağını ve fenerin kimde olduğunu doğru anladı.",
+   "metin": "Yaz kampının sorumlusu telefonda hızlı hızlı konuşuyordu. Lina da söylenenleri küçük bir kâğıda not edecekti. Sorumlu iki bilgi verdi: Birincisi, öteki çocuklarla birlikte Can dahi çadırda uyuyacaktı. İkincisi, gece kullanılacak feneri Can taşıyacaktı, yani fener onun yanında duracaktı. Lina bu iki bilgiyi kısa, tek bir cümleye sığdırdı. Notu okuyan herkes kimin nerede uyuyacağını ve fenerin kimde olduğunu bir bakışta doğru anladı.",
    "kok": "Lina'nın kâğıda yazdığı, yazımı doğru cümle hangisidir?",
    "sik": [
-    "Can da çadırda uyuyacak, fener Can'da duracak.",
     "Can'da çadırda uyuyacak, fener Can'da duracak.",
+    "Can da çadırda uyuyacak, fener Can'da duracak.",
     "Can da çadırda uyuyacak, fener Can da duracak.",
     "Can'da çadırda uyuyacak, fener Can da duracak."
    ],
-   "dogru": 0,
+   "dogru": 1,
    "tuzak": [
-    null,
     "Birinci “da” “dahi” anlamında; kesmeyle değil, ayrı yazılmalı.",
+    null,
     "Fenerin bulunduğu yer Can'dır; bu -da ektir, ayrı yazılmaz.",
     "İkisi yer değiştirmiş: bağlaç ek gibi, ek bağlaç gibi yazılmış."
    ],
@@ -1024,16 +1024,16 @@
    "metin": "Bir bilgisayar oyununda oyuncu, dört kapıdan geçerek yaylaya ulaşmaya çalışıyor. Her kapıda bir cümle yazılı. Oyunun kuralı şu: Cümlede yazım yanlışı yoksa sağa, yazım yanlışı varsa sola dönülür. Yanlış yöne sapan oyuncu ormanda kaybolur ve başa döner.\n\nKapılardaki cümleler sırasıyla şöyledir:\n1. kapı: Yaylaya çıkan yol bu yıl da erken kapanmıştı.\n2. kapı: Bizi karşılayan çocuk, Ayşe'lerin komşusuydu.\n3. kapı: Manzara öyle güzeldi ki sözcükler yetmedi.\n4. kapı: Dönüşte herkez birbirine yardım etti.\n\nToprak bu oyunu üç kez oynadı. İlk denemesinde ikinci kapıda, sonraki denemesinde üçüncü kapıda yanıldı. Üçüncü oyunda acele etmedi. Her cümleyi önce bir kez baştan sona okudu, sonra ekleri ve bağlaçları tek tek yokladı. En sonunda da sözcüklerin harflerine baktı. Bu kez dört kapıyı da geçti ve oyunu tamamladı.",
    "kok": "Toprak üçüncü oyunda kapılardan sırasıyla hangi yönlere dönmüştür?",
    "sik": [
+    "sağ – sol – sağ – sol",
     "sağ – sağ – sağ – sol",
     "sol – sol – sağ – sol",
-    "sağ – sol – sağ – sol",
     "sağ – sol – sol – sol"
    ],
-   "dogru": 2,
+   "dogru": 0,
    "tuzak": [
+    null,
     "İkinci kapıda “Ayşe'lerin” doğru sayılmış. Özel ada gelen çokluk eki kesmeyle ayrılmaz: “Ayşelerin”.",
     "Birinci kapıda “bu yıl da” yanlış sanılmış. “Bu yıl dahi” anlamı var, ayrı yazım doğru.",
-    null,
     "Üçüncü kapıda “ki” yanlış sanılmış. İki yargıyı bağlıyor, ayrı yazım doğru."
    ],
    "ipucu": [
@@ -1052,19 +1052,19 @@
    "id": "yazim-27",
    "rol": "kanit21",
    "basamak": 4,
-   "metin": "Göl kıyısındaki ilçemizde 3. Kitap Şenliği dün başladı. Sahil yolu sabahın erken saatlerinde araçlara kapatıldı, yolun iki yanına yirmi stant kuruldu. Stantlarda her yaşa uygun kitaplar vardı: çizgi romanlar, masallar, gezi yazıları, şiirler. İlçeler arasında çalışan Van-Erciş otobüsü bile durağını şenlik alanına taşımıştı. Açılış konuşmasını, ilk kitabını bu ilçede yazan bir şair yaptı. Şair söze şöyle başladı: “Yazmak, beklemeyi öğrenmektir.” Alanda bir an sessizlik oldu, ardından alkış koptu. Öğleden sonra çocuklar kendi yazdıkları öyküleri okudu. En küçük yazar yedi yaşındaki Poyraz'dı. Poyraz, elinde buruşuk bir kâğıtla, sandalyenin üstüne çıkarak bir balığın hikâyesini anlattı. Akşam rüzgâr çıkınca stantlar toplandı ama kimse eve dönmek istemedi. Şenlik iki gün daha sürecek, son gün en çok beğenilen öykü seçilecek. Seçilen öykü gelecek yılın afişinde yer alacak.",
+   "metin": "Göl kıyısındaki ilçemizde 3. Kitap Şenliği dün başladı. Sahil yolu sabahın erken saatlerinde araçlara kapatıldı, yolun iki yanına yirmi stant kuruldu. Stantlarda her yaşa uygun kitaplar vardı: çizgi romanlar, masallar, gezi yazıları, şiirler. Göl boyunca çalışan Van-Erciş otobüsü bile durağını şenlik alanına taşımıştı. Açılış konuşmasını, ilk kitabını bu ilçede yazan bir şair yaptı. Şair söze şöyle başladı: “Yazmak, beklemeyi öğrenmektir.” Alanda bir an sessizlik oldu, ardından alkış koptu. Öğleden sonra çocuklar kendi yazdıkları öyküleri okudu. En küçük yazar yedi yaşındaki Poyraz'dı. Poyraz, elinde buruşuk bir kâğıtla, sandalyenin üstüne çıkarak bir balığın hikâyesini anlattı. Akşam rüzgâr çıkınca stantlar toplandı ama kimse eve dönmek istemedi. Şenlik iki gün daha sürecek, son gün en çok beğenilen öykü seçilecek. Seçilen öykü gelecek yılın afişinde yer alacak.",
    "kok": "Bu metinde aşağıdaki noktalama kullanımlarından hangisinin örneği yoktur?",
    "sik": [
     "Noktanın sıra bildirmesi",
-    "Kısa çizginin ara sözü ayırması",
     "İki noktanın ardından örneklerin sıralanması",
+    "Kısa çizginin ara sözü ayırması",
     "Tırnağın bir kişinin sözünü aynen göstermesi"
    ],
-   "dogru": 1,
+   "dogru": 2,
    "tuzak": [
     "Metinde örneği var: “3. Kitap Şenliği”, yani üçüncü.",
-    null,
     "Metinde örneği var: “kitaplar vardı: çizgi romanlar, masallar…”",
+    null,
     "Metinde örneği var: “Yazmak, beklemeyi öğrenmektir.”"
    ],
    "ipucu": [

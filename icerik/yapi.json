@@ -1,0 +1,1118 @@
+{
+ "id": "yapi",
+ "ders": "turkce",
+ "ad": "Paragrafta yapı ve anlatım",
+ "soz": "Cümlelerin birbirine nasıl bağlandığını görecek; yabancı cümleyi bulacak, sırayı kuracak, boşluğu tamamlayacak ve anlatım yollarını ayırt edeceksin.",
+ "nerede": "Bir ödevi, dilekçeyi ya da mesajı karşındaki anlasın diye düzenli yazmana yarar. Karışık bir tarifi sıraya koyarken de aynı işi yaparsın.",
+ "onkosul": [
+  "ana-dusunce"
+ ],
+ "temel": [
+  {
+   "baslik": "Cümleleri bağlayan sözler",
+   "metin": "“Çünkü” neden getirir. “Bu yüzden, böylece” sonuç getirir. “Oysa, ama, ise” karşıya geçirir. “Örneğin, sözgelimi” örnek açar. Bu sözler, cümlenin hangi cümleye tutunduğunu gösterir.",
+   "ornek": "“Yol buzluydu. Bu yüzden yavaş yürüdük.” → İkinci cümle birinciye tutunuyor."
+  },
+  {
+   "baslik": "Geriye bakan sözcükler",
+   "metin": "“Bu, onlar, orada, böyle” gibi sözcükler daha önce söylenmiş bir şeyi gösterir. Neyi gösterdiğini bulursan cümlenin yerini de bulursun.",
+   "ornek": "“Bir sandık bulduk. Onu birlikte açtık.” → onu = sandığı"
+  }
+ ],
+ "hap": [
+  {
+   "baslik": "Giriş, gelişme, sonuç",
+   "metin": "Giriş konuyu açar ve kendinden öncesine yaslanmaz. Gelişme neden, örnek, ayrıntı verir. Sonuç toparlar; “kısacası, demek ki” gibi sözlerle başlayabilir.",
+   "ornek": "Giriş olamaz: “Bu nedenle erken çıktık.”",
+   "tuzak": "“Bu, oysa, çünkü” gibi geriye bakan bir sözle başlayan cümleyi paragrafın başına koymak."
+  },
+  {
+   "baslik": "Akışı bozan cümle",
+   "metin": "Bütün cümleler aynı soruya cevap verir. Biri aynı sözcükleri kullansa da başka bir soruya cevap veriyorsa akışı bozar. Onu çıkar, kalanı oku: Bağ düzeliyorsa doğru bulmuşsundur.",
+   "ornek": "Sütün mayalanışı anlatılırken “Sütün fiyatı arttı.” demek akışı bozar.",
+   "tuzak": "Aynı sözcük geçtiği için cümleyi konuya ait sanmak; sözcüğe değil, cevapladığı soruya bak."
+  },
+  {
+   "baslik": "Paragrafı ikiye bölme",
+   "metin": "Her cümlenin yanına neyden söz ettiğini yaz. Notun değiştiği ilk cümle ikinci paragrafı başlatır. Konu aynı kalabilir ama bakılan yön değişir.",
+   "ornek": "arı · arı · arı | bal · bal → Bölünme, bal notunun ilk yazıldığı cümlede.",
+   "tuzak": "Yeni bölümün örneğini başlangıç sanmak; bölümü açan cümle çoğu kez örneğin bir öncesindedir."
+  },
+  {
+   "baslik": "Sıralama ve boşluk",
+   "metin": "Sıralamada geriye bakmayan cümleyle başla, “bu, çünkü, sonunda” sözlerini tutundukları cümleye bağla. Boşlukta ise iki yana bak: Gelen cümle öncekine de sonrakine de bağlanmalıdır.",
+   "ornek": "“Bir kuyu kazdılar. ---- Kova ipe bağlandı.” → araya: “Su göründü.”",
+   "tuzak": "Yalnızca boşluktan önceki cümleyi okuyup karar vermek; cevabı çoğu kez sonraki cümle belirler."
+  },
+  {
+   "baslik": "Dört anlatım biçimi",
+   "metin": "Olay akıyorsa öyküleme. Sözcüklerle resim çiziliyorsa betimleme. Bilgi veriliyorsa açıklama. Bir görüşe karşı çıkılıp başka bir görüş savunuluyorsa tartışma.",
+   "ornek": "“Kapı açıldı, içeri girdi.” → öyküleme · “Kapı mavi, boyası dökük.” → betimleme",
+   "tuzak": "Tek bir sıfatı görüp betimleme demek; metnin bütününde hangisinin ağır bastığına bak."
+  },
+  {
+   "baslik": "Düşünceyi geliştirme yolları",
+   "metin": "Nedir? → tanımlama. Farkı, benzerliği ne? → karşılaştırma. Sözgelimi → örneklendirme. Bilen biri ne demiş? → tanık gösterme. Kaç, yüzde kaç? → sayısal veri. Neye benziyor? → benzetme.",
+   "ornek": "“Kar, köyün üstünde yorgan gibiydi.” → benzetme",
+   "tuzak": "Tırnak görünce hemen tanık gösterme demek; söz, konuyu bilen birine ait olmalı ve düşünceyi desteklemelidir."
+  }
+ ],
+ "gorsel": [
+  {
+   "baslik": "Paragraf bir trendir",
+   "svg": "<svg viewBox='0 0 320 200'><rect class='c-dolu2' x='14' y='60' width='76' height='50' rx='8'/><rect class='c-dolu' x='102' y='60' width='56' height='50'/><rect class='c-dolu' x='170' y='60' width='56' height='50'/><rect class='c-dolu3' x='238' y='60' width='68' height='50' rx='8'/><text class='c-yazi' x='52' y='90' font-size='14' text-anchor='middle'>GİRİŞ</text><text class='c-yazi' x='130' y='90' font-size='13' text-anchor='middle'>neden</text><text class='c-yazi' x='198' y='90' font-size='13' text-anchor='middle'>örnek</text><text class='c-yazi' x='272' y='90' font-size='13' text-anchor='middle'>SONUÇ</text><line class='c-cizgi' x1='90' y1='96' x2='102' y2='96'/><line class='c-cizgi' x1='158' y1='96' x2='170' y2='96'/><line class='c-cizgi' x1='226' y1='96' x2='238' y2='96'/><circle class='c-cizgi' cx='34' cy='117' r='7'/><circle class='c-cizgi' cx='70' cy='117' r='7'/><circle class='c-cizgi' cx='130' cy='117' r='7'/><circle class='c-cizgi' cx='198' cy='117' r='7'/><circle class='c-cizgi' cx='272' cy='117' r='7'/><line class='c-cizgi' x1='8' y1='124' x2='312' y2='124'/><text class='c-yazi' x='164' y='48' font-size='13' text-anchor='middle'>GELİŞME</text><rect class='c-ince' x='126' y='146' width='76' height='32'/><text class='c-yazi' x='164' y='167' font-size='13' text-anchor='middle'>başka yol</text><line class='c-ince' x1='90' y1='186' x2='238' y2='186'/></svg>",
+   "balon": [
+    {
+     "x": 14.8,
+     "y": 31.6,
+     "metin": "Önde giriş var: Kimseye yaslanmadan konuyu açar."
+    },
+    {
+     "x": 51,
+     "y": 42,
+     "metin": "Gelişme vagonları bağlaçlarla birbirine tutunur."
+    },
+    {
+     "x": 83.8,
+     "y": 31.6,
+     "metin": "Sonuç, yolculuğu toparlar."
+    },
+    {
+     "x": 52.2,
+     "y": 92.4,
+     "metin": "Akışı bozan cümle başka raydadır; treni çekemez."
+    }
+   ]
+  },
+  {
+   "baslik": "Dört anlatım biçimi",
+   "svg": "<svg viewBox='0 0 320 200'><rect class='c-dolu' x='10' y='10' width='145' height='85' rx='8'/><rect class='c-dolu3' x='165' y='10' width='145' height='85' rx='8'/><rect class='c-dolu2' x='10' y='105' width='145' height='85' rx='8'/><rect class='c-cizgi' x='165' y='105' width='145' height='85' rx='8'/><text class='c-yazi' x='82' y='32' font-size='14' text-anchor='middle'>Öyküleme</text><rect class='c-cizgi' x='26' y='48' width='26' height='26'/><rect class='c-cizgi' x='70' y='48' width='26' height='26'/><rect class='c-cizgi' x='114' y='48' width='26' height='26'/><line class='c-cizgi' x1='54' y1='61' x2='68' y2='61'/><line class='c-cizgi' x1='98' y1='61' x2='112' y2='61'/><text class='c-yazi' x='237' y='32' font-size='14' text-anchor='middle'>Betimleme</text><rect class='c-cizgi' x='202' y='42' width='70' height='42'/><polyline class='c-cizgi' points='204,82 222,60 236,74 250,56 270,82'/><circle class='c-cizgi' cx='262' cy='52' r='5'/><text class='c-yazi' x='82' y='127' font-size='14' text-anchor='middle'>Açıklama</text><line class='c-cizgi' x1='44' y1='144' x2='120' y2='144'/><line class='c-cizgi' x1='44' y1='158' x2='120' y2='158'/><line class='c-cizgi' x1='44' y1='172' x2='92' y2='172'/><text class='c-yazi' x='237' y='127' font-size='14' text-anchor='middle'>Tartışma</text><rect class='c-cizgi' x='182' y='138' width='48' height='24' rx='8'/><rect class='c-cizgi' x='244' y='154' width='48' height='24' rx='8'/><text class='c-yazi' x='206' y='155' font-size='12' text-anchor='middle'>evet</text><text class='c-yazi' x='268' y='171' font-size='12' text-anchor='middle'>hayır</text></svg>",
+   "balon": [
+    {
+     "x": 26,
+     "y": 30,
+     "metin": "Kareler ilerliyor: Sonra ne oldu?"
+    },
+    {
+     "x": 74,
+     "y": 31,
+     "metin": "Tek resim duruyor: Nasıl görünüyor?"
+    },
+    {
+     "x": 26,
+     "y": 79,
+     "metin": "Bilgi satırları: Bu nedir, nasıl olur?"
+    },
+    {
+     "x": 74,
+     "y": 79,
+     "metin": "İki görüş karşı karşıya: Hangisi haklı?"
+    }
+   ]
+  }
+ ],
+ "kagit": [
+  {
+   "soru": "“(I) Bal arısı, topladığı özü kovana taşır. (II) Orada özü petek gözlerine bırakır. (III) Arı kovanları genellikle rüzgâr almayan yerlere konur. (IV) Kanat çırparak içindeki suyu azaltır, öz koyulaşır.” Akışı bozan cümle hangisidir?",
+   "satir": [
+    {
+     "yaz": "I → özü taşır",
+     "balon": "Her cümleye en çok üç sözcüklük not."
+    },
+    {
+     "yaz": "II → özü bırakır (orada = kovan)",
+     "balon": "“Orada” birinci cümleye tutunuyor."
+    },
+    {
+     "yaz": "III → kovanın yeri ?",
+     "balon": "Bu, insanın işi; özün yolculuğu değil."
+    },
+    {
+     "yaz": "IV → suyu azaltır, öz koyulaşır",
+     "balon": "Yine öz anlatılıyor."
+    },
+    {
+     "yaz": "Deneme: I – II – IV oku → bağ düzgün",
+     "balon": "Çıkarınca metin aksamıyorsa cevap odur."
+    }
+   ],
+   "sonuc": "III. cümle akışı bozar."
+  },
+  {
+   "soru": "“(I) Ardından hamuru ince ince açtı. (II) Annem önce unu eleyip bir çukur açtı. (III) Açılan yufkalar sacın üstünde birkaç dakikada pişti. (IV) Çukura su ve tuz koyup hamuru yoğurdu.” Doğru sıra nedir?",
+   "satir": [
+    {
+     "yaz": "Geriye bakan sözleri çiz: __ardından__, __açılan yufkalar__, __çukura__",
+     "balon": "Bu cümleler tek başına başlayamaz."
+    },
+    {
+     "yaz": "Baş: II (“önce” var, un eleniyor)",
+     "balon": "Geriye bakmayan cümle başa gelir."
+    },
+    {
+     "yaz": "II → IV (çukur → çukura)",
+     "balon": "Aynı sözcük iki cümleyi bağlıyor."
+    },
+    {
+     "yaz": "IV → I (yoğurdu → ardından açtı)",
+     "balon": "Yoğrulmadan hamur açılmaz."
+    },
+    {
+     "yaz": "I → III (açtı → açılan yufkalar)",
+     "balon": "Son halka pişirme."
+    }
+   ],
+   "sonuc": "II – IV – I – III"
+  },
+  {
+   "soru": "Uzun bir parçayı ikiye böleceksin: “(I) Bizim sokakta en eski ağaç, fırının önündeki dut ağacıdır. (II) Gövdesini iki çocuk el ele verse saramaz. (III) Dalları karşı balkona kadar uzanır. (IV) Dut toplamak ise ayrı bir iştir. (V) Önce ağacın altına temiz bir örtü serilir. (VI) Sonra biri dala çıkar, ötekiler örtünün ucundan tutar.” İkinci paragraf nereden başlar?",
+   "satir": [
+    {
+     "yaz": "I → ağaç · II → gövde · III → dallar",
+     "balon": "Üçü de ağacın görünüşü."
+    },
+    {
+     "yaz": "IV → dut toplama işi",
+     "balon": "Not değişti, buraya yıldız koy."
+    },
+    {
+     "yaz": "V → örtü · VI → dala çıkma",
+     "balon": "İkisi de toplamanın adımları."
+    },
+    {
+     "yaz": "Çizgi: I II III | IV V VI",
+     "balon": "Çizgiyi notun değiştiği yere çek."
+    },
+    {
+     "yaz": "Denetle: “ayrı bir iştir” yeni kapı açıyor mu? Evet.",
+     "balon": "İlk cümle, bölümünü duyurmalı."
+    }
+   ],
+   "sonuc": "İkinci paragraf IV. cümleyle başlar."
+  }
+ ],
+ "sorular": [
+  {
+   "id": "yapi-01",
+   "rol": "yoklama",
+   "basamak": 1,
+   "metin": "Vadinin dibinde ince, gümüş rengi bir dere kıvrılıyordu. İki yanında sararmış kavaklar, onların ardında mor gölgeli tepeler vardı. Taş köprünün üstünü yumuşak bir yosun kaplamıştı.",
+   "kok": "Bu parçanın anlatımında aşağıdaki anlatım biçimlerinden hangisi ağır basmaktadır?",
+   "sik": [
+    "Betimleme",
+    "Öyküleme",
+    "Açıklama",
+    "Tartışma"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Öykülemede olaylar birbirini izler; burada kimse bir şey yapmıyor, yalnızca görünüm var.",
+    "Açıklamada amaç bilgi vermektir; burada amaç yeri gözde canlandırmak.",
+    "Tartışmada bir görüşe karşı çıkılır; metinde görüş yok."
+   ],
+   "ipucu": [
+    "Gözünü kapat: Zihninde bir film mi oynuyor, yoksa bir resim mi duruyor?",
+    "İnce, gümüş rengi, sararmış, mor, yumuşak… Bu sözcükler ne işe yarıyor?"
+   ],
+   "cozum": [
+    "Metin bir yerin görünümünü veriyor: dere, kavaklar, tepeler, köprü.",
+    "Renk ve biçim bildiren niteleyici sözler çok.",
+    "Olay akışı yok; sözcüklerle resim çiziliyor."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "yapi-02",
+   "rol": "yoklama",
+   "basamak": 1,
+   "metin": "(I) Kirpiler tehlike sezince top gibi kıvrılır. (II) Sırtlarındaki dikenler dışa doğru dikilir. (III) Kirpiler böcekleri çoğunlukla geceleri arar. (IV) Böylece saldıran hayvan onlara kolayca yaklaşamaz.",
+   "kok": "Numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
+   "sik": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Konuyu bu cümle başlatıyor: tehlike anında kıvrılma.",
+    "Kıvrılmanın devamını anlatıyor: Dikenler dışa çıkıyor.",
+    null,
+    "“Böylece” sözü dikenlerin dikilmesine bağlanıyor; savunmanın sonucunu veriyor."
+   ],
+   "ipucu": [
+    "Üç cümle aynı soruya cevap veriyor: Kirpi kendini nasıl korur?",
+    "“Böylece” sözünü tek tek önceki cümlelere bağlamayı dene."
+   ],
+   "cozum": [
+    "Ortak konu: kirpinin savunması.",
+    "Kıvrılma → dikenlerin dikilmesi → düşmanın yaklaşamaması.",
+    "Böcek arama, beslenmeyle ilgilidir; savunma zincirini koparır."
+   ],
+   "sure": 45
+  },
+  {
+   "id": "yapi-03",
+   "rol": "yoklama",
+   "basamak": 2,
+   "metin": "Bazı göçmen kuşlar uzun yolculuklarda “V” biçiminde uçar. Öndeki kuşun kanadı havayı yararken arkadakine destek olan bir akım oluşturur. Arkadakiler bu sayede daha az yorulur. En öndeki kuş yorulduğunda ise ----.",
+   "kok": "Bu parçanın sonundaki boşluğa aşağıdakilerden hangisi getirilmelidir?",
+   "sik": [
+    "hava akımı arkadaki kuşları daha çok yorar",
+    "göç yolculuğu her yıl aynı ayda başlar",
+    "sürüdeki en küçük kuşlar tüy değiştirir",
+    "yerini arkadakilerden birine bırakır"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Önceki cümleyle çelişiyor: Akım arkadakilere destek oluyor.",
+    "Göçle ilgili ama yorulmanın sonucunu söylemiyor.",
+    "Yorulma ile tüy değiştirme arasında metinde bir bağ yok.",
+    null
+   ],
+   "ipucu": [
+    "Boşluktan önceki söz “yorulduğunda ise”. Cümle bir çözüm bekliyor.",
+    "Arkada uçmak daha az yoruyorsa yorulan kuş nereye geçmek ister?"
+   ],
+   "cozum": [
+    "Önde uçan daha çok yorulur, arkadakiler daha az.",
+    "Boşluk, “yorulunca ne olur?” sorusunun cevabını istiyor.",
+    "Yorulan kuş yerini değiştirirse düzen sürer; metne uyan tamamlama budur."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "yapi-04",
+   "rol": "yoklama",
+   "basamak": 3,
+   "metin": "(I) Sonunda bekleyen parçanın içini oyar, yüzeyini zımparalayıp kullanıma hazır bir kaşık elde eder. (II) Tahta kaşık yapan usta, işe uygun bir ağaç parçası seçmekle başlar. (III) Kabaca ortaya çıkan bu biçimi hemen bitirmeye kalkmaz, bir süre gölgede bekletir. (IV) Seçtiği parçayı balta ve keserle yontup uzaktan kaşığa benzeyecek duruma getirir. (V) Çünkü ağacın içindeki nem yavaş yavaş uçmazsa ince yontulan yerler çatlayabilir.",
+   "kok": "Numaralanmış cümleler anlamlı bir paragraf oluşturacak biçimde nasıl sıralanmalıdır?",
+   "sik": [
+    "II – IV – III – V – I",
+    "II – IV – I – III – V",
+    "IV – II – III – V – I",
+    "II – III – V – IV – I"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Kaşık zımparalanıp bittikten sonra “kabaca ortaya çıkan” biçimden söz edilemez.",
+    "“Seçtiği parçayı” diyebilmek için önce parçanın seçilmesi gerekir.",
+    "“Kabaca ortaya çıkan bu biçim”, yontma işi anlatılmadan söylenemez."
+   ],
+   "ipucu": [
+    "Kendinden önce bir şey söylenmiş gibi duran cümleleri işaretle: “bu biçimi”, “seçtiği parçayı”, “çünkü”, “sonunda”.",
+    "Bu işaretlerden hiçbiri bulunmayan cümle başa gelir. “Çünkü” ise bekletmenin nedenini söylüyor."
+   ],
+   "cozum": [
+    "Başlangıç: Usta parçayı seçer (II).",
+    "“Seçtiği parçayı” yontar (IV).",
+    "“Kabaca ortaya çıkan bu biçimi” bekletir (III).",
+    "“Çünkü” bekletmenin nedenini verir (V).",
+    "“Sonunda” oyar ve zımparalar (I)."
+   ],
+   "sure": 85
+  },
+  {
+   "id": "yapi-05",
+   "rol": "yoklama",
+   "basamak": 4,
+   "metin": "(I) Kasabamızın iki yakasını birleştiren taş köprünün üç kemeri vardır. (II) Ortadaki kemer, kabaran suya yol vermek için ötekilerden daha yüksek yapılmıştır. (III) Kemerleri taşıyan ayakların akıntıya bakan yüzü ise bir gemi burnu gibi sivridir; böylece su, ayağa çarpmadan iki yana ayrılır. (IV) Taşların arasına dökülen harç da yıllar geçtikçe sertleşmiş, yapıyı tek parça hâline getirmiştir. (V) Kasabalı için bu köprü, üstünden geçilip gidilen bir yol olmaktan çok bir buluşma yeridir. (VI) Akşamüstü balık tutanlar korkuluğa dizilir, okuldan çıkan çocuklar kemerlere bakan basamaklarda ödevlerini karşılaştırır. (VII) Uzaktan gelen akrabalar köprünün başında karşılanır, gidenler yine orada uğurlanır. (VIII) Kış geldiğinde herkes birbirine “Köprü buz tutmuş mu?” diye sorar çünkü köprüye çıkılmayan bir gün, kasabalıya eksik gelir.",
+   "kok": "Bu parça iki paragrafa ayrılmak istenirse ikinci paragraf hangi cümleyle başlar?",
+   "sik": [
+    "IV",
+    "V",
+    "VI",
+    "VII"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Harç da köprünün yapısıyla ilgili; “da” sözü onu önceki cümlelere bağlıyor.",
+    null,
+    "Yeni bölümün ilk örneği; ama o bölümü açan cümle bir öncekidir.",
+    "Buluşma örneklerinin devamı; yeni bir konuya geçmiyor."
+   ],
+   "ipucu": [
+    "Her cümlenin yanına “taş” ya da “insan” yaz: Hangisi yapıyı, hangisi yaşamı anlatıyor?",
+    "Notların “taş”tan “insan”a döndüğü ilk cümleyi bul."
+   ],
+   "cozum": [
+    "I, II, III, IV: kemer, ayak, harç; yani köprünün yapısı.",
+    "V: köprünün kasabalı için anlamı; yani yeni bir yön.",
+    "VI, VII, VIII: balıkçılar, çocuklar, akrabalar; beşinci cümlenin örnekleri.",
+    "Yön V. cümlede değişir."
+   ],
+   "sure": 110
+  },
+  {
+   "id": "yapi-06",
+   "rol": "calis",
+   "basamak": 1,
+   "metin": "Murat kapıyı araladı, içeriyi dinledi. Kimse yoktu. Ayakkabılarını eline alıp merdivenden sessizce indi. Tam bahçeye çıkmıştı ki arkasında bir havlama duydu. Olduğu yerde kaldı.",
+   "kok": "Bu parçanın anlatımında aşağıdaki anlatım biçimlerinden hangisi ağır basmaktadır?",
+   "sik": [
+    "Betimleme",
+    "Açıklama",
+    "Tartışma",
+    "Öyküleme"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Betimlemede bir yerin ya da kişinin görünümü çizilir; burada nitelikler değil, hareketler var.",
+    "Metin bir konuda bilgi vermiyor, bir olay anlatıyor.",
+    "Karşı çıkılan ya da savunulan bir görüş yok.",
+    null
+   ],
+   "ipucu": [
+    "Metindeki fiilleri sırayla say: araladı, dinledi, …",
+    "Bu fiiller “Sonra ne oldu?” sorusuna cevap veriyor mu?"
+   ],
+   "cozum": [
+    "Araladı, dinledi, indi, çıktı, duydu: Eylemler art arda geliyor.",
+    "Bir kişi, bir yer ve zaman içinde ilerleyen bir olay var.",
+    "Olayı oluş sırasıyla aktaran anlatım, öykülemedir."
+   ],
+   "sure": 35
+  },
+  {
+   "id": "yapi-07",
+   "rol": "calis",
+   "basamak": 1,
+   "metin": "__Pusula, yönümüzü bulmamıza yarayan bir araçtır.__ İçindeki mıknatıslı iğne serbestçe döner. İğne durduğunda bir ucu yaklaşık olarak kuzeyi gösterir. Yürüyüşe çıkanlar haritayı buna göre çevirir.",
+   "kok": "Altı çizili cümlede düşünceyi geliştirme yollarından hangisi kullanılmıştır?",
+   "sik": [
+    "Tanımlama",
+    "Karşılaştırma",
+    "Tanık gösterme",
+    "Örneklendirme"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Pusula başka bir araçla yan yana konmuyor.",
+    "Bir uzmanın sözü aktarılmıyor.",
+    "Pusulanın örnekleri verilmiyor; ne olduğu söyleniyor."
+   ],
+   "ipucu": [
+    "Altı çizili cümleye hangi soruyu sorarsan cevap verir?",
+    "Cümle “Pusula nedir?” sorusuna cevap veriyorsa ne yapıyor demektir?"
+   ],
+   "cozum": [
+    "Cümle, “Pusula nedir?” sorusunu cevaplıyor.",
+    "Bir varlığın ya da kavramın ne olduğunu söylemek tanımlamadır."
+   ],
+   "sure": 35
+  },
+  {
+   "id": "yapi-08",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Aşağıdakilerden hangisi bir paragrafın ilk cümlesi olmaya en uygundur?",
+   "sik": [
+    "Bu yüzden bardağın ince olanı seçilir.",
+    "Oysa demlik ateşten erken alınmalıydı.",
+    "Onlar da aynı yöntemle kurutulup saklanır.",
+    "Çay, bizde çoğu zaman bir sohbet çağrısıdır."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "“Bu yüzden” sözü, daha önce bir nedenin söylendiğini gösterir.",
+    "“Oysa” sözü, karşısına konacak bir önceki cümle ister.",
+    "“Onlar da” ve “aynı yöntem” sözlerinin neyi gösterdiği belli değil.",
+    null
+   ],
+   "ipucu": [
+    "İlk cümle, öncesinde söz söylenmemiş gibi tek başına durabilmelidir.",
+    "Cümlelerin başındaki sözcüklere bak: Hangileri seni geriye, söylenmemiş bir cümleye gönderiyor?"
+   ],
+   "cozum": [
+    "“Bu yüzden”, “oysa”, “onlar da” sözleri önceki bir cümleye bağlanır.",
+    "Çayı sohbetle birlikte tanıtan cümle ise kimseye yaslanmadan konu açar.",
+    "Devamında bu sohbetler anlatılabilir; giriş cümlesi odur."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "yapi-09",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "Kelebek ile güve, uzaktan bakınca karıştırılabilir. Kelebeklerin çoğu gündüz uçar, güvelerin çoğu ise gece. Kelebek dinlenirken kanatlarını genellikle yukarıda birleştirir, güve ise çoğunlukla yana yayar.",
+   "kok": "Bu parçada düşünceyi geliştirme yollarından hangisi ağır basmaktadır?",
+   "sik": [
+    "Karşılaştırma",
+    "Tanık gösterme",
+    "Sayısal verilerden yararlanma",
+    "Tanımlama"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Metinde kimsenin sözü aktarılmıyor.",
+    "“Çoğu” sözü sayı ya da oran vermez.",
+    "Kelebeğin ya da güvenin ne olduğu söylenmiyor; aralarındaki farklar veriliyor."
+   ],
+   "ipucu": [
+    "Metinde kaç varlık var ve “ise” sözü ne işe yarıyor?",
+    "Uçma zamanı ve kanat duruşu iki varlık için ayrı ayrı verilmiş."
+   ],
+   "cozum": [
+    "Kelebek ve güve aynı ölçülerle yan yana konuyor: uçma zamanı, kanat duruşu.",
+    "“İse” sözü farkı belirginleştiriyor.",
+    "İki varlığın farklarını göstermek karşılaştırmadır."
+   ],
+   "sure": 45
+  },
+  {
+   "id": "yapi-10",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "(I) Uçurtma yapmak için önce hafif ama sağlam çıtalar seçilir. (II) Uçurtma şenliğine çevre köylerden de katılanlar olur. (III) Çıtalar çapraz bağlanır, üzerlerine ince kâğıt gerilir. (IV) En son, dengeyi sağlayacak kuyruk takılır.",
+   "kok": "Numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
+   "sik": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Yapım işinin ilk adımı; konu bununla açılıyor.",
+    null,
+    "Seçilen çıtalarla ne yapıldığını söylüyor; ilk adıma bağlı.",
+    "“En son” sözüyle yapım işini tamamlıyor."
+   ],
+   "ipucu": [
+    "Üç cümle bir tarifin adımları. Adım olmayan hangisi?",
+    "Her cümleyi sırayla çıkarıp kalanları oku. Hangisi çıkınca tarif hiç aksamıyor?"
+   ],
+   "cozum": [
+    "Çıta seçilir → bağlanır, kâğıt gerilir → kuyruk takılır.",
+    "Bu üç cümle uçurtmanın yapılışıdır.",
+    "Şenliğe katılanlar yapılışla ilgili değildir; akış orada kopar."
+   ],
+   "sure": 45
+  },
+  {
+   "id": "yapi-11",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "Zeytinyağı ile su aynı bardağa konduğunda birbirine karışmaz. ---- Bardağı kuvvetlice çalkalasanız bile bir süre sonra iki sıvı yeniden ayrılır.",
+   "kok": "Bu parçadaki boşluğa düşüncenin akışına göre aşağıdakilerden hangisi getirilmelidir?",
+   "sik": [
+    "Zeytinyağı, salatalara güzel bir koku ve tat verir.",
+    "Su, yeterince soğutulduğunda donup buza dönüşür.",
+    "Bu yüzden yeniden çalkalamak hiçbir işe yaramaz.",
+    "Yağ, yukarı çıkıp suyun üstünde bir katman oluşturur."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Zeytinyağı geçiyor ama konu tat değil, karışmama.",
+    "Su geçiyor ama donma, iki sıvının ayrılmasıyla ilgili değil.",
+    "Henüz çalkalamadan söz edilmedi; “yeniden” sözü havada kalır.",
+    null
+   ],
+   "ipucu": [
+    "Boşluğun iki yanını birlikte oku: Önce “karışmaz”, sonra “yeniden ayrılır”.",
+    "Araya, karışmayınca bardakta ne göründüğünü anlatan bir cümle gerekiyor."
+   ],
+   "cozum": [
+    "Önceki cümle: İki sıvı karışmaz.",
+    "Sonraki cümle: Çalkalansa da yeniden ayrılır.",
+    "Arada ayrı duruşun nasıl olduğu anlatılmalı: Yağ üstte toplanır."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "yapi-12",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "(I) Boş bir vadide yüksek sesle bağırdığınızda sesiniz bir süre sonra size geri döner. (II) Bunun nedeni, ses dalgalarının karşıdaki kayalığa çarpıp yansımasıdır. (III) Kayalık ne kadar uzaktaysa yankı da o kadar geç duyulur. (IV) Dağ köylerinde insanlar, eskiden komşularına tepeden seslenerek haber ulaştırırdı. (V) Eşyalı bir odada ise yankı pek duyulmaz çünkü halı, perde ve koltuk gibi yumuşak yüzeyler sesin bir bölümünü emer.",
+   "kok": "Numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
+   "sik": [
+    "II",
+    "III",
+    "IV",
+    "V"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "“Bunun nedeni” sözü ilk cümledeki sesin geri dönmesine bağlı.",
+    "Yansımanın uzaklıkla ilgisini kuruyor; yankıyı açıklamayı sürdürüyor.",
+    null,
+    "“İse” sözüyle vadiyi odayla karşılaştırıyor; konu hâlâ yankı."
+   ],
+   "ipucu": [
+    "Aynı sözcüğün geçmesi yetmez; her cümle “Yankı nasıl oluşur?” sorusuna katkı veriyor mu?",
+    "Ses ve dağ sözcükleri seni yanıltmasın: Bir cümle sesin fiziğini değil, insanların bir alışkanlığını anlatıyor."
+   ],
+   "cozum": [
+    "I: Yankı var. II: nedeni. III: süresi. V: odada neden duyulmadığı.",
+    "Dördü de yankının oluşumunu açıklar.",
+    "IV, insanların haberleşmesini anlatır; yankıdan söz etmez."
+   ],
+   "sure": 75
+  },
+  {
+   "id": "yapi-13",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "(I) Kedimiz Duman, günün büyük bölümünü pencerenin önünde geçirir. (II) Güneş yer değiştirdikçe o da minderini bırakıp ışığın düştüğü yere kayar. (III) Akşam olduğunda ise kitaplığın en üst rafına çıkıp orada uyur. (IV) Kediler, çevrelerini tanımak için bıyıklarından da yararlanır. (V) Bıyıkların dibindeki sinirler, küçük hava hareketlerini bile algılar. (VI) Böylece kedi, loş bir yerde eşyalara çarpmadan yolunu bulabilir.",
+   "kok": "Bu parça iki paragrafa ayrılmak istenirse ikinci paragraf hangi cümleyle başlar?",
+   "sik": [
+    "III",
+    "IV",
+    "V",
+    "VI"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Hâlâ Duman’ın günü anlatılıyor; “ise” gündüzden akşama geçiriyor.",
+    null,
+    "Bıyıkların ayrıntısını veriyor; konu bir önceki cümlede açılmış.",
+    "“Böylece” ile sonucu söylüyor; yeni paragraf böyle başlamaz."
+   ],
+   "ipucu": [
+    "Kimden söz ediliyor: tek bir kediden mi, bütün kedilerden mi?",
+    "Duman’dan kedilere geçilen ilk cümleyi ara."
+   ],
+   "cozum": [
+    "I, II, III: Duman’ın bir günü.",
+    "IV, V, VI: Kedilerin bıyıkları ne işe yarar?",
+    "Konu, IV. cümlede tek kediden bütün kedilere geçer."
+   ],
+   "sure": 70
+  },
+  {
+   "id": "yapi-14",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "“Çizgi roman okumak, okumak sayılmaz.” diyenler var. Bu görüşe katılmıyorum. Çizgi romanda okur yalnızca resme bakmaz; iki kare arasında ne olduğunu kendisi tamamlar. Konuşma balonundaki üç sözcüğü, kahramanın kalkan kaşıyla birlikte yorumlar. Bu, düpedüz anlam kurmaktır. Geçen yıl tek kitap bitirmemiş bir arkadaşım, sevdiği çizgi romanın kahramanını merak edip üç yüz sayfalık bir romana başladı ve bitirdi. Demek ki o kapıdan giren, içeride kalabiliyor.",
+   "kok": "Bu parçanın anlatımıyla ilgili aşağıdakilerden hangisi söylenebilir?",
+   "sik": [
+    "Bir yerin görünümü, renk ve biçim bildiren sözlerle verilmiştir.",
+    "Alanında uzman bir kişinin sözü kanıt olarak kullanılmıştır.",
+    "Bir görüşe karşı çıkılmış, düşünce örnekle desteklenmiştir.",
+    "Bir kavram tanımlanmış, yazarın görüşüne yer verilmemiştir."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Bu betimlemenin özelliği; metinde anlatılan bir yer yok.",
+    "Tırnak içindeki söz bir uzmana ait değil; üstelik yazar ona karşı çıkıyor.",
+    null,
+    "Yazar “katılmıyorum” diyerek görüşünü açıkça söylüyor."
+   ],
+   "ipucu": [
+    "Tırnak içindeki sözden hemen sonra yazar ne diyor?",
+    "Arkadaşın yaşadığı, yazarın hangi düşüncesini güçlendirmek için anlatılmış?"
+   ],
+   "cozum": [
+    "“Katılmıyorum” sözü karşı çıkışı gösterir: Tartışma var.",
+    "Yazar gerekçesini söyler: Okur anlam kurar.",
+    "Arkadaşın romanı bitirmesi, düşünceyi destekleyen örnektir."
+   ],
+   "sure": 85
+  },
+  {
+   "id": "yapi-15",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Sahilde kumdan kale yapanlar bilir: Kuru kum avuçtan akar gider, çok ıslak kum ise çamur gibi çöker. Kaleyi ayakta tutan, ikisinin arasıdır. Az miktarda su, kum tanelerinin arasında incecik köprüler kurar ve taneleri birbirine çeker. Su hiç yoksa köprü kurulmaz; fazlaysa tanelerin arası dolar, çekme gücü kaybolur. ---- Bir bahçıvan fideye az su verdiğinde kök kurur, çok su verdiğinde çürür. Bir öğretmen hiç yardım etmezse öğrenci yolda kalır, her sorunun cevabını söylerse öğrenci kendi başına düşünmeyi öğrenemez. Tuzu unutulan çorba da tuzu kaçan çorba da tabakta kalır. Bu yüzden ustalar çoğu zaman gram söylemez, “kararınca” der. Çünkü kararı bulmak ezberle değil, deneye deneye olur. İlk kalesi yıkılan çocuk da bunu kimse anlatmadan öğrenir: İkinci kalede kovaya daha az su doldurur.",
+   "kok": "Bu parçadaki boşluğa düşüncenin akışına göre aşağıdakilerden hangisi getirilmelidir?",
+   "sik": [
+    "Kumdan kaleler, dalgalar yüzünden uzun süre yaşamaz.",
+    "Bahçe işleri de tıpkı kum gibi yumuşak toprak ister.",
+    "Kum, yapı işlerinde de sıkça kullanılan bir malzemedir.",
+    "Ölçünün belirleyici olduğu tek yer kumsal değildir."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Kumda kalıyor; sonraki bahçıvan, öğretmen ve çorba örneklerine köprü kurmuyor.",
+    "Yalnızca bahçıvan cümlesine bağlanıyor; öğretmeni ve çorbayı açıkta bırakıyor.",
+    "Kumun başka bir özelliğine geçiyor; metin ölçüden söz ediyor.",
+    null
+   ],
+   "ipucu": [
+    "Boşluktan sonraki üç örneği yan yana yaz: bahçıvan, öğretmen, çorba. Ortak yanları ne?",
+    "Gereken cümle hem kumsala geri bakmalı hem de başka alanlardaki “az–çok” dengesine kapı açmalı."
+   ],
+   "cozum": [
+    "Boşluktan önce: Kumda suyun azı da çoğu da kaleyi bozar.",
+    "Boşluktan sonra: Su, yardım ve tuz için de aynı şey geçerlidir.",
+    "Köprü cümle, ölçü düşüncesini kumsaldan başka alanlara taşımalıdır.",
+    "Üç örneği birden kapsayan tek cümle budur."
+   ],
+   "sure": 130
+  },
+  {
+   "id": "yapi-16",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Yarasaların çoğu karanlıkta yolunu kulaklarıyla bulur. Uçarken bizim genellikle duyamayacağımız kadar tiz sesler çıkarır, bu seslerin çevredeki cisimlere çarpıp dönen yankısını dinlerler. Gelen yankı onlar için bir el feneri gibidir: Nereye çevrilirse orası belirir. Yakındaki bir duvarın yankısı çabuk, uzaktaki bir ağacınki daha geç döner. Yarasa, aradaki bu farktan uzaklığı kestirir. Avına yaklaşırken sesini sıklaştırır; boş havada saniyede on kadar ses çıkaran bir yarasa, son anda bu sayıyı yüzün üzerine çıkarabilir. Yankıdan yararlanan yalnızca yarasalar değildir. Sözgelimi gemiler, deniz dibinin derinliğini ölçmek için suya ses gönderip yankısını bekler. Görme engelli bazı kişiler de dilleriyle çıkardıkları kısa tıkırtıların yankısından, önlerinde bir duvar mı yoksa açık bir kapı mı olduğunu anlayabilir. Kısacası yankı, yalnızca vadide eğlenmek için değil, çevreyi tanımak için de işe yarar.",
+   "kok": "Bu parçada düşünceyi geliştirme yollarından hangisine __başvurulmamıştır__?",
+   "sik": [
+    "Tanık gösterme",
+    "Benzetme",
+    "Örneklendirme",
+    "Sayısal verilerden yararlanma"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Var: Yankı, “bir el feneri gibi” denerek benzetiliyor.",
+    "Var: “Sözgelimi” diyerek gemiler, ardından görme engelli kişiler örnek veriliyor.",
+    "Var: Saniyedeki ses sayısı on ve yüzün üzeri olarak veriliyor."
+   ],
+   "ipucu": [
+    "Her yol için bir işaret sözü ara: gibi, sözgelimi, sayı, “… şöyle der”.",
+    "Bu dört işaretten hangisini metinde bulamıyorsun?"
+   ],
+   "cozum": [
+    "“El feneri gibidir”: benzetme.",
+    "“Sözgelimi gemiler…”: örneklendirme.",
+    "“Saniyede on… yüzün üzerine”: sayısal veri.",
+    "Adı ya da alanı belirtilen birinin sözü aktarılmıyor: Tanık gösterme yok."
+   ],
+   "sure": 130
+  },
+  {
+   "id": "yapi-17",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Aralık ayında meyve bahçesine giren biri, burada hayatın bittiğini sanabilir. Dallar çıplaktır, yerdeki otlar sararmış, kuş sesleri seyrelmiştir. **(I)** Elma, kiraz, erik; hepsi aynı gri renge bürünmüştür. **(II)** Kökler, toprak donmadıkça yavaş da olsa çalışmayı sürdürür. Bir avuç toprağın içindeki sayısız küçük canlı, dökülen yaprakları parçalayıp gelecek baharın besinine dönüştürür. **(III)** Dalların ucundaki tomurcuklar da boş değildir; ilkbaharda açacak çiçeklerin taslağı yazdan hazırlanmış, kat kat pulların altına saklanmıştır. **(IV)** Bu tomurcukların çoğu, belli bir süre soğuk görmeden uyanmaz. Yani ağaç için kış, kaybedilmiş bir zaman değil, baharın ön koşuludur. Deneyimli bahçıvanlar bu yüzden çok ılık geçen kışlara pek sevinmez. Bahçeyi kışın gezerken aceleyle “Burada bir şey yok.” dememek gerekir; asıl soru, gözümüzün neyi göremediğidir.",
+   "kok": "“Oysa bu durgunluk yalnızca görünüştedir, toprağın altında iş durmamıştır.” cümlesi numaralanmış yerlerden hangisine getirilmelidir?",
+   "sik": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Buradan sonra gri renkle görünüş anlatılmaya devam ediyor; “oysa” için erken.",
+    null,
+    "Toprağın altındaki işler çoktan anlatılmış; cümle, açması gereken konunun arkasında kalır.",
+    "Burada söz dallardaki tomurcuklarda; toprağın altına dönmek bağı koparır."
+   ],
+   "ipucu": [
+    "Cümlede iki ipucu var: “bu durgunluk” geriye, “toprağın altında” ileriye bakıyor.",
+    "Hangi numaranın önünde dış görünüş bitiyor, arkasında kökler başlıyor?"
+   ],
+   "cozum": [
+    "“Bu durgunluk”tan önce çıplak dallar, sararmış otlar ve gri renk anlatılmış olmalı.",
+    "“Toprağın altında iş” sözünden sonra kökler ve topraktaki canlılar gelmeli.",
+    "Görünüşün bitip köklerin başladığı yer ikinci boşluktur."
+   ],
+   "sure": 140
+  },
+  {
+   "id": "yapi-18",
+   "rol": "kanit7",
+   "basamak": 2,
+   "metin": "Bazı hayvanlar, yaşadıkları yerin rengine ve biçimine benzeyerek saklanır. Sözgelimi çubuk böceği, ince bir dal parçasından zor ayırt edilir. Kum rengindeki çöl tilkisi, kumların üzerinde kolay seçilmez. Dil balığı da deniz dibinin görünümüne bürünür.",
+   "kok": "Bu parçada ilk cümledeki düşünce hangi yolla geliştirilmiştir?",
+   "sik": [
+    "Tanımlama",
+    "Tanık gösterme",
+    "Örneklendirme",
+    "Sayısal verilerden yararlanma"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "İlk cümle bir kavramın adını verip ne olduğunu söylemiyor; ardından hayvanlar sıralanıyor.",
+    "Metinde birinin sözüne yer verilmiyor.",
+    null,
+    "Metinde sayı ya da oran yok."
+   ],
+   "ipucu": [
+    "İlk cümle genel bir yargı. Sonraki üç cümle ne yapıyor?",
+    "“Sözgelimi” yerine hangi sözcüğü koyabilirsin?"
+   ],
+   "cozum": [
+    "İlk cümle genel: Bazı hayvanlar benzeyerek saklanır.",
+    "Sonraki cümleler somut hayvanlar veriyor: çubuk böceği, çöl tilkisi, dil balığı.",
+    "“Sözgelimi” sözü de örnek verildiğini gösterir."
+   ],
+   "sure": 45
+  },
+  {
+   "id": "yapi-19",
+   "rol": "kanit7",
+   "basamak": 2,
+   "metin": "(I) Ertesi sabah örtüyü açtığımızda yoğurt tutmuştu. (II) Ninem sütü kaynattı, sonra parmağını yakmayacak kadar ılıttı. (III) Mayalanan sütün kabını kalın bir örtüye sarıp mutfağın köşesine koydu. (IV) Ilıyan süte bir kaşık maya katıp yavaşça karıştırdı.",
+   "kok": "Numaralanmış cümleler anlamlı bir paragraf oluşturacak biçimde nasıl sıralanmalıdır?",
+   "sik": [
+    "II – III – IV – I",
+    "IV – II – III – I",
+    "II – IV – I – III",
+    "II – IV – III – I"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Örtüye sarılan kap “mayalanan süt” diye anılıyor; maya önce katılmalı.",
+    "“Ilıyan süt” diyebilmek için önce sütün kaynatılıp ılıtılması gerekir.",
+    "Örtünün açılması, sarılmasından önce gelemez.",
+    null
+   ],
+   "ipucu": [
+    "“Ilıyan”, “mayalanan”, “örtüyü açtığımızda” sözleri hangi işten sonra söylenebilir?",
+    "Kaynatma başta, sabah sonda. Aradaki iki işi sırala."
+   ],
+   "cozum": [
+    "Kaynatır ve ılıtır (II).",
+    "“Ilıyan süte” maya katar (IV).",
+    "“Mayalanan sütün” kabını sarar (III).",
+    "“Ertesi sabah” örtü açılır (I)."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "yapi-20",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "---- İnce bir dosya kâğıdını iki kitabın arasına köprü gibi koyun; üzerine bırakacağınız bir silgi onu çökertmeye yetebilir. Aynı kâğıdı yelpaze gibi katlayıp yeniden koyduğunuzda ise birkaç silgiyi taşıyabilir. Kâğıdın cinsi de ağırlığı da değişmemiştir. Değişen, yalnızca yükün kâğıt üzerinde izlediği yoldur; katların her biri yükün bir bölümünü üstlenir. Karton kutuların içindeki dalgalı katman ve çatılardaki oluklu saclar da bu yüzden düz değildir.",
+   "kok": "Bu parçanın başına düşüncenin akışına göre aşağıdakilerden hangisi getirilmelidir?",
+   "sik": [
+    "Bir malzemenin gücü, ona verilen biçimle artabilir.",
+    "Kâğıt, günlük hayatta en çok kullandığımız eşyalardandır.",
+    "Bu nedenle taşıma kutuları çoğunlukla kartondan yapılır.",
+    "Ağır malzemeler, hafif olanlardan her zaman daha sağlamdır."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Kâğıtla başlıyor ama kutu ve çatı örneklerini, dayanıklılığı kapsamıyor.",
+    "“Bu nedenle” sözü önce bir neden söylenmesini ister; ilk cümle olamaz.",
+    "Metin tersini gösteriyor: Ağırlık değişmeden sağlamlık artıyor."
+   ],
+   "ipucu": [
+    "Giriş cümlesi, hem kâğıdı hem kutuyu hem çatıyı kapsayacak genişlikte olmalı.",
+    "Deneyde aynı kalan ne, değişen ne? İlk cümle bu değişeni duyurmalı."
+   ],
+   "cozum": [
+    "Deney: Düz kâğıt çöker, katlanmış kâğıt taşır.",
+    "Cins ve ağırlık aynı, biçim farklı.",
+    "Kutu ve çatı örnekleri de biçimle ilgili.",
+    "Hepsini duyuran genel cümle, gücün biçimle artabildiğini söyler."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "yapi-21",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Sis, sabahın ilk ışığında limanın üzerine pamuk gibi çökmüştü. Islak halatlar kararmış, kayıkların solgun boyaları büsbütün silikleşmişti. Hasan motoru çalıştırdı, ipi çözdü. Tam açılacakken rıhtımdan ince bir ses geldi. Döndü, baktı. Kardeşi, elinde unutulmuş azık torbasıyla koşuyordu. Hasan kayığı yeniden yanaştırdı, torbayı aldı, çocuğun ıslanmış saçını karıştırdı. Sonra gri suyun üzerinde küçülerek gözden kayboldu. Rıhtımın paslı demirlerine dizilmiş beyaz martılar, kıpırdamadan bekliyordu.",
+   "kok": "Bu parçanın anlatımında aşağıdakilerin hangisinden yararlanılmıştır?",
+   "sik": [
+    "Açıklama ve tartışma",
+    "Öyküleme ve betimleme",
+    "Betimleme ve tartışma",
+    "Öyküleme ve açıklama"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Bilgi verme amacı da savunulan bir görüş de yok.",
+    null,
+    "Betimleme var ama karşı çıkılan bir görüş yok.",
+    "Olay var ama metin bir konuyu öğretmek için yazılmamış."
+   ],
+   "ipucu": [
+    "Metni iki renkle işaretle: hareket bildiren cümleler ve görünüm bildiren cümleler.",
+    "“Çalıştırdı, çözdü, yanaştırdı” bir yanda; “solgun, gri, paslı, beyaz” öteki yanda."
+   ],
+   "cozum": [
+    "Hasan’ın yola çıkışı, sesi duyması, torbayı alması: olay, yani öyküleme.",
+    "Sis, kararmış halatlar, paslı demirler: görünüm, yani betimleme.",
+    "Karşı çıkılan görüş ya da öğretilen bir konu yok."
+   ],
+   "sure": 75
+  },
+  {
+   "id": "yapi-22",
+   "rol": "kanit7",
+   "basamak": 4,
+   "metin": "(I) Görme engelli bir izleyici, sinemada konuşmaları duyar ama konuşma olmayan yerlerde ne olduğunu bilemeyebilir. (II) Sesli betimleme, bu boşlukları doldurmak için hazırlanan ek bir anlatımdır. (III) Bir anlatıcı, iki konuşma arasındaki kısa sürede kahramanın yüzündeki değişimi, elindeki mektubu, kapının arkasındaki gölgeyi söyler. (IV) Bunu yaparken kendi yorumunu katmamaya çalışır; “üzgün” demek yerine “başını öne eğdi” der, duyguyu bulmayı izleyiciye bırakır. (V) Film müziği besteleyenler de sahnenin duygusunu güçlendirmek için yönetmenle birlikte çalışır. (VI) Anlatıcıyı en çok zorlayan şey zamandır: Üç saniyelik sessizliğe ancak birkaç sözcük sığar. (VII) Bu yüzden metin defalarca kısaltılır, gereksiz sözler çıkarılır, geriye yalnızca sahneyi anlamak için gereken bilgi kalır. (VIII) Sonunda salonda filmi görenler de dinleyenler de aynı anda gülüp aynı anda susabilir.",
+   "kok": "Numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
+   "sik": [
+    "II",
+    "IV",
+    "V",
+    "VI"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "“Bu boşlukları” sözü ilk cümledeki konuşma olmayan yerlere bağlı; konuyu tanıtıyor.",
+    "“Bunu yaparken” sözü anlatıcının işine bağlı; nasıl yaptığını söylüyor.",
+    null,
+    "Yeni bir yön gibi duruyor ama söz hâlâ anlatıcıda; onun güçlüğünü anlatıyor."
+   ],
+   "ipucu": [
+    "Her cümlenin yanına “Kim ne yapıyor?” notunu düş.",
+    "Notlarında anlatıcının ve anlatım metninin dışında kalan bir meslek var mı?"
+   ],
+   "cozum": [
+    "I–II: İhtiyaç ve sesli betimlemenin tanımı.",
+    "III–IV: Anlatıcı ne söyler, nasıl söyler?",
+    "VI–VII: Anlatıcının zaman güçlüğü ve metnin kısaltılması.",
+    "V, film müziği bestecilerine geçer; çıkarılınca IV ile VI birbirine bağlanır."
+   ],
+   "sure": 130
+  },
+  {
+   "id": "yapi-23",
+   "rol": "kanit21",
+   "basamak": 2,
+   "metin": "Yürüyüşe yeni başlayanlar, çantalarını gereğinden çok doldurur. Deneyimli dağ rehberi Elvan Sarp bu konuda şöyle der: “Çantana korkularını değil, ihtiyaçlarını koy.” Gerçekten de fazla yük, yolu uzatır.",
+   "kok": "Bu parçada düşünceyi geliştirme yollarından hangisi kullanılmıştır?",
+   "sik": [
+    "Tanımlama",
+    "Sayısal verilerden yararlanma",
+    "Örneklendirme",
+    "Tanık gösterme"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Çantanın ya da yürüyüşün ne olduğu söylenmiyor.",
+    "Metinde ölçü ya da oran belirten bir sayı yok.",
+    "Gereksiz eşyalar tek tek örnek verilmiyor; bir kişinin sözü aktarılıyor.",
+    null
+   ],
+   "ipucu": [
+    "Tırnak içindeki söz kime ait ve yazar o kişiyi neden seçmiş?",
+    "Yazar düşüncesini, bu işi bilen birinin sözüyle güçlendiriyor. Bu yolun adı ne?"
+   ],
+   "cozum": [
+    "Elvan Sarp, konuyu bilen bir dağ rehberi olarak tanıtılıyor.",
+    "Sözü tırnak içinde aktarılıyor.",
+    "Yazar “Gerçekten de” diyerek bu sözü kendi düşüncesine destek yapıyor: Tanık gösterme."
+   ],
+   "sure": 45
+  },
+  {
+   "id": "yapi-24",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Topluluk önünde konuşurken kalbi hızlanan tek kişinin ben olduğumu sanırdım. Geçen ay okulun tiyatro gösterisinde perde arkasında görev aldım. Sahnede en rahat görünen oyuncu, perde açılmadan önce avuçlarını pantolonuna siliyordu. Öğretmenimiz derin derin nefes alıyor, sunucu ilk cümlesini fısıltıyla tekrarlıyordu. Sonra perde açıldı, hepsi teker teker ışığın altına yürüdü. Seyirciler yalnızca o güvenli yürüyüşü gördü. Ben ise perde arkasından ikisini birden izledim. O akşam anladım ki ----.",
+   "kok": "Bu parça aşağıdakilerden hangisiyle tamamlanmalıdır?",
+   "sik": [
+    "cesaret, heyecana karşın adım atabilmektir",
+    "iyi oyuncular sahneye çıkmadan hiç heyecanlanmaz",
+    "seyirciler oyuncuların heyecanını hemen fark eder",
+    "tiyatro, sınıfta konuşmaktan daha yorucu bir iştir"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Metinle çelişiyor: En rahat görünen oyuncunun bile avuçları terliyordu.",
+    "Metinle çelişiyor: Seyirci yalnızca güvenli yürüyüşü görüyor.",
+    "Metinde yorulma ya da böyle bir karşılaştırma yok."
+   ],
+   "ipucu": [
+    "Sonuç cümlesi ilk cümledeki sanıya cevap vermeli.",
+    "“İkisini birden izledim” sözündeki iki şey ne? Heyecan ve yürüyüş. Bunları tek cümlede birleştir."
+   ],
+   "cozum": [
+    "Başta: “Tek heyecanlanan benim.” sanısı.",
+    "Perde arkasında: Herkes heyecanlı.",
+    "Sahnede: Hepsi yine de ışığa yürüyor.",
+    "Sonuç, heyecan ile adım atmayı birleştirmelidir."
+   ],
+   "sure": 85
+  },
+  {
+   "id": "yapi-25",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "(I) Bir çapraz bulmaca hazırlayan kişi, işe bulmacanın sonundan başlar. (II) Önce bütün kutular dolduğunda ortaya çıkacak anahtar sözcüğü belirler. (III) Kareli kâğıda böylece yerleşen sözcüklerin her biri için ayrı bir soru yazar. (IV) Ardından bu anahtar sözcüğün harflerini taşıyan başka sözcükler bulup onları kareli kâğıtta kesişecek biçimde dizer. (V) Sorular da bitince bulmacayı bir arkadaşına çözdürür; onun takıldığı yer, hangi sorunun açık yazılmadığını gösterir.",
+   "kok": "Bu parçanın anlam akışının düzgün olması için hangi iki cümle yer değiştirmelidir?",
+   "sik": [
+    "I ve II",
+    "II ve III",
+    "III ve IV",
+    "IV ve V"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "“Önce” sözü, “sonundan başlar” sözünü açıklıyor; sıraları doğru.",
+    "Bu değişiklikte sorular, anahtar sözcük bile belli olmadan yazılmış olur.",
+    null,
+    "Bu değişiklikte bulmaca, sözcükler dizilmeden arkadaşa çözdürülmüş olur."
+   ],
+   "ipucu": [
+    "“Böylece yerleşen sözcükler” diyebilmek için hangi iş yapılmış olmalı?",
+    "“Ardından bu anahtar sözcüğün” sözü, anahtar sözcüğün belirlendiği cümleye yapışmak istiyor."
+   ],
+   "cozum": [
+    "Başlangıç: Sondan başlar (I), anahtar sözcüğü belirler (II).",
+    "Hemen ardından bu sözcüğe göre ötekileri dizer (IV).",
+    "“Böylece yerleşen” sözcüklere soru yazar (III).",
+    "Sorular bitince denetir (V). Demek ki III ile IV yer değiştirmelidir."
+   ],
+   "sure": 90
+  },
+  {
+   "id": "yapi-26",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Bazıları, okul bahçesindeki otların biçilmemesini bakımsızlık sayıyor. Haksız olduklarını düşünüyorum. Yaban köşesi, bir bahçenin ekim ve biçim yapılmadan kendi hâline bırakılan bölümüdür. Biz böyle bir köşeyi mart ayında, kantinin arkasındaki kırk metrekarelik alanda ayırdık. Nisanda gelincikler ve papatyalar, mayısta kelebekler göründü. Fen kulübü haziran başında yaptığı sayımda bu köşede on dokuz, hemen yanındaki biçilmiş çimde ise yalnızca dört böcek türü saptadı. Biçilmiş çim göze düzenli gelir, buna itirazım yok; ama düzenli görünen her yer canlı değildir. Kaldı ki köşenin çevresine bir çit çektik, içine de bitkilerin adlarını yazdığımız küçük tabelalar koyduk. Bahçenin tamamını ota bırakalım demiyorum. Yalnızca birkaç adımlık bir yeri rahat bırakmanın bize neler öğrettiğini görmeden makineyi çalıştırmayalım.",
+   "kok": "Bu parçanın anlatımıyla ilgili,\nI. Karşıt bir görüşe yer verilip ona itiraz edilmiştir.\nII. Bir kavramın tanımı yapılmıştır.\nIII. Bir uzmanın sözü alıntılanarak düşünce desteklenmiştir.\nIV. Sayısal verilerden yararlanılarak karşılaştırma yapılmıştır.\nyargılarından hangileri doğrudur?",
+   "sik": [
+    "I ve II",
+    "I, II ve IV",
+    "II, III ve IV",
+    "I, III ve IV"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "İkisi de doğru ama eksik: On dokuz ve dört böcek türü sayılarla karşılaştırılıyor.",
+    null,
+    "Fen kulübünün sayımı veri sağlıyor; kimsenin sözü alıntılanmıyor.",
+    "Uzman sözü yok, oysa yaban köşesinin tanımı var."
+   ],
+   "ipucu": [
+    "Dört yargıyı sorulara çevir: Kime itiraz var? “… nedir?” cevabı var mı? Kimin sözü var? Hangi sayılar yan yana?",
+    "Fen kulübü metne ne katıyor: bir söz mü, bir sayı mı?"
+   ],
+   "cozum": [
+    "I doğru: “Bazıları… bakımsızlık sayıyor. Haksız olduklarını düşünüyorum.”",
+    "II doğru: “Yaban köşesi… bırakılan bölümüdür.”",
+    "III yanlış: Alıntılanan bir uzman sözü yok.",
+    "IV doğru: Köşede on dokuz, çimde dört tür sayılıp karşılaştırılıyor."
+   ],
+   "sure": 140
+  },
+  {
+   "id": "yapi-27",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "(I) Geniş halka, ağacın o yıl bol su bulup hızlı büyüdüğünü; dar halka ise kurak ya da çok soğuk bir yıl geçirdiğini düşündürür. (II) Böylece elde edilen bilgilerle, yağmurun hiç ölçülmediği dönemlerin havası hakkında bile tahmin yürütebilirler. (III) Kesilmiş bir ağaç gövdesine yukarıdan baktığınızda iç içe geçmiş halkalar görürsünüz. (IV) Araştırmacılar bu genişlik farklarını, eski yapıların kirişlerindeki halkalarla karşılaştırarak geçmişe doğru uzanan bir takvim kurarlar. (V) Mevsimleri belirgin yerlerde bunların her biri genellikle bir yıla karşılık gelir, fakat halkaların hepsi aynı genişlikte değildir. (VI) Üstelik bu takvimi kurmak için yaşayan ağaçları kesmeleri de gerekmez; ince bir burguyla gövdeden kalem inceliğinde bir örnek almak ağaca büyük bir zarar vermez, araştırmacılara da yeterli bilgiyi sağlar.",
+   "kok": "Numaralanmış cümleler anlamlı bir paragraf oluşturacak biçimde sıralandığında baştan dördüncü cümle hangisi olur?",
+   "sik": [
+    "I",
+    "IV",
+    "V",
+    "VI"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Dar ve geniş halkaların anlamını veriyor; “aynı genişlikte değildir” sözünün hemen ardından üçüncü gelir.",
+    null,
+    "“Bunların her biri” sözü, ilk cümledeki halkalara bağlı; ikinci gelir.",
+    "“Bu takvimi” sözü, takvimin daha önce anılmasını ister; takvim cümlesinden sonra gelmelidir."
+   ],
+   "ipucu": [
+    "Geriye bakan sözleri çiz: “bunların”, “bu genişlik farkları”, “bu takvimi”, “böylece”.",
+    "Hiç geriye bakmayan cümle başta. Sonra zinciri kur: halka → bir yıl → geniş ya da dar → …"
+   ],
+   "cozum": [
+    "Baş: Gövdede halkalar görülür (III).",
+    "“Bunların her biri” bir yıldır ama genişlikleri farklıdır (V).",
+    "Geniş ve dar halkanın anlamı (I).",
+    "“Bu genişlik farkları”ndan takvim kurulur (IV).",
+    "II ile VI takvimden sonra gelir; dördüncü sıra bundan etkilenmez."
+   ],
+   "sure": 140
+  }
+ ],
+ "hata": [
+  {
+   "soru": "“(I) Köstebek, toprağı ön ayaklarıyla kazar. (II) Bu ayaklar kürek gibi geniştir. (III) Bahçıvanlar köstebeği pek sevmez. (IV) Güçlü tırnakları da kazma işini hızlandırır.” Akışı bozan cümle hangisidir?",
+   "satir": [
+    "Ortak soru: Köstebek toprağı nasıl kazar?",
+    "I. ve II. cümle ön ayakları anlatıyor, soruya cevap veriyor.",
+    "III. cümlede “köstebek” geçiyor, demek ki konuya uygun.",
+    "Geriye IV. cümle kaldı, akışı o bozuyor."
+   ],
+   "yanlis": 2,
+   "neden": "Aynı sözcüğün geçmesi yetmez. III. cümle kazmayı değil, bahçıvanların duygusunu anlatıyor. IV. cümle ise tırnaklarla kazmaya devam ediyor.",
+   "dogrusu": "III. cümle ortak soruya cevap vermiyor; akışı bozan III. cümledir."
+  },
+  {
+   "soru": "“Defne, ‘Hava soğuk, montunu al.’ dedi. Kardeşi montunu giydi, birlikte çıktılar. Köşede otobüse yetişmek için koştular.” Bu parçada hangi anlatım biçimi ağır basar?",
+   "satir": [
+    "Fiilleri çizdim: dedi, giydi, çıktılar, koştular.",
+    "Tırnak içinde bir söz var, yazar görüş savunuyor.",
+    "Öyleyse parçada tartışma ağır basar."
+   ],
+   "yanlis": 1,
+   "neden": "Tırnak yalnızca kahramanın konuşmasını gösteriyor. Karşı çıkılan bir görüş yok; fiiller art arda gelen bir olayı anlatıyor.",
+   "dogrusu": "Tırnaktaki söz olayın bir parçasıdır. Eylemler sırayla ilerlediği için öyküleme ağır basar."
+  },
+  {
+   "soru": "“Buzdolabında unutulan elma buruşur. ---- Bu yüzden elmayı kapalı bir kapta saklamak işe yarar.” Boşluğa hangisi gelmelidir? (1) Elmanın kırmızısı da yeşili de vardır. (2) Çünkü kabuğundan yavaş yavaş su kaybeder.",
+   "satir": [
+    "Boşluktan önce: Elma buruşuyor.",
+    "Boşluktan sonra: “Bu yüzden” diyerek çözüm söylüyor, demek ki boşlukta bir neden olmalı.",
+    "Birinci cümlede elma geçiyor, neden olarak o uyar.",
+    "Cevap: Elmanın kırmızısı da yeşili de vardır."
+   ],
+   "yanlis": 2,
+   "neden": "Elmanın rengi, buruşmanın nedeni değildir. Aranan nedeni “çünkü” ile başlayan cümle veriyor.",
+   "dogrusu": "Neden bildiren cümle ikincisidir. Cevap: Çünkü kabuğundan yavaş yavaş su kaybeder."
+  }
+ ],
+ "soy": [
+  {
+   "cumle": [
+    {
+     "t": "Kerem, yarıyıl tatilinde dedesinin köyüne gitti.",
+     "g": false
+    },
+    {
+     "t": "Akşamları sobanın başında kestane pişirdiler.",
+     "g": false
+    },
+    {
+     "t": "Kerem defterine şunu yazdı: “Köyde gece sessizdir, kentte ise gece bile uğultuludur.”",
+     "g": true
+    },
+    {
+     "t": "Defterin kapağında bir tren resmi vardı.",
+     "g": false
+    },
+    {
+     "t": "Bu cümleyi ertesi gün ablasına da okudu.",
+     "g": false
+    },
+    {
+     "t": "Kerem’in yazdığı cümlede düşünceyi geliştirme yollarından hangisi kullanılmıştır?",
+     "g": true
+    }
+   ],
+   "asil": "“Köyde gece sessizdir, kentte ise gece bile uğultuludur.” cümlesinde hangi yol var?"
+  },
+  {
+   "cumle": [
+    {
+     "t": "Okul panosundaki yazıyı Nisan hazırladı, Umut da renkli kartona geçirdi.",
+     "g": false
+    },
+    {
+     "t": "Pano bahçede olduğu için yazının son cümlesi yağmurda silindi.",
+     "g": true
+    },
+    {
+     "t": "Kalan bölümde şunlar yazıyordu: “Sebze kabukları ayrılır, kuru yaprakla karıştırılır, aylarca bekletilir.”",
+     "g": true
+    },
+    {
+     "t": "Umut kartonu kuruturken bir köşesini de yırttı.",
+     "g": false
+    },
+    {
+     "t": "Nisan, silinen cümlenin bekleme sonunda ne elde edildiğini anlattığını hatırlıyor.",
+     "g": true
+    },
+    {
+     "t": "İkisi ertesi teneffüs panonun önünde buluştu.",
+     "g": false
+    },
+    {
+     "t": "Silinen cümle aşağıdakilerden hangisi olabilir?",
+     "g": true
+    }
+   ],
+   "asil": "“Kabuklar ayrılır, karıştırılır, aylarca bekletilir.” Sonunda ne elde edildiğini anlatan cümle hangisidir?"
+  }
+ ]
+}

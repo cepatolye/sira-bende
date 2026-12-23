@@ -41,7 +41,7 @@ for(const {ders,id} of secili){
   if(!s.kok)Q('kok yok');if(!(s.ipucu?.length===2))Q('2 ipucu');if(!(s.cozum?.length>=1&&s.cozum.length<=6))Q('cozum');if(!(s.sure>=20&&s.sure<=180))Q('sure');
   if(s.sekil)svg(s.sekil,s.id+' sekil');
   if(s.sik){sikli++;if(s.sik.length!==4||new Set(s.sik.map(x=>String(x).trim())).size!==4)Q('4 farklı şık');if(!(s.dogru>=0&&s.dogru<4))Q('dogru');else yer[s.dogru]++;
-   if(s.tuzak?.length!==4||s.tuzak[s.dogru]!==null||s.tuzak.some((t,i)=>i!==s.dogru&&!t))Q('tuzak');if(s.sik.some(x=>/^(hepsi|hiçbiri)/i.test(x)))Q('hepsi/hiçbiri')}
+   if(s.tuzak?.length!==4||s.tuzak[s.dogru]!==null||s.tuzak.some((t,i)=>i!==s.dogru&&!t))Q('tuzak');if(s.sik.some(x=>typeof x!=='string'))Q('şık metin değil');if(s.sik.some(x=>/^(hepsi|hiçbiri)/i.test(x)))Q('hepsi/hiçbiri')}
   else if(!/^-?\d+$/.test(s.cevap||''))Q('sik ya da tam sayı cevap');
   if(s.basamak<3){kisa++;if(!s.sik)kisaYaz++}
   if(ders==='matematik'){if(!s.kontrol)Q('kontrol yok');else{if(/^[\s\d.\-'"]+$/.test(s.kontrol.ifade))Q('kontrol düz sayı');

@@ -1,0 +1,1090 @@
+{
+ "id": "fiilimsi",
+ "ders": "turkce",
+ "ad": "Fiilimsiler",
+ "soz": "Bu konu bitince bir cümlede fiilimsiyi bulabilecek, türünü sorduğun soruyla söyleyebilecek ve ona benzeyen tuzakları ayırt edebileceksin.",
+ "nerede": "Kısa cümleleri birleştirip akıcı yazmanı sağlar. Cümlenin ögelerini ve cümle türlerini öğrenirken de sık sık işine yarayacak.",
+ "onkosul": [],
+ "temel": [
+  {
+   "baslik": "Fiili tanımak",
+   "metin": "Fiil iş, oluş ya da durum bildirir. Bir sözcüğün köküne -mak/-mek getirebiliyor ve anlamlı bir eylem elde ediyorsan orada fiil vardır.",
+   "ornek": "gülen → gül**mek** (fiil var) · masada → masa**mak** (olmaz)"
+  },
+  {
+   "baslik": "Yüklemi bulmak",
+   "metin": "Yüklem cümlenin yargısını bildirir. Zaman ve kişi eki almış fiile çekimli fiil denir. Fiilimsi ararken önce yüklemi bulup kenara ayırırız.",
+   "ornek": "Kuşlar akşam yuvaya **döndü**. (yüklem)"
+  },
+  {
+   "baslik": "Ad, sıfat, zarf",
+   "metin": "Ad “ne, kim?”, adın önündeki sıfat “hangi, nasıl?”, zarf ise yükleme sorulan “ne zaman, nasıl?” sorusuna cevap verir.",
+   "ornek": "**Küçük** (sıfat) **kuş** (ad) **hızlı** (zarf) uçtu."
+  }
+ ],
+ "hap": [
+  {
+   "baslik": "Fiilimsi nedir?",
+   "metin": "Fiilden türeyen ama yargı bildirmeyen sözcüktür. Cümlede ad, sıfat ya da zarf gibi çalışır. Bulmak için yüklemi ayır, kalan fiil köklerine bak.",
+   "ornek": "**Gülen** çocuk el salladı. (yüklem: salladı)",
+   "tuzak": "Fiil kökü gören gözün hemen “fiilimsi” demesin; o sözcük cümlenin yüklemi olabilir."
+  },
+  {
+   "baslik": "İsim-fiil: eylemin adı",
+   "metin": "Ekleri **-ma, -ış, -mak**. “Ne, neyi, neye?” sorularına cevap verir. Sözcüğe “… işi” diyebiliyorsan isim-fiildir.",
+   "ornek": "**Yüzmeyi** yazın öğrendi. (Neyi? Yüzme işini.)",
+   "tuzak": "Ek almış hâlini gözden kaçırma: yüzmeyi, gelişine, okumaktan da isim-fiildir."
+  },
+  {
+   "baslik": "Sıfat-fiil: hangi?",
+   "metin": "Ekleri **-an, -ası, -mez, -ar, -dik, -ecek, -miş**. Bir adı niteler, “hangi?” sorusuna cevap verir. Nitelediği ad düşerse onun yerini tutabilir.",
+   "ornek": "**Solmuş** gül · **bekleyenler** (bekleyen kişiler)",
+   "tuzak": "“Yarın gelecek.” cümlesinde “gelecek” yüklemdir; “gelecek konuk” sözünde sıfat-fiildir."
+  },
+  {
+   "baslik": "Zarf-fiil: ne zaman, nasıl?",
+   "metin": "Sık görülen ekleri **-ıp, -arak, -ınca, -ken, -madan, -dıkça, -alı**. Yükleme sorulan “ne zaman, nasıl?” sorusuna cevap verir, eylemleri bağlar.",
+   "ornek": "**Koşarak** geldi. (Nasıl?) · **Gelince** ara. (Ne zaman?)",
+   "tuzak": "“-madan” içindeki “-ma” seni isim-fiile götürmesin: “durmadan çalıştı” sözünde zarf-fiil vardır."
+  },
+  {
+   "baslik": "Kalıcı isim olanlar",
+   "metin": "Bazı sözcükler fiilden türemiş ama bir varlığın adı olmuştur. Artık eylem anlatmaz, fiilimsi sayılmaz. “Elimle gösterebilir miyim?” diye sor.",
+   "ornek": "dondurma, çakmak, dolma, kazma (alet), içecek",
+   "tuzak": "Aynı sözcük iki türlü kullanılabilir: “Kazmayı getir.” (alet) · “Toprağı kazmayı bırak.” (isim-fiil)"
+  },
+  {
+   "baslik": "Olumsuz mu, isim-fiil mi?",
+   "metin": "-ma/-me bazen “yapma” demektir. Sözcük yüklemse ve olumlusu söylenebiliyorsa ek olumsuzluk ekidir. Bir eylemin adıysa isim-fiildir.",
+   "ornek": "Geç **kalma**! (olumsuz) · Geç **kalmayı** sevmez. (isim-fiil)",
+   "tuzak": "Aynı yazılan iki “okuma”yı ancak cümle ayırır: “Onu okuma.” · “Okuma alışkanlığı kazandı.”"
+  }
+ ],
+ "gorsel": [
+  {
+   "baslik": "Bir kök, üç görev",
+   "svg": "<svg viewBox='0 0 320 200'><rect class='c-dolu' x='115' y='10' width='90' height='36' rx='8'/><text class='c-yazi' x='160' y='34' font-size='16' text-anchor='middle'>oku-</text><path class='c-cizgi' d='M130 46 L55 80'/><path class='c-cizgi' d='M160 46 L160 80'/><path class='c-cizgi' d='M190 46 L265 80'/><rect class='c-dolu3' x='8' y='80' width='94' height='44' rx='8'/><rect class='c-dolu2' x='113' y='80' width='94' height='44' rx='8'/><rect class='c-dolu' x='218' y='80' width='94' height='44' rx='8'/><text class='c-yazi' x='55' y='107' font-size='16' text-anchor='middle'>okumayı</text><text class='c-yazi' x='160' y='107' font-size='16' text-anchor='middle'>okuyan</text><text class='c-yazi' x='265' y='107' font-size='16' text-anchor='middle'>okurken</text><text class='c-yazi' x='55' y='146' font-size='14' text-anchor='middle'>neyi?</text><text class='c-yazi' x='160' y='146' font-size='14' text-anchor='middle'>hangi?</text><text class='c-yazi' x='265' y='146' font-size='14' text-anchor='middle'>ne zaman?</text><text class='c-yazi' x='55' y='172' font-size='14' text-anchor='middle'>isim-fiil</text><text class='c-yazi' x='160' y='172' font-size='14' text-anchor='middle'>sıfat-fiil</text><text class='c-yazi' x='265' y='172' font-size='14' text-anchor='middle'>zarf-fiil</text></svg>",
+   "balon": [
+    {
+     "x": 15.6,
+     "y": 38.7,
+     "metin": "Okumayı seviyor. Eylemin adı oldu."
+    },
+    {
+     "x": 48.6,
+     "y": 38.7,
+     "metin": "Okuyan çocuk. Bir adı niteledi."
+    },
+    {
+     "x": 81.6,
+     "y": 38.7,
+     "metin": "Okurken uyudu. Zamanı bildirdi."
+    },
+    {
+     "x": 53.9,
+     "y": 25.9,
+     "metin": "Kök aynı, türü belirleyen cümledeki görevi."
+    }
+   ]
+  },
+  {
+   "baslik": "-ma/-me görünce üç yol",
+   "svg": "<svg viewBox='0 0 320 200'><rect class='c-dolu' x='110' y='10' width='100' height='36' rx='8'/><text class='c-yazi' x='160' y='33' font-size='16' text-anchor='middle'>-ma / -me</text><path class='c-cizgi' d='M130 46 L55 78'/><path class='c-cizgi' d='M160 46 L160 78'/><path class='c-cizgi' d='M190 46 L265 78'/><text class='c-yazi' x='55' y='96' font-size='14' text-anchor='middle'>Uyarı mı?</text><text class='c-yazi' x='160' y='96' font-size='14' text-anchor='middle'>İş mi?</text><text class='c-yazi' x='265' y='96' font-size='14' text-anchor='middle'>Eşya mı?</text><rect class='c-dolu2' x='8' y='108' width='94' height='40' rx='8'/><rect class='c-dolu3' x='113' y='108' width='94' height='40' rx='8'/><rect class='c-dolu2' x='218' y='108' width='94' height='40' rx='8'/><text class='c-yazi' x='55' y='133' font-size='14' text-anchor='middle'>Onu kazma!</text><text class='c-yazi' x='160' y='133' font-size='14' text-anchor='middle'>kazma işi</text><text class='c-yazi' x='265' y='133' font-size='14' text-anchor='middle'>kazma, kürek</text><text class='c-yazi' x='55' y='172' font-size='14' text-anchor='middle'>olumsuz fiil</text><text class='c-yazi' x='160' y='172' font-size='14' text-anchor='middle'>isim-fiil</text><text class='c-yazi' x='265' y='172' font-size='14' text-anchor='middle'>kalıcı isim</text></svg>",
+   "balon": [
+    {
+     "x": 33.9,
+     "y": 64,
+     "metin": "“Onu kaz.” da denebilir. Yüklemdir, fiilimsi değildir."
+    },
+    {
+     "x": 63.9,
+     "y": 64,
+     "metin": "Eylem sürüyor. Fiilimsi olan yalnız bu."
+    },
+    {
+     "x": 69.2,
+     "y": 45.4,
+     "metin": "Bir aletin adı. Eylem anlatmıyor."
+    }
+   ]
+  }
+ ],
+ "kagit": [
+  {
+   "soru": "“Yağmur dinince dışarı çıkan çocuklar oynamaya başladı.” cümlesindeki fiilimsileri türleriyle bul.",
+   "satir": [
+    {
+     "yaz": "yüklem: başladı",
+     "balon": "Önce yargıyı bulup kenara ayırdım."
+    },
+    {
+     "yaz": "__dinince__ · __çıkan__ · __oynamaya__",
+     "balon": "Kalanlarda fiil kökü aradım: din-, çık-, oyna-."
+    },
+    {
+     "yaz": "ne zaman başladı? → dinince → zarf-fiil",
+     "balon": "Zaman bildiriyor, eki -ince."
+    },
+    {
+     "yaz": "hangi çocuklar? → çıkan → sıfat-fiil",
+     "balon": "“Çocuklar” adını niteliyor, eki -an."
+    },
+    {
+     "yaz": "neye başladı? → oynamaya → isim-fiil",
+     "balon": "Oynama işi. Eki -ma, üstüne -ya gelmiş."
+    }
+   ],
+   "sonuc": "dinince: zarf-fiil, çıkan: sıfat-fiil, oynamaya: isim-fiil"
+  },
+  {
+   "soru": "“Dondurmanı yerken acele etme.” cümlesinde kaç fiilimsi vardır?",
+   "satir": [
+    {
+     "yaz": "__dondurmanı__ · __yerken__ · acele __etme__",
+     "balon": "Fiil kökü taşıyan her şeyin altını çizdim."
+    },
+    {
+     "yaz": "yüklem: acele etme → ele",
+     "balon": "“Acele et” de denebilir. -me burada olumsuzluk eki."
+    },
+    {
+     "yaz": "dondurma = yiyecek → ele",
+     "balon": "Donma işini değil, yenen şeyi anlatıyor. Kalıcı isim."
+    },
+    {
+     "yaz": "ne zaman? → yerken → zarf-fiil",
+     "balon": "Eylem sürüyor ve zaman bildiriyor. Bu kalır."
+    }
+   ],
+   "sonuc": "1 fiilimsi: yerken (zarf-fiil)"
+  },
+  {
+   "soru": "“Kırılacak eşyayı ayıran annem, gerisini yarın taşıyacak.” cümlesindeki sıfat-fiilleri bul.",
+   "satir": [
+    {
+     "yaz": "yüklem: taşıyacak → ele",
+     "balon": "-acak almış ama yargı bildiriyor. Çekimli fiil."
+    },
+    {
+     "yaz": "__kırılacak__ → hangi eşya? ✓",
+     "balon": "Aynı ek, başka görev. Eşyayı niteliyor."
+    },
+    {
+     "yaz": "__ayıran__ → hangi annem? ✓",
+     "balon": "“Annem” sözünü niteliyor, eki -an."
+    }
+   ],
+   "sonuc": "kırılacak ve ayıran"
+  }
+ ],
+ "hata": [
+  {
+   "soru": "“Bahçede çalışan dedem bizi görünce gülümsedi.” cümlesindeki fiilimsilerin türleri nedir?",
+   "satir": [
+    "Yüklem “gülümsedi”, onu ayırıyorum.",
+    "“Çalışan”: hangi dedem? Sıfat-fiil.",
+    "“Görünce”: ne zaman gülümsedi? İsim-fiil.",
+    "Cevap: bir sıfat-fiil, bir isim-fiil."
+   ],
+   "yanlis": 2,
+   "neden": "“Ne zaman?” sorusuna isim-fiil değil, zarf-fiil cevap verir. -ünce zarf-fiil ekidir.",
+   "dogrusu": "“Görünce” zarf-fiildir. Sonuç: bir sıfat-fiil, bir zarf-fiil."
+  },
+  {
+   "soru": "“Teyzem bu akşam bize gelecek.” cümlesinde fiilimsi var mı?",
+   "satir": [
+    "“Gelecek” sözcüğü “gel-” fiilinden geliyor.",
+    "Sözcük -ecek eki almış.",
+    "-ecek eki alan her sözcük sıfat-fiildir.",
+    "Cevap: “gelecek” sıfat-fiildir."
+   ],
+   "yanlis": 2,
+   "neden": "-ecek aynı zamanda gelecek zaman ekidir. Karar vermek için eke değil, sözcüğün cümledeki görevine bakılır.",
+   "dogrusu": "“Gelecek” burada yargı bildirir, yüklemdir. Sonuç: cümlede fiilimsi yoktur."
+  },
+  {
+   "soru": "“Dedem çakmağını unutmanın üzüntüsüyle eve döndü.” cümlesinde kaç fiilimsi vardır?",
+   "satir": [
+    "Yüklem “döndü”, onu ayırıyorum.",
+    "“Unutmanın” unutma işini anlatıyor, isim-fiil.",
+    "“Çakmağını” sözcüğünde -mak eki var, o da isim-fiil.",
+    "Cevap: 2 fiilimsi."
+   ],
+   "yanlis": 2,
+   "neden": "“Çakmak” burada bir eylemi değil, bir aleti anlatır. Kalıcı isim olduğu için fiilimsi sayılmaz.",
+   "dogrusu": "“Çakmağını” kalıcı isimdir. Sonuç: 1 fiilimsi, “unutmanın”."
+  }
+ ],
+ "soy": [
+  {
+   "cumle": [
+    {
+     "t": "Lale, dedesiyle birlikte bir balıkçı kasabasında yaşıyor.",
+     "g": false
+    },
+    {
+     "t": "Her sabah iskelede kısa bir gezintiye çıkıyorlar.",
+     "g": false
+    },
+    {
+     "t": "Lale gördüklerini akşam günlüğüne yazıyor.",
+     "g": false
+    },
+    {
+     "t": "Bugün günlüğüne “Ağları onaran balıkçılar bize el salladı.” cümlesini yazdı.",
+     "g": true
+    },
+    {
+     "t": "Bu cümlede yüklemden başka fiil kökü taşıyan bir sözcük vardır.",
+     "g": true
+    },
+    {
+     "t": "Bu sözcük hangi tür fiilimsidir?",
+     "g": true
+    }
+   ],
+   "asil": "“Onaran balıkçılar” sözünde “onaran” hangi tür fiilimsidir?"
+  },
+  {
+   "cumle": [
+    {
+     "t": "Rüzgâr, okulun bahçesinde yeni açılan parkuru çok sevdi.",
+     "g": false
+    },
+    {
+     "t": "Parkurun girişinde renkli levhalar var.",
+     "g": false
+    },
+    {
+     "t": "Levhalardan birinde “Islak zeminde koşma!” yazıyor.",
+     "g": true
+    },
+    {
+     "t": "Levhayı geçen yıl öğrenciler boyamış.",
+     "g": false
+    },
+    {
+     "t": "Levhadaki “koşma” sözcüğünde -ma eki var.",
+     "g": true
+    },
+    {
+     "t": "Bu ek isim-fiil mi yapmış, fiili olumsuz mu yapmıştır?",
+     "g": true
+    }
+   ],
+   "asil": "“Islak zeminde koşma!” uyarısında -ma ekinin görevi nedir?"
+  }
+ ],
+ "sorular": [
+  {
+   "id": "fiilimsi-01",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "“Kitap okuyan çocuk başını kaldırdı.” cümlesinde hangi sözcük fiilden türediği hâlde yüklem olmamış, bir adı nitelemiştir?",
+   "sik": [
+    "kitap",
+    "başını",
+    "okuyan",
+    "kaldırdı"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "“Kitap” ad; bir fiilden türememiş.",
+    "“Baş” ad; bir fiilden türememiş.",
+    null,
+    "Fiil ama cümlenin yargısını bildiriyor, yani yüklem."
+   ],
+   "ipucu": [
+    "Önce yüklemi bul ve kenara ayır.",
+    "Kalan sözcüklerden hangisinin içinde bir eylem saklı? “Hangi çocuk?” diye sor."
+   ],
+   "cozum": [
+    "Yüklem: “kaldırdı”.",
+    "“Okuyan” sözcüğü “oku-” fiilinden türemiştir.",
+    "“Hangi çocuk?” sorusuna cevap verir, yargı bildirmez."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "fiilimsi-02",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "“__Yüzmek__ bana iyi geliyor.” cümlesinde altı çizili sözcük ne işe yarar?",
+   "sik": [
+    "Bir eylemin adı olur.",
+    "Bir varlığın nasıl olduğunu anlatır.",
+    "Cümlenin yargısını bildirir.",
+    "Eylemin ne zaman yapıldığını bildirir."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Ardında nitelediği bir ad yok.",
+    "Yargıyı “iyi geliyor” bildiriyor.",
+    "Cümlede zaman anlatan bir söz yok."
+   ],
+   "ipucu": [
+    "“Bana iyi gelen ne?” diye sor.",
+    "Cevap bir eşya değil, bir eylem. O eylemin adını söylüyoruz."
+   ],
+   "cozum": [
+    "“İyi gelen ne?” sorusunun cevabı: yüzmek.",
+    "Sözcük bir eylemi adlandırıyor.",
+    "-mak/-mek, fiilden isim-fiil yapar."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "fiilimsi-03",
+   "rol": "yoklama",
+   "basamak": 2,
+   "kok": "Aşağıdaki cümlelerin hangisinde altı çizili sözcük zarf-fiildir?",
+   "sik": [
+    "__Solan__ çiçekleri vazodan aldı.",
+    "__Yürümeyi__ çok seviyor.",
+    "Olanları yarın __anlatacak__.",
+    "Işığı __kapatıp__ odadan çıktı."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "“Hangi çiçekler?” sorusuna cevap veriyor: sıfat-fiil.",
+    "“Neyi seviyor?” sorusuna cevap veriyor: isim-fiil.",
+    "Cümlenin yüklemi; çekimli fiil.",
+    null
+   ],
+   "ipucu": [
+    "Zarf-fiil, eylemin nasıl ya da ne zaman yapıldığını anlatır, iki eylemi bağlayabilir.",
+    "Birinde iki iş art arda yapılıyor. Hangisi?"
+   ],
+   "cozum": [
+    "“Kapat-” ve “çık-” eylemleri -ıp ile bağlanmış.",
+    "-ıp, -ip zarf-fiil ekidir.",
+    "Ötekiler sıfat-fiil, isim-fiil ve çekimli fiildir."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "fiilimsi-04",
+   "rol": "yoklama",
+   "basamak": 3,
+   "metin": "Sude, pazar sabahını dedesiyle geçirdi. Evden erken çıktılar, sahil yolu daha bomboştu.\n(I) Dedesi yavaş yavaş __yürümeyi__ severdi.\n(II) Yolda bir komşularına rastladılar; dedesi ona eski günleri __anlatmaya__ başladı.\n(III) Sude ayakta __beklemekten__ yoruldu.\n(IV) Dedesi bunu fark etti, ona köşedeki dükkândan bir __dondurma__ aldı.\nEve dönerken dedesi, “Yarın yine geliriz.” dedi. Sude gülümsedi, bu söz sabahın en güzel hediyesiydi.",
+   "kok": "Altı çizili sözcüklerden hangisi bir eylemi değil, bir varlığı karşılamaktadır?",
+   "sik": [
+    "yürümeyi",
+    "dondurma",
+    "anlatmaya",
+    "beklemekten"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "“Neyi severdi?” Cevap bir eylem: yürüme işi. İsim-fiildir.",
+    null,
+    "“Neye başladı?” Cevap bir eylem: anlatma işi. İsim-fiildir.",
+    "“Neden yoruldu?” Cevap bir eylem: bekleme işi. İsim-fiildir."
+   ],
+   "ipucu": [
+    "Her birini “… işi” diye oku: yürüme işi, anlatma işi…",
+    "Hangisi eline alabileceğin bir şeyin adı olmuş?"
+   ],
+   "cozum": [
+    "Yürümeyi, anlatmaya ve beklemekten birer eylem anlatıyor.",
+    "“Dondurma” burada yenen bir şeyin adıdır.",
+    "Fiilden türemiş ama kalıcı isim olmuştur; fiilimsi sayılmaz."
+   ],
+   "sure": 75
+  },
+  {
+   "id": "fiilimsi-05",
+   "rol": "yoklama",
+   "basamak": 4,
+   "metin": "Mahallemizin fırını sabahın en sıcak köşesiydi. O yaz tatilinde her gün oraya uğrardım. Defterime fırınla ilgili birkaç cümle yazmıştım. Geçenlerde o defteri buldum, Türkçe dersinde işlediğimiz fiilimsileri bu cümlelerde aradım:\n\n(I) Fırından yükselen koku, sokaktan geçen herkesi durdururdu.\n(II) Ustamız hamuru yoğururken eski türküler söylemeyi severdi.\n(III) Erkenden gelen müşteriler, kapı açılınca içeri girmek isterdi.\n(IV) Akşam olunca boşalan tepsileri raflara dizerdik.\n\nÖnce her cümlenin yüklemini buldum, onu bir kenara ayırdım. Sonra geriye kalan sözcüklerde fiil kökü aradım. Bulduğum her sözcüğün yanına türünü yazdım: isim-fiil, sıfat-fiil ya da zarf-fiil. Sonunda ilginç bir şey gördüm. Cümlelerden yalnız biri, fiilimsinin üç türünü de içinde barındırıyordu. O cümleyi öğretmenime gösterdim, derste tahtaya onu yazdık.",
+   "kok": "Tahtaya yazılan cümle numaralanmış cümlelerden hangisidir?",
+   "sik": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "“Yükselen” ve “geçen” aynı tür: ikisi de sıfat-fiil.",
+    "“Yoğururken” zarf-fiil, “söylemeyi” isim-fiil; sıfat-fiil yok.",
+    null,
+    "“Olunca” zarf-fiil, “boşalan” sıfat-fiil; isim-fiil yok."
+   ],
+   "ipucu": [
+    "Yazarın yaptığını yap: Önce yüklemleri çiz (durdururdu, severdi, isterdi, dizerdik).",
+    "Her cümlede üç soruyu dene: Hangi? Neyi, ne? Ne zaman, nasıl?"
+   ],
+   "cozum": [
+    "I: yükselen, geçen → iki sıfat-fiil.",
+    "II: yoğururken → zarf-fiil, söylemeyi → isim-fiil.",
+    "III: gelen → sıfat-fiil, açılınca → zarf-fiil, girmek → isim-fiil.",
+    "IV: olunca → zarf-fiil, boşalan → sıfat-fiil.",
+    "Üç türün üçü de yalnız III. cümlededir."
+   ],
+   "sure": 130
+  },
+  {
+   "id": "fiilimsi-06",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "“Gülen çocuk el salladı.” cümlesinde “gülen” sözcüğü tek başına hangi soruya cevap verir?",
+   "sik": [
+    "Hangi çocuk?",
+    "Ne zaman el salladı?",
+    "Nasıl el salladı?",
+    "Çocuk ne yaptı?"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Cümlede zaman bildiren bir söz yok.",
+    "“Gülerek el salladı” denseydi bu sorunun cevabı olurdu.",
+    "Bu sorunun cevabı yüklemdir: el salladı."
+   ],
+   "ipucu": [
+    "“Gülen” sözcüğünün hemen ardında ne var?",
+    "Ardından gelen adı öteki çocuklardan ayırıyor."
+   ],
+   "cozum": [
+    "“Gülen” sözcüğü “çocuk” adının önünde duruyor.",
+    "“Hangi çocuk?” sorusuna cevap verdiği için sıfat-fiildir."
+   ],
+   "sure": 35
+  },
+  {
+   "id": "fiilimsi-07",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "“Yağmur başlayınca içeri girdik.” cümlesinde “başlayınca” sözcüğü neyi bildirir?",
+   "sik": [
+    "İçeri girenlerin kim olduğunu",
+    "Yağmurun nasıl bir yağmur olduğunu",
+    "İçeri girmenin zamanını",
+    "Cümlenin asıl yargısını"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Girenler “biz”iz; bunu yüklemdeki ek bildiriyor.",
+    "“Yağmur” adını niteleyen bir söz yok.",
+    null,
+    "Asıl yargı yüklemde: girdik."
+   ],
+   "ipucu": [
+    "Önce yüklemi bul, sonra ona soru sor.",
+    "“Ne zaman girdik?” diye sor."
+   ],
+   "cozum": [
+    "Yüklem: “girdik”.",
+    "“Ne zaman girdik?” Yağmur başlayınca.",
+    "-ınca eki zarf-fiil yapar, burada zaman bildirir."
+   ],
+   "sure": 35
+  },
+  {
+   "id": "fiilimsi-08",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "“Sakın o dala basma!” cümlesinde “basma” sözcüğündeki “-ma” eki ne yapmıştır?",
+   "sik": [
+    "Bir eylemi adlandırmıştır.",
+    "Fiili olumsuz yapmıştır.",
+    "Bir eşyaya ad vermiştir.",
+    "Bir adı niteleyen sözcük yapmıştır."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "“Basma işi”nden söz edilmiyor, birine “yapma” deniyor.",
+    null,
+    "“Basma” adlı bir kumaş vardır ama bu cümlede uyarı var.",
+    "Ardında nitelediği bir ad yok, sözcük yüklem."
+   ],
+   "ipucu": [
+    "Cümleyi olumluya çevir.",
+    "“O dala bas!” olabiliyor. Ek gelince ne değişti?"
+   ],
+   "cozum": [
+    "Olumlusu: “O dala bas.”",
+    "-ma eki eylemin yapılmamasını istiyor.",
+    "Bu, olumsuzluk ekidir; sözcük fiilimsi değil, çekimli fiildir."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "fiilimsi-09",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "Aşağıdaki cümlelerin hangisinde sıfat-fiil vardır?",
+   "sik": [
+    "Yarın sabah erkenden yola çıkacak.",
+    "Telefon çalınca yerinden sıçradı.",
+    "Resim yapmaktan hiç bıkmaz.",
+    "Yırtılan sayfayı bantla yapıştırdı."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "“Çıkacak” -acak almış ama yüklem; çekimli fiildir.",
+    "“Çalınca” zaman bildiriyor: zarf-fiil.",
+    "“Yapmaktan” isim-fiil, “bıkmaz” ise yüklem.",
+    null
+   ],
+   "ipucu": [
+    "Bir adın önünde durup “hangi?” sorusuna cevap veren sözcüğü ara.",
+    "-acak ve -maz gördüğünde önce bak: Yüklem mi?"
+   ],
+   "cozum": [
+    "“Hangi sayfa?” Yırtılan sayfa.",
+    "-an eki “yırtıl-” fiilini sıfat-fiil yapmıştır."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "fiilimsi-10",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "Aşağıdaki cümlelerin hangisinde “-ma/-me” eki isim-fiil yapmıştır?",
+   "sik": [
+    "Bu konuyu kimseye açma.",
+    "Masaya bir tabak sarma koydu.",
+    "Arkadaşının gelmesine çok sevindi.",
+    "Merdivende koşma, düşersin."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "“Açma” burada olumsuz emirdir: yapma demek.",
+    "“Sarma” bir yemeğin adı, kalıcı isim olmuş.",
+    null,
+    "“Koşma” burada bir uyarı, olumsuz emirdir."
+   ],
+   "ipucu": [
+    "“… işi” diyebildiğin sözcüğü ara: gelme işi, açma işi…",
+    "Biri yemek adı, ikisi “yapma” diyen uyarı. Geriye ne kaldı?"
+   ],
+   "cozum": [
+    "“Neye sevindi?” Arkadaşının gelmesine.",
+    "“Gelme” bir eylemin adıdır, isim-fiildir.",
+    "“Açma” ve “koşma” olumsuz emir, “sarma” kalıcı isimdir."
+   ],
+   "sure": 55
+  },
+  {
+   "id": "fiilimsi-11",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "Aşağıdaki cümlelerin hangisinde fiilimsi yoktur?",
+   "sik": [
+    "Dün akşam dedemle uzun uzun konuştuk.",
+    "Kar yağmadan odunları içeri taşıdık.",
+    "Söz alan herkes ayağa kalktı.",
+    "Denizi görmek ona yetti."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "“Yağmadan” fiilimsidir: zarf-fiil.",
+    "“Alan” fiilimsidir: sıfat-fiil.",
+    "“Görmek” fiilimsidir: isim-fiil."
+   ],
+   "ipucu": [
+    "Her cümlenin yüklemini çıkar, geriye bak.",
+    "Yüklemden başka fiil kökü taşımayan cümleyi bul."
+   ],
+   "cozum": [
+    "“Konuştuk” yüklemdir.",
+    "Dün, akşam, dedemle, uzun uzun: hiçbiri fiilden türememiştir.",
+    "Bu cümlede fiilimsi yoktur."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "fiilimsi-12",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "İpek, köydeki sulama göletinin çevresini gezerken tabelaların fotoğrafını çekti. Akşam bunları defterine geçirdi, çünkü Türkçe ödevi için içinde fiilimsi olan bir tabela arıyordu:\n(I) Çimlere basmayınız.\n(II) Suyu boşa akıtmayın.\n(III) Gölette yüzmek yasaktır.\n(IV) Çöpünüzü yere atmayın.\nÜç tabelada “-ma/-me” eki vardı, bu yüzden İpek önce kararsız kaldı. Sonra her tabelanın yüklemini buldu ve aradığı tabelayı seçti. Fotoğrafı ödevinin ilk sayfasına yapıştırdı.",
+   "kok": "İpek'in seçtiği tabela hangisidir?",
+   "sik": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "“Basmayınız” yüklemdir; -ma burada olumsuzluk eki.",
+    "“Akıtmayın” yüklemdir; -ma burada olumsuzluk eki.",
+    null,
+    "“Atmayın” yüklemdir; -ma burada olumsuzluk eki."
+   ],
+   "ipucu": [
+    "Tabelaların yüklemlerini bul.",
+    "Üç tabelada tek fiil var, o da yüklem. Birinde ise yüklem “yasaktır”."
+   ],
+   "cozum": [
+    "Basmayınız, akıtmayın, atmayın: yüklem ve olumsuz.",
+    "III'te yüklem “yasaktır”.",
+    "“Yasak olan ne?” Yüzmek. Bir eylemin adı, isim-fiildir."
+   ],
+   "sure": 70
+  },
+  {
+   "id": "fiilimsi-13",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Okul kütüphanesinde nöbetçi olan Ege, panoya küçük notlar astı. Notlar şöyleydi:\n(I) __Onarılacak__ kitaplar arka masada duruyor.\n(II) __Kaybolan__ kartların yerine yenisi verilir.\n(III) Cuma günü kütüphaneye yeni raflar __gelecek__.\n(IV) Kitabı __getirirken__ kartınızı yanınıza alın.\nTürkçe öğretmeni notları okudu ve Ege'ye bir soru sordu: “Altını çizdiğim dört sözcükten üçü fiilimsi, biri değil. Hangisi olduğunu bulabilir misin?” Ege notları yeniden okudu, eklere değil sözcüklerin cümledeki işine baktı.",
+   "kok": "Altı çizili sözcüklerden hangisi fiilimsi değildir?",
+   "sik": [
+    "Onarılacak",
+    "Kaybolan",
+    "getirirken",
+    "gelecek"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Aynı eki almış ama “hangi kitaplar?” sorusuna cevap veriyor: sıfat-fiil.",
+    "“Hangi kartlar?” sorusuna cevap veriyor: sıfat-fiil.",
+    "“Ne zaman alın?” sorusuna cevap veriyor: zarf-fiil.",
+    null
+   ],
+   "ipucu": [
+    "Dört cümlenin yüklemini bul.",
+    "Altı çizili sözcüklerden biri aynı zamanda yüklem."
+   ],
+   "cozum": [
+    "I'in yüklemi “duruyor”, II'nin “verilir”, IV'ün “alın”.",
+    "III'ün yüklemi “gelecek”.",
+    "Yargı bildiren, zaman eki almış sözcük çekimli fiildir."
+   ],
+   "sure": 70
+  },
+  {
+   "id": "fiilimsi-14",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Melis bir öykü yazıyordu. İlk paragrafı ablasına okudu. Ablası, “Güzel ama art arda kısa cümleler okuru yoruyor. Aynı kişinin yaptığı iki işi zarf-fiille bağlarsan anlatım akar.” dedi. Melis şu iki cümleyi seçti:\n“Çocuk kapıyı araladı. Çocuk içeri baktı.”\nBirkaç deneme yaptı, denemeleri alt alta yazdı. Anlam değişmeyecek, iki iş yine aynı sırayla olacaktı. Sonunda ablasının önerisine tam uyan cümleyi buldu ve öyküsüne koydu.",
+   "kok": "Melis'in öyküsüne koyduğu cümle hangisidir?",
+   "sik": [
+    "Çocuk aralanan kapıdan içeri baktı.",
+    "Çocuk kapıyı aralayıp içeri baktı.",
+    "Çocuk kapıyı araladı ve içeri baktı.",
+    "Çocuk kapıyı aralamayı ve içeri bakmayı istedi."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "“Aralanan” sıfat-fiil. Kapıyı kimin araladığı da kaybolmuş.",
+    null,
+    "Cümleler “ve” bağlacıyla birleşmiş, zarf-fiil yok.",
+    "“Aralamayı, bakmayı” isim-fiil. Çocuk işi yapmamış, yalnız istemiş."
+   ],
+   "ipucu": [
+    "Ablasının iki isteği var: zarf-fiil kullanmak ve anlamı korumak.",
+    "Zarf-fiil eklerinden -ıp, -ip, -up, -üp iki işi art arda bağlar."
+   ],
+   "cozum": [
+    "Zarf-fiil taşıyan cümle aranıyor.",
+    "“Aralayıp” sözcüğü -ıp ekiyle iki işi bağlıyor.",
+    "Kapıyı aralayan da bakan da çocuk; anlam ve sıra korunmuş."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "fiilimsi-15",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Bora, aşağıdaki anıyı okuduktan sonra metindeki fiilimsileri türlerine göre sayacak ve bir tablo dolduracaktır.\n\n“Dedemin bahçesinde iki yaşlı kiraz ağacı var. Her haziran bütün aile orada toplanır. Kuzenim Baran sepetleri hazırlar, halam çimenlerin üstüne büyük bir örtü serer. Merdiveni ağaca hep dedem dayar. Dallara uzanmak en çok benim hoşuma gider. Kızaran kirazlar sabah güneşinde fener gibi parlar. Babam aşağıdan seslenir, bizi dikkatli olmaya çağırır. Sepetler dolunca hep birlikte gölgeye otururuz. Yere düşen kirazlara dokunmayız, onlar kuşların payıdır. Dedem her yıl aynı sözü söyler: ‘Kuşun hakkını unutma.’ Akşam eve yorgun ama mutlu döneriz. O kirazların tadı bütün kış aklımızdan çıkmaz.”\n\nBora sayarken iki yerde duraksamış: “unutma” ve “çıkmaz”. Bu sözcüklerin yüklem olup olmadığına bakmış, sonra tablosunu tamamlamış.",
+   "kok": "Bora'nın doğru doldurduğu tabloda hangi sayılar yer alır?",
+   "sik": [
+    "2 isim-fiil, 2 sıfat-fiil, 1 zarf-fiil",
+    "3 isim-fiil, 2 sıfat-fiil, 1 zarf-fiil",
+    "2 isim-fiil, 3 sıfat-fiil, 1 zarf-fiil",
+    "1 isim-fiil, 2 sıfat-fiil, 1 zarf-fiil"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "“Unutma” da isim-fiil sayılmış. Oysa o, olumsuz bir emirdir ve yüklemdir.",
+    "“Çıkmaz” da sıfat-fiil sayılmış. Oysa son cümlenin yüklemidir.",
+    "“Uzanmak” bulunmuş ama “olmaya” gözden kaçmış."
+   ],
+   "ipucu": [
+    "Her cümlenin yüklemini çiz. “Unutma” ve “çıkmaz” ne oldu?",
+    "Kalanlarda ara: -mak, -ma, -an, -en, -ınca, -unca."
+   ],
+   "cozum": [
+    "İsim-fiil: uzanmak, olmaya → 2.",
+    "Sıfat-fiil: kızaran, düşen → 2.",
+    "Zarf-fiil: dolunca → 1.",
+    "“Unutma” olumsuz emir, “çıkmaz” geniş zamanlı yüklem; sayılmaz."
+   ],
+   "sure": 140
+  },
+  {
+   "id": "fiilimsi-16",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Bir sınıfta “Fiilimsi Avı” adlı kart oyunu oynanıyor. Her kartta bir cümle yazılı. Oyuncu cümledeki sözcükleri inceliyor ve kartın puanını hesaplıyor. Puanlama şöyle:\n• Her isim-fiil 1 puan\n• Her sıfat-fiil 2 puan\n• Her zarf-fiil 3 puan\n• Kalıcı isim olmuş sözcükler ve çekimli fiiller 0 puan\n\nÖrnek kart: “Gülen bebek uyumayı reddetti.” Bu kartta “gülen” 2 puan, “uyumayı” 1 puan getirir. “Reddetti” yüklem olduğu için puan getirmez. Kartın toplamı 3 puandır.\n\nSıra Zilan'a geldiğinde desteden şu kartı çekti:\n“Çakmağı arayan dedem, sobayı yakmayı unutup bahçeye çıktı.”\n\nZilan önce yüklemi buldu, sonra cümlede fiilden türeyen sözcükleri tek tek defterine yazdı. Her birinin yanına puanını koydu, puanları topladı ve sonucu söyledi. Hakem kartın arkasındaki cevaba baktı, sonucun doğru olduğunu onayladı.",
+   "kok": "Zilan'ın bulduğu toplam puan kaçtır?",
+   "sik": [
+    "7",
+    "5",
+    "6",
+    "4"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "“Çakmak” da isim-fiil sayılmış. Burada bir aletin adıdır, kalıcı isimdir.",
+    "“Arayan” ve “unutup” sayılmış, “yakmayı” unutulmuş.",
+    null,
+    "“Yakmayı” ve “unutup” sayılmış, “arayan” unutulmuş."
+   ],
+   "ipucu": [
+    "Yüklem “çıktı”. Geriye fiilden gelen dört sözcük kalıyor.",
+    "Bu dört sözcükten biri artık bir alet adı. Onun puanı 0."
+   ],
+   "cozum": [
+    "Çakmağı: aletin adı, kalıcı isim → 0.",
+    "Arayan: hangi dedem? Sıfat-fiil → 2.",
+    "Yakmayı: neyi unuttu? İsim-fiil → 1.",
+    "Unutup: zarf-fiil → 3.",
+    "Toplam: 0 + 2 + 1 + 3 = 6."
+   ],
+   "sure": 130
+  },
+  {
+   "id": "fiilimsi-17",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Ninemin mutfağında her kış aynı telaş yaşanır. Bu yıl ben de yardıma gittim. Büyük tencere ocağın üstündeydi, içinde (I) __kavurma__ pişiyordu. Ninem ocağın başında duruyor, kimseyi yanına yaklaştırmıyordu. Bana önce hafif bir iş verdi: Odunları avludan içeri (II) __taşımaya__ başladım. Üç sefer sonra kollarım ağrıdı ama sesimi çıkarmadım. İçerisi sıcacıktı, camlar buğulanmıştı. Merakla tencerenin kapağına uzandım. Ninem hemen seslendi: “Oraya (III) __dokunma__, elin yanar!” Geri çekildim. Biraz sonra tahta kaşığı bana verdi, ağır ağır (IV) __karıştırmayı__ öğretti. “Acele yok.” dedi. “Tencere sabrı sever.” O gün anladım ki ninem bana yalnız yemek değil, sabır da öğretiyordu. Akşam sofrada herkes yemeği çok beğendi. Ninem bana göz kırptı, kimseye bir şey söylemedi. O küçük sır, günün en güzel yanıydı.",
+   "kok": "Altı çizili sözcüklerden hangileri isim-fiildir?",
+   "sik": [
+    "I ve II",
+    "II ve IV",
+    "III ve IV",
+    "I ve III"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "“Taşımaya” isim-fiil ama “kavurma” burada bir yemeğin adı, kalıcı isim.",
+    null,
+    "“Karıştırmayı” isim-fiil ama “dokunma” olumsuz emir.",
+    "Biri yemek adı, öteki olumsuz emir; ikisi de isim-fiil değil."
+   ],
+   "ipucu": [
+    "Dördünde de -ma/-me sesi var. Her birine “iş mi, eşya mı, uyarı mı?” diye sor.",
+    "“Neye başladım?” ve “Neyi öğretti?” sorularının cevaplarını bul."
+   ],
+   "cozum": [
+    "I: tencerede pişen yemek; kalıcı isim.",
+    "II: “Neye başladım?” Taşıma işine; isim-fiil.",
+    "III: “Elini sürme” uyarısı; olumsuz çekimli fiil.",
+    "IV: “Neyi öğretti?” Karıştırma işini; isim-fiil."
+   ],
+   "sure": 130
+  },
+  {
+   "id": "fiilimsi-18",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "“Akşama kadar yağan kar yolları kapattı.” cümlesindeki fiilimsinin türü, aşağıdakilerin hangisinde vardır?",
+   "sik": [
+    "Kar yağınca yollar kapandı.",
+    "Bütün gün kar yağmasını bekledik.",
+    "Dün gece köye kar yağmış.",
+    "Çatlamış bardağı çöpe attı."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "“Yağınca” aynı kökten ama zaman bildiriyor: zarf-fiil.",
+    "“Yağmasını” aynı kökten ama “neyi bekledik?” sorusunun cevabı: isim-fiil.",
+    "“Yağmış” yüklem; çekimli fiil.",
+    null
+   ],
+   "ipucu": [
+    "“Yağan” hangi soruya cevap veriyor: hangi, ne, ne zaman?",
+    "Aynı kökü değil, aynı görevi ara. Bir adı niteleyen sözcük lazım."
+   ],
+   "cozum": [
+    "“Hangi kar?” Yağan kar: sıfat-fiil.",
+    "“Hangi bardak?” Çatlamış bardak: o da sıfat-fiil.",
+    "-miş eki burada zaman değil, nitelik bildiriyor."
+   ],
+   "sure": 55
+  },
+  {
+   "id": "fiilimsi-19",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "Altı çizili sözcüklerden hangisi fiilimsi değildir?",
+   "sik": [
+    "Toprağı __kazmayı__ dedemden öğrendim.",
+    "Toprağı __kazarken__ eski bir çömlek bulduk.",
+    "Dedem __kazmayı__ omzuna alıp yola çıktı.",
+    "Toprağı __kazan__ işçiler gölgede dinlendi."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Burada kazma işi öğreniliyor: isim-fiil.",
+    "“Ne zaman bulduk?” sorusunun cevabı: zarf-fiil.",
+    null,
+    "“Hangi işçiler?” sorusunun cevabı: sıfat-fiil."
+   ],
+   "ipucu": [
+    "Dördü de aynı kökten. Hangisi omza alınabilecek bir şey?",
+    "Bir eylemi değil, bir aleti anlatan sözcüğü bul."
+   ],
+   "cozum": [
+    "“Omzuna alıp” dendiğine göre “kazma” burada bir alet.",
+    "Bir varlığa kalıcı ad olan sözcük fiilimsi sayılmaz.",
+    "Ötekiler kazma eylemini anlatmayı sürdürüyor."
+   ],
+   "sure": 55
+  },
+  {
+   "id": "fiilimsi-20",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Aras, doğa kulübüyle dere boyunda yürüyüşe çıktı. Kulüp başkanı herkesten gördüklerini kısa cümlelerle not etmesini istedi. Akşam Aras defterini açtı ve aynı sözcüğün iki cümlede geçtiğini fark etti:\n1. not: “Yukarıdaki dere bu yaz __kurumuş__.”\n2. not: “__Kurumuş__ derenin yatağında renkli taşlar bulduk.”\nSözcükler harfi harfine aynıydı ama Aras, cümledeki işlerinin farklı olduğunu düşündü. Notların kenarına bu farkı bir cümleyle yazdı. Kulüp başkanı notu okuyunca başını salladı ve “Tam isabet.” dedi.",
+   "kok": "Aras'ın notların kenarına yazdığı cümle hangisi olabilir?",
+   "sik": [
+    "Birincisi cümlenin yüklemi, ikincisi dereyi niteleyen bir sıfat-fiildir.",
+    "Birincisi sıfat-fiil, ikincisi cümlenin yüklemidir.",
+    "İkisi de aynı eki aldığı için sıfat-fiildir.",
+    "İkisi de geçmişi anlattığı için çekimli fiildir."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Görevler ters: İkinci cümlenin yüklemi “bulduk”.",
+    "Ekin aynı olması yetmez. Birincisi yargı bildiriyor.",
+    "İkincisi yargı bildirmiyor, “hangi dere?” sorusuna cevap veriyor."
+   ],
+   "ipucu": [
+    "İki notun yüklemini ayrı ayrı bul.",
+    "İkinci notta yüklem “bulduk”. O hâlde “kurumuş” orada ne yapıyor?"
+   ],
+   "cozum": [
+    "1. not: “Dere ne olmuş?” Kurumuş. Yüklem, çekimli fiil.",
+    "2. not: yüklem “bulduk”.",
+    "“Hangi dere?” Kurumuş dere. Sıfat-fiil."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "fiilimsi-21",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Masa tenisi turnuvasının finalinde Nazlı ile Umut karşılaştı. Okulun haber köşesi için maçı Ceren yazdı. Yazısından dört cümle şöyleydi:\n(I) Düdük __çalınca__ salon sessizleşti.\n(II) Umut son sayıyı kaybetti ama rakibinin elini __gülümseyerek__ sıktı.\n(III) Nazlı kupayı __alırken__ gözyaşlarını tutamadı.\n(IV) Annesini __görür görmez__ tribüne koştu.\nCeren yazıyı bitirdikten sonra altı çizili zarf-fiillere baktı. Üçü bir işin ne zaman yapıldığını anlatıyordu, biri ise farklıydı.",
+   "kok": "Altı çizili zarf-fiillerden hangisi eylemin nasıl yapıldığını bildirmektedir?",
+   "sik": [
+    "çalınca",
+    "alırken",
+    "görür görmez",
+    "gülümseyerek"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "“Ne zaman sessizleşti?” sorusuna cevap veriyor; zaman bildirir.",
+    "“Ne zaman tutamadı?” sorusuna cevap veriyor; zaman bildirir.",
+    "“Ne zaman koştu?” sorusuna cevap veriyor; zaman bildirir.",
+    null
+   ],
+   "ipucu": [
+    "Her yükleme önce “ne zaman?”, sonra “nasıl?” diye sor.",
+    "Yüklemler: sessizleşti, sıktı, tutamadı, koştu. “Nasıl?” hangisine uyuyor?"
+   ],
+   "cozum": [
+    "Ne zaman sessizleşti? Düdük çalınca.",
+    "Ne zaman tutamadı? Kupayı alırken.",
+    "Ne zaman koştu? Annesini görür görmez.",
+    "Nasıl sıktı? Gülümseyerek."
+   ],
+   "sure": 75
+  },
+  {
+   "id": "fiilimsi-22",
+   "rol": "kanit7",
+   "basamak": 4,
+   "metin": "(I) Kasabanın saat kulesi yıllar önce susmuştu. (II) Onu tamir etmeyi kimse göze alamıyordu. (III) Bu yaz kasabaya taşınan Zeki Usta, kuleyi uzun uzun inceledi. (IV) Paslı dişlileri temizleyip yağladı, kırılan parçanın yenisini kendi elleriyle yaptı.\n\nZeki Usta'nın yanında iki de çırak vardı. Usta onlara her akşam küçük bir ders verdi. Çocuklar vidaların, yayların, çarkların adını öğrendi. Kasabalılar önce bu işe pek inanmadı. Kulenin önünden her gün geçtiler, yukarı baktılar, başlarını salladılar. Üç hafta sonra bir pazar sabahı kule yeniden çaldı. Meydanda herkes bir an sustu. Yaşlı bir kadın saatine baktı ve gülümsedi. Çocuklar kulenin altında el ele tutuştu. O günden beri kasabada buluşmaların yeri değişmedi: saat kulesinin altı.\n\nBir Türkçe dersinde bu metnin numaralanmış ilk dört cümlesi tahtaya yazılmış, öğrenciler cümlelerdeki fiilimsileri incelemiştir.",
+   "kok": "Numaralanmış cümlelerle ilgili aşağıdaki bilgilerden hangisi yanlıştır?",
+   "sik": [
+    "I. cümlede fiilimsi yoktur.",
+    "III. cümlede zarf-fiil kullanılmıştır.",
+    "II. cümlede isim-fiil kullanılmıştır.",
+    "IV. cümlede iki farklı türde fiilimsi vardır."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Bu bilgi doğru: “Susmuştu” yüklemdir, başka fiil kökü yok.",
+    null,
+    "Bu bilgi doğru: “Tamir etmeyi” isim-fiildir.",
+    "Bu bilgi doğru: “Temizleyip” zarf-fiil, “kırılan” sıfat-fiil."
+   ],
+   "ipucu": [
+    "Soru yanlış bilgiyi istiyor. Her cümlede fiilimsileri bulup türlerini yaz.",
+    "III. cümlede “taşınan” hangi soruya cevap veriyor?"
+   ],
+   "cozum": [
+    "I: yüklem “susmuştu”, fiilimsi yok.",
+    "II: “etmeyi” → neyi? İsim-fiil.",
+    "III: “taşınan” → hangi Zeki Usta? Sıfat-fiil. “Uzun uzun” fiilden türememiştir.",
+    "IV: “temizleyip” zarf-fiil, “kırılan” sıfat-fiil.",
+    "III. cümlede zarf-fiil yoktur."
+   ],
+   "sure": 130
+  },
+  {
+   "id": "fiilimsi-23",
+   "rol": "kanit21",
+   "basamak": 2,
+   "kok": "Aşağıdaki cümlelerin hangisinde birden fazla fiilimsi vardır?",
+   "sik": [
+    "Koşan çocuklar terleyince su içti.",
+    "Terleyen çocuklar su içti.",
+    "Çocuklar koştu, terledi, su içti.",
+    "Çocuklar su içmek istedi."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Tek fiilimsi var: “terleyen”.",
+    "Üç fiil de yüklem; fiilimsi yok.",
+    "Tek fiilimsi var: “içmek”."
+   ],
+   "ipucu": [
+    "Her cümlede yüklemleri çiz, kalan fiil köklerini say.",
+    "Fiil çok olunca fiilimsi de çok olur sanma; art arda gelen yüklemler tuzaktır."
+   ],
+   "cozum": [
+    "Yüklem: “içti”.",
+    "“Koşan” sıfat-fiil, “terleyince” zarf-fiil.",
+    "Cümlede iki fiilimsi vardır."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "fiilimsi-24",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "İlçedeki kültür merkezinde bir halk oyunları gösterisi vardı. Kapıya şu yazı asılmıştı:\n“__Gecikenler__ salona arka kapıdan alınır.”\nKuzeniyle yazıyı okuyan Mira, “Bu sözcük bana tuhaf geldi.” dedi. “Fiilden türemiş ama hem çoğul eki almış hem de önünde durduğu bir ad yok.” Kuzeni güldü: “Tamamını düşün: geciken kişiler. ‘Kişiler’ sözünü söylemeyince eki ‘geciken’ almış.” Mira bu açıklamayı duyunca sözcüğün türünü hemen söyledi. Sonra içeri girip yerlerine oturdular.",
+   "kok": "Mira'nın “gecikenler” sözcüğü için söylediği doğru bilgi hangisidir?",
+   "sik": [
+    "İsim-fiildir; çoğul eki aldığı için eylemin adı olmuştur.",
+    "Zarf-fiildir; kişilerin ne zaman alındığını bildirir.",
+    "Sıfat-fiildir; nitelediği ad düşünce onun yerini tutmuştur.",
+    "Çekimli fiildir; -ler eki onlar kişisini gösterir."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "İsim-fiil -ma, -ış, -mak ekleriyle kurulur; -en bunlardan değil.",
+    "Sözcük zamanı değil, kimlerin alındığını anlatıyor.",
+    null,
+    "Cümlenin yüklemi “alınır”; “gecikenler” yargı bildirmiyor."
+   ],
+   "ipucu": [
+    "Kuzeninin tamamladığı biçime bak: “geciken kişiler”.",
+    "“Hangi kişiler?” sorusuna cevap veren fiilimsinin adı neydi?"
+   ],
+   "cozum": [
+    "Tam biçimi: “geciken kişiler”.",
+    "“Hangi kişiler?” Geciken: sıfat-fiil.",
+    "“Kişiler” düşünce -ler ekini “geciken” almış, adlaşmıştır.",
+    "Görevi değişse de sıfat-fiil olarak kalır."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "fiilimsi-25",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "İzci grubu, gece kamp kurduğu yerden sabah ayrılacaktı. Grubun yazıcısı Kuzey, kamp defterine o günle ilgili dört cümle yazdı:\n(I) Yanımızdaki dere yazın da __kurumaz__.\n(II) Rehberimiz __sönmemiş__ ateşi hemen gördü.\n(III) İki arkadaşımız külleri bol suyla __ıslatmış__.\n(IV) Akşama doğru kuvvetli bir rüzgâr __çıkacak__.\nKuzey altını çizdiği sözcüklerin hepsinin sıfat-fiil eklerine benzeyen ekler aldığını gördü: -maz, -miş, -acak. Ama cümleleri dikkatle okuyunca bunlardan yalnız birinin gerçekten fiilimsi olduğunu anladı.",
+   "kok": "Altı çizili sözcüklerden hangisi fiilimsidir?",
+   "sik": [
+    "kurumaz",
+    "sönmemiş",
+    "ıslatmış",
+    "çıkacak"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Birinci cümlenin yüklemi; “dere ne yapmaz?” sorusunun cevabı.",
+    null,
+    "Üçüncü cümlenin yüklemi; “ne yapmış?” sorusunun cevabı.",
+    "Dördüncü cümlenin yüklemi; “ne olacak?” sorusunun cevabı."
+   ],
+   "ipucu": [
+    "Ekler seni yanıltmasın, her cümlenin yüklemini bul.",
+    "Üç sözcük cümlenin sonunda yargı bildiriyor. Biri ise bir adın önünde duruyor."
+   ],
+   "cozum": [
+    "I, III ve IV'te altı çizili sözcük yüklemdir.",
+    "II'nin yüklemi “gördü”.",
+    "“Hangi ateş?” Sönmemiş ateş: sıfat-fiil."
+   ],
+   "sure": 75
+  },
+  {
+   "id": "fiilimsi-26",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Bir müzedeki kaçış oyununda son kapı dört haneli bir şifreyle açılıyor. Duvarda şifrenin anahtarı yazılı:\n• İsim-fiil: 1\n• Sıfat-fiil: 2\n• Zarf-fiil: 3\n• Fiilimsi olmayan sözcük: 0\n\nMasanın üstünde de şu mektup duruyor. Altı çizili sözcüklerin sayıları, mektuptaki sırayla yazılınca şifre ortaya çıkıyor:\n\n“Sevgili konuk, pencereden dışarı __bakınca__ eski çınarı göreceksin. Masadaki soğuk __içecek__ senin için, önce biraz soluklan. Bu odanın sırrını __çözmek__ sabır ister. Saatin arkasına __saklanan__ anahtar sana yol gösterir. Acele yok, kapı seni bekler.”\n\nÜç arkadaş mektubu birlikte okudu. İkinci sözcükte aralarında küçük bir tartışma çıktı. Biri, “-ecek eki sıfat-fiil yapar.” dedi. Öteki, “Burada bir eylemden mi söz ediliyor, yoksa bardağın içindeki şeyden mi?” diye sordu. Bu soru tartışmayı bitirdi. Şifreyi girdiler, kapı ilk denemede açıldı.",
+   "kok": "Kapıyı açan şifre hangisidir?",
+   "sik": [
+    "3212",
+    "2013",
+    "3021",
+    "3012"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "“İçecek” sıfat-fiil sayılmış. Burada bardaktaki şeyin adıdır, kalıcı isimdir.",
+    "Birinci ve dördüncü sözcüklerin türleri yer değiştirmiş.",
+    "“Çözmek” ile “saklanan”ın türleri karışmış.",
+    null
+   ],
+   "ipucu": [
+    "Her sözcüğün altına rakamını yaz, sonra soldan sağa oku.",
+    "“Hangi anahtar?”, “Ne sabır ister?”, “Ne zaman göreceksin?” sorularını sor."
+   ],
+   "cozum": [
+    "Bakınca: ne zaman göreceksin? Zarf-fiil → 3.",
+    "İçecek: masadaki şeyin adı, kalıcı isim → 0.",
+    "Çözmek: sabır isteyen ne? İsim-fiil → 1.",
+    "Saklanan: hangi anahtar? Sıfat-fiil → 2.",
+    "Şifre: 3012."
+   ],
+   "sure": 140
+  },
+  {
+   "id": "fiilimsi-27",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Okul dergisine deniz öyküsü yazan Atlas, taslağındaki kısa cümleleri birleştirmek istedi. Her birinde bir fiilimsi kullandı. Taslağın ilk ve son hâli şöyleydi:\n\n(I) Fırtına koptu. Tekneler limana döndü. → Fırtına kopunca tekneler limana döndü.\n(II) Bir ağ yırtılmıştı. Balıkçı onu onardı. → Balıkçı yırtılan ağı onardı.\n(III) Kaptan bekliyordu. Bunu hiç sevmiyordu. → Kaptan beklemeyi hiç sevmiyordu.\n(IV) Martılar bağırıyordu. Kıyıya yaklaştılar. → Martılar bağırarak kıyıya yaklaştı.\n\nDerginin danışmanı iki sütunu yan yana okudu. Son hâlin daha akıcı olduğunu söyledi. Sonra Atlas'tan küçük bir iş daha istedi: Dört yeni cümlede kullandığı fiilimsileri türlerine göre gruplayacak, aynı türden olanları aynı renkle işaretleyecekti. Atlas her fiilimsinin cümledeki sorusunu buldu: Hangi? Neyi? Ne zaman? Nasıl? Bu sorular ona yol gösterdi. Renkleri seçti ve sayfayı danışmana geri verdi.",
+   "kok": "Atlas'ın renklendirmesiyle ilgili aşağıdakilerden hangisi doğrudur?",
+   "sik": [
+    "I ve II aynı renkte, III ve IV birbirinden farklı renklerdedir.",
+    "II ve III aynı renkte, I ve IV birbirinden farklı renklerdedir.",
+    "I ve IV aynı renkte, II ve III birbirinden farklı renklerdedir.",
+    "Dört cümlenin her biri ayrı bir renktedir."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "“Kopunca” ne zaman, “yırtılan” hangi sorusunun cevabı; türleri farklı.",
+    "“Yırtılan” sıfat-fiil, “beklemeyi” isim-fiil; türleri farklı.",
+    null,
+    "Fiilimsinin üç türü var. Zaman ve durum bildirenler aynı türdendir."
+   ],
+   "ipucu": [
+    "Yeni cümlelerdeki fiilimsiler: kopunca, yırtılan, beklemeyi, bağırarak.",
+    "“Ne zaman?” ve “nasıl?” sorularının ikisi de aynı türü gösterir."
+   ],
+   "cozum": [
+    "Kopunca: ne zaman? Zarf-fiil.",
+    "Yırtılan: hangi ağ? Sıfat-fiil.",
+    "Beklemeyi: neyi? İsim-fiil.",
+    "Bağırarak: nasıl? Zarf-fiil.",
+    "I ve IV aynı tür; II ve III hem onlardan hem birbirinden farklı."
+   ],
+   "sure": 150
+  }
+ ]
+}

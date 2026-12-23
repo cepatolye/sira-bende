@@ -1,0 +1,1079 @@
+{
+ "id": "cumle",
+ "ders": "turkce",
+ "ad": "Cümlede anlam",
+ "soz": "Bu konu bitince bir cümlenin ne söylediğini, neyi sezdirdiğini ve neyi söylemediğini ayırt edebileceksin.",
+ "nerede": "Bir haberin bilgi mi görüş mü verdiğini anlamakta, bir duyurunun şartlarını kaçırmamakta işe yarar. Paragraf sorularında şık elemeyi de bu beceri sağlar.",
+ "onkosul": [
+  "sozcuk"
+ ],
+ "temel": [
+  {
+   "baslik": "Yargı nedir?",
+   "metin": "Yargı, cümlenin bildirdiği düşünce ya da bilgidir. Cümlede anlam sorularında önce yargıyı bul: Kim ya da ne hakkında ne söyleniyor?",
+   "ornek": "“Kar yağınca okul tatil edildi.” → Okulun tatil edildiği söyleniyor."
+  },
+  {
+   "baslik": "Cümleye soru sormak",
+   "metin": "Cümledeki ilişkiyi soru buldurur. “Neden?”, “Hangi amaçla?”, “Hangi koşulla?” sorularını sırayla sor. Hangisi doğal bir cevap alıyorsa ilişki odur.",
+   "ornek": "“Üşüdüğü için eve girdi.” → Neden? Üşüdüğü için."
+  }
+ ],
+ "hap": [
+  {
+   "baslik": "Neden mi, amaç mı?",
+   "metin": "Neden, işten önce olmuştur. Amaç ise ulaşılmak istenendir, henüz gerçekleşmemiştir. “İçin” ikisinde de bulunabilir. Yerine “amacıyla” koy; anlam bozulmuyorsa amaçtır.",
+   "ornek": "Üşüdüğü için koştu. (neden) – Isınmak için koştu. (amaç)",
+   "tuzak": "“İçin” sözcüğünü görür görmez neden-sonuç demek."
+  },
+  {
+   "baslik": "Koşul",
+   "metin": "Koşulda bir işin olması, başka bir işe bağlıdır. “-sa/-se” eki yaygındır ama tek işaret değildir: “şartıyla”, “üzere”, “-dıkça”, “ancak... -ınca” da koşul bildirebilir.",
+   "ornek": "Yarın getirmek üzere kitabı alabilirsin.",
+   "tuzak": "“-sa” görmeyince koşul yok sanmak."
+  },
+  {
+   "baslik": "Karşılaştırma",
+   "metin": "En az iki varlık, kavram ya da durum, ortak bir yönden ölçülür. İki soru sor: Neler karşılaştırılıyor? Hangi yönden?",
+   "ornek": "Bu yol, ötekinden kısa. (iki yol, uzunluk yönünden)",
+   "tuzak": "“Hangi yönden?” sorusunu atlayıp metinde olmayan bir yönü seçmek."
+  },
+  {
+   "baslik": "Öznel ve nesnel yargı",
+   "metin": "Nesnel yargı ölçülerek, sayılarak ya da kayıtlara bakılarak doğrulanır. Öznel yargı kişiden kişiye değişir. Bir ziyaretçi “Bence öyle değil.” diyebiliyorsa yargı özneldir.",
+   "ornek": "Göl 14 metre derin. (nesnel) – Göl çok huzurlu. (öznel)",
+   "tuzak": "İçinde sayı geçen her cümleyi nesnel saymak."
+  },
+  {
+   "baslik": "Örtülü anlam",
+   "metin": "Cümle bazen açıkça yazmadığı bir bilgiyi sezdirir. “Da, bile, artık, yine, ilk kez” gibi sözleri çıkarıp cümleyi yeniden oku. Eksilen bilgi, örtülü anlamdır.",
+   "ornek": "Arda da geldi. → Arda'dan başka gelen de var.",
+   "tuzak": "Sezdirileni aşıp tahmin yürütmek: Kimin geldiğini cümle söylemiyor."
+  },
+  {
+   "baslik": "Yorum, cümleyi aşmaz",
+   "metin": "Kesin çıkarılan yargının cümlede bir kanıtı vardır. Cümle birleştirirken de aynı ölçüt geçerlidir: Bilgi eksilmez, eklenmez, neden ile sonuç yer değiştirmez.",
+   "ornek": "“Bugün geç kaldı.” → “Hep geç kalır.” çıkarılamaz.",
+   "tuzak": "“Hep, hiç, yalnızca, tek neden” gibi kesin sözleri fark etmeden geçmek."
+  }
+ ],
+ "gorsel": [
+  {
+   "baslik": "Neden geride, amaç ileride",
+   "svg": "<svg viewBox='0 0 320 200'><line class='c-cizgi' x1='20' y1='100' x2='300' y2='100'/><polyline class='c-cizgi' points='290,93 300,100 290,107'/><circle class='c-dolu' cx='60' cy='100' r='14'/><circle class='c-dolu2' cx='160' cy='100' r='14'/><circle class='c-dolu3' cx='260' cy='100' r='14'/><text class='c-yazi' x='60' y='70' font-size='14' text-anchor='middle'>Neden</text><text class='c-yazi' x='160' y='70' font-size='14' text-anchor='middle'>Yapılan iş</text><text class='c-yazi' x='260' y='70' font-size='14' text-anchor='middle'>Amaç</text><text class='c-yazi' x='60' y='140' font-size='12' text-anchor='middle'>Hava karardı</text><text class='c-yazi' x='160' y='140' font-size='12' text-anchor='middle'>Lambayı yaktı</text><text class='c-yazi' x='260' y='140' font-size='12' text-anchor='middle'>Kitap okumak</text></svg>",
+   "balon": [
+    {
+     "x": 19,
+     "y": 85,
+     "metin": "Önce oldu: Karardığı için yaktı"
+    },
+    {
+     "x": 50,
+     "y": 20,
+     "metin": "Soruyu bu işe sor: Neden? Hangi amaçla?"
+    },
+    {
+     "x": 81,
+     "y": 85,
+     "metin": "Henüz olmadı, isteniyor: Okumak için yaktı"
+    }
+   ]
+  },
+  {
+   "baslik": "Söylenen ve sezdirilen",
+   "svg": "<svg viewBox='0 0 320 200'><rect class='c-dolu2' x='90' y='20' width='140' height='46' rx='8'/><text class='c-yazi' x='160' y='48' font-size='15' text-anchor='middle'>Arda da geldi.</text><line class='c-vurgu' x1='10' y1='84' x2='310' y2='84'/><rect class='c-dolu' x='50' y='102' width='220' height='78' rx='8'/><text class='c-yazi' x='160' y='134' font-size='14' text-anchor='middle'>Arda'dan başka</text><text class='c-yazi' x='160' y='156' font-size='14' text-anchor='middle'>gelen de var.</text></svg>",
+   "balon": [
+    {
+     "x": 78,
+     "y": 18,
+     "metin": "Yazılan: Gözünle okuduğun bilgi"
+    },
+    {
+     "x": 10,
+     "y": 42,
+     "metin": "Bu çizgiyi “da” sözcüğü aşırır"
+    },
+    {
+     "x": 85,
+     "y": 75,
+     "metin": "Sezdirilen: Yazılmadı ama kesin"
+    },
+    {
+     "x": 15,
+     "y": 92,
+     "metin": "Kimin geldiği ise bilinmiyor, ekleme"
+    }
+   ]
+  }
+ ],
+ "kagit": [
+  {
+   "soru": "“Sesini kaydetmek için sessiz bir oda aradı.” ve “Sesi kısıldığı için kaydı erteledi.” cümlelerindeki ilişkiler nelerdir?",
+   "satir": [
+    {
+     "yaz": "1: için → amacıyla? “Kaydetmek amacıyla aradı.” ✓",
+     "balon": "“Amacıyla” uyuyorsa amaçtır."
+    },
+    {
+     "yaz": "1 → amaç-sonuç",
+     "balon": "Kayıt henüz yapılmadı, isteniyor."
+    },
+    {
+     "yaz": "2: için → amacıyla? “Kısılması amacıyla erteledi.” ✗",
+     "balon": "Anlam bozuldu, amaç olamaz."
+    },
+    {
+     "yaz": "2: önce kısıldı → sonra erteledi",
+     "balon": "Önce olan, sonrakini doğurmuş."
+    },
+    {
+     "yaz": "2 → neden-sonuç",
+     "balon": "Zaman sırası seni doğrular."
+    }
+   ],
+   "sonuc": "1. cümle amaç-sonuç, 2. cümle neden-sonuç"
+  },
+  {
+   "soru": "“Bu hafta kursa yine en erken Nehir geldi.” cümlesinden hangisi çıkar: “Nehir kursu çok seviyor.” mu, “Nehir daha önce de en erken gelmişti.” mi?",
+   "satir": [
+    {
+     "yaz": "yine, en erken",
+     "balon": "Anlam taşıyan küçük sözcüklerin altını çiz."
+    },
+    {
+     "yaz": "yine → daha önce de olmuş",
+     "balon": "“Yine”yi çıkarınca bu bilgi kaybolur."
+    },
+    {
+     "yaz": "“çok seviyor” → kanıt? yok ✗",
+     "balon": "Olabilir ama cümlede yazmıyor."
+    },
+    {
+     "yaz": "“daha önce de” → kanıt: yine ✓",
+     "balon": "Parmağınla gösterebildiğini seç."
+    }
+   ],
+   "sonuc": "Nehir daha önce de en erken gelmişti."
+  },
+  {
+   "soru": "Şu iki cümleyi birleştir: “Çeşmenin suyu azaldı.” “Köylüler, su biriktirmek için bir havuz yaptı.”",
+   "satir": [
+    {
+     "yaz": "Bilgi 1: su azaldı",
+     "balon": "Her bilgiyi ayrı satıra yaz."
+    },
+    {
+     "yaz": "Bilgi 2: havuz yapıldı, amaç: su biriktirmek",
+     "balon": "Amacı da yaz, birleştirirken düşmesin."
+    },
+    {
+     "yaz": "Sıra: azaldı → havuz yapıldı",
+     "balon": "Önce olanı başa al."
+    },
+    {
+     "yaz": "Çeşmenin suyu azalınca köylüler, su biriktirmek için bir havuz yaptı.",
+     "balon": "İlişkiyi kuran eki ekle: -ınca."
+    },
+    {
+     "yaz": "Kontrol: eksik yok ✓ ek bilgi yok ✓",
+     "balon": "İki soruyla denetle, bitir."
+    }
+   ],
+   "sonuc": "Çeşmenin suyu azalınca köylüler, su biriktirmek için bir havuz yaptı."
+  }
+ ],
+ "sorular": [
+  {
+   "id": "cumle-01",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "Aşağıdaki cümlelerin hangisinde neden-sonuç ilişkisi vardır?",
+   "sik": [
+    "Kitap almak için çarşıya indi.",
+    "Yollar buz tuttuğu için servis gecikti.",
+    "Erken kalkarsan gün doğumunu görürsün.",
+    "Bu köprü, ötekinden daha uzundur."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Kitap almak, çarşıya inmenin amacıdır; henüz gerçekleşmemiştir.",
+    null,
+    "Gün doğumunu görmek bir koşula bağlanmıştır.",
+    "İki köprü karşılaştırılmıştır; neden bildirilmemiştir."
+   ],
+   "ipucu": [
+    "Hangi cümlede bir olay, başka bir olay yüzünden gerçekleşmiş?",
+    "“Neden gecikti?”, “Neden indi?” diye sor. Cevap daha önce olmuş bir şey mi?"
+   ],
+   "cozum": [
+    "Önce yollar buz tutmuş, bu yüzden servis gecikmiş.",
+    "Neden önce, sonuç sonra: neden-sonuç ilişkisi."
+   ],
+   "sure": 35
+  },
+  {
+   "id": "cumle-02",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "Aşağıdaki cümlelerin hangisi nesnel bir yargıdır?",
+   "sik": [
+    "Kitap 214 sayfadan ve dokuz bölümden oluşuyor.",
+    "Kitabın en güzel bölümü sonuncusudur.",
+    "Yazarın sıcak dili okuru hemen sarıyor.",
+    "Kapaktaki resim kitaba hiç yakışmamış."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "“En güzel”, kişiden kişiye değişir.",
+    "“Sıcak dil” ve “hemen sarmak” kişisel görüştür.",
+    "Yakışıp yakışmadığı beğeniye bağlıdır."
+   ],
+   "ipucu": [
+    "Hangi bilgiyi kitabı eline alıp kontrol edebilirsin?",
+    "Beğeni bildiren sözcükleri işaretle: güzel, sıcak, yakışmak..."
+   ],
+   "cozum": [
+    "Sayfa ve bölüm sayısı sayılarak doğrulanır.",
+    "Kişiden kişiye değişmeyen, kanıtlanabilen yargı nesneldir."
+   ],
+   "sure": 30
+  },
+  {
+   "id": "cumle-03",
+   "rol": "yoklama",
+   "basamak": 2,
+   "kok": "Aşağıdaki cümlelerin hangisinde yargı bir koşula bağlanmıştır?",
+   "sik": [
+    "Babasını karşılamak üzere istasyona gitti.",
+    "Yağmur başlayınca maç yarıda kaldı.",
+    "Akşama geri getirmek üzere bisikletimi alabilirsin.",
+    "Bebeği uyandırmamak için kapıyı yavaşça kapattı."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "“Üzere” burada amaç bildirir: Karşılamak için gitti.",
+    "Maçın yarıda kalmasının nedeni anlatılıyor; koşul yok.",
+    null,
+    "Kapıyı yavaş kapatmanın amacı anlatılıyor."
+   ],
+   "ipucu": [
+    "Hangi cümlede “ancak şunu yaparsan” anlamı var?",
+    "“Üzere” iki cümlede geçiyor. Birinin yerine “şartıyla” koyabilirsin."
+   ],
+   "cozum": [
+    "“Akşama geri getirmek şartıyla alabilirsin.” denebilir.",
+    "Bisikleti alma izni, geri getirme koşuluna bağlıdır."
+   ],
+   "sure": 45
+  },
+  {
+   "id": "cumle-04",
+   "rol": "yoklama",
+   "basamak": 3,
+   "metin": "Köy okulunun bahçesine bu yıl da ceviz fidanı dikildi. Çukurları öğrenciler açtı, ilk suyu onlar verdi. Fidanların yanına birer isimlik konuldu; her fidanın bakımını bir öğrenci üstlendi. Öğretmenleri, geçen yıl dikilenlerden yalnızca dördünün tuttuğunu hatırlattı ve “Bu sefer her birinin sorumlusu var.” dedi. Öğrenciler, yaz tatilinde kimin hangi gün sulama yapacağını gösteren bir çizelge hazırladı. Öğretmen, çizelgenin ilk satırına kendi adını yazdı.",
+   "kok": "Bu metinden aşağıdakilerin hangisi kesin olarak çıkarılabilir?",
+   "sik": [
+    "Geçen yılki fidanlar susuzluktan kurumuştur.",
+    "Bu yıl dikilen fidanların tamamı tutacaktır.",
+    "Yazın bütün fidanları öğretmen sulayacaktır.",
+    "Okulun bahçesine daha önce de ceviz fidanı dikilmiştir."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Fidanların tutmadığı metinde var ama nedeni söylenmiyor.",
+    "Gelecekle ilgili bir beklentidir; metin bunu kesin söylemiyor.",
+    "Öğretmen çizelgenin yalnızca ilk satırında; sulama paylaşılmış.",
+    null
+   ],
+   "ipucu": [
+    "“Bu yıl da” sözündeki “da” ne sezdiriyor?",
+    "Her yargı için metinde parmağınla gösterebileceğin bir kanıt ara."
+   ],
+   "cozum": [
+    "“Bu yıl da ceviz fidanı dikildi” sözündeki “da”, bunun daha önce de yapıldığını sezdirir.",
+    "“Geçen yıl dikilenler” sözü bunu doğrular.",
+    "Öteki yargılar metinde söylenmeyen bilgiler ekliyor."
+   ],
+   "sure": 75
+  },
+  {
+   "id": "cumle-05",
+   "rol": "yoklama",
+   "basamak": 4,
+   "metin": "(I) İlçenin girişindeki taş köprü, üç kemerden oluşuyor ve kırk iki metre uzunluğunda. (II) Yapımında, dört kilometre ötedeki ocaktan getirilen sarı taşlar kullanılmış. (III) Köprünün suya düşen gölgesi, ilçeye masalsı bir hava katıyor. (IV) Köprünün orta ayağı 1987'deki selde zarar görmüş, onarım iki yıl sürmüş. (V) Bugün köprüden yalnızca yayalar geçebiliyor; araçlar, yüz metre aşağıdaki beton köprüyü kullanıyor. (VI) Beton köprü, taş köprünün zarafeti yanında oldukça ruhsuz kalıyor. (VII) Her eylülde köprünün üzerinde bir fotoğraf sergisi açılıyor, sergiye ilçedeki üç okulun öğrencileri katılıyor. (VIII) Geçen yılki sergide altmış dört fotoğraf yer aldı. Fotoğrafların konusu her yıl değişiyor; bu yılki konu “su” olarak duyuruldu. Sergi üç gün açık kalacak ve ardından fotoğraflar ilçe kütüphanesine taşınacak.",
+   "kok": "Bu metinde numaralanmış cümlelerden hangileri kişisel görüş içermektedir?",
+   "sik": [
+    "I ve IV",
+    "II ve VII",
+    "III ve VI",
+    "V ve VIII"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Uzunluk ölçülebilir, sel ve onarım kayıtlardan doğrulanabilir.",
+    "Taşların geldiği yer ve sergiye katılanlar araştırılarak doğrulanabilir.",
+    null,
+    "Kimlerin geçebildiği ve fotoğraf sayısı kontrol edilebilir."
+   ],
+   "ipucu": [
+    "Her cümle için sor: Bunu ölçerek, sayarak ya da kayıtlara bakarak doğrulayabilir miyim?",
+    "“Masalsı” ve “ruhsuz” gibi sözcükleri ara."
+   ],
+   "cozum": [
+    "I, II, IV, V, VII ve VIII'deki bilgiler ölçülebilir, sayılabilir ya da kayıtlardan doğrulanabilir.",
+    "III'teki “masalsı bir hava” kişiden kişiye değişir.",
+    "VI'daki “zarafet” ve “ruhsuz” da beğeni bildirir.",
+    "Öyleyse III ve VI özneldir."
+   ],
+   "sure": 110
+  },
+  {
+   "id": "cumle-06",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Aşağıdaki cümlelerin hangisinde amaç-sonuç ilişkisi vardır?",
+   "sik": [
+    "Maçın başını kaçırmamak için eve koştu.",
+    "Çok yorulduğu için erken uyudu.",
+    "Elektrik kesildiğinden asansör durdu.",
+    "Kar yağınca köy yolu kapandı."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Yorgunluk uykudan önce olmuştur; bu bir nedendir.",
+    "Elektriğin kesilmesi, asansörün durmasının nedenidir.",
+    "Karın yağması, yolun kapanmasının nedenidir."
+   ],
+   "ipucu": [
+    "Hangi cümlede kişi, ulaşmak istediği bir şey için hareket ediyor?",
+    "“Hangi amaçla?” sorusuna cevap veren cümleyi bul."
+   ],
+   "cozum": [
+    "Eve hangi amaçla koştu? Maçın başını kaçırmamak amacıyla.",
+    "Amaç henüz gerçekleşmemiştir; kişi onun için çabalar."
+   ],
+   "sure": 35
+  },
+  {
+   "id": "cumle-07",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Aşağıdaki cümlelerin hangisinde karşılaştırma yapılmıştır?",
+   "sik": [
+    "Bahçedeki elmalar kızarmaya başladı.",
+    "Kasaları akşama kadar depoya taşıdık.",
+    "Dedem, seçtiği elmaları kilere dizdi.",
+    "Bu yıl geçen yılkinden az elma topladık."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Elmaların durumu anlatılıyor; başka bir şeyle ölçülmüyor.",
+    "Yapılan iş ve zamanı anlatılıyor.",
+    "Yalnızca dedenin yaptığı iş anlatılıyor.",
+    null
+   ],
+   "ipucu": [
+    "Karşılaştırma için en az iki şey gerekir. Hangi cümlede iki şey var?",
+    "“Daha, en, göre, kadar, -den az” gibi ölçü bildiren sözlere bak."
+   ],
+   "cozum": [
+    "Bu yılki ürün ile geçen yılki ürün, miktar yönünden karşılaştırılmış."
+   ],
+   "sure": 30
+  },
+  {
+   "id": "cumle-08",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Aşağıdaki cümlelerin hangisi öznel bir yargıdır?",
+   "sik": [
+    "Müze pazartesi günleri kapalıdır.",
+    "Sergide otuz beş tablo yer alıyor.",
+    "Tabloların renkleri insana huzur veriyor.",
+    "Sergi, eylülün son haftasında açıldı."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Müzenin kapısındaki saatlerden doğrulanabilir.",
+    "Tablolar sayılarak doğrulanabilir.",
+    null,
+    "Açılış tarihi kayıtlardan doğrulanabilir."
+   ],
+   "ipucu": [
+    "Hangi cümleye bir ziyaretçi “Bence öyle değil.” diyebilir?",
+    "Duygu bildiren sözcüğü ara."
+   ],
+   "cozum": [
+    "Aynı renkler birine huzur verirken başkasına vermeyebilir.",
+    "Kişiden kişiye değişen yargı özneldir."
+   ],
+   "sure": 30
+  },
+  {
+   "id": "cumle-09",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "“Toplantıya Berfin bile zamanında geldi.” cümlesinden aşağıdakilerin hangisi çıkarılabilir?",
+   "sik": [
+    "Toplantıya yalnızca Berfin gelmiştir.",
+    "Berfin'in zamanında gelmesi pek beklenmiyordu.",
+    "Berfin, toplantıya herkesten önce gelmiştir.",
+    "Toplantı, belirlenen saatten geç başlamıştır."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "“Bile” sözü, başka gelenlerin de olduğunu sezdirir; tersini söylemez.",
+    null,
+    "Zamanında gelmek, ilk gelen olmak demek değildir.",
+    "Toplantının başlama saatiyle ilgili bilgi yok."
+   ],
+   "ipucu": [
+    "“Bile”yi çıkar, cümleyi yeniden oku. Ne eksildi?",
+    "“Bunu ben bile yaptım.” diyen kişi kendisi için ne düşünüyor?"
+   ],
+   "cozum": [
+    "“Bile”, beklenmeyen bir durum olduğunu sezdirir.",
+    "Demek ki Berfin'in zamanında gelmesi beklenmiyordu."
+   ],
+   "sure": 45
+  },
+  {
+   "id": "cumle-10",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "I. Vadideki arı sayısı son yıllarda azaldı.\nII. Bu yüzden elma ağaçları yeterince tozlaşamadı.\nIII. Üreticiler, tozlaşmayı artırmak amacıyla bahçelerine kovan yerleştirdi.",
+   "kok": "Bu cümlelerin anlam kaybı olmadan birleştirilmiş hâli aşağıdakilerden hangisidir?",
+   "sik": [
+    "Üreticiler bahçelerine kovan yerleştirdiği için vadideki arılar azaldı ve elma ağaçları yeterince tozlaşamadı.",
+    "Vadide arı sayısının azalmasıyla elma ağaçları yeterince tozlaşamayınca üreticiler, tozlaşmayı artırmak için bahçelerine kovan yerleştirdi.",
+    "Vadide arı sayısı azalsa da elma ağaçları yeterince tozlaştı; üreticiler yine de bahçelerine kovan yerleştirdi.",
+    "Vadide arı sayısı azalınca üreticiler, elma yerine bal üretmek için bahçelerine kovan yerleştirdi."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Neden ile sonuç yer değiştirmiş: Kovan, azalmanın nedeni değil, çözümüdür.",
+    null,
+    "Tozlaşmanın yeterli olduğu söylenmiş; II. cümlenin tersidir.",
+    "Bal üretme amacı cümlelerde yok; tozlaşma bilgisi de düşmüş."
+   ],
+   "ipucu": [
+    "Önce sırayı yaz: Ne oldu, bu neye yol açtı, ne yapıldı?",
+    "Kovanlar hangi amaçla konmuştu? Bu amacı koruyan cümleyi ara."
+   ],
+   "cozum": [
+    "Sıra: Arı azaldı → tozlaşma yetmedi → tozlaşmayı artırmak için kovan kondu.",
+    "Üç bilgiyi de aynı ilişkiyle veren tek cümle, tozlaşma amacını koruyan cümledir."
+   ],
+   "sure": 60
+  },
+  {
+   "id": "cumle-11",
+   "rol": "calis",
+   "basamak": 2,
+   "kok": "“İçin” sözcüğü aşağıdaki cümlelerin hangisine ötekilerden farklı bir anlam katmıştır?",
+   "sik": [
+    "Sesini duyurmak için pencereye çıktı.",
+    "Unutmamak için tarihi avucuna yazdı.",
+    "Sınava hazırlanmak için kütüphaneye gitti.",
+    "Yağmur yağdığı için pikniği erteledik."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Pencereye çıkmanın amacı bildiriliyor.",
+    "Avucuna yazmanın amacı bildiriliyor.",
+    "Kütüphaneye gitmenin amacı bildiriliyor.",
+    null
+   ],
+   "ipucu": [
+    "“İçin”in yerine “amacıyla” koymayı dene.",
+    "“Yağmur yağması amacıyla erteledik” denir mi?"
+   ],
+   "cozum": [
+    "Üç cümlede “için” yerine “amacıyla” gelebilir: amaç.",
+    "Yağmur ertelemeden önce yağmıştır: neden."
+   ],
+   "sure": 45
+  },
+  {
+   "id": "cumle-12",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Zeliha, ninesinin ekşi mayalı ekmeğini çok severdi. Geçen kış ninesi hastalanınca o ekmek haftalarca yapılamadı; çünkü tarif hiçbir yerde yazılı değildi. Ninesi iyileşince Zeliha bir defter aldı. Hafta sonları mutfakta oturup unun, suyun, bekleme süresinin ölçüsünü yazdı. Ninesi “Ben göz kararı yaparım.” deyince güldü, her avucu bardakla yeniden ölçtü. Defter dolunca üç kopya çıkarıp kuzenlerine gönderdi. Kopyaların arkasına aynı notu düştü: “Bu ekmek bir kişinin aklında kalmasın.”",
+   "kok": "Bu metne göre Zeliha'nın tarifi yazmaktaki amacı nedir?",
+   "sik": [
+    "Tarifin tek kişide kalıp kaybolmasını önlemek",
+    "Ninesinin kullandığı ölçüleri düzeltmek",
+    "Ekmeği satarak ailesine gelir sağlamak",
+    "Ninesinin hastalanmasıyla ekmeğin yapılamaması"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Metinde ölçüler yazılıyor ama yanlış oldukları söylenmiyor.",
+    "Metinde satıştan hiç söz edilmiyor.",
+    "Bu, Zeliha'yı harekete geçiren nedendir; ulaşmak istediği amaç değildir."
+   ],
+   "ipucu": [
+    "Amaç, ulaşılmak istenen şeydir; neden ise önceden olmuş olaydır. İkisini ayır.",
+    "Zeliha'nın metnin sonundaki sözünü kendi cümlenle yaz."
+   ],
+   "cozum": [
+    "Neden: Ninesi hastalanınca ekmek yapılamadı.",
+    "Amaç: “Bu ekmek bir kişinin aklında kalmasın.”",
+    "Yani tarifin tek kişide kalıp yok olmasını önlemek."
+   ],
+   "sure": 75
+  },
+  {
+   "id": "cumle-13",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Derya, ilçedeki halk eğitim merkezinin kapısında şu duyuruyu okudu: “Seramik kursumuza on üç yaşını doldurmuş herkes katılabilir. On sekiz yaşından küçükler, kayıt sırasında veli izin belgesi getirmelidir. Kurs ücretsizdir; yalnızca 250 liralık malzeme bedelini katılımcı öder. En az on kişi kaydolursa kurs 5 Ekim'de başlar. Üç dersten fazla devamsızlık yapanlar, yıl sonu sergisine eser veremez.” Derya kuralları defterine yazdı, akşam ailesiyle konuşmaya karar verdi.",
+   "kok": "Bu duyuruya göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+   "sik": [
+    "Kurs, kaç kişi kaydolursa olsun 5 Ekim'de başlar.",
+    "On beş yaşındaki bir kişinin kayıt için veli izin belgesi getirmesi gerekir.",
+    "Kursa katılanlar hiçbir ödeme yapmaz.",
+    "İki ders devamsızlık yapan kişi sergiye eser veremez."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Duyuruda koşul var: En az on kişi kaydolmalı.",
+    null,
+    "Kurs ücretsiz ama malzeme bedelini katılımcı ödüyor.",
+    "Sınır üç dersten fazlası; iki ders bu sınırı aşmıyor."
+   ],
+   "ipucu": [
+    "Duyurudaki koşul bildiren sözlerin altını çiz: küçükler, en az, fazla.",
+    "Her yargıyı ilgili kuralın yanına koy ve sayıları karşılaştır."
+   ],
+   "cozum": [
+    "On beş, on sekizden küçüktür; belge kuralı bu kişiyi kapsar.",
+    "Kursun başlaması on kişi koşuluna bağlıdır.",
+    "Malzeme bedeli vardır; iki ders devamsızlık ise sınırın altındadır."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "cumle-14",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Köyden ilçeye iki yol iner. Sahil yolu on sekiz kilometredir, orman yolu ondan altı kilometre kısadır. Yine de babam çoğu sabah sahilden gider; çünkü orman yolu dar ve virajlı olduğundan orada yolculuk on dakika daha uzun sürer. Acelemiz yoksa ormanı seçeriz. Annem, çamların arasından geçen yolun denizi gören yoldan daha huzurlu olduğunu söyler. Ben camı açar, reçine kokusunu içime çekerim. İlçeye vardığımızda üstümüze o koku sinmiş olur.",
+   "kok": "Bu metinde iki yol, aşağıdakilerin hangisi yönünden karşılaştırılmamıştır?",
+   "sik": [
+    "Uzunluk",
+    "Yolculuk süresi",
+    "Trafik yoğunluğu",
+    "Verdiği huzur"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Metinde var: Orman yolu altı kilometre daha kısa.",
+    "Metinde var: Orman yolunda yolculuk on dakika uzun sürüyor.",
+    null,
+    "Metinde var: Anne, orman yolunu daha huzurlu buluyor."
+   ],
+   "ipucu": [
+    "İki yolun birlikte anıldığı cümlelerin altını çiz.",
+    "Her cümlenin yanına neyin karşılaştırıldığını yaz: kilometre, dakika, his."
+   ],
+   "cozum": [
+    "Uzunluk: “ondan altı kilometre kısadır.”",
+    "Süre: “on dakika daha uzun sürer.”",
+    "Huzur: “denizi gören yoldan daha huzurlu.”",
+    "Yollardaki araç sayısından söz edilmiyor."
+   ],
+   "sure": 70
+  },
+  {
+   "id": "cumle-15",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Emekli harita mühendisi Orhan Bey, köyünün haritasını yeniden çiziyor. Resmî haritada yollar, dereler, tepeler var. Orhan Bey'in defterinde ise başka şeyler yazılı: kuruyan bir pınarın yeri, çocukların kızak kaydığı yamaç, artık kimsenin geçmediği değirmen yolu. Bu bilgileri köyün yaşlılarından topluyor. Her anlatılanı hemen işaretlemiyor, aynı bilgiyi en az iki kişiden duymayı bekliyor. Gençler ona, kullanılmayan bir yolun haritada ne işe yarayacağını soruyor. Orhan Bey gülümsüyor: “__Bir yer, adını bilen son kişi gidince ikinci kez kaybolur.__” Geçen ay haritanın ilk baskısı okula asıldı. Öğrenciler, her gün yanından geçtikleri taş yığınının eski bir değirmen olduğunu o gün öğrendi. Bir hafta sonra değirmen yolunun otları temizlenmiş, yolun başına küçük bir tabela dikilmişti. Tabelada yolun adı yazıyordu.",
+   "kok": "Bu metindeki altı çizili cümleden çıkarılabilecek yargı aşağıdakilerden hangisidir?",
+   "sik": [
+    "Bir yerin adı değiştirilirse insanlar orayı bulmakta zorlanır.",
+    "Bakımı yapılmayan bir yer kısa sürede yıkılır.",
+    "Yaşlıların anlattığı yer adları zamanla birbirine karışır.",
+    "Bir yeri bilen kimse kalmayınca orası bütünüyle unutulur."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Metinde ad değiştirmekten söz edilmiyor.",
+    "Değirmen yıkılmış ama cümle bakımı değil, bilen kişilerin kalmamasını anlatıyor.",
+    "Orhan Bey bilgiyi iki kişiden doğruluyor; ama cümlenin konusu karışıklık değil.",
+    null
+   ],
+   "ipucu": [
+    "“İkinci kez” sözüne takıl: Birinci kayboluş ne, ikincisi ne?",
+    "İlki yerin yıkılması ya da kullanılmaması. İkincisi kiminle ilgili?"
+   ],
+   "cozum": [
+    "Birinci kayboluş: Yerin yıkılması ya da kullanılmaz olması.",
+    "İkinci kayboluş: Adını bilen son kişinin gitmesi, yani bilginin yok olması.",
+    "Cümle, bir yerin ancak hatırlayanlarla yaşadığını anlatır.",
+    "Yargı: Bilen kalmayınca yer bütünüyle unutulur."
+   ],
+   "sure": 130
+  },
+  {
+   "id": "cumle-16",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Bir okulun kütüphane kulübü, üç ay boyunca ödünç alınan kitapları saydı. Ekimde 120, kasımda 90, aralıkta 150 kitap ödünç alındı. Kasımda kütüphane, onarım nedeniyle bir hafta kapalı kaldı. Aralıkta kulüp, girişe “Haftanın Kitabı” köşesini kurdu; bu köşede tanıtılan dört kitap toplam 36 kez ödünç alındı. Üç ayda en çok alınan tür romandı, onu öykü ve bilim kitapları izledi. Şiir kitapları ise her ay on beşten az alındı. Kulüp, aralık sonunda elli öğrenciye kütüphaneye en çok ne için geldiğini sordu. Yirmi sekiz öğrenci ödev yapmak, on dört öğrenci kitap almak, sekiz öğrenci de sessiz bir yerde oturmak için geldiğini söyledi. Kulüp, sonuçları giriş panosuna astı ve ocak ayında şiir kitaplarını “Haftanın Kitabı” köşesinde tanıtmaya karar verdi.",
+   "kok": "Bu metinden aşağıdaki yargıların hangisi kesin olarak çıkarılabilir?",
+   "sik": [
+    "Ankete katılanların yarısından çoğu, kütüphaneye ödev için geldiğini söylemiştir.",
+    "Kasımda daha az kitap alınmasının tek nedeni onarımdır.",
+    "Köşede tanıtılmasaydı o dört kitabı kimse almayacaktı.",
+    "Şiir kitapları ocak ayında daha çok okunacaktır."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Onarım metinde var ama “tek neden” olduğu söylenmiyor.",
+    "Kitapların 36 kez alındığı yazıyor; tanıtılmasaydı ne olacağı bilinemez.",
+    "Kulübün beklentisi olabilir; metin sonucu bildirmiyor."
+   ],
+   "ipucu": [
+    "“Tek neden”, “kimse”, “olacak” gibi kesinlik bildiren sözlere dikkat et.",
+    "Ankette kaç kişi vardı, kaçı ödev dedi? Yarısıyla karşılaştır."
+   ],
+   "cozum": [
+    "Ankete elli öğrenci katılmış; yarısı 25 eder.",
+    "Yirmi sekiz öğrenci “ödev için” demiş; 28 > 25.",
+    "Öteki yargılar, metinde bulunmayan bir neden ya da gelecek bilgisi ekliyor."
+   ],
+   "sure": 130
+  },
+  {
+   "id": "cumle-17",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Sahildeki gönüllüler, yaz boyunca deniz kaplumbağalarının yuvalarını koruyor. Sabah gün doğarken kumsalı yürüyor, taze izleri arıyorlar. (I) Yuvaların yerini belli etmek amacıyla kumun üzerine tel kafes yerleştiriyorlar. Kafesin yanına da yumurtaların bırakıldığı tarihi yazan küçük bir levha dikiyorlar. Asıl yoğun saatler ise akşam başlıyor. (II) Kıyıdaki parlak ışıklar yavruların yönünü şaşırttığı için gönüllüler her gece işletmeleri tek tek dolaşıyor. İşletme sahiplerinin çoğu artık onları görünce kendiliğinden lambaları kısıyor. (III) Kafeslere dokunulmazsa yavruların denize ulaşma olasılığı artıyor. Gönüllüler bunu kumsala gelen herkese sabırla anlatıyor. (IV) Geçen yaz kumsalda 41 yuva belirlenmişken bu yaz 58 yuva sayıldı. En genç gönüllü Asya, saydığı her yuvayı defterine küçük bir daireyle işaretliyor. Defterin son sayfasında yalnızca bir boş satır kalmış.",
+   "kok": "Bu metinde numaralanmış cümlelerdeki anlam ilişkileri aşağıda verilmiştir. Bunlardan hangisi yanlıştır?",
+   "sik": [
+    "I – Amaç-sonuç",
+    "II – Amaç-sonuç",
+    "III – Koşul-sonuç",
+    "IV – Karşılaştırma"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "“Belli etmek amacıyla” sözü ulaşılmak istenen şeyi bildirir; ilişki doğru verilmiş.",
+    null,
+    "“Dokunulmazsa” sözü sonucu bir koşula bağlar; ilişki doğru verilmiş.",
+    "İki yazın yuva sayısı yan yana konmuş; ilişki doğru verilmiş."
+   ],
+   "ipucu": [
+    "Her cümlede ilişkiyi kuran sözün altını çiz: amacıyla, için, -sa, -ken.",
+    "“İçin” gördüğün yerde sor: Bu, önceden olan bir şey mi, istenen bir şey mi?"
+   ],
+   "cozum": [
+    "I: Tel kafesin konma amacı, yuvanın yerini belli etmek: Amaç-sonuç.",
+    "II: Işıklar yavruların yönünü şaşırtıyor, bu yüzden dolaşılıyor: Neden-sonuç.",
+    "III: Dokunulmazsa olasılık artıyor: Koşul-sonuç.",
+    "IV: Geçen yaz 41, bu yaz 58 yuva: Karşılaştırma.",
+    "Yanlış verilen ilişki II. cümleninkidir."
+   ],
+   "sure": 130
+  },
+  {
+   "id": "cumle-18",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "“Elif, artık sabahları koşmuyor.” cümlesinden aşağıdakilerin hangisi kesin olarak çıkarılabilir?",
+   "sik": [
+    "Elif, koşularını akşam saatlerine almıştır.",
+    "Elif, daha önce sabahları koşuyordu.",
+    "Elif, sakatlandığı için koşmayı bırakmıştır.",
+    "Elif, spor yapmayı bütünüyle bırakmıştır."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Olabilir ama cümlede akşamla ilgili bilgi yok.",
+    null,
+    "Neden bildirilmiyor; bu bir tahmindir.",
+    "Yalnız sabah koşusundan söz ediliyor; başka bir spor yapıyor olabilir."
+   ],
+   "ipucu": [
+    "Cümleden “artık” sözcüğünü çıkar. Hangi bilgi kayboldu?",
+    "“Artık” önceki durumla şimdiki durum arasında bir değişiklik sezdirir."
+   ],
+   "cozum": [
+    "“Artık”, eskiden olan bir durumun değiştiğini gösterir.",
+    "Şimdi koşmuyorsa daha önce koşuyordu."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "cumle-19",
+   "rol": "kanit7",
+   "basamak": 2,
+   "kok": "Aşağıdaki cümlelerin hangisinde bir durum, gerekçesiyle birlikte verilmiştir?",
+   "sik": [
+    "Montumu askıya astım, çantamı aldım.",
+    "Montunu giyersen dışarıda üşümezsin.",
+    "Montumu almadım, hava ılıktı.",
+    "Benim montum, kardeşiminkinden kalındır."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "İki iş art arda sıralanmış; biri ötekinin nedeni değil.",
+    "Üşümemek bir koşula bağlanmış; gerekçe yok.",
+    null,
+    "İki mont karşılaştırılmış; gerekçe yok."
+   ],
+   "ipucu": [
+    "Neden bildirmek için “çünkü” yazılması gerekmez.",
+    "Virgülün yerine “çünkü” koyunca hangi cümle anlamlı kalıyor?"
+   ],
+   "cozum": [
+    "“Montumu almadım çünkü hava ılıktı.” denebilir.",
+    "Havanın ılık olması, montu almamanın gerekçesidir."
+   ],
+   "sure": 45
+  },
+  {
+   "id": "cumle-20",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "(I) Kasabanın açık hava sineması, on bir yıl aradan sonra cumartesi akşamı yeniden açıldı. Belediye, eski perdeyi onarmış, bahçeye yüz yirmi sandalye koymuştu. (II) Açılış için seçilen film, bu yazın en eğlenceli seçimiydi. Filmin ortasında elektrik kesildi, herkes telefonunun ışığını yaktı. (III) Çekirdek sesleri bile geceye ayrı bir tat kattı. On dakika sonra film kaldığı yerden sürdü. (IV) Yıldızların altında film izlemenin yerini hiçbir salon tutamaz.",
+   "kok": "Bu metinde numaralanmış cümlelerden hangisi yazarın beğenisini ya da kişisel görüşünü içermez?",
+   "sik": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "“En eğlenceli seçim” kişiden kişiye değişir.",
+    "“Ayrı bir tat katmak” yazarın duygusudur.",
+    "“Yerini hiçbir salon tutamaz” kanıtlanamaz, kişisel bir görüştür."
+   ],
+   "ipucu": [
+    "Her cümlede beğeni bildiren sözün altını çiz. Birinde çizecek yer bulamayacaksın.",
+    "Tarihi ve süresi kontrol edilebilen cümleyi ara."
+   ],
+   "cozum": [
+    "II'de “en eğlenceli”, III'te “ayrı bir tat”, IV'te “yerini tutamaz” görüş bildirir.",
+    "I'de sinemanın ne zaman, kaç yıl sonra açıldığı söyleniyor; kayıtlardan doğrulanabilir."
+   ],
+   "sure": 70
+  },
+  {
+   "id": "cumle-21",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Halime, dedesinin boşalan evinde bir kutu fotoğraf buldu. Geçen yaz dedesi bu kutuyu masaya koymuş, her fotoğrafın hikâyesini anlatmak istemişti. Halime'nin o günlerde hep yetişmesi gereken bir yer vardı; “Sonra anlatırsın.” deyip çıkmıştı. Şimdi fotoğraflara tek tek bakıyor, yüzlerin çoğunu tanımıyordu. Bir fotoğrafın arkasında yalnızca “bağ bozumu” yazıyordu. Halime defterini açtı ve şunu yazdı: “__O yaz bir akşamımı ayırsaydım bu yüzlerin birer adı olurdu.__”",
+   "kok": "Altı çizili cümlede Halime'nin hangi duygusu dile getirilmiştir?",
+   "sik": [
+    "Dedesinin kendisine vakit ayırmamasına kırgınlığı",
+    "Fotoğraflardaki kişileri bulacağına olan inancı",
+    "Fotoğrafları ilk kez görmenin şaşkınlığı",
+    "Dedesini zamanında dinlemediği için duyduğu pişmanlık"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Metinde tersi var: Dedesi anlatmak istemiş, vakit ayırmayan Halime olmuş.",
+    "Cümle geleceğe değil, kaçırılmış bir fırsata bakıyor.",
+    "Fotoğrafları görünce duyduğu şey şaşkınlık değil; cümle geçen yazdan söz ediyor.",
+    null
+   ],
+   "ipucu": [
+    "Cümle geçmişe mi, geleceğe mi bakıyor?",
+    "“Ayırsaydım” demek, ayırmadığını söylemektir. İnsan bunu ne zaman söyler?"
+   ],
+   "cozum": [
+    "“Ayırsaydım” sözü, gerçekleşmemiş bir geçmişi anlatır: Vakit ayırmamış.",
+    "Sonuç: Yüzlerin adını bilmiyor ve buna üzülüyor.",
+    "Yapmadığı bir şeye üzülmek pişmanlıktır."
+   ],
+   "sure": 70
+  },
+  {
+   "id": "cumle-22",
+   "rol": "kanit7",
+   "basamak": 4,
+   "metin": "Okulun çevre kulübü, bahçeyi sulamak için harcanan suyu azaltmak istiyordu. Öğrenciler önce sayaçtaki değerleri bir ay boyunca not etti, ardından çatıdan inen suyun nereye gittiğini araştırdı. __Yağmur suyu, oluklardan doğruca kanalizasyona akıyordu.__ __Kulüp, bu suyu biriktirmek için çatının altına iki depo yerleştirdi.__ __Depolar sayesinde bahçe, nisan ayında şebeke suyu kullanılmadan sulandı.__ Üyeler bu sonucu okulun giriş panosunda duyurmak istedi. Ancak panoda yalnızca bir cümlelik yer vardı. Herkes kendi cümlesini yazdı, sonra bütün cümleler masaya dizildi. Kimi cümle kısaydı ama bir bilgiyi atlıyordu, kimi de olmayan bir bilgi ekliyordu. Uzun bir tartışmadan sonra kulüp, altı çizili üç cümledeki bilgilerin tümünü veren ve bunlara hiçbir şey eklemeyen cümleyi seçti. Cümle, ertesi sabah panodaki yerini aldı.",
+   "kok": "Kulübün panoya yazmak için seçtiği cümle aşağıdakilerden hangisidir?",
+   "sik": [
+    "Çatının altına yerleştirilen iki depo sayesinde bahçe, nisan ayında şebeke suyu kullanılmadan sulandı.",
+    "Kanalizasyona akan yağmur suyunu iki depoda biriktiren kulüp, bahçenin bütün yıl şebeke suyu kullanılmadan sulanmasını sağladı.",
+    "Oluklardan kanalizasyona akan yağmur suyunu biriktirmek için çatının altına iki depo yerleştiren kulüp, bahçenin nisan ayında şebeke suyu kullanılmadan sulanmasını sağladı.",
+    "Nisan ayında şebeke suyu kesilince kulüp, kanalizasyona akan yağmur suyunu çatının altındaki iki depoda biriktirip bahçeyi bu suyla suladı."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Verdiği bilgiler doğru ama eksik: Yağmur suyunun kanalizasyona aktığı söylenmiyor.",
+    "“Bütün yıl” metinde yok; altı çizili cümlede yalnızca nisan ayı var.",
+    null,
+    "Suyun kesilmesi metinde yok; olmayan bir neden eklenmiş."
+   ],
+   "ipucu": [
+    "Seçme ölçütü iki parçalı: eksik bilgi yok, eklenmiş bilgi yok.",
+    "Altı çizili cümlelerdeki bilgileri maddele: su nereye akıyordu, ne yapıldı, ne zaman ne oldu?"
+   ],
+   "cozum": [
+    "Bilgi 1: Yağmur suyu kanalizasyona akıyordu.",
+    "Bilgi 2: Suyu biriktirmek için çatının altına iki depo kondu.",
+    "Bilgi 3: Bahçe, nisanda şebeke suyu kullanılmadan sulandı.",
+    "“Bütün yıl” ve “su kesilince” sözleri eklenmiş bilgidir; ele.",
+    "Üç bilgiyi eksiksiz veren tek cümle kalır."
+   ],
+   "sure": 140
+  },
+  {
+   "id": "cumle-23",
+   "rol": "kanit21",
+   "basamak": 2,
+   "kok": "“Bu kış, son on yılın en az kar yağan kışı oldu.” cümlesinden aşağıdakilerin hangisi kesin olarak çıkarılabilir?",
+   "sik": [
+    "Bu kış hiç kar yağmamıştır.",
+    "Gelecek kış daha da az kar yağacaktır.",
+    "Önceki dokuz kışın her birinde bu kıştan çok kar yağmıştır.",
+    "Kar yağışı on yıldır her kış biraz daha azalmaktadır."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "“En az” sözü, az da olsa kar yağdığını gösterir.",
+    "Cümle geçmişi anlatıyor; gelecekle ilgili bilgi vermiyor.",
+    null,
+    "Yalnızca bu kışın en az olduğu biliniyor; ara yıllarda yağış artıp azalmış olabilir."
+   ],
+   "ipucu": [
+    "“En az” sözüyle kaç kış karşılaştırılıyor?",
+    "Sonuncu en küçükse ötekilerin hepsi ondan nasıldır?"
+   ],
+   "cozum": [
+    "On kış karşılaştırılmış, en az yağış bu kış olmuş.",
+    "Öyleyse geri kalan dokuz kışın her birinde daha çok kar yağmıştır."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "cumle-24",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Fırıncı Rasim Usta, cumartesi günü dükkânını iki saat geç açtı. Kapıda bekleyenlerden biri un bittiğini, bir başkası ustanın hastalandığını düşünüyordu. Usta, kepengi kaldırırken olanları anlattı: Gece mahallede elektrik kesilmiş, hamur makinesi durmuştu. Bütün hamuru elle yoğurunca iş uzamıştı. “Fırınım odunla yanıyor da ekmekleri pişirebildim. Yoksa bugün hiç açamazdım.” dedi. O gün ekmekler geç çıktı ama öğle olmadan raflarda tek ekmek bile kalmadı.",
+   "kok": "Bu metne göre dükkânın geç açılmasının nedeni aşağıdakilerden hangisidir?",
+   "sik": [
+    "Elektrik kesilince hamurun elle yoğrulması",
+    "Fırının odunla yakılması",
+    "Dükkânda un kalmaması",
+    "Rasim Usta'nın hastalanması"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Metinde var ama tersine yarıyor: Odun sayesinde ekmek pişebiliyor.",
+    "Kapıda bekleyen bir müşterinin tahminidir; doğrulanmıyor.",
+    "Bu da bir müşterinin tahminidir; usta başka bir neden söylüyor."
+   ],
+   "ipucu": [
+    "Müşterilerin tahminleri ile ustanın anlattıklarını ayır.",
+    "Makine durunca işi uzatan ne oldu?"
+   ],
+   "cozum": [
+    "Müşterilerin söyledikleri tahmindir.",
+    "Usta anlatıyor: Elektrik kesildi, makine durdu, hamur elle yoğruldu, iş uzadı.",
+    "Odun ateşi ise dükkânın hiç açılamamasını önledi."
+   ],
+   "sure": 70
+  },
+  {
+   "id": "cumle-25",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Okulun kız futbol takımı, salı günü komşu ilçenin takımını rakip sahada 1-0 yendi. Maçtan sonra okul gazetesine konuşan kaleci Selin şunları söyledi: “Bu maçta da kalemizi gole kapattık. Deplasmanda ilk kez kazandık, bu yüzden dönüş yolunda otobüste kimse susmadı. Antrenörümüz sonucu bizden daha sakin karşıladı. Cuma günü bu kez kendi sahamızda oynayacağız. O maçta yalnızca savunmada değil, hücumda da rahat olmak istiyoruz.”",
+   "kok": "Selin'in sözlerinden aşağıdakilerin hangisi kesin olarak çıkarılabilir?",
+   "sik": [
+    "Takım, bu yıl oynadığı hiçbir maçta gol yememiştir.",
+    "Takım, kendi sahasında henüz hiç kazanamamıştır.",
+    "Antrenör, alınan sonuca sevinmemiştir.",
+    "Takım, daha önce de gol yemediği bir maç oynamıştır."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "“Da” sözü en az bir maçı gösterir; bütün maçları göstermez.",
+    "İlk kez kazanılan yer deplasmandır; kendi sahasıyla ilgili bilgi yok.",
+    "Sakin karşılamak, sevinmemek demek değildir.",
+    null
+   ],
+   "ipucu": [
+    "“Bu maçta da” sözündeki “da” neyi sezdiriyor?",
+    "“Hiçbir” ve “hiç” gibi sözler çok şey iddia eder. Metin bu kadarını söylüyor mu?"
+   ],
+   "cozum": [
+    "“Bu maçta da kalemizi gole kapattık” sözü, bunun daha önce de olduğunu sezdirir.",
+    "Bu, en az bir maç demektir; bütün maçlar için konuşulamaz.",
+    "Öteki yargılar, söylenenin ötesine geçiyor."
+   ],
+   "sure": 75
+  },
+  {
+   "id": "cumle-26",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Okul gazetesinin yayın toplantısında yeni bir kural konuşuldu. Editör Naz, geçen sayıdaki haberlerin bir kısmının haberden çok yoruma benzediğini söyledi. Örnek olarak tahtaya “Şenlik harikaydı.” cümlesini yazdı. Bu cümle, yazanın duygusunu veriyor ama okura ne olduğunu anlatmıyordu. Tartışmanın sonunda haberlerin giriş cümlesi için iki ölçüt belirlendi. Birincisi, cümledeki bilgi kişiden kişiye değişmeyecek, gerektiğinde kayıtlardan ya da tanıklardan doğrulanabilecekti. İkincisi, cümle yalnızca ne olduğunu değil, bunun hangi nedenle olduğunu da söyleyecekti. Amaç bildiren cümleler ikinci ölçütü karşılamış sayılmayacaktı; çünkü bir işin hangi amaçla yapıldığı ile bir olayın neden gerçekleştiği ayrı sorulardı. Toplantıdan sonra dört muhabir, okuldaki kermesle ilgili haberin giriş cümlesini yazıp Naz'a getirdi. Naz, cümleleri ölçütlere göre tek tek inceledi.",
+   "kok": "Muhabirlerin getirdiği cümlelerden hangisi, belirlenen iki ölçütü de karşılar?",
+   "sik": [
+    "Kermes, kütüphaneye kitap almak amacıyla cumartesi günü saat 10.00'da açıldı.",
+    "Yağmur başladığı için kermes, saat 13.00'te bahçeden spor salonuna taşındı.",
+    "Kermeste on iki masa kuruldu ve toplam 8.400 lira toplandı.",
+    "Herkes birbirine yardım ettiği için kermes çok keyifli geçti."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Doğrulanabilir ama neden değil, amaç bildiriyor; metin bunu yeterli saymıyor.",
+    null,
+    "Sayılar doğrulanabilir ama nedenden söz edilmiyor; ikinci ölçüt eksik.",
+    "Neden bildiriyor ama “çok keyifli” kişiden kişiye değişir; birinci ölçüt eksik."
+   ],
+   "ipucu": [
+    "İki sütunlu bir tablo çiz: Doğrulanabilir mi? Neden bildiriyor mu?",
+    "“Amacıyla” ile “-dığı için” arasındaki farkı metin nasıl anlatıyordu?"
+   ],
+   "cozum": [
+    "Kitap almak amacıyla: doğrulanabilir ✓, neden ✗ (amaç).",
+    "Yağmur başladığı için: doğrulanabilir ✓, neden ✓.",
+    "On iki masa, 8.400 lira: doğrulanabilir ✓, neden ✗.",
+    "Çok keyifli geçti: doğrulanabilir ✗, neden ✓.",
+    "İki ölçütü birden karşılayan, yağmur bilgisini veren cümledir."
+   ],
+   "sure": 140
+  },
+  {
+   "id": "cumle-27",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "İlçede bu bahar ikinci kez yerel tohum takası düzenlendi. Kurala göre masaya tohum bırakmayan, tohum alamıyordu; bırakılan her paket için en çok bir paket alınabiliyordu. Geçen yıl paketlerin çoğunda yalnızca sebzenin adı yazılıydı. Kimi üreticiler aldıkları tohumu ne zaman ekeceklerini bilemediğinden ürün alamamıştı. Bu yüzden bu yıl her paketin üzerine ekim ayı ile tohumun geldiği köy de yazıldı. En uzak köyden gelen Kamile Hanım, masaya üç paket mor fasulye bıraktı. Dönerken çantasında birer paket domates, biber ve kavun tohumu vardı. “Bizim fasulye bu yaz başka bahçelerde de çiçek açacak.” dedi. Gün sonunda masalarda yalnızca birkaç paket kabak tohumu kalmıştı. Düzenleyiciler, etkinliği gelecek yıl iki güne çıkarmayı düşünüyor. Kalan kabak tohumları ise ilçedeki okulun bahçesine ekilecek.",
+   "kok": "Bu metinden aşağıdakilerin hangisi çıkarılamaz?",
+   "sik": [
+    "Etkinlik, ilçede daha önce bir kez düzenlenmiştir.",
+    "Geçen yılki paketlerin çoğunda ekim zamanıyla ilgili bilgi yoktu.",
+    "Kamile Hanım, kuralın izin verdiği en çok sayıda paketi almıştır.",
+    "Etkinliğe bu yıl geçen yıldan daha çok kişi katılmıştır."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Çıkarılır: “İkinci kez” sözü, öncesinde bir tane olduğunu gösterir.",
+    "Çıkarılır: Paketlerin çoğunda yalnızca sebzenin adı yazıyormuş.",
+    "Çıkarılır: Üç paket bıraktı, hakkı üç pakettir; üç paketle döndü.",
+    null
+   ],
+   "ipucu": [
+    "“Çıkarılamaz” sözünün altını çiz: Üç yargının kanıtı var, birinin yok.",
+    "Kamile Hanım için sayıları yaz: Kaç paket bıraktı, kaç paket aldı, kural ne diyor?"
+   ],
+   "cozum": [
+    "“İkinci kez” → önceden bir kez yapılmış.",
+    "“Çoğunda yalnızca sebzenin adı yazılıydı” → ekim zamanı yoktu.",
+    "Üç paket bıraktı, bire bir kuralıyla en çok üç alabilirdi, üç aldı.",
+    "Katılan kişi sayısı iki yıl için de verilmiyor; bu yargı çıkarılamaz."
+   ],
+   "sure": 150
+  }
+ ],
+ "hata": [
+  {
+   "soru": "“Treni kaçırmamak için koştu.” cümlesinde hangi ilişki vardır?",
+   "satir": [
+    "Cümlede “için” sözcüğü var.",
+    "“Treni kaçırmamak”, koşmadan önce gerçekleşmiş bir olaydır.",
+    "Önce gerçekleşen olay nedendir.",
+    "Sonuç: Neden-sonuç ilişkisi."
+   ],
+   "yanlis": 1,
+   "neden": "Treni kaçırmamak, koşarken ulaşılmak istenen şeydir; önceden gerçekleşmemiştir.",
+   "dogrusu": "“Treni kaçırmamak amacıyla koştu.” denebilir. Sonuç: Amaç-sonuç ilişkisi."
+  },
+  {
+   "soru": "“Kardeşim de yüzmeyi öğrendi.” cümlesinden ne çıkarılabilir?",
+   "satir": [
+    "“De” sözcüğü, “başkaları gibi” anlamı katıyor.",
+    "Demek ki kardeşimden başka yüzme öğrenen var.",
+    "Cümleyi ben söylediğime göre o kişi kesinlikle benim.",
+    "Sonuç: Ben de yüzmeyi öğrendim."
+   ],
+   "yanlis": 2,
+   "neden": "Cümle, başka birinin öğrendiğini sezdirir ama bu kişinin kim olduğunu söylemez.",
+   "dogrusu": "O kişinin kim olduğu bilinemez. Sonuç: Kardeşimden başka yüzme öğrenen en az bir kişi var."
+  },
+  {
+   "soru": "“Göl 14 metre derinliğinde ve çok etkileyici.” cümlesi bütünüyle nesnel midir?",
+   "satir": [
+    "İçinde sayı bulunan cümle bütünüyle nesneldir.",
+    "Bu cümlede “14 metre” geçiyor.",
+    "Sonuç: Cümle bütünüyle nesneldir."
+   ],
+   "yanlis": 0,
+   "neden": "Sayı, yalnızca ilgili bölümü doğrulanabilir yapar. Cümlenin geri kalanına da bakmak gerekir.",
+   "dogrusu": "“14 metre” ölçülebilir, “çok etkileyici” kişiden kişiye değişir. Sonuç: Cümle bütünüyle nesnel değildir."
+  }
+ ],
+ "soy": [
+  {
+   "cumle": [
+    {
+     "t": "Tuna'nın okulu, dere kenarında üç katlı bir binadır.",
+     "g": false
+    },
+    {
+     "t": "Okulda cuma günü satranç turnuvası düzenlendi.",
+     "g": false
+    },
+    {
+     "t": "Turnuvaya on altı öğrenci katıldı.",
+     "g": false
+    },
+    {
+     "t": "Öğretmen, turnuva bitince “Tuna bile bir maç kaybetti.” dedi.",
+     "g": true
+    },
+    {
+     "t": "Salonda meyve suyu dağıtıldı.",
+     "g": false
+    },
+    {
+     "t": "Öğretmenin sözünden Tuna hakkında ne çıkarılır?",
+     "g": true
+    }
+   ],
+   "asil": "“Tuna bile kaybetti” sözü, Tuna'dan ne beklendiğini sezdirir?"
+  },
+  {
+   "cumle": [
+    {
+     "t": "Gülten Hanım, yaylada küçük bir pansiyon işletiyor.",
+     "g": false
+    },
+    {
+     "t": "Pansiyonun altı odası var, pencereleri göle bakıyor.",
+     "g": false
+    },
+    {
+     "t": "Kapıda şu not asılı: “Hava açık olursa sabah yürüyüşü yapılır.”",
+     "g": true
+    },
+    {
+     "t": "Kahvaltıda ev reçeli veriliyor.",
+     "g": false
+    },
+    {
+     "t": "Bu sabah yoğun sis vardı, hava açılmadı.",
+     "g": true
+    },
+    {
+     "t": "Nottaki koşula göre bu sabahki yürüyüş için ne söylenir?",
+     "g": true
+    }
+   ],
+   "asil": "Yürüyüş açık havaya bağlanmış, hava açılmamış; koşul yerine geldi mi?"
+  }
+ ]
+}

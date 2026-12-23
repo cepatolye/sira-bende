@@ -63,18 +63,18 @@
    "svg": "<svg viewBox='0 0 320 200'><rect class='c-dolu2' x='30' y='50' width='260' height='34' rx='6'/><text class='c-yazi' x='160' y='72' font-size='15' text-anchor='middle'>ANA DÜŞÜNCE</text><rect class='c-dolu' x='46' y='84' width='56' height='86'/><rect class='c-dolu' x='132' y='84' width='56' height='86'/><rect class='c-dolu' x='218' y='84' width='56' height='86'/><text class='c-yazi' x='74' y='132' font-size='13' text-anchor='middle'>neden</text><text class='c-yazi' x='160' y='132' font-size='13' text-anchor='middle'>örnek</text><text class='c-yazi' x='246' y='132' font-size='13' text-anchor='middle'>ayrıntı</text><line class='c-cizgi' x1='16' y1='170' x2='304' y2='170'/><text class='c-yazi' x='160' y='190' font-size='13' text-anchor='middle'>KONU: hepsinin bastığı zemin</text></svg>",
    "balon": [
     {
-     "x": 50,
-     "y": 33,
+     "x": 48.7,
+     "y": 21.6,
      "metin": "Masanın üstü: metnin asıl yargısı."
     },
     {
-     "x": 23,
-     "y": 64,
+     "x": 24.2,
+     "y": 74.4,
      "metin": "Ayaklar yardımcı düşüncedir; yargıyı taşır."
     },
     {
-     "x": 50,
-     "y": 93,
+     "x": 48.7,
+     "y": 81.6,
      "metin": "Zemin konudur: Her şey onun üstünde durur."
     }
    ]
@@ -84,8 +84,8 @@
    "svg": "<svg viewBox='0 0 320 200'><rect class='c-cizgi' x='20' y='30' width='190' height='140' rx='8'/><text class='c-yazi' x='115' y='22' font-size='13' text-anchor='middle'>METİN</text><rect class='c-dolu3' x='32' y='82' width='166' height='76' rx='8'/><text class='c-yazi' x='115' y='125' font-size='14' text-anchor='middle'>tam oturan</text><circle class='c-dolu' cx='62' cy='56' r='18'/><text class='c-yazi' x='88' y='61' font-size='13'>dar</text><rect class='c-ince' x='174' y='42' width='130' height='32' rx='8'/><text class='c-yazi' x='258' y='63' font-size='13' text-anchor='middle'>taşan</text><circle class='c-dolu2' cx='264' cy='128' r='24'/><text class='c-yazi' x='264' y='133' font-size='13' text-anchor='middle'>yok</text></svg>",
    "balon": [
     {
-     "x": 36,
-     "y": 62,
+     "x": 37,
+     "y": 71.5,
      "metin": "Doğru cevap metnin bütününü örter."
     },
     {
@@ -94,13 +94,13 @@
      "metin": "Dar şık: Metinde var ama yalnızca ayrıntı."
     },
     {
-     "x": 81,
-     "y": 29,
+     "x": 79.8,
+     "y": 18.6,
      "metin": "Taşan şık: “her, hiç, yalnızca” diyerek metni aşar."
     },
     {
-     "x": 83,
-     "y": 64,
+     "x": 81.8,
+     "y": 53.6,
      "metin": "Metinde hiç yok; yalnızca tanıdık geliyor."
     }
    ]
@@ -137,7 +137,7 @@
    "soru": "“Aslı, kursa başladığında suya yüzünü bile sokamıyordu. İki ay boyunca salı ve perşembe akşamları havuza gitti. Dün ilk kez derin tarafı durmadan geçti. Kenarda annesi alkışlıyordu.” Şu yargılardan hangisi çıkarılamaz? (1) Aslı ilerleme göstermiştir. (2) Aslı haftada iki gün çalışmıştır. (3) Aslı yarışlara hazırlanmaktadır.",
    "satir": [
     {
-     "yaz": "Kök: çıkar(ıla)MAZ → kanıtı olmayanı arıyorum",
+     "yaz": "Kök: çıkarılaMAZ → kanıtı olmayanı arıyorum",
      "balon": "Olumsuz sözü daire içine al."
     },
     {
@@ -313,7 +313,7 @@
    "id": "ana-dusunce-05",
    "rol": "yoklama",
    "basamak": 4,
-   "metin": "Bir laboratuvara ilk kez giren kişi, duvardaki başarı belgelerine bakar. Oysa o odanın asıl hazinesi, çekmecelerde duran eski deney defterleridir. Bu defterlerin pek çok sayfasında aynı not yazar: “Beklenen sonuç alınamadı.” Dışarıdan bakan biri için bu cümle, boşa geçmiş bir günün belgesidir. Araştırmacı ise o sayfaya başka gözle bakar. Hangi sıcaklığın denendiğini, hangi karışımın işe yaramadığını oradan öğrenir ve ertesi sabah aynı yola yeniden girmez. Defterler tutulmasaydı her yeni gelen, öncekilerin düştüğü çukura bir kez daha düşerdi. Bir sonuca ulaşıldığında gazeteler çoğunlukla yalnızca son günü anlatır. Son günün arkasındaki yüzlerce sayfa haber olmaz. Oysa kapıyı açan anahtarı bulduran, daha önce denenip “Bu değil.” diye bir kenara yazılan anahtarlardır.",
+   "metin": "Bir laboratuvara ilk kez giren kişi, duvardaki başarı belgelerine bakar. Oysa o odanın asıl hazinesi, çekmecelerde duran eski deney defterleridir. Bu defterlerin pek çok sayfasında aynı not yazar: “Beklenen sonuç alınamadı.” Dışarıdan bakan biri için bu cümle, boşa geçmiş bir günün belgesidir. Araştırmacı ise o sayfaya başka gözle bakar. Hangi sıcaklığın denendiğini, hangi karışımın neden işe yaramadığını birkaç dakikada oradan öğrenir ve ertesi sabah aynı yola yeniden girmez. Defterler tutulmasaydı her yeni gelen, öncekilerin düştüğü çukura bir kez daha düşerdi. Bir sonuca ulaşıldığında gazeteler çoğunlukla yalnızca son günü anlatır. Son günün arkasındaki yüzlerce sayfa haber olmaz. Oysa kapıyı açan anahtarı bulduran, daha önce denenip “Bu değil.” diye bir kenara yazılan anahtarlardır.",
    "kok": "Bu parçanın ana düşüncesi aşağıdakilerden hangisidir?",
    "sik": [
     "Gazeteler, bilimsel çalışmaların yalnızca sonucuyla ilgilenir.",
@@ -405,7 +405,7 @@
    "id": "ana-dusunce-08",
    "rol": "calis",
    "basamak": 1,
-   "metin": "Elif otobüs durağında kitabını açtı. Bir süre sonra başını kaldırdığında durakta kimse kalmamıştı. Bineceği otobüs köşeyi dönmüş, uzaklaşıyordu.",
+   "metin": "Elif, kalabalık otobüs durağında çantasından kitabını çıkarıp açtı. Bir süre sonra başını kaldırdığında durakta kimse kalmamıştı. Bineceği otobüs köşeyi dönmüş, uzaklaşıyordu.",
    "kok": "Bu parçadan aşağıdakilerin hangisi çıkarılabilir?",
    "sik": [
     "Elif, o gün okuluna geç kalmıştır.",
@@ -422,7 +422,7 @@
    ],
    "ipucu": [
     "Metinde yazanları birleştir ama kendi tahminini katma.",
-    "Elif kitabını açtığında durakta bekleyenler vardı, başını kaldırdığında yoktu. Arada ne oldu?"
+    "Elif kitabını açtığında durak kalabalıktı, başını kaldırdığında boştu. Arada ne oldu?"
    ],
    "cozum": [
     "Elif okumaya başlıyor, başını kaldırdığında herkes binmiş, otobüs gitmiş.",
@@ -681,7 +681,7 @@
    "id": "ana-dusunce-17",
    "rol": "calis",
    "basamak": 4,
-   "metin": "**I. metin**\nNinemin dokuduğu her kilimde küçük bir kusur bulunur. Çizgilerden biri bir parmak kayar ya da bir motifin rengi ötekilerden koyu olur. Çocukken bunları yanlış sanırdım. Meğer ninem, biten ipin yerine elindekini katar, “Kilim de dokuyana benzesin.” dermiş. Şimdi evdeki kilimlerden hangisini onun dokuduğunu o küçük kaymalardan hemen anlıyorum.\n**II. metin**\nStüdyoda kaydedilen şarkılar bilgisayarda pürüzsüz hâle getirilebiliyor. Nefes sesleri siliniyor, her nota tam yerine oturtuluyor. Müzisyen bir arkadaşım, ilk kaydında bunu istemedi. Sesinin hafifçe titrediği bölümü de olduğu gibi bıraktı. Dinleyenler ona en çok o bölümü soruyor, “Bu sesin sana ait olduğu hemen belli.” diyorlar. Aynı şarkının pürüzsüz kaydını ise pek az kişi hatırlıyor.",
+   "metin": "**I. metin**\nNinemin dokuduğu her kilimde küçük bir kusur bulunur. Çizgilerden biri bir parmak kayar ya da bir motifin rengi ötekilerden koyu olur. Çocukken bunları yanlış sanırdım. Meğer ninem, biten ipin yerine o an elinde ne varsa onu katar, “Kilim de dokuyana benzesin.” dermiş. Şimdi evdeki kilimlerden hangisini onun dokuduğunu o küçük kaymalardan hemen anlıyorum.\n**II. metin**\nStüdyoda kaydedilen şarkılar bilgisayarda pürüzsüz hâle getirilebiliyor. Nefes sesleri siliniyor, her nota tam yerine oturtuluyor. Müzisyen bir arkadaşım, ilk kaydında bunu istemedi. Sesinin hafifçe titrediği bölümü de olduğu gibi bıraktı. Dinleyenler ona en çok o bölümü soruyor, “Bu sesin sana ait olduğu hemen belli.” diyorlar. Aynı şarkının pürüzsüz kaydını ise pek az kişi hatırlıyor.",
    "kok": "Bu iki metnin ortak ana düşüncesi aşağıdakilerden hangisidir?",
    "sik": [
     "El emeğiyle yapılan ürünler, ötekilerden daha dayanıklıdır.",

@@ -68,44 +68,44 @@
    "svg": "<svg viewBox='0 0 320 200'><path class='c-dolu' d='M42 50 L42 150 A28 8 0 0 0 98 150 L98 50 Z'/><path class='c-ince' d='M42 150 A28 8 0 0 1 98 150'/><ellipse class='c-dolu' cx='70' cy='50' rx='28' ry='8'/><line class='c-vurgu' x1='70' y1='50' x2='98' y2='50'/><text class='c-yazi' x='82' y='34' font-size='13' text-anchor='middle'>r</text><line class='c-ince' x1='112' y1='50' x2='112' y2='150'/><text class='c-yazi' x='120' y='104' font-size='13' text-anchor='middle'>h</text><rect class='c-dolu3' x='178' y='65' width='100.5' height='63'/><circle class='c-dolu2' cx='228.2' cy='49' r='16'/><circle class='c-dolu2' cx='228.2' cy='144' r='16'/><text class='c-yazi' x='228.2' y='101' font-size='13' text-anchor='middle'>yan yüz</text><text class='c-yazi' x='290.5' y='101' font-size='13' text-anchor='middle'>h</text><text class='c-yazi' x='196' y='144' font-size='13' text-anchor='middle'>2πr</text><line class='c-vurgu' x1='228.2' y1='49' x2='244.2' y2='49'/><text class='c-yazi' x='254.2' y='53' font-size='13' text-anchor='middle'>r</text><text class='c-yazi' x='70' y='185' font-size='12' text-anchor='middle'>silindir</text><text class='c-yazi' x='228.2' y='185' font-size='12' text-anchor='middle'>açınımı</text></svg>",
    "balon": [
     {
-     "x": 22,
-     "y": 10,
+     "x": 20.3,
+     "y": 11,
      "metin": "Taban daire, yarıçapı r"
     },
     {
-     "x": 88,
-     "y": 72,
+     "x": 78,
+     "y": 78,
      "metin": "Kısa ya da uzun, bu kenar taban çevresi"
     },
     {
-     "x": 90,
-     "y": 35,
+     "x": 85.2,
+     "y": 33,
      "metin": "Bu kenar yükseklik"
     },
     {
-     "x": 50,
-     "y": 88,
+     "x": 42.6,
+     "y": 60.3,
      "metin": "İki taban birbirine eş"
     }
    ]
   },
   {
    "baslik": "Dik inen ile yandan inen",
-   "svg": "<svg viewBox='0 0 320 190'><polygon class='c-dolu' points='20,150 110,150 82.5,30'/><polygon class='c-dolu' points='110,150 145,115 82.5,30'/><line class='c-ince' x1='20' y1='150' x2='55' y2='115'/><line class='c-ince' x1='55' y1='115' x2='145' y2='115'/><line class='c-ince' x1='55' y1='115' x2='82.5' y2='30'/><line class='c-vurgu' x1='82.5' y1='30' x2='82.5' y2='132.5'/><line class='c-cizgi' x1='82.5' y1='30' x2='127.5' y2='132.5'/><line class='c-ince' x1='82.5' y1='132.5' x2='127.5' y2='132.5'/><text class='c-yazi' x='72' y='92' font-size='13' text-anchor='middle'>h</text><text class='c-yazi' x='121' y='88' font-size='13' text-anchor='middle'>y</text><text class='c-yazi' x='82' y='176' font-size='12' text-anchor='middle'>kare dik piramit</text><path class='c-dolu' d='M183 138 A55 14 0 0 0 293 138 L238 30 Z'/><path class='c-ince' d='M183 138 A55 14 0 0 1 293 138'/><line class='c-vurgu' x1='238' y1='30' x2='238' y2='138'/><line class='c-cizgi' x1='238' y1='138' x2='293' y2='138'/><text class='c-yazi' x='228' y='95' font-size='13' text-anchor='middle'>h</text><text class='c-yazi' x='265' y='132' font-size='13' text-anchor='middle'>r</text><text class='c-yazi' x='278' y='82' font-size='13' text-anchor='middle'>a</text><text class='c-yazi' x='238' y='176' font-size='12' text-anchor='middle'>dik koni</text></svg>",
+   "svg": "<svg viewBox='0 0 320 190'><polygon class='c-dolu' points='20,150 110,150 82.5,30'/><polygon class='c-dolu' points='110,150 145,115 82.5,30'/><line class='c-ince' x1='20' y1='150' x2='55' y2='115'/><line class='c-ince' x1='55' y1='115' x2='145' y2='115'/><line class='c-ince' x1='55' y1='115' x2='82.5' y2='30'/><line class='c-vurgu' x1='82.5' y1='30' x2='82.5' y2='132.5'/><line class='c-cizgi' x1='82.5' y1='30' x2='127.5' y2='132.5'/><line class='c-ince' x1='82.5' y1='132.5' x2='127.5' y2='132.5'/><text class='c-yazi' x='72' y='92' font-size='13' text-anchor='middle'>h</text><text class='c-yazi' x='116' y='92' font-size='13' text-anchor='middle'>y</text><text class='c-yazi' x='82' y='176' font-size='12' text-anchor='middle'>kare dik piramit</text><path class='c-dolu' d='M183 138 A55 14 0 0 0 293 138 L238 30 Z'/><path class='c-ince' d='M183 138 A55 14 0 0 1 293 138'/><line class='c-vurgu' x1='238' y1='30' x2='238' y2='138'/><line class='c-cizgi' x1='238' y1='138' x2='293' y2='138'/><text class='c-yazi' x='228' y='95' font-size='13' text-anchor='middle'>h</text><text class='c-yazi' x='265' y='132' font-size='13' text-anchor='middle'>r</text><text class='c-yazi' x='278' y='82' font-size='13' text-anchor='middle'>a</text><text class='c-yazi' x='238' y='176' font-size='12' text-anchor='middle'>dik koni</text></svg>",
    "balon": [
     {
-     "x": 14,
-     "y": 14,
+     "x": 20,
+     "y": 10,
      "metin": "h dik iner: cisim yüksekliği"
     },
     {
-     "x": 50,
-     "y": 10,
+     "x": 52,
+     "y": 28,
      "metin": "y yan yüzde iner: yan yüz yüksekliği"
     },
     {
-     "x": 90,
-     "y": 30,
+     "x": 84,
+     "y": 22,
      "metin": "a yüzeyde iner: ana doğru"
     },
     {
@@ -463,7 +463,7 @@
    "rol": "calis",
    "basamak": 2,
    "kok": "Taban yarıçapı 5 cm, yüksekliği 12 cm olan dik koninin **ana doğrusu** kaç cm'dir?",
-   "sekil": "<svg viewBox='0 0 320 180'><path class='c-dolu' d='M100 144 A50 12 0 0 0 200 144 L150 24 Z'/><path class='c-ince' d='M100 144 A50 12 0 0 1 200 144'/><line class='c-vurgu' x1='150' y1='24' x2='150' y2='144'/><line class='c-cizgi' x1='150' y1='144' x2='200' y2='144'/><text class='c-yazi' x='130' y='100' font-size='13' text-anchor='middle'>12 cm</text><text class='c-yazi' x='222' y='150' font-size='13' text-anchor='middle'>5 cm</text><text class='c-yazi' x='190' y='80' font-size='16' text-anchor='middle'>?</text></svg>",
+   "sekil": "<svg viewBox='0 0 320 180'><path class='c-dolu' d='M100 144 A50 12 0 0 0 200 144 L150 24 Z'/><path class='c-ince' d='M100 144 A50 12 0 0 1 200 144'/><line class='c-ince' x1='86' y1='24' x2='86' y2='144'/><line class='c-vurgu' x1='150' y1='24' x2='150' y2='144'/><line class='c-cizgi' x1='150' y1='144' x2='200' y2='144'/><text class='c-yazi' x='62' y='88' font-size='13' text-anchor='middle'>12 cm</text><text class='c-yazi' x='222' y='150' font-size='13' text-anchor='middle'>5 cm</text><text class='c-yazi' x='190' y='80' font-size='16' text-anchor='middle'>?</text></svg>",
    "cevap": "13",
    "ipucu": [
     "Yükseklik tabana diktir. Şekilde bir dik üçgen ara.",
@@ -486,7 +486,7 @@
    "basamak": 3,
    "metin": "Bir izci grubu, üçgen dik prizma biçiminde bir çadır dikiyor. Çadırın ön ve arka yüzü ikizkenar üçgendir: tabanı 1,6 m, bu tabana ait yüksekliği 1,5 m, eş kenarları 1,7 m'dir. Çadırın boyu 2 m'dir. **Zemini de** aynı kumaştan yapılacaktır.",
    "kok": "Çadırın tamamı için, dikiş payı sayılmadan, kaç m^{2} kumaş gerekir?",
-   "sekil": "<svg viewBox='0 0 320 160'><polygon class='c-dolu' points='60,130 140,130 100,55'/><polygon class='c-dolu2' points='140,130 230,100 190,25 100,55'/><line class='c-ince' x1='60' y1='130' x2='150' y2='100'/><line class='c-ince' x1='150' y1='100' x2='230' y2='100'/><line class='c-ince' x1='150' y1='100' x2='190' y2='25'/><line class='c-vurgu' x1='100' y1='55' x2='100' y2='130'/><text class='c-yazi' x='100' y='148' font-size='12' text-anchor='middle'>1,6 m</text><text class='c-yazi' x='119' y='122' font-size='12' text-anchor='middle'>1,5 m</text><text class='c-yazi' x='58' y='90' font-size='12' text-anchor='middle'>1,7 m</text><text class='c-yazi' x='200' y='130' font-size='12' text-anchor='middle'>2 m</text></svg>",
+   "sekil": "<svg viewBox='0 0 320 165'><polygon class='c-dolu' points='50,138 146,138 98,48'/><polygon class='c-dolu2' points='146,138 246,108 198,18 98,48'/><line class='c-ince' x1='50' y1='138' x2='150' y2='108'/><line class='c-ince' x1='150' y1='108' x2='246' y2='108'/><line class='c-ince' x1='150' y1='108' x2='198' y2='18'/><line class='c-vurgu' x1='98' y1='48' x2='98' y2='138'/><text class='c-yazi' x='98' y='155' font-size='12' text-anchor='middle'>1,6 m</text><text class='c-yazi' x='118' y='132' font-size='12' text-anchor='middle'>1,5 m</text><text class='c-yazi' x='48' y='94' font-size='12' text-anchor='middle'>1,7 m</text><text class='c-yazi' x='212' y='138' font-size='12' text-anchor='middle'>2 m</text></svg>",
    "sik": [
     "9,2",
     "12,4",
@@ -724,7 +724,7 @@
    "rol": "kanit7",
    "basamak": 2,
    "kok": "Kare dik piramidin taban kenarı 10 cm, yan yüz yüksekliği 13 cm'dir. Piramidin **cisim yüksekliği** kaç cm'dir?",
-   "sekil": "<svg viewBox='0 0 320 185'><polygon class='c-dolu' points='90,150 180,150 152.5,30'/><polygon class='c-dolu' points='180,150 215,115 152.5,30'/><line class='c-ince' x1='90' y1='150' x2='125' y2='115'/><line class='c-ince' x1='125' y1='115' x2='215' y2='115'/><line class='c-ince' x1='125' y1='115' x2='152.5' y2='30'/><line class='c-vurgu' x1='152.5' y1='30' x2='152.5' y2='132.5'/><line class='c-cizgi' x1='152.5' y1='30' x2='197.5' y2='132.5'/><line class='c-ince' x1='152.5' y1='132.5' x2='197.5' y2='132.5'/><text class='c-yazi' x='140' y='92' font-size='13' text-anchor='middle'>h</text><text class='c-yazi' x='214' y='86' font-size='13' text-anchor='middle'>13 cm</text><text class='c-yazi' x='135' y='168' font-size='13' text-anchor='middle'>10 cm</text></svg>",
+   "sekil": "<svg viewBox='0 0 320 185'><polygon class='c-dolu' points='90,150 180,150 152.5,30'/><polygon class='c-dolu' points='180,150 215,115 152.5,30'/><line class='c-ince' x1='90' y1='150' x2='125' y2='115'/><line class='c-ince' x1='125' y1='115' x2='215' y2='115'/><line class='c-ince' x1='125' y1='115' x2='152.5' y2='30'/><line class='c-vurgu' x1='152.5' y1='30' x2='152.5' y2='132.5'/><line class='c-cizgi' x1='152.5' y1='30' x2='197.5' y2='132.5'/><line class='c-ince' x1='152.5' y1='132.5' x2='197.5' y2='132.5'/><text class='c-yazi' x='140' y='92' font-size='13' text-anchor='middle'>h</text><line class='c-ince' x1='177.1' y1='86' x2='210' y2='86'/><text class='c-yazi' x='232' y='90' font-size='13' text-anchor='middle'>13 cm</text><text class='c-yazi' x='135' y='168' font-size='13' text-anchor='middle'>10 cm</text></svg>",
    "cevap": "12",
    "ipucu": [
     "Tepe, tabanın merkezi ve taban kenarının orta noktası bir dik üçgen oluşturur.",
@@ -945,8 +945,8 @@
    "rol": "kanit21",
    "basamak": 4,
    "metin": "Rojin fide yetiştirmek için 60 cm × 40 cm'lik mukavvadan üstü açık bir kasa yapıyor. Mukavvanın dört köşesinden kenarı 10 cm olan birer kare kesip kenarları yukarı kıvırıyor. Kasaya toprağı, iç yarıçapı 5 cm ve yüksekliği 8 cm olan silindir biçimli bir ölçekle koyuyor. Ölçek her seferinde en çok ağzına kadar dolduruluyor.",
-   "kok": "Kasayı ağzına kadar doldurmak için en az kaç kürek toprak gerekir? (π yerine 3 alınız.)",
-   "sekil": "<svg viewBox='0 0 320 190'><rect class='c-cizgi' x='40' y='14' width='240' height='160'/><rect class='c-dolu' x='80' y='54' width='160' height='80'/><rect class='c-dolu2' x='40' y='14' width='40' height='40'/><rect class='c-dolu2' x='40' y='134' width='40' height='40'/><rect class='c-dolu2' x='240' y='14' width='40' height='40'/><rect class='c-dolu2' x='240' y='134' width='40' height='40'/><line class='c-ince' x1='80' y1='54' x2='240' y2='54'/><text class='c-yazi' x='160' y='98' font-size='13' text-anchor='middle'>taban</text><text class='c-yazi' x='60' y='38' font-size='12' text-anchor='middle'>10</text><text class='c-yazi' x='260' y='38' font-size='12' text-anchor='middle'>10</text><text class='c-yazi' x='160' y='10' font-size='12' text-anchor='middle'>60 cm</text><text class='c-yazi' x='300' y='98' font-size='12' text-anchor='middle'>40 cm</text></svg>",
+   "kok": "Kasayı ağzına kadar doldurmak için en az kaç ölçek toprak gerekir? (π yerine 3 alınız.)",
+   "sekil": "<svg viewBox='0 0 320 190'><rect class='c-cizgi' x='40' y='14' width='240' height='160'/><rect class='c-dolu' x='80' y='54' width='160' height='80'/><rect class='c-dolu2' x='40' y='14' width='40' height='40'/><rect class='c-dolu2' x='40' y='134' width='40' height='40'/><rect class='c-dolu2' x='240' y='14' width='40' height='40'/><rect class='c-dolu2' x='240' y='134' width='40' height='40'/><line class='c-ince' x1='80' y1='54' x2='240' y2='54'/><text class='c-yazi' x='160' y='98' font-size='13' text-anchor='middle'>taban</text><text class='c-yazi' x='60' y='38' font-size='12' text-anchor='middle'>10 cm</text><text class='c-yazi' x='260' y='38' font-size='12' text-anchor='middle'>10 cm</text><text class='c-yazi' x='160' y='10' font-size='12' text-anchor='middle'>60 cm</text><text class='c-yazi' x='300' y='98' font-size='12' text-anchor='middle'>40 cm</text></svg>",
    "sik": [
     "13",
     "14",
