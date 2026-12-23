@@ -89,4 +89,4 @@ details{border-bottom:1.5px solid var(--cizgi)}summary{padding:13px 2px;font:650
 #geri{scroll-margin-top:12px}.dersde main{padding-bottom:0}
 #ipler:empty,#karala:empty,#geri:empty,#zc:empty{display:none}
 
-.sik>button:first-child svg{display:block;width:100%;height:auto}
+.sik>button:first-child svg:not(.tik){display:block;width:100%;height:auto}
