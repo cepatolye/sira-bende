@@ -79,7 +79,8 @@ with sync_playwright() as pw:
         p.click('#ver');i==0 and cek(p,'20-soy',True);'Tertemiz' in metin(p) or hatalar.append('soy sonucu yanlış');p.click('#ver')
     adim(8)
     for i in range(2):
-        if i==0:cek(p,'21-sinav',True)
+        if i==0:
+            cek(p,'21-sinav',True);p.locator('[data-e^=hataBildir]').click();p.fill('#hn','deneme');'mailto' in p.get_attribute('#posta','href') or hatalar.append('hata bildir')
         cevapla(p);p.click('#dev')
     'şimdilik tamam' in metin(p) or hatalar.append('konu beklemeye geçmedi');cek(p,'22-tamam',True)
     # zamanı ileri al: 7. gün, 21. gün
@@ -91,7 +92,7 @@ with sync_playwright() as pw:
     p.goto(URL+'#/deneme');p.wait_for_selector('.dn')
     p.locator('.dn input').nth(0).fill('25');p.click('#kay');'geçemez' in p.inner_text('#uyari') or hatalar.append('deneme doğrulaması yok');p.locator('.dn input').nth(0).fill('10');p.locator('.dn input').nth(1).fill('6');p.locator('.dn input').nth(2).fill('5');p.locator('.dn input').nth(3).fill('9');p.locator('.cip').nth(3).click();cek(p,'25-deneme',True);p.click('#kay');p.wait_for_selector('h1');cek(p,'26-denemeson')
     p.goto(URL+'#/prova');p.wait_for_selector('.cip');cek(p,'27-prova');p.locator('#ana .dg').click();p.wait_for_selector('.numara');cek(p,'28-provasoru',True);p.click('#ile');p.click('#bit');p.click('#bit');p.wait_for_selector('details');cek(p,'29-provason',True)
-    for r in('bugun','konular','defter','hap','yol','veli','ayar','zor'):
+    for r in('bugun','konular','defter','hap','yol','veli','ayar','zor','dusunce'):
         p.goto(URL+'#/'+r);p.wait_for_timeout(350);cek(p,'30-'+r,True)
     yed=p.evaluate("localStorage.getItem('sira-bende-1')");open('/tmp/yedek.json','w').write(yed)
     p.goto(URL+'#/ayar');p.set_input_files('#yuk','/tmp/yedek.json');p.wait_for_function("document.querySelector('#yd').textContent.includes('yüklendi')");open('/tmp/kotu.json','w').write('{"v":1,"ad":"<img src=x onerror=alert(1)>"}');p.set_input_files('#yuk','/tmp/kotu.json');p.wait_for_function("document.querySelector('#yd').textContent.includes('değişmedi')")
