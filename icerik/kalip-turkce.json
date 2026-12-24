@@ -1,0 +1,642 @@
+{
+ "sozcuk": [
+  {
+   "gor": "“!!Altı çizili söz!! ile anlatılmak istenen”",
+   "yap": "Sözün !!önündeki ve arkasındaki!! cümleyi oku, kendi sözünle söyle, sonra şıklara bak.",
+   "kok": "“Yeni müdür eski kararların !!üstünü çizdi!!, her şeye baştan başladı.” Altı çizili söz ne demektir?",
+   "cevap": "Geçersiz saydı; kanıt: !!baştan başladı!!",
+   "neden": "Sözün anlamını yanındaki cümle ele verir. Yeni başlayan, eskiyi bırakmıştır.",
+   "dikkat": "Sözün sözlükteki ilk anlamını taşıyan şık çoğu kez tuzaktır; burada kalemle çizmek yok."
+  },
+  {
+   "gor": "“!!Aynı anlamda!! kullanılmıştır”",
+   "yap": "Her cümledeki sözcüğün yanına !!kısa bir karşılık!! yaz, karşılıkları karşılaştır.",
+   "kok": "“Kapının !!kolu!! kırıldı.” ile “Gömleğin !!kolu!! uzun.” cümlelerinde “kol” aynı anlamda mıdır?",
+   "cevap": "Hayır; biri !!tutacak yer!!, öteki !!giysi bölümü!!",
+   "neden": "Yazılışı aynı olan sözcük, yanındaki söze göre başka anlam kazanır.",
+   "dikkat": "İkisinin de mecaz olması yetmez; iki mecazın anlamı da birbirinden farklı olabilir."
+  },
+  {
+   "gor": "“!!Mecaz!! anlamda kullanılan”",
+   "yap": "Sor: Bunu !!görebilir, ölçebilir, tutabilir miyim?!! Olmuyorsa mecazdan şüphelen.",
+   "kok": "“Bize !!soğuk!! davrandı.” ve “!!Soğuk!! su içti.” cümlelerinin hangisinde mecaz vardır?",
+   "cevap": "İlkinde; davranışın !!derecesi ölçülmez!!",
+   "neden": "Suyun soğukluğu ölçülür. Davranıştaki soğukluk ilgisizlik demektir.",
+   "dikkat": "“Sevinç, özlem” de ölçülmez ama kendi anlamındaysa mecaz değildir; sözcüğün ilk anlamından uzaklaşması gerekir."
+  },
+  {
+   "gor": "“!!Terim!! anlamlı sözcük”",
+   "yap": "Cümle !!hangi alandan!! söz ediyor, ona bak: bilim, sanat, spor, meslek.",
+   "kok": "“Oyunun ikinci !!perdesi!! başladı.” cümlesinde “perde” terim midir?",
+   "cevap": "Evet, !!tiyatro!! terimidir",
+   "neden": "Burada “perde”, oyunun bölümü demektir ve tiyatroya özgüdür.",
+   "dikkat": "Aynı sözcük günlük de olabilir: “Salonun perdesini çektim.” cümlesinde terim değildir."
+  },
+  {
+   "gor": "“!!Deyim!!”, “deyimin anlamı”",
+   "yap": "Sözcükleri tek tek düşünme. Cümledeki !!duyguyu ya da durumu!! bul.",
+   "kok": "“Sınavı kazandığını duyunca !!etekleri zil çaldı!!.” cümlesindeki deyim ne anlatır?",
+   "cevap": "!!Çok sevindiğini!!",
+   "neden": "İpucu “kazandığını duyunca” sözünde: iyi haber sevindirir.",
+   "dikkat": "Tanıdık söz görünce deyim deme; sözcükler yalnız kendi anlamındaysa deyim yoktur."
+  },
+  {
+   "gor": "“!!Karşıt!! (zıt) anlamlı sözcükler”",
+   "yap": "Aynı konuda !!iki uca!! giden iki söz ara. “-me, -siz” ekli olumsuzu ele.",
+   "kok": "“!!Kuru!! dallar hemen yandı, !!yaş!! dallar tüttü.” Hangi sözcükler karşıt anlamlıdır?",
+   "cevap": "!!Kuru!! ile !!yaş!!",
+   "neden": "İkisi de dalın nemini anlatır ama iki ayrı uçtadır.",
+   "dikkat": "“Yandı” ile “yanmadı” karşıt değil, olumsuzdur. Karşıtlıkta ayrı bir sözcük gerekir."
+  },
+  {
+   "gor": "“!!Boş bırakılan yere!! hangisi getirilmelidir?”",
+   "yap": "Boşluğun iki yanında !!kanıt söz!! ara, şıkkı koyup cümleyi baştan oku.",
+   "kok": "“Konuyu ---- anlattı; !!kimsenin aklında soru kalmadı!!.” Boşluğa “ayrıntılı” mı, “üstünkörü” mü gelir?",
+   "cevap": "!!Ayrıntılı!!",
+   "neden": "Soru kalmadıysa anlatım eksiksizdir. Cümlenin ikinci yarısı cevabı söylüyor.",
+   "dikkat": "Birden çok boşluk varsa ilkine uyan şıkkı hemen seçme, hepsini dene."
+  }
+ ],
+ "cumle": [
+  {
+   "gor": "Cümlede !!için!! ya da !!diye!!",
+   "yap": "Yerine !!“amacıyla”!! koy. Uyuyorsa amaç, uymuyorsa neden olabilir.",
+   "kok": "“Yağmur yağdığı !!için!! maç ertelendi.” cümlesinde neden mi, amaç mı vardır?",
+   "cevap": "!!Neden!!; yağmur önce yağdı",
+   "neden": "“Yağmur yağması amacıyla” olmaz. Neden önce olur, amaç henüz gerçekleşmemiştir.",
+   "dikkat": "“İçin” yalnız bu ikisini vermez: “Bu iş senin için kolay.” cümlesinde görelik vardır."
+  },
+  {
+   "gor": "!!-sa, -se!!, “şartıyla”, “üzere”, “-dıkça”",
+   "yap": "Sor: Biri olmazsa öteki olur mu? Olmuyorsa !!koşul!! vardır.",
+   "kok": "“Ödevini !!bitirirsen!! sinemaya gideriz.” cümlesinde hangi anlam ilişkisi vardır?",
+   "cevap": "!!Koşul!!: gitmek, ödevin bitmesine bağlı",
+   "neden": "İkinci iş ancak birincisi olursa gerçekleşecek.",
+   "dikkat": "“Üzere” bazen amaç bildirir: “Konuşmak üzere kürsüye çıktı.” Cümleye soruyu sormadan karar verme."
+  },
+  {
+   "gor": "“Hangisi !!nesnel!! yargıdır?”, “!!öznel!!”",
+   "yap": "Sor: Ölçerek, kayda bakarak !!kanıtlanır mı?!! Kanıtlanırsa nesnel.",
+   "kok": "“Köprü 1973’te açıldı.” ve “Köprü şehrin süsüdür.” Hangisi !!nesneldir!!?",
+   "cevap": "İlki; !!kayda bakıp!! kanıtlarsın",
+   "neden": "Açılış yılı kişiye göre değişmez, süs olup olmadığı değişir.",
+   "dikkat": "Sayı görmek yetmez: “Bu 40 sayfa çok sıkıcı.” özneldir."
+  },
+  {
+   "gor": "Cümlede !!da, bile, artık, yine!!",
+   "yap": "Sözü çıkarıp yeniden oku. !!Eksilen bilgi!! örtülü anlamdır.",
+   "kok": "“Elif !!yine!! geç kaldı.” cümlesinden hangi bilgi sezilir?",
+   "cevap": "Elif’in !!daha önce de!! geç kaldığı",
+   "neden": "“Yine” olmasa yalnız bugünü öğrenirdik. Eskiyi bu söz taşıyor.",
+   "dikkat": "Tahmini büyütme: her gün geç kaldığını cümle söylemiyor."
+  },
+  {
+   "gor": "!!Daha!!, !!en!!, “kadar”, !!göre!!",
+   "yap": "İki soru sor: Neler karşılaştırılıyor? !!Hangi yönden?!!",
+   "kok": "“Bu yıl geçen yıla !!göre daha!! az kar yağdı.” Neler, hangi yönden karşılaştırılmıştır?",
+   "cevap": "İki yıl, !!kar miktarı!! yönünden",
+   "neden": "Aynı ölçü iki şeye uygulanıyor; biri ötekinden az çıkıyor.",
+   "dikkat": "“Bana göre güzel.” cümlesindeki “göre” görüş bildirir, karşılaştırma yapmaz."
+  },
+  {
+   "gor": "“!!Kesin olarak!! çıkarılabilecek yargı”",
+   "yap": "Şıktaki !!hep, hiç, yalnızca, tek!! sözlerinin altını çiz, cümlede karşılığını ara.",
+   "kok": "“Takım son üç maçını kazandı.” cümlesinden “Takım !!hiç!! yenilmedi.” yargısı çıkar mı?",
+   "cevap": "Çıkmaz; bilgi !!yalnız son üç maç!! için",
+   "neden": "Daha önceki maçları cümle söylemiyor.",
+   "dikkat": "Kesin söz görünce şıkkı hemen eleme; cümlede de aynı kesinlik varsa doğru olabilir."
+  }
+ ],
+ "ana-dusunce": [
+  {
+   "gor": "“!!Asıl anlatılmak istenen!!”, “ana düşünce”",
+   "yap": "!!“Ama, oysa, kısacası, demek ki”!! sözlerinden sonrasını iki kez oku.",
+   "kok": "“Çok satması hoş olabilir. !!Ama!! bir kitabın değeri, okurda bıraktığı izle ölçülür.” Ana düşünce nedir?",
+   "cevap": "Kitabın değerini !!bıraktığı iz!! belirler.",
+   "neden": "Yazar önce başka bir görüşe yer verir, “ama”dan sonra kendi sözünü söyler.",
+   "dikkat": "Her “ama” ana düşünce getirmez; bütün cümleleri kapsıyor mu diye denetle."
+  },
+  {
+   "gor": "“!!Çıkarılamaz!!”, “!!değinilmemiştir!!”, “ulaşılamaz”",
+   "yap": "Olumsuz sözü daire içine al. Kanıtını bulduğun şıkka !!“var”!! yaz, açıkta kalanı işaretle.",
+   "kok": "“Kirpi gece avlanır, böcekle beslenir.” Hangisine !!değinilmemiştir!!: avlanma zamanı, besini, ömrü?",
+   "cevap": "!!Ömrüne!!; ötekilerin kanıtı metinde",
+   "neden": "“Gece” zamanı, “böcek” besini söylüyor. Yaşla ilgili söz yok.",
+   "dikkat": "Aynı sözcük geçmese de bilgi olabilir; şık metni başka sözlerle anlatabilir."
+  },
+  {
+   "gor": "“Bu metnin !!konusu!! nedir?”",
+   "yap": "Bütün cümlelerin !!ortak sorusunu!! bul. Cevap birkaç sözcük olur, yargı bildirmez.",
+   "kok": "“Çay yaprağı önce toplanır, sonra soldurulup kurutulur, en son paketlenir.” Metnin !!konusu!! nedir?",
+   "cevap": "Çayın !!hazırlanış aşamaları!!",
+   "neden": "Her parça “Çay nasıl hazırlanır?” sorusuna cevap veriyor.",
+   "dikkat": "Tek yerde geçen ayrıntıyı seçme; “paketleme” metnin yalnız bir parçası."
+  },
+  {
+   "gor": "“En uygun !!başlık!!”",
+   "yap": "Şıkkı üç yönden dene: !!dar mı, geniş mi, metinde olmayan şey mi!! söylüyor?",
+   "kok": "“Deniz feneri önce yağla, sonra gazla, bugün elektrikle yanar.” !!Başlık!!: “Fenerin Değişen Işığı” mı, “Denizde Yaşam” mı?",
+   "cevap": "“Fenerin !!Değişen Işığı!!”",
+   "neden": "Metin yalnız fenerin ışığını anlatıyor. “Denizde Yaşam” çok geniş kalır.",
+   "dikkat": "Merak uyandıran başlık güzel görünür ama metinde karşılığı yoksa uygun değildir."
+  },
+  {
+   "gor": "“Hangi !!soruya cevap!! olarak söylenmiştir?”",
+   "yap": "Cevabın !!ilk cümlesine!! ve neyi açıkladığına bak: neden mi, nasıl mı, ne zaman mı?",
+   "kok": "“Yazmaya !!dedemin anlattığı masallar sayesinde!! başladım.” Bu söz hangi soruya cevaptır?",
+   "cevap": "“Sizi yazmaya !!yönelten ne oldu!!?”",
+   "neden": "“Sayesinde” sözü bir etkiyi anlatır; soru da bu etkiyi sormalıdır.",
+   "dikkat": "Soruda geçen sözcüğün metinde olması yetmez; metnin tümü o soruya cevap vermeli."
+  },
+  {
+   "gor": "Şıkta !!yalnızca, tek, her zaman, kesinlikle!!",
+   "yap": "Metindeki sözün gücüne bak. Metin !!“-ebilir, bazen”!! diyorsa kesin şıkkı ele.",
+   "kok": "Metin: “Yürüyüş uykuyu düzene sokmaya yardım !!edebilir!!.” Buradan “İyi uykunun !!tek!! yolu yürüyüştür.” çıkar mı?",
+   "cevap": "Çıkmaz; metin !!yardım edebilir!! diyor, tek yol demiyor",
+   "neden": "Metin bir olasılık söylüyor, şık onu kesin kurala çeviriyor.",
+   "dikkat": "Metnin kendisi kesin konuşuyorsa kesin sözlü şık doğru olabilir."
+  }
+ ],
+ "yapi": [
+  {
+   "gor": "“!!Akışını bozan!! cümle hangisidir?”",
+   "yap": "Her cümlenin cevapladığı soruyu yaz. !!Sorusu farklı olanı!! çıkar, kalanı oku.",
+   "kok": "“(1) Arılar dansla haberleşir. (2) Dansın yönü çiçeğin yerini gösterir. (3) !!Balın fiyatı!! her yıl artar. (4) Dans uzarsa çiçek uzaktadır.” Akışı bozan hangisidir?",
+   "cevap": "!!3. cümle!!; konu dans, bu cümle fiyat",
+   "neden": "Öteki üç cümle “Arılar nasıl haberleşir?” sorusuna cevap veriyor.",
+   "dikkat": "Bozan cümle konudan büsbütün kopuk olmayabilir; aynı sözcükleri kullanıp seni şaşırtabilir."
+  },
+  {
+   "gor": "“!!İkiye bölünmek!! istense ikinci paragraf nerede başlar?”",
+   "yap": "Yanlara iki sözcüklük not yaz. !!Notun değiştiği!! ilk cümleyi seç.",
+   "kok": "“(1) Zeytin ağacı uzun yaşar. (2) Kuraklığa dayanır. (3) !!Zeytinyağı ise!! bekletilmeden sıkılır. (4) Serin yerde saklanır.” İkinci paragraf nerede başlar?",
+   "cevap": "!!3. cümlede!!; not ağaçtan yağa geçti",
+   "neden": "İlk iki cümle ağacı, son ikisi yağı anlatıyor.",
+   "dikkat": "“Ama, ise” tek başına yeni paragraf açmaz; sonraki cümleler de yeni konudan söz etmeli."
+  },
+  {
+   "gor": "“Paragrafın !!ilk cümlesi!!”, “giriş cümlesi”",
+   "yap": "!!“Bu, onlar, oysa, çünkü, böylece”!! ile geriye bakan şıkları ele.",
+   "kok": "Hangisi !!giriş cümlesi!! olabilir: “Bu yüzden kuşlar göç eder.” mi, “Kuşlar her yıl uzun yollar aşar.” mı?",
+   "cevap": "!!“Kuşlar her yıl uzun yollar aşar.”!!",
+   "neden": "“Bu yüzden” kendinden önce bir neden ister; ilk cümlenin öncesi yoktur.",
+   "dikkat": "“Bu” her zaman geriye bakmaz: “Bu sabah erken uyandım.” cümlesi giriş olabilir."
+  },
+  {
+   "gor": "Paragrafta boşluk: !!----!!",
+   "yap": "Önceki cümleyi de !!sonraki cümleyi!! de oku. Sonrakindeki “bu, o” neyi gösteriyor, bul.",
+   "kok": "“Kapıyı çaldık. ---- !!Bu sessizlik!! bizi korkuttu.” Boşluğa ne gelebilir?",
+   "cevap": "“İçeriden !!hiç ses gelmedi!!.”",
+   "neden": "“Bu sessizlik” diyebilmek için önce sessizlikten söz edilmiş olmalı.",
+   "dikkat": "Boşluk en sondaysa bakılacak sonraki cümle yoktur; metnin tümünü toparlayanı ara."
+  },
+  {
+   "gor": "“!!Anlatım biçimi!! hangisidir?”",
+   "yap": "Sor: Olay mı akıyor, !!resim mi çiziliyor!!, bilgi mi veriliyor, bir görüşe karşı mı çıkılıyor?",
+   "kok": "“Dar sokakta !!sarı boyalı, eğri!! evler dizilmişti; pencerelerde !!kırmızı!! sardunyalar duruyordu.” Anlatım biçimi nedir?",
+   "cevap": "!!Betimleme!!",
+   "neden": "Renk ve biçim sözleri gözünde bir görüntü kurduruyor, olay ilerlemiyor.",
+   "dikkat": "Bir metinde iki biçim olabilir; bir iki sıfata değil ağır basana bak."
+  },
+  {
+   "gor": "“!!Düşünceyi geliştirme!! yolları”",
+   "yap": "Sözleri avla: !!“örneğin”!! örnek, !!“-dan daha”!! karşılaştırma, !!“…denir”!! tanım, ölçüm ve oranlar sayısal veri.",
+   "kok": "“Kuşlar yolunu kolay şaşırmaz. !!Örneğin!! leylekler her yıl aynı yuvaya dönebilir.” Hangi yol kullanılmıştır?",
+   "cevap": "!!Örneklendirme!!",
+   "neden": "Genel sözün ardından tek bir kuş türü getirilip düşünce somutlaştırılmış.",
+   "dikkat": "Tırnak tek başına tanık gösterme değildir; sözün sahibi konuyu bilen biri olmalı."
+  },
+  {
+   "gor": "Karışık cümleler, “!!anlamlı bir bütün!! oluşturacak sıra”",
+   "yap": "Geriye bakmayanı !!başa!!, “sonunda, böylece” diyeni !!sona!! koymayı dene.",
+   "kok": "Sırala: I. !!Sonunda!! gölgesinde oturduk. II. Bir fidan diktik. III. !!Onu!! her gün suladık.",
+   "cevap": "!!II, III, I!!",
+   "neden": "“Onu” fidanı gösterir, fidanın önce söylenmesi gerekir. “Sonunda” bitişi haber verir.",
+   "dikkat": "“Sonunda” sözü her metinde son cümlede olmaz; ardından sonuç açıklanabilir."
+  }
+ ],
+ "mantik": [
+  {
+   "gor": "“!!Kesinlikle!! doğrudur”",
+   "yap": "Şıkkı !!bozacak!! bir diziliş kurmayı dene. Kurabiliyorsan şıkkı ele.",
+   "kok": "Ali, Berk ve Can sırada. Ali en önde. “Berk ikincidir.” !!kesinlikle!! doğru mudur?",
+   "cevap": "Hayır; !!Can da!! ikinci olabilir",
+   "neden": "Ali, Can, Berk dizilişi de bilgiye uyuyor. Tek bozan örnek yeter.",
+   "dikkat": "İlk çizdiğin diziliş uydu diye kesin deme; ikinci bir diziliş ara."
+  },
+  {
+   "gor": "“Hangisi doğru !!olabilir!!?”",
+   "yap": "Uyan !!tek diziliş!! bulman yeter. Bulduğun an o şıkta dur.",
+   "kok": "Ece, Can ve Nil sırada. Ece başta değil. Can başta !!olabilir!! mi?",
+   "cevap": "Evet; !!Can, Ece, Nil!! uyuyor",
+   "neden": "Kurala uyan bir örnek göstermek “olabilir” için yeterlidir.",
+   "dikkat": "“Olamaz” ya da “kesinlikle yanlıştır” derse tersini yap: hiçbir dizilişte olmayanı ara."
+  },
+  {
+   "gor": "“!!Hemen!! sonra”, “ertesi gün”, “yan yana”",
+   "yap": "İkisini !!tek kutu!! gibi yapıştır, sığdığı yerleri dene.",
+   "kok": "Pazartesi, salı, çarşamba birer etkinlik var. Sinema pazartesi. Gezi, tiyatrodan !!hemen sonra!!. Gezi hangi gündür?",
+   "cevap": "Çarşamba; kutu !!tiyatro ve gezi!!",
+   "neden": "Pazartesi dolu. İkili kutu salı ile çarşambaya oturur.",
+   "dikkat": "“Hemen” yoksa arada başkası olabilir. “Yan yana” derse sıra iki türlü olur."
+  },
+  {
+   "gor": "“!!Ne… ne…!!”, “değildir”, “hariç”",
+   "yap": "Tabloda o kutulara !!eksi!! koy; kalan boşluk cevabı verir.",
+   "kok": "İçecekler çay, süt, ayran; herkes birini içti. Ali !!ne!! çay !!ne!! süt içti. Ali ne içti?",
+   "cevap": "İki eksi; kalan !!ayran!!",
+   "neden": "“Ne çay ne süt” ikisini birden eler, geriye tek seçenek kalır.",
+   "dikkat": "“Ya çay ya süt” başkadır; ikisinden biri içilmiştir, eksi öteki içeceklere konur."
+  },
+  {
+   "gor": "“Her biri !!farklı!!”, “herkes birer tane”",
+   "yap": "Tablo çiz. Artı koyduğun yerin !!satırını ve sütununu!! eksiyle kapat.",
+   "kok": "Ada, Efe ve Su’nun !!farklı!! hayvanları var: kedi, kuş, balık. Ada’nın kedisi var, Efe’ninki kuş değil. Kuş kimin?",
+   "cevap": "!!Su’nun!!; Efe’ye balık kaldı",
+   "neden": "Kedi Ada’da olduğu için Efe’ye yalnız balık uyar. Kuş Su’ya kalır.",
+   "dikkat": "“Farklı” denmemişse sütunu kapatma; iki kişinin aynı hayvanı olabilir."
+  },
+  {
+   "gor": "“Hangi !!bilgi eklenirse!! sıralama kesinleşir?”",
+   "yap": "Önce olası dizilişleri yaz. Geriye !!tek diziliş!! bırakan bilgiyi seç.",
+   "kok": "Ali, Berk ve Can sırada, Ali başta. Hangisi !!eklenirse!! sıra kesinleşir: “Can sondadır.” mı, “Berk başta değildir.” mi?",
+   "cevap": "“Can sondadır.”; kalan !!tek diziliş!!: Ali, Berk, Can",
+   "neden": "Berk’in başta olmadığını zaten biliyorduk; o bilgi hiçbir dizilişi elemez.",
+   "dikkat": "Doğru olan her bilgi işe yaramaz; yeni bir şey elemiyorsa kesinleştirmez."
+  }
+ ],
+ "gorsel": [
+  {
+   "gor": "Grafik ya da tablo ve “!!ulaşılamaz!!”, “!!söylenemez!!”",
+   "yap": "Her şık için tabloda !!parmağını koyacak yer!! ara. Yer yoksa cevap odur.",
+   "kok": "Tabloda bilet sayısı: salı 40, çarşamba 60. “Çarşamba !!hava güzel olduğu için!! satış arttı.” bilgisine ulaşılır mı?",
+   "cevap": "Ulaşılmaz; tabloda !!hava bilgisi yok!!",
+   "neden": "Tablo ne olduğunu gösterir, neden olduğunu göstermez.",
+   "dikkat": "Hesapla bulunan bilgiye de ulaşılır: fark, toplam, sıralama tabloda yazmasa da çıkarılabilir."
+  },
+  {
+   "gor": "“En çok !!artış!!”, “en büyük !!fark!!”",
+   "yap": "En uzun sütuna gitme. Komşu değerlerin !!farklarını!! yaz.",
+   "kok": "Satış: ocak 20, şubat 35, mart 40. Bir önceki aya göre en çok !!artış!! hangi aydadır?",
+   "cevap": "Şubat; !!35 − 20!! = 15",
+   "neden": "Marttaki artış yalnız 5. En yüksek ay, en çok artan ay değil.",
+   "dikkat": "Soru “en çok satış” diyorsa fark alma; o zaman cevap en yüksek değer, yani mart."
+  },
+  {
+   "gor": "Tablo ya da afiş altında !!yıldızlı!!, küçük not",
+   "yap": "Sayıyı almadan önce !!notu oku!!, sonra hesabı yap.",
+   "kok": "Afiş: “Bilet 100 TL.” Alttaki not: “!!Öğrenciye yarı fiyat!!.” İki öğrenci kaç TL öder?",
+   "cevap": "!!50 + 50!! = 100 TL",
+   "neden": "Not, tablodaki fiyatı öğrenciler için değiştiriyor.",
+   "dikkat": "Notun kime uygulandığına bak; öğrencinin yanındaki yetişkin tam fiyat öder."
+  },
+  {
+   "gor": "Sorunun başında birden çok !!koşul!!",
+   "yap": "Koşulları alt alta yaz. Birini al, !!uymayanın üstünü çiz!!, ötekine geç.",
+   "kok": "Bilet !!hafta sonu!! olacak, !!50 TL’yi geçmeyecek!!. Salı 30, cumartesi 70, pazar 45 TL. Hangi gün seçilir?",
+   "cevap": "Pazar; salı ve cumartesi !!elendi!!",
+   "neden": "Salı güne, cumartesi fiyata uymuyor. İkisine birden uyan pazar.",
+   "dikkat": "Birinci koşula uyan ilk satırda durma; öteki koşulu da denetle."
+  },
+  {
+   "gor": "Afiş ya da yönergede !!en geç!!, !!en az!!, !!yalnız!!",
+   "yap": "Altını çiz, sonra !!sınırdaki!! gün ya da sayıyı dene.",
+   "kok": "“Başvuru !!en geç!! 10 Mayıs’ta yapılır.” 10 Mayıs’ta başvuran kabul edilir mi?",
+   "cevap": "Evet; !!10 Mayıs dahil!!",
+   "neden": "“En geç” son günü söyler, o gün de içeridedir.",
+   "dikkat": "“10 Mayıs’tan önce” derse durum değişir; o zaman 10 Mayıs dışarıda kalır."
+  },
+  {
+   "gor": "Başlıkta ya da eksende !!birim!!: bin adet, kg, dk",
+   "yap": "Okuduğun sayının yanına !!birimi yaz!!, sonra şıkka bak.",
+   "kok": "Eksende “Satış (!!bin adet!!)” yazıyor, sütun 4’ü gösteriyor. Kaç adet satılmıştır?",
+   "cevap": "4 × !!1000!! = 4000 adet",
+   "neden": "Büyük sayılar yer kaplamasın diye binlik yazılır.",
+   "dikkat": "İki grafik yan yanaysa birimleri farklı olabilir; ikisini ayrı ayrı oku."
+  }
+ ],
+ "yazim": [
+  {
+   "gor": "Cümlede !!de, da!!",
+   "yap": "Onu !!çıkarıp oku!!. Cümle ayaktaysa ayrı, bozulduysa bitişik.",
+   "kok": "“!!Sende!! gel, kalem !!sende!! kalsın.” Yazım yanlışı nerededir?",
+   "cevap": "İlkinde; “!!Sen de!! gel” ayrı yazılır",
+   "neden": "“Sen gel” olur, bağlaçtır. “Kalem sen kalsın” olmaz, ektir.",
+   "dikkat": "Ayrı yazılan “de, da” hiçbir durumda “te, ta” olmaz: “Kitap da aldım.”"
+  },
+  {
+   "gor": "Cümlede !!ki!!",
+   "yap": "Sonuna !!-ler!! getir. Oluyorsa ek, bitişik. Olmuyorsa bağlaç, ayrı.",
+   "kok": "“!!Masadaki!! kitap benim.” cümlesinde “ki” doğru yazılmış mıdır?",
+   "cevap": "Evet; !!masadakiler!! denebilir, ektir",
+   "neden": "Kitabın hangisi olduğunu söylüyor ve ada yapışıyor.",
+   "dikkat": "Bu deneme sanki, belki, çünkü, oysaki, mademki sözlerinde işlemez; onlar kalıplaşmıştır, bitişiktir."
+  },
+  {
+   "gor": "Soru bildiren !!mı, mi, mu, mü!!",
+   "yap": "Önündeki sözcükten !!ayır!!, sonraki eki ona yapıştır.",
+   "kok": "“Yarın bize !!geliyormusun!!?” cümlesindeki yazım yanlışını düzelt.",
+   "cevap": "“Geliyor !!musun!!?”",
+   "neden": "Soru eki ayrı durur ama kişi eki “-sun” ona bağlanır.",
+   "dikkat": "“Mi” soru sormasa da ayrıdır: “Güzel mi güzel bir ev.”"
+  },
+  {
+   "gor": "!!Özel ada!! gelen ek, kesme işareti",
+   "yap": "Ekin türüne bak: çekim ekiyse kesme koy, !!-lı, -ca, -lar!! ise koyma.",
+   "kok": "“!!Ankara’lı!! dostum İzmir’e gitti.” cümlesinde hangi kesme yanlıştır?",
+   "cevap": "!!Ankaralı!! olmalı; “-lı” yapım ekidir",
+   "neden": "“-e” çekim ekidir, İzmir’e doğru. “-lı” yeni bir sözcük türetir.",
+   "dikkat": "Yapım ekinden sonra gelen çekim eki de ayrılmaz: “Ankaralıya”."
+  },
+  {
+   "gor": "!!Şey!!, !!birkaç, hiçbir!!, !!etmek!! geçen cümle",
+   "yap": "“Şey” !!ayrı!!; hiçbir, birkaç, birçok !!bitişik!!; ses değişmişse “etmek” bitişik.",
+   "kok": "“!!Herşey!! hazır, !!hiç bir!! eksik yok.” Doğrusu nasıldır?",
+   "cevap": "“!!Her şey!! hazır, !!hiçbir!! eksik yok.”",
+   "neden": "Bu sözcüklerin yazımı kalıptır; anlamdan bulmaya çalışma, eşleştirip hatırla.",
+   "dikkat": "“Etmek” hep ayrı değildir: “fark etmek” ayrı, “affetmek” bitişik."
+  },
+  {
+   "gor": "“!!Virgülün görevi!! hangisinde farklıdır?”",
+   "yap": "Önce !!yüklemleri say!!. Virgül iki yüklemi mi ayırıyor, iki sözcüğü mü?",
+   "kok": "“Zil !!çaldı!!, çocuklar bahçeye !!koştu!!.” Virgül neyi ayırmıştır?",
+   "cevap": "!!Sıralı cümleleri!!",
+   "neden": "“Çaldı” ile “koştu” iki yargı bildirir; virgül iki cümlenin arasındadır.",
+   "dikkat": "Tek yüklem varsa virgül özneyi, ara sözü ya da seslenmeyi de ayırmış olabilir."
+  },
+  {
+   "gor": "Boş ayraç !!( )!! ve !!içinde virgül olan!! gruplar",
+   "yap": "Ayracın iki yanında virgüllü gruplar varsa !!noktalı virgül!! dene.",
+   "kok": "“Manavdan elma, üzüm !!( )!! fırından ekmek, simit aldı.” Boşluğa ne gelir?",
+   "cevap": "!!Noktalı virgül!! ( ; )",
+   "neden": "Virgül grubun içinde kullanıldı. Grupları ayırmak için daha güçlü işaret gerekir.",
+   "dikkat": "Tamamlanmış cümlenin ardından örnekler sıralanıyorsa noktalı virgül değil, iki nokta gelir."
+  }
+ ],
+ "fiilimsi": [
+  {
+   "gor": "!!-an, -dik, -ecek, -miş!! ekli söz, ardında ad",
+   "yap": "Ada !!“hangi?”!! diye sor. Cevap oysa sıfat-fiildir.",
+   "kok": "“!!Kırılan!! bardağı çöpe attı.” cümlesindeki fiilimsinin türü nedir?",
+   "cevap": "!!Hangi bardak?!! Kırılan. Sıfat-fiil.",
+   "neden": "“Kırılan” sözü “kırılmak” fiilinden geliyor ve bardağı niteliyor.",
+   "dikkat": "Ad düşmüş olabilir: “Kırılanı attı.” Bu da sıfat-fiildir."
+  },
+  {
+   "gor": "!!-ınca, -ken, -ıp, -arak, -madan!! ekli söz",
+   "yap": "Yükleme !!“ne zaman, nasıl?”!! diye sor. Cevap oysa zarf-fiildir.",
+   "kok": "“Eve !!dönerken!! yağmur başladı.” cümlesindeki fiilimsinin türü nedir?",
+   "cevap": "!!Ne zaman?!! Dönerken. Zarf-fiil.",
+   "neden": "“Dönmek” fiili, başlama zamanını anlatan bir zarfa dönüşmüş.",
+   "dikkat": "“-madan” içindeki “-ma” isim-fiil eki sanılabilir; “durmadan çalıştı” sözünde zarf-fiil vardır."
+  },
+  {
+   "gor": "!!-ma, -ış, -mak!! ekli söz",
+   "yap": "Sonuna !!“işi”!! koy. “Kalkma işi” diyebiliyorsan isim-fiildir.",
+   "kok": "“Erken !!kalkmayı!! sever.” cümlesindeki fiilimsinin türü nedir?",
+   "cevap": "!!Kalkma işini!! sever; isim-fiil",
+   "neden": "“Neyi sever?” sorusuna bir eylemin adı cevap veriyor.",
+   "dikkat": "“Erken kalkma!” derse “-ma” olumsuzluk ekidir, sözcük yüklemdir; fiilimsi yoktur."
+  },
+  {
+   "gor": "“Hangisinde fiilimsi !!yoktur!!?”",
+   "yap": "Her cümlenin yüklemini !!kenara ayır!!, kalan sözcüklerde fiil kökü ara.",
+   "kok": "Hangisinde fiilimsi !!yoktur!!: “Bahçede büyük bir ağaç vardı.” mı, “Gülen yüzler gördük.” mü?",
+   "cevap": "!!“Bahçede büyük bir ağaç vardı.”!!",
+   "neden": "İkincide “gülen” gülmek fiilinden geliyor. İlkinde fiilden türeyen söz yok.",
+   "dikkat": "Yüklemi hemen fiilimsi sanma; “gördük” kişi ve zaman eki almış, cümleyi bitiriyor."
+  },
+  {
+   "gor": "!!Dolma, çakmak, dondurma!! gibi elle gösterilen adlar",
+   "yap": "Sor: !!Elimle gösterebilir miyim?!! Bir varlığın adı olmuşsa fiilimsi sayma.",
+   "kok": "“Annem akşama !!dolma!! yaptı.” cümlesinde “dolma” fiilimsi midir?",
+   "cevap": "Hayır; !!yemeğin adı!!, kalıcı isim",
+   "neden": "Artık dolma işini değil, tabaktaki yemeği anlatıyor.",
+   "dikkat": "Aynı söz iki türlü olabilir: “Bardağın dolmasını bekledi.” cümlesinde isim-fiildir."
+  },
+  {
+   "gor": "Cümlenin !!sonunda!! -ecek, -miş, -ar",
+   "yap": "Yargı bildiriyor mu diye bak. Bildiriyorsa !!yüklemdir!!, fiilimsi değildir.",
+   "kok": "“Yarın tören !!yapılacak!!.” cümlesinde “yapılacak” fiilimsi midir?",
+   "cevap": "Hayır; cümlenin !!yüklemi!!",
+   "neden": "Cümle bu sözle bitiyor ve yargı tamamlanıyor.",
+   "dikkat": "Aynı sözün ardına ad gelirse durum değişir: “yapılacak tören” sözünde sıfat-fiildir."
+  }
+ ],
+ "ogeler": [
+  {
+   "gor": "!!-ı, -i, -u, -ü!! almış söz, “neyi, kimi”",
+   "yap": "Yükleme !!“neyi, kimi?”!! diye sor. Cevap oysa belirtili nesnedir.",
+   "kok": "“Ece !!mektubu!! yırttı.” cümlesinde “mektubu” hangi ögedir?",
+   "cevap": "!!Neyi yırttı?!! Belirtili nesne.",
+   "neden": "Yırtma işinden mektup etkileniyor ve sözcük “-u” ekini almış.",
+   "dikkat": "Ek iyelik de olabilir: “Ece’nin mektubu kayboldu.” Kaybolan ne? Bu kez özne."
+  },
+  {
+   "gor": "!!-e, -de, -den!! almış söz",
+   "yap": "!!“Nereye, nerede, nereden, kime?”!! sorusunu dene. Cevap veriyorsa yer tamlayıcısıdır.",
+   "kok": "“Çocuklar !!parkta!! oynadı.” cümlesinde “parkta” hangi ögedir?",
+   "cevap": "!!Nerede?!! Yer tamlayıcısı.",
+   "neden": "Oynama işinin geçtiği yeri söylüyor.",
+   "dikkat": "Yalnız eke bakma: “Soğuktan titredi.” neden, “Sabaha döner.” zaman bildirir; ikisi zarf tamlayıcısı."
+  },
+  {
+   "gor": "!!Nasıl, ne zaman, niçin, ne kadar!! sorusunun cevabı",
+   "yap": "Yükleme bu dört soruyu sor. Cevap veren söz !!zarf tamlayıcısıdır!!.",
+   "kok": "“Trene !!koşarak!! yetişti.” cümlesinde “koşarak” hangi ögedir?",
+   "cevap": "Nasıl yetişti? !!Zarf tamlayıcısı.!!",
+   "neden": "Yetişme işinin nasıl yapıldığını anlatıyor.",
+   "dikkat": "“Dışarı çıktı.” cümlesinde “dışarı” zarf tamlayıcısıdır; “dışarıya” olursa ek alır, yer tamlayıcısı olur."
+  },
+  {
+   "gor": "“!!Vurgulanan!! öge hangisidir?”",
+   "yap": "Yüklemi bul, !!hemen önündeki!! ögeye bak, adını sor.",
+   "kok": "“Çiçekleri balkona !!dün!! dizdi.” cümlesinde vurgulanan öge hangisidir?",
+   "cevap": "“Dün”; !!zarf tamlayıcısı!!",
+   "neden": "Yüklem “dizdi”. Önündeki söz “ne zaman?” sorusuna cevap veriyor.",
+   "dikkat": "Yüklem isimse bu yol değişir; isim cümlesinde vurgu yüklemin kendisindedir."
+  },
+  {
+   "gor": "Fiilde !!-l!! ya da !!-n!! var, yapan belli değil",
+   "yap": "Yükleme “ne?” diye sor. Cevap !!sözde öznedir!!, nesne deme.",
+   "kok": "“Duvar dün !!boyandı!!.” cümlesinde “duvar” hangi ögedir?",
+   "cevap": "!!Sözde özne!!",
+   "neden": "Boyayan kişi söylenmemiş. İşten etkilenen duvar, özne yerine geçmiş.",
+   "dikkat": "“-n” hep edilgenlik değildir: “Ali yıkandı.” cümlesinde işi yapan Ali’dir, gerçek öznedir."
+  },
+  {
+   "gor": "“!!Ögelerine ayrılışı!! hangisinde yanlıştır?”",
+   "yap": "Önce tamlamaları ve fiilimsi öbeklerini !!tek parça!! olarak çiz, sonra soruları sor.",
+   "kok": "“Köyün eski değirmeni yandı.” cümlesinin !!ögelerine ayrılışı!! nasıldır?",
+   "cevap": "!!Köyün eski değirmeni!! (özne) / yandı (yüklem)",
+   "neden": "“Ne yandı?” sorusunun cevabı üç sözcüklü tek bir parçadır.",
+   "dikkat": "Uzun parçaya şüpheyle bakma; öge tek sözcük de olabilir, on sözcük de."
+  }
+ ],
+ "cati": [
+  {
+   "gor": "“!!Edilgen!!”, “!!etken!!”, “çatısı bakımından”",
+   "yap": "Yükleme !!“kim yaptı?”!! diye sor. Yapan belli değilse ve -l, -n varsa edilgendir.",
+   "kok": "“Ağaçlar baharda !!budandı!!.” cümlesinin yüklemi etken mi, edilgen midir?",
+   "cevap": "!!Edilgen!!; budayan belli değil",
+   "neden": "Ağaç kendini budamaz. Yapan söylenmemiş, fiil “-n” almış.",
+   "dikkat": "“-n” görmek yetmez: “Dersi öğrendi.” cümlesinde öğrenen bellidir, fiil etkendir."
+  },
+  {
+   "gor": "“!!Geçişli!!”, “!!geçişsiz!!”",
+   "yap": "Fiilin önüne !!“onu”!! koy. Oluyorsa geçişli, olmuyorsa geçişsiz.",
+   "kok": "“Bebek erkenden !!uyudu!!.” cümlesinin yüklemi geçişli midir?",
+   "cevap": "Hayır; !!“onu uyudu” olmaz!!, geçişsiz",
+   "neden": "Uyuma işi başka bir şeyi etkilemez, nesne almaz.",
+   "dikkat": "Cümlede nesne görünmese de fiil geçişli olabilir: “Saatlerce okudu.” Onu okudu olur."
+  },
+  {
+   "gor": "“!!İsim cümlesi!!”, “!!fiil cümlesi!!”",
+   "yap": "Yüklemin köküne !!-mek!! getir. Oluyorsa fiil, olmuyorsa isim cümlesi.",
+   "kok": "“Sokak o gece çok !!sessizdi!!.” isim cümlesi mi, fiil cümlesi midir?",
+   "cevap": "!!İsim!! cümlesi; “sessizmek” olmaz",
+   "neden": "“-di” eki şaşırtabilir; geldiği sözcük “sessiz”, yani isim soyludur.",
+   "dikkat": "“Boya, tat” gibi iki türlü kullanılan köklerde deneme şaşırtır; cümlede iş mi, varlık mı, bak."
+  },
+  {
+   "gor": "“!!Devrik!!”, “!!kurallı!!” cümle",
+   "yap": "Yüklemin altını çiz. !!Sonda mı!! diye bak, başka şeye bakma.",
+   "kok": "“!!Geldi!! sonunda beklenen gün.” cümlesi kurallı mı, devrik midir?",
+   "cevap": "!!Devrik!!; yüklem başta",
+   "neden": "Kurallı biçimi: “Sonunda beklenen gün geldi.”",
+   "dikkat": "Uzun ya da şiirsel olması devrik yapmaz; yalnız yüklemin yeri belirler."
+  },
+  {
+   "gor": "“!!Sıralı!!”, “!!bağlı!!”, “!!birleşik!!” cümle",
+   "yap": "!!Yüklemleri say!!. Aralarında virgül varsa sıralı, bağlaç varsa bağlı. Tek yüklem ve fiilimsi varsa birleşik.",
+   "kok": "“Kapı !!açıldı ve!! içeri !!girdik!!.” Yapısına göre nasıl bir cümledir?",
+   "cevap": "!!Bağlı!! cümle",
+   "neden": "İki yüklem var, onları “ve” bağlıyor.",
+   "dikkat": "“Ve” yalnız cümle bağlamaz: “Elma ve armut aldım.” tek yüklemli, basit cümledir."
+  },
+  {
+   "gor": "Anlamca “!!olumsuz!!” cümle",
+   "yap": "Yüklemde !!-me, yok, değil!! ara. Olayın üzücü olmasına bakma.",
+   "kok": "“Dolapta ekmek !!yok!!.” ve “Otobüs kaçtı.” Hangisi anlamca olumsuzdur?",
+   "cevap": "İlki; yüklem !!“yok”!!",
+   "neden": "Kaçma işi gerçekleşmiş, ikinci cümle olumludur. Üzücü olması bunu değiştirmez.",
+   "dikkat": "“Ne aradı ne sordu.” cümlesinde olumsuzluk eki yok ama anlam olumsuzdur."
+  }
+ ],
+ "bozukluk": [
+  {
+   "gor": "Aynı anlamı taşıyan !!iki sözcük!!: geri iade",
+   "yap": "Birini !!silip oku!!. Anlam eksilmiyorsa o söz gereksizdir.",
+   "kok": "“Kitabı kütüphaneye !!geri iade!! etti.” cümlesindeki bozukluk nasıl düzelir?",
+   "cevap": "!!“Geri” atılır!!: iade etti",
+   "neden": "İade etmek zaten geri vermektir.",
+   "dikkat": "Her tekrar gereksiz değildir: “Yavaş yavaş yürüdü.” ikilemedir, anlam katar."
+  },
+  {
+   "gor": "Bir cümlede !!eminim, kesinlikle!! ile !!belki, sanırım!!",
+   "yap": "İki ucu işaretle, cümle !!kesin mi, olası mı!! karar ver, birini at.",
+   "kok": "“!!Eminim!! şimdiye kadar !!belki!! uyumuştur.” cümlesindeki bozukluğun nedeni nedir?",
+   "cevap": "!!Çelişen sözcükler!!; biri atılmalı",
+   "neden": "Emin olan kişi “belki” demez.",
+   "dikkat": "İki söz ayrı yargılardaysa çelişki olmaz: “Belki geç gelirim ama kesinlikle gelirim.”"
+  },
+  {
+   "gor": "!!Hiç kimse!! ile başlayan, iki yüklemli cümle",
+   "yap": "İkinci yükleme !!“kim?”!! diye sor. Olumluysa “herkes” gibi yeni özne ekle.",
+   "kok": "“!!Hiç kimse!! konuşmadı, onu !!dinledi!!.” cümlesi nasıl düzelir?",
+   "cevap": "“Hiç kimse konuşmadı, !!herkes!! onu dinledi.”",
+   "neden": "“Hiç kimse dinledi” denmez; olumlu yüklem başka özne ister.",
+   "dikkat": "İki yüklem de olumsuzsa sorun yoktur: “Hiç kimse konuşmadı, kıpırdamadı.”"
+  },
+  {
+   "gor": "İki yüklemi bağlayan !!ve!! ya da virgül",
+   "yap": "Her yükleme ayrı ayrı !!“neyi, kime?”!! diye sor. Ortak söz birine uymuyorsa öge eksiktir.",
+   "kok": "“Arkadaşını aradı !!ve!! teşekkür etti.” cümlesindeki bozukluk nasıl düzelir?",
+   "cevap": "“…aradı ve !!ona!! teşekkür etti.”",
+   "neden": "“Arkadaşını teşekkür etti” olmaz; bu yüklem “kime?” sorusunu ister.",
+   "dikkat": "Ortak söz ikisine de uyuyorsa dokunma: “Kitabı aldım ve okudum.” doğrudur."
+  },
+  {
+   "gor": "!!Sağlamak!!, !!neden olmak!!, !!yol açmak!!",
+   "yap": "Sonuç iyi mi kötü mü, ona bak. İyiye !!sağlamak!!, kötüye !!neden olmak!! uyar.",
+   "kok": "“İlaç, hastanın iyileşmesine !!neden oldu!!.” cümlesinde hangi söz yerinde değildir?",
+   "cevap": "“Neden oldu” yerine: iyileşmesini !!sağladı!!",
+   "neden": "İyileşmek istenen bir sonuçtur; “neden olmak” istenmeyen sonuçlara uyar.",
+   "dikkat": "Sözü değiştirince ek de değişir: “iyileşmesine” değil “iyileşmesini”."
+  },
+  {
+   "gor": "“!!Bırakın!!…, … !!bile!!”, “hatta”",
+   "yap": "İki işi zorluğuna göre sırala. “Bırakın” sözünden sonra !!zor olan!! gelir.",
+   "kok": "“!!Bırakın!! cümle kurmayı, roman yazamıyor !!bile!!.” cümlesi nasıl düzelir?",
+   "cevap": "“Bırakın !!roman yazmayı!!, cümle kuramıyor bile.”",
+   "neden": "Kolayı yapamayan zoru hiç yapamaz. Önce zor, sonra kolay söylenir.",
+   "dikkat": "“Hatta” ters çalışır; ondan sonra daha güçlü olan gelir."
+  },
+  {
+   "gor": "Özne !!ben ve o!!, !!sen ve o!!",
+   "yap": "İçinde “ben” varsa yüklemi !!“biz”!!, yalnız “sen ve o” varsa !!“siz”!! yap.",
+   "kok": "“!!Ben ve Ali!! sinemaya !!gittim!!.” cümlesi nasıl düzelir?",
+   "cevap": "“Ben ve Ali sinemaya !!gittik!!.”",
+   "neden": "Ben ile Ali birlikte “biz” eder; yüklem de buna uyar.",
+   "dikkat": "“Ali ile sinemaya gittim.” doğru olabilir; orada özne “ben”, Ali eşlik ediyor."
+  }
+ ],
+ "sanat": [
+  {
+   "gor": "!!Gibi!!, !!kadar!!, !!sanki!!",
+   "yap": "Sor: Ne, neye, !!hangi yönden!! benzetilmiş? Cevap bulursan benzetmedir.",
+   "kok": "“Gözleri !!deniz gibi!! maviydi.” cümlesinde hangi söz sanatı vardır?",
+   "cevap": "!!Benzetme!!; göz denize, mavilik yönünden",
+   "neden": "Mavilikte zayıf olan göz, güçlü olan denize benzetilmiş.",
+   "dikkat": "“Akşam gibi geldi.” zaman, “Ali kadar uzun.” yalnız karşılaştırma bildirir; “gibi, kadar” yetmez."
+  },
+  {
+   "gor": "İnsan olmayan varlık, !!insan işi!! yapıyor",
+   "yap": "Eylemi sor: Bunu !!yalnız insan mı!! yapar? Evetse kişileştirme.",
+   "kok": "“Güneş, dağların ardından bize !!gülümsedi!!.” cümlesinde hangi söz sanatı vardır?",
+   "cevap": "!!Kişileştirme!!",
+   "neden": "Gülümsemek insana özgüdür, burada güneşe verilmiş.",
+   "dikkat": "Hayvanın kendi işi sayılmaz: “Köpek koştu.” cümlesinde kişileştirme yoktur."
+  },
+  {
+   "gor": "Cansız ya da hayvan, ardından !!tırnak içinde söz!!",
+   "yap": "Tırnağın içindekini kim söylüyor, bak. İnsan değilse !!konuşturma!!.",
+   "kok": "“Çınar, !!‘Gölgeme gel!’!! dedi.” cümlesinde hangi söz sanatı öne çıkar?",
+   "cevap": "!!Konuşturma!!; çınar söz söylüyor",
+   "neden": "Konuşan varlık aynı zamanda kişileştirilmiştir ama öne çıkan konuşmasıdır.",
+   "dikkat": "“Çınar bana küstü.” cümlesinde söz söylemiyor; yalnız kişileştirme var."
+  },
+  {
+   "gor": "Yan yana !!zıt sözler!!: gülmek ve ağlamak, az ve çok",
+   "yap": "İki zıt sözü daire içine al. Aynı durumda buluşuyorlarsa !!karşıtlık!!.",
+   "kok": "“Dışım !!güler!!, içim !!ağlar!!.” sözünde hangi söz sanatı vardır?",
+   "cevap": "!!Karşıtlık!!",
+   "neden": "Gülmek ile ağlamak iki uçtur, aynı kişide buluşturulmuş.",
+   "dikkat": "Olumsuzu zıt sayma: “gelir” ile “gelmez” zıt anlamlı iki sözcük değildir."
+  },
+  {
+   "gor": "!!Olamayacak!! büyüklükte ya da küçüklükte bir söz",
+   "yap": "Sor: Gerçekte !!olabilir mi?!! Olamazsa abartma.",
+   "kok": "“Gözyaşım !!sele döndü!!, bütün şehri su bastı.” sözünde hangi söz sanatı vardır?",
+   "cevap": "!!Abartma!!",
+   "neden": "Bir kişinin gözyaşı şehri su altında bırakamaz.",
+   "dikkat": "“Çok ağladım.” abartma değildir; gerçekte olabilir."
+  },
+  {
+   "gor": "“Hangi !!türden!! alınmıştır?” metinde “ben” ve zaman sözü",
+   "yap": "Zamana bak: !!“bugün”!! ise günlük, !!“yıllar önce”!! ise anı olabilir.",
+   "kok": "“!!Yıllar önce!! o köyde öğretmendim, sesler hâlâ kulağımda.” Metin hangi türdendir?",
+   "cevap": "!!Anı!!",
+   "neden": "Yazar yaşadığını üstünden uzun zaman geçince anlatıyor.",
+   "dikkat": "“Ben” hikâyede de olabilir; anlatılan kurmaca ise anı ya da günlük deme."
+  },
+  {
+   "gor": "Metin bir !!görüş!! anlatıyor: makale mi, deneme mi",
+   "yap": "!!Araştırma, sayı, kanıt!! varsa makale; !!“bana kalırsa”!! diye içini döküyorsa deneme.",
+   "kok": "“!!Bana kalırsa!! yağmuru sevmek, biraz da kendini dinlemektir.” Metin hangi türe yakındır?",
+   "cevap": "!!Deneme!!",
+   "neden": "Yazar kanıt aramıyor, kendi kendine konuşur gibi yazıyor.",
+   "dikkat": "Gazetede güncel bir konuyu kısaca yorumluyorsa deneme değil, fıkra (köşe yazısı) olabilir."
+  }
+ ]
+}

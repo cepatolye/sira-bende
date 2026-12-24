@@ -1,9 +1,17 @@
 // Hedef puan, kalan süre ve sınav tekrarı. Ekrandan bağımsızdır; araclar/test.mjs dener.
 import {GUN,gunNo,net,ADIMLAR,adimNo} from './motor.js';
 // Yeni sınav (YKS) buraya eklenir. `kayip`: bütün netler 0 iken 500'den düşen yaklaşık puan.
-export const SINAVLAR={lgs:{ad:'LGS',tarih:[2027,5,13],enaz:200,encok:500,kayip:305,ders:{matematik:20,turkce:20,fen:20,inkilap:10,din:10,ingilizce:10},
+export const SINAVLAR={lgs:{ad:'LGS',tarih:[2027,5,13],enaz:200,encok:500,kayip:308.5,ders:{matematik:20,turkce:20,fen:20,inkilap:10,din:10,ingilizce:10},
   // [soru, katsayı]
-  hepsi:{matematik:[20,4],turkce:[20,4],fen:[20,4],inkilap:[10,1],din:[10,1],ingilizce:[10,1]}}};
+  hepsi:{matematik:[20,4],turkce:[20,4],fen:[20,4],inkilap:[10,1],din:[10,1],ingilizce:[10,1]},
+  // Son beş yılda 1 netin yaklaşık getirisi: [bütün netler 0 iken puan, Türkçe, Matematik, Fen, İnkılap, Din, İngilizce].
+  // MEB bunu yayımlamaz; açıklanan sonuçlardan geriye hesaplanmış, hemenhesap.com (2022-24) ve matematik.biz (2025-26) değerleridir. Tam net her yıl 500 verir.
+  yil:{2022:[200.01,3.92,4.929,3.703,1.752,1.66,1.478],2023:[194.75,4.348,4.253,4.123,1.666,1.899,1.507],2024:[196.62,4.107,4.632,3.889,1.729,1.818,1.531],2025:[178.07,4.53,4.65,4.12,1.94,1.99,1.69],2026:[187.81,4.18,4.98,3.83,1.68,1.93,1.62]}}};
+const SIRA=['turkce','matematik','fen','inkilap','din','ingilizce'];
+// Altı dersin neti tamsa son beş yılın katsayılarıyla puan: ortalama, en düşük ve en yüksek yıl.
+export function yaklasikPuan(ders,s=SINAVLAR.lgs){if(!s.yil||!SIRA.every(k=>ders?.[k]))return null;
+  const l=Object.entries(s.yil).map(([y,k])=>[+y,Math.max(100,Math.min(500,SIRA.reduce((a,d,i)=>a+k[i+1]*net(ders[d].d,ders[d].y),k[0])))]),p=l.map(x=>x[1]);
+  return {puan:Math.round(p.reduce((a,b)=>a+b,0)/p.length),enaz:Math.round(Math.min(...p)),encok:Math.round(Math.max(...p)),yillar:l.map(([y,v])=>[y,Math.round(v)])}}
 export const sinavi=d=>SINAVLAR[d.hedef?.sinav]||SINAVLAR.lgs;
 export const TEKRAR_GUN=21;
 export const kalanGun=(d,t)=>{const n=gunNo(+new Date(...sinavi(d).tarih,12))-gunNo(t);return n>=0?n:null};
@@ -13,9 +21,9 @@ export const hedefNet=(d,ders)=>{const o=hedefOran(d);return o==null?null:Math.r
 // Bütün dersler için gereken yaklaşık net. {ders:[{ders,n,net}],toplam,soru}
 export function gerekenNet(puan,s=SINAVLAR.lgs){const o=hedefOran({hedef:{puan}}),ders=Object.entries(s.hepsi).map(([d,[n]])=>({ders:d,n,net:Math.round(o*n)}));return {ders,toplam:ders.reduce((a,x)=>a+x.net,0),soru:ders.reduce((a,x)=>a+x.n,0)}}
 // Altı dersin de girildiği son denemeden yaklaşık puan; eksik ders varsa null.
-export function tahminPuan(d){const s=sinavi(d),x=d.deneme.filter(x=>Object.keys(s.hepsi).every(k=>x.ders?.[k])).at(-1);if(!x)return null;let a=0,b=0;for(const [k,[n,w]] of Object.entries(s.hepsi)){a+=w*Math.max(0,net(x.ders[k].d,x.ders[k].y));b+=w*n}return {puan:Math.round((500-s.kayip*(1-a/b))/5)*5,t:x.t}}
+export function tahminPuan(d){const s=sinavi(d),x=d.deneme.filter(x=>Object.keys(s.hepsi).every(k=>x.ders?.[k])).at(-1);if(!x)return null;return {...yaklasikPuan(x.ders,s),t:x.t}}
 // 1 netin yaklaşık puan karşılığı
-export const netPuan=(ders,s=SINAVLAR.lgs)=>s.kayip*s.hepsi[ders][1]/Object.values(s.hepsi).reduce((a,[n,w])=>a+n*w,0);
+export const netPuan=(ders,s=SINAVLAR.lgs)=>{const y=Object.values(s.yil),i=SIRA.indexOf(ders)+1;return y.reduce((a,k)=>a+k[i],0)/y.length};
 export const simdiNet=(d,ders)=>{const l=d.deneme.filter(x=>x.ders?.[ders]).slice(-2).map(x=>net(x.ders[ders].d,x.ders[ders].y));return l.length?Math.round(l.reduce((a,b)=>a+b,0)/l.length*10)/10:null};
 // Sınavda ağırlığı yüksek olan önce: Türkçede okuma ve anlam, dil bilgisinden çok soru getirir.
 const AGIR={sozcuk:3,cumle:3,'ana-dusunce':3,yapi:3,mantik:3,gorsel:3,yazim:2,sanat:1,fiilimsi:1,ogeler:1,cati:1,bozukluk:1};
@@ -68,4 +76,5 @@ export function sinavIsi(d,konular,t){const r=acikSinav(d).find(x=>tekrarHazir(d
   const say=x=>konular.filter(k=>k.ders===x&&d.konu[k.id]&&d.konu[k.id].asama!=='calis').length,once=d.sinavlar.filter(x=>x.tur==='sinav').slice(-5).map(x=>x.ders),l=Object.keys(sinavi(d).ders).filter(x=>say(x)>=KAPI_KONU&&!acikSinav(d).some(r=>r.key===x+'|sinav|')).sort((a,b)=>once.lastIndexOf(a)-once.lastIndexOf(b));
   return l.length?{tur:'sinav',key:l[0]+'|sinav|',dk:sinavDk({ders:l[0]}),neden:'Hafta sonu sınavı.'}:null}
 export function hedefOnar(b){const nes=o=>o&&typeof o==='object'&&!Array.isArray(o),say=Number.isFinite,h=b.hedef;b.hedef={sinav:SINAVLAR[h?.sinav]?h.sinav:'lgs',puan:say(h?.puan)&&h.puan>=200&&h.puan<=500?h.puan:0};
+  const y=b.sinavYarim;if(!nes(y)||!Array.isArray(y.q)||!y.q.length||!Array.isArray(y.c)||y.c.length!==y.q.length||!Array.isArray(y.sr)||y.sr.length!==y.q.length||!y.q.every(x=>Array.isArray(x)&&typeof x[0]==='string'&&typeof x[1]==='string'))b.sinavYarim=null;
   b.sinavlar=b.sinavlar.filter(x=>nes(x)&&typeof x.key==='string'&&typeof x.ders==='string'&&typeof x.tur==='string'&&say(x.t)&&say(x.gecer)&&Array.isArray(x.konular)&&Array.isArray(x.yanlis)&&Array.isArray(x.gecmis)&&x.gecmis.length&&x.gecmis.every(g=>nes(g)&&say(g.d)&&say(g.n)&&say(g.t)));return b}

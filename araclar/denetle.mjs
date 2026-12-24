@@ -78,4 +78,9 @@ for(const {ders,id} of secili){
   if(S.length>=8&&Math.max(...yer)>S.length*.42)E('havuz doğru yeri dengesiz '+yer)}
 
 }
-console.log(`${secili.length} konu, ${soru} soru, ${hata} hata`);process.exit(hata?1:0);
+// "Soruyu tanı" kartları: icerik/kalip-<ders>.json
+let kart=0;for(const ders of Object.keys(liste)){const y=path.join(kok,`kalip-${ders}.json`);if(!fs.existsSync(y)){hata++;console.log('kalip-'+ders+' yok');continue}
+ const j=JSON.parse(fs.readFileSync(y,'utf8'));for(const [id] of liste[ders])if((j[id]||[]).length<5){hata++;console.log(`kalip ${id}: en az 5 kart olmalı`)}
+ for(const [id,l] of Object.entries(j)){if(!tum.some(k=>k.id===id&&k.ders===ders)){hata++;console.log(`kalip ${id}: konu yok`)}
+  l.forEach((c,i)=>{kart++;const E=m=>{hata++;console.log(`kalip ${id} ${i+1}: ${m}`)};for(const a of['gor','yap','kok','cevap','neden'])if(!c[a])E(a+' yok');for(const [a,v] of Object.entries(c)){for(const s of['!!','**','==','__'])if(v.split(s).length%2===0)E(`${a}: ${s} kapanmamış`);if(/[<>]\w|[—–]/.test(v))E(a+': HTML ya da uzun çizgi')}if(!/!!/.test(c.gor+c.kok))E('kırmızı söz yok')})}}
+console.log(`${kart} kart, ${secili.length} konu, ${soru} soru, ${hata} hata`);process.exit(hata?1:0);

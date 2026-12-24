@@ -1,0 +1,668 @@
+{
+ "mevsim": [
+  {
+   "gor": "!!21 Haziran!!, !!21 Aralık!! ve şehir ya da ülke adı",
+   "yap": "Önce !!hangi yarım küre!!, onu yaz. Güney ise mevsimi ters çevir.",
+   "kok": "21 Aralık’ta !!Güney Yarım Küre’de!! hangi mevsim başlar?",
+   "cevap": "!!Yaz!!",
+   "neden": "21 Aralık’ta ışınlar Oğlak Dönencesi’ne dik gelir; kuzeyde kış, güneyde yaz başlar.",
+   "dikkat": "21 Mart ile 23 Eylül’de gece gündüz her yerde eşittir; yine de mevsimler iki yarım kürede terstir."
+  },
+  {
+   "gor": "“!!Mevsimlerin!! oluşma !!nedeni!!”",
+   "yap": "İki söz ara: !!eksen eğikliği!! ve !!dolanma!!. Uzaklık diyen şıkkı ele.",
+   "kok": "Mevsimlerin !!nedeni!! Dünya’nın Güneş’e yaklaşması mı, eğik eksenle dolanması mı?",
+   "cevap": "!!Eğik eksenle dolanması!!",
+   "neden": "Eğiklik yüzünden ışınlar yıl içinde aynı yere farklı açılarla gelir.",
+   "dikkat": "“Dönme” ile “dolanma”yı karıştırma; kendi çevresinde dönme gece ile gündüzü oluşturur."
+  },
+  {
+   "gor": "Şekilde ışınların !!geliş açısı!!, dik ya da eğik",
+   "yap": "Işığın düştüğü !!alana!! bak. Dar alan çok ısınır, geniş alan az ısınır.",
+   "kok": "Aynı fener kâğıda aynı uzaklıktan önce !!dik!!, sonra !!eğik!! tutuluyor. Birim yüzeye hangisinde çok enerji düşer?",
+   "cevap": "!!Dik!! tutulduğunda",
+   "neden": "Dik ışık dar alana toplanır; aynı enerji az yere düşer.",
+   "dikkat": "Eğik ışıkta aydınlanan alan büyür ama ısınma artmaz; geniş alan görünce yanılma."
+  },
+  {
+   "gor": "!!“Yarın, bugün”!! ya da !!“yıllarca, genellikle”!!",
+   "yap": "Süreye bak: kısa süre !!hava olayı!!, uzun yıllar !!iklim!!.",
+   "kok": "“Rize’de !!uzun yıllardır!! her mevsim yağış görülür.” sözü hava olayı mı, iklim midir?",
+   "cevap": "!!İklim!!",
+   "neden": "Bir günü değil, bölgenin yıllardır süren genel durumunu anlatıyor.",
+   "dikkat": "Tek bir aşırı sıcak gün iklim değişikliğinin kanıtı sayılmaz."
+  },
+  {
+   "gor": "Haritada !!yüksek!! ve !!alçak basınç!!",
+   "yap": "Oku !!yüksekten alçağa!! çiz; rüzgâr o yöne eser.",
+   "kok": "Denizde !!yüksek!!, karada !!alçak basınç!! var. Rüzgâr nereden nereye eser?",
+   "cevap": "!!Denizden karaya!!",
+   "neden": "Hava, basıncın çok olduğu yerden az olduğu yere akar.",
+   "dikkat": "Basınç yerine sıcaklık verilmişse önce onu çevir: çok ısınan yerde alçak basınç oluşur."
+  },
+  {
+   "gor": "Deneyde “!!bağımsız değişken!!”, “değiştirilen”",
+   "yap": "İki düzeneği yan yana koy, !!tek farkı!! bul. Ölçülen şey bağımlı değişkendir.",
+   "kok": "Özdeş lambalar aynı uzaklıktan, iki kartona farklı açıyla tutuluyor; sıcaklık ölçülüyor. !!Bağımsız değişken!! nedir?",
+   "cevap": "Işığın !!geliş açısı!!",
+   "neden": "Yalnız açı farklı. Sıcaklık ise bunun sonucunda ölçülüyor.",
+   "dikkat": "Lamba ve uzaklık aynı tutulmuş; onlar kontrol edilen değişkendir."
+  }
+ ],
+ "dna": [
+  {
+   "gor": "“!!Karşı zincir!!”, eksik zincir",
+   "yap": "Her harfin altına !!eşini!! yaz: A ile T, G ile C.",
+   "kok": "A G T C dizilişinin !!karşı zinciri!! nedir?",
+   "cevap": "!!T C A G!!",
+   "neden": "Adenin timinle, guanin sitozinle karşı karşıya gelir.",
+   "dikkat": "Verilen zinciri aynen yazan ya da ters çeviren şık tuzaktır."
+  },
+  {
+   "gor": "“!!Toplam!! nükleotit”, bir bazın sayısı",
+   "yap": "Aynı sayıyı eşine de yaz, toplamdan çıkar, kalanı !!ikiye böl!!.",
+   "kok": "!!200 nükleotitli!! DNA’da 60 adenin var. Guanin sayısı kaçtır?",
+   "cevap": "200 − 120 = 80; !!80 : 2!! = 40",
+   "neden": "60 adenin varsa 60 timin vardır. Kalan 80’i G ile C eşit paylaşır.",
+   "dikkat": "Sayılar tek zincir için verilmişse A = T diyemezsin; eşitlik iki zincirin toplamındadır."
+  },
+  {
+   "gor": "“!!Büyükten küçüğe!!” ya da iç içe şekil",
+   "yap": "Sırayı yaz: !!kromozom, DNA, gen, nükleotit!!.",
+   "kok": "Gen, kromozom, nükleotit ve DNA’yı !!büyükten küçüğe!! sırala.",
+   "cevap": "!!Kromozom, DNA, gen, nükleotit!!",
+   "neden": "Her yapı bir öncekinin içindedir.",
+   "dikkat": "“Küçükten büyüğe” diyorsa sırayı çevir; kökte yönün altını çiz."
+  },
+  {
+   "gor": "DNA !!eşlenmesi!!, “kendini eşledi”",
+   "yap": "Her yeni DNA’da !!bir eski, bir yeni!! zincir ara.",
+   "kok": "Bir DNA bir kez !!eşleniyor!!. Oluşan iki DNA’nın her birinde kaç eski zincir bulunur?",
+   "cevap": "!!Bir!! eski zincir",
+   "neden": "İki eski zincir ayrılır, her birinin karşısına yenisi yapılır.",
+   "dikkat": "Bir DNA’yı tümüyle eski, ötekini tümüyle yeni gösteren şekil yanlıştır."
+  },
+  {
+   "gor": "Şekilde kopuk, !!eksik nükleotit!!",
+   "yap": "Karşısına bak. Eşi duruyorsa !!onarılabilir!!; karşılıklı iki yer de boşsa !!onarılamaz!!.",
+   "kok": "DNA’da !!karşılıklı iki nükleotit!! birden kopmuş. Hasar onarılabilir mi?",
+   "cevap": "Hayır; bakılacak !!eş kalmadı!!",
+   "neden": "Hücre eksik olanı karşısındaki nükleotide bakarak tamamlar.",
+   "dikkat": "İki boşluk var diye onarılamaz deme; farklı hizadaysalar ikisi de onarılabilir."
+  },
+  {
+   "gor": "“Kaç !!fosfat!!, kaç !!şeker!! vardır?”",
+   "yap": "Hesap yapma: nükleotit sayısı = !!fosfat = şeker = baz!!.",
+   "kok": "50 nükleotitli bir DNA’da kaç !!deoksiriboz şekeri!! vardır?",
+   "cevap": "!!50!!",
+   "neden": "Her nükleotitte bir fosfat, bir şeker, bir baz bulunur.",
+   "dikkat": "Baz sayısı toplam 50’dir; tek bir bazın, örneğin adeninin sayısı değildir."
+  }
+ ],
+ "kalitim": [
+  {
+   "gor": "Ana babada görünmeyen özellik !!yavruda çıkmış!!",
+   "yap": "Özellik çekiniktir ve anne baba !!melezdir!!. Melez × melez yaz.",
+   "kok": "Mor çiçek beyaza baskındır. İki mor bezelyeden !!beyaz yavru!! çıkıyor. Ana babanın genotipi nedir?",
+   "cevap": "!!Mm × Mm!!",
+   "neden": "Beyaz yavru mm’dir; bir m anneden, bir m babadan gelmiştir.",
+   "dikkat": "Beyaz yavru çıkmaması ikisinin de saf olduğunu kesin göstermez; şansa bağlı olabilir."
+  },
+  {
+   "gor": "“Olasılığı !!yüzde kaç!!?” ve iki genotip",
+   "yap": "!!Dört gözlü kare!! çiz. Uyan gözleri say, her biri %25.",
+   "kok": "Uu × uu çaprazlamasında kısa boylu (uu) yavru !!olasılığı yüzde kaçtır!!?",
+   "cevap": "4 gözden !!2’si!!: %50",
+   "neden": "Uu’dan U ya da u gelir, uu’dan yalnız u gelir: Uu, Uu, uu, uu.",
+   "dikkat": "%50, dört yavrudan ikisi kesin kısa olur demek değildir."
+  },
+  {
+   "gor": "Soruda !!saf!!, !!melez!!, homozigot, heterozigot",
+   "yap": "Hemen !!harfe çevir!!: saf iki aynı harf, melez biri büyük biri küçük.",
+   "kok": "Sarı (S) yeşile baskındır. !!Saf!! yeşil bezelyenin genotipi nedir?",
+   "cevap": "!!ss!!",
+   "neden": "Yeşil çekiniktir, iki küçük harfle görünür.",
+   "dikkat": "Saf görünce hemen büyük harf yazma; çekinik özellik gösteren canlı da saftır."
+  },
+  {
+   "gor": "“!!Fenotipi!! aynı, !!genotipi!! farklı”",
+   "yap": "Fenotipte görünüşe, genotipte !!harflere!! bak.",
+   "kok": "S sarı, s yeşil. !!Fenotipi aynı, genotipi farklı!! ikili hangisi: SS ve Ss mi, Ss ve ss mi?",
+   "cevap": "!!SS ve Ss!!",
+   "neden": "İkisi de sarı görünür ama harfleri aynı değildir.",
+   "dikkat": "Fenotipi baskın olanın genotipi tek bakışta bilinmez: SS de Ss de olabilir."
+  },
+  {
+   "gor": "“Sonraki çocuğun !!kız!! ya da !!erkek!! olma olasılığı”",
+   "yap": "Önceki çocukları unut; her doğumda !!%50!!.",
+   "kok": "!!Üç kızı!! olan ailenin dördüncü çocuğunun !!erkek!! olma olasılığı kaçtır?",
+   "cevap": "!!%50!!",
+   "neden": "Babadan X de Y de gelebilir; önceki doğumlar bunu etkilemez.",
+   "dikkat": "“Cinsiyeti kimin kromozomu belirler?” derse babanınkine bak; anne hep X verir."
+  },
+  {
+   "gor": "“!!Akraba evliliği!!”",
+   "yap": "Şıkta !!“olasılığı artar”!! ara, “kesin hasta olur” diyeni ele.",
+   "kok": "!!Akraba evliliğinde!! çocukta çekinik hastalık görülmesi için ne söylenir?",
+   "cevap": "Görülme !!olasılığı artar!!",
+   "neden": "Akrabalar aynı çekinik geni taşıyabilir; iki gen çocukta buluşabilir.",
+   "dikkat": "Akraba olmayan iki taşıyıcının çocuğu da hasta olabilir; hastalığı yalnız akrabalığa bağlama."
+  }
+ ],
+ "mutasyon": [
+  {
+   "gor": "!!Radyasyon!!, DNA dizilişi, kromozom sayısı",
+   "yap": "Genin yapısı ya da kromozom sayısı değişmişse !!mutasyon!! de.",
+   "kok": "Bir bireyin hücrelerinde 46 yerine !!47 kromozom!! var. Bu durum nedir?",
+   "cevap": "!!Mutasyon!! (örneğin Down sendromu)",
+   "neden": "Genlerin işleyişi değil, kromozom sayısının kendisi değişmiş.",
+   "dikkat": "Hepsi zararlı ya da kalıtsal değildir; vücut hücresindeki yavruya geçmez."
+  },
+  {
+   "gor": "!!Sıcaklık, ışık, besin!! ile görünüş değişiyor",
+   "yap": "Sor: Genin yapısı aynı, koşul düzelince !!geri dönüyor mu?!! Dönüyorsa modifikasyon.",
+   "kok": "Yazın !!güneşte!! esmerleşen Can’ın teni kışın yeniden açıldı. Bu durum nedir?",
+   "cevap": "!!Modifikasyon!!",
+   "neden": "Genin yapısı aynı kaldı, yalnız işleyişi değişti.",
+   "dikkat": "Geri dönmemesi mutasyon demek değildir; arı sütüyle beslenip kraliçe olan arı da modifikasyondur."
+  },
+  {
+   "gor": "!!Yaşadığı ortama!! uygun, doğuştan gelen özellik",
+   "yap": "Yaşama şansını artırıyor ve yavrularda da varsa !!adaptasyon!! de.",
+   "kok": "Kutup ayısının !!karda gizleyen!! beyaz kürkü vardır; yavruları da böyledir. Bu özellik nedir?",
+   "cevap": "!!Adaptasyon!!",
+   "neden": "Yaşama şansını artırıyor ve yavrulara geçiyor.",
+   "dikkat": "“Canlı istediği için kazandı” diyen şık yanlıştır; çok uzun sürede ortaya çıkar."
+  },
+  {
+   "gor": "“!!Yavruya geçer mi!!?”",
+   "yap": "Değişikliğin !!hangi hücrede!! olduğunun altını çiz: üreme hücresindeki geçebilir, vücut hücresindeki geçmez.",
+   "kok": "Bir kişinin !!deri hücresinde!! mutasyon oluşuyor. Bu değişiklik çocuğuna geçer mi?",
+   "cevap": "Geçmez; deri !!vücut hücresidir!!",
+   "neden": "Yavruya yalnız sperm ve yumurtadaki genler gider.",
+   "dikkat": "Üreme hücresinde olması da kesin geçer demek değildir; o hücre yavruyu oluşturursa geçer."
+  },
+  {
+   "gor": "!!Gen aktarımı!! ya da !!maya, yoğurt!!",
+   "yap": "Sor: !!Gene dokunuldu mu?!! Dokunulduysa genetik mühendisliği.",
+   "kok": "Soğuğa dayanıklılık !!geni!! bir bitkiye !!aktarılıyor!!. Bu, hangi alanın işidir?",
+   "cevap": "!!Genetik mühendisliğinin!!",
+   "neden": "Bir canlının geni ayrılıp başka canlıya konmuş.",
+   "dikkat": "Yoğurt ve ekmek yapımı biyoteknolojidir ama gene dokunulmaz."
+  },
+  {
+   "gor": "Toplulukta bir özelliğin !!oranı zamanla artıyor!!",
+   "yap": "“Birey değişti” diyen şıkkı ele, !!doğal seçilim!! ara.",
+   "kok": "İlaçlanan tarlada dayanıklı böceklerin !!oranı her yıl artıyor!!. Neden?",
+   "cevap": "Dayanıklılar !!yaşayıp yavruladı!!: doğal seçilim",
+   "neden": "Dayanıksızların çoğu öldü; kalanların yavruları çoğaldı.",
+   "dikkat": "“Böcekler ilaca alışıp dayanıklı oldu” deme; dayanıklı olanlar zaten vardı, seçildiler."
+  }
+ ],
+ "basinc": [
+  {
+   "gor": "Aynı cisim, !!farklı yüzü!! üstünde",
+   "yap": "Ağırlık aynı. Yere değen !!alana!! bak: alan küçükse basınç büyük.",
+   "kok": "Yatık duran tuğla dar yüzü üstüne !!dik!! konuyor. Yere yaptığı basınç nasıl değişir?",
+   "cevap": "!!Artar!!; değen alan küçüldü",
+   "neden": "Aynı ağırlık daha dar yere düşüyor.",
+   "dikkat": "Basınç değişse de yere uyguladığı kuvvet, yani ağırlığı değişmez."
+  },
+  {
+   "gor": "Kaplarda !!sıvı!!, noktalar ya da delikler",
+   "yap": "Kabın biçimini unut. !!Yüzeyden derinliği!! ölç, sonra sıvının cinsine bak.",
+   "kok": "Dar ve geniş iki kapta !!10 cm!! yüksekliğinde su var. Tabandaki sıvı basınçları nasıldır?",
+   "cevap": "!!Eşit!!; derinlik ve sıvı aynı",
+   "neden": "Geniş kapta su çok ama derinlik aynı.",
+   "dikkat": "Derinliği tabandan değil, sıvının yüzeyinden aşağı doğru ölç."
+  },
+  {
+   "gor": "!!Lift, hidrolik fren!!, iki piston",
+   "yap": "Sıvıda basınç !!aynı iletilir!!. Alan kaç katsa kuvvet o kadar kat.",
+   "kok": "!!Pistonların!! alanı 1 cm^{2} ve 5 cm^{2}. Küçüğe 10 N uygulanınca büyüğü kaç N ile itilir?",
+   "cevap": "Alan !!5 kat!!: 10 × 5 = 50 N",
+   "neden": "Her santimetrekareye 10 N düşer. Büyük pistonda 5 santimetrekare var.",
+   "dikkat": "Büyük pistonda artan basınç değil, kuvvettir."
+  },
+  {
+   "gor": "!!Dağ, yayla, deniz seviyesi!!, barometre",
+   "yap": "Yükseğe çıkınca açık hava basıncı !!azalır!!.",
+   "kok": "Kıyıda 76 cm’yi gösteren cıvalı barometre !!dağa çıkarılıyor!!. Cıva düzeyi nasıl değişir?",
+   "cevap": "!!Düşer!!",
+   "neden": "Yukarıda üstümüzdeki hava azalır, cıvayı daha az iter.",
+   "dikkat": "Aynı yerde daha geniş boru kullanmak cıva yüksekliğini değiştirmez."
+  },
+  {
+   "gor": "!!Kar ayakkabısı, palet, raptiye, bıçak!!",
+   "yap": "Sor: Alan !!büyütülmüş mü, küçültülmüş mü?!! Büyükse basınç azalır, küçükse artar.",
+   "kok": "!!Kar ayakkabısı!! neden karda batmayı azaltır?",
+   "cevap": "!!Alan büyür!!, basınç azalır",
+   "neden": "Aynı ağırlık daha geniş yere yayılır.",
+   "dikkat": "Alan değişince ağırlık değişmez; “ağırlığı azalır” diyen şıkkı ele."
+  },
+  {
+   "gor": "“Şunun !!etkisini!! araştırmak için hangi kaplar seçilmeli?”",
+   "yap": "Yalnız !!araştırılan farklı!!, geri kalan her şey aynı olsun.",
+   "kok": "I: 10 cm su, II: 20 cm su, III: 20 cm alkol. !!Derinliğin etkisi!! için hangi iki kap seçilir?",
+   "cevap": "I ve II; !!yalnız derinlik!! farklı",
+   "neden": "İkisinde de su var, derinlikler 10 ve 20 cm.",
+   "dikkat": "Sıvı cinsinin etkisi sorulursa II ve III seçilir; bu kez derinlik aynı kalır."
+  }
+ ],
+ "periyodik": [
+  {
+   "gor": "“!!Benzer kimyasal!! özellik”",
+   "yap": "Aynı !!grupta!!, yani aynı düşey sütunda olanları ara.",
+   "kok": "Mg 2A, Ca 2A, Cl 7A grubunda. !!Kimyasal özellikleri benzer!! olan ikisi hangisidir?",
+   "cevap": "!!Mg ve Ca!!; ikisi de 2A",
+   "neden": "Benzerlik düşey sütunda aranır, yan yana olmak yetmez.",
+   "dikkat": "Hidrojen istisnadır; 1A’da durur ama altındaki metallere benzemez."
+  },
+  {
+   "gor": "Tabloda yer: “!!periyot!!”, “!!grup!!”",
+   "yap": "Yatay sıraya !!periyot!!, düşey sütuna !!grup!! yaz, sonra say.",
+   "kok": "Na ile Cl aynı !!yatay sırada!! duruyor. Ortak yönleri nedir?",
+   "cevap": "Aynı !!periyottadırlar!!",
+   "neden": "Yatay sıraların adı periyottur.",
+   "dikkat": "Aynı periyotta olmak benzer davranmak demek değildir; Na metal, Cl ametaldir."
+  },
+  {
+   "gor": "!!Parlak, tel ve levha olur, iyi iletir!!",
+   "yap": "Özellikleri say: bunlar !!metali!! anlatır. Mat ve kırılgansa ametal ara.",
+   "kok": "X elementi !!parlak!!, !!tel hâline gelebiliyor!! ve elektriği iyi iletiyor. X hangi sınıftadır?",
+   "cevap": "!!Metal!!",
+   "neden": "Tel hâline gelme ve iyi iletme metallerin ortak özelliğidir.",
+   "dikkat": "Tek özellikle karar verme; yarı metaller de parlak olabilir."
+  },
+  {
+   "gor": "!!8A!!, soy gaz, “tepkimeye girme isteği çok az”",
+   "yap": "En sağdaki sütuna bak: !!He, Ne, Ar!!.",
+   "kok": "Oda sıcaklığında gaz olan ve !!tepkimeye girme isteği çok az!! element hangisi: Na mı, Ar mı, Cl mi?",
+   "cevap": "!!Ar!! (argon)",
+   "neden": "Argon 8A grubundadır, soy gazdır.",
+   "dikkat": "Gaz olması yetmez: klor ve oksijen de gazdır ama soy gaz değildir."
+  },
+  {
+   "gor": "Tablodan parça verilmiş, !!atom numarası!! soruluyor",
+   "yap": "Soldan sağa !!birer birer artır!!.",
+   "kok": "Bir periyotta X’in !!hemen sağındaki!! elementin atom numarası 14. X’in atom numarası kaçtır?",
+   "cevap": "!!14 − 1!! = 13",
+   "neden": "Bugünkü tabloda sıralama artan atom numarasına göredir.",
+   "dikkat": "Aşağı inerken birer artmaz; örneğin 3 numaranın hemen altında 11 numara vardır."
+  },
+  {
+   "gor": "Soruda !!hidrojen!!, !!helyum!! ya da !!cıva!!",
+   "yap": "Dur, bunlar !!istisna!!: H ametal, He 8A’da, cıva sıvı metal.",
+   "kok": "!!Hidrojen!! 1A grubundadır. Metal midir, ametal midir?",
+   "cevap": "!!Ametal!!",
+   "neden": "1A’daki öteki elementler metaldir, hidrojen onlara uymaz.",
+   "dikkat": "“1A grubundakilerin hepsi metaldir” diyen şıkkı hidrojeni düşünmeden işaretleme."
+  }
+ ],
+ "tepkime": [
+  {
+   "gor": "!!Yırtılma, kırılma, erime, çözünme!!",
+   "yap": "Sor: Madde !!hâlâ aynı madde mi?!! Aynıysa fizikseldir.",
+   "kok": "Şeker suda !!çözünüyor!!. Değişim fiziksel mi, kimyasal mıdır?",
+   "cevap": "!!Fiziksel!!; şeker hâlâ şeker",
+   "neden": "Suyun tadı şekerlidir, yeni madde oluşmamıştır.",
+   "dikkat": "Gözden kaybolmak kimyasal olduğunu göstermez; tanecikler yalnız dağılmıştır."
+  },
+  {
+   "gor": "!!Yanma, paslanma, ekşime, çürüme, pişme!!",
+   "yap": "Yeni bir madde oluşmuştur: !!kimyasal!! de.",
+   "kok": "Süt bekleyince !!ekşiyor!!. Değişim fiziksel mi, kimyasal mıdır?",
+   "cevap": "!!Kimyasal!!; ekşi tadı !!yeni madde!! veriyor",
+   "neden": "Ekşi tat, süt beklerken oluşan asitten gelir.",
+   "dikkat": "Aynı eşyada iki değişim olabilir: mumun erimesi fiziksel, yanması kimyasaldır."
+  },
+  {
+   "gor": "“!!Kapalı kap!!”, tepkimeden sonraki kütle",
+   "yap": "Girenleri topla; ürünlerin toplamı !!aynıdır!!.",
+   "kok": "!!Kapalı kapta!! 12 g ile 8 g madde tümüyle tepkimeye giriyor. Ürünlerin toplam kütlesi kaç gramdır?",
+   "cevap": "!!12 + 8!! = 20 g",
+   "neden": "Atomlar yalnız yeniden dizilir, sayıları ve kütleleri değişmez.",
+   "dikkat": "Kap açıksa ve gaz kaçıyorsa terazi daha az gösterir; kütle yine korunmuştur."
+  },
+  {
+   "gor": "Giren ya da ürünlerden biri !!eksik!!, “kaç gram”",
+   "yap": "Ok işaretini eşittir gibi gör, !!toplamdan çıkar!!.",
+   "kok": "10 g X, oksijenle tümüyle birleşip 14 g ürün veriyor. !!Kaç gram!! oksijen harcanmıştır?",
+   "cevap": "!!14 − 10!! = 4 g",
+   "neden": "Ürünün kütlesi, girenlerin toplamına eşittir.",
+   "dikkat": "“Artan madde” sözü geçiyorsa önce onu girenden çıkar; tepkimeye girmemiştir."
+  },
+  {
+   "gor": "!!Tanecik modeli!!, renkli toplar, eksik kutu",
+   "yap": "Oktan önce ve sonra her rengi !!ayrı ayrı say!!.",
+   "kok": "N₂ + 3 H₂ → 2 NH₃ tepkimesinin !!modelinde!! ürün tarafında kaç hidrojen atomu çizilmelidir?",
+   "cevap": "!!3 × 2!! = 6",
+   "neden": "Girenlerde 6 hidrojen atomu var; ürünlerde de 6 olmalı.",
+   "dikkat": "Atomları say, molekülleri değil; girenlerde 4, ürünlerde 2 molekül var."
+  },
+  {
+   "gor": "“Hangisi !!korunur!!, değişmez?”",
+   "yap": "Üçünü işaretle: !!atom türü, atom sayısı, toplam kütle!!. Molekül sayısını ayrıca say.",
+   "kok": "2 H₂ + O₂ → 2 H₂O tepkimesinde !!molekül sayısı korunmuş!! mudur?",
+   "cevap": "Hayır; !!3 molekülden 2!! moleküle indi",
+   "neden": "Atomlar aynı kaldı ama gruplanma biçimi değişti.",
+   "dikkat": "Bazı tepkimelerde molekül sayısı da aynı kalır; saymadan genelleme."
+  }
+ ],
+ "asit": [
+  {
+   "gor": "Soruda !!pH!! değeri",
+   "yap": "!!7!! ile karşılaştır: küçükse asit, büyükse baz. Sonra 7’ye uzaklığına bak.",
+   "kok": "!!pH!! değerleri 3, 8 ve 11 olan maddelerden bazlığı en fazla olan hangisidir?",
+   "cevap": "pH’ı !!11!! olan",
+   "neden": "14’e yaklaştıkça bazlık artar. 8 de bazdır ama bazlığı daha azdır.",
+   "dikkat": "Büyük pH, çok asit demek değildir; asitlik 0’a yaklaştıkça artar."
+  },
+  {
+   "gor": "!!Turnusol!! kâğıdı",
+   "yap": "Son rengi oku: !!kırmızı asit!!, !!mavi baz!!.",
+   "kok": "!!Mavi turnusol!! X sıvısında kırmızıya dönüyor. X nedir?",
+   "cevap": "!!Asit!!",
+   "neden": "Asitler maviyi kırmızıya çevirir.",
+   "dikkat": "Renk değişmediyse karar verme; mavi kâğıt bazda da nötrde de mavi kalır."
+  },
+  {
+   "gor": "!!Fenolftalein!! damlatılıyor",
+   "yap": "!!Pembe!! ise baz. Renksizse asit ya da nötr olabilir.",
+   "kok": "Sıvıya !!fenolftalein!! damlatılınca pembe oluyor. Sıvı asit mi, baz mı?",
+   "cevap": "!!Baz!!",
+   "neden": "Bu ayıraç bazda pembe, asitte renksizdir.",
+   "dikkat": "Renksiz kaldı diye asit deme; saf suda da renksizdir, ikinci ayıraç gerekir."
+  },
+  {
+   "gor": "!!H⁺!! ya da !!OH⁻!! iyonu",
+   "yap": "Suya H⁺ veren !!asit!!, OH⁻ veren !!baz!!.",
+   "kok": "X maddesi suda çözününce !!OH⁻!! iyonu veriyor. X asit mi, baz mı?",
+   "cevap": "OH⁻ veriyor: !!baz!!",
+   "neden": "OH⁻, bazların ortak iyonudur.",
+   "dikkat": "Formülde OH aramak yetmez: NH₃’te OH yazmaz ama bazdır."
+  },
+  {
+   "gor": "!!Mermer, metal, cam!! zarar görüyor ya da kap seçiliyor",
+   "yap": "Mermer ve metalde !!asit!!, cam ve porselende !!kuvvetli baz!! düşün.",
+   "kok": "Limon suyu dökülen !!mermer!! tezgâh matlaşıyor. Neden?",
+   "cevap": "Limondaki !!asit!! mermeri aşındırır",
+   "neden": "Asit mermerle tepkimeye girer, gaz çıkar, yüzey bozulur.",
+   "dikkat": "Her metal aynı ölçüde aşınmaz; yine de turşu gibi asitli besin cam kapta saklanır."
+  },
+  {
+   "gor": "!!Çamaşır suyu!! ile !!tuz ruhu!! yan yana",
+   "yap": "“Birlikte kullan” diyen şıkkı ele, !!zehirli gaz!! ara.",
+   "kok": "!!Çamaşır suyu ile tuz ruhu!! karıştırılırsa ne olur?",
+   "cevap": "!!Zehirli gaz!! çıkar",
+   "neden": "İkisi tepkimeye girer; çıkan gaz solunum yollarına zarar verir.",
+   "dikkat": "Asit ile baz buluşunca zararsızlaşır sanma; bu ikili tehlikelidir."
+  }
+ ],
+ "isi": [
+  {
+   "gor": "Sıcaklık grafiğinde !!düz çizgi!!",
+   "yap": "Düzlüğe !!“hâl değişimi, iki hâl bir arada”!! yaz. Hizasındaki sıcaklığı oku.",
+   "kok": "Katı ve saf bir madde ısıtılıyor; grafik önce !!60 °C’de düz!! gidiyor, sonra yükseliyor. Erime sıcaklığı kaçtır?",
+   "cevap": "!!60 °C!!",
+   "neden": "Isı, sıcaklığı artırmaya değil, katıyı eritmeye harcanır.",
+   "dikkat": "Düz çizgide ısı alınmıyor sanma; ısıtma sürer. Uzun düzlük de yüksek erime sıcaklığı demek değildir."
+  },
+  {
+   "gor": "Tabloda !!öz ısı!!, eşit kütle, eşit ısı",
+   "yap": "!!Öz ısısı küçük!! olan çok ısınır; büyük olan az ısınır.",
+   "kok": "Eşit kütleli A’nın !!öz ısısı!! 0,9, B’ninki 2,1 J/g °C. Eşit ısı verilince hangisinin sıcaklığı çok artar?",
+   "cevap": "A’nın; öz ısısı !!küçük!!",
+   "neden": "1 gramını 1 °C ısıtmak için daha az ısı ister.",
+   "dikkat": "Kütleler farklıysa yalnız öz ısıya bakamazsın; kütle de sonucu değiştirir."
+  },
+  {
+   "gor": "!!Özdeş ısıtıcı!!, eşit süre, iki kap",
+   "yap": "Verilen ısılar eşit. İki kap arasındaki !!tek farkı!! bul; bağımsız değişken odur.",
+   "kok": "100 g ve 200 g su !!özdeş ısıtıcılarla!! eşit süre ısıtılıyor, sıcaklık ölçülüyor. Bağımsız değişken nedir?",
+   "cevap": "Suyun !!kütlesi!!",
+   "neden": "Cins, süre ve ısıtıcı aynı. Yalnız kütle değiştirilmiş.",
+   "dikkat": "Ölçülen sıcaklık bağımlı değişkendir; onu bağımsız sanma."
+  },
+  {
+   "gor": "“Aynı maddenin !!iki katı!! kütlesi”",
+   "yap": "Erime ve kaynama sıcaklığını !!değiştirme!!; gereken ısıyı ve süreyi artır.",
+   "kok": "Saf bir maddenin 50 gramı 80 °C’de eriyor. !!100 gramı!! kaç °C’de erir?",
+   "cevap": "!!Yine 80 °C!!",
+   "neden": "Erime sıcaklığı ayırt edicidir, miktara bağlı değildir.",
+   "dikkat": "Aynı ısıtıcıyla iki katı kütlenin erimesi daha uzun sürer; süre ile sıcaklığı karıştırma."
+  },
+  {
+   "gor": "!!Kolonya, terleme, ıslak bez!! ile serinleme",
+   "yap": "!!Buharlaşan!! sıvı çevresinden ısı alır; ısı veren taraf soğur.",
+   "kok": "Elimize dökülen !!kolonya!! neden serinlik verir?",
+   "cevap": "Buharlaşırken !!elimizden ısı alır!!",
+   "neden": "Sıvının gaz olması için ısı gerekir; bunu tenden çeker.",
+   "dikkat": "Donma ve yoğuşmada tersi olur: çevreye ısı verilir."
+  },
+  {
+   "gor": "!!Eriyen buz!!, !!kaynayan su!!, “sıcaklığı kaç olur”",
+   "yap": "Saf maddede hâl değişimi bitene kadar sıcaklığı !!sabit!! tut.",
+   "kok": "Açık kaptaki saf su !!kaynarken!! ocağın altı biraz daha açılıyor. Suyun sıcaklığı artar mı?",
+   "cevap": "Artmaz, !!sabit kalır!!; yalnız daha çabuk buharlaşır",
+   "neden": "Fazla ısı, daha çok suyu buhara çevirmeye harcanır.",
+   "dikkat": "Tuzlu su saf değildir; kaynarken sıcaklığı sabit kalmaz."
+  }
+ ],
+ "makine": [
+  {
+   "gor": "!!Sabit!! makara: asılı, yükle birlikte yükselmiyor",
+   "yap": "Kuvveti !!yüke eşit!! yaz; yalnız yön değişir.",
+   "kok": "40 N’luk yük !!sabit makarayla!! kaldırılıyor. Kuvvet kaç N’dir? (Sürtünme önemsiz.)",
+   "cevap": "!!Yüke eşit!!: 40 N",
+   "neden": "Yükü tek ip taşır. Kazanç, aşağı çekmenin rahatlığıdır.",
+   "dikkat": "Makara görünce yarıya bölme; önce makara yükle birlikte hareket ediyor mu, bak."
+  },
+  {
+   "gor": "!!Hareketli!! makara ya da !!palanga!!",
+   "yap": "Yükü !!yukarı çeken ipleri say!!, yükü o sayıya böl.",
+   "kok": "Palangada 60 N’luk yükü !!3 ip!! taşıyor. Kuvvet kaç N’dir? (Sürtünme ve makara ağırlığı önemsiz.)",
+   "cevap": "!!60 : 3!! = 20 N",
+   "neden": "Yük üç ipe eşit paylaşılır, sen birinin kuvvetini uygularsın.",
+   "dikkat": "Elindeki uç aşağı çekiliyorsa o ipi sayma; hareketli makaranın ağırlığı verilmişse yüke ekle."
+  },
+  {
+   "gor": "Çubukta !!destek!! noktası",
+   "yap": "Desteği işaretle, iki uzunluğu !!oradan ölç!!. Kuvvet × kol = yük × kol yaz.",
+   "kok": "40 N’luk yük !!desteğe!! 3 m, kuvvet 6 m uzakta. Dengeyi sağlayan kuvvet kaç N’dir? (Çubuk ağırlığı önemsiz.)",
+   "cevap": "!!40 × 3 = F × 6!!; F = 20 N",
+   "neden": "Kuvvet kolu iki kat uzun, kuvvet yarıya iner.",
+   "dikkat": "Kolu yükten kuvvete kadar ölçme; destek uçtaysa kuvvet kolu çubuğun tamamı olabilir."
+  },
+  {
+   "gor": "Şıkta “!!işten kazanç!!” sözü",
+   "yap": "“Kazanç sağlar” diyorsa !!yanlış!! say; basit makine işten kazandırmaz.",
+   "kok": "“Uzun rampa kullanan işçi !!işten kazanç!! sağlar.” yargısı doğru mudur?",
+   "cevap": "Yanlış; !!kuvvetten!! kazanır, yolu uzar",
+   "neden": "Kuvvet azaldığı oranda yol artar, çarpımları değişmez.",
+   "dikkat": "“İş kolaylığı” başkadır, doğrudur. “İşten kazanç sağlamaz” diyen şık da doğrudur."
+  },
+  {
+   "gor": "!!Rampa!!, eğik düzlem, tahta",
+   "yap": "!!Kuvvet × uzunluk = yük × yükseklik!! yaz.",
+   "kok": "200 N’luk yük, 1 m yükseğe 4 m’lik !!rampayla!! çıkarılıyor. Kuvvet kaç N’dir? (Sürtünme önemsiz.)",
+   "cevap": "200 × 1 = F × 4; !!50 N!!",
+   "neden": "Yol 4 kat uzadı, kuvvet 4 kat azaldı.",
+   "dikkat": "Sürtünme varsa bu eşitlik kurulmaz; gereken kuvvet daha büyük olur."
+  },
+  {
+   "gor": "!!Dişliler!!, kasnak, tur sayısı",
+   "yap": "!!Diş × tur!! iki çarkta eşittir. Yan yana dişliler ters döner.",
+   "kok": "30 dişli çark 1 tur atınca ona geçmiş !!10 dişli!! çark kaç tur atar?",
+   "cevap": "!!30 × 1 = 10 × 3!!; 3 tur, ters yönde",
+   "neden": "Küçük çarkın dişleri çabuk biter, daha çok döner.",
+   "dikkat": "Düz kayışlı kasnaklar aynı yönde döner; aynı mile bağlı çarkların tur sayısı eşittir."
+  },
+  {
+   "gor": "“!!Kaç metre ip!! çekilir?”",
+   "yap": "Yükselme miktarını yükü taşıyan !!ip sayısıyla çarp!!.",
+   "kok": "Hareketli makarada yükü 2 ip taşıyor. Yük 3 m yükselsin diye !!kaç metre ip!! çekilir?",
+   "cevap": "!!3 × 2!! = 6 m",
+   "neden": "İki ipin de 3’er metre kısalması gerekir.",
+   "dikkat": "Sabit makarada çarpma; yük 3 m çıkarsa 3 m ip çekersin."
+  }
+ ],
+ "besin": [
+  {
+   "gor": "Besin zincirinde !!ok!!",
+   "yap": "Oku !!“tarafından yenir”!! diye oku; enerji okun ucuna gider.",
+   "kok": "ot !!→!! tavşan !!→!! tilki zincirinde enerji tavşandan kime geçer?",
+   "cevap": "!!Tilkiye!!",
+   "neden": "Ok, yenen canlıdan yiyen canlıya çizilir.",
+   "dikkat": "Oku “yer” diye okursan zincir ters döner: ot tavşanı yemez."
+  },
+  {
+   "gor": "“Aktarılan !!enerji!!”, “en az enerji”",
+   "yap": "Her üst basamakta !!10’a böl!!. En az enerji en üsttedir.",
+   "kok": "Buğdayda !!20.000 J!! enerji var. Buğday → fare → yılan zincirinde yılana yaklaşık kaç J geçer?",
+   "cevap": "Fare 2000, yılan !!200 J!!",
+   "neden": "Bir üst halkaya enerjinin yaklaşık %10’u geçer, kalanı kullanılır ya da ısıya dönüşür.",
+   "dikkat": "Aşağı doğru soruluyorsa bölme, 10 ile çarp; yılan verilmiş, buğday sorulmuş olabilir."
+  },
+  {
+   "gor": "Suya ya da ota karışan !!zehir!!, zararlı madde",
+   "yap": "Birikimin en çok olduğu yer için zincirin !!son halkasını!! seç.",
+   "kok": "su yosunu → küçük balık → martı zincirinde vücutta parçalanamayan !!zararlı madde!! en çok kimde birikir?",
+   "cevap": "!!Martıda!!, son halkada",
+   "neden": "Parçalanamayan madde her öğünle üst halkaya taşınır.",
+   "dikkat": "Enerjinin yönüyle karıştırma: enerji yukarı doğru azalır, zararlı madde birikir."
+  },
+  {
+   "gor": "Bitki !!karanlıkta!!, ışıksız ortamda",
+   "yap": "Fotosentezi sil, !!yalnız solunumu!! bırak.",
+   "kok": "!!Karanlık!! fanustaki bitki hangi gazı alır, hangisini verir?",
+   "cevap": "!!Oksijen alır!!, karbondioksit verir",
+   "neden": "Işık olmayınca fotosentez durur, solunum sürer.",
+   "dikkat": "Işıkta yalnız fotosentez var sanma; bitki gündüz de solunum yapar."
+  },
+  {
+   "gor": "“!!Birincil!!, !!ikincil tüketici!! hangisidir?”",
+   "yap": "Üreticiyi sayma. !!Üreticiyi yiyenden!! başlayıp 1, 2, 3 diye numarala.",
+   "kok": "ot → çekirge → kurbağa → yılan zincirinde !!ikincil tüketici!! kimdir?",
+   "cevap": "!!Kurbağa!!",
+   "neden": "Çekirge otu yer, birincildir. Onu yiyen kurbağa ikincildir.",
+   "dikkat": "Zincirdeki ikinci halka ikincil tüketici değildir; ilk halka üreticidir."
+  },
+  {
+   "gor": "“Bir canlı !!azalırsa!! ne olur?”",
+   "yap": "Önce onun !!yediğine!!, sonra onu !!yiyene!! bak. İlk etkide yediği artar, yiyen azalır.",
+   "kok": "ot → çekirge → kurbağa → yılan zincirinde !!kurbağa azalırsa!! ilk başta ne olur?",
+   "cevap": "!!Çekirge artar!!, yılan azalır",
+   "neden": "Çekirgeyi yiyen azaldı, yılanın besini azaldı.",
+   "dikkat": "Besin ağında yiyen başka canlıya yönelebilir; o zaman azalması kesin değildir."
+  }
+ ],
+ "dongu": [
+  {
+   "gor": "“Havadaki karbondioksidi !!azaltan!!”, “!!artıran!!”",
+   "yap": "Azaltan için !!fotosentez!! ara. Solunum, yanma, ayrıştırma artırır.",
+   "kok": "Yanma, solunum ve fotosentezden hangisi havadaki karbondioksidi !!azaltır!!?",
+   "cevap": "!!Fotosentez!!",
+   "neden": "Bitki besin yaparken karbondioksidi havadan alır.",
+   "dikkat": "Soru oksijen ise yön ters döner: fotosentez artırır, yanma ve oksijenli solunum azaltır."
+  },
+  {
+   "gor": "Su döngüsünde !!bulut!!, çiy, camdaki buğu",
+   "yap": "Su buharı sıvıya dönmüşse !!yoğuşma!! yaz.",
+   "kok": "Havadaki su buharı soğuyup !!bulut!! oluşturuyor. Bu olayın adı nedir?",
+   "cevap": "!!Yoğuşma!!",
+   "neden": "Gaz soğuyunca küçük su damlacıklarına dönüşür.",
+   "dikkat": "Göldeki suyun havaya çıkması yoğuşma değil, buharlaşmadır; okun yönüne bak."
+  },
+  {
+   "gor": "!!Azot!!, nohut, fasulye, yıldırım",
+   "yap": "“Bitki havadan alır” diyen şıkkı ele. !!Bakteri, toprak, kök!! ara.",
+   "kok": "Bitki !!azotu!! nereden, hangi organıyla alır?",
+   "cevap": "!!Topraktan, köküyle!!",
+   "neden": "Havadaki azotu yıldırım ve bazı bakteriler toprağa bağlar.",
+   "dikkat": "Bakterilerin hepsi aynı işi yapmaz: bir bölümü azotu toprağa, bir bölümü havaya verir."
+  },
+  {
+   "gor": "!!Ozon!! ya da !!sera gazı!!",
+   "yap": "Eşleştir: ozon !!mor ötesi ışını!!, sera gazı !!ısıyı!! tutar.",
+   "kok": "!!Ozon tabakasının!! incelmesi hangisini artırır: yere ulaşan zararlı ışınları mı, küresel ısınmayı mı?",
+   "cevap": "!!Zararlı ışınları!!",
+   "neden": "Ozon, Güneş’ten gelen mor ötesi ışınları süzer.",
+   "dikkat": "Küresel ısınmanın başlıca nedeni sera gazlarının artmasıdır; iki sorunu tek neden sanma."
+  },
+  {
+   "gor": "!!Yeniden kullanım!! mı, !!geri dönüşüm!! mü",
+   "yap": "Sor: Eşya !!eritilip, işlenip!! yeni ürün mü oldu? Olduysa geri dönüşüm.",
+   "kok": "Boş kavanoz yıkanıp !!kalemlik!! yapılıyor. Bu, hangisidir?",
+   "cevap": "!!Yeniden kullanım!!",
+   "neden": "Kavanoz işlenmedi, olduğu gibi başka işe yaradı.",
+   "dikkat": "Atıkları ayrı toplamak tek başına geri dönüşüm değildir; onun ilk adımıdır."
+  },
+  {
+   "gor": "“!!Yenilenebilir!! enerji kaynağı”",
+   "yap": "!!Güneş, rüzgâr, akarsu, jeotermal!! ara. Kullandıkça tükenen kaynakları ele.",
+   "kok": "Kömür, rüzgâr ve doğal gazdan hangisi !!yenilenebilir!!?",
+   "cevap": "!!Rüzgâr!!",
+   "neden": "Rüzgâr kullandıkça bitmez; kömür ve doğal gaz milyonlarca yılda oluşur.",
+   "dikkat": "Duman çıkarmamak yetmez: nükleer enerjinin kaynağı uranyum yenilenebilir değildir."
+  }
+ ],
+ "elektrik": [
+  {
+   "gor": "!!Proton!! ve !!elektron!! sayısı verilmiş",
+   "yap": "Karşılaştır: elektron çoksa !!negatif!!, azsa !!pozitif!!, eşitse nötr.",
+   "kok": "!!10 protonu!!, !!13 elektronu!! olan taneciğin yükü nedir?",
+   "cevap": "!!Negatif!!; elektron 3 fazla",
+   "neden": "Elektron eksi yüklüdür; fazlası taneciği negatif yapar.",
+   "dikkat": "Nötr, içinde yük yok demek değildir; artı ve eksiler eşit sayıdadır."
+  },
+  {
+   "gor": "Çubuk !!yaklaştırılıyor!!, dokunmuyor",
+   "yap": "Etki ile elektriklenme: !!yakın tarafa zıt!!, uzak tarafa aynı yükü yaz.",
+   "kok": "Negatif çubuk nötr metal küreye !!dokunmadan yaklaştırılıyor!!. Kürenin çubuğa yakın yüzü nasıl yüklenir?",
+   "cevap": "!!Pozitif!!",
+   "neden": "Çubuktaki eksiler küredeki elektronları uzağa iter.",
+   "dikkat": "Çubuk uzaklaşınca küre yine eski hâline döner; dokunsaydı aynı cins yüklenirdi."
+  },
+  {
+   "gor": "!!Sürtme!! ya da !!dokundurma!!",
+   "yap": "Sürtmede !!zıt!!, dokunmada !!aynı!! cins yük yaz.",
+   "kok": "Cam çubuk ipeğe !!sürtülünce!! pozitif yükleniyor. İpeğin yükü nedir?",
+   "cevap": "!!Negatif!!; camdan elektron aldı",
+   "neden": "Birinin kaybettiği elektronu öteki kazanır.",
+   "dikkat": "“Protonlar geçti” diyen şıkkı ele; cisimler arasında elektron geçer."
+  },
+  {
+   "gor": "!!Elektroskobun yaprakları!! açılıyor ya da kapanıyor",
+   "yap": "Yüklü elektroskopta açıklık !!artarsa aynı!! cins yük var. !!Azalırsa zıt!! cins düşün.",
+   "kok": "Negatif elektroskoba K cismi yaklaşınca !!yapraklar daha çok açılıyor!!. K’nin yükü nedir?",
+   "cevap": "!!Negatif!!; aynı cins",
+   "neden": "K, elektronları yapraklara iter; yapraklar birbirini daha çok iter.",
+   "dikkat": "Açıklığın azalması kesin zıt yük göstermez; nötr cisim yaklaşınca da biraz azalabilir."
+  },
+  {
+   "gor": "Şekilde !!toprak bağlantısı!!",
+   "yap": "Yükün cinsine bak, !!elektronun yönünü!! çiz: negatiften toprağa, topraktan pozitife.",
+   "kok": "Pozitif yüklü küre !!toprağa bağlanıyor!!. Elektronlar nereden nereye geçer?",
+   "cevap": "!!Topraktan küreye!!",
+   "neden": "Kürenin elektronu eksiktir; topraktan gelenlerle nötrleşir.",
+   "dikkat": "“Artı yükler toprağa aktı” yanlıştır; protonlar yerinden ayrılmaz."
+  },
+  {
+   "gor": "!!Ütü, lamba, mikser, jeneratör!! ve enerji dönüşümü",
+   "yap": "Aletin !!asıl işini!! sor: ısıtıyor mu, aydınlatıyor mu, döndürüyor mu?",
+   "kok": "!!Vantilatörde!! elektrik enerjisi asıl olarak hangi enerjiye dönüşür?",
+   "cevap": "!!Hareket!! enerjisine",
+   "neden": "Motor, elektrikle pervaneyi döndürür.",
+   "dikkat": "Jeneratör tersini yapar; hareketi elektriğe çevirir. Aletler çalışırken biraz da ısınır."
+  },
+  {
+   "gor": "Faturada !!kWh!!, tasarruf",
+   "yap": "Önce iki tüketimin !!farkını!! al, sonra birim fiyatla çarp.",
+   "kok": "Aylık tüketim 120 !!kWh’ten!! 90 !!kWh’e!! iniyor. 1 kWh 3 TL ise kaç TL tasarruf edilir?",
+   "cevap": "!!120 − 90!! = 30; 30 × 3 = 90 TL",
+   "neden": "Tasarruf, harcanmayan elektriğin parasıdır.",
+   "dikkat": "“Yeni fatura kaç TL?” derse fark alma: 90 × 3 = 270 TL."
+  }
+ ]
+}

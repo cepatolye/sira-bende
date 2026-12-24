@@ -1,0 +1,662 @@
+{
+ "carpanlar": [
+  {
+   "gor": "Hiç artmadan eşit parçalara !!kesme!!, !!ayırma!!, parça en büyük olsun",
+   "yap": "Büyüğü küçük parçalara bölüyorsun: !!EBOB!! bul. Yalnız ortak asalları, küçük üssüyle çarp.",
+   "kok": "24 m ve 36 m uzunluğunda iki ip, hiç artmadan eşit parçalara !!kesilecek!!. Bir parça en çok kaç metre olur?",
+   "cevap": "!!EBOB!!(24, 36) = 12 metre",
+   "neden": "Parça iki ipi de kalansız bölmeli. Aradığın sayı, ikisinin ortak bölenidir.",
+   "dikkat": "“Kaç parça olur?” diye sorarsa 12 cevap değildir: 2 + 3 = 5 parça çıkar."
+  },
+  {
+   "gor": "“!!Yeniden birlikte!!”, “tekrar aynı anda”, “bir daha karşılaşma”",
+   "yap": "Süreler üst üste eklenip buluşuyor: !!EKOK!! bul. Bütün asalları, büyük üssüyle çarp.",
+   "kok": "Biri 6, öteki 8 dakikada bir çalan iki zil şimdi birlikte çaldı. Kaç dakika sonra !!yeniden birlikte!! çalarlar?",
+   "cevap": "!!EKOK!!(6, 8) = 24 dakika sonra",
+   "neden": "24, hem 6’nın hem 8’in katı olan ilk sayıdır.",
+   "dikkat": "Saat soruluyorsa bulduğun süreyi başlangıç saatine eklemeden işaretleme."
+  },
+  {
+   "gor": "Küçük parçaları !!birleştirip!! kare yapma, “en az kaç tane”",
+   "yap": "Karenin kenarı için !!EKOK!! bul. Sonra yan yana ve üst üste kaçar tane sığdığını çarp.",
+   "kok": "4 cm × 6 cm fayanslar kesilmeden !!birleştirilip!! kare yapılacak. En az kaç fayans gerekir?",
+   "cevap": "Kenar !!EKOK!! = 12 cm; 3 × 2 = 6 fayans",
+   "neden": "Karenin kenarı hem 4’ün hem 6’nın katı olmalı; en küçüğü 12’dir.",
+   "dikkat": "“En az” tek başına EKOK demek değildir. Büyük bir şeyi eşit parçaya bölüyorsan yine EBOB bulursun."
+  },
+  {
+   "gor": "Farklı sayılarla sayınca !!hep aynı sayıda artıyor!!",
+   "yap": "Önce !!EKOK!! bul, artanı en son !!ekle!!.",
+   "kok": "Cevizler 5’erli de 6’şarlı da sayılınca !!hep 2 ceviz artıyor!!. 2’den çok ceviz varsa en az kaç cevizdir?",
+   "cevap": "EKOK(5, 6) = 30; 30 !!+ 2!! = 32 ceviz",
+   "neden": "Artan 2 ceviz olmasaydı sayı hem 5’in hem 6’nın katı olurdu.",
+   "dikkat": "“100’den fazla” gibi bir sınır varsa önce katı büyüt: 120 + 2 = 122."
+  },
+  {
+   "gor": "“!!Aralarında asal!!” sözü",
+   "yap": "İkisini birden bölen, 1’den büyük sayı ara. Yoksa EBOB 1, EKOK !!çarpımları!! olur.",
+   "kok": "9 ile 20 !!aralarında asal!! mıdır? EKOK’ları kaçtır?",
+   "cevap": "Evet; EKOK sayıların !!çarpımıdır!!: 180",
+   "neden": "9’u 3, 20’yi 2 ile 5 böler. Ortak asalları yoktur.",
+   "dikkat": "Sayıların kendisi asal olmak zorunda değil; 9 da 20 de asal değildir."
+  },
+  {
+   "gor": "“Kaç farklı !!asal çarpanı!! vardır?”",
+   "yap": "Sayıyı asallarına ayır, üsleri değil !!tabanları!! say.",
+   "kok": "72 sayısının kaç farklı !!asal çarpanı!! vardır?",
+   "cevap": "72 = 2^{3} × 3^{2}; tabanlar !!2 ve 3!!, yani 2 tane",
+   "neden": "2 üç kez kullanılsa da aynı asaldır, bir kez sayılır.",
+   "dikkat": "“Kaç çarpanı var?” başka sorudur. Onda 1 × 72, 2 × 36 diye çiftleri yazarsın."
+  }
+ ],
+ "uslu": [
+  {
+   "gor": "Eksili sayının kuvveti: !!parantez var mı!!?",
+   "yap": "Önce paranteze bak. Varsa eksiyi de çarp, yoksa eksiyi !!en sona!! bırak.",
+   "kok": "!!(−2)!!^{4} ile −2^{4} toplamı kaçtır?",
+   "cevap": "16 + !!(−16)!! = 0",
+   "neden": "Üs hemen solundakine aittir. İkincide yalnız 2’nin kuvveti alınır.",
+   "dikkat": "Üs tekse ikisi aynı çıkar: (−2)^{3} de −2^{3} de −8’dir."
+  },
+  {
+   "gor": "Üste !!eksi!! işareti var",
+   "yap": "Sayıyı !!ters çevir!!, üssü artı yap. Sonucun önüne eksi koyma.",
+   "kok": "!!Eksi üslü!! 5^{−2} ifadesi kaçtır?",
+   "cevap": "!!Ters çevir!!: {{1|5^{2}}} = {{1|25}}",
+   "neden": "Eksi üs, çarpmaya göre tersini aldırır; sayıyı eksi yapmaz.",
+   "dikkat": "Taban eksiyse sonuç yine eksi olabilir: (−2)^{−3} = −{{1|8}}. Bu eksi tabandan gelir."
+  },
+  {
+   "gor": "Tabanlar aynı, arada !!×!! ya da !!÷!! var",
+   "yap": "Tabanı aynen yaz. Çarpmada üsleri !!topla!!, bölmede !!çıkar!!.",
+   "kok": "2^{6} !!×!! 2^{3} !!÷!! 2^{4} kaçtır?",
+   "cevap": "Üsler !!6 + 3 − 4!! = 5; 2^{5} = 32",
+   "neden": "Üs, kaç tane 2 çarpıldığını söyler. Çarpınca sayıları birleşir.",
+   "dikkat": "Arada + ya da − varsa bu kural işlemez: 2^{3} + 2^{2} = 8 + 4 = 12."
+  },
+  {
+   "gor": "Tabanlar farklı ama !!4, 8, 16!! ya da !!9, 27!! gibi akraba",
+   "yap": "Hepsini !!en küçük tabana!! çevir, sonra üslerle işlem yap.",
+   "kok": "!!4!!^{3} × !!8!!^{2} ifadesi 2’nin kaçıncı kuvvetidir?",
+   "cevap": "2^{6} × 2^{6} = 2^{12}; !!12. kuvveti!!",
+   "neden": "4 = 2^{2}, 8 = 2^{3}. Kuvvetin kuvvetinde üsler çarpılır.",
+   "dikkat": "Tabanlar 2 ile 5 gibi akraba değilse ortak tabana çeviremezsin; üsler eşit mi diye bak."
+  },
+  {
+   "gor": "Üslü sayının !!yarısı!!, !!iki katı!!, çeyreği",
+   "yap": "Yarısı için 2^{1}’e böl, iki katı için 2^{1} ile çarp, sonra üslere bak.",
+   "kok": "2^{10} sayısının !!yarısı!! nedir?",
+   "cevap": "2^{10} ÷ 2^{1} = 2^{9}; üs !!bir azalır!!",
+   "neden": "Yarısını almak 2’ye bölmektir; taban da 2 olduğu için üs bir azalır.",
+   "dikkat": "Taban 2 değilse üs bir azalmaz: 6^{4}’ün yarısı 6^{3} değildir."
+  },
+  {
+   "gor": "“!!Bilimsel gösterimi!! hangisidir?”",
+   "yap": "Önce baştaki sayıya bak: 1’den küçükse ya da 10 ve üstüyse şıkkı ele. Sonra üssü denetle.",
+   "kok": "0,00047 sayısının !!bilimsel gösterimi!! nedir?",
+   "cevap": "!!4,7!! × 10^{−4}",
+   "neden": "Virgül 4 basamak sağa kaydı, bu yüzden üs −4 oldu.",
+   "dikkat": "47 × 10^{−5} değerce eşittir ama 47, 10’dan büyük olduğu için bilimsel gösterim sayılmaz."
+  },
+  {
+   "gor": "Toplam hâlinde !!10’un kuvvetleri!!, “hangi sayının çözümlenmişi”",
+   "yap": "Basamakları sırayla yaz, !!eksik olan kuvvetin yerine 0!! koy.",
+   "kok": "3 × !!10!!^{2} + 5 × !!10!!^{0} + 4 × !!10!!^{−2} hangi sayıdır?",
+   "cevap": "!!305,04!!",
+   "neden": "10^{1} ile 10^{−1} yazılmamış; onlar ve onda birler basamakları 0’dır."
+  }
+ ],
+ "karekoklu": [
+  {
+   "gor": "“!!Hangi iki doğal sayı!! arasındadır?”",
+   "yap": "Kökün içindeki sayının altındaki ve üstündeki !!tam kareleri!! yaz.",
+   "kok": "√{50} !!hangi iki ardışık doğal sayı!! arasındadır?",
+   "cevap": "49 < 50 < 64; !!7 ile 8!! arasında",
+   "neden": "49’un kökü 7, 64’ün kökü 8. 50 ikisinin arasında kalır.",
+   "dikkat": "Dışarıda katsayı varsa önce içeri al: 3√{5} = √{45}, yani 6 ile 7 arasında."
+  },
+  {
+   "gor": "!!Alanı!! verilen !!kare!!",
+   "yap": "Kenar için alanın !!karekökünü!! al, sonra a√{b} biçimine getir.",
+   "kok": "!!Alanı!! 48 cm^{2} olan !!karenin!! bir kenarı kaç cm’dir?",
+   "cevap": "√{48} = 4√{3} cm; !!16’nın kökü 4!! dışarı çıktı",
+   "neden": "Kenar × kenar = alan. Alandan kenara karekökle dönülür.",
+   "dikkat": "Çevre soruluyorsa kenarı 4 ile çarp. Şekil kare değil dikdörtgense bu yol olmaz."
+  },
+  {
+   "gor": "Köklüler arasında !!+!! ya da !!−!!",
+   "yap": "Önce hepsini a√{b} yap. Kök içleri !!aynı!! olunca katsayıları topla ya da çıkar.",
+   "kok": "√{27} !!+!! √{12} kaçtır?",
+   "cevap": "3√{3} + 2√{3} = 5√{3}; kök içi !!aynı kaldı!!",
+   "neden": "√{3}’leri elma gibi düşün: 3 tane ile 2 tane, 5 tane eder.",
+   "dikkat": "Kök içleri sadeleşince de farklıysa toplanmaz: √{2} + √{3} öyle kalır."
+  },
+  {
+   "gor": "“Çarpımı !!doğal sayı!! olur?”",
+   "yap": "Kök içlerini çarp, sonuç !!tam kare!! mi diye bak.",
+   "kok": "√{12} ile hangisi çarpılırsa sonuç !!doğal sayı!! olur: √{2}, √{3}, √{5}?",
+   "cevap": "√{3}; √{36} = 6, !!36 tam kare!!",
+   "neden": "12 = 4 × 3. İçerideki 3’e bir eş gerekir.",
+   "dikkat": "Şıklardaki sayının kendisi doğal sayı olmak zorunda değil; sonuca bak."
+  },
+  {
+   "gor": "Köklü sayıları !!sıralama!!, “en büyüğü hangisi”",
+   "yap": "Dıştaki sayının karesini alıp !!içeri at!!, sonra yalnız kök içlerini karşılaştır.",
+   "kok": "2√{7}, 3√{3} ve 5 sayılarının !!en büyüğü!! hangisidir?",
+   "cevap": "√{28}, √{27}, √{25}; !!en büyüğü!! 2√{7}",
+   "neden": "Hepsi kök içinde olunca yalnız içerideki sayılara bakmak yeter.",
+   "dikkat": "Sayılar eksiyse sıra tersine döner: −2√{7} en küçüğü olur."
+  },
+  {
+   "gor": "Kök içinde !!virgüllü!! sayı",
+   "yap": "Kesre çevir. Payda !!100!! olacak biçimde yaz, pay ile paydanın kökünü ayrı al.",
+   "kok": "Kök içindeki !!virgüllü sayıya!! dikkat et: √{1,44} kaçtır?",
+   "cevap": "{{12|10}} = !!1,2!!",
+   "neden": "1,44 = {{144|100}}. 144’ün kökü 12, 100’ün kökü 10’dur.",
+   "dikkat": "Virgülden sonra tek basamak varsa aldanma: 0,9 = {{90|100}}, kökü 0,3 değildir."
+  },
+  {
+   "gor": "“Hangisi !!irrasyoneldir!!?”",
+   "yap": "Kökü görünce karar verme. Önce !!kökten çıkıyor mu!! diye dene.",
+   "kok": "√{16}, √{2}, 0,5 ve √{0,09} sayılarından hangisi !!irrasyoneldir!!?",
+   "cevap": "√{2}; ötekiler !!4, 0,5 ve 0,3!!",
+   "neden": "Kökten çıkan bu sayılar kesir olarak yazılabilir, yani rasyoneldir."
+  }
+ ],
+ "veri": [
+  {
+   "gor": "“En çok !!arttığı!! gün, ay”",
+   "yap": "En yüksek noktayı değil, art arda iki değerin !!farkını!! ara. Her aralığın farkını yaz.",
+   "kok": "Dört günün satışı sırayla 10, 14, 22, 25. Satış bir önceki güne göre en çok hangi gün !!artmıştır!!?",
+   "cevap": "3. gün; !!fark!! 22 − 14 = 8",
+   "neden": "Farklar 4, 8, 3. En büyük fark 8’dir.",
+   "dikkat": "En yüksek değer 4. günde ama en büyük artış orada değil."
+  },
+  {
+   "gor": "Daire grafiğinde dilimin !!derecesi!!",
+   "yap": "Dereceyi !!360’a!! oranla, sonra bütünle çarp.",
+   "kok": "200 kişinin gösterildiği daire grafiğinde futbol dilimi !!72°!!. Futbolu kaç kişi seçmiştir?",
+   "cevap": "72, 360’ın !!beşte biri!!; 200 : 5 = 40 kişi",
+   "neden": "Dairenin tamamı 360° ve 200 kişidir. Beşte biri iki tarafta da beşte birdir.",
+   "dikkat": "Toplam ya da başka bir dilimin sayısı verilmemişse kişi sayısı bulunmaz, yalnız oran söylenir."
+  },
+  {
+   "gor": "Daire grafiğinde !!yüzde!! verilmiş, açı soruluyor",
+   "yap": "!!360!! ile çarp, 100’e böl.",
+   "kok": "Bir ailenin harcamasında kiranın payı !!%35!!. Kira diliminin açısı kaç derecedir?",
+   "cevap": "!!360!! × 35 : 100 = 126°",
+   "neden": "Yüzde 100 üzerinden, açı 360 üzerinden söylenir.",
+   "dikkat": "%35 görünce 35° deme; yüzde ile derece aynı ölçü değildir."
+  },
+  {
+   "gor": "“Hangi !!grafik!! daha uygundur?”",
+   "yap": "Ne gösterilecek, ona bak: zamanla değişim !!çizgi!!, karşılaştırma !!sütun!!, bütünün payı !!daire!!.",
+   "kok": "Bir fidanın !!aylara göre!! boyunu en iyi hangi grafik gösterir?",
+   "cevap": "!!Çizgi!! grafiği",
+   "neden": "Boy zamanla değişiyor. Çizginin çıkışı bu değişimi bir bakışta gösterir.",
+   "dikkat": "Ay adı görünce hemen çizgi deme; ayların yıllık harcamadaki payı soruluyorsa daire uygundur."
+  },
+  {
+   "gor": "!!Ortalama!! verilmiş, bir değer eksik",
+   "yap": "Ortalamayı değer sayısıyla çarp, !!toplamı!! bul. Bildiklerini çıkar.",
+   "kok": "Dört sınavın !!ortalaması!! 80. Üçü 75, 85 ve 70. Dördüncü sınav kaçtır?",
+   "cevap": "!!Toplam!! 320; 320 − 230 = 90",
+   "neden": "Ortalama, toplamın eşit paylaştırılmış hâlidir. Geri çarpınca toplam çıkar.",
+   "dikkat": "Ortalama 80 diye değerlerden birinin 80 olması gerekmez."
+  },
+  {
+   "gor": "Dikey eksen !!0’dan başlamıyor!!",
+   "yap": "Sütunların boyunu değil, tepelerinin gösterdiği !!sayıyı!! karşılaştır.",
+   "kok": "Eksen !!50’den başlıyor!!. A sütunu 60’ı, B sütunu 70’i gösteriyor. B, A’nın iki katı mıdır?",
+   "cevap": "Hayır; !!sayılar!! 70 ve 60, fark yalnız 10",
+   "neden": "Alttan 50 birim kesildiği için sütun boyları farkı büyütülmüş gösterir."
+  }
+ ],
+ "olasilik": [
+  {
+   "gor": "“Rastgele çekiliyor… !!olasılığı kaçtır!!?”",
+   "yap": "Önce paydaya !!hepsini!! say, sonra paya istenenleri. En son sadeleştir.",
+   "kok": "Torbada 3 kırmızı, 5 mavi, 4 yeşil top var. Rastgele çekilen topun !!mavi olma olasılığı!! kaçtır?",
+   "cevap": "{{5|12}}; payda !!bütün toplar!!",
+   "neden": "Mavi 5 tane, torbada 12 top var. Her top eşit şanslıdır.",
+   "dikkat": "Paydaya yalnız mavi olmayan 7 topu yazma."
+  },
+  {
+   "gor": "“!!Olmama!!”, “gelmeme” olasılığı",
+   "yap": "Olma olasılığını bul, !!1’den çıkar!!.",
+   "kok": "20 toptan 7’si sarıdır. Çekilen topun sarı !!olmama!! olasılığı kaçtır?",
+   "cevap": "!!1 −!! {{7|20}} = {{13|20}}",
+   "neden": "Top ya sarıdır ya değildir. İki olasılığın toplamı 1 eder.",
+   "dikkat": "Kesri ters çevirme: {{20|7}} 1’den büyüktür, olasılık olamaz."
+  },
+  {
+   "gor": "“Olasılıklar !!eşit olsun!! diye en az kaç tane eklenmeli?”",
+   "yap": "Kesir kurma, sayıları !!eşitle!!.",
+   "kok": "Kutuda 9 kırmızı, 5 mavi kalem var. Çekilme olasılıkları !!eşit olsun!! diye en az kaç mavi kalem eklenmeli?",
+   "cevap": "!!9 − 5!! = 4 mavi kalem",
+   "neden": "Aynı kutuda sayısı eşit olanların olasılığı da eşittir.",
+   "dikkat": "“Mavi daha olası olsun” derse 4 yetmez, en az 5 gerekir."
+  },
+  {
+   "gor": "“!!İmkânsız!!” ya da “!!kesin!!” olay",
+   "yap": "Hiç olamazsa !!0!!, mutlaka olursa !!1!! ara.",
+   "kok": "Üstünde 1’den 6’ya kadar sayılar olan zarda 7 gelmesi !!nasıl bir olaydır!!, olasılığı kaçtır?",
+   "cevap": "İmkânsız olay, olasılığı !!0!!",
+   "neden": "Zarda 7 yazan bir yüz yok, istenen durum sayısı 0’dır.",
+   "dikkat": "Çok zor olan olay imkânsız değildir: 1000 biletten belirli birinin çıkması {{1|1000}} olasılıktır."
+  },
+  {
+   "gor": "!!Adı söylenen!! tek kişi, numarası söylenen tek kart",
+   "yap": "Kişi sayısına bak, !!1 bölü hepsi!! yaz.",
+   "kok": "28 kişilik sınıfta !!Elif’in!! kurayla nöbetçi seçilme olasılığı kaçtır?",
+   "cevap": "{{1|28}}; Elif !!bir tane!!",
+   "neden": "Herkesin şansı eşitse her birine 28’de 1 düşer.",
+   "dikkat": "“Seçilir ya da seçilmez, yarı yarıya” deme; bu iki sonuç eşit şanslı değildir."
+  },
+  {
+   "gor": "!!İki ayrı!! torba, “hangisinde daha olası”",
+   "yap": "Adede değil !!kesre!! bak. Paydaları eşitle, payları karşılaştır.",
+   "kok": "!!A torbasında!! 3 kırmızı, 2 mavi; !!B torbasında!! 5 kırmızı, 5 mavi top var. Kırmızı çekmek hangisinde daha olası?",
+   "cevap": "A’da; {{6|10}}, B’deki {{5|10}}’dan !!büyük!!",
+   "neden": "B’de kırmızı çok ama mavi de çok. Önemli olan bütündeki paydır.",
+   "dikkat": "Tek torbada iki rengi karşılaştırıyorsan kesre gerek yok, sayıları karşılaştırman yeter."
+  },
+  {
+   "gor": "Sayı kartları ve “!!asal!!”, “!!katı!!”, “böleni” sözü",
+   "yap": "Uyan sayıları tek tek !!yaz!!, sonra say.",
+   "kok": "1’den 10’a kadar numaralı kartlardan çekilen kartın !!asal!! olma olasılığı kaçtır?",
+   "cevap": "!!2, 3, 5, 7!!: {{4|10}} = {{2|5}}",
+   "neden": "Listeyi yazınca unutma ya da fazladan sayma azalır.",
+   "dikkat": "1 asal değildir, 2 ise asaldır; en çok bu ikisi şaşırtır."
+  }
+ ],
+ "cebirsel": [
+  {
+   "gor": "Parantezin !!karesi!!",
+   "yap": "Üç terim yaz: birincinin karesi, !!çarpımın iki katı!!, ikincinin karesi.",
+   "kok": "(x + 4)’ün !!karesinin!! açılımı nedir?",
+   "cevap": "x^{2} + !!8x!! + 16",
+   "neden": "(x + 4)·(x + 4) çarpılınca 4x iki kez çıkar.",
+   "dikkat": "Parantezde eksi varsa yalnız ortadaki eksi olur: (x − 4)^{2} = x^{2} − 8x + 16."
+  },
+  {
+   "gor": "İki kare, arada !!eksi!!: x^{2} − 81",
+   "yap": "Kareköklerini bul, bir !!farkını!! bir !!toplamını!! yaz.",
+   "kok": "x^{2} !!−!! 81 ifadesini çarpanlarına ayır.",
+   "cevap": "!!(x − 9)·(x + 9)!!",
+   "neden": "Çarpınca +9x ile −9x birbirini götürür, ortada terim kalmaz.",
+   "dikkat": "Arada artı varsa bu yol çalışmaz: x^{2} + 81 böyle ayrılmaz."
+  },
+  {
+   "gor": "İki büyük sayının !!kareleri farkı!!",
+   "yap": "Kareleri hesaplama. !!Fark ile toplamı!! çarp.",
+   "kok": "57^{2} !!−!! 43^{2} kaçtır?",
+   "cevap": "!!(57 − 43)·(57 + 43)!! = 14 × 100 = 1400",
+   "neden": "İki kare farkı sayılarda da geçerlidir; toplam yuvarlak çıkınca iş kolaylaşır.",
+   "dikkat": "Fark 14’ün karesini alıp 196 deme; farkın karesi ile kareler farkı ayrıdır."
+  },
+  {
+   "gor": "!!Alanı!! harfli verilmiş, !!kenarı!! soruluyor",
+   "yap": "İfadeyi !!çarpanlarına ayır!!; çarpanlar kenarları verir.",
+   "kok": "!!Alanı!! x^{2} + 10x + 25 olan karenin bir !!kenarı!! nedir?",
+   "cevap": "(x + 5)^{2}, kenar !!x + 5!!",
+   "neden": "25, 5’in karesi; 10x, 5x’in iki katı. Demek ki tam kare.",
+   "dikkat": "Şekil dikdörtgense iki çarpan farklı çıkabilir; x^{2} − 9 için x − 3 ve x + 3."
+  },
+  {
+   "gor": "Şekilden !!kesilip çıkarılan!! parça",
+   "yap": "Büyük alandan küçük alanı !!çıkar!!, sonra iki kare farkı mı diye bak.",
+   "kok": "Kenarı x cm olan karenin köşesinden kenarı 3 cm olan kare !!kesilip çıkarılıyor!!. Kalan alan nedir?",
+   "cevap": "x^{2} !!− 9!! = (x − 3)·(x + 3)",
+   "neden": "Kalan alan, bütünden giden parçanın çıkmış hâlidir.",
+   "dikkat": "Çevre soruluyorsa dikkat: köşeden kare kesilince çevre değişmez, 4x kalır."
+  },
+  {
+   "gor": "“!!Katsayıları!!”, “katsayılar toplamı”",
+   "yap": "Her sayıyı önündeki !!işaretiyle!! al, sabit terimi de ekle.",
+   "kok": "3x^{2} − 5x + 4 ifadesinin !!katsayılar toplamı!! kaçtır?",
+   "cevap": "3 + !!(−5)!! + 4 = 2",
+   "neden": "İşaret, önünde durduğu terime aittir. Sabit terim de katsayılar arasındadır.",
+   "dikkat": "x tek başınaysa katsayısı 0 değil 1’dir."
+  },
+  {
+   "gor": "“Hangisi !!özdeşliktir!!?”",
+   "yap": "İki tarafı da aç. !!Harfi harfine aynı!! oluyorsa özdeşliktir.",
+   "kok": "2(x + 3) = 2x + 6 bir !!özdeşlik!! midir?",
+   "cevap": "Evet; sol taraf da !!2x + 6!! olur",
+   "neden": "Özdeşlik x yerine ne yazarsan yaz doğrudur; denklem bazı sayılarda doğrudur.",
+   "dikkat": "Tek sayı deneyip “doğru çıktı” demek yetmez; denklem de bir sayıda doğru çıkabilir."
+  }
+ ],
+ "denklem": [
+  {
+   "gor": "“!!Başlangıçta!!…”, “her saat”, “!!her gün!!”",
+   "yap": "Başlangıcı yalnız yaz, her adımdaki değişimi !!x ile çarp!!.",
+   "kok": "30 cm’lik mum !!her saat!! 2 cm kısalıyor. x saat sonraki boyu y nedir?",
+   "cevap": "y = 30 !!− 2x!!",
+   "neden": "30 bir kez vardır. 2 cm ise her saat yeniden eksilir.",
+   "dikkat": "Artıyorsa artı, azalıyorsa eksi yaz; “kısalıyor, harcıyor, boşalıyor” eksi ister."
+  },
+  {
+   "gor": "Denklemde !!payda!! var",
+   "yap": "İlk iş her terimi !!paydaların EKOK’u!! ile çarp.",
+   "kok": "!!Paydalı!! denklem: {{x|3}} + {{x|6}} = 5 ise x kaçtır?",
+   "cevap": "!!6 ile çarp!!: 2x + x = 30, x = 10",
+   "neden": "Paydalar gidince tam sayılı, kolay bir denklem kalır.",
+   "dikkat": "Sağ taraftaki 5’i çarpmayı unutma; denge bozulur."
+  },
+  {
+   "gor": "“x !!eksenini kestiği!! nokta”",
+   "yap": "x ekseni soruluyorsa !!y = 0!! yaz, y ekseni soruluyorsa x = 0 yaz.",
+   "kok": "3x + 4y = 24 doğrusu !!x eksenini!! hangi noktada keser?",
+   "cevap": "!!y = 0!!; 3x = 24, nokta (8, 0)",
+   "neden": "x ekseninin üstündeki noktalar yukarı da aşağı da çıkmaz, y’leri 0’dır.",
+   "dikkat": "x eksenini soruyor diye x yerine 0 yazma; o zaman öteki ekseni bulursun."
+  },
+  {
+   "gor": "Denklem verilmiş, “!!eğimi!! kaçtır”",
+   "yap": "Önce !!y’yi yalnız!! bırak, sonra x’in önündeki sayıyı oku.",
+   "kok": "4x − 2y = 10 doğrusunun !!eğimi!! kaçtır?",
+   "cevap": "!!y = 2x − 5!!; eğim 2",
+   "neden": "4x karşıya geçer: −2y = −4x + 10. Her terim −2’ye bölünür.",
+   "dikkat": "y yalnız değilken x’in önündeki 4’ü eğim sanma."
+  },
+  {
+   "gor": "Şekilde !!rampa!!, yokuş, çatı ve eğim",
+   "yap": "!!Dikey!! uzunluğu yatay uzunluğa böl.",
+   "kok": "Yüksekliği 3 m, yatay uzunluğu 12 m olan !!rampanın eğimi!! kaçtır?",
+   "cevap": "!!3 : 12!! = {{1|4}}, yani %25",
+   "neden": "Eğim, bir birim ilerleyince ne kadar yükseldiğini söyler.",
+   "dikkat": "Rampanın eğik yüzü verilmişse onu bölme; önce Pisagor ile yatayı bul."
+  },
+  {
+   "gor": "Nokta !!doğrunun üzerinde!!, koordinatta harf var",
+   "yap": "İlk sayıyı x yerine, ikinciyi y !!yerine yaz!! ve çöz.",
+   "kok": "(2, k) noktası y = 3x − 1 !!doğrusunun üzerindedir!!. k kaçtır?",
+   "cevap": "k = !!3 · 2!! − 1 = 5",
+   "neden": "Üzerindeki her nokta denklemi doğru yapar.",
+   "dikkat": "Sırayı karıştırma; ilk sayı x’tir, ikinci sayı y’dir."
+  },
+  {
+   "gor": "Tabloda !!doğrusal ilişki!! aranıyor",
+   "yap": "x eşit artarken y’nin farklarını yaz. !!Fark hep aynıysa!! doğrusaldır.",
+   "kok": "x: 1, 2, 3 iken y: 4, 7, 10. İlişki !!doğrusal mıdır!!, denklemi nedir?",
+   "cevap": "Evet, !!hep 3 artıyor!!; y = 3x + 1",
+   "neden": "Her adımdaki 3, x’in katsayısıdır. x = 1 yazınca 4 çıkmalı.",
+   "dikkat": "x’ler eşit artmıyorsa y farkına bakmak yetmez; y farkını x farkına böl."
+  }
+ ],
+ "esitsizlik": [
+  {
+   "gor": "“!!En az!!”, “!!en çok!!”, “en fazla”",
+   "yap": "“En az” için !!≥!!, “en çok” için !!≤!! yaz. Sınır sayı dahildir.",
+   "kok": "Çantanın kütlesi !!en çok!! 8 kg olabilir. c ile nasıl yazılır?",
+   "cevap": "c !!≤!! 8",
+   "neden": "8 kg’a izin var, daha azına da izin var.",
+   "dikkat": "“En az”daki “az” sözüne bakıp küçüktür yazma; en az 5 demek, 5 ve üstüdür."
+  },
+  {
+   "gor": "“…den !!fazla!!”, “…den !!az!!”, “…den büyük”",
+   "yap": "Altı çizgisiz işaret koy: !!>!! ya da !!<!!. Sınır dışarıda kalır.",
+   "kok": "Yarışmaya yaşı 12’den !!büyük!! olanlar katılabilir. y ile nasıl yazılır?",
+   "cevap": "y !!>!! 12",
+   "neden": "12 yaşındaki, 12’den büyük değildir; katılamaz.",
+   "dikkat": "“12 ve üzeri” ya da “12’den küçük olmayan” derse 12 de içeridedir: ≥."
+  },
+  {
+   "gor": "x’in önünde !!eksi!! katsayı",
+   "yap": "Eksi sayıya bölerken !!işareti ters çevir!!.",
+   "kok": "!!−3x!! ≤ 12 eşitsizliğinin çözümü nedir?",
+   "cevap": "x !!≥!! −4",
+   "neden": "Eksiye bölünce sayılar sıfırın öbür yanına geçer, sıraları tersine döner.",
+   "dikkat": "Yalnız sonucun eksi çıkması yönü çevirmez: 3x ≤ −12 ise x ≤ −4 kalır."
+  },
+  {
+   "gor": "Sayı doğrusunda !!içi dolu!! ya da !!içi boş!! nokta",
+   "yap": "Önce noktaya bak: dolu ise eşitlik var, boş ise yok. Sonra !!okun yönüne!! bak.",
+   "kok": "3’te !!içi boş!! nokta var, ok sola gidiyor. Hangi eşitsizliktir?",
+   "cevap": "x !!<!! 3",
+   "neden": "Boş nokta 3’ü almaz. Sola giden ok, küçük sayıları gösterir.",
+   "dikkat": "Şıkta 3 > x gibi ters yazım olabilir; x’i başa alıp oku: x < 3."
+  },
+  {
+   "gor": "“!!En küçük tam sayı!!”, “en az kaç tane”",
+   "yap": "Eşitsizliği çöz, sonra sınırın !!içeride kalan!! ilk tam sayısını al.",
+   "kok": "2x + 1 > 8 eşitsizliğini sağlayan !!en küçük tam sayı!! kaçtır?",
+   "cevap": "x > 3,5; ilk uygun tam sayı !!4!!",
+   "neden": "3 denersen 7 > 8 olur, yanlış. 4 denersen 9 > 8, doğru.",
+   "dikkat": "Yuvarlama kuralı kullanma; x < 3,8 için en büyük tam sayı 4 değil 3’tür."
+  },
+  {
+   "gor": "İki tarife, “hangisi ne zaman !!daha ucuz!!”",
+   "yap": "İki ücreti ayrı ayrı yaz, ucuz olmasını istediğini !!küçük tarafa!! koy.",
+   "kok": "A: 50 TL kayıt, ders başı 20 TL. B: ders başı 30 TL. A’nın !!daha ucuz!! olması için en az kaç ders alınmalı?",
+   "cevap": "!!50 + 20x < 30x!!; x > 5, en az 6 ders",
+   "neden": "Her derste 10 TL kazanıyorsun; 50 TL’yi geçmek için 5’ten çok ders gerekir.",
+   "dikkat": "5 derste ücretler eşittir; “daha ucuz” eşitliği kabul etmez."
+  }
+ ],
+ "ucgen": [
+  {
+   "gor": "İki kenar verilmiş, !!üçüncü kenar!! soruluyor (dik açı yok)",
+   "yap": "!!Fark < x < toplam!! yaz, sonra tam sayıyı seç.",
+   "kok": "Kenarları 6 cm ve 9 cm olan üçgenin !!üçüncü kenarı!! en çok kaç cm’lik tam sayı olur?",
+   "cevap": "!!3 < x < 15!!; en çok 14",
+   "neden": "15 olursa iki kenar düz çizgiye iner, üçgen kapanmaz.",
+   "dikkat": "Açılarla ilgili bilgi varsa aralık daralabilir; büyük açının karşısı uzun olmalı."
+  },
+  {
+   "gor": "Şekilde !!dik açı!! işareti",
+   "yap": "Dik açının !!karşısını!! işaretle: hipotenüs. Sonra kareleri topla ya da çıkar.",
+   "kok": "Dik kenarları 9 cm ve 12 cm olan !!dik!! üçgenin hipotenüsü kaç cm’dir?",
+   "cevap": "81 + 144 = 225; !!hipotenüs!! 15 cm",
+   "neden": "Dik kenarların kareleri toplamı, hipotenüsün karesidir.",
+   "dikkat": "Hipotenüs verilip dik kenar sorulursa toplama, hipotenüsün karesinden çıkar."
+  },
+  {
+   "gor": "Açılar verilmiş, !!en uzun kenar!! soruluyor",
+   "yap": "Eksik açıyı 180’den bul. En büyük açının !!karşısındaki!! kenarı seç.",
+   "kok": "ABC üçgeninde A = 50°, B = 70°. !!En uzun kenar!! hangisidir?",
+   "cevap": "C = 60°; B’nin !!karşısı!! [AC]",
+   "neden": "Açı açıldıkça karşısındaki kenar uzar. En büyük açı B’dir.",
+   "dikkat": "Şekildeki görünüşe güvenme, çizim ölçekli olmayabilir. Yalnız verilen açılara bak."
+  },
+  {
+   "gor": "“!!Kenarortay!!”, “!!açıortay!!”, “!!yükseklik!!”",
+   "yap": "Hemen şekle işaret koy: kenarortayda iki eş parça, açıortayda iki eş açı, yükseklikte dik açı.",
+   "kok": "[AD] !!kenarortay!!, |BC| = 14 cm. |BD| kaç cm’dir?",
+   "cevap": "|BC|’nin !!yarısı!!: 7 cm",
+   "neden": "Kenarortay, köşeyi karşı kenarın tam ortasına bağlar.",
+   "dikkat": "Açıortay her üçgende kenarı ortalamaz. İkizkenar üçgende tepeden inen çizgide üçü birleşir."
+  },
+  {
+   "gor": "“!!Merdiven!!”, “direk”, “!!en kısa yol!!”, “kuş uçuşu”",
+   "yap": "Çiz ve !!dik üçgeni!! bul. Yer ile duvar dik kenarlar, merdiven hipotenüstür.",
+   "kok": "10 m’lik !!merdivenin!! ayağı duvardan 6 m uzakta. Merdiven duvarda kaç metreye ulaşır?",
+   "cevap": "!!100 − 36!! = 64; 8 m",
+   "neden": "Merdiven hipotenüstür. Dik kenar arandığı için kareler çıkarılır.",
+   "dikkat": "Sokaklardan yürünen yol soruluyorsa hipotenüsü değil, dik kenarların toplamını al."
+  },
+  {
+   "gor": "Üç kenar verilmiş, “!!dik üçgen midir!!”",
+   "yap": "!!En uzunun karesini!!, öteki ikisinin kareleri toplamıyla karşılaştır.",
+   "kok": "Kenarları 7, 24 ve 25 cm olan üçgen !!dik midir!!?",
+   "cevap": "49 + 576 = !!625!! = 25^{2}; evet",
+   "neden": "Kareler eşitse en uzun kenarın karşısındaki açı 90° olur.",
+   "dikkat": "Kareleri almadan toplama: 7 + 24 = 31, 25 etmez ama üçgen diktir."
+  },
+  {
+   "gor": "İki üçgenin !!ortak kenarı!! x",
+   "yap": "Her üçgen için ayrı aralık yaz, !!ikisine de uyanı!! al.",
+   "kok": "x !!ortak kenar!!. Birinci üçgenin öteki kenarları 4 ve 6, ikincininki 3 ve 5. x en çok hangi tam sayı olur?",
+   "cevap": "2 < x < 10 ve 2 < x < !!8!!; en çok 7",
+   "neden": "x iki üçgeni de kapatmalı. Dar olan sınır belirler.",
+   "dikkat": "Yalnız birinci üçgene bakarsan 9 bulursun; ikinci üçgen 9 ile kapanmaz."
+  }
+ ],
+ "benzerlik": [
+  {
+   "gor": "İki üçgen arasında !!~!! işareti",
+   "yap": "Harfleri alt alta yaz: 1. ile 1., 2. ile 2. !!Kenarları bu sırayla!! oranla.",
+   "kok": "ABC !!~!! DEF. |AB| = 4, |DE| = 6, |BC| = 8 ise |EF| kaçtır?",
+   "cevap": "{{4|6}} = {{8|x}}, x = !!12!!",
+   "neden": "AB, DE ile; BC, EF ile eşleşir. Oran ikisinde aynıdır.",
+   "dikkat": "Şekil dönmüş olabilir; aynı yönde duran kenarı değil, harf sırasını izle."
+  },
+  {
+   "gor": "Üçgenin içinde kenara !!paralel!! çizgi",
+   "yap": "Küçük üçgeni büyüğe oranla. Kenarı !!tepeden!! başlatıp bütününü yaz.",
+   "kok": "[DE] !!//!! [BC], |AD| = 3, |DB| = 6, |DE| = 4 ise |BC| kaçtır?",
+   "cevap": "{{3|9}} = {{4|x}}, x = 12; bütün kenar !!9!!",
+   "neden": "Büyük üçgenin kenarı |AD| ile |DB|’nin toplamıdır: 9.",
+   "dikkat": "3’ü 6’ya oranlayıp |BC| = 8 bulma; 6, büyük üçgenin kenarı değil, kalan parçadır."
+  },
+  {
+   "gor": "“!!Gölge!!”, “aynı anda”, “aynı saatte”",
+   "yap": "Boyu gölgeye oranla: !!boy : gölge!! iki cisimde aynıdır.",
+   "kok": "2 m’lik çubuğun !!gölgesi!! 3 m iken bir ağacın gölgesi 12 m. Ağaç kaç metredir?",
+   "cevap": "Gölge !!4 kat!!; 2 × 4 = 8 m",
+   "neden": "Güneş ışınları aynı açıyla geldiği için iki dik üçgen benzerdir.",
+   "dikkat": "Ölçümler farklı saatlerdeyse bu oran kurulmaz."
+  },
+  {
+   "gor": "“!!Büyütülüyor!!”, “küçültülüyor”, fotokopi",
+   "yap": "!!Kenarları!! oranla çarp, !!açılara!! dokunma.",
+   "kok": "Bir kenarı 6 cm, bir açısı 40° olan üçgenin kenarları {{3|2}} oranında !!büyütülüyor!!. Yeni kenar ve açı kaçtır?",
+   "cevap": "6 × {{3|2}} = 9 cm, açı !!yine 40°!!",
+   "neden": "Fotoğraf büyüyünce yüzün biçimi değişmez; açılar korunur.",
+   "dikkat": "Her kenara aynı sayıyı eklemek genelde benzer şekil vermez; çarpman gerekir."
+  },
+  {
+   "gor": "“!!Eş!!” sözü ya da !!≅!! işareti",
+   "yap": "Karşılıklı kenarları !!eşitle!!, denklem kur.",
+   "kok": "ABC !!≅!! KLM, |AB| = x + 3 ve |KL| = 10 ise x kaçtır?",
+   "cevap": "x + 3 !!=!! 10, x = 7",
+   "neden": "Eş şekiller üst üste çakışır; karşılıklı parçalar aynı uzunluktadır.",
+   "dikkat": "≅ ile ~ işaretini karıştırma; benzerde kenarlar eşitlenmez, oranlanır."
+  },
+  {
+   "gor": "İki dikdörtgen “!!benzer midir!!?”",
+   "yap": "Kısayı kısaya, uzunu uzuna böl. !!Oranlar eşit mi!! diye bak.",
+   "kok": "4 × 10 ve 6 × 15 dikdörtgenler !!benzer midir!!?",
+   "cevap": "{{4|6}} = {{10|15}} = {{2|3}}; !!oranlar eşit!!, evet",
+   "neden": "Dikdörtgenlerde açılar zaten 90°; karar kenar oranındadır.",
+   "dikkat": "Açıların eşit olması dikdörtgende yetmez; üçgende ise iki açı eşitliği yeter."
+  }
+ ],
+ "donusum": [
+  {
+   "gor": "“x !!eksenine göre!!”, “y !!eksenine göre!!” yansıma",
+   "yap": "!!Adı geçen aynı kalır!!, ötekinin işaretini değiştir.",
+   "kok": "(4, −7) noktasının !!x eksenine göre!! yansıması nedir?",
+   "cevap": "(4, 7); !!4 aynı kaldı!!",
+   "neden": "x ekseni yatay bir aynadır; nokta aşağıdan yukarıya geçer, sağa sola kaymaz.",
+   "dikkat": "İşareti değişecek sayı 0 ise nokta eksenin üstündedir ve yerinde kalır."
+  },
+  {
+   "gor": "“… birim !!sola!!, … birim !!yukarı!!”",
+   "yap": "Sağ ve sol !!birinci!! sayıyı, yukarı ve aşağı !!ikinci!! sayıyı değiştirir.",
+   "kok": "(1, 5) noktası 3 birim !!sola!!, 2 birim !!yukarı!! ötelenirse nereye gelir?",
+   "cevap": "(!!1 − 3!!, !!5 + 2!!) = (−2, 7)",
+   "neden": "Sola gitmek x’i azaltır, yukarı çıkmak y’yi artırır."
+  },
+  {
+   "gor": "“!!Önce… sonra…!!”, “art arda”",
+   "yap": "Her adımın sonunda !!ara noktayı!! yaz, sonraki işi ona uygula.",
+   "kok": "(2, 3) noktası !!önce!! x eksenine göre yansıtılıyor, !!sonra!! 4 birim yukarı öteleniyor. Son nokta nedir?",
+   "cevap": "!!(2, −3)!! → (2, 1)",
+   "neden": "İkinci iş, ilk noktaya değil, ilk işin sonucuna yapılır.",
+   "dikkat": "Sırayı değiştirirsen sonuç da değişebilir: burada (2, −7) çıkardı."
+  },
+  {
+   "gor": "Kareli zeminde iki şekil, “!!kaç birim ötelenmiş!!”",
+   "yap": "İki şekilde !!aynı köşeyi!! işaretle, kareleri onların arasında say.",
+   "kok": "Şeklin sol köşesi 2. çizgide, görüntüsünün sol köşesi 9. çizgide. Şekil !!kaç birim!! sağa ötelenmiştir?",
+   "cevap": "!!Köşeden köşeye!! 9 − 2 = 7 birim",
+   "neden": "Bütün noktalar aynı miktarda kayar; bir köşe hepsini anlatır.",
+   "dikkat": "İki şeklin arasındaki boşluğu sayma; o, ötelemeden kısa çıkar."
+  },
+  {
+   "gor": "!!Görüntü verilmiş!!, ilk nokta soruluyor",
+   "yap": "İşlemleri !!tersine çevir!!: sağ ise sola, aşağı ise yukarı git.",
+   "kok": "Bir nokta 5 birim sağa, 1 birim aşağı ötelenince !!(3, 2) oluyor!!. İlk nokta neydi?",
+   "cevap": "5 !!sola!!, 1 !!yukarı!!: (−2, 3)",
+   "neden": "Geldiğin yoldan geri dönersen başladığın yeri bulursun.",
+   "dikkat": "Birden çok işlem varsa sondan başa doğru geri al."
+  },
+  {
+   "gor": "Yansımada nokta ile görüntüsü arasındaki !!uzaklık!!",
+   "yap": "Doğruya olan uzaklığın !!iki katını!! al.",
+   "kok": "A noktası simetri doğrusuna 5 birim uzakta. A ile görüntüsü arasındaki !!uzaklık!! kaç birimdir?",
+   "cevap": "!!5 + 5!! = 10 birim",
+   "neden": "Ayna tam ortadadır; iki yanda eşit uzaklık vardır.",
+   "dikkat": "Uzaklığı eğik değil, doğruya dik say."
+  },
+  {
+   "gor": "Dönüşümden sonra !!çevre!!, !!alan!!, kenar soruluyor",
+   "yap": "Yeniden hesap kurma; öteleme ve yansımada bunlar !!aynı kalır!!.",
+   "kok": "Kenarları 3, 4 ve 5 birim olan üçgen yansıtılıyor. Görüntünün !!çevresi!! kaç birimdir?",
+   "cevap": "!!Aynı!!: 3 + 4 + 5 = 12 birim",
+   "neden": "Görüntü ilk şekle eştir; yalnız yeri ya da yönü değişir.",
+   "dikkat": "Şekil ile görüntüsü birleşip yeni şekil oluşturuyorsa çevreyi yeniden say."
+  }
+ ],
+ "cisim": [
+  {
+   "gor": "Silindire !!etiket!! sarma, boya rulosu, “yan yüz”",
+   "yap": "Taban ekleme. Yalnız !!2πrh!! hesapla.",
+   "kok": "Yarıçapı 3 cm, yüksekliği 10 cm olan kutunun yan yüzüne !!etiket!! sarılacak. Kaç cm^{2} gerekir? (π = 3)",
+   "cevap": "!!2 · 3 · 3 · 10!! = 180 cm^{2}",
+   "neden": "Etiket açılınca dikdörtgen olur: bir kenarı çevre, öteki kenarı yükseklik.",
+   "dikkat": "Etiketin üst üste binen payı söylenmişse onu ayrıca ekle."
+  },
+  {
+   "gor": "“!!Üstü açık!!”, “kapaksız” silindir",
+   "yap": "Yan yüze !!tek taban!! ekle.",
+   "kok": "Yarıçapı 2 cm, yüksekliği 5 cm olan !!kapaksız!! kutunun yüzey alanı kaç cm^{2}’dir? (π = 3)",
+   "cevap": "60 + !!12!! = 72 cm^{2}",
+   "neden": "Kapak yoksa iki daireden biri yoktur.",
+   "dikkat": "Boru gibi iki ucu açık cisimde taban hiç eklenmez; yalnız yan yüz kalır."
+  },
+  {
+   "gor": "“!!Kaç litre!! su alır”, “kaç bardak dolar”",
+   "yap": "Yüzey değil !!hacim!!: πr^{2}h. Litre için 1000’e böl.",
+   "kok": "Yarıçapı 10 cm, yüksekliği 20 cm olan silindir kova !!kaç litre!! su alır? (π = 3)",
+   "cevap": "6000 cm^{3}; !!1000’e böl!!: 6 litre",
+   "neden": "İçine giren su yer kaplar, bu da hacimdir. 1 litre 1000 cm^{3} eder.",
+   "dikkat": "Ölçüler metre ise 1000’e bölme, 1000 ile çarp; 1 m^{3} 1000 litredir."
+  },
+  {
+   "gor": "Silindirde “!!çapı!!” verilmiş",
+   "yap": "Formüle girmeden önce !!ikiye böl!!, yarıçapı yaz.",
+   "kok": "!!Çapı!! 8 cm, yüksekliği 5 cm olan silindirin hacmi kaç cm^{3}’tür? (π = 3)",
+   "cevap": "r = !!4!!; 3 · 16 · 5 = 240 cm^{3}",
+   "neden": "Hacimde yarıçapın karesi vardır. Çapı koyarsan sonuç 4 kat büyür.",
+   "dikkat": "Çevre hesabında çapı doğrudan kullanabilirsin: çevre = π × çap."
+  },
+  {
+   "gor": "Silindirin !!açınımı!!: dikdörtgen ve iki daire",
+   "yap": "Dikdörtgenin daireye değen kenarını bul; o kenar !!2πr!! eder.",
+   "kok": "!!Açınımda!! dikdörtgenin daireye değen kenarı 18 cm. Yarıçap kaç cm’dir? (π = 3)",
+   "cevap": "!!2 · 3 · r = 18!!; r = 3 cm",
+   "neden": "Kutu kapanınca bu kenar dairenin çevresini sarar.",
+   "dikkat": "Uzun kenarı hemen çevre sanma; ince uzun silindirde uzun kenar yükseklik olabilir."
+  },
+  {
+   "gor": "“Kaç !!yüzü!!, !!köşesi!!, !!ayrıtı!! var”",
+   "yap": "Taban kaç kenarlı? n de. Prizma: !!n + 2!! yüz, !!2n!! köşe, !!3n!! ayrıt.",
+   "kok": "Beşgen prizmanın kaç !!yüzü!!, köşesi ve ayrıtı vardır?",
+   "cevap": "!!7 yüz!!, 10 köşe, 15 ayrıt",
+   "neden": "İki taban ve beş yan yüz var. Köşeler altta 5, üstte 5.",
+   "dikkat": "Piramitte sayılar değişir: n + 1 yüz, n + 1 köşe, 2n ayrıt."
+  },
+  {
+   "gor": "Konide yükseklik, yarıçap ve “!!ana doğru!!”",
+   "yap": "İçindeki !!dik üçgeni!! çiz. Ana doğru hipotenüstür.",
+   "kok": "Yarıçapı 5 cm, yüksekliği 12 cm olan dik koninin !!ana doğrusu!! kaç cm’dir?",
+   "cevap": "25 + 144 = 169; !!hipotenüs!! 13 cm",
+   "neden": "Yükseklik ile yarıçap dik kesişir; tepeden kenara inen eğik çizgi hipotenüs olur.",
+   "dikkat": "Açınımdaki daire diliminin yarıçapı koninin yarıçapı değil, ana doğrudur."
+  }
+ ]
+}

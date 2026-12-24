@@ -1,0 +1,694 @@
+{
+ "friendship": [
+  {
+   "gor": "“!!Would you like to!!” [vud yu layk tu] (… ister misin?)",
+   "yap": "Bu bir davettir. Cevapta kabul için “!!I’d love to!!” [ayd lav tu], ret için “!!Sorry, but!!” [sori bat] ara.",
+   "kok": "“!!Would you like to!! come?” [vud yu layk tu kam] Gelmek ister misin?",
+   "cevap": "“!!I’d love to!!.” [ayd lav tu] Çok isterim.",
+   "neden": "Davete ya “evet, isterim” ya “üzgünüm ama” denir.",
+   "dikkat": "“Do you like” [du yu layk] davet değildir; “sever misin?” diye sorar. Cevabı “Yes, I do” [yes ay du] olur."
+  },
+  {
+   "gor": "“I’d love to” [ayd lav tu] (çok isterim) sonrasında !!but!! [bat] (ama)",
+   "yap": "Kabul sanma. !!But’tan sonrasını!! oku, orada gelememe nedeni vardır: cevap rettir.",
+   "kok": "“I’d love to, !!but!! I have to study.” [ayd lav tu bat ay hev tu stadi] Kişi geliyor mu?",
+   "cevap": "!!Hayır!!: Çok isterdim ama ders çalışmalıyım.",
+   "neden": "“But” önceki güzel sözü geri alır, asıl haberi sonra verir.",
+   "dikkat": "“But” yoksa “I’d love to” gerçekten kabuldür."
+  },
+  {
+   "gor": "“!!Sorry!!” [sori] (üzgünüm) ya da “!!I’m afraid!!” [aym ıfreyd] (maalesef) ile başlayan cevap",
+   "yap": "Teklif varsa !!ret!! say. Hemen ardındaki cümlede nedeni bul.",
+   "kok": "“!!I’m afraid!! I can’t come. I’m busy.” [aym ıfreyd ay kent kam aym bizi] Neden gelmiyor?",
+   "cevap": "“!!I’m busy!!” [aym bizi]: Meşgul olduğu için.",
+   "neden": "“I’m afraid” burada korkmak değil, kibarca “maalesef” demektir.",
+   "dikkat": "Davet yoksa “Sorry” özür olabilir. Karşılığı “That’s OK” [dets okey] (sorun değil) olur."
+  },
+  {
+   "gor": "“!!Why!!” [vay] (neden) ile başlayan soru",
+   "yap": "Cevabın başında “!!Because!!” [bikoz] (çünkü) ara. Diyalogda bahane cümlesine bak.",
+   "kok": "“!!Why!! can’t you come?” [vay kent yu kam] Neden gelemiyorsun?",
+   "cevap": "“!!Because!! I’m ill.” [bikoz aym il] Çünkü hastayım.",
+   "neden": "“Why” neden sorar. Yer, saat ya da kişi söyleyen şık elenir.",
+   "dikkat": "“Because” her zaman yazılmaz. “I have to” [ay hev tu] (zorundayım) ile başlayan cümle de neden olabilir."
+  },
+  {
+   "gor": "“!!What time!!” [vat taym] (saat kaçta) sorusu",
+   "yap": "Cevapta “!!at!!” [et] (-de, saatten önce) ve !!saat!! ara.",
+   "kok": "“!!What time!! is the party?” [vat taym iz dı parti] Parti saat kaçta?",
+   "cevap": "“!!At five!!.” [et fayv] Saat beşte.",
+   "neden": "Saat sorusuna saat söylenir. Gün ya da yer söyleyen şık elenir.",
+   "dikkat": "“At” yer için de kullanılır: “at home” [et hom] evde. Yanında saat var mı, bak."
+  },
+  {
+   "gor": "“!!Where!!” [ver] (nerede) ile başlayan soru",
+   "yap": "Cevapta “!!at!!” [et] ya da “!!in!!” [in] (-de) ve ardından !!yer adı!! ara.",
+   "kok": "“!!Where!! is the party?” [ver iz dı parti] Parti nerede?",
+   "cevap": "“!!At!! my house.” [et may haus] Benim evimde.",
+   "neden": "“Where” yer sorar. Saat ve kişi söyleyen şıkları ele.",
+   "dikkat": "“At five” saattir, yer değildir. Başa değil, arkasındaki söze de bak."
+  },
+  {
+   "gor": "“!!What!! is he !!like!!?” [vat iz hi layk] (O nasıl biri?)",
+   "yap": "Cevapta !!huy ya da görünüş!! ara: “honest” [onıst] dürüst, “funny” [fani] komik, “generous” [cenırıs] cömert.",
+   "kok": "“!!What’s!! Ali !!like!!?” [vats ali layk] Ali nasıl biri?",
+   "cevap": "“He is !!honest!!.” [hi iz onıst] O dürüsttür.",
+   "neden": "Bu soruda “like” sevmek değil, “nasıl, gibi” demektir.",
+   "dikkat": "“What does he like?” [vat daz hi layk] ise “Neyi sever?” demektir. “Does” görürsen sevdiği şeyi ara."
+  },
+  {
+   "gor": "Huy sorusunda !!davranışı anlatan!! cümle",
+   "yap": "Davranışı tek !!huy sözcüğüne!! çevir: yalan söylemez “honest” [onıst], paylaşır “generous” [cenırıs], sır saklar “reliable” [rilayıbıl].",
+   "kok": "“He !!never lies!!.” [hi nevır layz] Hiç yalan söylemez. Nasıl biri?",
+   "cevap": "“He is !!honest!!.” [hi iz onıst] Dürüst.",
+   "neden": "Metin huyun adını vermez, davranışı verir. Adını sen koyarsın.",
+   "dikkat": "“Selfish” [selfiş] (bencil), “jealous” [celıs] (kıskanç) olumsuzdur. Metin övüyorsa bunları ele."
+  },
+  {
+   "gor": "Diyalogda !!boş bırakılan!! konuşma: “----”",
+   "yap": "Önce !!bir önceki!!, sonra !!bir sonraki!! cümleyi oku. Şık ikisine de uymalı.",
+   "kok": "“Let’s go out.” [lets gou aut] Dışarı çıkalım. B: ---- “!!Great! What time?!!” [greyt vat taym] Harika! Saat kaçta?",
+   "cevap": "!!Kabul!! sözü: “Sure!” [şur] Elbette!",
+   "neden": "Sonraki cümle seviniyor ve saat soruyor. Demek ki B kabul etti.",
+   "dikkat": "Yalnız önceki cümleye bakarsan ret sözü de uyar. Kararı sonraki cümle verdirir."
+  }
+ ],
+ "teenlife": [
+  {
+   "gor": "“!!How often!!” [hau ofın] (ne sıklıkta) sorusu",
+   "yap": "Cevapta “!!always!!” [olveyz] her zaman, “!!usually!!” [yujuıli] genellikle, “!!once a week!!” [vans ı viik] haftada bir ara.",
+   "kok": "“!!How often!! do you read?” [hau ofın du yu riid] Ne sıklıkta okursun?",
+   "cevap": "“!!Once a week!!.” [vans ı viik] Haftada bir.",
+   "neden": "Kaç kez olduğunu sorar. Yer, kişi ya da neden söyleyen şık elenir.",
+   "dikkat": "“How long” [hau long] (ne kadar süre) başkadır. “For an hour” [for en auır] (bir saat boyunca) onun cevabıdır."
+  },
+  {
+   "gor": "“!!once!!” [vans] bir kez, “!!twice!!” [tvays] iki kez, “!!three times!!” [tri taymz] üç kez",
+   "yap": "Tablodaki işaretleri !!say!!, bu sözle eşleştir.",
+   "kok": "“She swims on !!Monday and Friday!!.” [şi svimz on mandey end fraydey] Pazartesi ve cuma yüzer. Haftada kaç kez?",
+   "cevap": "“!!Twice!! a week.” [tvays ı viik] Haftada iki kez.",
+   "neden": "İki gün işaretliyse “twice” gerekir.",
+   "dikkat": "“A week” haftada, “a month” [ı mant] ayda demektir. Sayı doğru, süre yanlış olan şıkka dikkat."
+  },
+  {
+   "gor": "Cümlede “!!prefer!!” [priför] (yeğlemek) ve “!!to!!” [tu]",
+   "yap": "Daha çok sevilen, prefer’den !!hemen sonra!! gelendir. “To”dan sonrası ikinci sıradadır.",
+   "kok": "“I !!prefer!! tea !!to!! coffee.” [ay priför tii tu kofi] Çayı kahveye yeğlerim. Hangisini daha çok sever?",
+   "cevap": "“!!Tea!!” [tii]: Çayı.",
+   "neden": "Sıra önemlidir: önce yazılan kazanır.",
+   "dikkat": "“I prefer to read” [ay priför tu riid] (okumayı yeğlerim) cümlesinde “to” karşılaştırma değildir; ardından eylem gelir."
+  },
+  {
+   "gor": "“!!love!!” [lav], “!!hate!!” [heyt] ya da “!!can’t stand!!” [kent stend] geçen cümle",
+   "yap": "Love !!sevmek!!; hate (nefret etmek) ve can’t stand (dayanamamak) !!sevmemektir!!. Yanlarına artı ya da eksi koy.",
+   "kok": "“I !!can’t stand!! getting up early.” [ay kent stend geting ap örli] Bu işi seviyor mu?",
+   "cevap": "!!Hayır!!: Erken kalkmaya dayanamıyor.",
+   "neden": "“Stand” ayakta durmak demektir ama “can’t stand” dayanamamaktır.",
+   "dikkat": "Cümlede “but” [bat] (ama) varsa duygu değişir. Aradığın etkinliğin olduğu yarıyı oku."
+  },
+  {
+   "gor": "“!!never!!” [nevır] (hiç) ya da “!!seldom!!” [seldım] (nadiren)",
+   "yap": "Bu sözler cümleyi !!olumsuza!! çeker. “Her gün yapar” diyen şıkkı ele.",
+   "kok": "“He !!never!! watches TV.” [hi nevır voçız tiivii] Hiç televizyon izlemez. Televizyon izler mi?",
+   "cevap": "!!Hayır!!, hiç izlemez.",
+   "neden": "Cümlede “not” (değil) yoktur ama anlam olumsuzdur.",
+   "dikkat": "“Seldom” hiç demek değildir, az demektir. “Hiç yapmaz” diyen şık fazla ileri gider."
+  },
+  {
+   "gor": "Soruda “!!does!!” [daz], kişi “!!he!!” [hi] ya da “!!she!!” [şi]",
+   "yap": "Cevapta kişi aynı kalır, eylem !!-s!! alır.",
+   "kok": "“What !!does!! she do on Sundays?” [vat daz şi du on sandeyz] Pazarları ne yapar?",
+   "cevap": "“!!She plays!! chess.” [şi pleyz çes] Satranç oynar.",
+   "neden": "“She” ile sorulan soruya “I” (ben) ile cevap verilmez.",
+   "dikkat": "“Doesn’t” [dazınt] varsa eylem -s almaz: “She doesn’t play” [şi dazınt pley] (oynamaz) doğrudur."
+  },
+  {
+   "gor": "“!!What do you think of!!” [vat du yu tink ov] (… hakkında ne düşünüyorsun?)",
+   "yap": "Cevapta “!!I think!!” [ay tink] (bence) ve bir !!düşünce sözcüğü!! ara.",
+   "kok": "“!!What do you think of!! rap?” [vat du yu tink ov rep] Rap hakkında ne düşünüyorsun?",
+   "cevap": "“!!I think!! it’s terrific.” [ay tink its tırifik] Bence harika.",
+   "neden": "Görüş soruluyor. Saat, yer ya da sıklık söyleyen şık elenir.",
+   "dikkat": "“Terrific” [tırifik] harika, “terrifying” [terıfaying] korkutucudur. “Ridiculous” [ridikyılıs] (gülünç) ise olumsuzdur."
+  },
+  {
+   "gor": "“!!What kind of!!” [vat kaynd ov] (ne tür) sorusu",
+   "yap": "Kendinden sonraki ada bak: müzikse !!müzik türü!!, filmse !!film türü!! ara.",
+   "kok": "“!!What kind of music!! do you like?” [vat kaynd ov myuzik du yu layk] Ne tür müzik seversin?",
+   "cevap": "“I like !!rock music!!.” [ay layk rak myuzik] Rock müzik severim.",
+   "neden": "Asıl ipucu “kind of”tan sonra gelen addır.",
+   "dikkat": "Doğru türü yanlış ada bağlayan şık olabilir: “rock climbing” [rak klayming] müzik değil, kaya tırmanışıdır."
+  }
+ ],
+ "kitchen": [
+  {
+   "gor": "“!!How do you make!!” [hau du yu meyk] (nasıl yaparsın) sorusu",
+   "yap": "Cevapta !!sırayla yapılan işleri!! ara: “!!First!!” [först] ilk olarak, “!!then!!” [den] sonra.",
+   "kok": "“!!How do you make!! tea?” [hau du yu meyk tii] Çayı nasıl yaparsın?",
+   "cevap": "“!!First!!, boil the water.” [först boyl dı votır] İlk olarak suyu kaynat.",
+   "neden": "“How” nasıl demektir. Cevap bir tariftir.",
+   "dikkat": "“How often” [hau ofın] ya da “How much” [hau maç] ise tarif sormaz. How’dan sonraki sözü mutlaka oku."
+  },
+  {
+   "gor": "Karışık adımlar: “!!First!!” [först] ilk, “!!Finally!!” [faynıli] en son",
+   "yap": "First’ü !!başa!!, Finally’yi !!sona!! koy. Ortayı “then” [den] ve “after that” [aftır det] (ondan sonra) ile doldur.",
+   "kok": "“!!Finally!!, serve it.” [faynıli sörv it] En son servis et. “!!First!!, peel the potatoes.” [först piil dı pıteytouz] İlk olarak patatesleri soy. Hangisi önce?",
+   "cevap": "“!!First!!, peel the potatoes.” [först piil dı pıteytouz]",
+   "neden": "İki uç belli olunca şıkların çoğu kendiliğinden elenir.",
+   "dikkat": "Aradaki “then”lerin sırası belli değilse mantığa bak: önce soyulur, sonra kızartılır."
+  },
+  {
+   "gor": "Pişirme sorusunda !!araç ya da malzeme!!",
+   "yap": "Eşleştir: “!!oven!!” [avın] fırın “bake” [beyk], “!!oil!!” [oyl] yağ “fry” [fray], “!!water!!” [votır] su “boil” [boyl].",
+   "kok": "“Put the cake in the !!oven!!.” [put dı keyk in dı avın] Keki fırına koy. Pişirme yolu hangisi?",
+   "cevap": "“!!Bake!!” [beyk]: fırında pişirmek.",
+   "neden": "Eylemin adını bilmesen de araç sana söyler.",
+   "dikkat": "Su her zaman haşlama değildir: “Wash it with water” [voş it vit votır] (suyla yıka) hazırlıktır."
+  },
+  {
+   "gor": "“!!How much!!” [hau maç] ya da “!!How many!!” [hau meni] (ne kadar, kaç tane)",
+   "yap": "Cevapta !!miktar!! ara: “two” [tu] iki, “a cup of” [ı kap ov] bir bardak, “some” [sam] biraz.",
+   "kok": "“!!How many!! eggs do we need?” [hau meni egz du vi niid] Kaç yumurta gerekir?",
+   "cevap": "“!!Two!! eggs.” [tu egz] İki yumurta.",
+   "neden": "Many sayılanlarla, much un ve su gibi tek tek sayılmayanlarla kullanılır.",
+   "dikkat": "“How much is it?” [hau maç iz it] ise “Fiyatı ne kadar?” demektir. Orada para ara."
+  },
+  {
+   "gor": "“!!ingredients!!” [ingridyınts] (malzemeler) sorusu",
+   "yap": "Tarifte !!yiyecek adlarını!! topla. Araçları, yani tencereyi, bıçağı alma.",
+   "kok": "“Mix !!eggs!! and !!flour!! in a bowl.” [miks egz end flauır in ı boul] Kâsede yumurta ve unu karıştır. Malzemeler hangileri?",
+   "cevap": "“!!Eggs!! and !!flour!!.” [egz end flauır] Yumurta ve un.",
+   "neden": "Malzeme yemeğin içine girer, araç girmez.",
+   "dikkat": "“Flour” [flauır] un, “flower” [flauır] çiçektir. Söylenişleri aynı, yazılışları farklıdır."
+  },
+  {
+   "gor": "Tarif cümlesinin başında “!!Don’t!!” [dont] (yapma)",
+   "yap": "Bu !!yasaktır!!. Şıkta aynı iş “yap” diye geçiyorsa ele.",
+   "kok": "“!!Don’t!! add salt.” [dont ed solt] Tuz ekleme. Tarife tuz girer mi?",
+   "cevap": "!!Hayır!!, tuz eklenmez.",
+   "neden": "Başta eylem tek başınaysa “yap”, “Don’t” varsa “yapma” demektir.",
+   "dikkat": "“Don’t forget to add salt” [dont forget tu ed solt] (tuz eklemeyi unutma) tuz ekletir. Don’t’tan sonraki söz önemlidir."
+  },
+  {
+   "gor": "“!!What does it taste like!!” [vat daz it teyst layk] (tadı nasıl) sorusu",
+   "yap": "Cevapta tat sözcüğü ara: “!!sweet!!” [sviit] tatlı, “!!salty!!” [solti] tuzlu, “!!sour!!” [sauır] ekşi, “spicy” [spaysi] acı.",
+   "kok": "“Lemons !!taste!! ----.” [lemınz teyst] Limonların tadı ----.",
+   "cevap": "“!!Sour!!” [sauır]: ekşi.",
+   "neden": "Boşluğa araç ya da pişirme adı değil, tat gelir.",
+   "dikkat": "“Hot” [hat] hem sıcak hem acı demektir. Biberin yanında acı, çayın yanında sıcak anlamı verir."
+  },
+  {
+   "gor": "Kökte büyük harfli !!NOT!! [nat] (değil)",
+   "yap": "Üç şık metne !!uyar!!. Metinde !!olmayan!! ya da ters olan şıkkı seç.",
+   "kok": "“We need milk and eggs.” [vi niid milk end egz] Süt ve yumurta gerekir. Hangisi gerekli !!NOT!!: “milk, eggs, oil” [milk egz oyl]?",
+   "cevap": "“!!Oil!!” [oyl]: Yağ metinde yok.",
+   "neden": "NOT soruyu ters çevirir. Gördüğün yerde yuvarlak içine al.",
+   "dikkat": "Metne uyan ilk şık doğru görünür ama bu soruda cevap değildir."
+  }
+ ],
+ "phone": [
+  {
+   "gor": "“!!May I speak to!!” [mey ay spiik tu] (… ile görüşebilir miyim?)",
+   "yap": "Karşı tarafın sözünde “!!Hold on!!” [hold on] (bekleyin) ya da “!!I’m afraid!!” [aym ıfreyd] (maalesef) ara.",
+   "kok": "“!!May I speak to!! Ela?” [mey ay spiik tu ela] Ela’yla görüşebilir miyim?",
+   "cevap": "“!!Hold on!!, please.” [hold on pliiz] Bekleyin, lütfen.",
+   "neden": "Ela oradaysa bekletilirsin, yoksa “maalesef” duyarsın.",
+   "dikkat": "Şıkkı hemen seçme. Sonraki cümle mesajdan söz ediyorsa kişi yoktur, “Hold on” uymaz."
+  },
+  {
+   "gor": "“!!Who’s calling!!” [huuz koling] (Kim arıyor?) sorusu",
+   "yap": "Cevapta “!!This is!!” [dis iz] (ben …) ve bir !!kişi adı!! ara.",
+   "kok": "“!!Who’s calling!!, please?” [huuz koling pliiz] Kim arıyor, lütfen?",
+   "cevap": "“!!This is!! Can.” [dis iz ken] Ben Can.",
+   "neden": "Telefonda kendini “This is” ile tanıtırsın.",
+   "dikkat": "“Who do you want to speak to?” [hu du yu vant tu spiik tu] aradığın kişiyi sorar. Orada kendi adını söylemezsin."
+  },
+  {
+   "gor": "“!!I’m afraid!!” [aym ıfreyd] (maalesef) telefonda",
+   "yap": "Kötü haber geliyor: kişi !!yok!! ya da hat !!meşgul!!. Ardından mesaj cümlesi ara.",
+   "kok": "“!!I’m afraid!! she’s out.” [aym ıfreyd şiiz aut] Maalesef dışarıda. Sonra hangi soru gelir?",
+   "cevap": "“Can I take a !!message!!?” [ken ay teyk ı mesıc] Mesaj alabilir miyim?",
+   "neden": "Aranan kişi yoksa mesaj bırakmak doğal adımdır.",
+   "dikkat": "Mesajı arayan “leave” [liiv] (bırakır), telefona bakan “take” [teyk] (alır). Konuşan kim, ona bak."
+  },
+  {
+   "gor": "“!!hang on!!” [heng on] mu, “!!hang up!!” [heng ap] mı?",
+   "yap": "Hang on !!bekle!!, hang up !!kapat!!. İkinci küçük sözcüğü oku.",
+   "kok": "“!!Hang on!! a minute.” [heng on ı minit] Konuşan ne istiyor?",
+   "cevap": "!!Beklemeni!!: Bir dakika hatta kal.",
+   "neden": "Tek küçük sözcük anlamı ters çevirir.",
+   "dikkat": "“Hold on” [hold on] da bekle demektir; “hang on” ile aynı anlamdadır."
+  },
+  {
+   "gor": "Cümlede “!!tomorrow!!” [tımorou] (yarın) ya da “!!tonight!!” [tınayt] (bu akşam)",
+   "yap": "Eylemde !!gelecek!! işareti ara: “!!will!!” [vil] (-ecek) ya da “!!going to!!” [going tu] (-ecek, planlı).",
+   "kok": "“I ---- call you !!tomorrow!!.” [ay kol yu tımorou] Seni yarın ara----.",
+   "cevap": "“I !!will!! call you.” [ay vil kol yu] Seni arayacağım.",
+   "neden": "Yarın henüz gelmedi. Bu yüzden eylem gelecek zamanda olur.",
+   "dikkat": "“Tonight” geçmişi de anlatabilir. Eylem “called” [kold] (aradı) ise iş bitmiştir."
+  },
+  {
+   "gor": "“!!will!!” [vil] mi, “!!going to!!” [going tu] mu?",
+   "yap": "O anda karar verildiyse !!will!!, önceden plan varsa !!going to!! ara.",
+   "kok": "“The phone is ringing!” [dı foon iz ringing] Telefon çalıyor! “I’!!ll!! get it.” [ayl get it] Karar ne zaman verildi?",
+   "cevap": "!!O anda!!, telefon çalınca.",
+   "neden": "’ll, “will”in kısa yazılışıdır.",
+   "dikkat": "“I’m going to school” [aym going tu skuul] (okula gidiyorum) plan eki değildir. Ardında eylem yoksa gitmek anlamındadır."
+  },
+  {
+   "gor": "“!!When will!!” [ven vil] (ne zaman … -ecek) sorusu",
+   "yap": "Cevapta !!zaman!! ara: “!!in an hour!!” [in en auır] bir saat sonra, “!!at two!!” [et tu] saat ikide.",
+   "kok": "“!!When will!! he be back?” [ven vil hi bi bek] Ne zaman dönecek?",
+   "cevap": "“!!In an hour!!.” [in en auır] Bir saat sonra.",
+   "neden": "“When” zaman sorar. Yer ya da neden söyleyen şık elenir.",
+   "dikkat": "“In” her zaman yer göstermez. Arkasında süre varsa “sonra” demektir."
+  },
+  {
+   "gor": "Mesaj notunda !!iki ad ve bir saat!!",
+   "yap": "Üç satır yaz: !!Arayan!! kim, !!aranan!! kim, ne istiyor?",
+   "kok": "“Ali, Ela !!called!!. Call her back.” [ali ela kold kol hör bek] Ali, Ela aradı. Onu geri ara. Kim kimi arayacak?",
+   "cevap": "!!Ali!!, Ela’yı arayacak.",
+   "neden": "Notun başındaki ad, notu okuyacak kişidir.",
+   "dikkat": "Doğru işi yanlış kişiye veren şık çok çıkar. “Her” [hör] (onu, kız) kime gidiyor, bul."
+  }
+ ],
+ "internet": [
+  {
+   "gor": "“!!What!! do you use … !!for!!?” [vat du yu yuuz for] (ne için kullanırsın?)",
+   "yap": "Cevapta “!!To!!” [tu] (-mek için) ve bir !!eylem!! ara.",
+   "kok": "“!!What!! do you use the Internet !!for!!?” [vat du yu yuuz dı intırnet for] İnterneti ne için kullanırsın?",
+   "cevap": "“!!To!! chat.” [tu çet] Sohbet etmek için.",
+   "neden": "Sondaki “for” amaç sorar.",
+   "dikkat": "“To” yer de gösterebilir: “to school” [tu skuul] okula. Ardında eylem varsa amaçtır."
+  },
+  {
+   "gor": "“!!How often!!” [hau ofın] (ne sıklıkta), “!!How long!!” [hau long] (ne kadar süre)",
+   "yap": "How often için “!!every day!!” [evri dey] (her gün), how long için “!!for an hour!!” [for en auır] (bir saat boyunca) ara.",
+   "kok": "“!!How often!! do you go online?” [hau ofın du yu gou onlayn] Ne sıklıkta çevrim içi olursun?",
+   "cevap": "“!!Every day!!.” [evri dey] Her gün.",
+   "neden": "Biri kaç kez olduğunu, öteki ne kadar sürdüğünü sorar.",
+   "dikkat": "İki şık da zaman anlatır. How’dan sonraki sözcüğü okumadan seçme."
+  },
+  {
+   "gor": "Cümlede “!!from!!” [from] (-den) ve “!!to!!” [tu] (-e)",
+   "yap": "Yönü okla çiz. Sana iniyorsa “!!download!!” [daunlod] (indirmek), internete çıkıyorsa “!!upload!!” [aplod] (yüklemek).",
+   "kok": "“I put my photo !!on a website!!.” [ay put may foto on ı vebsayt] Fotoğrafımı bir siteye koydum. Bu iş hangisi?",
+   "cevap": "“!!Upload!!” [aplod]: yüklemek.",
+   "neden": "Fotoğraf senden internete gitti.",
+   "dikkat": "Dosyanın türü önemli değildir. Yalnız nereden nereye gittiğine bak."
+  },
+  {
+   "gor": "“!!Do you!!” [du yu] (… yapar mısın?) ile başlayan soru",
+   "yap": "Cevabın başında “!!Yes, I do!!” [yes ay du] (evet) ya da “!!No, I don’t!!” [no ay dont] (hayır) ara.",
+   "kok": "“!!Do you!! play online games?” [du yu pley onlayn geymz] Çevrim içi oyun oynar mısın?",
+   "cevap": "“!!Yes, I do!!.” [yes ay du] Evet, oynarım.",
+   "neden": "Hangi küçük sözle soruluyorsa kısa cevap onunla biter.",
+   "dikkat": "“What do you play?” [vat du yu pley] (ne oynarsın) evet-hayır sorusu değildir. Başında soru sözcüğü var mı, bak."
+  },
+  {
+   "gor": "“!!Can you!!” [ken yu] (… -ebilir misin?) ile başlayan soru",
+   "yap": "Cevapta “!!Yes, I can!!” [yes ay ken] ya da “!!No, I can’t!!” [no ay kent] ara. Ricaysa “!!Sure!!” [şur] (elbette) da olur.",
+   "kok": "“!!Can you!! help me?” [ken yu help mi] Bana yardım edebilir misin?",
+   "cevap": "“!!Sure!!.” [şur] Elbette.",
+   "neden": "Can yapabilmek demektir. Rica ederken de kullanılır.",
+   "dikkat": "“Yes, I do” buraya uymaz. Soru can ile başladıysa kısa cevap da can ister."
+  },
+  {
+   "gor": "Davet, sonra “!!broken!!” [brokın] (bozuk), “!!bad!!” [bed] (kötü)",
+   "yap": "Bunlar !!bahanedir!!. Kişi reddediyor; nedeni bu cümlede ara.",
+   "kok": "“I’d love to chat, but my laptop is !!broken!!.” [ayd lav tu çet bat may leptap iz brokın] Neden sohbet edemiyor?",
+   "cevap": "Dizüstü bilgisayarı !!bozuk!!.",
+   "neden": "“But” (ama) gelince asıl neden arkasındadır.",
+   "dikkat": "Aygıt adı geçince kullanıyor sanma. Yanındaki “broken” kullanamadığını söyler."
+  },
+  {
+   "gor": "Güvenlik kuralında “!!Don’t!!” [dont] (yapma) ya da “!!never!!” [nevır] (asla)",
+   "yap": "Bu işi !!yasak!! sütununa yaz. Öteki eylemleri !!yap!! sütununa koy.",
+   "kok": "“!!Never!! share your password.” [nevır şer yor pasvörd] Asla şifreni paylaşma. Şifreyi arkadaşına vermek uygun mu?",
+   "cevap": "!!Hayır!!, paylaşma diyor.",
+   "neden": "“Never” cümlenin başındaysa kesin yasak anlatır.",
+   "dikkat": "“Never” her cümlede yasak değildir. “I never chat” [ay nevır çet] (hiç sohbet etmem) alışkanlık anlatır."
+  },
+  {
+   "gor": "“!!sign up!!” [sayn ap] mı, “!!log in!!” [log in] mi?",
+   "yap": "İlk kayıt !!sign up!!, her giriş !!log in!!, çıkış !!log out!!.",
+   "kok": "“I !!don’t have an account!!.” [ay dont hev en ıkaunt] Hesabım yok. Önce ne yapmalı?",
+   "cevap": "“!!Sign up!!” [sayn ap]: Kayıt olmalı.",
+   "neden": "Hesap yoksa giriş yapılamaz, önce kayıt gerekir.",
+   "dikkat": "“Forgot your password?” [forgat yor pasvörd] (Şifreni mi unuttun?) diyorsa hesap zaten vardır; yeni kayıt gerekmez."
+  }
+ ],
+ "adventures": [
+  {
+   "gor": "“!!Which!! do you !!prefer!!” [viç du yu priför] (hangisini yeğlersin?)",
+   "yap": "Cevapta “!!I prefer!!” [ay priför] (yeğlerim) ya da “!!I’d rather!!” [ayd radır] (yeğlerim) ara.",
+   "kok": "“!!Which do you prefer!!, rafting or hiking?” [viç du yu priför rafting or hayking] Hangisini yeğlersin, rafting mi yürüyüş mü?",
+   "cevap": "“!!I prefer!! rafting.” [ay priför rafting] Raftingi yeğlerim.",
+   "neden": "Soruda iki seçenek vardır, cevap birini seçer.",
+   "dikkat": "İki seçenek sunan soruya yalnız “evet” ya da “hayır” denmez."
+  },
+  {
+   "gor": "“!!would rather!!” [vud radır] … “!!than!!” [den] (… -mektense)",
+   "yap": "Sevilen !!rather’dan hemen sonra!!, istenmeyen !!than’den sonra!! gelir.",
+   "kok": "“I’d !!rather!! swim !!than!! climb.” [ayd radır svim den klaym] Hangisini istiyor?",
+   "cevap": "“!!Swim!!” [svim]: Yüzmeyi, tırmanmayı değil.",
+   "neden": "İki eylem yan yana durur, ilki kazanır.",
+   "dikkat": "“Would rather not climb” [vud radır nat klaym] (tırmanmamayı yeğler) derse “not” ilk eylemi olumsuz yapar."
+  },
+  {
+   "gor": "Boşluk sorusunda !!than!! [den] mı var, !!to!! [tu] mu?",
+   "yap": "Than varsa “!!would rather!!” [vud radır], to varsa “!!prefer!!” [priför] ara. İkisi de yeğlemektir.",
+   "kok": "“I ---- hiking !!to!! surfing.” [ay hayking tu sörfing] Yürüyüşü sörfe ----.",
+   "cevap": "“!!prefer!!” [priför]: yeğlerim.",
+   "neden": "Bu sözler çift gezer: prefer … to, rather … than.",
+   "dikkat": "“Than” karşılaştırmada da olur: “safer than” [seyfır den] (-den daha güvenli). Boşluğa eylem mi gerekiyor, bak."
+  },
+  {
+   "gor": "Cümlede “!!than!!” [den] (-den daha)",
+   "yap": "Than’in solundaki !!daha çok!! olandır. Yönü yaz: sol > sağ.",
+   "kok": "“Rafting is !!more exciting than!! fishing.” [rafting iz mor iksayting den fişing] Hangisi daha heyecanlı?",
+   "cevap": "“!!Rafting!!” [rafting]",
+   "neden": "“More” daha demektir, “than” neyle karşılaştırıldığını gösterir.",
+   "dikkat": "“Less exciting” [les iksayting] (daha az heyecanlı) varsa yön ters döner: soldaki daha azdır."
+  },
+  {
+   "gor": "“!!Why!!” [vay] (neden) ve metinde “!!because!!” [bikoz] (çünkü)",
+   "yap": "Metinde because’u bul, !!sağındaki sözü!! şıklarda ara.",
+   "kok": "“I like caving !!because!! it’s interesting.” [ay layk keyving bikoz its intıresting] Mağaracılığı neden seviyor?",
+   "cevap": "“It’s !!interesting!!.” [its intıresting] İlginç olduğu için.",
+   "neden": "Because’un sağında her zaman neden cümlesi durur.",
+   "dikkat": "Metinde iki because olabilir. Sorudaki spora ve kişiye ait olanı seç."
+  },
+  {
+   "gor": "Spor sorusunda !!yer sözcüğü!!",
+   "yap": "Eşleştir: “!!sky!!” [skay] gök “skydiving” [skaydayving], “!!under the sea!!” [andır dı sii] denizin altı “scuba diving” [skuuba dayving], “!!cave!!” [keyv] mağara “caving” [keyving].",
+   "kok": "“We saw fish !!under the sea!!.” [vi so fiş andır dı sii] Denizin altında balık gördük. Hangi spor?",
+   "cevap": "“!!Scuba diving!!” [skuuba dayving]: tüplü dalış.",
+   "neden": "Spor adını bilmesen de yeri sana söyler.",
+   "dikkat": "“Surfing” [sörfing] de denizdedir ama suyun üstündedir. “Under” altında demektir."
+  },
+  {
+   "gor": "“!!What do you think of!!” [vat du yu tink ov] (… hakkında ne düşünüyorsun?)",
+   "yap": "Cevapta !!görüş!! ara: “exciting” [iksayting] heyecanlı, “dangerous” [deyncırıs] tehlikeli, “boring” [boring] sıkıcı.",
+   "kok": "“!!What do you think of!! rafting?” [vat du yu tink ov rafting] Rafting hakkında ne düşünüyorsun?",
+   "cevap": "“It’s !!dangerous!!.” [its deyncırıs] Tehlikeli.",
+   "neden": "Sorulan ne yaptığı değil, nasıl bulduğudur.",
+   "dikkat": "“Dangerous” diyen kişi yine de sevebilir. “But I love it” [bat ay lav it] (ama severim) var mı, bak."
+  },
+  {
+   "gor": "Kökte !!CORRECT!! [kırekt] (doğru) ya da !!NOT!! [nat] (değil)",
+   "yap": "CORRECT’te metne !!uyan!!, NOT’ta metne !!uymayan!! şıkkı seç. Her şıkka var-yok yaz.",
+   "kok": "“Ece likes surfing.” [ece layks sörfing] Ece sörfü sever. !!CORRECT!! olan: “Ece hates surfing” [ece heyts sörfing] (nefret eder), “Ece enjoys surfing” [ece incoyz sörfing] (sever)?",
+   "cevap": "“Ece !!enjoys!! surfing.” [ece incoyz sörfing]",
+   "neden": "Likes ile enjoys yakın anlamlıdır. Şıklar aynı bilgiyi başka sözle verir.",
+   "dikkat": "Metindeki sözcüğün aynısını taşıyan şık yanlış olabilir. Bütün cümleyi karşılaştır."
+  }
+ ],
+ "tourism": [
+  {
+   "gor": "“!!Have you ever!!” [hev yu evır] (hiç … -dın mı?) ile başlayan soru",
+   "yap": "Cevabın başında “!!Yes, I have!!” [yes ay hev] (evet) ya da “!!No, I haven’t!!” [no ay hevınt] (hayır) ara.",
+   "kok": "“!!Have you ever!! been to Van?” [hev yu evır bin tu van] Hiç Van’a gittin mi?",
+   "cevap": "“!!Yes, I have!!.” [yes ay hev] Evet, gittim.",
+   "neden": "Have ile sorulan soru have ile cevaplanır.",
+   "dikkat": "“Yes, I do” ya da “Yes, I did” buraya uymaz. Anlamı evet olsa da kalıp tutmaz."
+  },
+  {
+   "gor": "Boşluğun yanında “!!ever!!” [evır] (hiç) ya da “!!never!!” [nevır] (hiç)",
+   "yap": "“!!have!!” [hev] ya da “!!has!!” [hez] ve eylemin !!3. hâlini!! ara: “been” [bin], “seen” [siin].",
+   "kok": "“I have !!never!! ---- snow.” [ay hev nevır snou] Hiç kar ----.",
+   "cevap": "“!!seen!!” [siin]: görmedim.",
+   "neden": "Zamanı söylenmeyen deneyimde bu kalıp kullanılır. “Seen”, görmek eyleminin üçüncü hâlidir.",
+   "dikkat": "“Never” alışkanlıkta da olur: “I never swim” [ay nevır svim] (hiç yüzmem). Boşluktan önce have var mı, bak."
+  },
+  {
+   "gor": "Cümlede “!!last year!!” [last yiır] (geçen yıl) ya da “!!ago!!” [ıgou] (önce)",
+   "yap": "Eylemin !!2. hâlini!! ara: “!!went!!” [vent] gitti, “!!saw!!” [so] gördü, “visited” [vizitid] ziyaret etti.",
+   "kok": "“I ---- to Mardin !!last year!!.” [ay tu mardin last yiır] Geçen yıl Mardin’e ----.",
+   "cevap": "“!!went!!” [vent]: gittim.",
+   "neden": "Zaman belli ve bitmişse geçmiş zaman gerekir.",
+   "dikkat": "“Have been” de gitmek anlatır ama “last year” ile yan yana gelmez."
+  },
+  {
+   "gor": "“!!What’s the weather like!!” [vats dı vedır layk] (hava nasıl?)",
+   "yap": "Cevapta !!hava sözcüğü!! ara: “sunny” [sani] güneşli, “rainy” [reyni] yağmurlu, “snowy” [snoui] karlı.",
+   "kok": "“!!What’s the weather like!! in Van?” [vats dı vedır layk in van] Van’da hava nasıl?",
+   "cevap": "“It’s !!snowy!!.” [its snoui] Karlı.",
+   "neden": "“Like” burada sevmek değil, “nasıl” anlamı verir.",
+   "dikkat": "“I like it” (onu severim) diyen şık tuzaktır; soru sevip sevmediğini sormuyor."
+  },
+  {
+   "gor": "“!!Where did!!” [ver did] (nereye, nerede … -dı) sorusu",
+   "yap": "Cevapta !!yer adı!! ve eylemin !!geçmiş hâlini!! ara.",
+   "kok": "“!!Where did!! you go?” [ver did yu gou] Nereye gittin?",
+   "cevap": "“I !!went to Mardin!!.” [ay vent tu mardin] Mardin’e gittim.",
+   "neden": "“Where” yer, “did” geçmiş demektir.",
+   "dikkat": "Yer adı doğru olsa da “I will go” [ay vil gou] (gideceğim) gelecektir; “did” ile uyuşmaz."
+  },
+  {
+   "gor": "“!!How did you go!!” [hau did yu gou] (nasıl gittin) sorusu",
+   "yap": "Cevapta “!!by!!” [bay] (ile) ve bir !!taşıt!! ara.",
+   "kok": "“!!How did you go!! there?” [hau did yu gou der] Oraya nasıl gittin?",
+   "cevap": "“!!By bus!!.” [bay bas] Otobüsle.",
+   "neden": "Gitmek eylemiyle “how” ulaşım yolunu sorar.",
+   "dikkat": "“How was it?” [hau vaz it] ise “Nasıldı?” demektir. Orada “great” [greyt] (harika) gibi görüş ara."
+  },
+  {
+   "gor": "Tatil metninde !!beach!!, !!museum!! ya da !!tent!!",
+   "yap": "Eşleştir: “!!beach!!” [biiç] plaj deniz tatili, “!!museum!!” [myuziım] müze kültür turu, “!!tent!!” [tent] çadır kamp.",
+   "kok": "“We slept in a !!tent!!.” [vi slept in ı tent] Çadırda uyuduk. Hangi tatil?",
+   "cevap": "“!!Camping!!” [kemping]: kamp.",
+   "neden": "Metin tatilin adını vermez, eşyasını ve yerini verir.",
+   "dikkat": "Tek sözcükle bitirme. Kültür turundaki kişi de plaja uğrayabilir; ikinci kanıt ara."
+  },
+  {
+   "gor": "Kişi !!istek!! söylüyor, şıklar !!ilan!!",
+   "yap": "İstekleri tek tek yaz. Her ilana hepsini uygula, !!birini bile tutmayanı!! ele.",
+   "kok": "“I want a !!warm!! and !!cheap!! place.” [ay vant ı vorm end çiip pleys] Ilık ve ucuz: I. ılık, pahalı II. ılık, ucuz III. soğuk, ucuz?",
+   "cevap": "!!II!!: İki isteği de karşılar.",
+   "neden": "“Warm” [vorm] ılık, “cheap” [çiip] ucuz demektir.",
+   "dikkat": "İlk isteğe uyan ilanı hemen seçme. Tuzak ilan çoğunlukla ikinci istekte bozulur."
+  }
+ ],
+ "chores": [
+  {
+   "gor": "“!!Who!!” [hu] (kim) ile başlayan soru",
+   "yap": "Cevapta !!kişi!! ara: ad, “my mother” [may madır] annem, “my brother” [may bradır] erkek kardeşim.",
+   "kok": "“!!Who!! cooks at home?” [hu kuks et hom] Evde kim yemek yapar?",
+   "cevap": "“!!My father!! does.” [may fadır daz] Babam yapar.",
+   "neden": "Who kişi sorar. İş, gün ya da yer söyleyen şık elenir.",
+   "dikkat": "Metinde birkaç kişi varsa sorudaki işin yanındaki adı al, ilk gördüğün adı değil."
+  },
+  {
+   "gor": "Cümlede “!!have to!!” [hev tu], “!!has to!!” [hez tu] ya da “!!must!!” [mast] (zorunda)",
+   "yap": "Bu iş onun !!görevidir!!. “Sorumlu” ya da “yapmak zorunda” diyen şıkkı ara.",
+   "kok": "“She !!has to!! cook.” [şi hez tu kuk] Yemek yapmak kimin işi?",
+   "cevap": "!!Onun!!: Yemek yapmak zorunda.",
+   "neden": "Has to; he, she ve tek kişi adıyla gelir. Anlamı have to ile aynıdır.",
+   "dikkat": "“I have a brother” [ay hev ı bradır] (erkek kardeşim var) cümlesinde to yoktur; zorunluluk da yoktur."
+  },
+  {
+   "gor": "“!!don’t have to!!” [dont hev tu] mu, “!!mustn’t!!” [masınt] mı?",
+   "yap": "Don’t have to !!gerek yok!!, mustn’t !!yasak!!. Şıkta bu farkı ara.",
+   "kok": "“You !!don’t have to!! cook.” [yu dont hev tu kuk] Yemek yapması yasak mı?",
+   "cevap": "!!Hayır!!, yalnızca gerek yok.",
+   "neden": "İlkinde istersen yaparsın. İkincisinde yapamazsın.",
+   "dikkat": "İkisi de olumsuz görünür. “Yapmamalısın” diye tek kalıba sokma."
+  },
+  {
+   "gor": "Metinde “!!responsible for!!” [rispansıbıl for] (…den sorumlu)",
+   "yap": "For’dan sonra gelen !!işi!! ve cümlenin başındaki !!kişiyi!! eşleştir.",
+   "kok": "“Efe is !!responsible for!! ironing.” [efe iz rispansıbıl for ayırning] Efe ne yapar?",
+   "cevap": "“He !!irons!! the clothes.” [hi ayırnz dı klodz] Giysileri ütüler.",
+   "neden": "Şıkta aynı iş başka sözle gelebilir: ironing ütüleme, irons ütüler.",
+   "dikkat": "“Isn’t responsible for” [izınt rispansıbıl for] görürsen iş onun değildir. Araya giren n’t anlamı ters çevirir."
+  },
+  {
+   "gor": "“!!don’t mind!!” [dont maynd] (sorun değil) ya da “!!can’t stand!!” [kent stend] (katlanamam)",
+   "yap": "Don’t mind !!yapabilir!!, can’t stand !!hiç istemez!!. Kişiye uygun işi buna göre seç.",
+   "kok": "“I !!don’t mind!! cooking.” [ay dont maynd kuking] Yemek yapmaktan rahatsız olur mu?",
+   "cevap": "!!Hayır!!, onun için sorun değil.",
+   "neden": "“Don’t” görünce olumsuz sanılır ama anlam “fark etmez”dir.",
+   "dikkat": "“Don’t mind” bayılıyorum da demek değildir. “Çok sever” diyen şık fazla ileri gider."
+  },
+  {
+   "gor": "Metinde iş adı yok, !!eşya!! var",
+   "yap": "Eşyadan işe git: “!!plates!!” [pleyts] tabaklar bulaşık, “!!pillow!!” [pilou] yastık yatak, “!!garbage!!” [garbic] çöp atma.",
+   "kok": "“He puts the !!pillow!! on the bed.” [hi puts dı pilou on dı bed] Yastığı yatağa koyar. Hangi iş?",
+   "cevap": "“!!Make the bed!!” [meyk dı bed]: yatağı düzeltmek.",
+   "neden": "Eşya, işin ipucudur.",
+   "dikkat": "Tabak iki işte de olur. Yemekten önceyse sofra kurma, sonraysa bulaşıktır."
+  },
+  {
+   "gor": "Çizelgede ya da metinde !!kişi, iş, gün!!",
+   "yap": "Üç sütun çiz. Şıkkın !!üç parçasını da!! denetle; biri bozuksa ele.",
+   "kok": "“Naz does the laundry on !!Monday!!.” [naz daz dı londri on mandey] Çamaşırı pazartesi yıkar. “Naz çamaşırı salı yıkar” doğru mu?",
+   "cevap": "!!Hayır!!: Monday pazartesidir.",
+   "neden": "Kişi ve iş doğru, gün yanlış. Tek yanlış bütün şıkkı bozar.",
+   "dikkat": "Tabloda boş kutu “yapmaz” demektir. Bilgi eksik sanıp geçme."
+  },
+  {
+   "gor": "“!!How often!!” [hau ofın] ya da “!!When!!” [ven] (ne zaman) ev işi sorusu",
+   "yap": "How often için “!!twice a week!!” [tvays ı viik] (haftada iki kez), when için !!gün ya da saat!! ara.",
+   "kok": "“!!When!! do you tidy your room?” [ven du yu taydi yor ruum] Odanı ne zaman toplarsın?",
+   "cevap": "“!!On Sundays!!.” [on sandeyz] Pazar günleri.",
+   "neden": "Biri kaç kez, öteki hangi gün diye sorar.",
+   "dikkat": "“On Sundays” bazen how often’a da cevap olur. Şıklarda sayı bildiren söz varsa önce onu dene."
+  },
+  {
+   "gor": "Rica: “!!Can you!!” [ken yu] ya da “!!Could you!!” [kud yu] (… -ebilir misin?)",
+   "yap": "Kabul için “!!Sure!!” [şur] (elbette), ret için “!!Sorry!!” [sori] (üzgünüm) ve neden ara.",
+   "kok": "“!!Could you!! set the table?” [kud yu set dı teybıl] Sofrayı kurar mısın?",
+   "cevap": "“!!Sure!!, Mum.” [şur mam] Elbette, anne.",
+   "neden": "Rica edene “evet” ya da “üzgünüm” denir.",
+   "dikkat": "“Could” burada geçmiş değildir, kibar ricadır. Geçmişte olan bir işi arama."
+  }
+ ],
+ "science": [
+  {
+   "gor": "“!!When was!! … !!born!!” [ven vaz born] (ne zaman doğdu?)",
+   "yap": "Cevapta “!!in!!” [in] (-de) ve !!yıl!! ara.",
+   "kok": "“!!When was!! she born?” [ven vaz şi born] Ne zaman doğdu?",
+   "cevap": "“!!In 1867!!” [in eytiin siksti sevın] 1867’de.",
+   "neden": "When zaman sorar. Doğum için cevap yıldır.",
+   "dikkat": "Metinde birden çok yıl vardır. “Born” [born] (doğmuş) sözünün yanındaki yılı al."
+  },
+  {
+   "gor": "“!!Where was!! … !!born!!” [ver vaz born] (nerede doğdu?)",
+   "yap": "Cevapta “!!in!!” [in] (-de) ve !!ülke ya da şehir!! ara.",
+   "kok": "“!!Where was!! he born?” [ver vaz hi born] Nerede doğdu?",
+   "cevap": "“!!In Scotland!!.” [in skatlınd] İskoçya’da.",
+   "neden": "Where yer sorar.",
+   "dikkat": "“In” hem yıl hem yer önünde durur. Arkasında sayı varsa when’in cevabıdır, burada elenir."
+  },
+  {
+   "gor": "“!!Who invented!!” [hu inventid] (kim icat etti?)",
+   "yap": "Cevapta !!kişi adı!! ara. Metinde “!!invented!!” [inventid] sözünün solundaki ada bak.",
+   "kok": "“!!Who invented!! the telephone?” [hu inventid dı telıfon] Telefonu kim icat etti?",
+   "cevap": "“!!Bell!! did.” [bel did] Bell icat etti.",
+   "neden": "Who kişi sorar. Yıl ve buluş adı söyleyen şık elenir.",
+   "dikkat": "“Was invented by” [vaz inventid bay] (tarafından icat edildi) varsa kişi solda değil, by’ın sağındadır."
+  },
+  {
+   "gor": "Soru “!!Did!!” [did] (-dı mı) ile başlıyor",
+   "yap": "Cevapta “!!Yes, … did!!” [yes did] ya da “!!No, … didn’t!!” [no didınt] ara.",
+   "kok": "“!!Did!! she win a prize?” [did şi vin ı prayz] Ödül kazandı mı?",
+   "cevap": "“!!Yes, she did!!.” [yes şi did] Evet, kazandı.",
+   "neden": "Did ile sorulan kısa cevap did ile biter.",
+   "dikkat": "Boşluk did’li cümledeyse eylem yalın olur: “Did she win” [did şi vin] doğru, “Did she won” yanlıştır."
+  },
+  {
+   "gor": "Cümlede “!!yesterday!!” [yestırdey] (dün) ya da !!geçmiş bir yıl!!",
+   "yap": "Eylemin !!geçmiş hâlini!! ara: !!-ed!! eki ya da “!!won!!” [van] kazandı, “!!found!!” [faund] buldu.",
+   "kok": "“She ---- a prize !!in 2015!!” [şi prayz in tventi fiftiin] 2015’te ödül ----.",
+   "cevap": "“!!won!!” [van]: kazandı.",
+   "neden": "Zaman bitmişse eylem geçmişte olur.",
+   "dikkat": "Cümlede did ya da didn’t varsa -ed arama; eylem yalın kalır."
+  },
+  {
+   "gor": "Cümlede “!!now!!” [nau] (şimdi) ya da “!!at the moment!!” [et dı momınt] (şu anda)",
+   "yap": "“!!am, is, are!!” [em iz ar] ve eylemde !!-ing!! ara.",
+   "kok": "“They ---- a robot !!now!!.” [dey ı robat nau] Şimdi bir robot ----.",
+   "cevap": "“!!are making!!” [ar meyking]: yapıyorlar.",
+   "neden": "Şu anda süren iş -ing ile anlatılır.",
+   "dikkat": "Yalnız -ing yetmez. Yanında am, is ya da are olmayan şıkkı ele."
+  },
+  {
+   "gor": "“!!invent!!” [invent] (icat etmek) mi, “!!discover!!” [diskavır] (keşfetmek) mi?",
+   "yap": "Daha önce !!yoktuysa!! invent, !!vardı ama bilinmiyorduysa!! discover ara.",
+   "kok": "“Fleming ---- !!penicillin!!.” [fleming penisilın] Fleming penisilini ----. Penisilin doğada vardı.",
+   "cevap": "“!!discovered!!” [diskavırd]: keşfetti.",
+   "neden": "Penisilini bir küf üretir. Fleming onu yapmadı, fark etti.",
+   "dikkat": "İkisi de Türkçede “buldu” diye çevrilebilir. Çeviriye değil, şeyin önceden var olup olmadığına bak."
+  },
+  {
+   "gor": "“!!before!!” [bifor] (önce) ya da “!!after!!” [aftır] (sonra) içeren soru",
+   "yap": "Yılları !!sırala!!. Before’da soruda verilen olayın soluna, after’da sağına bak.",
+   "kok": "1903 fizik ödülü, 1911 kimya ödülü. “What did she win !!after!! 1903” [vat did şi vin aftır nayntiin tri] 1903’ten sonra?",
+   "cevap": "!!1911!!, kimya ödülü.",
+   "neden": "Yıllar bir çizgidir: before sol, after sağ taraftır.",
+   "dikkat": "Metinde sonra yazılan olay önce yaşanmış olabilir. Cümle sırasına değil, yıla güven."
+  },
+  {
+   "gor": "“!!Why!! is he !!famous!!” [vay iz hi feymıs] (neden ünlü?)",
+   "yap": "Cevapta “!!because!!” [bikoz] (çünkü) ya da “!!for!!” [for] (ile, -den dolayı) ve !!başarısını!! ara.",
+   "kok": "“He is !!famous for!! his inventions.” [hi iz feymıs for hiz invenşınz] Neden ünlü?",
+   "cevap": "“!!His inventions!!” [hiz invenşınz]: icatları yüzünden.",
+   "neden": "Famous for, “… ile ünlü” demektir.",
+   "dikkat": "Doğum yeri ve ailesi doğru bilgi olsa da ünlü olma nedeni değildir."
+  }
+ ],
+ "naturalforces": [
+  {
+   "gor": "Cümlede “!!tomorrow!!” [tımorou] (yarın) ya da “!!in the future!!” [in dı fyuuçır] (gelecekte)",
+   "yap": "“!!will!!” [vil] (-ecek) ve !!yalın eylem!! ara. Olumsuzu “won’t” [vont] olur.",
+   "kok": "“It ---- !!tomorrow!!.” [it tımorou] Yarın yağmur ----.",
+   "cevap": "“!!will rain!!” [vil reyn]: yağacak.",
+   "neden": "Yarın henüz olmadı; will geleceği gösterir.",
+   "dikkat": "Will’den sonra ek gelmez. “Will rains” ya da “will rained” yazan şık yanlıştır."
+  },
+  {
+   "gor": "Cümlede “!!If!!” [if] (eğer)",
+   "yap": "If’li yarıda !!yalın eylem!!, öteki yarıda “!!will!!” [vil] (-ecek) ara.",
+   "kok": "“!!If!! we save water, we ---- have a drought.” [if vi seyv votır vi hev ı draut] Su tasarrufu yaparsak kuraklık ----.",
+   "cevap": "“!!won’t!!” [vont]: olmayacak.",
+   "neden": "Koşul bir yanda, sonucu öteki yandadır.",
+   "dikkat": "If cümlenin ortasında da olabilir. Will, if’in olduğu yarıya değil, ötekine gelir."
+  },
+  {
+   "gor": "Boşluktan sonra !!neden!! mi, !!sonuç!! mu var?",
+   "yap": "Neden geliyorsa “!!because!!” [bikoz] (çünkü), sonuç geliyorsa “!!so!!” [sou] (bu yüzden) ara.",
+   "kok": "“It rained a lot, ---- there was a !!flood!!.” [it reynd ı lat der vaz ı flad] Çok yağdı, ---- sel oldu.",
+   "cevap": "“!!so!!” [sou]: bu yüzden.",
+   "neden": "Yağmur neden, sel sonuçtur. Sağda sonuç var.",
+   "dikkat": "Cümlede iki olayın yeri değişirse cevap da değişir. Önce hangisi oldu, onu bul."
+  },
+  {
+   "gor": "“!!because!!” [bikoz] mi, “!!because of!!” [bikoz ov] mi? (nedeniyle)",
+   "yap": "Boşluktan sonra !!tam cümle!! varsa because, yalnız !!ad!! varsa because of ara.",
+   "kok": "“We stayed home ---- !!the storm!!.” [vi steyd hom dı storm] Fırtına ---- evde kaldık.",
+   "cevap": "“!!because of!!” [bikoz ov]: nedeniyle.",
+   "neden": "“The storm” [dı storm] yalnızca bir addır, içinde eylem yoktur.",
+   "dikkat": "İkisinin anlamı yakındır, anlamla ayıramazsın. Sağda kişi ve eylem var mı, ona bak."
+  },
+  {
+   "gor": "Metinde !!shake!!, !!lava!! ya da !!no rain!!",
+   "yap": "Afete çevir: “!!shake!!” [şeyk] sallanmak “earthquake” [örtkveyk] deprem, “!!lava!!” [lava] yanardağ, “!!no rain!!” [no reyn] yağmursuzluk “drought” [draut] kuraklık.",
+   "kok": "“The ground is !!shaking!!.” [dı graund iz şeyking] Yer sallanıyor. Hangi afet?",
+   "cevap": "“!!Earthquake!!” [örtkveyk]: deprem.",
+   "neden": "Metin afetin adını vermez, belirtisini verir.",
+   "dikkat": "“Avalanche” [evılanç] çığ, “landslide” [lendslayd] heyelandır. İkisi de kayar; kar mı toprak mı, bak."
+  },
+  {
+   "gor": "“!!may!!” [mey], “!!might!!” [mayt] (-ebilir), “!!I’m not sure!!” [aym nat şur] (emin değilim)",
+   "yap": "Bu !!olasılıktır!!. “Kesin olacak” diyen şıkkı ele, “olabilir” diyeni ara.",
+   "kok": "“It !!may!! snow.” [it mey snou] Kar kesin yağacak mı?",
+   "cevap": "!!Kesin değil!!: Kar yağabilir.",
+   "neden": "May ile konuşan kişi yalnızca ihtimal söyler.",
+   "dikkat": "“May I come in?” [mey ay kam in] (girebilir miyim?) cümlesinde may izin ister, tahmin değildir."
+  },
+  {
+   "gor": "“!!What should we do!!” [vat şud vi du] (ne yapmalıyız?) sorusu",
+   "yap": "Cevapta “!!We should!!” [vi şud] (-meliyiz) ve bir !!önlem!! ara.",
+   "kok": "“!!What should we do!! for nature?” [vat şud vi du for neyçır] Doğa için ne yapmalıyız?",
+   "cevap": "“!!We should!! plant trees.” [vi şud plent triiz] Ağaç dikmeliyiz.",
+   "neden": "Should öğüt verir. Cevap da öğüt olmalıdır.",
+   "dikkat": "“Shouldn’t” [şudınt] (-memeli) yanlış davranışı anlatır. “Shouldn’t plant trees” sözcükleri doğru, anlamı terstir."
+  },
+  {
+   "gor": "“!!What will happen!!” [vat vil hepın] (ne olacak?) sorusu",
+   "yap": "Cevapta “!!will!!” [vil] ya da “!!There will be!!” [der vil bi] (olacak) ve !!sonuç!! ara.",
+   "kok": "“!!What will happen!! if it rains a lot?” [vat vil hepın if it reynz ı lat] Çok yağarsa ne olacak?",
+   "cevap": "“!!There will be!! a flood.” [der vil bi ı flad] Sel olacak.",
+   "neden": "Soru will ile kurulmuş, cevap da gelecekten söz eder.",
+   "dikkat": "“What happened?” [vat hepınd] (ne oldu?) ise geçmiştir. Orada “There was” [der vaz] (vardı) ara."
+  },
+  {
+   "gor": "Haberde “!!last night!!” [last nayt] (dün gece) ya da “!!destroyed!!” [distroyd] (yıktı)",
+   "yap": "Olay !!bitmiş!!. Şıkta geçmiş hâl ara: “!!was!!” [vaz] idi, -ed eki.",
+   "kok": "“An earthquake !!destroyed!! the houses !!last night!!.” [en örtkveyk distroyd dı hauzız last nayt] Deprem oldu mu, olacak mı?",
+   "cevap": "!!Oldu!!: Dün gece evleri yıktı.",
+   "neden": "Destroy yıkmak, -ed geçmiş demektir.",
+   "dikkat": "Haber sonunda tahmine geçebilir. Her cümlenin zaman sözünü ayrı denetle."
+  }
+ ]
+}
