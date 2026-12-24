@@ -1,0 +1,1074 @@
+{
+ "id": "phone",
+ "ders": "ingilizce",
+ "ad": "On the Phone (Telefonda)",
+ "soz": "İngilizce bir telefon konuşmasında kimin kimi, neden aradığını bulacak; mesajı, planı ve o anda verilen kararı ayıracaksın.",
+ "nerede": "Bir oteli, dükkânı ya da yabancı bir arkadaşını ararken ve sana bırakılan notu okurken işine yarar.",
+ "onkosul": [],
+ "temel": [
+  {
+   "baslik": "Kibar soru kalıpları",
+   "metin": "“Can I …?”, “May I …?”, “Could I …?” üçü de izin ister: “… -ebilir miyim?” May ve Could daha resmîdir.",
+   "ornek": "May I speak to Can? → Can’la görüşebilir miyim?"
+  },
+  {
+   "baslik": "Dün, şimdi, yarın",
+   "metin": "yesterday dün, now şimdi, tomorrow yarın. Cümledeki zaman sözü, hangi zamanın geleceğini gösterir.",
+   "ornek": "tomorrow → will / going to"
+  }
+ ],
+ "hap": [
+  {
+   "baslik": "Aramaya başlamak",
+   "metin": "Kendini “This is …” ile tanıtırsın. “May I speak to …?” (… ile görüşebilir miyim?) dersin. Karşı taraf “Who’s calling?” (Kim arıyor?) diye sorabilir.",
+   "ornek": "Hello, this is Ela. → Merhaba, ben Ela.",
+   "tuzak": "Telefonda “I am” yerine “This is” kullanılır; başkasını gösterdiğini sanma."
+  },
+  {
+   "baslik": "Bekletmek ve bağlamak",
+   "metin": "“Hold on” ve “Hang on”: hatta kalın. “I’ll put you through”: sizi bağlıyorum. “I’ll get him/her”: onu çağırayım.",
+   "ornek": "Hold on, please. → Bekleyin, lütfen.",
+   "tuzak": "“Hang on” bekle, “hang up” kapat; bir sözcük anlamı ters çevirir."
+  },
+  {
+   "baslik": "Kişi yoksa",
+   "metin": "“He isn’t available / in at the moment.” şu anda müsait değil, yok. “The line is busy / engaged.” hat meşgul. “I’m afraid” burada “maalesef” demek.",
+   "ornek": "I’m afraid she’s out. → Maalesef dışarıda.",
+   "tuzak": "“I’m afraid”i “korkuyorum” diye çevirmek."
+  },
+  {
+   "baslik": "Mesaj",
+   "metin": "Arayan mesaj bırakır: “leave a message”. Telefona bakan mesaj alır: “take a message”. “Call back” geri aramak demek.",
+   "ornek": "Can I take a message? → Mesaj alabilir miyim?",
+   "tuzak": "“Leave” ile “take”i karıştırmak; kimin konuştuğuna bak."
+  },
+  {
+   "baslik": "Will: o anda karar",
+   "metin": "Konuşurken verilen kararı “will” (’ll) anlatır. Olumsuzu “won’t”. Will herkes için aynıdır, ardından yalın eylem gelir.",
+   "ornek": "The phone is ringing. I’ll get it. → Ben bakarım.",
+   "tuzak": "“I’ll”i “ill” (hasta) ile karıştırmak."
+  },
+  {
+   "baslik": "Going to: önceden plan",
+   "metin": "Önceden verilmiş karar “am/is/are going to” ile anlatılır. Randevu gibi kesin planlar “am/is/are + -ing” ile de söylenir.",
+   "ornek": "I’m going to call her tonight. → Bu akşam onu arayacağım (planladım).",
+   "tuzak": "Her “going to”yu gitmek sanmak; ardından eylem gelirse plan bildirir."
+  }
+ ],
+ "gorsel": [
+  {
+   "baslik": "Bir telefon konuşmasının yolu",
+   "svg": "<svg viewBox='0 0 320 190'><rect class='c-dolu' x='8' y='6' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='23' font-size='14' text-anchor='middle'>Hello, this is Ela.</text><text class='c-yazi' x='133' y='39' font-size='12' text-anchor='middle'>Merhaba, ben Ela.</text><rect class='c-dolu2' x='8' y='52' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='69' font-size='14' text-anchor='middle'>May I speak to Can?</text><text class='c-yazi' x='133' y='85' font-size='12' text-anchor='middle'>Can’la görüşebilir miyim?</text><rect class='c-dolu3' x='8' y='98' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='115' font-size='14' text-anchor='middle'>He’s out. Can I take a message?</text><text class='c-yazi' x='133' y='131' font-size='12' text-anchor='middle'>Dışarıda. Mesaj alayım mı?</text><rect class='c-cizgi' x='8' y='144' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='161' font-size='14' text-anchor='middle'>I’ll call back later.</text><text class='c-yazi' x='133' y='177' font-size='12' text-anchor='middle'>Sonra yeniden ararım.</text></svg>",
+   "balon": [
+    {
+     "x": 90,
+     "y": 13.7,
+     "metin": "Önce kendini tanıt."
+    },
+    {
+     "x": 90,
+     "y": 37.9,
+     "metin": "Kimi istediğini söyle."
+    },
+    {
+     "x": 90,
+     "y": 62.1,
+     "metin": "Kişi yoksa mesaj sorulur."
+    },
+    {
+     "x": 90,
+     "y": 86.3,
+     "metin": "Kapatırken anlık karar: I’ll"
+    }
+   ]
+  },
+  {
+   "baslik": "Karar ne zaman verildi?",
+   "svg": "<svg viewBox='0 0 320 144'><rect class='c-dolu' x='8' y='6' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='23' font-size='14' text-anchor='middle'>I’ll help you.</text><text class='c-yazi' x='133' y='39' font-size='12' text-anchor='middle'>Sana yardım edeyim.</text><rect class='c-dolu2' x='8' y='52' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='69' font-size='14' text-anchor='middle'>I’m going to buy a phone.</text><text class='c-yazi' x='133' y='85' font-size='12' text-anchor='middle'>Telefon alacağım.</text><rect class='c-dolu3' x='8' y='98' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='115' font-size='14' text-anchor='middle'>I’m meeting Ela at 5.</text><text class='c-yazi' x='133' y='131' font-size='12' text-anchor='middle'>5’te Ela ile buluşuyorum.</text></svg>",
+   "balon": [
+    {
+     "x": 90,
+     "y": 18.1,
+     "metin": "Şimdi karar verdi: will"
+    },
+    {
+     "x": 90,
+     "y": 50.0,
+     "metin": "Önceden düşündü: going to"
+    },
+    {
+     "x": 90,
+     "y": 81.9,
+     "metin": "Sözleşilmiş plan: am/is/are + -ing"
+    }
+   ]
+  }
+ ],
+ "kagit": [
+  {
+   "soru": "A: May I speak to Ms. Ak? / B: I’m afraid she’s out. -⁠-⁠-⁠- / A: Yes, please. Tell her I called. Boşluğa ne gelir?",
+   "satir": [
+    {
+     "yaz": "she’s out = dışarıda",
+     "balon": "Önce kişi var mı, ona bak."
+    },
+    {
+     "yaz": "Sonrası: Yes, please → soru sorulmuş",
+     "balon": "“Evet, lütfen” bir öneriye cevaptır."
+    },
+    {
+     "yaz": "Tell her I called = aradığımı söyleyin",
+     "balon": "Bu, bırakılan mesajın kendisi."
+    },
+    {
+     "yaz": "Demek ki mesaj soruldu",
+     "balon": "Boşluğun işini adlandır."
+    },
+    {
+     "yaz": "B alıyor → take a message",
+     "balon": "Telefona bakan kişi mesaj alır."
+    }
+   ],
+   "sonuc": "Can I take a message?"
+  },
+  {
+   "soru": "Ada: I’m going to visit my aunt on Sunday. / Ali: Oh, it’s cold today. I’ll close the window. Hangisi önceden planlı?",
+   "satir": [
+    {
+     "yaz": "going to visit → önceden plan",
+     "balon": "“Going to”nun altını çiz."
+    },
+    {
+     "yaz": "on Sunday → günü bile belli",
+     "balon": "Plan ayrıntısı var."
+    },
+    {
+     "yaz": "I’ll close → ’ll = will",
+     "balon": "Kısaltmayı aç."
+    },
+    {
+     "yaz": "cold today → üşüdü, o an karar verdi",
+     "balon": "Kararın nedeni şimdi oluştu."
+    }
+   ],
+   "sonuc": "Teyzeyi ziyaret planlı, pencereyi kapatmak anlık karar."
+  }
+ ],
+ "sorular": [
+  {
+   "id": "phone-01",
+   "rol": "yoklama",
+   "basamak": 1,
+   "metin": "Caller: Hello! May I speak to Mr. Aydın, please?\nSecretary: -⁠-⁠-⁠- I’ll see if he is in his office.",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "Goodbye. Have a nice day.",
+    "Hold on a minute, please.",
+    "I’m calling to ask a question.",
+    "He called you yesterday."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Konuşma yeni başlıyor; veda edilmez.",
+    null,
+    "Bunu arayan söyler, telefona bakan sekreter değil.",
+    "Dünden söz ediyor; sekreterin şimdi bakacak olmasıyla ilgisi yok."
+   ],
+   "ipucu": [
+    "Sekreter “Ofisinde mi diye bakayım” diyor. Bu sırada arayan ne yapmalı?",
+    "“Hold on” hatta beklemek demek."
+   ],
+   "cozum": [
+    "Arayan Aydın Bey’le görüşmek istiyor.",
+    "Sekreter bakacak, arayan bekleyecek.",
+    "“Hold on a minute, please.”: Bir dakika bekleyin, lütfen."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "phone-02",
+   "rol": "yoklama",
+   "basamak": 1,
+   "metin": "The phone is ringing and I’m in the kitchen. Can you -⁠-⁠-⁠- it -⁠-⁠-⁠-?",
+   "kok": "Which of the following completes the sentence?",
+   "sik": [
+    "hang / up",
+    "call / back",
+    "write / down",
+    "pick / up"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "“Hang up” telefonu kapatmak demek; telefon çalıyor, açılması isteniyor.",
+    "“Call back” geri aramak demek; telefon şu anda çalıyor.",
+    "“Write down” not almak demek; çalan telefon için söylenmez.",
+    null
+   ],
+   "ipucu": [
+    "“The phone is ringing”: telefon çalıyor.",
+    "Konuşan mutfakta, telefona ulaşamıyor. Ne istiyor?"
+   ],
+   "cozum": [
+    "Telefon çalıyor, açılması gerekiyor.",
+    "Telefonu açmak: “pick up”.",
+    "“Can you pick it up?”: Açar mısın?"
+   ],
+   "sure": 40
+  },
+  {
+   "id": "phone-03",
+   "rol": "yoklama",
+   "basamak": 2,
+   "metin": "Defne: I can’t find my pencil case. I need a pen!\nAhmet: Don’t worry. -⁠-⁠-⁠- you mine.",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "I’ll give",
+    "I gave",
+    "I won’t give",
+    "I’m giving up"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "“Gave” geçmiş zaman: verdim. Ahmet şimdi vermeye karar veriyor.",
+    "“Won’t” olumsuz: vermeyeceğim. “Don’t worry” ile çelişir.",
+    "“Give up” vazgeçmek demek; anlam bozulur."
+   ],
+   "ipucu": [
+    "Ahmet bu kararı ne zaman verdi? Tam konuşma anında.",
+    "O anda verilen karar için “will” kullanılır."
+   ],
+   "cozum": [
+    "Defne kalem bulamıyor.",
+    "Ahmet o anda yardım etmeye karar veriyor.",
+    "Anlık karar: “I’ll give you mine.” (Benimkini vereyim.)"
+   ],
+   "sure": 50
+  },
+  {
+   "id": "phone-04",
+   "rol": "yoklama",
+   "basamak": 3,
+   "metin": "Secretary: Good morning, Bright Dental Clinic. How can I help you?\nMr. Tan: Good morning. This is Orhan Tan. Can I speak to Dr. Işık?\nSecretary: I’m afraid she’s with a patient at the moment. Would you like to leave a message?\nMr. Tan: Yes, please. I have an appointment at 10 a.m. on Tuesday, but I can’t come because I have a meeting. Can I come on Wednesday at the same time?\nSecretary: OK, Mr. Tan. I’ll tell her and call you back.",
+   "kok": "Why does Mr. Tan call the clinic?",
+   "sik": [
+    "To make his first appointment",
+    "To cancel a meeting with his boss",
+    "To change the day of his appointment",
+    "To invite Dr. Işık to a meeting"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Randevusu zaten var: “I have an appointment”.",
+    "Toplantı randevuya engel; iptal ettiği toplantı değil.",
+    null,
+    "Doktoru toplantıya çağırdığı söylenmiyor."
+   ],
+   "ipucu": [
+    "“Appointment” randevu demek. Hangi gündü, hangi gün istiyor?",
+    "“Can I come on Wednesday at the same time?” saat aynı, ne değişiyor?"
+   ],
+   "cozum": [
+    "Randevu: salı, saat 10.",
+    "Salı günü toplantısı var.",
+    "Çarşamba aynı saatte gelmek istiyor.",
+    "Yani randevunun gününü değiştirmek için arıyor."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "phone-05",
+   "rol": "yoklama",
+   "basamak": 4,
+   "metin": "Read the conversation. The sentences are __NOT__ in the correct order.\nI. This is Efe Kara. I’m his classmate.\nII. Good evening. Can I speak to Bora, please?\nIII. OK, Efe. Hang on, I’ll get him.\nIV. Who’s calling, please?",
+   "kok": "Which is the correct order?",
+   "sik": [
+    "II - I - IV - III",
+    "IV - II - I - III",
+    "II - IV - III - I",
+    "II - IV - I - III"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "“Who’s calling?” kimsiniz demek; ad söylendikten sonra sorulmaz.",
+    "Kim olduğunun hemen ardından ad gelir; araya istek girmez.",
+    "“OK, Efe” diyebilmek için önce adını öğrenmesi gerekir.",
+    null
+   ],
+   "ipucu": [
+    "Selam ve isteğin olduğu cümleyi başa koy.",
+    "“Who’s calling, please?” sorusunun cevabı hangi cümle?"
+   ],
+   "cozum": [
+    "II: selam ve istek, Bora ile görüşmek.",
+    "IV: kim arıyor sorusu.",
+    "I: kendini tanıtma.",
+    "III: “OK, Efe” diyerek Bora’yı çağırmaya gidiyor."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "phone-06",
+   "rol": "calis",
+   "basamak": 1,
+   "metin": "Aslı: Hello! -⁠-⁠-⁠- Aslı. Is Ceren there?\nCeren’s dad: Hi, Aslı! Yes, she is. I’ll get her.",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "She is",
+    "This is",
+    "I have",
+    "Who is"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "“She” o demek; Aslı kendisinden söz ediyor.",
+    null,
+    "“I have” bende var demek; ad söylemek için kullanılmaz.",
+    "Soru sorar; Aslı ise kendini tanıtıyor."
+   ],
+   "ipucu": [
+    "Aslı telefonda adını söylüyor.",
+    "Telefonda “Ben …” demek için “This is …” kullanılır."
+   ],
+   "cozum": [
+    "Aslı kendini tanıtıyor.",
+    "Telefonda tanıtma kalıbı: “This is Aslı.”",
+    "Karşı taraf “Hi, Aslı!” diyor; adını duymuş."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "phone-07",
+   "rol": "calis",
+   "basamak": 1,
+   "metin": "Clerk: I’m sorry, Ms. Kılıç is not available now. Would you like to leave a message?\nCaller: -⁠-⁠-⁠- Please tell her that the books are ready.",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "No, thanks.",
+    "You’re welcome.",
+    "Yes, please.",
+    "Speaking."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Sonraki cümlede mesajını söylüyor; demek ki bırakmak istiyor.",
+    "“Rica ederim” demek; ortada teşekkür yok.",
+    null,
+    "“Benim, buyurun” demek; aranan kişi telefondaysa söylenir."
+   ],
+   "ipucu": [
+    "“Leave a message” mesaj bırakmak demek.",
+    "Arayan “ona kitapların hazır olduğunu söyleyin” diyor. Mesaj bırakıyor mu?"
+   ],
+   "cozum": [
+    "Soru: Mesaj bırakmak ister misiniz?",
+    "Arayan ardından mesajını söylüyor.",
+    "Cevap: “Yes, please.” (Evet, lütfen.)"
+   ],
+   "sure": 40
+  },
+  {
+   "id": "phone-08",
+   "rol": "calis",
+   "basamak": 1,
+   "metin": "I can’t call Tuna now. His line is -⁠-⁠-⁠-. He is talking to another person.",
+   "kok": "Which of the following completes the sentence?",
+   "sik": [
+    "busy",
+    "free",
+    "ready",
+    "quiet"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "“Free” boş demek; Tuna ise başkasıyla konuşuyor.",
+    "“Ready” hazır demek; hat için söylenmez.",
+    "“Quiet” sessiz demek; hattın durumunu anlatmaz."
+   ],
+   "ipucu": [
+    "“Line” burada telefon hattı demek.",
+    "Tuna başkasıyla konuşuyor. Hat nasıl olur?"
+   ],
+   "cozum": [
+    "“He is talking to another person”: başkasıyla konuşuyor.",
+    "Hat meşgul.",
+    "“The line is busy.” Aynı anlamda “engaged” de kullanılır."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "phone-09",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "Caller: Is Ms. Güneş in the office?\nSecretary: I’m afraid she isn’t. She will be back at three.\nCaller: OK. -⁠-⁠-⁠-",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "She is on another line.",
+    "Nice to meet you, Ms. Güneş.",
+    "I’ll call back later.",
+    "I’ll put you through."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Bunu sekreter söyler; ayrıca kişi ofiste yok.",
+    "Güneş Hanım telefonda değil; onunla konuşmuyor.",
+    null,
+    "“Sizi bağlıyorum” demek; bunu sekreter söyler."
+   ],
+   "ipucu": [
+    "Aranan kişi yok, üçte dönecek. Arayan ne yapabilir?",
+    "“Later” daha sonra demek."
+   ],
+   "cozum": [
+    "Güneş Hanım üçte dönecek.",
+    "Arayan sonra yeniden arayabilir.",
+    "“I’ll call back later.”: Sonra yeniden ararım."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "phone-10",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "Selin: What are your plans for the weekend?\nKoray: -⁠-⁠-⁠- I bought the bus tickets last week.",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "I’m going to visit my uncle in Bursa.",
+    "I visited my uncle in Bursa.",
+    "I don’t have any plans yet.",
+    "I usually visit my uncle."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "“Visited” geçmiş zaman; soru ise hafta sonu planını soruyor.",
+    "Biletler alınmış; demek ki planı var.",
+    "Alışkanlık bildirir; belirli bir hafta sonunun planı değil."
+   ],
+   "ipucu": [
+    "Biletler geçen hafta alınmış. Karar yeni mi, önceden mi verilmiş?",
+    "Önceden verilen kararlar için “be going to” kullanılır."
+   ],
+   "cozum": [
+    "Soru hafta sonunun planını soruyor.",
+    "Bilet geçen hafta alınmış: önceden planlanmış.",
+    "Plan bildiren kalıp: “I’m going to visit…”"
+   ],
+   "sure": 50
+  },
+  {
+   "id": "phone-11",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "Ozan: I can’t hear you very well. The line is terrible!\nEla: -⁠-⁠-⁠-",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "I heard you very well yesterday.",
+    "I’ll listen to music now.",
+    "I don’t like your phone number.",
+    "I’ll hang up and call you again."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Dünden söz ediyor; şu anki soruna çözüm değil.",
+    "Hattın kötü olmasıyla ilgisi yok.",
+    "Sorun numara değil, ses.",
+    null
+   ],
+   "ipucu": [
+    "Hat kötü, ses gelmiyor. Ne yapılabilir?",
+    "“Hang up” kapatmak, “call again” yeniden aramak demek."
+   ],
+   "cozum": [
+    "Sorun: ses iyi gelmiyor.",
+    "Mantıklı çözüm: kapatıp yeniden aramak.",
+    "“I’ll hang up and call you again.”"
+   ],
+   "sure": 50
+  },
+  {
+   "id": "phone-12",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Mr. Demir isn’t at his desk, so his secretary writes a short note with the caller’s name, phone number and message.",
+   "kok": "What does the secretary do?",
+   "sik": [
+    "She leaves a message.",
+    "She takes a message.",
+    "She puts the caller through.",
+    "She hangs up on the caller."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Mesajı bırakan arayandır; sekreter ise alıyor.",
+    null,
+    "“Put through” hattı bağlamak demek; Demir Bey yerinde yok.",
+    "“Hang up” telefonu kapatmak demek; sekreter not alıyor."
+   ],
+   "ipucu": [
+    "Mesajı bırakan ile alan aynı kişi mi?",
+    "“Leave” bırakmak, “take” almak demek."
+   ],
+   "cozum": [
+    "Arayan mesaj bırakır: “leave a message”.",
+    "Telefona bakan mesajı alır: “take a message”.",
+    "Sekreter not yazıyor, yani mesajı alıyor."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "phone-13",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Look at the phone memo.",
+   "kok": "Which of the following is correct according to the memo?",
+   "sekil": "<svg viewBox='0 0 320 213'><rect class='c-cizgi' x='6' y='6' width='308' height='201' rx='8'/><rect class='c-dolu2' x='6' y='6' width='308' height='36' rx='8'/><text class='c-yazi' x='160' y='30' font-size='16' text-anchor='middle'>PHONE MEMO</text><text class='c-yazi' x='160' y='68' font-size='14' text-anchor='middle'>To: Ms. Er</text><text class='c-yazi' x='160' y='93' font-size='14' text-anchor='middle'>From: Cem Usta (car repair shop)</text><text class='c-yazi' x='160' y='118' font-size='14' text-anchor='middle'>Time: 2.15 p.m.</text><text class='c-yazi' x='160' y='143' font-size='14' text-anchor='middle'>Message: Your car is ready. Please call</text><text class='c-yazi' x='160' y='163' font-size='14' text-anchor='middle'>him before 6 p.m.</text><text class='c-yazi' x='160' y='188' font-size='14' text-anchor='middle'>Taken by: Derya</text></svg>",
+   "sik": [
+    "Ms. Er should call Cem Usta before six.",
+    "Cem Usta will call again tomorrow.",
+    "Cem Usta took the message.",
+    "Ms. Er’s car isn’t ready yet."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Notta kendisi arayacağını söylemiyor; aranmasını istiyor.",
+    "Mesajı alan (Taken by) Derya; Cem Usta arayan kişi.",
+    "Notta “Your car is ready” yazıyor: araban hazır."
+   ],
+   "ipucu": [
+    "To: kime, From: kimden, Taken by: kim almış.",
+    "“Please call him before 6 p.m.”: kim kimi arayacak?"
+   ],
+   "cozum": [
+    "To: Ms. Er. Not ona yazılmış.",
+    "From: Cem Usta. O aramış.",
+    "“Please call him before 6 p.m.”: Er Hanım, Cem Usta’yı 6’dan önce aramalı."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "phone-14",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Yağız: Hello, Nil! Are you free tomorrow afternoon?\nNil: Hi! No, I’m going to the dentist at two. Why?\nYağız: I have two tickets for the puppet show at five.\nNil: Oh, I’ll be free by then! Where shall we meet?\nYağız: In front of the theatre at half past four.\nNil: Great. It’s going to be cold, so I’ll bring some hot tea.",
+   "kok": "Which of the following is a decision Nil makes __during__ the conversation?",
+   "sik": [
+    "To go to the dentist",
+    "To buy two tickets",
+    "To bring some hot tea",
+    "To cancel the puppet show"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "“I’m going to the dentist at two” önceden yapılmış bir plandır.",
+    "Biletler Yağız’da ve zaten alınmış.",
+    null,
+    "Gösteriyi iptal etmiyor; “Great” diyerek kabul ediyor."
+   ],
+   "ipucu": [
+    "“During the conversation”: konuşma sırasında. Anlık karar hangi kalıpla söylenir?",
+    "“I’ll” ile başlayan ve bir iş yapmaya karar verdiği cümleyi bul."
+   ],
+   "cozum": [
+    "Dişçi: “I’m going to”, önceden planlı.",
+    "Biletler: Yağız’ın elinde.",
+    "Çay: “I’ll bring some hot tea”, konuşurken karar veriyor.",
+    "Anlık karar “will” ile söylenir."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "phone-15",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Hi, Grandma! It’s Kerem. You aren’t answering your phone, so I’m leaving a voice message. Our train is late, so we won’t be there at six. We’re going to arrive at about half past seven. Please don’t wait for us for dinner; we’ll eat something on the train. Can you ask Grandpa to meet us at the station? See you soon!",
+   "kok": "What does Kerem want his grandmother to do?",
+   "sik": [
+    "To wait for them for dinner",
+    "To ask Grandpa to come to the station",
+    "To call him at half past seven",
+    "To buy the train tickets"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "“Please don’t wait for us” diyor: beklemeyin.",
+    null,
+    "7.30 varış saati; aranmak istemiyor.",
+    "Biletten söz edilmiyor; zaten trendeler."
+   ],
+   "ipucu": [
+    "Kerem’in isteği soru biçiminde: “Can you…?”",
+    "“Meet us at the station”: bizi istasyonda karşılamak. Kim karşılayacak?"
+   ],
+   "cozum": [
+    "Tren gecikiyor, 7.30’da varacaklar.",
+    "Yemek için beklenmesini istemiyor.",
+    "İsteği: “Can you ask Grandpa to meet us at the station?”",
+    "Büyükannenin işi, dedeye bunu söylemek."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "phone-16",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Receptionist: Star Hotel, good afternoon.\nMs. Polat: Hello. I’d like to speak to the manager, please.\nReceptionist: -⁠-⁠-⁠- (1)\nMs. Polat: Sevgi Polat. I stayed at your hotel last week.\nReceptionist: One moment, please… I’m sorry, his line is engaged. -⁠-⁠-⁠- (2)\nMs. Polat: Yes, please. I think I left my blue bag in room 204. Could he call me back?\nReceptionist: Of course. -⁠-⁠-⁠- (3)\nMs. Polat: It’s 0500 000 00 00.",
+   "kok": "Which question does __NOT__ complete any of the blanks?",
+   "sik": [
+    "Who is calling, please?",
+    "Would you like to leave a message?",
+    "Can I have your phone number?",
+    "How long did you stay at the hotel?"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Birinci boşluğa uyar; ardından Sevgi Hanım adını söylüyor.",
+    "İkinci boşluğa uyar; cevabı “Yes, please” ve mesaj.",
+    "Üçüncü boşluğa uyar; cevabı numara.",
+    null
+   ],
+   "ipucu": [
+    "Her boşluktan sonraki cevabı oku: ad, evet lütfen, numara.",
+    "Üç cevaba birer soru yerleştir. Süre bildiren bir cevap var mı?"
+   ],
+   "cozum": [
+    "1: cevap ad, “Who is calling, please?”",
+    "2: cevap “Yes, please” ve mesaj, “Would you like to leave a message?”",
+    "3: cevap numara, “Can I have your phone number?”",
+    "“How long” süre sorar; konuşmada süre cevabı yok."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "phone-17",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Four people left messages for Mr. Sezer. He has a free hour today, between 1 p.m. and 2 p.m., and he wants to call one person in this hour.",
+   "kok": "Who can he call between 1 p.m. and 2 p.m. today?",
+   "sekil": "<svg viewBox='0 0 320 178'><rect class='c-dolu' x='7' y='5' width='76' height='30' rx='0'/><text class='c-yazi' x='45' y='25' font-size='13' text-anchor='middle'>Caller</text><rect class='c-dolu' x='83' y='5' width='230' height='30' rx='0'/><text class='c-yazi' x='198' y='25' font-size='13' text-anchor='middle'>Message</text><rect class='c-cizgi' x='7' y='35' width='76' height='30' rx='0'/><text class='c-yazi' x='45' y='55' font-size='13' text-anchor='middle'>Hakan</text><rect class='c-cizgi' x='83' y='35' width='230' height='30' rx='0'/><text class='c-yazi' x='198' y='55' font-size='13' text-anchor='middle'>Call me today after 3 p.m.</text><rect class='c-cizgi' x='7' y='65' width='76' height='48' rx='0'/><text class='c-yazi' x='45' y='94' font-size='13' text-anchor='middle'>Melike</text><rect class='c-cizgi' x='83' y='65' width='230' height='48' rx='0'/><text class='c-yazi' x='198' y='85' font-size='13' text-anchor='middle'>Call me today, any time until</text><text class='c-yazi' x='198' y='103' font-size='13' text-anchor='middle'>4 p.m.</text><rect class='c-cizgi' x='7' y='113' width='76' height='30' rx='0'/><text class='c-yazi' x='45' y='133' font-size='13' text-anchor='middle'>Olga</text><rect class='c-cizgi' x='83' y='113' width='230' height='30' rx='0'/><text class='c-yazi' x='198' y='133' font-size='13' text-anchor='middle'>Call me tomorrow morning.</text><rect class='c-cizgi' x='7' y='143' width='76' height='30' rx='0'/><text class='c-yazi' x='45' y='163' font-size='13' text-anchor='middle'>Sinan</text><rect class='c-cizgi' x='83' y='143' width='230' height='30' rx='0'/><text class='c-yazi' x='198' y='163' font-size='13' text-anchor='middle'>Call me today before 12.</text></svg>",
+   "sik": [
+    "Hakan",
+    "Olga",
+    "Melike",
+    "Sinan"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "“After 3 p.m.” 3’ten sonra demek; o saat uymaz.",
+    "Yarın sabah aranmak istiyor; bugün değil.",
+    null,
+    "Bugün öğleden önce müsait: “before 12”; saat geçmiş oluyor."
+   ],
+   "ipucu": [
+    "Boş saat 1 ile 2 arası ve bugün. Her satırda önce güne, sonra saate bak.",
+    "“Before” önce, “after” sonra, “any time” istediği saatte demek."
+   ],
+   "cozum": [
+    "Hakan: 3’ten sonra, olmaz.",
+    "Olga: yarın, olmaz.",
+    "Sinan: 12’den önce, olmaz.",
+    "Melike: bugün 4’e kadar istediği saatte; 1-2 arası uyar."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "phone-18",
+   "rol": "kanit7",
+   "basamak": 2,
+   "metin": "Kaan: Mum, it’s raining and I don’t have an umbrella.\nMum: Wait at school. -⁠-⁠-⁠-",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "I’ll pick you up in ten minutes.",
+    "I picked you up yesterday.",
+    "You will buy an umbrella last week.",
+    "I never listen to the radio."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Dünü anlatıyor; yağmur şimdi yağıyor.",
+    "“Last week” geçmiş, “will” gelecek; ikisi birlikte olmaz.",
+    "Alışkanlık bildirir ve konuyla ilgisi yok."
+   ],
+   "ipucu": [
+    "Anne “okulda bekle” diyor. Neden bekletiyor?",
+    "“Pick somebody up” birini gidip almak demek."
+   ],
+   "cozum": [
+    "Kaan’ın şemsiyesi yok.",
+    "Anne o anda karar veriyor: anlık karar “will” ister.",
+    "“I’ll pick you up in ten minutes.”: On dakikaya seni alırım."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "phone-19",
+   "rol": "kanit7",
+   "basamak": 2,
+   "metin": "Derya: Could you -⁠-⁠-⁠- me -⁠-⁠-⁠- to the sales department, please?\nOperator: Certainly. One moment.",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "hang / up",
+    "put / through",
+    "look / after",
+    "write / down"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Kapatmak demek; Derya ise bir bölüme bağlanmak istiyor.",
+    null,
+    "“Look after” bakmak, ilgilenmek demek.",
+    "“Write down” not almak demek; “to the sales department” ile uymaz."
+   ],
+   "ipucu": [
+    "Derya satış bölümüyle görüşmek istiyor. Operatör ne yapar?",
+    "Hattı bağlamak anlamındaki ikili eylemi ara."
+   ],
+   "cozum": [
+    "“To the sales department”: satış bölümüne.",
+    "Hattı bir yere bağlamak: “put through”.",
+    "“Could you put me through…?”: Beni bağlar mısınız?"
+   ],
+   "sure": 50
+  },
+  {
+   "id": "phone-20",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Clerk: Green Bookshop, hello!\nTimur: Hi. I ordered a book ten days ago, but it isn’t here yet.\nClerk: I’m sorry about that. What’s the title of the book?\nTimur: “Night Sky”.\nClerk: Let me check… The post office sent it back because the address was wrong.\nTimur: Oh, really? I’ll give you the correct address now.\nClerk: Thanks. We’ll send it again this afternoon.",
+   "kok": "Why didn’t Timur get his book?",
+   "sik": [
+    "Because the shop didn’t have the book",
+    "Because he forgot to order it",
+    "Because the post office was closed",
+    "Because the address was wrong"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Kitap gönderilmiş; stokta olmadığı söylenmiyor.",
+    "“I ordered a book ten days ago” diyor: sipariş vermiş.",
+    "Postane kitabı geri göndermiş; kapalı olduğu söylenmiyor.",
+    null
+   ],
+   "ipucu": [
+    "“Because” sözcüğünü konuşmada bul.",
+    "“Sent it back”: geri gönderdi. Neden?"
+   ],
+   "cozum": [
+    "Timur kitabı on gün önce sipariş etmiş.",
+    "“The post office sent it back because the address was wrong.”",
+    "Neden: adres yanlış."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "phone-21",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Lately I have stopped calling my friends. I only send them short messages. Last Friday my phone was broken, so I used our old home phone and called my friend Rıza. We talked for forty minutes! He told me a funny story and I heard him laugh. In a message, he writes “ha ha”, but that is not the same. I’m going to call one friend every Friday from now on.",
+   "kok": "What did the writer understand last Friday?",
+   "sik": [
+    "Old phones work better than new ones.",
+    "Short messages are the best way to talk.",
+    "Hearing a friend’s voice is better than reading messages.",
+    "Funny stories shouldn’t be told on the phone."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Eski telefonu kullanmış ama telefonları karşılaştırmıyor.",
+    "Tersini söylüyor: “that is not the same”.",
+    null,
+    "Komik öykü hoşuna gitmiş; böyle bir yargı yok."
+   ],
+   "ipucu": [
+    "“That is not the same” ne ile neyi karşılaştırıyor?",
+    "“I heard him laugh”: güldüğünü duydum. Mesajda bu var mı?"
+   ],
+   "cozum": [
+    "Eskiden yalnız mesaj atıyormuş.",
+    "Telefonda arkadaşının gülüşünü duymuş.",
+    "Mesajdaki “ha ha” aynı değil diyor.",
+    "Bundan sonra arayacak: sesi duymak daha iyi."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "phone-22",
+   "rol": "kanit7",
+   "basamak": 4,
+   "metin": "Operator: Hello, Blue Lake Hospital.\nMr. Avcı: Hello. Could you put me through to Nurse Sibel, please?\nOperator: She doesn’t work on Mondays. Can I take a message?\nMr. Avcı: Yes. My name is Tahir Avcı. My mother left her glasses there on Saturday. I’m going to come and get them on Wednesday.\nOperator: What time are you going to come?\nMr. Avcı: At about eleven.\nOperator: OK. I’ll write it down and give the note to her tomorrow.",
+   "kok": "Which note does the operator write?",
+   "sik": [
+    "Mr. Avcı will bring his mother’s glasses on Saturday at 11.",
+    "Mr. Avcı will come on Wednesday at 11 to get his mother’s glasses.",
+    "Mr. Avcı’s mother will come on Wednesday at 11 to see you.",
+    "Mr. Avcı lost his glasses and will call you on Monday."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Cumartesi gözlüğün unutulduğu gün; getirmek değil almak için gelecek.",
+    null,
+    "Gelecek olan annesi değil, kendisi.",
+    "Gözlük annesinin; arama gününden söz edilmiyor."
+   ],
+   "ipucu": [
+    "Konuşmada üç gün geçiyor: Monday, Saturday, Wednesday. Her birinin yanına ne olduğunu yaz.",
+    "Kim gelecek, ne zaman, ne için?"
+   ],
+   "cozum": [
+    "Monday: hemşirenin çalışmadığı gün.",
+    "Saturday: annenin gözlüğü unuttuğu gün.",
+    "Wednesday, 11: Tahir Bey’in geleceği zaman.",
+    "Amaç: annesinin gözlüğünü almak."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "phone-23",
+   "rol": "kanit21",
+   "basamak": 2,
+   "metin": "Buse: Did you call the restaurant?\nMete: Oh no, I forgot! -⁠-⁠-⁠- it right now.",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "I did",
+    "I’m not going to do",
+    "I was doing",
+    "I’ll do"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "“Did” yaptım demek; oysa unutmuş.",
+    "Yapmayacağım demek; “right now” ile uyuşmaz.",
+    "“Yapıyordum” demek; unutan kişi böyle demez.",
+    null
+   ],
+   "ipucu": [
+    "“I forgot”: unuttum. Aramış mı?",
+    "“Right now” hemen şimdi demek; karar o anda veriliyor."
+   ],
+   "cozum": [
+    "Mete aramayı unutmuş.",
+    "Hatırlayınca o anda karar veriyor.",
+    "Anlık karar: “I’ll do it right now.”"
+   ],
+   "sure": 50
+  },
+  {
+   "id": "phone-24",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Dear Diary,\nMy grandfather got his first smartphone yesterday. This evening he called me five times! First, he said, “Where is the button to hang up?” Then he called me by mistake twice. The fourth time, he wanted to learn how to send a photo. The last call was the best: “Now I can see your face! I’ll call you every evening.” I’m going to visit him on Sunday and teach him everything step by step.\nEsma",
+   "kok": "What is Esma’s plan for Sunday?",
+   "sik": [
+    "To show her grandfather how to use his phone",
+    "To buy her grandfather a smartphone",
+    "To send her grandfather some photos",
+    "To call her grandfather every evening"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Telefonu dün almış; yeniden alınmayacak.",
+    "Fotoğraf göndermeyi öğrenmek isteyen dedesi.",
+    "Her akşam arayacağını söyleyen dede, Esma değil."
+   ],
+   "ipucu": [
+    "Metinde “Sunday” geçen cümleyi bul.",
+    "“Teach him step by step”: ona adım adım öğretmek."
+   ],
+   "cozum": [
+    "“I’m going to visit him on Sunday”: pazar onu ziyaret edecek.",
+    "“And teach him everything step by step”: her şeyi öğretecek.",
+    "Yani telefonu kullanmayı gösterecek."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "phone-25",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Look at Ferhat’s plans for next week.\nHis friend Onur calls him: “Hi, Ferhat! Would you like to go climbing one afternoon next week?”",
+   "kok": "Which is the best answer for Ferhat?",
+   "sekil": "<svg viewBox='0 0 320 178'><rect class='c-dolu' x='5' y='5' width='96' height='30' rx='0'/><text class='c-yazi' x='53' y='25' font-size='13' text-anchor='middle'>Day</text><rect class='c-dolu' x='101' y='5' width='104' height='30' rx='0'/><text class='c-yazi' x='153' y='25' font-size='13' text-anchor='middle'>morning</text><rect class='c-dolu' x='205' y='5' width='110' height='30' rx='0'/><text class='c-yazi' x='260' y='25' font-size='13' text-anchor='middle'>afternoon</text><rect class='c-cizgi' x='5' y='35' width='96' height='30' rx='0'/><text class='c-yazi' x='53' y='55' font-size='13' text-anchor='middle'>Monday</text><rect class='c-cizgi' x='101' y='35' width='104' height='30' rx='0'/><text class='c-yazi' x='153' y='55' font-size='13' text-anchor='middle'>free</text><rect class='c-cizgi' x='205' y='35' width='110' height='30' rx='0'/><text class='c-yazi' x='260' y='55' font-size='13' text-anchor='middle'>maths course</text><rect class='c-cizgi' x='5' y='65' width='96' height='30' rx='0'/><text class='c-yazi' x='53' y='85' font-size='13' text-anchor='middle'>Tuesday</text><rect class='c-cizgi' x='101' y='65' width='104' height='30' rx='0'/><text class='c-yazi' x='153' y='85' font-size='13' text-anchor='middle'>free</text><rect class='c-cizgi' x='205' y='65' width='110' height='30' rx='0'/><text class='c-yazi' x='260' y='85' font-size='13' text-anchor='middle'>dentist</text><rect class='c-cizgi' x='5' y='95' width='96' height='30' rx='0'/><text class='c-yazi' x='53' y='115' font-size='13' text-anchor='middle'>Wednesday</text><rect class='c-cizgi' x='101' y='95' width='104' height='30' rx='0'/><text class='c-yazi' x='153' y='115' font-size='13' text-anchor='middle'>free</text><rect class='c-cizgi' x='205' y='95' width='110' height='30' rx='0'/><text class='c-yazi' x='260' y='115' font-size='13' text-anchor='middle'>help my uncle</text><rect class='c-cizgi' x='5' y='125' width='96' height='48' rx='0'/><text class='c-yazi' x='53' y='154' font-size='13' text-anchor='middle'>Thursday</text><rect class='c-cizgi' x='101' y='125' width='104' height='48' rx='0'/><text class='c-yazi' x='153' y='145' font-size='13' text-anchor='middle'>football</text><text class='c-yazi' x='153' y='163' font-size='13' text-anchor='middle'>match</text><rect class='c-cizgi' x='205' y='125' width='110' height='48' rx='0'/><text class='c-yazi' x='260' y='154' font-size='13' text-anchor='middle'>free</text></svg>",
+   "sik": [
+    "I can come on Monday afternoon.",
+    "Let’s go on Tuesday afternoon.",
+    "I’m free on Thursday afternoon. Shall we go then?",
+    "Wednesday afternoon is the only free time I have."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Pazartesi öğleden sonra matematik kursu var.",
+    "Salı öğleden sonra dişçide.",
+    null,
+    "Çarşamba öğleden sonra amcasına yardım edecek."
+   ],
+   "ipucu": [
+    "Onur öğleden sonra (afternoon) gitmek istiyor. Yalnız “afternoon” sütununa bak.",
+    "“Free” boş demek. Hangi gün öğleden sonra boş?"
+   ],
+   "cozum": [
+    "Monday afternoon: matematik kursu.",
+    "Tuesday afternoon: dişçi.",
+    "Wednesday afternoon: amcaya yardım.",
+    "Thursday afternoon: boş. Uygun cevap perşembe."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "phone-26",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Secretary: Mr. Koç’s office. How can I help you?\nMs. Bal: Hello, this is Nermin Bal from City Travel. Could I speak to Mr. Koç?\nSecretary: I’m afraid he’s in a meeting. It will finish at noon.\nMs. Bal: I see. I’m going to be on a plane at noon, so I can’t call him then.\nSecretary: Would you like him to call you back?\nMs. Bal: Yes, but not before 5 p.m. My plane lands at four.\nSecretary: All right. He’ll call you this evening.\nMs. Bal: Thank you. Goodbye.",
+   "kok": "Which of the following is correct according to the conversation?",
+   "sik": [
+    "Ms. Bal will call Mr. Koç at noon.",
+    "Ms. Bal’s plane will land after Mr. Koç’s meeting finishes.",
+    "Mr. Koç is on a plane at the moment.",
+    "Ms. Bal doesn’t want Mr. Koç to call her."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Öğlen uçakta olacağı için arayamayacağını söylüyor.",
+    null,
+    "Koç Bey toplantıda; uçakta olacak kişi Nermin Hanım.",
+    "“Yes, but not before 5 p.m.” diyor: 5’ten sonra aranmak istiyor."
+   ],
+   "ipucu": [
+    "Saatleri sıraya diz: noon (öğlen 12), 4 p.m., 5 p.m. Her birinin yanına olayı yaz.",
+    "“Land” iniş yapmak demek."
+   ],
+   "cozum": [
+    "Toplantı öğlen 12’de bitiyor.",
+    "Uçak saat 4’te iniyor.",
+    "5’ten sonra aranabilir.",
+    "4, 12’den sonra: uçak, toplantı bittikten sonra iniyor."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "phone-27",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Agent: Quick Fix Computers. Can I help you?\nDoğan: Hello. My laptop doesn’t turn on.\nAgent: When did you buy it?\nDoğan: Two months ago.\nAgent: OK. Did you check the battery?\nDoğan: Yes, it’s fine. I tried another one, too.\nAgent: Then we need to look at it. We can send somebody to your house, or you can bring it here.\nDoğan: I live near your shop, so -⁠-⁠-⁠-.\nAgent: Great. We’re open until seven.",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "I’ll bring it to you this afternoon",
+    "please send somebody to my house",
+    "I’ll buy a new battery first",
+    "I bought it from your shop yesterday"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Dükkâna yakın oturuyor ve görevli “yediye kadar açığız” diyor; getirecek.",
+    "Pil sağlam; başka pil de denemiş.",
+    "İki ay önce almış; dün değil."
+   ],
+   "ipucu": [
+    "Boşluktan önce “I live near your shop, so…” (dükkânınıza yakın oturuyorum, bu yüzden…).",
+    "Boşluktan sonra “We’re open until seven” diyor. Bunu kime söyler: gelecek olana mı, bekleyene mi?"
+   ],
+   "cozum": [
+    "İki seçenek var: eve biri gelsin ya da o getirsin.",
+    "Dükkâna yakın oturuyor: getirmek uygun.",
+    "“We’re open until seven”: gelecek kişiye söylenir.",
+    "“I’ll bring it to you this afternoon.”"
+   ],
+   "sure": 120
+  }
+ ],
+ "hata": [
+  {
+   "soru": "“Hang up, please. I’ll get Mr. Ay.” cümlesinde bir sorun var mı?",
+   "satir": [
+    "“I’ll get Mr. Ay”: Ay Bey’i çağırayım.",
+    "Öyleyse arayan kişi beklemeli.",
+    "“Hang up” bekle demek; cümle doğru."
+   ],
+   "yanlis": 2,
+   "neden": "“Hang up” telefonu kapatmak demek. Beklemek için “hang on” denir.",
+   "dogrusu": "Hang on, please. I’ll get Mr. Ay."
+  },
+  {
+   "soru": "Can: The bag is too heavy! / Ece: -⁠-⁠-⁠- you. Boşluğa ne gelir?",
+   "satir": [
+    "Çanta ağır, Ece yardım edecek.",
+    "Karar şu anda veriliyor.",
+    "Öyleyse “going to” gerekir: I’m going to help"
+   ],
+   "yanlis": 2,
+   "neden": "O anda verilen karar için “will” kullanılır; “going to” önceden verilmiş karardır.",
+   "dogrusu": "I’ll help you."
+  },
+  {
+   "soru": "“Would you like to leave a message?” sorusunu kim sorar?",
+   "satir": [
+    "“Leave a message”: mesaj bırakmak.",
+    "Mesajı arayan kişi bırakır.",
+    "Demek ki soruyu da arayan sorar."
+   ],
+   "yanlis": 2,
+   "neden": "Mesajı bırakacak kişi arayandır ama soruyu ona, telefona bakan kişi sorar.",
+   "dogrusu": "Soruyu telefona bakan (örneğin sekreter) sorar."
+  }
+ ],
+ "soy": [
+  {
+   "cumle": [
+    {
+     "t": "Elif calls Mr. Taş at ten.",
+     "g": true
+    },
+    {
+     "t": "Mr. Taş has got a red car.",
+     "g": false
+    },
+    {
+     "t": "He is in a meeting.",
+     "g": true
+    },
+    {
+     "t": "Elif’s phone is new.",
+     "g": false
+    },
+    {
+     "t": "She leaves a message with his secretary.",
+     "g": true
+    },
+    {
+     "t": "The office has two windows.",
+     "g": false
+    }
+   ],
+   "asil": "Elif, toplantıdaki Taş Bey için sekretere mesaj bırakıyor."
+  },
+  {
+   "cumle": [
+    {
+     "t": "The phone is on the table.",
+     "g": false
+    },
+    {
+     "t": "Umut is going to meet Ela at three.",
+     "g": true
+    },
+    {
+     "t": "Umut likes tea.",
+     "g": false
+    },
+    {
+     "t": "Ela calls and says her bus is late.",
+     "g": true
+    },
+    {
+     "t": "Umut says, “I’ll wait for you.”",
+     "g": true
+    }
+   ],
+   "asil": "Buluşma planlıydı; beklemeye ise Umut o anda karar verdi."
+  }
+ ]
+}

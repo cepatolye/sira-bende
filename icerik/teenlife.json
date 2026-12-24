@@ -1,0 +1,1080 @@
+{
+ "id": "teenlife",
+ "ders": "ingilizce",
+ "ad": "Teen Life (Gençlik)",
+ "soz": "Birinin her gün ne yaptığını, neyi ne sıklıkta yaptığını, neyi sevip neyi yeğlediğini İngilizce bir metinden ve tablodan bulacaksın.",
+ "nerede": "Kendini tanıtırken, yabancı bir arkadaşına gününü anlatırken ya da bir anketi okurken işine yarar.",
+ "onkosul": [],
+ "temel": [
+  {
+   "baslik": "Kişiler",
+   "metin": "I ben, you sen/siz, he o (erkek), she o (kız), we biz, they onlar. Bir kişinin adı “he” ya da “she” gibi davranır.",
+   "ornek": "Can = he, Ela = she, Can and Ela = they"
+  },
+  {
+   "baslik": "Günler",
+   "metin": "Monday pazartesi, Tuesday salı, Wednesday çarşamba, Thursday perşembe, Friday cuma, Saturday cumartesi, Sunday pazar. “Weekday” hafta içi, “weekend” hafta sonu.",
+   "ornek": "on Mondays → pazartesileri"
+  }
+ ],
+ "hap": [
+  {
+   "baslik": "Her zaman yapılan iş",
+   "metin": "Alışkanlığı anlatırken eylem yalındır: “I read.” Kişi he, she ya da it ise eyleme -s gelir: “She reads.” Olumsuzu “don’t”, he/she/it için “doesn’t”.",
+   "ornek": "She plays chess. / He doesn’t play chess.",
+   "tuzak": "“Doesn’t”tan sonra -s yazmak: “doesn’t plays” yanlış, “doesn’t play” doğru."
+  },
+  {
+   "baslik": "Sıklık sözcükleri",
+   "metin": "always her zaman, usually genellikle, often sık sık, sometimes bazen, seldom ve rarely nadiren, never hiç. Eylemden önce, “am/is/are”dan sonra gelirler.",
+   "ornek": "I never drink cola. → Hiç kola içmem.",
+   "tuzak": "“Seldom” ile “never”ı aynı sanmak; seldom az, never sıfır demek."
+  },
+  {
+   "baslik": "Kaç kez? How often",
+   "metin": "“How often” ne sıklıkta demek. Cevap: once bir kez, twice iki kez, three times üç kez; ardından “a week” haftada, “a month” ayda.",
+   "ornek": "twice a week → haftada iki kez",
+   "tuzak": "“Twice”ı iki hafta sanmak; iki kez demektir."
+  },
+  {
+   "baslik": "Sevmek, sevmemek",
+   "metin": "Olumlu: like, love, enjoy, be fond of, be keen on, be into. Olumsuz: dislike, hate, can’t stand. Ardından gelen eylem çoğunlukla -ing alır.",
+   "ornek": "I can’t stand getting up early. → Erken kalkmaya dayanamam.",
+   "tuzak": "“Can’t stand”i ayakta duramamak sanmak."
+  },
+  {
+   "baslik": "Yeğlemek: prefer … to …",
+   "metin": "“Prefer A to B”: A’yı B’ye yeğlemek. Önce yazılan, daha çok sevilendir. “I’d rather + yalın eylem” de yeğlerim demek.",
+   "ornek": "I prefer tea to coffee. → Çayı kahveye yeğlerim.",
+   "tuzak": "“To”dan sonrakini sevilen sanmak; sevilen önce yazılır."
+  },
+  {
+   "baslik": "Düşünceni söylemek",
+   "metin": "“I think it’s …” bence. Olumlu: impressive etkileyici, terrific harika, trendy modaya uygun. Olumsuz: ridiculous gülünç, boring sıkıcı, unbearable dayanılmaz.",
+   "ornek": "I think rap is terrific. → Bence rap harika.",
+   "tuzak": "“Terrific” harika, “terrifying” korkutucu; benzer yazılırlar."
+  }
+ ],
+ "gorsel": [
+  {
+   "baslik": "Sıklık merdiveni",
+   "svg": "<svg viewBox='0 0 320 236'><rect class='c-dolu' x='8' y='6' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='23' font-size='14' text-anchor='middle'>always</text><text class='c-yazi' x='133' y='39' font-size='12' text-anchor='middle'>her zaman (7 günün 7’si)</text><rect class='c-dolu2' x='8' y='52' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='69' font-size='14' text-anchor='middle'>usually / often</text><text class='c-yazi' x='133' y='85' font-size='12' text-anchor='middle'>genellikle / sık sık</text><rect class='c-dolu3' x='8' y='98' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='115' font-size='14' text-anchor='middle'>sometimes</text><text class='c-yazi' x='133' y='131' font-size='12' text-anchor='middle'>bazen</text><rect class='c-cizgi' x='8' y='144' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='161' font-size='14' text-anchor='middle'>seldom, rarely</text><text class='c-yazi' x='133' y='177' font-size='12' text-anchor='middle'>nadiren</text><rect class='c-dolu' x='8' y='190' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='207' font-size='14' text-anchor='middle'>never</text><text class='c-yazi' x='133' y='223' font-size='12' text-anchor='middle'>hiç</text></svg>",
+   "balon": [
+    {
+     "x": 90,
+     "y": 11.0,
+     "metin": "En üst basamak: istisnası yok."
+    },
+    {
+     "x": 90,
+     "y": 30.5,
+     "metin": "Çoğu gün yapılır."
+    },
+    {
+     "x": 90,
+     "y": 50.0,
+     "metin": "Ne çok ne az."
+    },
+    {
+     "x": 90,
+     "y": 69.5,
+     "metin": "Az ama sıfır değil."
+    },
+    {
+     "x": 90,
+     "y": 89.0,
+     "metin": "Sıfır. Cümle zaten olumsuz olur."
+    }
+   ]
+  },
+  {
+   "baslik": "Sevgi ölçeği",
+   "svg": "<svg viewBox='0 0 320 190'><rect class='c-dolu' x='8' y='6' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='23' font-size='14' text-anchor='middle'>I’m crazy about it.</text><text class='c-yazi' x='133' y='39' font-size='12' text-anchor='middle'>Bayılırım.</text><rect class='c-dolu2' x='8' y='52' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='69' font-size='14' text-anchor='middle'>I’m keen on it.</text><text class='c-yazi' x='133' y='85' font-size='12' text-anchor='middle'>Meraklıyım, severim.</text><rect class='c-dolu3' x='8' y='98' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='115' font-size='14' text-anchor='middle'>I don’t mind it.</text><text class='c-yazi' x='133' y='131' font-size='12' text-anchor='middle'>Benim için fark etmez.</text><rect class='c-cizgi' x='8' y='144' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='161' font-size='14' text-anchor='middle'>I can’t stand it.</text><text class='c-yazi' x='133' y='177' font-size='12' text-anchor='middle'>Dayanamam.</text></svg>",
+   "balon": [
+    {
+     "x": 90,
+     "y": 13.7,
+     "metin": "En güçlü sevgi."
+    },
+    {
+     "x": 90,
+     "y": 37.9,
+     "metin": "Olumlu."
+    },
+    {
+     "x": 90,
+     "y": 62.1,
+     "metin": "Ne sever ne nefret eder."
+    },
+    {
+     "x": 90,
+     "y": 86.3,
+     "metin": "En güçlü sevmeme."
+    }
+   ]
+  }
+ ],
+ "kagit": [
+  {
+   "soru": "“Ela goes to the gym twice a week. She never eats fast food. She prefers cycling to running.” Ela koşmayı mı, bisikleti mi daha çok sever?",
+   "satir": [
+    {
+     "yaz": "prefers cycling to running",
+     "balon": "Soruyla ilgili cümlenin altını çiz."
+    },
+    {
+     "yaz": "prefer A to B → A daha çok sevilir",
+     "balon": "Kalıbı yanına yaz."
+    },
+    {
+     "yaz": "A = cycling (bisiklet)",
+     "balon": "“To”dan önceki sözcük."
+    },
+    {
+     "yaz": "B = running (koşu)",
+     "balon": "“To”dan sonraki sözcük."
+    }
+   ],
+   "sonuc": "Bisikleti (cycling) daha çok sever."
+  },
+  {
+   "soru": "“Can has guitar lessons on Tuesdays and Fridays.” How often does he have guitar lessons?",
+   "satir": [
+    {
+     "yaz": "How often = ne sıklıkta?",
+     "balon": "Önce soru sözcüğünü çevir."
+    },
+    {
+     "yaz": "günler: Tuesdays, Fridays → 2 gün",
+     "balon": "Günleri tek tek say."
+    },
+    {
+     "yaz": "iki kez = twice",
+     "balon": "Bir once, iki twice, üç three times."
+    },
+    {
+     "yaz": "haftada = a week",
+     "balon": "Günler her hafta yineleniyor."
+    }
+   ],
+   "sonuc": "Twice a week."
+  }
+ ],
+ "sorular": [
+  {
+   "id": "teenlife-01",
+   "rol": "yoklama",
+   "basamak": 1,
+   "metin": "Ece: What do you usually do after school?\nKaya: -⁠-⁠-⁠-",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "I did my homework yesterday.",
+    "I usually do my homework.",
+    "I am a student.",
+    "At three o’clock."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Bu dünü anlatıyor. Soru ise her zaman yapılanı soruyor.",
+    null,
+    "Ne olduğunu söylüyor, ne yaptığını değil.",
+    "Saat, “What time” sorusunun cevabıdır."
+   ],
+   "ipucu": [
+    "“Usually” genellikle demek. Ne yaptığı soruluyor.",
+    "Cevapta da “usually” olabilir ve bir iş anlatılır."
+   ],
+   "cozum": [
+    "Soru: Okuldan sonra genellikle ne yaparsın?",
+    "Cevap bir alışkanlık olmalı.",
+    "“I usually do my homework.”: Genellikle ödevimi yaparım."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "teenlife-02",
+   "rol": "yoklama",
+   "basamak": 1,
+   "metin": "Selim loves rock music. He listens to it every day.",
+   "kok": "Which of the following is correct about Selim?",
+   "sik": [
+    "He can’t stand rock music.",
+    "He seldom listens to rock music.",
+    "He hates music.",
+    "He is fond of rock music."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "“Can’t stand” dayanamamak, hiç sevmemek demek; metnin tersi.",
+    "“Seldom” nadiren demek; metinde “every day” (her gün) var.",
+    "“Hate” nefret etmek demek; Selim ise seviyor.",
+    null
+   ],
+   "ipucu": [
+    "“Loves” sözcüğü olumlu mu olumsuz mu?",
+    "“Be fond of” düşkün olmak, çok sevmek demek."
+   ],
+   "cozum": [
+    "“Loves rock music”: rock müziği çok sever.",
+    "“Every day”: her gün dinler.",
+    "“Is fond of” de çok sevmek demektir."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "teenlife-03",
+   "rol": "yoklama",
+   "basamak": 2,
+   "metin": "Look at Nisa’s week. How often does she go swimming?",
+   "kok": "Which of the following is the answer?",
+   "sekil": "<svg viewBox='0 0 320 190'><rect class='c-dolu' x='20' y='5' width='110' height='30' rx='0'/><text class='c-yazi' x='75' y='25' font-size='13' text-anchor='middle'>Day</text><rect class='c-dolu' x='130' y='5' width='170' height='30' rx='0'/><text class='c-yazi' x='215' y='25' font-size='13' text-anchor='middle'>Activity</text><rect class='c-cizgi' x='20' y='35' width='110' height='30' rx='0'/><text class='c-yazi' x='75' y='55' font-size='13' text-anchor='middle'>Monday</text><rect class='c-cizgi' x='130' y='35' width='170' height='30' rx='0'/><text class='c-yazi' x='215' y='55' font-size='13' text-anchor='middle'>swimming</text><rect class='c-cizgi' x='20' y='65' width='110' height='30' rx='0'/><text class='c-yazi' x='75' y='85' font-size='13' text-anchor='middle'>Tuesday</text><rect class='c-cizgi' x='130' y='65' width='170' height='30' rx='0'/><text class='c-yazi' x='215' y='85' font-size='13' text-anchor='middle'>free</text><rect class='c-cizgi' x='20' y='95' width='110' height='30' rx='0'/><text class='c-yazi' x='75' y='115' font-size='13' text-anchor='middle'>Wednesday</text><rect class='c-cizgi' x='130' y='95' width='170' height='30' rx='0'/><text class='c-yazi' x='215' y='115' font-size='13' text-anchor='middle'>swimming</text><rect class='c-cizgi' x='20' y='125' width='110' height='30' rx='0'/><text class='c-yazi' x='75' y='145' font-size='13' text-anchor='middle'>Thursday</text><rect class='c-cizgi' x='130' y='125' width='170' height='30' rx='0'/><text class='c-yazi' x='215' y='145' font-size='13' text-anchor='middle'>painting course</text><rect class='c-cizgi' x='20' y='155' width='110' height='30' rx='0'/><text class='c-yazi' x='75' y='175' font-size='13' text-anchor='middle'>Friday</text><rect class='c-cizgi' x='130' y='155' width='170' height='30' rx='0'/><text class='c-yazi' x='215' y='175' font-size='13' text-anchor='middle'>swimming</text></svg>",
+   "sik": [
+    "Three times a week",
+    "Twice a week",
+    "Once a week",
+    "Every day"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "“Twice” iki kez demek; tabloda üç gün yüzme var.",
+    "“Once” bir kez demek; bu, resim kursunun sayısı.",
+    "Her gün demek; tabloda boş ve başka işli günler var."
+   ],
+   "ipucu": [
+    "Tabloda “swimming” yazan günleri say.",
+    "Bir kez “once”, iki kez “twice”, üç kez “three times”."
+   ],
+   "cozum": [
+    "Swimming günleri: Monday, Wednesday, Friday.",
+    "Toplam üç gün.",
+    "“Three times a week”: haftada üç kez."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "teenlife-04",
+   "rol": "yoklama",
+   "basamak": 3,
+   "metin": "Hello! I’m Toprak and I’m fourteen. On weekdays I get up at seven and go to school by bus. After school, I sometimes play basketball, but I never play computer games because I find them boring. In the evenings, I help my father in his shop. At weekends, I prefer reading at home to going out. I read about two books a month.",
+   "kok": "Which of the following is correct about Toprak?",
+   "sik": [
+    "He plays computer games in the evenings.",
+    "He walks to school on weekdays.",
+    "He likes staying at home and reading at weekends.",
+    "He always plays basketball after school."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "“I never play computer games” diyor: hiç oynamaz.",
+    "Okula otobüsle gidiyor: “by bus”.",
+    null,
+    "“Sometimes” diyor: bazen. “Always” her zaman demek."
+   ],
+   "ipucu": [
+    "Sıklık sözcüklerinin altını çiz: sometimes, never.",
+    "“I prefer reading at home to going out”: hangisini yeğliyor?"
+   ],
+   "cozum": [
+    "Bilgisayar oyunu: “never”, hiç.",
+    "Okula gidiş: “by bus”, otobüsle.",
+    "Basketbol: “sometimes”, bazen.",
+    "“Prefer reading at home to going out”: evde okumayı dışarı çıkmaya yeğliyor."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "teenlife-05",
+   "rol": "yoklama",
+   "basamak": 4,
+   "metin": "The school magazine asked 50 students: “What do you prefer doing in your free time?” The chart shows their answers. Melis writes about it:\n“Our students like different activities. Surfing the Net is the most popular activity. Doing sports comes second. -⁠-⁠-⁠- Only a few students like reading comics.”",
+   "kok": "Which sentence completes Melis’s text correctly?",
+   "sekil": "<svg viewBox='0 0 320 152'><text class='c-yazi' x='160' y='18' font-size='14' text-anchor='middle'>Free time activities (50 students)</text><text class='c-yazi' x='118' y='46' font-size='13' text-anchor='end'>Surfing the Net</text><rect class='c-dolu' x='126' y='30' width='140' height='22' rx='2'/><text class='c-yazi' x='274' y='46' font-size='13' text-anchor='start'>22</text><text class='c-yazi' x='118' y='76' font-size='13' text-anchor='end'>Doing sports</text><rect class='c-dolu' x='126' y='60' width='89.0909' height='22' rx='2'/><text class='c-yazi' x='223.091' y='76' font-size='13' text-anchor='start'>14</text><text class='c-yazi' x='118' y='106' font-size='13' text-anchor='end'>Listening to music</text><rect class='c-dolu' x='126' y='90' width='63.6364' height='22' rx='2'/><text class='c-yazi' x='197.636' y='106' font-size='13' text-anchor='start'>10</text><text class='c-yazi' x='118' y='136' font-size='13' text-anchor='end'>Reading comics</text><rect class='c-dolu' x='126' y='120' width='25.4545' height='22' rx='2'/><text class='c-yazi' x='159.455' y='136' font-size='13' text-anchor='start'>4</text><line class='c-cizgi' x1='126' y1='26' x2='126' y2='146'/></svg>",
+   "sik": [
+    "Nobody likes listening to music.",
+    "Listening to music is as popular as surfing the Net.",
+    "More students read comics than listen to music.",
+    "Fewer students prefer listening to music than doing sports."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "“Nobody” hiç kimse demek; grafikte 10 kişi var.",
+    "“As … as” eşit demek; 10 ile 22 eşit değil.",
+    "Çizgi roman 4, müzik 10; tersi doğru.",
+    null
+   ],
+   "ipucu": [
+    "Grafikteki dört sayıyı yan yana yaz: 22, 14, 10, 4.",
+    "“Fewer … than” daha az demek. Müzik ile sporu karşılaştır."
+   ],
+   "cozum": [
+    "Surfing the Net 22, doing sports 14, listening to music 10, comics 4.",
+    "Müzik seçen, spor seçenden az: 10 < 14.",
+    "“Fewer students prefer listening to music than doing sports.” doğru."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "teenlife-06",
+   "rol": "calis",
+   "basamak": 1,
+   "metin": "Yaman -⁠-⁠-⁠- goes to the theatre. He only goes once a year.",
+   "kok": "Which of the following completes the sentence?",
+   "sik": [
+    "always",
+    "rarely",
+    "usually",
+    "never"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "“Always” her zaman demek; yılda bir kez ile uyuşmaz.",
+    null,
+    "“Usually” genellikle demek; yılda bir kez çok az.",
+    "“Never” hiç demek; oysa yılda bir kez gidiyor."
+   ],
+   "ipucu": [
+    "“Once a year”: yılda bir kez. Çok mu, az mı?",
+    "Az ama sıfır değil. Nadiren anlamındaki sözcüğü ara."
+   ],
+   "cozum": [
+    "“Once a year” yılda bir kez demek.",
+    "Hiç değil ama çok seyrek.",
+    "“Rarely”: nadiren."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "teenlife-07",
+   "rol": "calis",
+   "basamak": 1,
+   "metin": "Işıl: Which do you prefer, tea or coffee?\nBora: -⁠-⁠-⁠-",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "Yes, I do.",
+    "Twice a day.",
+    "I prefer tea.",
+    "I prefer reading."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "“Which” ile başlayan soruya evet ya da hayır denmez, biri seçilir.",
+    "Sıklık bildirir; “How often” sorusunun cevabı olurdu.",
+    null,
+    "Seçenekler çay ve kahve; okumak soruda yok."
+   ],
+   "ipucu": [
+    "“Which” hangisi demek. İki seçenek var: tea, coffee.",
+    "Cevapta bu ikisinden biri geçmeli."
+   ],
+   "cozum": [
+    "Soru: Hangisini yeğlersin, çay mı kahve mi?",
+    "Cevap bir seçim olmalı.",
+    "“I prefer tea.”: Çayı yeğlerim."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "teenlife-08",
+   "rol": "calis",
+   "basamak": 1,
+   "metin": "“I don’t like horror films. I think they are -⁠-⁠-⁠-. I close my eyes when I watch them.”",
+   "kok": "Which of the following completes the sentence?",
+   "sik": [
+    "terrifying",
+    "terrific",
+    "relaxing",
+    "funny"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Yazılışı benziyor ama “terrific” harika demek; olumlu.",
+    "“Relaxing” dinlendirici demek; gözünü kapatan biri için uymaz.",
+    "“Funny” komik demek; sevmeme nedeniyle uyuşmaz."
+   ],
+   "ipucu": [
+    "İzlerken gözünü kapatıyor. Film ona ne hissettiriyor?",
+    "“Terrifying” ile “terrific” benzer yazılır ama biri korkunç, öteki harika demek."
+   ],
+   "cozum": [
+    "“I don’t like”: olumsuz bir sözcük gerekir.",
+    "“I close my eyes”: korkuyor.",
+    "“Terrifying”: korkutucu."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "teenlife-09",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "Duru: How often do you tidy your room?\nOzan: -⁠-⁠-⁠- I do it every Sunday.",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "For two hours.",
+    "With my brother.",
+    "Once a week.",
+    "Every day."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Süre bildirir; “How long” sorusunun cevabı olurdu.",
+    "Kiminle olduğunu söyler; soru sıklığı soruyor.",
+    null,
+    "“Every Sunday” yalnız pazar demek; her gün değil."
+   ],
+   "ipucu": [
+    "“How often” ne sıklıkta demek.",
+    "“Every Sunday” haftada kaç kez eder?"
+   ],
+   "cozum": [
+    "Soru: Odanı ne sıklıkta toplarsın?",
+    "“Every Sunday”: her pazar, yani haftada bir.",
+    "“Once a week.”: Haftada bir kez."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "teenlife-10",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "My sister loves loud music, but I -⁠-⁠-⁠- it. It gives me a headache.",
+   "kok": "Which of the following completes the sentence?",
+   "sik": [
+    "can’t stand",
+    "am crazy about",
+    "am keen on",
+    "enjoy"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "“Crazy about” bayılmak demek; başı ağrıyan biri böyle demez.",
+    "“Keen on” meraklı, düşkün olmak demek; “but” zıtlık istiyor.",
+    "“Enjoy” hoşlanmak demek; “but” ile yön değişmeli."
+   ],
+   "ipucu": [
+    "“But” iki kardeşi zıt gösteriyor: biri seviyor, öteki…",
+    "“Headache” baş ağrısı. Sevmediğini güçlü söyleyen sözü ara."
+   ],
+   "cozum": [
+    "“Loves … but I …”: zıt anlam gerekir.",
+    "“It gives me a headache”: başımı ağrıtıyor.",
+    "“Can’t stand”: dayanamamak."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "teenlife-11",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "Kuzey: What do you think about this T-shirt?\nIlgaz: It’s -⁠-⁠-⁠-. Everybody is wearing that style this year.",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "old-fashioned",
+    "ridiculous",
+    "boring",
+    "trendy"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "“Old-fashioned” modası geçmiş demek; herkes bu yıl giyiyor.",
+    "“Ridiculous” gülünç demek; ikinci cümle bunu desteklemiyor.",
+    "“Boring” sıkıcı demek; herkesin giydiğini söylemek modayı anlatır.",
+    null
+   ],
+   "ipucu": [
+    "“Everybody is wearing that style this year”: bu yıl herkes bu tarzı giyiyor.",
+    "Modaya uygun anlamına gelen sözcüğü ara."
+   ],
+   "cozum": [
+    "Herkes bu yıl giyiyorsa o tarz modadır.",
+    "“Trendy”: modaya uygun."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "teenlife-12",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Esin -⁠-⁠-⁠- fast food because it is unhealthy. She always takes a sandwich and an apple to school.",
+   "kok": "Which of the following completes the sentence?",
+   "sik": [
+    "don’t eat",
+    "doesn’t eat",
+    "eats",
+    "always eats"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "“She” ile “doesn’t” kullanılır, “don’t” değil.",
+    null,
+    "“Unhealthy” sağlıksız demek; bu neden yemediğini açıklar.",
+    "İkinci cümle evden yiyecek götürdüğünü söylüyor; çelişir."
+   ],
+   "ipucu": [
+    "“Because it is unhealthy”: sağlıksız olduğu için. Yer mi, yemez mi?",
+    "Kişi “she”. Olumsuzu “doesn’t” ile kurulur."
+   ],
+   "cozum": [
+    "Neden: sağlıksız. Demek ki yemiyor.",
+    "“She” için olumsuz: “doesn’t”.",
+    "“Esin doesn’t eat fast food.”"
+   ],
+   "sure": 80
+  },
+  {
+   "id": "teenlife-13",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Pelin and her twin sister Pırıl are very different. Pelin gets up early every day, even at weekends. She goes running and then has a big breakfast. Pırıl never gets up before ten on Sundays. She likes staying in bed and listening to slow music. Pelin wears casual clothes, but Pırıl prefers trendy clothes. They have one thing in common: they both hate shopping in crowded places.",
+   "kok": "What do Pelin and Pırıl have in common?",
+   "sik": [
+    "They don’t like crowded shops.",
+    "They get up early on Sundays.",
+    "They wear trendy clothes.",
+    "They go running in the morning."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Pelin erken kalkıyor ama Pırıl ondan önce kalkmıyor.",
+    "Bu yalnız Pırıl için; Pelin rahat giysiler giyiyor.",
+    "Koşan yalnız Pelin; Pırıl yatakta kalmayı seviyor."
+   ],
+   "ipucu": [
+    "“In common” ortak demek. Bu söz metnin neresinde geçiyor?",
+    "“Both” ikisi de demek. O cümledeki işi bul."
+   ],
+   "cozum": [
+    "Son cümle: “They have one thing in common”.",
+    "“They both hate shopping in crowded places”: ikisi de kalabalıkta alışverişten nefret eder.",
+    "Yani kalabalık mağazaları sevmezler."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "teenlife-14",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Interviewer: What kind of films do you like, Atlas?\nAtlas: I’m fond of science fiction films. I think they’re impressive.\nInterviewer: What about romantic comedies?\nAtlas: Oh, no! I think they’re ridiculous. I’d rather watch a documentary.\nInterviewer: How often do you go to the cinema?\nAtlas: Twice a month, usually with my cousin.",
+   "kok": "Which question does the interviewer __NOT__ ask?",
+   "sik": [
+    "What type of films does he like?",
+    "How often does he go to the cinema?",
+    "Who does he usually go to the cinema with?",
+    "What does he think about romantic comedies?"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "İlk soru bu: “What kind of films do you like?” “Kind” ile “type” tür demek.",
+    "Üçüncü soru tam olarak bu.",
+    null,
+    "İkinci soru bu anlama geliyor: “What about romantic comedies?”"
+   ],
+   "ipucu": [
+    "Yalnız “Interviewer” satırlarındaki soruları numarala: üç tane.",
+    "Atlas sorulmadan bir bilgi daha veriyor. Hangi bilgi?"
+   ],
+   "cozum": [
+    "1. soru: film türü.",
+    "2. soru: romantik komediler hakkındaki düşünce.",
+    "3. soru: sıklık.",
+    "Kuzeniyle gittiğini Atlas kendisi ekliyor; bu sorulmadı."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "teenlife-15",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Look at the table. ✓ means “likes” and ✗ means “doesn’t like”.",
+   "kok": "Which of the following is correct according to the table?",
+   "sekil": "<svg viewBox='0 0 320 130'><rect class='c-dolu' x='17.5' y='5' width='90' height='30' rx='0'/><text class='c-yazi' x='62.5' y='25' font-size='14' text-anchor='middle'>Name</text><rect class='c-dolu' x='107.5' y='5' width='65' height='30' rx='0'/><text class='c-yazi' x='140' y='25' font-size='14' text-anchor='middle'>pop</text><rect class='c-dolu' x='172.5' y='5' width='65' height='30' rx='0'/><text class='c-yazi' x='205' y='25' font-size='14' text-anchor='middle'>rap</text><rect class='c-dolu' x='237.5' y='5' width='65' height='30' rx='0'/><text class='c-yazi' x='270' y='25' font-size='14' text-anchor='middle'>folk</text><rect class='c-cizgi' x='17.5' y='35' width='90' height='30' rx='0'/><text class='c-yazi' x='62.5' y='55' font-size='14' text-anchor='middle'>Mira</text><rect class='c-cizgi' x='107.5' y='35' width='65' height='30' rx='0'/><text class='c-yazi' x='140' y='55' font-size='14' text-anchor='middle'>✓</text><rect class='c-cizgi' x='172.5' y='35' width='65' height='30' rx='0'/><text class='c-yazi' x='205' y='55' font-size='14' text-anchor='middle'>✗</text><rect class='c-cizgi' x='237.5' y='35' width='65' height='30' rx='0'/><text class='c-yazi' x='270' y='55' font-size='14' text-anchor='middle'>✓</text><rect class='c-cizgi' x='17.5' y='65' width='90' height='30' rx='0'/><text class='c-yazi' x='62.5' y='85' font-size='14' text-anchor='middle'>Uras</text><rect class='c-cizgi' x='107.5' y='65' width='65' height='30' rx='0'/><text class='c-yazi' x='140' y='85' font-size='14' text-anchor='middle'>✗</text><rect class='c-cizgi' x='172.5' y='65' width='65' height='30' rx='0'/><text class='c-yazi' x='205' y='85' font-size='14' text-anchor='middle'>✓</text><rect class='c-cizgi' x='237.5' y='65' width='65' height='30' rx='0'/><text class='c-yazi' x='270' y='85' font-size='14' text-anchor='middle'>✗</text><rect class='c-cizgi' x='17.5' y='95' width='90' height='30' rx='0'/><text class='c-yazi' x='62.5' y='115' font-size='14' text-anchor='middle'>Rana</text><rect class='c-cizgi' x='107.5' y='95' width='65' height='30' rx='0'/><text class='c-yazi' x='140' y='115' font-size='14' text-anchor='middle'>✗</text><rect class='c-cizgi' x='172.5' y='95' width='65' height='30' rx='0'/><text class='c-yazi' x='205' y='115' font-size='14' text-anchor='middle'>✓</text><rect class='c-cizgi' x='237.5' y='95' width='65' height='30' rx='0'/><text class='c-yazi' x='270' y='115' font-size='14' text-anchor='middle'>✓</text></svg>",
+   "sik": [
+    "Uras is keen on pop music.",
+    "Rana likes both rap and folk music.",
+    "Mira likes only pop music.",
+    "Everybody likes rap."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Uras’ın pop satırında ✗ var; sevmiyor.",
+    null,
+    "Mira halk müziğini de seviyor; “only” yalnız demek.",
+    "Mira’nın rap satırında ✗ var; “everybody” herkes demek."
+   ],
+   "ipucu": [
+    "“Both … and …” ikisini de demek. “Only” yalnız, “everybody” herkes demek.",
+    "Her cümle için tabloda ilgili kutuya parmağını koy."
+   ],
+   "cozum": [
+    "Uras pop: ✗.",
+    "Mira pop ve folk: ✓, yani yalnız pop değil.",
+    "Rap: Mira ✗, yani herkes değil.",
+    "Rana rap ✓, folk ✓: ikisini de seviyor."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "teenlife-16",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Dear Diary,\nToday my mum looked at my timetable and said, “You are too busy!” She is right. On Mondays and Thursdays I have chess club. On Tuesdays I go to the drama course. On Wednesdays I look after my little brother because my parents come home late. On Fridays I visit my grandparents. I enjoy all of these, but I don’t have any time to rest. So I made a decision: I am going to leave one activity. I can’t leave my family, of course. The play is next month and my friends need me on the stage. So…\nLale",
+   "kok": "Which activity is Lale probably going to leave?",
+   "sik": [
+    "The drama course",
+    "Visiting her grandparents",
+    "Looking after her brother",
+    "The chess club"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Oyun gelecek ay ve arkadaşlarının ona ihtiyacı var; bırakmaz.",
+    "“I can’t leave my family” diyor; büyükleri de ailesi.",
+    "Kardeşi ailesi; aileyi bırakamayacağını söylüyor.",
+    null
+   ],
+   "ipucu": [
+    "Lale’nin dört işini yaz: chess, drama, brother, grandparents. Sonra bırakamayacaklarını sil.",
+    "“The play” tiyatro oyunu demek. Bu hangi kursla ilgili?"
+   ],
+   "cozum": [
+    "Aile: kardeş ve büyükler kalıyor.",
+    "“The play is next month”: tiyatro oyunu, drama kursu da kalıyor.",
+    "Geriye satranç kulübü kalır.",
+    "“Probably” büyük olasılıkla demek."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "teenlife-17",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Ada, Batu and Ceyda want to do something together at the weekend.\nAda: I love outdoor activities, but I can’t swim.\nBatu: I’m free only on Sunday. I’d rather do something cheap, not more than 100 liras.\nCeyda: I hate getting up early. Any time after 11 a.m. is fine for me.",
+   "kok": "Which activity is the best for all of them?",
+   "sekil": "<svg viewBox='0 0 320 196'><rect class='c-dolu' x='7' y='5' width='118' height='30' rx='0'/><text class='c-yazi' x='66' y='25' font-size='13' text-anchor='middle'>Activity</text><rect class='c-dolu' x='125' y='5' width='112' height='30' rx='0'/><text class='c-yazi' x='181' y='25' font-size='13' text-anchor='middle'>Day / Time</text><rect class='c-dolu' x='237' y='5' width='76' height='30' rx='0'/><text class='c-yazi' x='275' y='25' font-size='13' text-anchor='middle'>Price</text><rect class='c-cizgi' x='7' y='35' width='118' height='48' rx='0'/><text class='c-yazi' x='66' y='55' font-size='13' text-anchor='middle'>Beach day</text><text class='c-yazi' x='66' y='73' font-size='13' text-anchor='middle'>(swimming)</text><rect class='c-cizgi' x='125' y='35' width='112' height='48' rx='0'/><text class='c-yazi' x='181' y='55' font-size='13' text-anchor='middle'>Sunday,</text><text class='c-yazi' x='181' y='73' font-size='13' text-anchor='middle'>12 p.m.</text><rect class='c-cizgi' x='237' y='35' width='76' height='48' rx='0'/><text class='c-yazi' x='275' y='64' font-size='13' text-anchor='middle'>90 liras</text><rect class='c-cizgi' x='7' y='83' width='118' height='30' rx='0'/><text class='c-yazi' x='66' y='103' font-size='13' text-anchor='middle'>Nature walk</text><rect class='c-cizgi' x='125' y='83' width='112' height='30' rx='0'/><text class='c-yazi' x='181' y='103' font-size='13' text-anchor='middle'>Sunday, 9 a.m.</text><rect class='c-cizgi' x='237' y='83' width='76' height='30' rx='0'/><text class='c-yazi' x='275' y='103' font-size='13' text-anchor='middle'>free</text><rect class='c-cizgi' x='7' y='113' width='118' height='48' rx='0'/><text class='c-yazi' x='66' y='133' font-size='13' text-anchor='middle'>Open-air</text><text class='c-yazi' x='66' y='151' font-size='13' text-anchor='middle'>concert</text><rect class='c-cizgi' x='125' y='113' width='112' height='48' rx='0'/><text class='c-yazi' x='181' y='133' font-size='13' text-anchor='middle'>Saturday,</text><text class='c-yazi' x='181' y='151' font-size='13' text-anchor='middle'>4 p.m.</text><rect class='c-cizgi' x='237' y='113' width='76' height='48' rx='0'/><text class='c-yazi' x='275' y='142' font-size='13' text-anchor='middle'>150 liras</text><rect class='c-cizgi' x='7' y='161' width='118' height='30' rx='0'/><text class='c-yazi' x='66' y='181' font-size='13' text-anchor='middle'>Cycling tour</text><rect class='c-cizgi' x='125' y='161' width='112' height='30' rx='0'/><text class='c-yazi' x='181' y='181' font-size='13' text-anchor='middle'>Sunday, 1 p.m.</text><rect class='c-cizgi' x='237' y='161' width='76' height='30' rx='0'/><text class='c-yazi' x='275' y='181' font-size='13' text-anchor='middle'>80 liras</text></svg>",
+   "sik": [
+    "Beach day",
+    "Nature walk",
+    "Cycling tour",
+    "Open-air concert"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Deniz günü yüzme içeriyor; Ada yüzemiyor.",
+    "Saat 9’da başlıyor; Ceyda 11’den sonrasını istiyor.",
+    null,
+    "Cumartesi günü; Batu yalnız pazar boş. Ayrıca 100 liradan pahalı."
+   ],
+   "ipucu": [
+    "Üç koşul yaz: Ada için yüzme yok, Batu için pazar ve en çok 100 lira, Ceyda için 11’den sonra.",
+    "Her etkinliği üç koşuldan geçir. Bir koşula takılanı ele."
+   ],
+   "cozum": [
+    "Beach day: yüzme var, Ada olmaz.",
+    "Nature walk: 9 a.m., Ceyda olmaz.",
+    "Open-air concert: cumartesi ve 150 lira, Batu olmaz.",
+    "Cycling tour: pazar, 1 p.m., 80 lira, açık havada. Hepsine uyar."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "teenlife-18",
+   "rol": "kanit7",
+   "basamak": 2,
+   "metin": "Tarık: -⁠-⁠-⁠-\nİlke: I seldom do. I think shopping is boring.",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "How often do you go shopping?",
+    "Where do you go shopping?",
+    "What did you buy yesterday?",
+    "Who do you go shopping with?"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Yer sorar; “seldom” (nadiren) yer bildirmez.",
+    "Dünü ve alınan şeyi sorar; cevapta bunlar yok.",
+    "Kişiyi sorar; cevapta kişi yok."
+   ],
+   "ipucu": [
+    "Cevaptaki “seldom” nadiren demek. Yer mi, kişi mi, sıklık mı?",
+    "Sıklığı soran sözcük “How often”."
+   ],
+   "cozum": [
+    "“I seldom do.”: Nadiren yaparım.",
+    "Bu bir sıklık cevabıdır.",
+    "Sıklık sorusu: “How often do you go shopping?”"
+   ],
+   "sure": 50
+  },
+  {
+   "id": "teenlife-19",
+   "rol": "kanit7",
+   "basamak": 2,
+   "metin": "Demir prefers indoor activities -⁠-⁠-⁠- outdoor activities, so he often plays table tennis in the sports hall.",
+   "kok": "Which of the following completes the sentence?",
+   "sik": [
+    "than",
+    "to",
+    "but",
+    "or"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "“Than” daha … karşılaştırmasında kullanılır; “prefer” ile “to” gelir.",
+    null,
+    "“But” ama demek; “prefer A to B” kalıbını bozar.",
+    "“Or” ya da demek; soru değil, seçim bildiriliyor."
+   ],
+   "ipucu": [
+    "Kalıp: prefer A … B: A’yı B’ye yeğlemek.",
+    "Türkçedeki “-e, -a yeğlemek” ekini hangi küçük sözcük karşılıyor?"
+   ],
+   "cozum": [
+    "“Prefer” iki şeyi karşılaştırır.",
+    "Kalıp: “prefer A to B”.",
+    "Kapalı alan etkinliklerini açık hava etkinliklerine yeğliyor."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "teenlife-20",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "I’m Aral. I live in a village, and my days are different from my cousin’s days in the city. I get up at six and feed the chickens before school. My cousin gets up at half past seven. After school, I usually help my grandfather in the garden, and he takes guitar lessons. In the evening, we do the same thing: we play online chess together. I sometimes win!",
+   "kok": "Which of the following does Aral do before school?",
+   "sik": [
+    "He plays online chess.",
+    "He takes guitar lessons.",
+    "He helps his grandfather.",
+    "He feeds the chickens."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Bunu akşamları yapıyor: “In the evening”.",
+    "Gitar dersi alan Aral değil, kuzeni; hem de okuldan sonra.",
+    "Dedesine okuldan sonra yardım ediyor: “After school”.",
+    null
+   ],
+   "ipucu": [
+    "“Before” önce, “after” sonra demek. Metinde “before school” sözünü bul.",
+    "O sözün hemen önündeki eylem: “feed the chickens”."
+   ],
+   "cozum": [
+    "“I get up at six and feed the chickens before school.”",
+    "Okuldan önce: tavukları besliyor.",
+    "Dedeye yardım okuldan sonra, satranç akşam."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "teenlife-21",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Teacher: What do your parents think about your free time activities?\nCihan: They say I spend too much time on my phone, but I only use it for one hour.\nBegüm: My parents love my hobby. They come to all my concerts.\nTolga: They don’t mind. I can do anything after I finish my homework.\nYasemin: My mum thinks skateboarding is dangerous, so she buys me books.",
+   "kok": "Whose parents support his / her hobby?",
+   "sik": [
+    "Cihan’s parents",
+    "Yasemin’s parents",
+    "Begüm’s parents",
+    "Tolga’s parents"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Telefonda çok zaman geçirdiğini söylüyorlar; bu bir şikâyet.",
+    "Annesi kaykayı tehlikeli buluyor; desteklemiyor.",
+    null,
+    "“Don’t mind” ses çıkarmazlar demek; bir hobiye destekten söz yok."
+   ],
+   "ipucu": [
+    "“Support” desteklemek demek. Kimin ailesi hobiyi seviyor?",
+    "“They come to all my concerts”: bütün konserlerime gelirler."
+   ],
+   "cozum": [
+    "Cihan: aile şikâyetçi.",
+    "Yasemin: anne tehlikeli buluyor.",
+    "Tolga: aile karışmıyor, ama belli bir hobi yok.",
+    "Begüm: aile hobiyi seviyor ve konserlere geliyor."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "teenlife-22",
+   "rol": "kanit7",
+   "basamak": 4,
+   "metin": "Some adults think that all teenagers are the same: they sleep late, wear strange clothes and argue all the time. I don’t agree. In my class, Berk trains for the swimming team at six every morning. Hülya writes short stories and never goes out on weekdays. Umay works with old people at weekends and she says it is the best part of her week. Of course, we sometimes argue with our parents. But we also help, work and dream. So please, talk to us before you decide.",
+   "kok": "What is the writer’s main idea?",
+   "sik": [
+    "Teenagers should get up early to do sports.",
+    "Adults shouldn’t judge teenagers without knowing them.",
+    "All teenagers have the same habits.",
+    "Teenagers never argue with their parents."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Erken kalkan Berk bir örnek; yazar herkese bunu önermiyor.",
+    null,
+    "Yazar bu düşünceye katılmıyor: “I don’t agree”.",
+    "“We sometimes argue” diyor: bazen tartışırız."
+   ],
+   "ipucu": [
+    "İlk cümle başkalarının düşüncesi. Yazarın kendi düşüncesi “I don’t agree” ile başlıyor.",
+    "Son cümle: “talk to us before you decide” (karar vermeden bizimle konuşun)."
+   ],
+   "cozum": [
+    "Yetişkinlerin düşüncesi: gençlerin hepsi aynı.",
+    "Yazar katılmıyor ve üç farklı genç anlatıyor.",
+    "İstediği: karar vermeden önce bizimle konuşun.",
+    "Ana düşünce: tanımadan yargılamayın."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "teenlife-23",
+   "rol": "kanit21",
+   "basamak": 2,
+   "metin": "Arda studies regularly. He has maths practice on Mondays, Wednesdays and Fridays, and he reads for thirty minutes -⁠-⁠-⁠-, even on Sundays.",
+   "kok": "Which of the following completes the text?",
+   "sik": [
+    "once a week",
+    "on weekdays",
+    "hardly ever",
+    "every day"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Haftada bir demek; “even on Sundays” (pazarları bile) sözüne uymaz.",
+    "Hafta içi demek; oysa pazar günü de okuyor.",
+    "“Hardly ever” neredeyse hiç demek; “regularly” ile çelişir.",
+    null
+   ],
+   "ipucu": [
+    "“Even on Sundays”: pazar günleri bile.",
+    "Pazar bile okuyorsa haftanın hangi günleri okuyor?"
+   ],
+   "cozum": [
+    "“Regularly”: düzenli olarak.",
+    "“Even on Sundays”: pazarları bile.",
+    "Demek ki her gün: “every day”."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "teenlife-24",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Hi, Olivia!\nThanks for your email. You asked about teenagers in Turkey. Well, my friends and I are quite busy. We go to school five days a week and some of us have courses on Saturdays. But we have fun, too! We usually meet at a café or go for a walk by the sea on Sundays. I’m interested in photography, so I take a lot of photos of birds. What about you? How do you spend your weekends?\nBest, Asya",
+   "kok": "Which question does __NOT__ have an answer in Asya’s email?",
+   "sik": [
+    "What time does Asya go to school?",
+    "What is Asya interested in?",
+    "Where do Asya and her friends meet on Sundays?",
+    "How many days a week do they go to school?"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Cevabı var: “photography”.",
+    "Cevabı var: kafe ya da deniz kenarı.",
+    "Cevabı var: “five days a week”."
+   ],
+   "ipucu": [
+    "Her sorunun soru sözcüğüne bak: what time saat, where yer, how many kaç.",
+    "Metinde hiç saat geçiyor mu?"
+   ],
+   "cozum": [
+    "İlgi alanı: fotoğrafçılık.",
+    "Buluşma yeri: kafe ya da deniz kenarı.",
+    "Okul: haftada beş gün.",
+    "Okula gidiş saati metinde yok."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "teenlife-25",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Mehmet: Shall we go to the rock concert on Friday?\nGülce: Rock? I’d rather not. I find it too noisy.\nMehmet: OK. What about the chess tournament at school?\nGülce: I like chess, but only playing it. Watching it is dull.\nMehmet: Hmm. There’s a new art exhibition, too.\nGülce: Now you’re talking! I’m really into painting.",
+   "kok": "Which of the following is correct about Gülce?",
+   "sik": [
+    "She thinks rock music is relaxing.",
+    "She doesn’t know how to play chess.",
+    "She prefers seeing an art exhibition to going to a rock concert.",
+    "She is going to watch the chess tournament."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "“Too noisy” diyor: çok gürültülü.",
+    "Satranç oynamayı seviyor; izlemeyi sıkıcı buluyor.",
+    null,
+    "İzlemek için “dull” (sıkıcı) diyor."
+   ],
+   "ipucu": [
+    "Üç öneri var: konser, turnuva, sergi. Her birinin yanına + ya da − koy.",
+    "“I’m really into painting”: resme çok meraklıyım."
+   ],
+   "cozum": [
+    "Rock konseri: “I’d rather not”, istemiyor.",
+    "Turnuva izlemek: “dull”, sıkıcı.",
+    "Sergi: “I’m really into painting”, istiyor.",
+    "Sergiyi konsere yeğliyor."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "teenlife-26",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "The table shows on how many days a week four teenagers do some activities.",
+   "kok": "Which of the following is __NOT__ correct according to the table?",
+   "sekil": "<svg viewBox='0 0 320 160'><rect class='c-dolu' x='10' y='5' width='80' height='30' rx='0'/><text class='c-yazi' x='50' y='25' font-size='14' text-anchor='middle'>Name</text><rect class='c-dolu' x='90' y='5' width='70' height='30' rx='0'/><text class='c-yazi' x='125' y='25' font-size='14' text-anchor='middle'>sports</text><rect class='c-dolu' x='160' y='5' width='75' height='30' rx='0'/><text class='c-yazi' x='197.5' y='25' font-size='14' text-anchor='middle'>reading</text><rect class='c-dolu' x='235' y='5' width='75' height='30' rx='0'/><text class='c-yazi' x='272.5' y='25' font-size='14' text-anchor='middle'>cooking</text><rect class='c-cizgi' x='10' y='35' width='80' height='30' rx='0'/><text class='c-yazi' x='50' y='55' font-size='14' text-anchor='middle'>Sena</text><rect class='c-cizgi' x='90' y='35' width='70' height='30' rx='0'/><text class='c-yazi' x='125' y='55' font-size='14' text-anchor='middle'>3</text><rect class='c-cizgi' x='160' y='35' width='75' height='30' rx='0'/><text class='c-yazi' x='197.5' y='55' font-size='14' text-anchor='middle'>7</text><rect class='c-cizgi' x='235' y='35' width='75' height='30' rx='0'/><text class='c-yazi' x='272.5' y='55' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='10' y='65' width='80' height='30' rx='0'/><text class='c-yazi' x='50' y='85' font-size='14' text-anchor='middle'>Volkan</text><rect class='c-cizgi' x='90' y='65' width='70' height='30' rx='0'/><text class='c-yazi' x='125' y='85' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='160' y='65' width='75' height='30' rx='0'/><text class='c-yazi' x='197.5' y='85' font-size='14' text-anchor='middle'>2</text><rect class='c-cizgi' x='235' y='65' width='75' height='30' rx='0'/><text class='c-yazi' x='272.5' y='85' font-size='14' text-anchor='middle'>4</text><rect class='c-cizgi' x='10' y='95' width='80' height='30' rx='0'/><text class='c-yazi' x='50' y='115' font-size='14' text-anchor='middle'>Deren</text><rect class='c-cizgi' x='90' y='95' width='70' height='30' rx='0'/><text class='c-yazi' x='125' y='115' font-size='14' text-anchor='middle'>5</text><rect class='c-cizgi' x='160' y='95' width='75' height='30' rx='0'/><text class='c-yazi' x='197.5' y='115' font-size='14' text-anchor='middle'>3</text><rect class='c-cizgi' x='235' y='95' width='75' height='30' rx='0'/><text class='c-yazi' x='272.5' y='115' font-size='14' text-anchor='middle'>0</text><rect class='c-cizgi' x='10' y='125' width='80' height='30' rx='0'/><text class='c-yazi' x='50' y='145' font-size='14' text-anchor='middle'>Yiğit</text><rect class='c-cizgi' x='90' y='125' width='70' height='30' rx='0'/><text class='c-yazi' x='125' y='145' font-size='14' text-anchor='middle'>4</text><rect class='c-cizgi' x='160' y='125' width='75' height='30' rx='0'/><text class='c-yazi' x='197.5' y='145' font-size='14' text-anchor='middle'>1</text><rect class='c-cizgi' x='235' y='125' width='75' height='30' rx='0'/><text class='c-yazi' x='272.5' y='145' font-size='14' text-anchor='middle'>2</text></svg>",
+   "sik": [
+    "Sena reads books every day.",
+    "Volkan does sports more often than Sena.",
+    "Deren never cooks.",
+    "Yiğit cooks twice a week."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Tabloda Sena’nın kitap satırında 7 var; haftanın her günü.",
+    null,
+    "Deren’in yemek satırında 0 var; hiç yapmıyor.",
+    "Yiğit’in yemek satırında 2 var; haftada iki kez."
+   ],
+   "ipucu": [
+    "“More often than”: -den daha sık. Volkan ile Sena’nın spor sayılarını karşılaştır.",
+    "7 gün “every day”, 0 “never”, 2 “twice a week”."
+   ],
+   "cozum": [
+    "Sena kitap 7: “every day” doğru.",
+    "Deren yemek 0: “never” doğru.",
+    "Yiğit yemek 2: “twice a week” doğru.",
+    "Spor: Volkan 1, Sena 3. Volkan daha sık yapmıyor."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "teenlife-27",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Hi! I’m Pamir. Last year I spent five hours a day on my phone. I was always tired and I never saw my friends. Then our teacher asked us to try a “phone diary”. Every evening we wrote how many minutes we used our phones. The numbers surprised me! Now I put my phone in a box at eight every evening. I go for a run three times a week and I sleep better. I still like online games, but now I prefer playing football with my friends.",
+   "kok": "How did Pamir’s life change after the phone diary?",
+   "sik": [
+    "He is more active and spends less time on his phone.",
+    "He doesn’t play or like any games now.",
+    "He uses his phone only after eight in the evening.",
+    "He sees his friends less than before."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "“I still like online games” diyor; oyunu bütünüyle bırakmadı.",
+    "Tersi: saat sekizde telefonu kutuya koyuyor.",
+    "Eskiden hiç görmüyordu, şimdi birlikte futbol oynuyor."
+   ],
+   "ipucu": [
+    "Metni ikiye ayır: “Last year” (geçen yıl) ve “Now” (şimdi).",
+    "Şimdi ne yapıyor? “Run”, “sleep better”, “football with my friends”."
+   ],
+   "cozum": [
+    "Önce: günde beş saat telefon, yorgun, arkadaş yok.",
+    "Şimdi: sekizde telefon kutuda, haftada üç koşu, futbol.",
+    "Değişim: daha hareketli, telefonda daha az."
+   ],
+   "sure": 120
+  }
+ ],
+ "hata": [
+  {
+   "soru": "“My brother don’t like tea.” cümlesini düzelt.",
+   "satir": [
+    "Kişi: my brother = he.",
+    "Olumsuz yapmak için “don’t” ya da “doesn’t” gerekir.",
+    "“He” ile “don’t” kullanılır, cümle doğru."
+   ],
+   "yanlis": 2,
+   "neden": "“He, she, it” ile “doesn’t” kullanılır.",
+   "dogrusu": "My brother doesn’t like tea."
+  },
+  {
+   "soru": "“Su seldom watches TV.” Su televizyon izler mi?",
+   "satir": [
+    "“watches TV”: televizyon izler.",
+    "“seldom”: hiç.",
+    "Demek ki Su hiç televizyon izlemez."
+   ],
+   "yanlis": 1,
+   "neden": "“Seldom” hiç değil, nadiren demek. Hiç anlamındaki sözcük “never”.",
+   "dogrusu": "Su nadiren televizyon izler; az da olsa izler."
+  },
+  {
+   "soru": "“I prefer comedies to horror films.” Hangisini daha çok seviyor?",
+   "satir": [
+    "“prefer” yeğlemek demek.",
+    "Kalıp: prefer A to B.",
+    "Son yazılan sevilendir: horror films."
+   ],
+   "yanlis": 2,
+   "neden": "“Prefer A to B” kalıbında sevilen, önce yazılan A’dır.",
+   "dogrusu": "Komedileri (comedies) daha çok seviyor."
+  }
+ ],
+ "soy": [
+  {
+   "cumle": [
+    {
+     "t": "Defne lives in a small town.",
+     "g": false
+    },
+    {
+     "t": "Defne plays volleyball on Mondays.",
+     "g": true
+    },
+    {
+     "t": "Her sister is eight years old.",
+     "g": false
+    },
+    {
+     "t": "She also plays it on Thursdays.",
+     "g": true
+    },
+    {
+     "t": "The sports hall is near the bank.",
+     "g": false
+    }
+   ],
+   "asil": "Defne haftada iki kez (twice a week) voleybol oynuyor."
+  },
+  {
+   "cumle": [
+    {
+     "t": "Emre’s room is blue.",
+     "g": false
+    },
+    {
+     "t": "Emre likes reading.",
+     "g": true
+    },
+    {
+     "t": "But he prefers drawing to reading.",
+     "g": true
+    },
+    {
+     "t": "He has got twenty pencils.",
+     "g": false
+    },
+    {
+     "t": "His best friend is Kaan.",
+     "g": false
+    },
+    {
+     "t": "He hates shopping.",
+     "g": true
+    }
+   ],
+   "asil": "Emre en çok çizmeyi seviyor, alışverişten nefret ediyor."
+  }
+ ]
+}

@@ -1,0 +1,1069 @@
+{
+ "id": "kitchen",
+ "ders": "ingilizce",
+ "ad": "In the Kitchen (Mutfakta)",
+ "soz": "İngilizce bir tarifi okuyup malzemeleri, adımların sırasını ve pişirme biçimini bulacaksın.",
+ "nerede": "Yabancı bir tarifi izlerken ya da bir paketin arkasındaki yapılış yazısını okurken işine yarar.",
+ "onkosul": [],
+ "temel": [
+  {
+   "baslik": "Emir cümlesi",
+   "metin": "Tarifte kişi yazılmaz, doğrudan eylemle başlanır. Bu, “yap, ekle, karıştır” demektir. “Don’t” ile başlarsa “yapma” olur.",
+   "ornek": "Add some salt. → Biraz tuz ekle. / Don’t add salt. → Tuz ekleme."
+  },
+  {
+   "baslik": "Sıra bilmek",
+   "metin": "Bir tarifte adımlar sırayla yapılır. Sırayı bozarsan yemek olmaz: önce soyarsın, sonra doğrarsın.",
+   "ornek": "soy → doğra → pişir → servis et"
+  }
+ ],
+ "hap": [
+  {
+   "baslik": "Sıralama sözcükleri",
+   "metin": "First ilk olarak; second ikinci; next, then, after that sonra; finally en son. Karışık adımlarda önce “First”i ve “Finally”yi uçlara koy.",
+   "ornek": "First, wash the rice. Finally, serve it.",
+   "tuzak": "“After that” ile “after”ı karıştırmak: after that “ondan sonra”, after … “…den sonra” demek."
+  },
+  {
+   "baslik": "Hazırlama eylemleri",
+   "metin": "peel soymak, chop doğramak, slice dilimlemek, grate rendelemek, mix ve stir karıştırmak, add eklemek, pour dökmek, put koymak, wash yıkamak.",
+   "ornek": "Chop the onions. → Soğanları doğra.",
+   "tuzak": "“Pour” sıvı için; katı şey “put” ya da “add” ile konur."
+  },
+  {
+   "baslik": "Pişirme eylemleri",
+   "metin": "boil suda haşlamak, kaynatmak; fry yağda kızartmak; bake fırında pişirmek; grill ızgara yapmak; steam buharda pişirmek; melt eritmek.",
+   "ornek": "oven → bake, oil → fry, water → boil",
+   "tuzak": "“Cook” genel olarak pişirmektir; “bake” yalnız fırındır."
+  },
+  {
+   "baslik": "Araçlar",
+   "metin": "pot tencere, pan tava, bowl kâse, plate tabak, knife bıçak, spoon kaşık, fork çatal, oven fırın, cooker ocak.",
+   "ornek": "Fry the eggs in a pan. → Yumurtaları tavada kızart.",
+   "tuzak": "“Pan” ile “pot”u karıştırmak; pan tava, pot tencere."
+  },
+  {
+   "baslik": "Malzeme ve miktar",
+   "metin": "ingredient malzeme. a cup of bir bardak, a teaspoon of bir çay kaşığı, a pinch of bir tutam, some biraz. egg yumurta, flour un, butter tereyağı, oil yağ.",
+   "ornek": "a cup of flour → bir bardak un",
+   "tuzak": "“Flour” un, “flower” çiçek; okunuşları aynıdır."
+  },
+  {
+   "baslik": "Tatlar",
+   "metin": "sweet tatlı, salty tuzlu, sour ekşi, bitter buruk acı, spicy ve hot acı. “Delicious” çok lezzetli demek.",
+   "ornek": "Chilli peppers are spicy. → Acı biberler acıdır.",
+   "tuzak": "“Hot” hem sıcak hem acı demek; cümleden anlarsın."
+  }
+ ],
+ "gorsel": [
+  {
+   "baslik": "Tarifin yolu",
+   "svg": "<svg viewBox='0 0 320 190'><rect class='c-dolu' x='8' y='6' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='23' font-size='14' text-anchor='middle'>First: wash and peel</text><text class='c-yazi' x='133' y='39' font-size='12' text-anchor='middle'>yıka ve soy</text><rect class='c-dolu2' x='8' y='52' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='69' font-size='14' text-anchor='middle'>Then: chop</text><text class='c-yazi' x='133' y='85' font-size='12' text-anchor='middle'>doğra</text><rect class='c-dolu3' x='8' y='98' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='115' font-size='14' text-anchor='middle'>After that: cook</text><text class='c-yazi' x='133' y='131' font-size='12' text-anchor='middle'>pişir</text><rect class='c-cizgi' x='8' y='144' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='161' font-size='14' text-anchor='middle'>Finally: serve</text><text class='c-yazi' x='133' y='177' font-size='12' text-anchor='middle'>servis et</text></svg>",
+   "balon": [
+    {
+     "x": 90,
+     "y": 13.7,
+     "metin": "İlk adım “First” ile gelir."
+    },
+    {
+     "x": 90,
+     "y": 37.9,
+     "metin": "“Then” ve “next” sonra demek."
+    },
+    {
+     "x": 90,
+     "y": 62.1,
+     "metin": "Pişirme biçimi eylemden anlaşılır."
+    },
+    {
+     "x": 90,
+     "y": 86.3,
+     "metin": "“Finally” son adımdır."
+    }
+   ]
+  },
+  {
+   "baslik": "Neyle pişiyor?",
+   "svg": "<svg viewBox='0 0 320 190'><rect class='c-dolu' x='8' y='6' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='23' font-size='14' text-anchor='middle'>boil → water</text><text class='c-yazi' x='133' y='39' font-size='12' text-anchor='middle'>haşlamak → su</text><rect class='c-dolu2' x='8' y='52' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='69' font-size='14' text-anchor='middle'>fry → oil</text><text class='c-yazi' x='133' y='85' font-size='12' text-anchor='middle'>kızartmak → yağ</text><rect class='c-dolu3' x='8' y='98' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='115' font-size='14' text-anchor='middle'>bake → oven</text><text class='c-yazi' x='133' y='131' font-size='12' text-anchor='middle'>pişirmek → fırın</text><rect class='c-cizgi' x='8' y='144' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='161' font-size='14' text-anchor='middle'>grill → fire</text><text class='c-yazi' x='133' y='177' font-size='12' text-anchor='middle'>ızgara → ateş</text></svg>",
+   "balon": [
+    {
+     "x": 90,
+     "y": 13.7,
+     "metin": "Tencerede, suyun içinde."
+    },
+    {
+     "x": 90,
+     "y": 37.9,
+     "metin": "Tavada, kızgın yağda."
+    },
+    {
+     "x": 90,
+     "y": 62.1,
+     "metin": "Kek, ekmek, börek."
+    },
+    {
+     "x": 90,
+     "y": 86.3,
+     "metin": "Et, balık, sebze."
+    }
+   ]
+  }
+ ],
+ "kagit": [
+  {
+   "soru": "Sırala: I. Then chop them. II. Finally, add some oil and salt. III. First, wash the tomatoes.",
+   "satir": [
+    {
+     "yaz": "First → III (domatesleri yıka)",
+     "balon": "İlk adımı bul, başa yaz."
+    },
+    {
+     "yaz": "Finally → II (yağ ve tuz ekle)",
+     "balon": "Son adımı bul, sona yaz."
+    },
+    {
+     "yaz": "Then → I (onları doğra)",
+     "balon": "Ortaya kalan adım."
+    },
+    {
+     "yaz": "“them” = the tomatoes ✓",
+     "balon": "“Onları” sözü domatesleri gösteriyor, sıra tutuyor."
+    }
+   ],
+   "sonuc": "III - I - II"
+  },
+  {
+   "soru": "“Mix the eggs and sugar. Pour the mixture into a tray and put it in the oven for thirty minutes.” Hangi pişirme biçimi: boil, fry, bake?",
+   "satir": [
+    {
+     "yaz": "mix: karıştır → pişirme değil",
+     "balon": "Her eylemin yanına Türkçesini yaz."
+    },
+    {
+     "yaz": "pour into a tray: tepsiye dök",
+     "balon": "Tepsi, ipucu veriyor."
+    },
+    {
+     "yaz": "in the oven: fırında",
+     "balon": "Asıl kanıt bu söz."
+    },
+    {
+     "yaz": "fırında pişirmek = bake",
+     "balon": "Su yok, yağ yok; boil ve fry elendi."
+    }
+   ],
+   "sonuc": "bake"
+  }
+ ],
+ "sorular": [
+  {
+   "id": "kitchen-01",
+   "rol": "yoklama",
+   "basamak": 1,
+   "metin": "-⁠-⁠-⁠- the potatoes with a knife before you cook them. Take off the skin.",
+   "kok": "Which of the following completes the sentence?",
+   "sik": [
+    "Boil",
+    "Peel",
+    "Pour",
+    "Stir"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "“Boil” suda haşlamak demek; bıçakla yapılmaz.",
+    null,
+    "“Pour” dökmek demek; sıvılar için kullanılır.",
+    "“Stir” karıştırmak demek; kaşıkla yapılır."
+   ],
+   "ipucu": [
+    "“Skin” burada kabuk demek. “Take off” çıkarmak.",
+    "Kabuk soymak anlamındaki eylemi ara."
+   ],
+   "cozum": [
+    "“Take off the skin”: kabuğunu çıkar.",
+    "“With a knife”: bıçakla.",
+    "Kabuk soymak “peel” demektir."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "kitchen-02",
+   "rol": "yoklama",
+   "basamak": 1,
+   "metin": "Mum: Can you give me that big -⁠-⁠-⁠-? I want to boil the pasta in it.",
+   "kok": "Which of the following completes the sentence?",
+   "sik": [
+    "fork",
+    "plate",
+    "knife",
+    "pot"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "“Fork” çatal demek; içinde makarna haşlanmaz.",
+    "“Plate” tabak demek; ocakta kullanılmaz.",
+    "“Knife” bıçak demek; kesmek içindir.",
+    null
+   ],
+   "ipucu": [
+    "“Boil the pasta in it”: makarnayı onun içinde haşlamak.",
+    "İçine su konup ocağa konan kap hangisi?"
+   ],
+   "cozum": [
+    "“In it”: onun içinde.",
+    "Haşlamak için tencere gerekir.",
+    "Tencere: “pot”."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "kitchen-03",
+   "rol": "yoklama",
+   "basamak": 2,
+   "metin": "Look at the steps for making tea.",
+   "kok": "Which word completes the second step?",
+   "sekil": "<svg viewBox='0 0 320 196'><rect class='c-dolu' x='10' y='5' width='50' height='30' rx='0'/><text class='c-yazi' x='35' y='25' font-size='13' text-anchor='middle'>Step</text><rect class='c-dolu' x='60' y='5' width='250' height='30' rx='0'/><text class='c-yazi' x='185' y='25' font-size='13' text-anchor='middle'>What to do</text><rect class='c-cizgi' x='10' y='35' width='50' height='30' rx='0'/><text class='c-yazi' x='35' y='55' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='60' y='35' width='250' height='30' rx='0'/><text class='c-yazi' x='185' y='55' font-size='13' text-anchor='middle'>First, boil the water.</text><rect class='c-cizgi' x='10' y='65' width='50' height='48' rx='0'/><text class='c-yazi' x='35' y='94' font-size='13' text-anchor='middle'>2</text><rect class='c-cizgi' x='60' y='65' width='250' height='48' rx='0'/><text class='c-yazi' x='185' y='85' font-size='13' text-anchor='middle'>-⁠-⁠-⁠-, put the tea into the</text><text class='c-yazi' x='185' y='103' font-size='13' text-anchor='middle'>teapot.</text><rect class='c-cizgi' x='10' y='113' width='50' height='48' rx='0'/><text class='c-yazi' x='35' y='142' font-size='13' text-anchor='middle'>3</text><rect class='c-cizgi' x='60' y='113' width='250' height='48' rx='0'/><text class='c-yazi' x='185' y='133' font-size='13' text-anchor='middle'>After that, pour the hot water and</text><text class='c-yazi' x='185' y='151' font-size='13' text-anchor='middle'>wait.</text><rect class='c-cizgi' x='10' y='161' width='50' height='30' rx='0'/><text class='c-yazi' x='35' y='181' font-size='13' text-anchor='middle'>4</text><rect class='c-cizgi' x='60' y='161' width='250' height='30' rx='0'/><text class='c-yazi' x='185' y='181' font-size='13' text-anchor='middle'>Finally, serve it with sugar.</text></svg>",
+   "sik": [
+    "Then",
+    "Finally",
+    "First of all",
+    "But"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "“Finally” son olarak demek; ikinci adım son adım değil.",
+    "“First of all” ilk olarak demek; ilk adımda zaten “First” var.",
+    "“But” ama demek; sıra bildirmez."
+   ],
+   "ipucu": [
+    "Adımlar sırayla: ilk, sonra, ondan sonra, en son.",
+    "İkinci adıma “daha sonra” anlamında bir sözcük gerekir."
+   ],
+   "cozum": [
+    "1. adım “First”: ilk olarak.",
+    "4. adım “Finally”: son olarak.",
+    "Arada “sonra” anlamında bir söz gerekir: “Then”."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "kitchen-04",
+   "rol": "yoklama",
+   "basamak": 3,
+   "metin": "Hi! I’m Cook Nehir. Today I’m making a fruit salad for two people. You need two bananas, an apple, an orange and a cup of yoghurt. First, wash the apple. Next, peel the bananas and the orange. Then chop all the fruit and put them into a bowl. After that, pour the yoghurt over the fruit. Finally, put some nuts on it. You don’t need any sugar because the bananas are sweet enough.",
+   "kok": "According to the recipe, which of the following is correct?",
+   "sik": [
+    "You need sugar to make it sweet.",
+    "You must cook the fruit in a pan.",
+    "You should peel the bananas before you chop them.",
+    "You put the nuts before the yoghurt."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "“You don’t need any sugar” diyor: şekere gerek yok.",
+    "Metinde pişirme yok; meyveler kâseye konuyor.",
+    null,
+    "Fındık fıstık “finally” ile en sonda; yoğurt ondan önce."
+   ],
+   "ipucu": [
+    "Sıralama sözcüklerinin altını çiz: First, Next, Then, After that, Finally.",
+    "“Peel” hangi sözcükle, “chop” hangi sözcükle verilmiş? Hangisi önce?"
+   ],
+   "cozum": [
+    "First: elmayı yıka. Next: muzu ve portakalı soy.",
+    "Then: meyveleri doğra.",
+    "Önce soyma, sonra doğrama: “peel … before you chop”.",
+    "Şeker gerekmiyor, pişirme yok, fındık en sonda."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "kitchen-05",
+   "rol": "yoklama",
+   "basamak": 4,
+   "metin": "Read the steps of a recipe. They are __NOT__ in the correct order.\nI. Then add the milk and flour to the eggs and mix them all.\nII. Finally, serve the pancakes with honey.\nIII. First, break two eggs into a bowl and beat them.\nIV. After that, pour some of the mixture into the hot pan and cook both sides.",
+   "kok": "Which is the correct order?",
+   "sik": [
+    "III - IV - I - II",
+    "I - III - IV - II",
+    "III - I - II - IV",
+    "III - I - IV - II"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Karışım tavaya dökülmeden önce süt ve un eklenmeli.",
+    "“To the eggs” diyebilmek için önce yumurtalar kırılmalı.",
+    "“Finally” son adımdır; servis pişirmeden sonra gelir.",
+    null
+   ],
+   "ipucu": [
+    "“First” ile “Finally” olan cümleleri uçlara koy.",
+    "Ortadaki iki cümle: “mixture” karışım demek. Karışım hangi adımda oluşuyor?"
+   ],
+   "cozum": [
+    "III: “First”, yumurtaları kır ve çırp.",
+    "I: süt ve un ekle, karıştır; karışım oluşur.",
+    "IV: karışımı tavaya dök, iki yüzünü pişir.",
+    "II: “Finally”, balla servis et."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "kitchen-06",
+   "rol": "calis",
+   "basamak": 1,
+   "metin": "Lemons are sour, but honey is -⁠-⁠-⁠-.",
+   "kok": "Which of the following completes the sentence?",
+   "sik": [
+    "salty",
+    "sweet",
+    "spicy",
+    "bitter"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "“Salty” tuzlu demek; bal tuzlu değildir.",
+    null,
+    "“Spicy” acı, baharatlı demek.",
+    "“Bitter” buruk acı demek; bal öyle değildir."
+   ],
+   "ipucu": [
+    "“Honey” bal demek. Balın tadı nasıldır?",
+    "“Sour” ekşi demek. “But” ile farklı bir tat isteniyor."
+   ],
+   "cozum": [
+    "“Sour”: ekşi, limonun tadı.",
+    "“Honey”: bal.",
+    "Bal tatlıdır: “sweet”."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "kitchen-07",
+   "rol": "calis",
+   "basamak": 1,
+   "metin": "Kerem: How do you make menemen?\nArya: -⁠-⁠-⁠- First, chop the tomatoes and peppers.",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "Yes, please.",
+    "I’m not hungry.",
+    "It’s very easy.",
+    "At the market."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Bir ikrama verilen cevaptır; burada nasıl yapıldığı soruluyor.",
+    "“Aç değilim” demek; soruya cevap değil.",
+    null,
+    "Yer bildirir; soru “nerede” değil, “nasıl”."
+   ],
+   "ipucu": [
+    "“How do you make…?” nasıl yaparsın demek.",
+    "Arya hemen tarife başlıyor. Tariften önce söylenebilecek bir cümle ara."
+   ],
+   "cozum": [
+    "Soru: Menemeni nasıl yaparsın?",
+    "Arya tarifi anlatmaya başlıyor: “First, chop…”",
+    "Öncesinde “It’s very easy.” (Çok basit.) uygun düşer."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "kitchen-08",
+   "rol": "calis",
+   "basamak": 1,
+   "metin": "You use an oven to -⁠-⁠-⁠- a cake.",
+   "kok": "Which of the following completes the sentence?",
+   "sik": [
+    "bake",
+    "fry",
+    "boil",
+    "slice"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "“Fry” yağda kızartmak demek; tavada yapılır.",
+    "“Boil” suda haşlamak demek; kek suda pişmez.",
+    "“Slice” dilimlemek demek; bıçakla yapılır."
+   ],
+   "ipucu": [
+    "“Oven” fırın demek.",
+    "Fırında pişirmek anlamındaki eylemi ara."
+   ],
+   "cozum": [
+    "“Oven”: fırın.",
+    "“Cake”: kek.",
+    "Fırında pişirmek: “bake”."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "kitchen-09",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "Doruk: -⁠-⁠-⁠-\nMelek: We need three eggs, some flour, milk and sugar.",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "How long does it take to bake the cake?",
+    "How do we make the cake?",
+    "What ingredients do we need for the cake?",
+    "Where do we keep the eggs?"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Süre sorar; cevabı “forty minutes” gibi olurdu.",
+    "Yapılışı sorar; cevap ise adımları değil malzemeleri sayıyor.",
+    null,
+    "Yer sorar; cevapta yer yok."
+   ],
+   "ipucu": [
+    "Melek’in cevabında ne var: süre mi, yer mi, malzeme mi?",
+    "“Ingredient” malzeme demek."
+   ],
+   "cozum": [
+    "Cevap: yumurta, un, süt, şeker; hepsi malzeme.",
+    "Malzeme soran cümle: “What ingredients do we need?”"
+   ],
+   "sure": 50
+  },
+  {
+   "id": "kitchen-10",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "Put the butter in a pan and -⁠-⁠-⁠- it on low heat until it becomes liquid.",
+   "kok": "Which of the following completes the sentence?",
+   "sik": [
+    "melt",
+    "freeze",
+    "grate",
+    "slice"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "“Freeze” dondurmak demek; tam tersi.",
+    "“Grate” rendelemek demek; ısıyla ilgisi yok.",
+    "“Slice” dilimlemek demek; tereyağını sıvı yapmaz."
+   ],
+   "ipucu": [
+    "“Until it becomes liquid”: sıvı olana kadar.",
+    "Isıda sıvı olmak, erimek demek."
+   ],
+   "cozum": [
+    "“On low heat”: kısık ateşte.",
+    "“Liquid”: sıvı.",
+    "Tereyağını eritmek: “melt”."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "kitchen-11",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "Aunt Sema: -⁠-⁠-⁠- the soup for ten minutes. Don’t stop, or it will stick to the pot.",
+   "kok": "Which of the following completes the sentence?",
+   "sik": [
+    "Chop",
+    "Peel",
+    "Fry",
+    "Stir"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "“Chop” doğramak demek; çorba doğranmaz.",
+    "“Peel” kabuğunu soymak demek.",
+    "“Fry” kızartmak demek; çorba yağda kızartılmaz.",
+    null
+   ],
+   "ipucu": [
+    "“Stick to the pot”: tencereye yapışmak, dibinin tutması.",
+    "Dibi tutmasın diye çorbaya kaşıkla ne yaparsın?"
+   ],
+   "cozum": [
+    "Durursan dibi tutar.",
+    "Bunu önlemek için sürekli karıştırılır.",
+    "Karıştırmak: “stir”."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "kitchen-12",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "You can’t eat this soup now because it’s too hot. Take it off the cooker and let it -⁠-⁠-⁠- for a few minutes.",
+   "kok": "Which of the following completes the text?",
+   "sik": [
+    "boil",
+    "cool",
+    "burn",
+    "bake"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "“Boil” kaynamak demek; ocaktan alınan çorba kaynamaz.",
+    null,
+    "“Burn” yanmak demek; istenen bu değil.",
+    "“Bake” fırında pişmek demek; çorba zaten hazır."
+   ],
+   "ipucu": [
+    "“Too hot” fazla sıcak demek. İçebilmek için ne olmalı?",
+    "“Let it…” bırak … -sin demek. Soğumak anlamındaki sözcüğü ara."
+   ],
+   "cozum": [
+    "“Too hot”: fazla sıcak.",
+    "“Take it off the cooker”: ocaktan al.",
+    "Birkaç dakika soğumaya bırakılır: “let it cool”."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "kitchen-13",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Efe is at home alone and he is hungry. There are some eggs, cheese, tomatoes, rice and bread in the kitchen. He doesn’t want to use the oven or the cooker because his parents aren’t at home. He looks at a cookbook and chooses a recipe.",
+   "kok": "Which recipe can Efe follow?",
+   "sik": [
+    "Slice the tomatoes and cheese, then put them between two pieces of bread.",
+    "Boil the eggs for ten minutes and eat them with salt.",
+    "Fry the tomatoes in a pan and add the eggs.",
+    "Mix the rice with cheese and bake it for half an hour."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Haşlamak için ocak gerekir; Efe ocak kullanmak istemiyor.",
+    "Kızartmak için ocak gerekir.",
+    "“Bake” fırında pişirmek demek; fırın da kullanmıyor."
+   ],
+   "ipucu": [
+    "“Cooker” ocak, “oven” fırın demek. Hangi eylemler bunları gerektirir?",
+    "“Slice” dilimlemek: ocak ister mi?"
+   ],
+   "cozum": [
+    "Koşul: ne ocak ne fırın.",
+    "Boil ve fry ocak ister, bake fırın ister.",
+    "Dilimleyip ekmeğin arasına koymak ısı istemez."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "kitchen-14",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Teacher: Which is your favourite dish, and why?\nIrmak: I love lentil soup because it’s healthy and cheap.\nBatu: I’m crazy about chicken wings. I like them very spicy!\nNaz: I prefer desserts. My grandma’s baklava is the best.\nKaan: I’m a vegetarian, so I usually eat vegetable dishes.",
+   "kok": "Which student and food match is __NOT__ suitable?",
+   "sik": [
+    "Batu: hot chilli chicken",
+    "Naz: chocolate cake",
+    "Kaan: grilled fish",
+    "Irmak: homemade soup"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Batu acı seviyor; “hot” burada acı demek.",
+    "Naz tatlıları yeğliyor; “dessert” tatlı demek.",
+    null,
+    "Irmak çorbayı sağlıklı ve ucuz olduğu için seviyor."
+   ],
+   "ipucu": [
+    "Her öğrencinin yanına tek sözcük yaz: çorba, acı, tatlı, sebze.",
+    "“Vegetarian” ne yemez?"
+   ],
+   "cozum": [
+    "Irmak çorba seviyor: uygun.",
+    "Batu acı tavuk seviyor: uygun.",
+    "Naz tatlı seviyor: uygun.",
+    "Kaan vejetaryen, et ve balık yemez: “grilled fish” uygun değil."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "kitchen-15",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Look at the information about four recipes.",
+   "kok": "You have only 30 minutes and no eggs. Which of the following can you make?",
+   "sekil": "<svg viewBox='0 0 320 232'><rect class='c-dolu' x='6' y='5' width='104' height='30' rx='0'/><text class='c-yazi' x='58' y='25' font-size='13' text-anchor='middle'>Recipe</text><rect class='c-dolu' x='110' y='5' width='62' height='30' rx='0'/><text class='c-yazi' x='141' y='25' font-size='13' text-anchor='middle'>Time</text><rect class='c-dolu' x='172' y='5' width='142' height='30' rx='0'/><text class='c-yazi' x='243' y='25' font-size='13' text-anchor='middle'>Ingredients</text><rect class='c-cizgi' x='6' y='35' width='104' height='48' rx='0'/><text class='c-yazi' x='58' y='64' font-size='13' text-anchor='middle'>Apple cake</text><rect class='c-cizgi' x='110' y='35' width='62' height='48' rx='0'/><text class='c-yazi' x='141' y='64' font-size='13' text-anchor='middle'>60 min</text><rect class='c-cizgi' x='172' y='35' width='142' height='48' rx='0'/><text class='c-yazi' x='243' y='55' font-size='13' text-anchor='middle'>apples, flour,</text><text class='c-yazi' x='243' y='73' font-size='13' text-anchor='middle'>eggs, sugar</text><rect class='c-cizgi' x='6' y='83' width='104' height='48' rx='0'/><text class='c-yazi' x='58' y='112' font-size='13' text-anchor='middle'>Lentil soup</text><rect class='c-cizgi' x='110' y='83' width='62' height='48' rx='0'/><text class='c-yazi' x='141' y='112' font-size='13' text-anchor='middle'>25 min</text><rect class='c-cizgi' x='172' y='83' width='142' height='48' rx='0'/><text class='c-yazi' x='243' y='103' font-size='13' text-anchor='middle'>lentils, onion,</text><text class='c-yazi' x='243' y='121' font-size='13' text-anchor='middle'>carrot</text><rect class='c-cizgi' x='6' y='131' width='104' height='48' rx='0'/><text class='c-yazi' x='58' y='151' font-size='13' text-anchor='middle'>Cheese</text><text class='c-yazi' x='58' y='169' font-size='13' text-anchor='middle'>omelette</text><rect class='c-cizgi' x='110' y='131' width='62' height='48' rx='0'/><text class='c-yazi' x='141' y='160' font-size='13' text-anchor='middle'>10 min</text><rect class='c-cizgi' x='172' y='131' width='142' height='48' rx='0'/><text class='c-yazi' x='243' y='151' font-size='13' text-anchor='middle'>eggs, cheese,</text><text class='c-yazi' x='243' y='169' font-size='13' text-anchor='middle'>butter</text><rect class='c-cizgi' x='6' y='179' width='104' height='48' rx='0'/><text class='c-yazi' x='58' y='199' font-size='13' text-anchor='middle'>Baked</text><text class='c-yazi' x='58' y='217' font-size='13' text-anchor='middle'>potatoes</text><rect class='c-cizgi' x='110' y='179' width='62' height='48' rx='0'/><text class='c-yazi' x='141' y='208' font-size='13' text-anchor='middle'>50 min</text><rect class='c-cizgi' x='172' y='179' width='142' height='48' rx='0'/><text class='c-yazi' x='243' y='208' font-size='13' text-anchor='middle'>potatoes, oil, salt</text></svg>",
+   "sik": [
+    "Apple cake",
+    "Lentil soup",
+    "Cheese omelette",
+    "Baked potatoes"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "60 dakika sürüyor ve yumurta istiyor; iki koşula da uymaz.",
+    null,
+    "Süresi uygun ama yumurta istiyor.",
+    "Yumurta yok ama 50 dakika sürüyor."
+   ],
+   "ipucu": [
+    "İki koşul var: süre 30 dakikayı geçmesin, malzemede yumurta olmasın.",
+    "Önce süreye bakıp ele, sonra malzemeye bak."
+   ],
+   "cozum": [
+    "Apple cake: 60 dakika, olmaz.",
+    "Baked potatoes: 50 dakika, olmaz.",
+    "Cheese omelette: yumurta var, olmaz.",
+    "Lentil soup: 25 dakika, yumurta yok."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "kitchen-16",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Ela is following her grandfather’s recipe for vegetable soup:\n“First, wash and peel the carrots and potatoes. Next, chop them into small pieces. After that, heat some oil in a pot and fry the onions for five minutes. Then add the vegetables and a litre of water. Boil the soup for twenty minutes and stir it sometimes. Finally, add some salt and serve it hot.”\nEla has just put the vegetables and the water into the pot.",
+   "kok": "What should Ela do next?",
+   "sik": [
+    "Fry the onions for five minutes",
+    "Chop the carrots and potatoes",
+    "Add some salt and serve the soup",
+    "Boil the soup for twenty minutes"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Soğan, sebzelerden önce kızartıldı; bu adım geçti.",
+    "Doğrama ikinci adımdı; sebzeler artık tencerede.",
+    "“Finally” ile verilen son adım; arada kaynatma var.",
+    null
+   ],
+   "ipucu": [
+    "Ela’nın bulunduğu adımı tarifte bul: “add the vegetables and a litre of water”.",
+    "O cümleden hemen sonraki cümleyi oku."
+   ],
+   "cozum": [
+    "Yapılanlar: yıka, soy, doğra, soğanı kızart, sebze ve suyu ekle.",
+    "Sıradaki cümle: “Boil the soup for twenty minutes and stir it sometimes.”",
+    "Demek ki 20 dakika kaynatacak."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "kitchen-17",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Mina wants to make cookies for the class party. She reads the recipe and looks in the kitchen.\nRecipe: 250 grams of flour, 100 grams of butter, 2 eggs, 1 cup of sugar, 1 teaspoon of baking powder\nIn the kitchen: 500 grams of flour, 50 grams of butter, 6 eggs, 2 cups of sugar\nMina: I have enough flour, eggs and sugar, but I need to buy -⁠-⁠-⁠-.",
+   "kok": "Which of the following completes Mina’s sentence?",
+   "sik": [
+    "only baking powder",
+    "only butter",
+    "some butter and baking powder",
+    "some eggs and butter"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Tereyağı da yetmiyor: 100 gram gerekiyor, 50 gram var.",
+    "Mutfak listesinde kabartma tozu (baking powder) hiç yok.",
+    null,
+    "2 yumurta gerekiyor, 6 tane var; yumurta yeterli."
+   ],
+   "ipucu": [
+    "İki listeyi yan yana yaz: gereken ve olan.",
+    "Listede olup mutfakta hiç geçmeyen bir malzeme var. Bir tanesi de var ama az."
+   ],
+   "cozum": [
+    "Un: 250 gerek, 500 var. Yumurta: 2 gerek, 6 var. Şeker: 1 gerek, 2 var.",
+    "Tereyağı: 100 gerek, 50 var; eksik.",
+    "Kabartma tozu: mutfakta yok.",
+    "Alınacaklar: butter ve baking powder."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "kitchen-18",
+   "rol": "kanit7",
+   "basamak": 2,
+   "metin": "Cenk: Would you like some more rice?\nSude: -⁠-⁠-⁠- It was delicious, but I’m full.",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "No, thanks.",
+    "Yes, please.",
+    "Here you are.",
+    "You’re welcome."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "“I’m full” tokum demek; daha istemiyor.",
+    "“Buyur” demek; bir şey veren kişi söyler.",
+    "“Rica ederim” demek; teşekküre verilen cevap."
+   ],
+   "ipucu": [
+    "“I’m full” tokum demek. Daha pilav ister mi?",
+    "İkramı kibarca geri çeviren sözü ara."
+   ],
+   "cozum": [
+    "Soru: Biraz daha pilav ister misin?",
+    "Sude: Çok lezzetliydi ama tokum.",
+    "Kibar ret: “No, thanks.”"
+   ],
+   "sure": 50
+  },
+  {
+   "id": "kitchen-19",
+   "rol": "kanit7",
+   "basamak": 2,
+   "metin": "To make French fries, peel the potatoes, cut them into long pieces and -⁠-⁠-⁠- them in hot oil.",
+   "kok": "Which of the following completes the sentence?",
+   "sik": [
+    "steam",
+    "fry",
+    "boil",
+    "grate"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "“Steam” buharda pişirmek demek; yağ kullanılmaz.",
+    null,
+    "“Boil” suda haşlamak demek; burada yağ var.",
+    "“Grate” rendelemek demek; pişirme değil."
+   ],
+   "ipucu": [
+    "“In hot oil”: kızgın yağda.",
+    "Yağda pişirmek hangi eylem?"
+   ],
+   "cozum": [
+    "“Hot oil”: kızgın yağ.",
+    "Yağda kızartmak: “fry”.",
+    "Yemeğin adında da ipucu var: “fries”."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "kitchen-20",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "My name is Baran and I’m learning to cook. Last Sunday I made pasta for my family. I boiled the water and put the pasta into it. Then I made a tomato sauce. It looked great! But when we tasted it, everybody drank a lot of water. I was very surprised. Then I saw the empty salt box on the table. Next time I’ll read the recipe carefully.",
+   "kok": "What was wrong with Baran’s pasta?",
+   "sik": [
+    "It was too cold.",
+    "It was too sweet.",
+    "It wasn’t cooked.",
+    "It was too salty."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Metinde soğuk olduğuna dair bir söz yok.",
+    "Şeker geçmiyor; boş kutu tuz kutusu.",
+    "Makarnayı kaynayan suya koymuş; çiğ olduğu söylenmiyor.",
+    null
+   ],
+   "ipucu": [
+    "Herkes çok su içmiş. Neden?",
+    "“Empty salt box”: boş tuz kutusu."
+   ],
+   "cozum": [
+    "“Everybody drank a lot of water”: herkes çok su içti.",
+    "“Empty salt box”: tuz kutusu boş, hepsini koymuş.",
+    "Makarna çok tuzlu: “too salty”."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "kitchen-21",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Presenter: Welcome to “Quick Kitchen”! What are you going to cook today, Ms. Aksoy?\nMs. Aksoy: Mücver. It’s a dish with zucchini.\nPresenter: How do you prepare it?\nMs. Aksoy: First, I grate the zucchini. Then I mix it with eggs, flour and cheese. After that, I fry small pieces in oil.\nPresenter: Do you serve it hot?\nMs. Aksoy: You can eat it hot or cold, with some yoghurt.",
+   "kok": "Which question does __NOT__ have an answer in the conversation?",
+   "sik": [
+    "What are the ingredients of mücver?",
+    "How does Ms. Aksoy cook the mixture?",
+    "How long does it take to make mücver?",
+    "What can people eat with mücver?"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Cevabı var: kabak, yumurta, un, peynir.",
+    "Cevabı var: “I fry small pieces in oil”.",
+    null,
+    "Cevabı var: “with some yoghurt”."
+   ],
+   "ipucu": [
+    "“How long” ne kadar sürer demek. Konuşmada dakika ya da saat geçiyor mu?",
+    "Öteki sorular için kanıt satırını bul."
+   ],
+   "cozum": [
+    "Malzemeler: var.",
+    "Pişirme: yağda kızartma, var.",
+    "Yanında: yoğurt, var.",
+    "Süre hiç söylenmiyor."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "kitchen-22",
+   "rol": "kanit7",
+   "basamak": 4,
+   "metin": "There are three cooking courses in our town. Read what these people want.\nLevent: I want to learn to make bread and cakes.\nPınar: I don’t eat meat. I’d like to learn healthy meals without meat.\nSerkan: I’m only free at weekends and I love making grilled meat.",
+   "kok": "Which of the following shows the best courses for them?",
+   "sekil": "<svg viewBox='0 0 320 166'><rect class='c-dolu' x='6' y='5' width='110' height='30' rx='0'/><text class='c-yazi' x='61' y='25' font-size='13' text-anchor='middle'>Course</text><rect class='c-dolu' x='116' y='5' width='130' height='30' rx='0'/><text class='c-yazi' x='181' y='25' font-size='13' text-anchor='middle'>What you learn</text><rect class='c-dolu' x='246' y='5' width='68' height='30' rx='0'/><text class='c-yazi' x='280' y='25' font-size='13' text-anchor='middle'>Day</text><rect class='c-cizgi' x='6' y='35' width='110' height='48' rx='0'/><text class='c-yazi' x='61' y='55' font-size='13' text-anchor='middle'>A: Fire</text><text class='c-yazi' x='61' y='73' font-size='13' text-anchor='middle'>Kitchen</text><rect class='c-cizgi' x='116' y='35' width='130' height='48' rx='0'/><text class='c-yazi' x='181' y='55' font-size='13' text-anchor='middle'>kebabs and other</text><text class='c-yazi' x='181' y='73' font-size='13' text-anchor='middle'>meat on the grill</text><rect class='c-cizgi' x='246' y='35' width='68' height='48' rx='0'/><text class='c-yazi' x='280' y='64' font-size='13' text-anchor='middle'>Saturday</text><rect class='c-cizgi' x='6' y='83' width='110' height='30' rx='0'/><text class='c-yazi' x='61' y='103' font-size='13' text-anchor='middle'>B: Oven Time</text><rect class='c-cizgi' x='116' y='83' width='130' height='30' rx='0'/><text class='c-yazi' x='181' y='103' font-size='13' text-anchor='middle'>bakery food</text><rect class='c-cizgi' x='246' y='83' width='68' height='30' rx='0'/><text class='c-yazi' x='280' y='103' font-size='13' text-anchor='middle'>Tuesday</text><rect class='c-cizgi' x='6' y='113' width='110' height='48' rx='0'/><text class='c-yazi' x='61' y='142' font-size='13' text-anchor='middle'>C: Green Plate</text><rect class='c-cizgi' x='116' y='113' width='130' height='48' rx='0'/><text class='c-yazi' x='181' y='133' font-size='13' text-anchor='middle'>vegetable dishes</text><text class='c-yazi' x='181' y='151' font-size='13' text-anchor='middle'>and salads</text><rect class='c-cizgi' x='246' y='113' width='68' height='48' rx='0'/><text class='c-yazi' x='280' y='142' font-size='13' text-anchor='middle'>Thursday</text></svg>",
+   "sik": [
+    "Levent: A - Pınar: C - Serkan: B",
+    "Levent: B - Pınar: C - Serkan: A",
+    "Levent: B - Pınar: A - Serkan: C",
+    "Levent: C - Pınar: B - Serkan: A"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Ekmek ve kek B kursunda; A kursu et üzerine.",
+    null,
+    "A kursu et öğretiyor; Pınar et yemiyor.",
+    "C kursu sebze üzerine; Levent ekmek ve kek istiyor."
+   ],
+   "ipucu": [
+    "Her kişi için anahtar sözcük yaz: ekmek ve kek, etsiz, hafta sonu ve ızgara et.",
+    "“Oven” fırın. Ekmek ve kek nerede pişer?"
+   ],
+   "cozum": [
+    "Levent: “bread and cakes”, fırın işleri, B kursu.",
+    "Pınar: etsiz, sağlıklı yemek, C kursu.",
+    "Serkan: cumartesi ve ızgara, A kursu."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "kitchen-23",
+   "rol": "kanit21",
+   "basamak": 2,
+   "metin": "I add -⁠-⁠-⁠- of salt to the soup, only a little, because too much salt isn’t healthy.",
+   "kok": "Which of the following completes the sentence?",
+   "sik": [
+    "a kilo",
+    "a bottle",
+    "two cups",
+    "a pinch"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Bir kilo tuz çok fazla; cümle “only a little” diyor.",
+    "“Bottle” şişe demek; tuz için ve az için uymaz.",
+    "İki bardak tuz çok fazla; cümle azı istiyor.",
+    null
+   ],
+   "ipucu": [
+    "“Only a little”: yalnızca biraz.",
+    "İki parmak ucuyla alınan kadarına Türkçede ne deriz? Bir tutam."
+   ],
+   "cozum": [
+    "“Only a little”: çok az.",
+    "“Too much salt isn’t healthy”: fazla tuz sağlıklı değil.",
+    "“A pinch of salt”: bir tutam tuz."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "kitchen-24",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Dear Yiğit,\nThank you for the lovely dinner last night! The dolma was delicious, and I really want to make it for my parents. Can you send me the recipe? I know you use rice and herbs, but how long do you cook it? And please tell me the secret of that wonderful yoghurt sauce!\nLove, Emma",
+   "kok": "Why does Emma write to Yiğit?",
+   "sik": [
+    "To thank him and ask for a recipe",
+    "To invite him to dinner",
+    "To complain about the food",
+    "To give him her parents’ recipe"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Yemeği veren Yiğit; Emma onu çağırmıyor.",
+    "“Complain” şikâyet etmek demek; Emma yemeği çok beğenmiş.",
+    "Tarifi isteyen Emma, veren değil."
+   ],
+   "ipucu": [
+    "Mektubun ilk cümlesi ne yapıyor? “Can you send me” cümlesi ne istiyor?",
+    "İki amacı birden söyleyen cevabı ara."
+   ],
+   "cozum": [
+    "“Thank you for the lovely dinner”: teşekkür.",
+    "“Can you send me the recipe?”: tarif istiyor.",
+    "Amaç: teşekkür etmek ve tarif istemek."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "kitchen-25",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Look at Ayça’s recipe card for lemonade.",
+   "kok": "Which of the following is __NOT__ correct according to the card?",
+   "sekil": "<svg viewBox='0 0 320 213'><rect class='c-cizgi' x='6' y='6' width='308' height='201' rx='8'/><rect class='c-dolu2' x='6' y='6' width='308' height='36' rx='8'/><text class='c-yazi' x='160' y='30' font-size='16' text-anchor='middle'>LEMONADE</text><text class='c-yazi' x='160' y='68' font-size='14' text-anchor='middle'>You need: 6 lemons, 1 cup of sugar, 2</text><text class='c-yazi' x='160' y='88' font-size='14' text-anchor='middle'>litres of cold water, ice</text><text class='c-yazi' x='160' y='113' font-size='14' text-anchor='middle'>1. Squeeze the lemons.</text><text class='c-yazi' x='160' y='138' font-size='14' text-anchor='middle'>2. Mix the juice and the sugar in a jug.</text><text class='c-yazi' x='160' y='163' font-size='14' text-anchor='middle'>3. Add the cold water and stir.</text><text class='c-yazi' x='160' y='188' font-size='14' text-anchor='middle'>4. Serve it with ice.</text></svg>",
+   "sik": [
+    "You need six lemons.",
+    "It is ready to drink with ice.",
+    "You should add the sugar after the ice.",
+    "You don’t need to boil anything."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Kartta “6 lemons” yazıyor; doğru.",
+    "Son adım: buzla servis et; doğru.",
+    null,
+    "Adımlarda kaynatma yok, soğuk su var; doğru."
+   ],
+   "ipucu": [
+    "NOT var: karta uymayanı arıyorsun.",
+    "Şeker hangi adımda, buz hangi adımda?"
+   ],
+   "cozum": [
+    "6 limon: doğru.",
+    "Kaynatma yok: doğru.",
+    "Buzla servis: doğru.",
+    "Şeker 2. adımda, buz 4. adımda. Şeker buzdan önce ekleniyor."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "kitchen-26",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Alper and his sister Gonca are cooking together.\nAlper: The recipe says, “Preheat the oven to 180 degrees.”\nGonca: OK, the oven is on. What’s next?\nAlper: Mix the flour, eggs and milk.\nGonca: Done. Shall I put it into the oven now?\nAlper: Wait! We forgot the baking powder. Without it, the cake won’t rise.\nGonca: Right. I’ll add it now. How long should we bake it?\nAlper: Forty minutes. Then we must leave it to cool before we cut it.",
+   "kok": "Which of the following is correct according to the conversation?",
+   "sik": [
+    "They cut the cake as soon as it leaves the oven.",
+    "They add the baking powder before they bake the cake.",
+    "They forget to turn on the oven.",
+    "They bake the cake for 180 minutes."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Kesmeden önce soğumaya bırakacaklar.",
+    null,
+    "“The oven is on” diyor; fırın açık. Unuttukları kabartma tozu.",
+    "180 derece sıcaklık; süre kırk dakika."
+   ],
+   "ipucu": [
+    "180 ve 40 sayıları neyi gösteriyor? Biri derece, biri dakika.",
+    "Kabartma tozunu ne zaman hatırlıyorlar: fırından önce mi, sonra mı?"
+   ],
+   "cozum": [
+    "Fırın 180 dereceye ısıtılıyor ve açık.",
+    "Fırına koymadan önce tozu hatırlıyorlar.",
+    "“I’ll add it now”: şimdi ekliyor, sonra pişecek.",
+    "Kek 40 dakika pişip soğuyacak, sonra kesilecek."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "kitchen-27",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "In my family, everybody has a favourite food. My father can’t start the day without olives. My mother loves sour things, so she puts lemon on everything. My brother eats chips and burgers all the time, and my grandmother always tells him to eat more vegetables. I love cooking more than eating! On Sundays, I cook for all of them, and it is not easy. My solution is simple: I put many small dishes on the table, and everybody chooses.",
+   "kok": "Why does the writer make many small dishes on Sundays?",
+   "sik": [
+    "Because the family members like different foods",
+    "Because the grandmother doesn’t like vegetables",
+    "Because the writer loves eating more than cooking",
+    "Because small dishes are cheaper"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Büyükanne sebze yenmesini istiyor; sevmediği söylenmiyor.",
+    "Tersi: yemek yapmayı yemekten çok seviyor.",
+    "Metinde fiyattan söz edilmiyor."
+   ],
+   "ipucu": [
+    "“Solution” çözüm demek. Çözülen sorun ne?",
+    "Baba, anne ve kardeşin sevdiklerini yaz. Aynı mı, farklı mı?"
+   ],
+   "cozum": [
+    "Baba zeytin, anne ekşi, kardeş cips ve hamburger seviyor.",
+    "Herkese tek yemek yapmak güç: “it is not easy”.",
+    "Çözüm: çok sayıda küçük yemek, herkes seçsin.",
+    "Neden: herkesin sevdiği farklı."
+   ],
+   "sure": 120
+  }
+ ],
+ "hata": [
+  {
+   "soru": "“Boil the eggs for eight minutes.” Yumurta nasıl pişiyor?",
+   "satir": [
+    "“The eggs”: yumurtalar.",
+    "“Boil”: yağda kızartmak.",
+    "“For eight minutes”: sekiz dakika boyunca."
+   ],
+   "yanlis": 1,
+   "neden": "“Boil” suda haşlamak demek. Yağda kızartmak “fry”.",
+   "dogrusu": "Yumurtalar suda sekiz dakika haşlanıyor."
+  },
+  {
+   "soru": "Sırala: I. Finally, serve it. II. First, slice the bread. III. Next, put some cheese on it.",
+   "satir": [
+    "“First” ilk adım: II.",
+    "“Finally” son demek ama başta yazılmış: ikinci adım I.",
+    "Kalan: III. Sıra: II - I - III."
+   ],
+   "yanlis": 1,
+   "neden": "“Finally” son olarak demek; cümlenin nerede yazıldığı değil, sözcüğün anlamı önemlidir.",
+   "dogrusu": "II - III - I: dilimle, peynir koy, servis et."
+  },
+  {
+   "soru": "“Don’t add any sugar.” Ne yapmalısın?",
+   "satir": [
+    "“Add”: ekle.",
+    "“Sugar”: şeker.",
+    "Öyleyse şeker ekleyeceğim."
+   ],
+   "yanlis": 2,
+   "neden": "Baştaki “Don’t” gözden kaçmış. “Don’t add” ekleme demektir.",
+   "dogrusu": "Şeker eklemeyeceksin."
+  }
+ ],
+ "soy": [
+  {
+   "cumle": [
+    {
+     "t": "Aslı’s kitchen has yellow walls.",
+     "g": false
+    },
+    {
+     "t": "She has two eggs.",
+     "g": true
+    },
+    {
+     "t": "Her cat is sleeping on a chair.",
+     "g": false
+    },
+    {
+     "t": "The recipe needs four eggs.",
+     "g": true
+    },
+    {
+     "t": "It is raining outside.",
+     "g": false
+    }
+   ],
+   "asil": "Aslı’nın iki yumurtaya daha ihtiyacı var."
+  },
+  {
+   "cumle": [
+    {
+     "t": "This is my aunt’s favourite recipe.",
+     "g": false
+    },
+    {
+     "t": "First, chop the vegetables.",
+     "g": true
+    },
+    {
+     "t": "She found it in an old book.",
+     "g": false
+    },
+    {
+     "t": "Then boil them for ten minutes.",
+     "g": true
+    },
+    {
+     "t": "Finally, add some salt.",
+     "g": true
+    }
+   ],
+   "asil": "Üç adım: doğra, haşla, tuz ekle."
+  }
+ ]
+}

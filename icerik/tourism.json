@@ -1,0 +1,1038 @@
+{
+ "id": "tourism",
+ "ders": "ingilizce",
+ "ad": "Tourism (Turizm)",
+ "soz": "Gezilecek yerleri, hava durumunu ve tatil türlerini anlatan İngilizce metinleri okuyacak, “hiç gittin mi?” sorusunu anlayacaksın.",
+ "nerede": "Otel ilanı, hava durumu ve gezi rehberi okurken; bir turiste yol ya da yer önerirken işine yarar.",
+ "onkosul": [],
+ "temel": [
+  {
+   "baslik": "Geçmiş zaman: went, visited",
+   "metin": "Zamanı belli olan geçmişte fiilin ikinci hâli kullanılır. Çoğu fiil -ed alır, bazıları değişir.",
+   "ornek": "go → went (gitti), visit → visited (ziyaret etti)"
+  },
+  {
+   "baslik": "There is / There are",
+   "metin": "“…de … var” demektir. Tek şey için there is, çok şey için there are. Olumsuzu there isn’t / there aren’t.",
+   "ornek": "There is a castle. → Bir kale var."
+  }
+ ],
+ "hap": [
+  {
+   "baslik": "have been to: gitmiş olmak",
+   "metin": "Bir yere hayatında gitmiş olduğunu, zaman söylemeden anlatır. I, you, we, they ile have; he, she, it ile has kullanılır. Ardından fiilin üçüncü hâli gelir.",
+   "ornek": "She has been to Van. → Van’a gitmiş, orada bulunmuş.",
+   "tuzak": "last year, yesterday gibi belli zamanla have been kullanmak."
+  },
+  {
+   "baslik": "ever ve never",
+   "metin": "Ever soruda “hiç” demektir: Have you ever been to Mardin? Never cümleyi olumsuz yapar: I have never been there. Kısa cevap: Yes, I have. / No, I haven’t.",
+   "ornek": "I’ve never seen snow. → Hiç kar görmedim.",
+   "tuzak": "Never varken bir de not eklemek; olumsuz zaten never’ın içinde."
+  },
+  {
+   "baslik": "Zaman belli mi?",
+   "metin": "Zaman söylenmişse (last summer, in 2020, two years ago) geçmiş zaman: went, saw. Zaman söylenmemişse, deneyim anlatılıyorsa have/has + üçüncü hâl.",
+   "ornek": "I went there last year. / I have been there.",
+   "tuzak": "ago sözcüğünü görmeden have seçmek."
+  },
+  {
+   "baslik": "Hava durumu",
+   "metin": "“What’s the weather like?” hava nasıl diye sorar. sunny güneşli, rainy yağmurlu, snowy karlı, windy rüzgârlı, foggy sisli, cloudy bulutlu, stormy fırtınalı, freezing dondurucu.",
+   "ornek": "It’s foggy. → Hava sisli.",
+   "tuzak": "like’ı burada “sevmek” sanmak; bu kalıpta “nasıl” anlamı verir."
+  },
+  {
+   "baslik": "Tatil türünü sözcükten bul",
+   "metin": "beach, sand, sunbathe → deniz tatili. museum, historic site, palace → kültür turu. tent, forest → kamp. ski, snow → kayak. Her şey fiyata dâhilse all-inclusive.",
+   "ornek": "“We slept in a tent.” → camping",
+   "tuzak": "Tek sözcüğe bakıp karar vermek; ikinci bir kanıt ara."
+  },
+  {
+   "baslik": "Koşulları tek tek işaretle",
+   "metin": "İlan ve tablo sorusunda kişinin isteklerini yaz: para, hava, yer. Her seçeneğe tek tek uygula. Bir koşulu bile tutmayan elenir.",
+   "ornek": "warm ✓ new ✗ → elendi",
+   "tuzak": "İlk koşula uyan seçeneği hemen işaretlemek."
+  }
+ ],
+ "gorsel": [
+  {
+   "baslik": "Zaman belli mi, değil mi?",
+   "svg": "<svg viewBox='0 0 320 196'><rect class='c-cizgi' x='10' y='8' width='300' height='34' rx='5'/><text class='c-yazi' x='160' y='30' font-size='15' text-anchor='middle'>Zaman söylenmiş mi?</text><line class='c-cizgi' x1='90' y1='42' x2='80' y2='66'/><line class='c-cizgi' x1='230' y1='42' x2='240' y2='66'/><text class='c-yazi' x='64' y='60' font-size='13' text-anchor='middle'>evet</text><text class='c-yazi' x='258' y='60' font-size='13' text-anchor='middle'>hayır</text><rect class='c-dolu2' x='10' y='68' width='140' height='50' rx='5'/><text class='c-yazi' x='80' y='89' font-size='14' text-anchor='middle'>last year, ago</text><text class='c-yazi' x='80' y='108' font-size='14' text-anchor='middle'>in 2020</text><rect class='c-dolu3' x='170' y='68' width='140' height='50' rx='5'/><text class='c-yazi' x='240' y='89' font-size='14' text-anchor='middle'>ever, never</text><text class='c-yazi' x='240' y='108' font-size='14' text-anchor='middle'>three times</text><rect class='c-dolu' x='10' y='132' width='140' height='50' rx='5'/><text class='c-yazi' x='80' y='153' font-size='15' text-anchor='middle'>I went</text><text class='c-yazi' x='80' y='173' font-size='15' text-anchor='middle'>I saw</text><rect class='c-dolu' x='170' y='132' width='140' height='50' rx='5'/><text class='c-yazi' x='240' y='153' font-size='15' text-anchor='middle'>I have been</text><text class='c-yazi' x='240' y='173' font-size='15' text-anchor='middle'>I have seen</text></svg>",
+   "balon": [
+    {
+     "x": 6,
+     "y": 13,
+     "metin": "Önce zamanı gösteren söze bak."
+    },
+    {
+     "x": 5,
+     "y": 37,
+     "metin": "Belli bir an var: geçen yıl, iki yıl önce."
+    },
+    {
+     "x": 95,
+     "y": 37,
+     "metin": "Hayat boyu deneyim: hiç, üç kez."
+    },
+    {
+     "x": 5,
+     "y": 82,
+     "metin": "Fiilin ikinci hâli, tek başına."
+    },
+    {
+     "x": 95,
+     "y": 82,
+     "metin": "have ya da has ile üçüncü hâl."
+    }
+   ]
+  }
+ ],
+ "kagit": [
+  {
+   "soru": "Complete: “I ---- to Bursa in 2023.” (went / have been / go)",
+   "satir": [
+    {
+     "yaz": "in 2023 → altını çiz",
+     "balon": "Zaman sözü varsa önce onu bul."
+    },
+    {
+     "yaz": "Belli bir geçmiş zaman",
+     "balon": "Olup bitmiş, yılı belli."
+    },
+    {
+     "yaz": "have been → ele",
+     "balon": "have been zaman söylenmediğinde kullanılır."
+    },
+    {
+     "yaz": "go → ele, geniş zaman",
+     "balon": "Her zaman yapılan işler için."
+    },
+    {
+     "yaz": "went → ikinci hâl, uygun",
+     "balon": "go fiilinin geçmişi went’tir."
+    }
+   ],
+   "sonuc": "went"
+  },
+  {
+   "soru": "“Zoe wants to see historic buildings. She doesn’t like hot weather. Place A: 35°C, sandy beach. Place B: 17°C, old castle. Place C: 15°C, big shopping centre.” Which place is good for her?",
+   "satir": [
+    {
+     "yaz": "İstek 1: historic buildings (tarihî yapılar)",
+     "balon": "Her isteği ayrı satıra yaz."
+    },
+    {
+     "yaz": "İstek 2: hot olmasın (sıcak olmasın)",
+     "balon": "doesn’t like: sevmiyor."
+    },
+    {
+     "yaz": "A: 35°C ✗",
+     "balon": "Çok sıcak, hemen eledik."
+    },
+    {
+     "yaz": "C: serin ✓, tarih yok ✗",
+     "balon": "Tek koşul yetmez, ikisi de gerekir."
+    },
+    {
+     "yaz": "B: 17°C ✓, old castle ✓",
+     "balon": "castle kale demek, tarihî yapıdır."
+    }
+   ],
+   "sonuc": "Place B"
+  }
+ ],
+ "sorular": [
+  {
+   "id": "tourism-01",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "Which of the following is about the WEATHER?",
+   "sik": [
+    "ancient",
+    "crowded",
+    "rainy",
+    "delicious"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Ancient “çok eski, antik” demek; yapılar için söylenir.",
+    "Crowded “kalabalık” demek; yerler için söylenir.",
+    null,
+    "Delicious “lezzetli” demek; yemekler için söylenir."
+   ],
+   "ipucu": [
+    "Weather “hava durumu” demek.",
+    "Dışarı bakıp şemsiye almaya karar verdiren sözcüğü ara."
+   ],
+   "cozum": [
+    "rain: yağmur.",
+    "rainy: yağmurlu, hava durumunu anlatır."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "tourism-02",
+   "rol": "yoklama",
+   "basamak": 1,
+   "metin": "Visitor: Excuse me, how can I get to the ---- ?\nLocal: It’s next to the park. You can see very old statues, coins and pots there.",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "museum",
+    "bus station",
+    "bakery",
+    "beach"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Otogarda eski heykeller sergilenmez.",
+    "Bakery fırındır; orada ekmek bulunur.",
+    "Beach plajdır; heykel ve sikke sergilenmez."
+   ],
+   "ipucu": [
+    "Statues (heykeller), coins (sikkeler), pots (çömlekler) nerede sergilenir?",
+    "Eski eşyaların sergilendiği yer: müze."
+   ],
+   "cozum": [
+    "very old statues, coins and pots: çok eski heykel, sikke ve çömlekler.",
+    "Bunlar müzede görülür: museum."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "tourism-03",
+   "rol": "yoklama",
+   "basamak": 2,
+   "metin": "I have ---- been to Italy, but I want to go there one day.",
+   "kok": "Which word completes the sentence?",
+   "sik": [
+    "ever",
+    "twice",
+    "yesterday",
+    "never"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Ever çoğunlukla soruda kullanılır: Have you ever been…?",
+    "Twice “iki kez” demek; “bir gün gitmek istiyorum” sözü hiç gitmediğini gösteriyor.",
+    "Yesterday “dün” demek; have been ile kullanılmaz.",
+    null
+   ],
+   "ipucu": [
+    "“But I want to go there one day”: ama bir gün gitmek istiyorum. Gitmiş mi?",
+    "“Hiç” anlamını cümleye katan sözcüğü ara."
+   ],
+   "cozum": [
+    "Bir gün gitmek istiyor: daha gitmemiş.",
+    "have never been: hiç gitmedim."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "tourism-04",
+   "rol": "yoklama",
+   "basamak": 3,
+   "metin": "My family and I stayed at a resort in Antalya last August. Everything was in the price: three meals, drinks and even the water park. We didn’t pay for anything else. The weather was hot and sunny every day, so we swam a lot.",
+   "kok": "What kind of holiday did they have?",
+   "sik": [
+    "a camping holiday",
+    "an all-inclusive holiday",
+    "a skiing holiday",
+    "a cultural tour"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Çadır ya da kamp geçmiyor; tatil köyünde (resort) kalmışlar.",
+    null,
+    "Hava sıcak ve güneşliydi; kar yok.",
+    "Müze ya da tarihî yer gezdikleri söylenmiyor."
+   ],
+   "ipucu": [
+    "“Everything was in the price” ne demek? Her şey fiyatın içindeydi.",
+    "Inclusive “içinde, dâhil” demektir."
+   ],
+   "cozum": [
+    "Yemek, içecek ve su parkı fiyata dâhil.",
+    "Her şey dâhil: all-inclusive."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "tourism-05",
+   "rol": "yoklama",
+   "basamak": 4,
+   "metin": "The Kaya family wants to visit a city this weekend. They want to walk around the old streets, so they need dry and warm weather.",
+   "kok": "Which city is the best choice for them?",
+   "sekil": "<svg viewBox='0 0 320 180'><rect class='c-dolu' x='10' y='6' width='80' height='30' rx='0'/><text class='c-yazi' x='50' y='26' font-size='14' text-anchor='middle'>city</text><rect class='c-dolu' x='90' y='6' width='120' height='30' rx='0'/><text class='c-yazi' x='150' y='26' font-size='14' text-anchor='middle'>weather</text><rect class='c-dolu' x='210' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='260' y='26' font-size='14' text-anchor='middle'>temperature</text><rect class='c-cizgi' x='10' y='36' width='80' height='30' rx='0'/><text class='c-yazi' x='50' y='56' font-size='14' text-anchor='middle'>Rize</text><rect class='c-cizgi' x='90' y='36' width='120' height='30' rx='0'/><text class='c-yazi' x='150' y='56' font-size='14' text-anchor='middle'>rainy</text><rect class='c-cizgi' x='210' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='260' y='56' font-size='14' text-anchor='middle'>14°C</text><rect class='c-cizgi' x='10' y='66' width='80' height='30' rx='0'/><text class='c-yazi' x='50' y='86' font-size='14' text-anchor='middle'>Mardin</text><rect class='c-cizgi' x='90' y='66' width='120' height='30' rx='0'/><text class='c-yazi' x='150' y='86' font-size='14' text-anchor='middle'>sunny</text><rect class='c-cizgi' x='210' y='66' width='100' height='30' rx='0'/><text class='c-yazi' x='260' y='86' font-size='14' text-anchor='middle'>22°C</text><rect class='c-cizgi' x='10' y='96' width='80' height='30' rx='0'/><text class='c-yazi' x='50' y='116' font-size='14' text-anchor='middle'>Kars</text><rect class='c-cizgi' x='90' y='96' width='120' height='30' rx='0'/><text class='c-yazi' x='150' y='116' font-size='14' text-anchor='middle'>snowy</text><rect class='c-cizgi' x='210' y='96' width='100' height='30' rx='0'/><text class='c-yazi' x='260' y='116' font-size='14' text-anchor='middle'>−4°C</text><rect class='c-cizgi' x='10' y='126' width='80' height='48' rx='0'/><text class='c-yazi' x='50' y='155' font-size='14' text-anchor='middle'>İzmir</text><rect class='c-cizgi' x='90' y='126' width='120' height='48' rx='0'/><text class='c-yazi' x='150' y='146' font-size='14' text-anchor='middle'>stormy, heavy</text><text class='c-yazi' x='150' y='164' font-size='14' text-anchor='middle'>rain</text><rect class='c-cizgi' x='210' y='126' width='100' height='48' rx='0'/><text class='c-yazi' x='260' y='155' font-size='14' text-anchor='middle'>21°C</text></svg>",
+   "sik": [
+    "Rize",
+    "Mardin",
+    "Kars",
+    "İzmir"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Hava yağmurlu; kuru hava istiyorlar.",
+    null,
+    "Hava karlı ve −4 derece; sıcak değil.",
+    "21 derece ama fırtınalı ve yağmurlu (stormy, heavy rain)."
+   ],
+   "ipucu": [
+    "İki koşul var: dry (kuru) ve warm (ılık, sıcak).",
+    "Önce yağmur ya da kar olanları ele, sonra sıcaklığa bak."
+   ],
+   "cozum": [
+    "Rize: rainy, elenir.",
+    "Kars: snowy, elenir.",
+    "İzmir: heavy rain, elenir.",
+    "Mardin: güneşli ve 22 derece, uygun."
+   ],
+   "sure": 110
+  },
+  {
+   "id": "tourism-06",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Which word means “very old, from a long time ago”?",
+   "sik": [
+    "modern",
+    "coastal",
+    "rural",
+    "ancient"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Modern “çağdaş, yeni” demek; zıt anlamlı.",
+    "Coastal “kıyıda olan” demek; yaşla ilgisi yok.",
+    "Rural “kırsal” demek; köy yerleri için kullanılır.",
+    null
+   ],
+   "ipucu": [
+    "“Çok eski, uzun zaman öncesinden” anlamını arıyorsun.",
+    "Antik kent sözünün İngilizcesi: ---- city."
+   ],
+   "cozum": [
+    "very old: çok eski.",
+    "Aynı anlam: ancient, antik."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "tourism-07",
+   "rol": "calis",
+   "basamak": 1,
+   "metin": "Look! Everything is white, and children are making a snowman.",
+   "kok": "What is the weather like?",
+   "sik": [
+    "It’s snowy.",
+    "It’s foggy.",
+    "It’s sunny.",
+    "It’s windy."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Foggy sisli demek; kardan adam yapılmaz.",
+    "Sunny güneşli demek; her yeri beyaz yapan güneş değil.",
+    "Windy rüzgârlı demek; snowman bununla ilgili değil."
+   ],
+   "ipucu": [
+    "Snowman sözcüğünün içindeki snow nedir?",
+    "Her yer beyaz (white). Beyaz yapan ne yağar?"
+   ],
+   "cozum": [
+    "snow: kar, snowman: kardan adam.",
+    "Hava karlı: snowy."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "tourism-08",
+   "rol": "calis",
+   "basamak": 1,
+   "metin": "Traveller: Have you ever been to Pamukkale?\nFriend: ----, I have. I went there two years ago.",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "No",
+    "Never",
+    "Yes",
+    "Why"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "No’dan sonra haven’t gelirdi; ayrıca iki yıl önce gitmiş.",
+    "Never “hiç” demek; iki yıl önce gitmiş.",
+    null,
+    "Why “neden” diye sorar; burada soru değil cevap var."
+   ],
+   "ipucu": [
+    "Ardından “I have” ve “I went there” geliyor. Gitmiş mi?",
+    "went: gittim. Cevap olumlu."
+   ],
+   "cozum": [
+    "I went there two years ago: iki yıl önce gittim.",
+    "Olumlu kısa cevap: Yes, I have."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "tourism-09",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "Ece has ---- to Göbeklitepe three times.",
+   "kok": "Which of the following completes the sentence?",
+   "sik": [
+    "been",
+    "go",
+    "went",
+    "going"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Has’tan sonra fiilin üçüncü hâli gerekir; go birinci hâldir.",
+    "Went ikinci hâldir ve has olmadan kullanılır.",
+    "-ing has ile kullanılmaz."
+   ],
+   "ipucu": [
+    "Has gördüğünde fiilin kaçıncı hâli gelir?",
+    "“Bir yerde bulunmuş” anlamı have/has … to ile verilir."
+   ],
+   "cozum": [
+    "has + fiilin üçüncü hâli.",
+    "“…e gitmiş, orada bulunmuş”: has been to."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "tourism-10",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "We would rather stay in a quiet village than in a big city because we want to get away from ----.",
+   "kok": "Which of the following completes the sentence?",
+   "sik": [
+    "fresh air and trees",
+    "noise and traffic",
+    "silence",
+    "animals and farms"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Temiz hava ve ağaç köyde bulunur; bunlardan kaçılmıyor.",
+    null,
+    "Silence “sessizlik”; sessiz köyü zaten bunun için istiyorlar.",
+    "Hayvan ve çiftlik köyde bulunur; şehirden kaçma nedeni olamaz."
+   ],
+   "ipucu": [
+    "Get away from “…den uzaklaşmak” demek.",
+    "Büyük şehirde olup sakin köyde olmayan nedir?"
+   ],
+   "cozum": [
+    "quiet village istiyorlar: sakin köy.",
+    "Şehirde gürültü ve trafik vardır: noise and traffic."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "tourism-11",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "Bilal ---- to Trabzon last summer. He visited Sumela Monastery.",
+   "kok": "Which of the following completes the text?",
+   "sik": [
+    "has been",
+    "goes",
+    "will go",
+    "went"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Last summer belli bir geçmiş zaman; have/has ile kullanılmaz.",
+    "Goes geniş zaman; geçen yaz olup bitmiş.",
+    "Will go gelecek zaman; geçen yaz geride kaldı.",
+    null
+   ],
+   "ipucu": [
+    "Last summer ne demek? Zaman belli mi, belirsiz mi?",
+    "İkinci cümledeki visited geçmiş zamanda. İlk fiil de aynı zamanda olur."
+   ],
+   "cozum": [
+    "last summer: geçen yaz, zamanı belli geçmiş.",
+    "Fiil ikinci hâlde: went."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "tourism-12",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Aylin: Where did you go on holiday?\nOscar: I went to Cappadocia.\nAylin: ----\nOscar: It was incredible! I watched the balloons early in the morning.",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "How did you go there?",
+    "When are you going?",
+    "How was it?",
+    "Who did you go with?"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Ulaşım sorusu; cevapta otobüs ya da uçak olurdu.",
+    "Oscar gitmiş gelmiş; cevap da zaman söylemiyor.",
+    null,
+    "Kişi sorusu; cevapta kişi yok."
+   ],
+   "ipucu": [
+    "Cevap “It was incredible!” İnanılmazdı. Hangi soruya böyle cevap verilir?",
+    "Aylin tatilin nasıl geçtiğini soruyor."
+   ],
+   "cozum": [
+    "incredible: inanılmaz, bir yorum.",
+    "Yorum isteyen soru: How was it? (Nasıldı?)"
+   ],
+   "sure": 80
+  },
+  {
+   "id": "tourism-13",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Hello! I’m Marta. I’m not interested in museums or shopping. On holiday, I just want to lie on the sand, listen to the waves, swim and forget about work.",
+   "kok": "Which holiday is the best for Marta?",
+   "sik": [
+    "a guided tour of ancient cities",
+    "a skiing trip in the mountains",
+    "a weekend in a big shopping city",
+    "a week at a quiet seaside resort"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Müze ve tarih ilgisini çekmiyor.",
+    "Kum ve dalga istiyor; dağda deniz yok.",
+    "Shopping (alışveriş) ile ilgilenmediğini söylüyor.",
+    null
+   ],
+   "ipucu": [
+    "Sand (kum), waves (dalgalar), swim (yüzmek) nerede olur?",
+    "Seaside “deniz kenarı” demek."
+   ],
+   "cozum": [
+    "sand, waves, swim: deniz kenarı.",
+    "museums ve shopping istemiyor.",
+    "En uygunu: quiet seaside resort."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "tourism-14",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Welcome to Green Valley! It is a small village in the countryside. You can stay in a wooden house and eat home-made breakfast. In spring, the weather is cool and sometimes foggy in the mornings, so bring a jacket. There isn’t a beach here, but you can swim in the lake in July.",
+   "kok": "Which of the following is NOT correct about Green Valley?",
+   "sik": [
+    "Visitors need warm clothes in spring.",
+    "Visitors can stay in wooden houses.",
+    "Tourists can sunbathe on its beach.",
+    "Swimming in the lake is possible in summer."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Metinde var: Bahar serin, ceket getirin.",
+    "Metinde var: You can stay in a wooden house.",
+    null,
+    "Metinde var: Temmuzda gölde yüzebilirsiniz."
+   ],
+   "ipucu": [
+    "Kökteki NOT sözcüğünü daire içine al: Metne uymayanı arıyorsun.",
+    "“There isn’t a beach here” cümlesi hangi şıkla çelişiyor?"
+   ],
+   "cozum": [
+    "There isn’t a beach: plaj yok.",
+    "Plajda güneşlenmek mümkün değil.",
+    "Ceket, ahşap ev ve göl metinde var."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "tourism-15",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Nehir has been to four countries. She has seen ancient temples and big palaces, but she has never seen snow! She always travels in summer because she is a teacher and schools are closed then. Next year, she wants to change this. She is going to visit a cold country in January and learn to ski.",
+   "kok": "Why does Nehir always travel in summer?",
+   "sik": [
+    "Because she doesn’t like cold weather.",
+    "Because she doesn’t work in that season.",
+    "Because summer holidays are cheaper.",
+    "Because palaces are closed in winter."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Tersine, ocakta soğuk bir ülkeye gitmek istiyor.",
+    null,
+    "Fiyat metinde hiç geçmiyor.",
+    "Kapalı olan saraylar değil, yazın okullar."
+   ],
+   "ipucu": [
+    "Metinde because sözcüğünü bul, sağını oku.",
+    "Öğretmen ve okullar yazın kapalı. Öyleyse yazın ne yapmıyor?"
+   ],
+   "cozum": [
+    "because she is a teacher and schools are closed then.",
+    "Okul kapalı: O mevsimde çalışmıyor.",
+    "Aynı anlam: she doesn’t work in that season."
+   ],
+   "sure": 110
+  },
+  {
+   "id": "tourism-16",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Kaan is looking at two holiday ads. He has 8000 liras. He wants breakfast in the price, and he would like to visit historic places.",
+   "kok": "Which of the following is CORRECT?",
+   "sekil": "<svg viewBox='0 0 320 194'><rect class='c-cizgi' x='4' y='4' width='312' height='184' rx='8'/><rect class='c-dolu2' x='4' y='4' width='312' height='32' rx='8'/><text class='c-yazi' x='160' y='26' font-size='15' text-anchor='middle'>HOLIDAY ADS</text><text class='c-yazi' x='18' y='60' font-size='14' text-anchor='start'>CITY TOUR: 3 days, 7600 TL</text><text class='c-yazi' x='18' y='85' font-size='14' text-anchor='start'>breakfast included, a museum and an</text><text class='c-yazi' x='18' y='105' font-size='14' text-anchor='start'>ancient city</text><text class='c-yazi' x='18' y='130' font-size='14' text-anchor='start'>BLUE BAY: 3 days, 9500 TL</text><text class='c-yazi' x='18' y='155' font-size='14' text-anchor='start'>all meals included, private beach,</text><text class='c-yazi' x='18' y='175' font-size='14' text-anchor='start'>water sports</text></svg>",
+   "sik": [
+    "Kaan should choose City Tour because it matches all his wishes.",
+    "Kaan should choose Blue Bay because it is cheaper.",
+    "Kaan can’t choose City Tour because meals are not in the price.",
+    "Kaan can visit an ancient city with Blue Bay."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Blue Bay 9500 lira; hem pahalı hem tarihî yer yok.",
+    "Kahvaltı fiyata dâhil (breakfast included).",
+    "Blue Bay ilanında plaj ve su sporları var, antik kent yok."
+   ],
+   "ipucu": [
+    "Kaan’ın üç koşulunu yaz: 8000 lira, breakfast, historic places.",
+    "Included “dâhil” demek. Her ilanda üç koşulu tek tek işaretle."
+   ],
+   "cozum": [
+    "City Tour: 7600 lira, bütçeye uyar.",
+    "breakfast included: kahvaltı dâhil.",
+    "ancient city ve museum: tarihî yerler var.",
+    "Blue Bay 9500 lira, bütçeyi aşar."
+   ],
+   "sure": 110
+  },
+  {
+   "id": "tourism-17",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Interviewer: Have you ever travelled abroad?\nHarun: Yes, I have. I have been to Japan and Spain.\nInterviewer: Which one did you like more?\nHarun: Spain was sunny and people were friendly. But the food and the architecture in Japan were fascinating. I would rather visit Japan again.\nInterviewer: Is there a place on your list?\nHarun: Yes! I’ve never seen the pyramids in Egypt.",
+   "kok": "Which of the following is CORRECT about Harun?",
+   "sik": [
+    "He has visited Egypt.",
+    "He found people in Spain unfriendly.",
+    "He wants to go to a country for the second time.",
+    "He has never travelled to another country."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Piramitleri hiç görmediğini söylüyor (never).",
+    "Friendly dedi: cana yakın. Un- tersini yapar.",
+    null,
+    "Japonya ve İspanya’ya gitmiş."
+   ],
+   "ipucu": [
+    "Again “yeniden” demek. Harun hangi ülke için söylüyor?",
+    "“For the second time” ikinci kez demektir."
+   ],
+   "cozum": [
+    "I would rather visit Japan again: Japonya’yı yeniden görmek istiyor.",
+    "Bir kez gitmişti; yeniden gitmek ikinci kez olur."
+   ],
+   "sure": 110
+  },
+  {
+   "id": "tourism-18",
+   "rol": "kanit7",
+   "basamak": 2,
+   "metin": "Three students are talking about their holidays.\nAda: I have never slept in a tent.\nCem: I have been to the seaside many times, but I have never seen an ancient city.\nLale: I have visited lots of museums, but I have never been on a plane.",
+   "kok": "Who will do something for the first time on this holiday: “We’ll go to Bodrum by bus, stay in a hotel and visit an ancient theatre in an ancient city”?",
+   "sik": [
+    "only Ada",
+    "only Cem",
+    "only Lale",
+    "Ada and Lale"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Ada’nın yapmadığı şey çadırda uyumak; bu tatilde otelde kalınıyor.",
+    null,
+    "Lale’nin yapmadığı şey uçağa binmek; bu tatile otobüsle gidiliyor.",
+    "Çadır da uçak da bu tatilde yok."
+   ],
+   "ipucu": [
+    "Her öğrencinin never ile söylediği şeyi yaz: tent, ancient city, plane.",
+    "Tatilde çadır, uçak, antik kent; hangisi var?"
+   ],
+   "cozum": [
+    "Ada: tent. Tatilde otel var, çadır yok.",
+    "Lale: plane. Tatile otobüsle gidiliyor.",
+    "Cem: ancient city. Tatilde antik kent var; ilk kez görecek."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "tourism-19",
+   "rol": "kanit7",
+   "basamak": 2,
+   "metin": "---- you ever ---- in a tree house?\nNo, I haven’t.",
+   "kok": "Which of the following completes the question?",
+   "sik": [
+    "Have / stayed",
+    "Did / stayed",
+    "Do / stay",
+    "Are / staying"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Cevap haven’t ile veriliyor; soru da have ile kurulur.",
+    "Cevap don’t olurdu; burada haven’t var.",
+    "Cevap I’m not olurdu; burada haven’t var."
+   ],
+   "ipucu": [
+    "Cevaptaki yardımcı sözcüğe bak: haven’t.",
+    "Soru ve kısa cevap aynı yardımcıyı kullanır."
+   ],
+   "cozum": [
+    "Kısa cevap: No, I haven’t. Soru Have ile başlar.",
+    "Have you ever + üçüncü hâl: stayed."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "tourism-20",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "It is freezing in Erzurum today. You should ----.",
+   "kok": "Which of the following completes the text?",
+   "sik": [
+    "put on sunscreen and a hat for the beach",
+    "wear shorts and sandals",
+    "go swimming in the lake",
+    "wear a coat and gloves"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Bu, sıcak ve güneşli hava için bir öneri.",
+    "Şort ve sandalet sıcak havada giyilir.",
+    "Dondurucu havada gölde yüzülmez.",
+    null
+   ],
+   "ipucu": [
+    "Freezing “dondurucu soğuk” demek.",
+    "Çok soğukta ne giyersin? Coat mont, gloves eldiven."
+   ],
+   "cozum": [
+    "freezing: çok soğuk.",
+    "coat and gloves: mont ve eldiven."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "tourism-21",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Guide: Ephesus is one of the most popular ancient cities in Türkiye. It is near Selçuk, in İzmir. Every year many tourists come here. You can walk on its marble streets and see the Library of Celsus and a huge theatre. There isn’t much shade, so please bring some water and a hat in summer.",
+   "kok": "Which question does NOT have an answer in the text?",
+   "sik": [
+    "How much is the entrance ticket?",
+    "Where is Ephesus?",
+    "What can visitors see there?",
+    "Why should visitors bring a hat?"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Cevabı var: Selçuk yakınında, İzmir’de.",
+    "Cevabı var: kütüphane ve tiyatro.",
+    "Cevabı var: Gölge az (There isn’t much shade)."
+   ],
+   "ipucu": [
+    "Dört sorunun neyi sorduğunu yaz: yer, görülecekler, neden, fiyat.",
+    "Metinde para ile ilgili bir sözcük var mı?"
+   ],
+   "cozum": [
+    "Yer: near Selçuk, in İzmir.",
+    "Görülecekler: library, theatre.",
+    "Şapka: gölge az.",
+    "Bilet fiyatı metinde yok."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "tourism-22",
+   "rol": "kanit7",
+   "basamak": 4,
+   "metin": "The table shows how many tourists stayed at Hotel Lavanta in four seasons.",
+   "kok": "Which of the following is CORRECT according to the table?",
+   "sekil": "<svg viewBox='0 0 320 162'><rect class='c-dolu' x='30' y='6' width='140' height='30' rx='0'/><text class='c-yazi' x='100' y='26' font-size='14' text-anchor='middle'>season</text><rect class='c-dolu' x='170' y='6' width='120' height='30' rx='0'/><text class='c-yazi' x='230' y='26' font-size='14' text-anchor='middle'>tourists</text><rect class='c-cizgi' x='30' y='36' width='140' height='30' rx='0'/><text class='c-yazi' x='100' y='56' font-size='14' text-anchor='middle'>spring</text><rect class='c-cizgi' x='170' y='36' width='120' height='30' rx='0'/><text class='c-yazi' x='230' y='56' font-size='14' text-anchor='middle'>150</text><rect class='c-cizgi' x='30' y='66' width='140' height='30' rx='0'/><text class='c-yazi' x='100' y='86' font-size='14' text-anchor='middle'>summer</text><rect class='c-cizgi' x='170' y='66' width='120' height='30' rx='0'/><text class='c-yazi' x='230' y='86' font-size='14' text-anchor='middle'>480</text><rect class='c-cizgi' x='30' y='96' width='140' height='30' rx='0'/><text class='c-yazi' x='100' y='116' font-size='14' text-anchor='middle'>autumn</text><rect class='c-cizgi' x='170' y='96' width='120' height='30' rx='0'/><text class='c-yazi' x='230' y='116' font-size='14' text-anchor='middle'>210</text><rect class='c-cizgi' x='30' y='126' width='140' height='30' rx='0'/><text class='c-yazi' x='100' y='146' font-size='14' text-anchor='middle'>winter</text><rect class='c-cizgi' x='170' y='126' width='120' height='30' rx='0'/><text class='c-yazi' x='230' y='146' font-size='14' text-anchor='middle'>60</text></svg>",
+   "sik": [
+    "The hotel had the most tourists in winter.",
+    "Fewer tourists came in summer than in spring.",
+    "The hotel was empty in winter.",
+    "Autumn was busier than spring."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Kışın 60 ile en az turist gelmiş.",
+    "Yazın 480, baharda 150; yazın daha çok.",
+    "Empty “boş” demek; 60 kişi kalmış.",
+    null
+   ],
+   "ipucu": [
+    "Mevsimleri çevir: spring ilkbahar, summer yaz, autumn sonbahar, winter kış.",
+    "Busier “daha kalabalık, yoğun” demek. İki sayıyı karşılaştır."
+   ],
+   "cozum": [
+    "autumn 210, spring 150.",
+    "210, 150’den çok: Sonbahar daha yoğun.",
+    "winter 60: en az ama boş değil."
+   ],
+   "sure": 110
+  },
+  {
+   "id": "tourism-23",
+   "rol": "kanit21",
+   "basamak": 2,
+   "metin": "Dear Mum,\nGreetings from the Black Sea! We arrived in Rize on Monday. It has rained every day, but I don’t mind because everything is so green here. Yesterday we climbed up to a high plateau. At first it was foggy and we couldn’t see anything. Then the sun came out, and the view was breathtaking! We have tried the local corn bread, too. I haven’t bought you a present yet, but don’t worry, we have two more days here.\nLove, Yiğit",
+   "kok": "Which of the following is NOT correct according to the postcard?",
+   "sik": [
+    "Yiğit is still on holiday.",
+    "Yiğit has eaten local food.",
+    "Yiğit is unhappy because of the rain.",
+    "The weather changed on the plateau."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "“We have two more days here”: iki günleri daha var.",
+    "Yöresel mısır ekmeğini denemişler.",
+    null,
+    "Önce sisliydi, sonra güneş çıktı."
+   ],
+   "ipucu": [
+    "Kökteki NOT sözcüğünü daire içine al: Metne uymayanı arıyorsun.",
+    "“I don’t mind” ne demek? “Benim için sorun değil.”"
+   ],
+   "cozum": [
+    "It has rained every day, but I don’t mind: yağmur onu üzmüyor.",
+    "Nedeni: her yer yemyeşil.",
+    "Kalan iki gün, mısır ekmeği ve sisin dağılması metinde var."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "tourism-24",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Would you rather go on a city tour or relax on the beach?\n---- I love learning about history.",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "I’d rather relax on the beach.",
+    "I’d prefer the city tour.",
+    "Yes, I would.",
+    "I have never liked history."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Neden olarak tarihi söylüyor; plaj buna uymaz.",
+    null,
+    "Soru iki seçenekten birini istiyor; evet demek cevap olmaz.",
+    "Hemen ardından tarihi sevdiğini söylüyor."
+   ],
+   "ipucu": [
+    "Tarih (history) öğrenmeyi seven kişi hangisini seçer?",
+    "Tarihî yerler şehir turunda görülür."
+   ],
+   "cozum": [
+    "I love learning about history: tarih öğrenmeyi severim.",
+    "Buna uyan seçim: the city tour."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "tourism-25",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Tourist: Hi! I’d like to see the old castle.\nOfficer: I’m afraid it’s closed today because of the strong wind.\nTourist: Oh, no! ----\nOfficer: You can visit the Carpet Museum. It’s indoors and it’s free.",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "Where is the Carpet Museum?",
+    "What time does the castle open?",
+    "How is the weather today?",
+    "What else can I do today?"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Müzeyi görevli ilk kez cevabında söylüyor; turist daha bilmiyor.",
+    "Cevapta saat yok, başka bir yer öneriliyor.",
+    "Rüzgârlı olduğunu görevli zaten söyledi.",
+    null
+   ],
+   "ipucu": [
+    "Cevap bir öneri: “Halı Müzesi’ni gezebilirsiniz.”",
+    "What else “başka ne” demektir."
+   ],
+   "cozum": [
+    "Kale kapalı; turist başka bir seçenek arıyor.",
+    "Cevap yeni bir yer öneriyor.",
+    "Uygun soru: What else can I do today?"
+   ],
+   "sure": 80
+  },
+  {
+   "id": "tourism-26",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Mete and Su are planning a trip. Mete has already been to the places with a tick (✓). Su wants to go somewhere warm. Mete wants to see a new place.",
+   "kok": "Which place is good for BOTH of them?",
+   "sekil": "<svg viewBox='0 0 320 162'><rect class='c-dolu' x='15' y='6' width='110' height='30' rx='0'/><text class='c-yazi' x='70' y='26' font-size='14' text-anchor='middle'>place</text><rect class='c-dolu' x='125' y='6' width='110' height='30' rx='0'/><text class='c-yazi' x='180' y='26' font-size='14' text-anchor='middle'>temperature</text><rect class='c-dolu' x='235' y='6' width='70' height='30' rx='0'/><text class='c-yazi' x='270' y='26' font-size='14' text-anchor='middle'>Mete</text><rect class='c-cizgi' x='15' y='36' width='110' height='30' rx='0'/><text class='c-yazi' x='70' y='56' font-size='14' text-anchor='middle'>Bodrum</text><rect class='c-cizgi' x='125' y='36' width='110' height='30' rx='0'/><text class='c-yazi' x='180' y='56' font-size='14' text-anchor='middle'>18°C</text><rect class='c-cizgi' x='235' y='36' width='70' height='30' rx='0'/><text class='c-yazi' x='270' y='56' font-size='14' text-anchor='middle'>✓</text><rect class='c-cizgi' x='15' y='66' width='110' height='30' rx='0'/><text class='c-yazi' x='70' y='86' font-size='14' text-anchor='middle'>Adana</text><rect class='c-cizgi' x='125' y='66' width='110' height='30' rx='0'/><text class='c-yazi' x='180' y='86' font-size='14' text-anchor='middle'>19°C</text><rect class='c-cizgi' x='235' y='66' width='70' height='30' rx='0'/><text class='c-yazi' x='270' y='86' font-size='14' text-anchor='middle'></text><rect class='c-cizgi' x='15' y='96' width='110' height='30' rx='0'/><text class='c-yazi' x='70' y='116' font-size='14' text-anchor='middle'>Ardahan</text><rect class='c-cizgi' x='125' y='96' width='110' height='30' rx='0'/><text class='c-yazi' x='180' y='116' font-size='14' text-anchor='middle'>−6°C</text><rect class='c-cizgi' x='235' y='96' width='70' height='30' rx='0'/><text class='c-yazi' x='270' y='116' font-size='14' text-anchor='middle'></text><rect class='c-cizgi' x='15' y='126' width='110' height='30' rx='0'/><text class='c-yazi' x='70' y='146' font-size='14' text-anchor='middle'>Bolu</text><rect class='c-cizgi' x='125' y='126' width='110' height='30' rx='0'/><text class='c-yazi' x='180' y='146' font-size='14' text-anchor='middle'>3°C</text><rect class='c-cizgi' x='235' y='126' width='70' height='30' rx='0'/><text class='c-yazi' x='270' y='146' font-size='14' text-anchor='middle'>✓</text></svg>",
+   "sik": [
+    "Bodrum",
+    "Ardahan",
+    "Adana",
+    "Bolu"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Sıcak ama Mete orayı görmüş; yeni yer istiyor.",
+    "Mete için yeni ama −6 derece; Su sıcak yer istiyor.",
+    null,
+    "Hem 3 derece hem Mete daha önce gitmiş."
+   ],
+   "ipucu": [
+    "Both “ikisi de” demek: iki koşul birden sağlanacak.",
+    "Önce ✓ olanları ele, sonra kalanların sıcaklığına bak."
+   ],
+   "cozum": [
+    "Mete için yeni yerler: Adana ve Ardahan.",
+    "Su için sıcak olan: Adana, 19 derece.",
+    "Ardahan −6 derece, soğuk."
+   ],
+   "sure": 110
+  },
+  {
+   "id": "tourism-27",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "A travel blogger writes: “Many people think a good holiday is an expensive holiday. I have stayed at five-star hotels, and they were comfortable. But I don’t remember much about them. I remember the old woman in a small village. She gave us hot soup on a snowy night, and we couldn’t speak the same language. I remember the bread, her smile and her stories with her hands.”",
+   "kok": "What does the blogger mean?",
+   "sik": [
+    "People and moments make a holiday special, not money.",
+    "Five-star hotels are always uncomfortable.",
+    "Tourists should learn the local language first.",
+    "Small villages are too cold for tourists."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Tersini söylüyor: they were comfortable, rahattılar.",
+    "Aynı dili konuşamamışlar ama yine de güzel bir anı olmuş.",
+    "Karlı gece bir ayrıntı; yazar köyü seviyor."
+   ],
+   "ipucu": [
+    "But sözcüğünden sonrası çoğu zaman asıl düşüncedir.",
+    "Yazar neyi hatırlıyor: oteli mi, insanı mı?"
+   ],
+   "cozum": [
+    "Pahalı oteller rahattı ama aklında kalmamış.",
+    "Hatırladığı: yaşlı kadın, çorba, gülümseme.",
+    "Demek ki tatili özel yapan insanlar ve anlardır."
+   ],
+   "sure": 110
+  }
+ ],
+ "hata": [
+  {
+   "soru": "“Two years ago” ile “go” fiilini kullanarak cümle kur: Ben, Konya.",
+   "satir": [
+    "two years ago: iki yıl önce, zaman belli",
+    "Zaman belli: have been kullanılır",
+    "I have been to Konya two years ago."
+   ],
+   "yanlis": 1,
+   "neden": "Zaman belli olunca have been değil, fiilin ikinci hâli kullanılır.",
+   "dogrusu": "I went to Konya two years ago."
+  },
+  {
+   "soru": "“He has never visited a museum.” cümlesini çevir.",
+   "satir": [
+    "He has visited: ziyaret etmiş",
+    "never: her zaman",
+    "Her zaman müze ziyaret etmiş."
+   ],
+   "yanlis": 1,
+   "neden": "Never “hiç, asla” demektir; “her zaman” always olurdu.",
+   "dogrusu": "Hiç müze ziyaret etmemiş."
+  },
+  {
+   "soru": "Soru: “Have you ever seen a palace?” Kısa ve olumsuz cevap ver.",
+   "satir": [
+    "Soru Have ile başlıyor",
+    "Olumsuz cevap No ile başlar",
+    "No, I don’t."
+   ],
+   "yanlis": 2,
+   "neden": "Soru Have ile başladıysa kısa cevap da have ile verilir.",
+   "dogrusu": "No, I haven’t."
+  }
+ ],
+ "soy": [
+  {
+   "cumle": [
+    {
+     "t": "Deniz has been to Bodrum, İzmir and Samsun.",
+     "g": true
+    },
+    {
+     "t": "His suitcase is dark green.",
+     "g": false
+    },
+    {
+     "t": "This year he wants to see a new city.",
+     "g": true
+    },
+    {
+     "t": "He usually travels with his uncle.",
+     "g": false
+    },
+    {
+     "t": "His uncle has two tickets: one for İzmir and one for Mardin.",
+     "g": true
+    },
+    {
+     "t": "The bus leaves early in the morning.",
+     "g": false
+    }
+   ],
+   "asil": "Deniz yeni bir şehir istiyor; gördükleri arasında olmayan Mardin."
+  },
+  {
+   "cumle": [
+    {
+     "t": "Sevgi hates cold weather.",
+     "g": true
+    },
+    {
+     "t": "She works at a post office.",
+     "g": false
+    },
+    {
+     "t": "In January, it is −8°C in Kars and 15°C in Mersin.",
+     "g": true
+    },
+    {
+     "t": "Kars is famous for its cheese.",
+     "g": false
+    },
+    {
+     "t": "Which city is better for her January holiday?",
+     "g": true
+    }
+   ],
+   "asil": "Soğuğu sevmiyor; ocakta 15 derece olan Mersin uygun."
+  }
+ ]
+}

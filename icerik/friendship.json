@@ -1,0 +1,1088 @@
+{
+ "id": "friendship",
+ "ders": "ingilizce",
+ "ad": "Friendship (Arkadaşlık)",
+ "soz": "İngilizce bir daveti, kabulü, reddi ve özrü tanıyacak; bir arkadaşı anlatan metinde kimin nasıl biri olduğunu bulacaksın.",
+ "nerede": "Yabancı bir arkadaşınla mesajlaşırken, oyun içinde yazışırken ya da bir davete kibarca cevap verirken işine yarar.",
+ "onkosul": [],
+ "temel": [
+  {
+   "baslik": "Kişi sözcükleri",
+   "metin": "I ben, you sen/siz, he o (erkek), she o (kız), it o (eşya, hayvan), we biz, they onlar. İngilizcede cümle çoğunlukla kişiyle başlar.",
+   "ornek": "She is my friend. → O (kız) benim arkadaşım."
+  },
+  {
+   "baslik": "Can ve can’t",
+   "metin": "“Can” yapabilmek, “can’t” yapamamak demek. Davet konuşmalarında “I can’t come” gelemem demektir.",
+   "ornek": "I can come. → Gelebilirim. / I can’t come. → Gelemem."
+  },
+  {
+   "baslik": "Gün ve saat",
+   "metin": "“On” günle, “at” saatle kullanılır. “p.m.” öğleden sonra, “a.m.” gece yarısından öğlene kadar demektir.",
+   "ornek": "on Friday at 5 p.m. → cuma günü saat 17.00’de"
+  }
+ ],
+ "hap": [
+  {
+   "baslik": "Davet: Would you like to",
+   "metin": "Birini çağırırken “Would you like to + eylem” kullanılır: “… ister misin?” Eylem yalın yazılır, ek almaz. “How about + -ing” ve “Shall we …?” da öneri yapar.",
+   "ornek": "Would you like to come? → Gelmek ister misin?",
+   "tuzak": "“Do you like” ile karıştırmak; o, genel olarak sevip sevmediğini sorar."
+  },
+  {
+   "baslik": "Kabul etmek",
+   "metin": "“Yes, I’d love to.”, “Sure!”, “That sounds great.”, “That’s a good idea.” kabul sözleridir. Çoğu zaman ardından saat ya da yer konuşulur.",
+   "ornek": "Sure! What time? → Elbette! Saat kaçta?",
+   "tuzak": "“I’d love to” görünce hemen kabul saymak; arkasından “but” geliyorsa rettir."
+  },
+  {
+   "baslik": "Reddetmek ve bahane",
+   "metin": "“I’m sorry, but I can’t.”, “I’m afraid I can’t.”, “I’d love to, but …” ret sözleridir. Ardından “I have to …” (… zorundayım) ile neden söylenir.",
+   "ornek": "I’d love to, but I have to study. → Çok isterdim ama çalışmalıyım.",
+   "tuzak": "Nedeni okumadan geçmek; “Why …?” sorusunun cevabı o cümlededir."
+  },
+  {
+   "baslik": "Arkadaş nasıl biri?",
+   "metin": "honest dürüst, generous cömert, loyal sadık, supportive destek olan, reliable güvenilir, funny komik. Olumsuzlar: selfish bencil, jealous kıskanç, arrogant kibirli.",
+   "ornek": "He never lies. → He is honest.",
+   "tuzak": "“Generous”u “genel”e benzetmek; anlamı cömerttir."
+  },
+  {
+   "baslik": "Arkadaşlık eylemleri",
+   "metin": "get on well with iyi anlaşmak, trust ve count on güvenmek, share paylaşmak, keep a secret sır saklamak, argue tartışmak, have in common ortak yönü olmak.",
+   "ornek": "I count on her. → Ona güvenirim.",
+   "tuzak": "“Count on”u saymak sanmak; “on” gelince anlam güvenmek olur."
+  },
+  {
+   "baslik": "Özür dilemek",
+   "metin": "“I’m sorry (about …)” ve “I apologize” özürdür. Karşılığı: “That’s OK.”, “Never mind.”, “Don’t worry.” (Sorun değil.)",
+   "ornek": "I’m sorry, I’m late. / That’s OK. → Geciktim, özür dilerim. / Sorun değil.",
+   "tuzak": "Özre “You’re welcome” demek; o, teşekküre verilen cevaptır."
+  }
+ ],
+ "gorsel": [
+  {
+   "baslik": "Davet konuşmasının yolu",
+   "svg": "<svg viewBox='0 0 320 190'><rect class='c-dolu' x='8' y='6' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='23' font-size='14' text-anchor='middle'>Would you like to come?</text><text class='c-yazi' x='133' y='39' font-size='12' text-anchor='middle'>Gelmek ister misin?</text><rect class='c-dolu2' x='8' y='52' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='69' font-size='14' text-anchor='middle'>Yes, I’d love to.</text><text class='c-yazi' x='133' y='85' font-size='12' text-anchor='middle'>Evet, çok isterim.</text><rect class='c-dolu3' x='8' y='98' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='115' font-size='14' text-anchor='middle'>I’d love to, but I can’t.</text><text class='c-yazi' x='133' y='131' font-size='12' text-anchor='middle'>İsterdim ama gelemem.</text><rect class='c-cizgi' x='8' y='144' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='161' font-size='14' text-anchor='middle'>I have to study.</text><text class='c-yazi' x='133' y='177' font-size='12' text-anchor='middle'>Ders çalışmam gerekiyor.</text></svg>",
+   "balon": [
+    {
+     "x": 90,
+     "y": 13.7,
+     "metin": "Davet: soru ile başlar."
+    },
+    {
+     "x": 90,
+     "y": 37.9,
+     "metin": "Kabul: ardından saat, yer gelir."
+    },
+    {
+     "x": 90,
+     "y": 62.1,
+     "metin": "Ret: “but” yönü değiştirir."
+    },
+    {
+     "x": 90,
+     "y": 86.3,
+     "metin": "Neden: “Why” sorusunun cevabı burada."
+    }
+   ]
+  },
+  {
+   "baslik": "Kim nasıl biri?",
+   "svg": "<svg viewBox='0 0 320 190'><rect class='c-dolu' x='8' y='6' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='23' font-size='14' text-anchor='middle'>tells the truth → honest</text><text class='c-yazi' x='133' y='39' font-size='12' text-anchor='middle'>doğruyu söyler → dürüst</text><rect class='c-dolu2' x='8' y='52' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='69' font-size='14' text-anchor='middle'>shares, gives → generous</text><text class='c-yazi' x='133' y='85' font-size='12' text-anchor='middle'>paylaşır, verir → cömert</text><rect class='c-dolu3' x='8' y='98' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='115' font-size='14' text-anchor='middle'>helps you → supportive</text><text class='c-yazi' x='133' y='131' font-size='12' text-anchor='middle'>yardım eder → destek olan</text><rect class='c-cizgi' x='8' y='144' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='161' font-size='14' text-anchor='middle'>only “me” → selfish</text><text class='c-yazi' x='133' y='177' font-size='12' text-anchor='middle'>yalnız “ben” → bencil</text></svg>",
+   "balon": [
+    {
+     "x": 90,
+     "y": 13.7,
+     "metin": "Yalan yoksa honest."
+    },
+    {
+     "x": 90,
+     "y": 37.9,
+     "metin": "Paylaşan kişi generous."
+    },
+    {
+     "x": 90,
+     "y": 62.1,
+     "metin": "Zor günde yanında duran."
+    },
+    {
+     "x": 90,
+     "y": 86.3,
+     "metin": "Paylaşmayan kişi selfish."
+    }
+   ]
+  }
+ ],
+ "kagit": [
+  {
+   "soru": "Ada: Would you like to come over tonight? / Can: -⁠-⁠-⁠- I have to finish my homework. Boşluğa ne gelir?",
+   "satir": [
+    {
+     "yaz": "Would you like to = ister misin → DAVET",
+     "balon": "Önce ilk cümlenin işini yaz."
+    },
+    {
+     "yaz": "Boşluktan sonrası: I have to finish my homework",
+     "balon": "Boşluğun arkasını mutlaka oku."
+    },
+    {
+     "yaz": "= ödevimi bitirmem gerekiyor",
+     "balon": "Bu bir neden, yani bahane."
+    },
+    {
+     "yaz": "bahane varsa → RET",
+     "balon": "Kabul eden kişi bahane söylemez."
+    },
+    {
+     "yaz": "Yes, I’d love to ✗ / I’m sorry, but I can’t ✓",
+     "balon": "Ret bildiren kalıbı seç."
+    }
+   ],
+   "sonuc": "I’m sorry, but I can’t."
+  },
+  {
+   "soru": "“Lale always shares her food. She helps her friends with their homework. She never tells lies.” Lale için hangisi söylenemez: generous, honest, selfish, supportive?",
+   "satir": [
+    {
+     "yaz": "Kök: söylenemez → uymayanı arıyorum",
+     "balon": "Olumsuz kökü baştan işaretle."
+    },
+    {
+     "yaz": "shares → generous (cömert) ✓",
+     "balon": "Paylaşmak, cömertliktir."
+    },
+    {
+     "yaz": "helps → supportive (destek olan) ✓",
+     "balon": "Yardım etmek, destek olmaktır."
+    },
+    {
+     "yaz": "never tells lies → honest (dürüst) ✓",
+     "balon": "Hiç yalan söylemiyor."
+    },
+    {
+     "yaz": "selfish (bencil) → kanıt yok, tersi var",
+     "balon": "Paylaşan kişi bencil olmaz."
+    }
+   ],
+   "sonuc": "selfish"
+  }
+ ],
+ "sorular": [
+  {
+   "id": "friendship-01",
+   "rol": "yoklama",
+   "basamak": 1,
+   "metin": "Ada: Would you like to watch a film with me tonight?\nEfe: -⁠-⁠-⁠- I love watching films.",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "I’m sorry, but I can’t.",
+    "Yes, I’d love to.",
+    "No, I’m busy tonight.",
+    "I don’t like films."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Bu bir ret. Efe ise film izlemeyi çok sevdiğini söylüyor.",
+    null,
+    "“Busy” meşgul demek; bu da ret. Sonraki cümle isteyen birinin cümlesi.",
+    "Sonraki cümleyle çelişir: “I love watching films.”"
+   ],
+   "ipucu": [
+    "Boşluktan sonraki cümleyi oku: Efe film izlemeyi seviyor mu?",
+    "Seven biri daveti kabul eder. Kabul bildiren kalıbı ara."
+   ],
+   "cozum": [
+    "Davet: “Would you like to watch a film?” (Film izlemek ister misin?)",
+    "Efe devam ediyor: “I love watching films.” (Film izlemeyi çok severim.)",
+    "Demek ki kabul ediyor: “Yes, I’d love to.” (Evet, çok isterim.)"
+   ],
+   "sure": 40
+  },
+  {
+   "id": "friendship-02",
+   "rol": "yoklama",
+   "basamak": 1,
+   "metin": "My friend Can never lies. He always tells the truth.",
+   "kok": "Which word describes Can?",
+   "sik": [
+    "Selfish",
+    "Jealous",
+    "Lazy",
+    "Honest"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "“Selfish” bencil demek; metinde paylaşmamakla ilgili bir şey yok.",
+    "“Jealous” kıskanç demek; metin yalan söylememekten söz ediyor.",
+    "“Lazy” tembel demek; metinde çalışmakla ilgili bir şey yok.",
+    null
+   ],
+   "ipucu": [
+    "“Lie” yalan söylemek, “truth” gerçek demek.",
+    "Hiç yalan söylemeyen kişiye Türkçede ne deriz? Dürüst. Onun İngilizcesini ara."
+   ],
+   "cozum": [
+    "“Never lies”: hiç yalan söylemez.",
+    "“Tells the truth”: doğruyu söyler.",
+    "Böyle birine “honest” (dürüst) denir."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "friendship-03",
+   "rol": "yoklama",
+   "basamak": 2,
+   "metin": "Mert: Would you like to come to my birthday party on Saturday?\nSelin: I’d love to, but I can’t. -⁠-⁠-⁠-",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "I have to visit my grandparents.",
+    "What time does it start?",
+    "See you on Saturday.",
+    "It sounds fun. I’ll be there."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Saat sormak, gelecek olan birinin işidir. Selin gelemiyor.",
+    "“Cumartesi görüşürüz” demek; “I can’t” ile çelişir.",
+    "“Orada olacağım” demek; bu kabul etmektir."
+   ],
+   "ipucu": [
+    "“But I can’t” sözü önemli: Selin geliyor mu?",
+    "Ret cümlesinden sonra bir neden söylenir. Neden bildiren cümleyi ara."
+   ],
+   "cozum": [
+    "“I’d love to, but I can’t.”: Çok isterdim ama gelemem.",
+    "Ardından bahane gelir.",
+    "“I have to visit my grandparents.”: Büyükannemle büyükbabamı ziyaret etmem gerekiyor."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "friendship-04",
+   "rol": "yoklama",
+   "basamak": 3,
+   "metin": "Hi! I’m Defne. My best friend is Nehir. We are in the same class. She is a good listener, so I tell her all my secrets. She never tells them to other people. We both like chess, and we play it every Friday after school. Sometimes we argue about the rules, but we say sorry quickly. I can always count on her.",
+   "kok": "Which of the following is __NOT__ correct about Defne and Nehir?",
+   "sik": [
+    "They have a common hobby.",
+    "They are classmates.",
+    "They never argue.",
+    "Defne trusts Nehir."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Bu doğru: İkisi de satranç seviyor (“We both like chess”).",
+    "Bu doğru: Aynı sınıftalar (“in the same class”).",
+    null,
+    "Bu doğru: Sırlarını anlatıyor ve ona güveniyor."
+   ],
+   "ipucu": [
+    "Kökteki NOT sözcüğünü daire içine al: yanlış olanı arıyorsun.",
+    "“Sometimes we argue” ne demek? Bunu “never” ile karşılaştır."
+   ],
+   "cozum": [
+    "Aynı sınıf: “in the same class”, doğru.",
+    "Ortak hobi: “We both like chess”, doğru.",
+    "Güven: “I can always count on her”, doğru.",
+    "“Sometimes we argue” (bazen tartışırız) sözü “never argue” ile çelişir."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "friendship-05",
+   "rol": "yoklama",
+   "basamak": 4,
+   "metin": "Kerem sends this invitation to his friends. Here are their answers:\nZeynep: It sounds great! Can I bring my little brother?\nBurak: I’d love to, but I have a football match at 2 p.m.\nİpek: Thanks for inviting me, but I’m going to be out of town this weekend.\nOzan: Sure! But I have a piano lesson until 1.30, so I can come half an hour late.",
+   "kok": "Who is going to come to the picnic?",
+   "sekil": "<svg viewBox='0 0 320 168'><rect class='c-cizgi' x='6' y='6' width='308' height='156' rx='8'/><rect class='c-dolu2' x='6' y='6' width='308' height='36' rx='8'/><text class='c-yazi' x='160' y='30' font-size='16' text-anchor='middle'>PICNIC TIME!</text><text class='c-yazi' x='160' y='68' font-size='14' text-anchor='middle'>Where: River Park</text><text class='c-yazi' x='160' y='93' font-size='14' text-anchor='middle'>When: Saturday, 1 p.m. - 4 p.m.</text><text class='c-yazi' x='160' y='118' font-size='14' text-anchor='middle'>Bring: a sandwich and a ball</text><text class='c-yazi' x='160' y='143' font-size='14' text-anchor='middle'>Please answer by Thursday. Kerem</text></svg>",
+   "sik": [
+    "Zeynep and Burak",
+    "Burak and İpek",
+    "Only Zeynep",
+    "Zeynep and Ozan"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Burak “I’d love to” diyor ama arkasından “but” ile maçını söylüyor; gelemiyor.",
+    "İkisinin cümlesinde de “but” var ve ardından gelememe nedeni geliyor.",
+    "Ozan’ın “but” sözü ret değil; yalnızca yarım saat geç kalacağını söylüyor.",
+    null
+   ],
+   "ipucu": [
+    "Her cevabın yanına + ya da − koy. Yalnız ilk iki sözcüğe bakma, cümlenin sonuna kadar oku.",
+    "Ozan’ın “but” sözünden sonra ne geliyor: gelemem mi, geç gelirim mi?"
+   ],
+   "cozum": [
+    "Zeynep: “It sounds great!” Geliyor.",
+    "Burak: saat 2’de maçı var. Gelemiyor.",
+    "İpek: şehir dışında olacak. Gelemiyor.",
+    "Ozan: “Sure!” ve “I can come half an hour late”. Geç de olsa geliyor."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "friendship-06",
+   "rol": "calis",
+   "basamak": 1,
+   "metin": "Ayşe: -⁠-⁠-⁠- to my house after school?\nNaz: That sounds good. See you at four.",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "Why did you come",
+    "Would you like to come",
+    "When did you come",
+    "Do you have to come"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "“Neden geldin” demek; geçmişi soruyor, davet değil.",
+    null,
+    "“Ne zaman geldin” demek; cevabı bir zaman olurdu.",
+    "“Gelmek zorunda mısın” demek; davet etmek için kullanılmaz."
+   ],
+   "ipucu": [
+    "Naz “Kulağa hoş geliyor” diyor. Demek ki Ayşe onu bir yere çağırdı.",
+    "Davet kalıbı “ister misin” anlamına gelir."
+   ],
+   "cozum": [
+    "Cevap “That sounds good”: daveti kabul.",
+    "Davet kalıbı: “Would you like to + eylem”.",
+    "“Would you like to come to my house?”: Evime gelmek ister misin?"
+   ],
+   "sure": 40
+  },
+  {
+   "id": "friendship-07",
+   "rol": "calis",
+   "basamak": 1,
+   "metin": "Ali doesn’t share his food, his books or his ideas. He only thinks about himself.",
+   "kok": "Which word describes Ali?",
+   "sik": [
+    "Generous",
+    "Honest",
+    "Selfish",
+    "Supportive"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "“Generous” cömert demek; tam tersi anlamda.",
+    "“Honest” dürüst demek; metinde yalan ya da doğru yok.",
+    null,
+    "“Supportive” destek olan demek; Ali yalnız kendini düşünüyor."
+   ],
+   "ipucu": [
+    "“Share” paylaşmak demek. “Doesn’t share” ne olur?",
+    "“Only thinks about himself”: yalnız kendini düşünür. Bunun Türkçesi bencil."
+   ],
+   "cozum": [
+    "“Doesn’t share”: paylaşmaz.",
+    "“Only thinks about himself”: yalnız kendini düşünür.",
+    "Bu kişi “selfish” yani bencildir."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "friendship-08",
+   "rol": "calis",
+   "basamak": 1,
+   "metin": "Tuna: I’m sorry, I forgot your book at home.\nMelis: -⁠-⁠-⁠- You can bring it tomorrow.",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "That’s OK. Don’t worry.",
+    "Yes, I’d love to.",
+    "You’re welcome.",
+    "Congratulations!"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Bu, davete verilen bir cevap. Tuna davet etmiyor, özür diliyor.",
+    "Bu, teşekküre verilen cevaptır. Tuna teşekkür etmedi.",
+    "“Tebrikler” demek; kitabı unutana söylenmez."
+   ],
+   "ipucu": [
+    "Tuna “I’m sorry” ile ne yapıyor: davet mi, özür mü?",
+    "Melis kızmamış, “Yarın getirirsin” diyor. “Sorun değil” anlamını ara."
+   ],
+   "cozum": [
+    "“I’m sorry, I forgot…”: Tuna özür diliyor.",
+    "Melis: “You can bring it tomorrow.” (Yarın getirebilirsin.)",
+    "Özrü kabul eden söz: “That’s OK. Don’t worry.” (Sorun değil, üzülme.)"
+   ],
+   "sure": 40
+  },
+  {
+   "id": "friendship-09",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "Deniz: I’m having a barbecue on Sunday. -⁠-⁠-⁠-\nArda: Yes, I’d love to. Shall I bring anything?",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "Are you having a good time?",
+    "What did you eat there?",
+    "Would you like to join us?",
+    "Do you like your school?"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "“İyi vakit geçiriyor musun” demek; davet değil, şu anı soruyor.",
+    "Geçmişte ne yediğini soruyor; mangal ise pazar günü olacak.",
+    null,
+    "Mangalla ilgisi yok; cevabı “Yes, I do” olurdu."
+   ],
+   "ipucu": [
+    "Arda “Yes, I’d love to” diyor. Bu cevap hangi tür soruya verilir?",
+    "“I’d” ile başlayan cevabın sorusunda “would” ararsın."
+   ],
+   "cozum": [
+    "“I’d love to” açık hâliyle “I would love to”.",
+    "Sorusu da “would” ile kurulur: “Would you like to join us?”",
+    "Anlamı: Bize katılmak ister misin?"
+   ],
+   "sure": 50
+  },
+  {
+   "id": "friendship-10",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "Ela and Su are close friends. They like the same music, laugh at the same jokes and they never fight.",
+   "kok": "Which of the following is correct?",
+   "sik": [
+    "Ela and Su get on well with each other.",
+    "Ela and Su don’t have anything in common.",
+    "Ela and Su often argue.",
+    "Ela doesn’t know Su well."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Tersi doğru: aynı müziği seviyorlar, ortak yönleri var.",
+    "“Never fight” hiç kavga etmezler demek; bununla çelişir.",
+    "“Close friends” yakın arkadaş demek; birbirlerini iyi tanırlar."
+   ],
+   "ipucu": [
+    "“Get on well with” iyi anlaşmak demek.",
+    "“Never fight” ve “same music” sözleri iyi mi kötü mü anlaştıklarını gösterir?"
+   ],
+   "cozum": [
+    "“Close friends”: yakın arkadaşlar.",
+    "“Never fight”: hiç kavga etmezler.",
+    "Bunların özeti “get on well with each other” (birbiriyle iyi anlaşmak)."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "friendship-11",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "I can always count on my friend Yusuf. When I have a problem, he helps me and stands by me.",
+   "kok": "Which of the following has the same meaning as “count on”?",
+   "sik": [
+    "argue with",
+    "laugh at",
+    "forget about",
+    "trust"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "“Tartışmak” demek; metindeki arkadaş ise yardım ediyor.",
+    "“Gülmek, alay etmek” demek; anlam ters düşer.",
+    "“Unutmak” demek; metin tersini, yanında olmayı anlatıyor.",
+    null
+   ],
+   "ipucu": [
+    "“Count” tek başına saymak demek ama “count on” başka bir anlama gelir.",
+    "İkinci cümle açıklıyor: sorunun olunca yardım ediyor. Böyle birine ne yaparsın?"
+   ],
+   "cozum": [
+    "“Helps me and stands by me”: yardım eder, yanımda durur.",
+    "Böyle bir arkadaşa güvenirsin.",
+    "“Count on” ile “trust” ikisi de güvenmek demektir."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "friendship-12",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Elif: Hi, Kaan! Some friends are coming over tonight. We’re going to order pizza and play board games. Would you like to join us?\nKaan: Thanks, Elif, but I can’t. I have a maths exam tomorrow and I need to study.\nElif: OK. What about Saturday, then?\nKaan: Saturday is great! What time?\nElif: At seven.",
+   "kok": "Why does Kaan refuse the first invitation?",
+   "sik": [
+    "Because he doesn’t like board games.",
+    "Because he has to study for an exam.",
+    "Because he is meeting other friends.",
+    "Because he is busy on Saturday."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Oyunları sevmediğini söylemiyor; bunu biz eklemiş oluruz.",
+    null,
+    "Arkadaşları gelecek olan Elif; Kaan’ın başka planından söz edilmiyor.",
+    "Cumartesi için “great” diyor; o gün boş."
+   ],
+   "ipucu": [
+    "“Refuse” reddetmek demek. Kaan’ın “but I can’t” dediği satırı bul.",
+    "O satırdan hemen sonraki cümle nedeni söylüyor: “maths exam”."
+   ],
+   "cozum": [
+    "İlk davet bu akşam için.",
+    "Kaan: “I have a maths exam tomorrow and I need to study.”",
+    "Yarın matematik sınavı var, çalışması gerekiyor."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "friendship-13",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Look at the table about four students.",
+   "kok": "Which of the following is correct according to the table?",
+   "sekil": "<svg viewBox='0 0 320 196'><rect class='c-dolu' x='5' y='5' width='70' height='30' rx='0'/><text class='c-yazi' x='40' y='25' font-size='13' text-anchor='middle'>Name</text><rect class='c-dolu' x='75' y='5' width='240' height='30' rx='0'/><text class='c-yazi' x='195' y='25' font-size='13' text-anchor='middle'>What is he / she like?</text><rect class='c-cizgi' x='5' y='35' width='70' height='30' rx='0'/><text class='c-yazi' x='40' y='55' font-size='13' text-anchor='middle'>Sude</text><rect class='c-cizgi' x='75' y='35' width='240' height='30' rx='0'/><text class='c-yazi' x='195' y='55' font-size='13' text-anchor='middle'>always shares her food with us</text><rect class='c-cizgi' x='5' y='65' width='70' height='48' rx='0'/><text class='c-yazi' x='40' y='94' font-size='13' text-anchor='middle'>Bora</text><rect class='c-cizgi' x='75' y='65' width='240' height='48' rx='0'/><text class='c-yazi' x='195' y='85' font-size='13' text-anchor='middle'>never tells your secrets to</text><text class='c-yazi' x='195' y='103' font-size='13' text-anchor='middle'>others</text><rect class='c-cizgi' x='5' y='113' width='70' height='30' rx='0'/><text class='c-yazi' x='40' y='133' font-size='13' text-anchor='middle'>Irmak</text><rect class='c-cizgi' x='75' y='113' width='240' height='30' rx='0'/><text class='c-yazi' x='195' y='133' font-size='13' text-anchor='middle'>is calm and never gets angry</text><rect class='c-cizgi' x='5' y='143' width='70' height='48' rx='0'/><text class='c-yazi' x='40' y='172' font-size='13' text-anchor='middle'>Umut</text><rect class='c-cizgi' x='75' y='143' width='240' height='48' rx='0'/><text class='c-yazi' x='195' y='163' font-size='13' text-anchor='middle'>helps his friends with their</text><text class='c-yazi' x='195' y='181' font-size='13' text-anchor='middle'>lessons</text></svg>",
+   "sik": [
+    "Bora is a good friend for keeping secrets.",
+    "Sude is a selfish person.",
+    "Irmak gets angry very often.",
+    "Umut doesn’t help his friends."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Tabloya göre Sude yiyeceklerini paylaşıyor; bu bencilliğin tersi.",
+    "Tabloda “never gets angry” yazıyor: hiç kızmaz.",
+    "Tabloda derslerde yardım ettiği yazıyor."
+   ],
+   "ipucu": [
+    "Her adın karşısındaki cümleyi oku ve Türkçesini kısaca not et.",
+    "“Never tells your secrets to others” kim için yazılmış?"
+   ],
+   "cozum": [
+    "Sude paylaşıyor: bencil değil.",
+    "Irmak hiç kızmıyor.",
+    "Umut derslerde yardım ediyor.",
+    "Bora sırlarını başkalarına söylemiyor: sır saklamak için iyi bir arkadaş."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "friendship-14",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Dear Ceren,\nI’m really sorry about yesterday. I promised to come to your concert, but I missed the bus and there wasn’t another one for an hour. I tried to call you, but my phone was off. I know the concert was important for you. Would you like to have lunch with me on Friday? I want to listen to your songs then.\nLove, Beren",
+   "kok": "Why does Beren write this message?",
+   "sik": [
+    "To thank Ceren for the concert ticket",
+    "To refuse Ceren’s invitation to lunch",
+    "To apologize to Ceren and invite her to lunch",
+    "To ask Ceren for her phone number"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Mesajda bilet ya da teşekkür yok; “sorry” sözüyle başlıyor.",
+    "Yemeğe çağıran Beren; reddeden kimse yok.",
+    null,
+    "Telefon geçiyor ama numara istenmiyor; telefonu kapalıymış."
+   ],
+   "ipucu": [
+    "Mesajın ilk cümlesi ne yapıyor, “Would you like” cümlesi ne yapıyor?",
+    "Biri özür, öteki davet. İkisini birden söyleyen cevabı ara."
+   ],
+   "cozum": [
+    "“I’m really sorry about yesterday.”: özür.",
+    "“Would you like to have lunch with me on Friday?”: davet.",
+    "Mesajın iki amacı var: “apologize” ve “invite”."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "friendship-15",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Baran wants to go to the science fair with a friend. The fair is on Thursday from 3 p.m. to 6 p.m. He looks at his friends’ plans.",
+   "kok": "Who can go to the science fair with Baran?",
+   "sekil": "<svg viewBox='0 0 320 214'><rect class='c-dolu' x='4' y='5' width='76' height='30' rx='0'/><text class='c-yazi' x='42' y='25' font-size='13' text-anchor='middle'>Name</text><rect class='c-dolu' x='80' y='5' width='236' height='30' rx='0'/><text class='c-yazi' x='198' y='25' font-size='13' text-anchor='middle'>Plan</text><rect class='c-cizgi' x='4' y='35' width='76' height='48' rx='0'/><text class='c-yazi' x='42' y='64' font-size='13' text-anchor='middle'>Emir</text><rect class='c-cizgi' x='80' y='35' width='236' height='48' rx='0'/><text class='c-yazi' x='198' y='55' font-size='13' text-anchor='middle'>basketball practice on Thursday,</text><text class='c-yazi' x='198' y='73' font-size='13' text-anchor='middle'>4 p.m. - 6 p.m.</text><rect class='c-cizgi' x='4' y='83' width='76' height='48' rx='0'/><text class='c-yazi' x='42' y='112' font-size='13' text-anchor='middle'>Lara</text><rect class='c-cizgi' x='80' y='83' width='236' height='48' rx='0'/><text class='c-yazi' x='198' y='103' font-size='13' text-anchor='middle'>guitar lesson on Thursday,</text><text class='c-yazi' x='198' y='121' font-size='13' text-anchor='middle'>1 p.m. - 2 p.m.</text><rect class='c-cizgi' x='4' y='131' width='76' height='48' rx='0'/><text class='c-yazi' x='42' y='160' font-size='13' text-anchor='middle'>Yağmur</text><rect class='c-cizgi' x='80' y='131' width='236' height='48' rx='0'/><text class='c-yazi' x='198' y='151' font-size='13' text-anchor='middle'>dentist on Thursday, 2 p.m. -</text><text class='c-yazi' x='198' y='169' font-size='13' text-anchor='middle'>5 p.m.</text><rect class='c-cizgi' x='4' y='179' width='76' height='30' rx='0'/><text class='c-yazi' x='42' y='199' font-size='13' text-anchor='middle'>Poyraz</text><rect class='c-cizgi' x='80' y='179' width='236' height='30' rx='0'/><text class='c-yazi' x='198' y='199' font-size='13' text-anchor='middle'>out of town all day on Thursday</text></svg>",
+   "sik": [
+    "Emir",
+    "Lara",
+    "Yağmur",
+    "Poyraz"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Perşembe 4’ten 6’ya basketbol antrenmanı var; fuar saatine denk geliyor.",
+    null,
+    "Perşembe 2’den 5’e dişçide; fuarın çoğunda yok.",
+    "Perşembe bütün gün şehir dışında (“out of town all day”)."
+   ],
+   "ipucu": [
+    "Fuarın günü ve saati: Perşembe, 3 ile 6 arası. Tabloda yalnız perşembe satırlarına bak.",
+    "Lara’nın işi perşembe günü saat kaçta bitiyor?"
+   ],
+   "cozum": [
+    "Fuar perşembe 15.00-18.00.",
+    "Emir 4-6 arası dolu, Yağmur 2-5 arası dolu, Poyraz bütün gün yok.",
+    "Lara’nın dersi saat 2’de bitiyor.",
+    "Öyleyse yalnız Lara gelebilir."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "friendship-16",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Some people have hundreds of friends on their phones, but I have only three real friends. Kuzey makes me laugh when I am sad. Asya tells me the truth, even when I don’t like it. And Doruk? He is a quiet boy. He doesn’t talk much, but when my grandfather was in hospital, he came and waited with me for hours. We have different hobbies and we don’t meet every day. For me, a real friend is a person who is there when you need them.",
+   "kok": "Which of the following is the writer’s main idea?",
+   "sik": [
+    "Friends must have the same hobbies.",
+    "People need hundreds of friends to be happy.",
+    "Quiet people cannot be good friends.",
+    "A real friend supports you in difficult times."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Metin tersini söylüyor: “We have different hobbies”.",
+    "Yazarın yalnız üç gerçek arkadaşı var ve bundan şikâyet etmiyor.",
+    "Doruk sessiz ama yazar için çok iyi bir arkadaş.",
+    null
+   ],
+   "ipucu": [
+    "Ana düşünce çoğu zaman son cümlededir. Son cümleyi Türkçeye çevir.",
+    "“There when you need them”: ihtiyacın olduğunda orada, yanında."
+   ],
+   "cozum": [
+    "Üç arkadaşın ortak yönü: zor anda yanında olmaları.",
+    "Doruk hastanede saatlerce beklemiş.",
+    "Son cümle: Gerçek arkadaş, ihtiyacın olduğunda yanında olandır.",
+    "Ana düşünce: “supports you in difficult times” (zor zamanda destek olur)."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "friendship-17",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Read the conversation. The sentences are __NOT__ in the correct order.\nI. That’s a pity. How about Sunday, then?\nII. I’m afraid I can’t. I’m visiting my aunt on Saturday.\nIII. Sunday is fine. See you!\nIV. Would you like to go cycling on Saturday?",
+   "kok": "Which is the correct order?",
+   "sik": [
+    "IV - I - II - III",
+    "I - IV - II - III",
+    "IV - II - I - III",
+    "IV - II - III - I"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "“That’s a pity” (ne yazık) bir retten sonra söylenir; ret henüz gelmemiş olur.",
+    "“How about Sunday, then?” ikinci öneridir; konuşma onunla başlayamaz.",
+    null,
+    "“Sunday is fine” demek için önce birinin pazar gününü önermesi gerekir."
+   ],
+   "ipucu": [
+    "Konuşma davetle başlar. Davet cümlesi hangisi?",
+    "Ret cümlesini bul, ardına yeni günü öneren cümleyi koy."
+   ],
+   "cozum": [
+    "IV: davet, cumartesi bisiklet.",
+    "II: ret ve nedeni, cumartesi teyzeye gidecek.",
+    "I: üzülme ve yeni öneri, pazar.",
+    "III: pazar gününü kabul."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "friendship-18",
+   "rol": "kanit7",
+   "basamak": 2,
+   "metin": "Rüzgar: -⁠-⁠-⁠-\nMina: I’m afraid I can’t. I have to look after my sister tonight.",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "How about going bowling this evening?",
+    "What is your sister’s name?",
+    "How was the bowling game last night?",
+    "Why are you late this evening?"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Cevabı bir ad olurdu; “I can’t” ile cevaplanmaz.",
+    "Dün geceyi soruyor; Mina ise bu akşamdan söz ediyor.",
+    "Geç kalma nedenini soruyor; “I can’t” buna uymaz."
+   ],
+   "ipucu": [
+    "Mina “maalesef yapamam” diyor. Rüzgar ona ne yapmış olmalı?",
+    "“How about + -ing” kalıbı öneri ve davet için kullanılır."
+   ],
+   "cozum": [
+    "“I’m afraid I can’t.”: Korkarım yapamam, yani ret.",
+    "Reddedilen şey bir davettir ve bu akşam içindir.",
+    "“How about going bowling this evening?”: Bu akşam bovlinge gitmeye ne dersin?"
+   ],
+   "sure": 50
+  },
+  {
+   "id": "friendship-19",
+   "rol": "kanit7",
+   "basamak": 2,
+   "metin": "Ege buys small presents for his friends and he always pays for their drinks. He loves giving. His friend Tolga is different. He wants to have everything his friends have, and he gets angry when they are successful.",
+   "kok": "Which of the following completes the sentence?\nEge is -⁠-⁠-⁠-, but Tolga is -⁠-⁠-⁠-.",
+   "sik": [
+    "honest / generous",
+    "generous / jealous",
+    "jealous / selfish",
+    "selfish / honest"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Tolga vermeyi değil, başkasında olanı istiyor; cömert değil.",
+    null,
+    "Ege vermeyi seviyor; kıskanç olan o değil.",
+    "Ege paylaşıyor, bencil değil. Tolga’nın dürüstlüğünden söz yok."
+   ],
+   "ipucu": [
+    "“He loves giving”: vermeyi sever. Böyle birine cömert denir.",
+    "Tolga arkadaşları başarılı olunca kızıyor. Bu hangi duygu?"
+   ],
+   "cozum": [
+    "Ege hediye alır, vermeyi sever: “generous” (cömert).",
+    "Tolga başkasındakini ister, başarıya kızar: “jealous” (kıskanç)."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "friendship-20",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Hi, everybody!\nMy cousins are moving to another city next week, so I’m planning a surprise goodbye party for them. It’s on Friday at 5 p.m. in our garden. Please don’t tell them anything! You don’t need to buy a present, but I want everybody to write a short note about a happy memory with them. If you can’t come, please text me before Wednesday.\nDoğa",
+   "kok": "What does Doğa want the guests to bring?",
+   "sik": [
+    "A present for the cousins",
+    "Some food for the party",
+    "A photo of their city",
+    "A note about a happy memory"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "“You don’t need to buy a present”: hediye almaya gerek yok diyor.",
+    "Mesajda yiyecekten hiç söz edilmiyor.",
+    "Şehir sözü geçiyor ama fotoğraf istenmiyor.",
+    null
+   ],
+   "ipucu": [
+    "“Guests” konuklar demek. “I want everybody to…” cümlesini bul.",
+    "“Write a short note”: kısa bir not yazmak. Ne hakkında?"
+   ],
+   "cozum": [
+    "“You don’t need to buy a present”: hediye istemiyor.",
+    "“I want everybody to write a short note about a happy memory”: istediği bu.",
+    "Cevap: mutlu bir anı hakkında not."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "friendship-21",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Teacher: What is the most important thing in a friend for you?\nHazal: My friend mustn’t lie to me.\nTimur: We should laugh together. I can’t be friends with a boring person.\nNil: My friend should keep my secrets.\nOnur: My friend should share his things with me.",
+   "kok": "Which student and quality match is correct?",
+   "sik": [
+    "Timur: generous",
+    "Nil: funny",
+    "Hazal: honest",
+    "Onur: hard-working"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Timur birlikte gülmekten söz ediyor; onun aradığı eğlenceli biri.",
+    "Nil sır saklamasını istiyor; komik olmasını değil.",
+    null,
+    "Onur eşyasını paylaşmasını istiyor; çalışkanlıktan söz etmiyor."
+   ],
+   "ipucu": [
+    "Her öğrencinin cümlesinin karşısına tek sözcük yaz: yalan, gülmek, sır, paylaşmak.",
+    "“Mustn’t lie”: yalan söylememeli. Hangi özellik bu?"
+   ],
+   "cozum": [
+    "Hazal: yalan yok → “honest” (dürüst).",
+    "Timur: gülmek → “funny” (komik).",
+    "Nil: sır saklamak → güvenilir.",
+    "Onur: paylaşmak → “generous” (cömert)."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "friendship-22",
+   "rol": "kanit7",
+   "basamak": 4,
+   "metin": "Derin: Are you free on Saturday afternoon? There’s a new skate park near my house.\nEfe: Really? -⁠-⁠-⁠- (1)\nDerin: Would you like to try it with me?\nEfe: I’d love to, but I don’t have a skateboard.\nDerin: -⁠-⁠-⁠- (2) I have two.\nEfe: Great! What time shall we meet?\nDerin: -⁠-⁠-⁠- (3)\nEfe: OK. See you then.",
+   "kok": "Which of the following does __NOT__ complete any of the blanks?",
+   "sik": [
+    "I didn’t know that.",
+    "I’m sorry, but I’m busy on Saturday.",
+    "That’s not a problem.",
+    "How about half past two?"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Birinci boşluğa uyar: “Really? I didn’t know that.” (Bilmiyordum.)",
+    null,
+    "İkinci boşluğa uyar: kaykayı olmaması sorun değil, Derin’de iki tane var.",
+    "Üçüncü boşluğa uyar: saat soruluyor, saat öneriliyor."
+   ],
+   "ipucu": [
+    "Üç şık üç boşluğa yerleşecek, biri açıkta kalacak. Her boşluğun önünü ve arkasını oku.",
+    "Konuşmanın sonunda buluşuyorlar mı? Buluşuyorlarsa hangi cümle hiç söylenmiş olamaz?"
+   ],
+   "cozum": [
+    "1: Yeni parkı öğreniyor: “I didn’t know that.”",
+    "2: Kaykayı yok, ama Derin’de iki tane var: “That’s not a problem.”",
+    "3: Saat önerisi: “How about half past two?”",
+    "“I’m busy on Saturday” açıkta kalır; çünkü cumartesi buluşuyorlar."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "friendship-23",
+   "rol": "kanit21",
+   "basamak": 2,
+   "metin": "Sarp: Shall we go to the library together?\nİnci: -⁠-⁠-⁠- Let’s meet in front of the school at three.",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "No, thanks. I’m tired.",
+    "I’d rather stay at home.",
+    "I’m sorry about that.",
+    "That’s a good idea."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Ret bildirir; oysa İnci buluşma yeri söylüyor.",
+    "“Evde kalmayı yeğlerim” demek; buluşma önerisiyle çelişir.",
+    "Özür sözüdür; ortada özür dilenecek bir şey yok.",
+    null
+   ],
+   "ipucu": [
+    "İnci buluşma saati veriyor. Geliyor mu, gelmiyor mu?",
+    "Öneriyi beğendiğini söyleyen cümleyi ara."
+   ],
+   "cozum": [
+    "“Shall we go…?”: Gidelim mi? Bir öneri.",
+    "İnci yer ve saat söylüyor; öneriyi kabul etmiş.",
+    "“That’s a good idea.”: İyi fikir."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "friendship-24",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "I met my best friend Mira three years ago in a drama club. At first, we didn’t like each other. She was very talkative and I was shy. Then we had to prepare a play together. She helped me with my lines and I made her costume. After that, we became best friends. Now she lives in another town, but we call each other every weekend.",
+   "kok": "Which question does __NOT__ have an answer in the text?",
+   "sik": [
+    "How old is Mira?",
+    "Where did they meet?",
+    "How often do they call each other?",
+    "What did the writer make for Mira?"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Cevabı var: “in a drama club”.",
+    "Cevabı var: “every weekend”.",
+    "Cevabı var: “I made her costume”."
+   ],
+   "ipucu": [
+    "Her sorunun soru sözcüğüne bak: where yer, how often sıklık, how old yaş.",
+    "Metinde yıl geçiyor ama “three years ago” neyi anlatıyor: yaşı mı, tanışma zamanını mı?"
+   ],
+   "cozum": [
+    "Yer: drama kulübü.",
+    "Sıklık: her hafta sonu.",
+    "Yaptığı şey: kostüm.",
+    "“Three years ago” tanışma zamanıdır; Mira’nın yaşı söylenmiyor."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "friendship-25",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "The chart shows the answers of 40 students to the question “What makes a good friend?”",
+   "kok": "Which of the following is correct according to the chart?",
+   "sekil": "<svg viewBox='0 0 320 152'><text class='c-yazi' x='160' y='18' font-size='14' text-anchor='middle'>What makes a good friend?</text><text class='c-yazi' x='118' y='46' font-size='13' text-anchor='end'>Being honest</text><rect class='c-dolu' x='126' y='30' width='140' height='22' rx='2'/><text class='c-yazi' x='274' y='46' font-size='13' text-anchor='start'>16</text><text class='c-yazi' x='118' y='76' font-size='13' text-anchor='end'>Keeping secrets</text><rect class='c-dolu' x='126' y='60' width='87.5' height='22' rx='2'/><text class='c-yazi' x='221.5' y='76' font-size='13' text-anchor='start'>10</text><text class='c-yazi' x='118' y='106' font-size='13' text-anchor='end'>Sharing</text><rect class='c-dolu' x='126' y='90' width='70' height='22' rx='2'/><text class='c-yazi' x='204' y='106' font-size='13' text-anchor='start'>8</text><text class='c-yazi' x='118' y='136' font-size='13' text-anchor='end'>Being funny</text><rect class='c-dolu' x='126' y='120' width='52.5' height='22' rx='2'/><text class='c-yazi' x='186.5' y='136' font-size='13' text-anchor='start'>6</text><line class='c-cizgi' x1='126' y1='26' x2='126' y2='146'/></svg>",
+   "sik": [
+    "Most students think a friend must be funny.",
+    "Sharing is more important than keeping secrets.",
+    "Honesty is the most important quality for the students.",
+    "Ten students want a helpful friend."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "“Being funny” 6 kişide; en düşük sayı.",
+    "Paylaşmak 8, sır saklamak 10 kişi; tersi doğru.",
+    null,
+    "Grafikte yardım etmek yok; 10 sayısı sır saklamaya ait."
+   ],
+   "ipucu": [
+    "En uzun çubuk hangisi? Karşısındaki sayıyı oku.",
+    "Honest dürüst, honesty dürüstlük demek."
+   ],
+   "cozum": [
+    "Being honest: 16, en yüksek.",
+    "Keeping secrets: 10, sharing: 8, being funny: 6.",
+    "En önemli bulunan özellik dürüstlük."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "friendship-26",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Alp: Hi, girls! I have four tickets for the magic show on Sunday. Would you like to come?\nGece: I love magic shows! What time does it start?\nAlp: At 6 p.m.\nGece: Then I can come. My swimming course finishes at 5.\nPera: I’d like to come, but my cousins are visiting us on Sunday.\nAlp: You can bring one of them. I have an extra ticket.\nPera: Really? Then my cousin Lina and I will be there. She loves magic!",
+   "kok": "According to the conversation, which of the following is correct?",
+   "sik": [
+    "Pera refuses the invitation in the end.",
+    "All four tickets will be used.",
+    "Gece can’t come because of her swimming course.",
+    "The show starts at 5 p.m."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Önce kararsız kalıyor ama sonunda “I will be there” diyor.",
+    null,
+    "Kursu 5’te bitiyor, gösteri 6’da; yetişiyor.",
+    "5, kursun bitiş saati. Gösteri 6’da başlıyor."
+   ],
+   "ipucu": [
+    "Kimlerin geleceğini say: Alp dahil kaç kişi oldu?",
+    "Pera’nın ilk cümlesine değil, son cümlesine bak."
+   ],
+   "cozum": [
+    "Alp’te 4 bilet var.",
+    "Gece geliyor: kurs 5’te bitiyor, gösteri 6’da.",
+    "Pera ve kuzeni Lina da geliyor.",
+    "Alp, Gece, Pera, Lina: 4 kişi, 4 bilet."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "friendship-27",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Dear Helper,\nMy friend Aras and I are in the same team. Last week I told him a secret. The next day, two other friends knew it! I was very angry and I didn’t talk to him. Yesterday he came to me and said, “I’m sorry. I didn’t think it was a secret.” I think he is telling the truth because he never lies. I miss our games, but I’m still a bit sad. What should I do?\nSad Teen",
+   "kok": "Which is the best answer to Sad Teen?",
+   "sik": [
+    "Accept his apology and tell him clearly when something is a secret.",
+    "Find a new team because Aras always lies.",
+    "Apologize to him because you told his secret.",
+    "Tell him a new secret and don’t talk to him again."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Metin “he never lies” diyor; öneri metinle çelişir.",
+    "Sırrı başkalarına söyleyen Aras; özür dileyen de o.",
+    "İki öneri birbiriyle çelişiyor; ayrıca yazar onu özlüyor."
+   ],
+   "ipucu": [
+    "Sorun ne? Aras, sır olduğunu anlamamış. Yazar ona inanıyor mu?",
+    "Yazar oyunlarını özlüyor. Hem barışmayı hem sorunun yinelenmemesini sağlayan öneriyi ara."
+   ],
+   "cozum": [
+    "Aras özür diledi ve doğru söylüyor.",
+    "Yazar arkadaşlığı özlüyor.",
+    "Yanlış anlama, bunun sır olduğu söylenmediği için çıktı.",
+    "En uygun öneri: özrünü kabul et, sır olunca açıkça söyle."
+   ],
+   "sure": 120
+  }
+ ],
+ "hata": [
+  {
+   "soru": "Su: Would you like to go to the park? / Ata: I’d love to, but I’m ill. Ata geliyor mu?",
+   "satir": [
+    "“Would you like to…” bir davettir.",
+    "“I’d love to” çok isterim demektir.",
+    "Öyleyse Ata geliyor."
+   ],
+   "yanlis": 2,
+   "neden": "Cümle “but” ile sürüyor: “but I’m ill” (ama hastayım). “But”tan sonrası ret bildirir.",
+   "dogrusu": "Ata gelemiyor; çünkü hasta."
+  },
+  {
+   "soru": "“I can count on Ali.” cümlesinin Türkçesi nedir?",
+   "satir": [
+    "“I can”: ben yapabilirim.",
+    "“count”: saymak, öyleyse “count on Ali”: Ali’yi saymak.",
+    "Cümle: Ali’yi sayabilirim."
+   ],
+   "yanlis": 1,
+   "neden": "“Count” tek başına saymaktır ama “count on” birine güvenmek demektir.",
+   "dogrusu": "Ali’ye güvenebilirim."
+  },
+  {
+   "soru": "Ece: I’m sorry, I broke your pencil. / Nur: -⁠-⁠-⁠- Boşluğa ne gelir?",
+   "satir": [
+    "“I’m sorry” özür sözüdür.",
+    "“I broke your pencil”: kalemini kırdım.",
+    "Kibar bir cevap gerekir: “You’re welcome.”"
+   ],
+   "yanlis": 2,
+   "neden": "“You’re welcome” (rica ederim) teşekküre verilir. Burada teşekkür değil özür var.",
+   "dogrusu": "Özre “That’s OK.” ya da “Never mind.” denir."
+  }
+ ],
+ "soy": [
+  {
+   "cumle": [
+    {
+     "t": "Can loves blue bikes.",
+     "g": false
+    },
+    {
+     "t": "Ela invites Can to a picnic on Sunday.",
+     "g": true
+    },
+    {
+     "t": "Can has a match on Sunday.",
+     "g": true
+    },
+    {
+     "t": "The weather is nice in spring.",
+     "g": false
+    },
+    {
+     "t": "Ela’s house is near the park.",
+     "g": false
+    },
+    {
+     "t": "Can says, “I’d love to, but I can’t.”",
+     "g": true
+    }
+   ],
+   "asil": "Can, pazar günkü pikniğe maçı olduğu için gelemiyor."
+  },
+  {
+   "cumle": [
+    {
+     "t": "Mert is fourteen years old.",
+     "g": false
+    },
+    {
+     "t": "Mert never tells lies.",
+     "g": true
+    },
+    {
+     "t": "He has got a black cat.",
+     "g": false
+    },
+    {
+     "t": "He shares his books with everybody.",
+     "g": true
+    },
+    {
+     "t": "His school is very big.",
+     "g": false
+    }
+   ],
+   "asil": "Mert dürüst (honest) ve cömert (generous) biri."
+  }
+ ]
+}

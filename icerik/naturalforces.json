@@ -1,0 +1,1034 @@
+{
+ "id": "naturalforces",
+ "ders": "ingilizce",
+ "ad": "Natural Forces (Doğa olayları)",
+ "soz": "Doğal afetleri tanıyacak, gelecekle ilgili tahminleri ve neden-sonuç bağlarını İngilizce metinde bulacaksın.",
+ "nerede": "Hava durumu, uyarı mesajı ya da afet hazırlık broşürü okurken işine yarar.",
+ "onkosul": [],
+ "temel": [
+  {
+   "baslik": "there is’in geleceği",
+   "metin": "“…de … var” there is ile söylenir. “Olacak” demek için there will be, “olmayacak” demek için there won’t be kullanılır.",
+   "ornek": "There will be a storm. → Fırtına olacak."
+  },
+  {
+   "baslik": "Geçmişte olanı tanı",
+   "metin": "Olup bitmiş afetler geçmiş zamanla anlatılır: -ed alan ya da değişen fiil. was / were “-dı” demektir.",
+   "ornek": "The flood damaged the road. → Sel yola zarar verdi."
+  }
+ ],
+ "hap": [
+  {
+   "baslik": "will: -ecek, -acak",
+   "metin": "Gelecek için tahmin will ile yapılır, ardından yalın fiil gelir. Olumsuzu won’t. Kişiye göre değişmez. I think (bence), probably (büyük olasılıkla) sık eşlik eder.",
+   "ornek": "It will rain tomorrow. → Yarın yağmur yağacak.",
+   "tuzak": "will’den sonra fiile -s ya da -ed eklemek."
+  },
+  {
+   "baslik": "Neden: because, because of",
+   "metin": "İkisi de nedeni getirir. Because’tan sonra tam cümle, because of’tan sonra yalnız ad gelir.",
+   "ornek": "because it rained / because of the rain",
+   "tuzak": "Boşluktan sonraki sözün cümle mi, ad mı olduğuna bakmamak."
+  },
+  {
+   "baslik": "Sonuç: so, as a result",
+   "metin": "So “bu yüzden”, as a result “sonuç olarak” demektir. Sağlarında sonuç durur. Cause “neden olmak” fiilidir: neden, cause, sonuç sırasıyla gelir.",
+   "ornek": "It rained a lot, so there was a flood.",
+   "tuzak": "so ile because’u karıştırıp nedeni sonuç sanmak."
+  },
+  {
+   "baslik": "Afetleri ipucundan tanı",
+   "metin": "shake → earthquake (deprem), too much rain → flood (sel), no rain → drought (kuraklık), snow slides → avalanche (çığ), soil slides → landslide (heyelan), lava → volcanic eruption (yanardağ patlaması).",
+   "ornek": "The ground is shaking. → earthquake",
+   "tuzak": "avalanche ile landslide’ı karıştırmak: biri kar, biri toprak."
+  },
+  {
+   "baslik": "If: -irse, ne olur?",
+   "metin": "If “eğer” demektir. If’li yarıda will kullanılmaz, geniş zaman gelir; will öteki yarıdadır.",
+   "ornek": "If we save water, we won’t have a drought.",
+   "tuzak": "will’i if’in yanına koymak."
+  },
+  {
+   "baslik": "Emin mi, olasılık mı?",
+   "metin": "will güçlü tahmin, will probably büyük olasılık, may ve might “-ebilir” demektir. I’m not sure görürsen may ara. Metin may diyorsa şıktaki “kesin” sözünden kuşkulan.",
+   "ornek": "It may snow. → Kar yağabilir.",
+   "tuzak": "may’i “yağacak” diye kesin okumak."
+  }
+ ],
+ "gorsel": [
+  {
+   "baslik": "Neden → sonuç",
+   "svg": "<svg viewBox='0 0 320 182'><rect class='c-dolu' x='10' y='14' width='120' height='44' rx='5'/><text class='c-yazi' x='70' y='41' font-size='15' text-anchor='middle'>heavy rain</text><line class='c-cizgi' x1='134' y1='36' x2='184' y2='36'/><line class='c-cizgi' x1='178' y1='30' x2='185' y2='36'/><line class='c-cizgi' x1='178' y1='42' x2='185' y2='36'/><rect class='c-dolu3' x='190' y='14' width='120' height='44' rx='5'/><text class='c-yazi' x='250' y='41' font-size='15' text-anchor='middle'>flood</text><text class='c-yazi' x='70' y='76' font-size='13' text-anchor='middle'>neden</text><text class='c-yazi' x='250' y='76' font-size='13' text-anchor='middle'>sonuç</text><rect class='c-dolu2' x='10' y='90' width='300' height='34' rx='5'/><text class='c-yazi' x='160' y='112' font-size='14' text-anchor='middle'>It rained a lot, so there was a flood.</text><rect class='c-dolu2' x='10' y='134' width='300' height='34' rx='5'/><text class='c-yazi' x='160' y='156' font-size='14' text-anchor='middle'>There was a flood because it rained.</text></svg>",
+   "balon": [
+    {
+     "x": 21.9,
+     "y": 6,
+     "metin": "Önce olan: Şiddetli yağmur."
+    },
+    {
+     "x": 78,
+     "y": 6,
+     "metin": "Ardından gelen: Sel."
+    },
+    {
+     "x": 4,
+     "y": 59,
+     "metin": "so: solu neden, sağı sonuç."
+    },
+    {
+     "x": 4,
+     "y": 83,
+     "metin": "because: solu sonuç, sağı neden. Sıra döndü."
+    }
+   ]
+  }
+ ],
+ "kagit": [
+  {
+   "soru": "Complete: “We couldn’t see the road ---- the fog.” (because / because of / so)",
+   "satir": [
+    {
+     "yaz": "fog: sis. Yolu görememe nedeni",
+     "balon": "Önce neden mi, sonuç mu, karar ver."
+    },
+    {
+     "yaz": "so → sonuç getirir ✗",
+     "balon": "Sis sonuç değil, nedendir."
+    },
+    {
+     "yaz": "Boşluktan sonra: the fog → yalnız ad",
+     "balon": "İçinde fiil yok, tam cümle değil."
+    },
+    {
+     "yaz": "because → tam cümle ister ✗",
+     "balon": "because there was fog olabilirdi."
+    },
+    {
+     "yaz": "because of + the fog ✓",
+     "balon": "Yerine koyup baştan oku."
+    }
+   ],
+   "sonuc": "because of"
+  },
+  {
+   "soru": "“If the volcano erupts, people will leave the village. The school will be a shelter, so there won’t be any lessons.” Why won’t there be any lessons?",
+   "satir": [
+    {
+     "yaz": "Why → neden arıyorum",
+     "balon": "Soru sözcüğünü çevir."
+    },
+    {
+     "yaz": "won’t be any lessons → ders olmayacak",
+     "balon": "Metinde bu sözü bul."
+    },
+    {
+     "yaz": "Hemen solunda so var",
+     "balon": "so’nun solu nedendir."
+    },
+    {
+     "yaz": "The school will be a shelter",
+     "balon": "shelter: barınak, sığınak."
+    },
+    {
+     "yaz": "Okul barınak olacak",
+     "balon": "Nedeni kısa bir cümleyle yaz."
+    }
+   ],
+   "sonuc": "Because the school will be a shelter"
+  }
+ ],
+ "sorular": [
+  {
+   "id": "naturalforces-01",
+   "rol": "yoklama",
+   "basamak": 1,
+   "metin": "The ground started to shake. The lamps moved and some books fell off the shelves.",
+   "kok": "Which natural force is this?",
+   "sik": [
+    "a flood",
+    "a drought",
+    "an earthquake",
+    "an avalanche"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Flood sel demek; metinde su yok.",
+    "Drought kuraklık; yağmur yağmayınca olur.",
+    null,
+    "Avalanche çığ; dağda kar kayınca olur."
+   ],
+   "ipucu": [
+    "Ground yer, shake sallanmak demek.",
+    "Yer sallanınca ne oluyor?"
+   ],
+   "cozum": [
+    "the ground started to shake: yer sallanmaya başladı.",
+    "Yerin sallanması depremdir: earthquake."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "naturalforces-02",
+   "rol": "yoklama",
+   "basamak": 1,
+   "kok": "It hasn’t rained for months. The lakes are dry and farmers can’t find water. What is this called?",
+   "sik": [
+    "drought",
+    "hurricane",
+    "landslide",
+    "flood"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Hurricane kasırga; güçlü rüzgâr ve yağmur getirir.",
+    "Landslide heyelan; toprak kayar.",
+    "Flood sel, yani suyun çok olmasıdır; burada su yok."
+   ],
+   "ipucu": [
+    "Hasn’t rained: yağmur yağmadı. Dry kuru demek.",
+    "Uzun süre yağmur yağmamasının adını ara."
+   ],
+   "cozum": [
+    "Aylardır yağmur yok, göller kuru.",
+    "Kuraklık: drought."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "naturalforces-03",
+   "rol": "yoklama",
+   "basamak": 2,
+   "metin": "Look at those dark clouds! I think it ---- soon.",
+   "kok": "Which of the following completes the text?",
+   "sik": [
+    "rained",
+    "rains",
+    "has rained",
+    "will rain"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Rained geçmiş zaman; soon “birazdan” gelecek gösterir.",
+    "Geniş zaman; burada birazdan olacak bir şey tahmin ediliyor.",
+    "Yağmış demek; oysa yağmur daha başlamadı.",
+    null
+   ],
+   "ipucu": [
+    "Soon “birazdan” demek. Yağmur yağmış mı, yağacak mı?",
+    "I think ile tahmin yapılır. Gelecek için hangi sözcük?"
+   ],
+   "cozum": [
+    "soon: birazdan, gelecek.",
+    "I think + will + yalın fiil: will rain."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "naturalforces-04",
+   "rol": "yoklama",
+   "basamak": 3,
+   "metin": "Last night there was heavy snow in the mountains. Early this morning, a lot of snow slid down and closed the village road. Nobody was hurt, but people can’t leave the village. The rescue team thinks the road will be open tomorrow because their machines are already working.",
+   "kok": "Why can’t people leave the village?",
+   "sik": [
+    "Because many of them were hurt.",
+    "Because an avalanche blocked the road.",
+    "Because the rescue machines are broken.",
+    "Because a flood carried the road away."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Nobody was hurt: hiç kimse yaralanmadı.",
+    null,
+    "Makineler çalışıyor (are already working).",
+    "Metinde sel değil kar var."
+   ],
+   "ipucu": [
+    "Slid down “aşağı kaydı” demek. Dağdan kayan kara ne denir?",
+    "Closed the road ile aynı anlama gelen şıkkı ara: blocked."
+   ],
+   "cozum": [
+    "a lot of snow slid down: çok kar aşağı kaydı, yani çığ.",
+    "closed the road = blocked the road.",
+    "Bu yüzden köyden çıkamıyorlar."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "naturalforces-05",
+   "rol": "yoklama",
+   "basamak": 4,
+   "metin": "A science class made this cause and effect chain.",
+   "kok": "Which of the following is CORRECT according to the chain?",
+   "sekil": "<svg viewBox='0 0 320 200'><rect class='c-dolu' x='18' y='6' width='284' height='32' rx='5'/><text class='c-yazi' x='160' y='27' font-size='14' text-anchor='middle'>The Earth gets warmer.</text><line class='c-cizgi' x1='160' y1='40' x2='160' y2='54'/><line class='c-cizgi' x1='155' y1='49' x2='160' y2='55'/><line class='c-cizgi' x1='165' y1='49' x2='160' y2='55'/><rect class='c-dolu' x='18' y='58' width='284' height='32' rx='5'/><text class='c-yazi' x='160' y='79' font-size='14' text-anchor='middle'>Glaciers melt.</text><line class='c-cizgi' x1='160' y1='92' x2='160' y2='106'/><line class='c-cizgi' x1='155' y1='101' x2='160' y2='107'/><line class='c-cizgi' x1='165' y1='101' x2='160' y2='107'/><rect class='c-dolu' x='18' y='110' width='284' height='32' rx='5'/><text class='c-yazi' x='160' y='131' font-size='14' text-anchor='middle'>The sea level rises.</text><line class='c-cizgi' x1='160' y1='144' x2='160' y2='158'/><line class='c-cizgi' x1='155' y1='153' x2='160' y2='159'/><line class='c-cizgi' x1='165' y1='153' x2='160' y2='159'/><rect class='c-dolu' x='18' y='162' width='284' height='32' rx='5'/><text class='c-yazi' x='160' y='183' font-size='14' text-anchor='middle'>There are floods in coastal cities.</text></svg>",
+   "sik": [
+    "The sea level rises because cities are flooded.",
+    "Floods in coastal cities are a result of melting glaciers.",
+    "Glaciers melt after the sea level rises.",
+    "The Earth gets warmer as a result of the floods."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Ok ters yönde: Önce deniz yükselir, sonra şehirleri su basar.",
+    null,
+    "Sıra ters: Önce buzullar erir.",
+    "Isınma zincirin başında; selin sonucu değil."
+   ],
+   "ipucu": [
+    "Oklar nedenden sonuca gider. Zinciri yukarıdan aşağı oku.",
+    "A result of “…in sonucu” demek. Sel hangi adımlardan sonra geliyor?"
+   ],
+   "cozum": [
+    "Isınma → buzullar erir → deniz yükselir → kıyı şehirlerini su basar.",
+    "Sel, erimenin sonucudur.",
+    "Öteki şıklar okların yönünü tersine çeviriyor."
+   ],
+   "sure": 110
+  },
+  {
+   "id": "naturalforces-06",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Which of the following is a natural disaster?",
+   "sik": [
+    "a traffic jam",
+    "a power station",
+    "a water bottle",
+    "a volcanic eruption"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Trafik sıkışıklığı; doğadan kaynaklanmaz.",
+    "Elektrik santrali bir yapıdır, afet değil.",
+    "Su şişesi bir eşya.",
+    null
+   ],
+   "ipucu": [
+    "Natural disaster “doğal afet” demek.",
+    "Volcanic sözcüğü Türkçeye çok benziyor."
+   ],
+   "cozum": [
+    "volcanic eruption: yanardağ patlaması.",
+    "Doğal afet olan tek seçenek bu."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "naturalforces-07",
+   "rol": "calis",
+   "basamak": 1,
+   "metin": "You should keep a torch, water, food and a first aid kit in this bag. You may need it after an earthquake.",
+   "kok": "What is it?",
+   "sik": [
+    "an emergency bag",
+    "a school bag",
+    "a shopping bag",
+    "a sleeping bag"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Okul çantasında kitap olur; burada afet eşyaları var.",
+    "Alışveriş çantası; depremle ilgisi yok.",
+    "Uyku tulumu; içine eşya konmaz, içinde uyunur."
+   ],
+   "ipucu": [
+    "Torch el feneri, first aid kit ilk yardım seti.",
+    "Emergency “acil durum” demek."
+   ],
+   "cozum": [
+    "Su, yiyecek, fener, ilk yardım: acil durumda gerekenler.",
+    "Acil durum çantası: emergency bag."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "naturalforces-08",
+   "rol": "calis",
+   "basamak": 1,
+   "kok": "Which sentence is a PREDICTION about the future?",
+   "sik": [
+    "The flood damaged the bridge.",
+    "Snow is cold and white.",
+    "Winters will probably be warmer.",
+    "Please close the windows."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Geçmişte olmuş bir olayı anlatıyor.",
+    "Genel bir bilgi; gelecekle ilgisi yok.",
+    null,
+    "Bu bir rica, tahmin değil."
+   ],
+   "ipucu": [
+    "Prediction “tahmin” demek. Gelecekten söz eden cümleyi ara.",
+    "Probably “büyük olasılıkla”, will “-ecek” demek."
+   ],
+   "cozum": [
+    "will probably be: büyük olasılıkla olacak.",
+    "Gelecek için bir tahmin."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "naturalforces-09",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "There was no rain this summer, ---- the forest was very dry.",
+   "kok": "Which word completes the sentence?",
+   "sik": [
+    "so",
+    "because",
+    "but",
+    "or"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Because nedeni getirir; ormanın kuruması ise sonuç.",
+    "But zıtlık bildirir; yağmursuzluk ile kuruluk zıt değil.",
+    "Or “ya da” demek; burada seçenek yok."
+   ],
+   "ipucu": [
+    "İkinci bölüm neden mi, sonuç mu?",
+    "Yağmur yağmadı, ---- orman kurudu. Türkçede ne derdin?"
+   ],
+   "cozum": [
+    "Neden: yağmur yok. Sonuç: orman kuru.",
+    "Sonucu bağlayan: so, bu yüzden."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "naturalforces-10",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "If we don’t stop cutting down trees, there ---- more landslides in the future.",
+   "kok": "Which of the following completes the sentence?",
+   "sik": [
+    "were",
+    "will be",
+    "won’t be",
+    "was"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Were geçmiş zaman; in the future gelecek demek.",
+    null,
+    "Ağaç kesilirse heyelan artar; “olmayacak” anlamı ters.",
+    "Was geçmiş zaman ve tekil."
+   ],
+   "ipucu": [
+    "In the future: gelecekte.",
+    "Ağaç kesmeyi bırakmazsak heyelan artar mı, azalır mı?"
+   ],
+   "cozum": [
+    "in the future → will.",
+    "there will be: olacak."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "naturalforces-11",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "The match was cancelled ---- the storm.",
+   "kok": "Which of the following completes the sentence?",
+   "sik": [
+    "because",
+    "so",
+    "as a result",
+    "because of"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Because’tan sonra tam bir cümle gelir; burada yalnız ad var: the storm.",
+    "So sonucu getirir; fırtına ise neden.",
+    "Bu, sonucu başlatır; fırtına sonuç değil neden.",
+    null
+   ],
+   "ipucu": [
+    "Fırtına neden mi, sonuç mu?",
+    "Boşluktan sonra tam cümle mi var, yalnız ad mı?"
+   ],
+   "cozum": [
+    "Neden: the storm (yalnız ad).",
+    "Addan önce because of gelir."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "naturalforces-12",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Aras: Do you think people will live on Mars in 2100?\nJulia: ---- It’s too cold, and there isn’t enough air there.",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "Yes, I’m sure they will.",
+    "Yes, they did.",
+    "No, I don’t think so.",
+    "That’s a great holiday."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Julia ardından yaşamanın zor olduğunu gösteren nedenler sayıyor.",
+    "Soru gelecekle ilgili; did geçmiş zaman.",
+    null,
+    "Tatilden söz edilmiyor."
+   ],
+   "ipucu": [
+    "Julia’nın verdiği nedenler olumlu mu, olumsuz mu?",
+    "Too cold “fazla soğuk”, isn’t enough “yeterli değil”."
+   ],
+   "cozum": [
+    "Soğuk ve hava yok: yaşamak zor.",
+    "Görüşü olumsuz: No, I don’t think so."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "naturalforces-13",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "What to do during an earthquake:\n• Stay calm.\n• Get down, cover your head and hold on to something strong.\n• Stay away from windows.\n• Don’t use the lift.",
+   "kok": "Four people were in the same building. Who did the RIGHT thing?",
+   "sik": [
+    "Koray ran to the lift.",
+    "Ida stood in front of the window.",
+    "Musa shouted and jumped from the balcony.",
+    "Ferda got under a strong desk and covered her head."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Kural: Don’t use the lift, asansörü kullanma.",
+    "Kural: Pencerelerden uzak dur.",
+    "Kural: Sakin kal; atlamak çok tehlikelidir.",
+    null
+   ],
+   "ipucu": [
+    "Her kişinin yaptığını bir kuralla karşılaştır.",
+    "Cover your head: başını koru. Lift: asansör."
+   ],
+   "cozum": [
+    "Ferda: sağlam masanın altında, başını koruyor. Kurala uyuyor.",
+    "Koray asansöre gidiyor, Ida pencerede, Musa sakin değil."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "naturalforces-14",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Reporter: What happened here last night?\nMr. Oran: The river rose quickly because of the heavy rain.\nReporter: ----\nMr. Oran: We went up to the second floor and waited for help.\nReporter: I’m glad you are safe.",
+   "kok": "Which of the following completes the interview?",
+   "sik": [
+    "When will it rain again?",
+    "Why did the river rise?",
+    "What did you do then?",
+    "Where is the river?"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Cevap gelecekten değil, dün gece yaptıklarından söz ediyor.",
+    "Bunun cevabını bir önceki sözde verdi: heavy rain.",
+    null,
+    "Cevap ırmağın yerini söylemiyor."
+   ],
+   "ipucu": [
+    "Cevaptaki fiiller geçmişte: went up, waited.",
+    "Mr. Oran ne yaptıklarını anlatıyor."
+   ],
+   "cozum": [
+    "Cevap: yukarı çıktık, yardım bekledik.",
+    "Bir eylem soruluyor: What did you do then?"
+   ],
+   "sure": 80
+  },
+  {
+   "id": "naturalforces-15",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Nermin teaches geography in a small town. She thinks the weather will be more extreme in the next fifty years. “Summers will be longer and hotter,” she says. “There will be less water, so we will have to use it carefully. But I’m hopeful. Young people care about nature, and they will find new ways to save energy.”",
+   "kok": "Which of the following is NOT one of Nermin’s predictions?",
+   "sik": [
+    "People will need to be careful with water.",
+    "Young people will stop caring about nature.",
+    "Hot seasons will last longer.",
+    "There will be new ideas for saving energy."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Metinde var: Suyu dikkatli kullanmak zorunda kalacağız.",
+    null,
+    "Metinde var: Yazlar daha uzun olacak.",
+    "Metinde var: Gençler yeni yollar bulacak."
+   ],
+   "ipucu": [
+    "Kökteki NOT sözcüğünü daire içine al: Metne uymayanı arıyorsun.",
+    "Gençler için ne diyor? Care about “önem vermek” demek."
+   ],
+   "cozum": [
+    "Young people care about nature: gençler doğaya önem veriyor.",
+    "“Vazgeçecekler” demiyor, tersine umutlu.",
+    "Su, uzun yaz ve enerji tahminleri metinde var."
+   ],
+   "sure": 110
+  },
+  {
+   "id": "naturalforces-16",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "The map office made predictions for four towns for the next week.",
+   "kok": "Which town should prepare for a flood AND strong wind?",
+   "sekil": "<svg viewBox='0 0 320 162'><rect class='c-dolu' x='15' y='6' width='100' height='30' rx='0'/><text class='c-yazi' x='65' y='26' font-size='14' text-anchor='middle'>town</text><rect class='c-dolu' x='115' y='6' width='95' height='30' rx='0'/><text class='c-yazi' x='162.5' y='26' font-size='14' text-anchor='middle'>rain</text><rect class='c-dolu' x='210' y='6' width='95' height='30' rx='0'/><text class='c-yazi' x='257.5' y='26' font-size='14' text-anchor='middle'>wind</text><rect class='c-cizgi' x='15' y='36' width='100' height='30' rx='0'/><text class='c-yazi' x='65' y='56' font-size='14' text-anchor='middle'>Akova</text><rect class='c-cizgi' x='115' y='36' width='95' height='30' rx='0'/><text class='c-yazi' x='162.5' y='56' font-size='14' text-anchor='middle'>heavy</text><rect class='c-cizgi' x='210' y='36' width='95' height='30' rx='0'/><text class='c-yazi' x='257.5' y='56' font-size='14' text-anchor='middle'>light</text><rect class='c-cizgi' x='15' y='66' width='100' height='30' rx='0'/><text class='c-yazi' x='65' y='86' font-size='14' text-anchor='middle'>Çınar</text><rect class='c-cizgi' x='115' y='66' width='95' height='30' rx='0'/><text class='c-yazi' x='162.5' y='86' font-size='14' text-anchor='middle'>heavy</text><rect class='c-cizgi' x='210' y='66' width='95' height='30' rx='0'/><text class='c-yazi' x='257.5' y='86' font-size='14' text-anchor='middle'>strong</text><rect class='c-cizgi' x='15' y='96' width='100' height='30' rx='0'/><text class='c-yazi' x='65' y='116' font-size='14' text-anchor='middle'>Dere</text><rect class='c-cizgi' x='115' y='96' width='95' height='30' rx='0'/><text class='c-yazi' x='162.5' y='116' font-size='14' text-anchor='middle'>none</text><rect class='c-cizgi' x='210' y='96' width='95' height='30' rx='0'/><text class='c-yazi' x='257.5' y='116' font-size='14' text-anchor='middle'>strong</text><rect class='c-cizgi' x='15' y='126' width='100' height='30' rx='0'/><text class='c-yazi' x='65' y='146' font-size='14' text-anchor='middle'>Taşlı</text><rect class='c-cizgi' x='115' y='126' width='95' height='30' rx='0'/><text class='c-yazi' x='162.5' y='146' font-size='14' text-anchor='middle'>a little</text><rect class='c-cizgi' x='210' y='126' width='95' height='30' rx='0'/><text class='c-yazi' x='257.5' y='146' font-size='14' text-anchor='middle'>medium</text></svg>",
+   "sik": [
+    "Çınar",
+    "Akova",
+    "Dere",
+    "Taşlı"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Çok yağmur var ama rüzgâr zayıf (light).",
+    "Rüzgâr güçlü ama yağmur yok (none).",
+    "Yağmur az, rüzgâr orta; ikisi de tehlikeli değil."
+   ],
+   "ipucu": [
+    "İki koşul birden: sel için çok yağmur, bir de güçlü rüzgâr.",
+    "Heavy “şiddetli”, strong “güçlü” demek. İkisi aynı satırda mı?"
+   ],
+   "cozum": [
+    "Sel, şiddetli yağmurdan olur: Akova ve Çınar (heavy).",
+    "Güçlü rüzgâr: Çınar ve Dere (strong).",
+    "İkisi birden: Çınar."
+   ],
+   "sure": 110
+  },
+  {
+   "id": "naturalforces-17",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Dear Editor,\nEvery summer there is a forest fire near our town. Most of them don’t start naturally. People leave glass bottles and picnic fires behind. As a result, hundreds of trees burn, and animals lose their homes. Then heavy rain comes in autumn. There are no trees to hold the soil, so we have landslides. If we protect the forest, we will also protect our houses.\nSerpil Ak",
+   "kok": "What causes the landslides near the town?",
+   "sik": [
+    "Animals move the soil to build homes.",
+    "People throw glass bottles into the river.",
+    "The soil has no trees to hold it in the rain.",
+    "Houses are too heavy for the hill."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Hayvanlar yuvalarını kaybediyor; toprağı oynattıkları yazmıyor.",
+    "Şişeler ormanda bırakılıyor ve yangına yol açıyor.",
+    null,
+    "Evlerin ağırlığından söz edilmiyor."
+   ],
+   "ipucu": [
+    "Cause “neden olmak” demek. Landslides sözcüğünü bul, solundaki so’ya bak.",
+    "So’dan önceki söz nedendir: no trees to hold the soil."
+   ],
+   "cozum": [
+    "Yangın → ağaçlar yok olur.",
+    "Yağmur → toprağı tutan ağaç yok.",
+    "so we have landslides: bu yüzden heyelan oluyor."
+   ],
+   "sure": 110
+  },
+  {
+   "id": "naturalforces-18",
+   "rol": "kanit7",
+   "basamak": 2,
+   "metin": "Four students made posters for Disaster Awareness Day.\nLeyla: “Plant trees on the hills. Their roots hold the soil.”\nMurat: “Turn off the taps. Every drop will be important tomorrow.”\nZoe: “Fix your bookcase and wardrobe to the wall.”\nHalit: “Never build a house next to a river bed.”",
+   "kok": "Which of the following matches the posters with the disasters?",
+   "sik": [
+    "Leyla: drought / Murat: flood / Zoe: earthquake / Halit: landslide",
+    "Leyla: landslide / Murat: drought / Zoe: earthquake / Halit: flood",
+    "Leyla: landslide / Murat: drought / Zoe: flood / Halit: earthquake",
+    "Leyla: avalanche / Murat: tornado / Zoe: earthquake / Halit: drought"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Kökler toprağı tutar: heyelan; su tasarrufu ise kuraklık içindir.",
+    null,
+    "Dolabı duvara sabitlemek deprem içindir, sel için değil.",
+    "Dere yatağı susuzluğu değil, su baskınını düşündürür."
+   ],
+   "ipucu": [
+    "Her afişten bir ipucu seç: soil (toprak), drop (damla), wall (duvar), river bed (dere yatağı).",
+    "En belirgini Zoe: Eşya neden duvara sabitlenir?"
+   ],
+   "cozum": [
+    "Leyla: soil → landslide.",
+    "Murat: water → drought.",
+    "Zoe: fix to the wall → earthquake.",
+    "Halit: river bed → flood."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "naturalforces-19",
+   "rol": "kanit7",
+   "basamak": 2,
+   "metin": "Scientists warn that if the Earth gets warmer, the ice at the poles ----.",
+   "kok": "Which of the following completes the sentence?",
+   "sik": [
+    "will melt",
+    "melted",
+    "will freeze",
+    "won’t melt"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Geçmiş zaman; burada gelecek için bir uyarı var.",
+    "Isınan yerde buz donmaz, erir.",
+    "Isınma buzu eritir; “erimeyecek” ters anlam verir."
+   ],
+   "ipucu": [
+    "Isınan yerde buza ne olur?",
+    "If’li cümlenin öteki yarısında will kullanılır."
+   ],
+   "cozum": [
+    "If + geniş zaman, will + yalın fiil.",
+    "warmer → buz erir: will melt."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "naturalforces-20",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Many houses near the sea were damaged ---- there were giant waves after the earthquake.",
+   "kok": "Which word completes the sentence?",
+   "sik": [
+    "so",
+    "because of",
+    "but",
+    "because"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "So sonuç getirir; dev dalgalar ise neden.",
+    "Because of’tan sonra yalnız ad gelir; burada tam cümle var.",
+    "But zıtlık kurar; dalga ile hasar arasında neden ilişkisi var.",
+    null
+   ],
+   "ipucu": [
+    "Dev dalgalar neden mi, sonuç mu?",
+    "Boşluktan sonra tam bir cümle var: there were giant waves."
+   ],
+   "cozum": [
+    "Sonuç: evler hasar gördü. Neden: dev dalgalar.",
+    "Tam cümleyle neden: because."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "naturalforces-21",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Weather Report\nGood evening! Tomorrow the north will be windy and there will be thunderstorms in the afternoon, so fishermen shouldn’t go out to sea. The south will be sunny and very hot. In the east, it will probably snow at night. There won’t be any rain in the west.",
+   "kok": "Which of the following is CORRECT according to the report?",
+   "sik": [
+    "It is dangerous for boats in the north tomorrow.",
+    "People in the south will need umbrellas.",
+    "It will snow in the east in the morning.",
+    "The west will be rainy."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Güney güneşli ve çok sıcak; yağmur yok.",
+    "Karın gece (at night) yağması bekleniyor.",
+    "There won’t be any rain: batıda hiç yağmur olmayacak."
+   ],
+   "ipucu": [
+    "Dört yönü yaz: north kuzey, south güney, east doğu, west batı. Yanlarına havayı ekle.",
+    "Balıkçılar neden denize çıkmamalı?"
+   ],
+   "cozum": [
+    "north: windy, thunderstorms; balıkçılar çıkmamalı.",
+    "Demek ki kuzeyde tekneler için tehlikeli.",
+    "Güney güneşli, doğuda kar gece, batıda yağmur yok."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "naturalforces-22",
+   "rol": "kanit7",
+   "basamak": 4,
+   "metin": "Emel: The news says there will be a big storm tonight.\nUtku: Really? What should we do?\nEmel: ----\nUtku: OK. I’ll carry the flower pots inside, too.",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "We should have a picnic by the lake.",
+    "The storm was last week.",
+    "I think storms are interesting.",
+    "We should close all the windows and doors."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Fırtınada dışarıda piknik yapılmaz.",
+    "Fırtına bu gece bekleniyor (tonight).",
+    "Utku ne yapacaklarını sordu; bu bir öneri değil.",
+    null
+   ],
+   "ipucu": [
+    "Utku öneri istedi: What should we do?",
+    "Utku’nun son sözündeki too “de, da”: Önlemlerden birini daha ekliyor."
+   ],
+   "cozum": [
+    "Fırtına bu gece: önlem gerekir.",
+    "Öneri: pencere ve kapıları kapatmak.",
+    "Utku da saksıları içeri alacak."
+   ],
+   "sure": 110
+  },
+  {
+   "id": "naturalforces-23",
+   "rol": "kanit21",
+   "basamak": 2,
+   "metin": "Yusuf’s story:\n“We were at the seaside when the ground shook. It stopped after a few seconds, and people started to talk and laugh again. But then my grandmother saw something strange: the sea was going back. She once read about it in a book. ‘Run to the hill!’ she shouted. Everybody followed her. Ten minutes later, big waves covered the beach. Our car was destroyed, but nobody lost their life.”",
+   "kok": "Why was nobody hurt?",
+   "sik": [
+    "The waves didn’t reach the beach.",
+    "The people were already on the hill when the ground shook.",
+    "The grandmother understood the danger early.",
+    "They escaped by car."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Dalgalar plajı kapladı (covered the beach).",
+    "Yer sallandığında deniz kenarındaydılar.",
+    null,
+    "Araba yok oldu; tepeye koştular."
+   ],
+   "ipucu": [
+    "Büyükanne neyi fark etti ve ne bağırdı?",
+    "Olayları sırala: sarsıntı, denizin çekilmesi, koşmak, dalgalar."
+   ],
+   "cozum": [
+    "Deniz geri çekildi: Büyükanne bunun anlamını biliyordu.",
+    "Hemen tepeye koşturdu.",
+    "Dalgalar on dakika sonra geldi; herkes güvendeydi."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "naturalforces-24",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "I’m not sure, but it ---- snow tonight. Take your coat with you.",
+   "kok": "Which word completes the text?",
+   "sik": [
+    "won’t",
+    "may",
+    "did",
+    "must"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Kar yağmayacaksa mont önerisi gereksiz olurdu.",
+    null,
+    "Did geçmiş zaman; tonight daha gelmedi.",
+    "Must zorunluluk bildirir; “emin değilim” sözüne uymaz."
+   ],
+   "ipucu": [
+    "I’m not sure: emin değilim.",
+    "“Yağabilir” anlamını veren sözcüğü ara."
+   ],
+   "cozum": [
+    "Emin değil, olasılık var.",
+    "Olasılık: may, -ebilir."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "naturalforces-25",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Read the leaflet and answer the question.",
+   "kok": "What is the leaflet about?",
+   "sekil": "<svg viewBox='0 0 320 219'><rect class='c-cizgi' x='4' y='4' width='312' height='209' rx='8'/><rect class='c-dolu2' x='4' y='4' width='312' height='32' rx='8'/><text class='c-yazi' x='160' y='26' font-size='15' text-anchor='middle'>BE READY!</text><text class='c-yazi' x='18' y='60' font-size='14' text-anchor='start'>Prepare an emergency bag.</text><text class='c-yazi' x='18' y='85' font-size='14' text-anchor='start'>Fix heavy furniture to the wall.</text><text class='c-yazi' x='18' y='110' font-size='14' text-anchor='start'>Choose a meeting point with your</text><text class='c-yazi' x='18' y='130' font-size='14' text-anchor='start'>family.</text><text class='c-yazi' x='18' y='155' font-size='14' text-anchor='start'>Learn how to turn off the gas and</text><text class='c-yazi' x='18' y='175' font-size='14' text-anchor='start'>electricity.</text><text class='c-yazi' x='18' y='200' font-size='14' text-anchor='start'>Do it now, not later!</text></svg>",
+   "sik": [
+    "helping people after a flood",
+    "choosing a good holiday",
+    "decorating a house",
+    "preparing before a disaster"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Bütün maddeler önceden (before) yapılacakları söylüyor; selden söz etmiyor.",
+    "Çanta tatil için değil, acil durum için.",
+    "Dolaplar süs için değil, güvenlik için sabitleniyor.",
+    null
+   ],
+   "ipucu": [
+    "Maddelerin ortak amacı ne? Hepsi olaydan önce mi, sonra mı yapılıyor?",
+    "Meeting point “buluşma noktası”, emergency “acil durum”."
+   ],
+   "cozum": [
+    "Çanta hazırlamak, dolap sabitlemek, buluşma yeri seçmek.",
+    "Hepsi olay olmadan önce yapılır: before a disaster."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "naturalforces-26",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "The students of a school answered this question: “What will be the biggest problem of the world in 2050?” The chart shows the results in percentages.",
+   "kok": "Which of the following is CORRECT according to the chart?",
+   "sekil": "<svg viewBox='0 0 320 162'><line class='c-cizgi' x1='124' y1='4' x2='124' y2='154'/><text class='c-yazi' x='116' y='27' font-size='13' text-anchor='end'>lack of water</text><rect class='c-dolu' x='124' y='8' width='150' height='28' rx='2'/><text class='c-yazi' x='280' y='27' font-size='13' text-anchor='start'>50%</text><text class='c-yazi' x='116' y='65' font-size='13' text-anchor='end'>hot weather</text><rect class='c-dolu' x='124' y='46' width='75' height='28' rx='2'/><text class='c-yazi' x='205' y='65' font-size='13' text-anchor='start'>25%</text><text class='c-yazi' x='116' y='103' font-size='13' text-anchor='end'>floods</text><rect class='c-dolu' x='124' y='84' width='45' height='28' rx='2'/><text class='c-yazi' x='175' y='103' font-size='13' text-anchor='start'>15%</text><text class='c-yazi' x='116' y='141' font-size='13' text-anchor='end'>earthquakes</text><rect class='c-dolu' x='124' y='122' width='30' height='28' rx='2'/><text class='c-yazi' x='160' y='141' font-size='13' text-anchor='start'>10%</text></svg>",
+   "sik": [
+    "Most students think earthquakes will be the biggest problem.",
+    "More students chose floods than hot weather.",
+    "Half of the students think there won’t be enough water.",
+    "Nobody is worried about floods."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Depremi seçen %10; en az seçilen o.",
+    "Floods %15, hot weather %25; tersi doğru.",
+    null,
+    "%15’i seli seçmiş."
+   ],
+   "ipucu": [
+    "Half “yarısı” demek. Yüzde kaç eder?",
+    "Lack of water “su yokluğu” demek. Not enough water ile aynı anlamda."
+   ],
+   "cozum": [
+    "lack of water: %50, yani yarısı.",
+    "lack of water = there won’t be enough water.",
+    "Öteki yüzdeler: 25, 15, 10."
+   ],
+   "sure": 110
+  },
+  {
+   "id": "naturalforces-27",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Do you know that dogs can help us in disasters? In some countries, trained dogs work with rescue teams. Their noses are so strong that they can find people under fallen buildings. A dog can search a place faster than many people. But dogs get tired, too. After about half an hour of hard work, they need to rest and play. Rescuers say: “They think it is a game. For them, finding a person is winning.”",
+   "kok": "Which question does NOT have an answer in the text?",
+   "sik": [
+    "How long does it take to train a rescue dog?",
+    "How do dogs find people under buildings?",
+    "What do dogs need after hard work?",
+    "Why are dogs useful for rescue teams?"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Cevabı var: güçlü burunlarıyla.",
+    "Cevabı var: dinlenmek ve oynamak.",
+    "Cevabı var: Bir yeri birçok insandan hızlı arıyorlar."
+   ],
+   "ipucu": [
+    "Metinde bir süre geçiyor: half an hour. Bu neyin süresi?",
+    "Train “eğitmek” demek. Eğitimin ne kadar sürdüğü yazıyor mu?"
+   ],
+   "cozum": [
+    "Nasıl: strong noses.",
+    "Ne gerekir: rest and play.",
+    "Neden yararlı: faster.",
+    "Yarım saat çalışma süresidir; eğitim süresi yazmıyor."
+   ],
+   "sure": 110
+  }
+ ],
+ "hata": [
+  {
+   "soru": "“Yarın kar yağacak.” cümlesini will ile kur (snow).",
+   "satir": [
+    "yarın: tomorrow",
+    "-acak: will",
+    "It will snows tomorrow."
+   ],
+   "yanlis": 2,
+   "neden": "Will’den sonra fiil yalın kalır, -s almaz.",
+   "dogrusu": "It will snow tomorrow."
+  },
+  {
+   "soru": "“The trees fell because of the wind.” Nedeni ve sonucu ayır.",
+   "satir": [
+    "because of var",
+    "because of’un sağı sonuçtur: the wind",
+    "Neden: the trees fell"
+   ],
+   "yanlis": 1,
+   "neden": "Because of’un sağında neden durur, sonuç değil.",
+   "dogrusu": "Neden: the wind (rüzgâr). Sonuç: the trees fell (ağaçlar devrildi)."
+  },
+  {
+   "soru": "“If it will rain, we will stay at home.” Cümleyi denetle.",
+   "satir": [
+    "If: eğer. İki yarı var",
+    "If’li yarıda will kullanılır",
+    "Cümle doğru."
+   ],
+   "yanlis": 1,
+   "neden": "If’li yarıda will kullanılmaz, geniş zaman gelir.",
+   "dogrusu": "If it rains, we will stay at home."
+  }
+ ],
+ "soy": [
+  {
+   "cumle": [
+    {
+     "t": "There will be heavy rain in the valley tonight.",
+     "g": true
+    },
+    {
+     "t": "The valley has beautiful flowers.",
+     "g": false
+    },
+    {
+     "t": "Gökhan’s tent is next to the river in the valley.",
+     "g": true
+    },
+    {
+     "t": "His tent is orange.",
+     "g": false
+    },
+    {
+     "t": "There is a safe camping area on the hill.",
+     "g": true
+    },
+    {
+     "t": "He arrived by minibus.",
+     "g": false
+    },
+    {
+     "t": "What should Gökhan do?",
+     "g": true
+    }
+   ],
+   "asil": "Yağmurla dere taşabilir; çadırını tepedeki güvenli alana taşımalı."
+  },
+  {
+   "cumle": [
+    {
+     "t": "It hasn’t rained in the town for five months.",
+     "g": true
+    },
+    {
+     "t": "The town has a new library.",
+     "g": false
+    },
+    {
+     "t": "The water in the lake is very low.",
+     "g": true
+    },
+    {
+     "t": "The lake is 3 kilometres long.",
+     "g": false
+    },
+    {
+     "t": "Which natural disaster is the town facing?",
+     "g": true
+    }
+   ],
+   "asil": "Aylardır yağmur yok ve göl çekilmiş: kuraklık (drought)."
+  }
+ ]
+}

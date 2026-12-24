@@ -1,0 +1,1084 @@
+{
+ "id": "internet",
+ "ders": "ingilizce",
+ "ad": "The Internet (İnternet)",
+ "soz": "İngilizce bir metinde kimin interneti ne için, ne sıklıkta kullandığını bulacak; bilgisayar sözcüklerini, daveti ve bahaneyi tanıyacaksın.",
+ "nerede": "Telefonunda ve bilgisayarında gördüğün İngilizce düğmeleri anlarken, güvenli kalırken ve yazışırken işine yarar.",
+ "onkosul": [],
+ "temel": [
+  {
+   "baslik": "Her zaman yapılan iş",
+   "metin": "Alışkanlıkta eylem yalındır: “I use”. He, she, it ile -s alır: “She uses”. Olumsuzu “don’t”, he/she/it ile “doesn’t”.",
+   "ornek": "He plays online games. → Çevrim içi oyun oynar."
+  },
+  {
+   "baslik": "Davet ve cevap",
+   "metin": "“Would you like to …?” … ister misin? “I’d love to.” çok isterim. “I’d love to, but …” çok isterdim ama …",
+   "ornek": "but → bahane geliyor"
+  },
+  {
+   "baslik": "Emir ve yasak",
+   "metin": "Eylemle başlayan cümle “yap” der. “Don’t” ile başlayan “yapma” der. Güvenlik kuralları böyle yazılır.",
+   "ornek": "Don’t share your password. → Şifreni paylaşma."
+  }
+ ],
+ "hap": [
+  {
+   "baslik": "Bilgisayarın parçaları",
+   "metin": "screen ve monitor ekran, keyboard klavye, key tuş, mouse fare, printer yazıcı, laptop dizüstü, memory stick taşınabilir bellek.",
+   "ornek": "Type it with the keyboard. → Klavyeyle yaz.",
+   "tuzak": "“Key” anahtar da demek; klavyede ise tuştur."
+  },
+  {
+   "baslik": "Aşağı mı, yukarı mı?",
+   "metin": "“Download” internetten sana iner: indirmek. “Upload” senden internete çıkar: yüklemek. Cümlede “from … to …” yönü gösterir.",
+   "ornek": "from the website to my computer → download",
+   "tuzak": "İkisine de “yüklemek” demek; yön ters olursa cevap da ters olur."
+  },
+  {
+   "baslik": "Hesap işleri",
+   "metin": "sign up kayıt olmak, log in giriş yapmak, log off ya da log out çıkmak. username kullanıcı adı, password şifre, account hesap.",
+   "ornek": "Log in with your password. → Şifrenle giriş yap.",
+   "tuzak": "“Sign up” ile “log in”i karıştırmak; biri ilk kayıt, öteki her giriş."
+  },
+  {
+   "baslik": "Ne için? to + eylem",
+   "metin": "“What do you use the Internet for?” İnterneti ne için kullanırsın? Cevap “to + eylem” ile gelir: … -mek için.",
+   "ornek": "to do research → araştırma yapmak için",
+   "tuzak": "Amaç sorusuna yer ya da saat söylemek."
+  },
+  {
+   "baslik": "Ne sıklıkta, ne kadar?",
+   "metin": "“How often” ne sıklıkta: twice a day (günde iki kez). “How many hours a day” günde kaç saat. “How long” ne kadar süre.",
+   "ornek": "How often? → Every day.",
+   "tuzak": "“How often” sorusuna süre söylemek: “for an hour” süredir."
+  },
+  {
+   "baslik": "Bahaneler",
+   "metin": "My computer is broken. (bozuk) · The connection is bad. (bağlantı kötü) · I have to study. (çalışmam gerek) “Excuse” bahane demek.",
+   "ornek": "I’d love to, but my laptop is broken.",
+   "tuzak": "“Broken”i kırık diye düşünmek; aygıtlar için bozuk demektir."
+  }
+ ],
+ "gorsel": [
+  {
+   "baslik": "Dosyanın yolu",
+   "svg": "<svg viewBox='0 0 320 190'><rect class='c-dolu' x='8' y='6' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='23' font-size='14' text-anchor='middle'>Internet, website</text><text class='c-yazi' x='133' y='39' font-size='12' text-anchor='middle'>internet, site</text><rect class='c-dolu2' x='8' y='52' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='69' font-size='14' text-anchor='middle'>download (iner)</text><text class='c-yazi' x='133' y='85' font-size='12' text-anchor='middle'>siteden sana</text><rect class='c-dolu3' x='8' y='98' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='115' font-size='14' text-anchor='middle'>my computer</text><text class='c-yazi' x='133' y='131' font-size='12' text-anchor='middle'>benim bilgisayarım</text><rect class='c-cizgi' x='8' y='144' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='161' font-size='14' text-anchor='middle'>upload (çıkar)</text><text class='c-yazi' x='133' y='177' font-size='12' text-anchor='middle'>senden siteye</text></svg>",
+   "balon": [
+    {
+     "x": 90,
+     "y": 13.7,
+     "metin": "Dosyanın bulunduğu yer."
+    },
+    {
+     "x": 90,
+     "y": 37.9,
+     "metin": "Down aşağı: sana iner."
+    },
+    {
+     "x": 90,
+     "y": 62.1,
+     "metin": "Dosya burada saklanır."
+    },
+    {
+     "x": 90,
+     "y": 86.3,
+     "metin": "Up yukarı: siteye çıkar."
+    }
+   ]
+  },
+  {
+   "baslik": "Hesabın dört adımı",
+   "svg": "<svg viewBox='0 0 320 190'><rect class='c-dolu' x='8' y='6' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='23' font-size='14' text-anchor='middle'>sign up</text><text class='c-yazi' x='133' y='39' font-size='12' text-anchor='middle'>kayıt ol</text><rect class='c-dolu2' x='8' y='52' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='69' font-size='14' text-anchor='middle'>log in</text><text class='c-yazi' x='133' y='85' font-size='12' text-anchor='middle'>giriş yap</text><rect class='c-dolu3' x='8' y='98' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='115' font-size='14' text-anchor='middle'>surf, search, chat</text><text class='c-yazi' x='133' y='131' font-size='12' text-anchor='middle'>gez, ara, sohbet et</text><rect class='c-cizgi' x='8' y='144' width='250' height='40' rx='5'/><text class='c-yazi' x='133' y='161' font-size='14' text-anchor='middle'>log off</text><text class='c-yazi' x='133' y='177' font-size='12' text-anchor='middle'>çıkış yap</text></svg>",
+   "balon": [
+    {
+     "x": 90,
+     "y": 13.7,
+     "metin": "Yalnız ilk kez yapılır."
+    },
+    {
+     "x": 90,
+     "y": 37.9,
+     "metin": "username ve password istenir."
+    },
+    {
+     "x": 90,
+     "y": 62.1,
+     "metin": "İçeride yaptıkların."
+    },
+    {
+     "x": 90,
+     "y": 86.3,
+     "metin": "Ortak bilgisayarda unutma."
+    }
+   ]
+  }
+ ],
+ "kagit": [
+  {
+   "soru": "“Sude goes online twice a day. She uses the Internet to learn Spanish. She never plays games.” What does Sude use the Internet for?",
+   "satir": [
+    {
+     "yaz": "What … for = ne için?",
+     "balon": "Amaç soruluyor."
+    },
+    {
+     "yaz": "twice a day → sıklık, aradığım bu değil",
+     "balon": "Her bilgiyi adıyla etiketle."
+    },
+    {
+     "yaz": "to learn Spanish → amaç ✓",
+     "balon": "“To + eylem” amaç bildirir."
+    },
+    {
+     "yaz": "never plays games → yapmadığı şey",
+     "balon": "Çeldirici buradan gelebilir."
+    }
+   ],
+   "sonuc": "To learn Spanish. (İspanyolca öğrenmek için)"
+  },
+  {
+   "soru": "A: Shall we play an online game? / B: I’d love to, but -⁠-⁠-⁠- Hangisi: “I’m bored.” mı, “my mouse is broken.” mı?",
+   "satir": [
+    {
+     "yaz": "Shall we = -elim mi → öneri",
+     "balon": "Önce ilk cümlenin işini yaz."
+    },
+    {
+     "yaz": "I’d love to, but → ret geliyor",
+     "balon": "“But” yönü çevirir."
+    },
+    {
+     "yaz": "Boşluk = engel olan neden",
+     "balon": "Bahane arıyorum."
+    },
+    {
+     "yaz": "I’m bored = sıkıldım → oynamaya engel değil",
+     "balon": "Sıkılan kişi oynamak ister."
+    },
+    {
+     "yaz": "my mouse is broken = farem bozuk → engel ✓",
+     "balon": "Fare olmadan oynayamaz."
+    }
+   ],
+   "sonuc": "my mouse is broken"
+  }
+ ],
+ "sorular": [
+  {
+   "id": "internet-01",
+   "rol": "yoklama",
+   "basamak": 1,
+   "metin": "You need a username and a -⁠-⁠-⁠- to log in to your account. Don’t tell it to anyone.",
+   "kok": "Which of the following completes the text?",
+   "sik": [
+    "keyboard",
+    "password",
+    "screen",
+    "printer"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "“Keyboard” klavye demek; kimseye söylenmeyecek bir şey değil.",
+    null,
+    "“Screen” ekran demek; giriş bilgisi değil.",
+    "“Printer” yazıcı demek; hesaba girmekle ilgisi yok."
+   ],
+   "ipucu": [
+    "“Log in” giriş yapmak demek. Girişte kullanıcı adıyla birlikte ne yazılır?",
+    "“Don’t tell it to anyone”: kimseye söyleme. Gizli olan şey ne?"
+   ],
+   "cozum": [
+    "“Username”: kullanıcı adı.",
+    "Yanında gizli tutulan bilgi gerekir.",
+    "“Password”: şifre."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "internet-02",
+   "rol": "yoklama",
+   "basamak": 1,
+   "metin": "Emre: What do you use the Internet for?\nSıla: -⁠-⁠-⁠-",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "I use it at home.",
+    "I use it every day.",
+    "I use it with my brother.",
+    "I use it to do my homework."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Yer bildirir; “Where” sorusunun cevabı olurdu.",
+    "Sıklık bildirir; “How often” sorusunun cevabı olurdu.",
+    "Kiminle olduğunu söyler; soru amacı soruyor.",
+    null
+   ],
+   "ipucu": [
+    "“What … for?” ne için demek. Amaç soruluyor.",
+    "Amaç bildirmek için “to + eylem” kullanılır."
+   ],
+   "cozum": [
+    "Soru: İnterneti ne için kullanırsın?",
+    "Cevap bir amaç olmalı.",
+    "“To do my homework”: ödevimi yapmak için."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "internet-03",
+   "rol": "yoklama",
+   "basamak": 2,
+   "metin": "Look at the table. How many hours a day does each student use the Internet?",
+   "kok": "Which of the following is correct according to the table?",
+   "sekil": "<svg viewBox='0 0 320 160'><rect class='c-dolu' x='35' y='5' width='110' height='30' rx='0'/><text class='c-yazi' x='90' y='25' font-size='13' text-anchor='middle'>Name</text><rect class='c-dolu' x='145' y='5' width='140' height='30' rx='0'/><text class='c-yazi' x='215' y='25' font-size='13' text-anchor='middle'>Hours a day</text><rect class='c-cizgi' x='35' y='35' width='110' height='30' rx='0'/><text class='c-yazi' x='90' y='55' font-size='13' text-anchor='middle'>Pınar</text><rect class='c-cizgi' x='145' y='35' width='140' height='30' rx='0'/><text class='c-yazi' x='215' y='55' font-size='13' text-anchor='middle'>1</text><rect class='c-cizgi' x='35' y='65' width='110' height='30' rx='0'/><text class='c-yazi' x='90' y='85' font-size='13' text-anchor='middle'>Oğuz</text><rect class='c-cizgi' x='145' y='65' width='140' height='30' rx='0'/><text class='c-yazi' x='215' y='85' font-size='13' text-anchor='middle'>4</text><rect class='c-cizgi' x='35' y='95' width='110' height='30' rx='0'/><text class='c-yazi' x='90' y='115' font-size='13' text-anchor='middle'>Hazal</text><rect class='c-cizgi' x='145' y='95' width='140' height='30' rx='0'/><text class='c-yazi' x='215' y='115' font-size='13' text-anchor='middle'>half an hour</text><rect class='c-cizgi' x='35' y='125' width='110' height='30' rx='0'/><text class='c-yazi' x='90' y='145' font-size='13' text-anchor='middle'>Sarp</text><rect class='c-cizgi' x='145' y='125' width='140' height='30' rx='0'/><text class='c-yazi' x='215' y='145' font-size='13' text-anchor='middle'>2</text></svg>",
+   "sik": [
+    "Oğuz spends the most time online.",
+    "Pınar uses the Internet more than Sarp.",
+    "Sarp spends three hours a day online.",
+    "Hazal never uses the Internet."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Pınar 1 saat, Sarp 2 saat; tersi doğru.",
+    "Tabloda Sarp’ın karşısında 2 var.",
+    "“Never” hiç demek; Hazal günde yarım saat kullanıyor."
+   ],
+   "ipucu": [
+    "“The most” en çok demek. En büyük sayı hangisi?",
+    "“Spend time” zaman geçirmek, “more than” -den daha çok demek."
+   ],
+   "cozum": [
+    "Sayılar: Pınar 1, Oğuz 4, Hazal 0,5, Sarp 2.",
+    "En büyüğü 4: Oğuz.",
+    "“Spends the most time online”: internette en çok zaman geçiren."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "internet-04",
+   "rol": "yoklama",
+   "basamak": 3,
+   "metin": "I’m Lina. I’m not an Internet addict, but I go online almost every day. I usually search for information for my school projects. I also have a small blog about plants, and I upload new photos at weekends. I never share my address or phone number because it isn’t safe. My brother always plays online games, but I prefer video chat with my cousins.",
+   "kok": "Which of the following is correct about Lina?",
+   "sik": [
+    "She plays online games every day.",
+    "She uploads photos to her blog on weekdays.",
+    "She keeps her personal information private.",
+    "She never uses the Internet for school."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Oyun oynayan kardeşi; Lina görüntülü sohbeti yeğliyor.",
+    "“At weekends” diyor: hafta sonları.",
+    null,
+    "Okul projeleri için genellikle bilgi arıyor."
+   ],
+   "ipucu": [
+    "“Never” ile başlayan bilgiyi bul: neyi hiç paylaşmıyor?",
+    "“Personal information” kişisel bilgi, “private” gizli demek."
+   ],
+   "cozum": [
+    "Oyun oynayan kardeşi, Lina değil.",
+    "Fotoğrafları hafta sonları yüklüyor.",
+    "İnterneti okul için kullanıyor.",
+    "Adresini ve numarasını paylaşmıyor: kişisel bilgisi gizli."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "internet-05",
+   "rol": "yoklama",
+   "basamak": 4,
+   "metin": "Berke invites his friends to an online quiz night. Here are their messages:\nAylin: I’d love to join, but our Internet connection is terrible this week.\nMurat: Great idea! I’ll bring my laptop to the living room.\nZehra: Sorry, my computer is broken. But wait… I can use my mum’s tablet. See you online!\nPolat: What a pity! I’m going to be on a bus at eight o’clock.",
+   "kok": "How many friends are going to join the quiz night?",
+   "sekil": "<svg viewBox='0 0 320 143'><rect class='c-cizgi' x='6' y='6' width='308' height='131' rx='8'/><rect class='c-dolu2' x='6' y='6' width='308' height='36' rx='8'/><text class='c-yazi' x='160' y='30' font-size='16' text-anchor='middle'>ONLINE QUIZ NIGHT</text><text class='c-yazi' x='160' y='68' font-size='14' text-anchor='middle'>Friday, 8 p.m. - 9 p.m.</text><text class='c-yazi' x='160' y='93' font-size='14' text-anchor='middle'>You need: a computer or a tablet</text><text class='c-yazi' x='160' y='118' font-size='14' text-anchor='middle'>Click the link to join. Berke</text></svg>",
+   "sik": [
+    "One",
+    "Three",
+    "Four",
+    "Two"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "Zehra “sorry” diyor ama sonra tablet buluyor ve geliyor.",
+    "Aylin’in cümlesinde “but” var; bağlantısı kötü, katılamıyor.",
+    "Aylin ve Polat bahane bildiriyor; katılamıyorlar.",
+    null
+   ],
+   "ipucu": [
+    "Her mesajın son sözüne kadar oku ve yanına + ya da − koy.",
+    "Zehra’nın “But wait…” sözünden sonra ne değişiyor?"
+   ],
+   "cozum": [
+    "Aylin: bağlantı kötü, katılamıyor.",
+    "Murat: “Great idea!” Katılıyor.",
+    "Zehra: önce olmaz diyor, sonra tabletle katılıyor.",
+    "Polat: saat 8’de otobüste, katılamıyor. Toplam iki kişi."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "internet-06",
+   "rol": "calis",
+   "basamak": 1,
+   "metin": "Kuzey: Would you like to play an online game with me tonight?\nMira: I’d love to, but -⁠-⁠-⁠-.",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "I’m free tonight",
+    "my computer is broken",
+    "I like online games",
+    "it’s a great idea"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "“Free” boş demek; “but”tan sonra engel gelmeli.",
+    null,
+    "Sevdiğini söylemek engel bildirmez; “but” ile uyuşmaz.",
+    "“Harika fikir” demek; retten sonra gelmez."
+   ],
+   "ipucu": [
+    "“I’d love to, but…”: çok isterdim ama… Ardından ne gelir?",
+    "Oynamaya engel olan durumu ara."
+   ],
+   "cozum": [
+    "“But” sözünden sonra bahane gelir.",
+    "“My computer is broken”: bilgisayarım bozuk.",
+    "Bu, oyunu oynamaya engeldir."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "internet-07",
+   "rol": "calis",
+   "basamak": 1,
+   "metin": "I want to print my homework, but the -⁠-⁠-⁠- isn’t working.",
+   "kok": "Which of the following completes the sentence?",
+   "sik": [
+    "mouse",
+    "keyboard",
+    "printer",
+    "screen"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "“Mouse” fare demek; çıktı almaz.",
+    "“Keyboard” klavye demek; yazmaya yarar, basmaya değil.",
+    null,
+    "“Screen” ekran demek; görüntü verir."
+   ],
+   "ipucu": [
+    "“Print” çıktı almak, basmak demek.",
+    "Bu işi yapan aygıtın adı eylemden türemiş."
+   ],
+   "cozum": [
+    "“Print my homework”: ödevimi yazdırmak.",
+    "Bu işi yazıcı yapar.",
+    "“Printer”: yazıcı."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "internet-08",
+   "rol": "calis",
+   "basamak": 1,
+   "metin": "Asya: How often do you check your emails?\nTuran: -⁠-⁠-⁠-",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "Twice a day.",
+    "On my phone.",
+    "From my teacher.",
+    "For an hour."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Araç bildirir; soru sıklığı soruyor.",
+    "Kimden geldiğini söyler; sıklık değil.",
+    "Süre bildirir; “How long” sorusunun cevabı olurdu."
+   ],
+   "ipucu": [
+    "“How often” ne sıklıkta demek.",
+    "Kaç kez olduğunu söyleyen cevabı ara."
+   ],
+   "cozum": [
+    "Soru: E-postalarına ne sıklıkta bakarsın?",
+    "Cevap sıklık olmalı.",
+    "“Twice a day.”: Günde iki kez."
+   ],
+   "sure": 40
+  },
+  {
+   "id": "internet-09",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "This file is very useful, so I want to -⁠-⁠-⁠- it from the website to my computer.",
+   "kok": "Which of the following completes the sentence?",
+   "sik": [
+    "upload",
+    "delete",
+    "download",
+    "log off"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "“Upload” bilgisayardan siteye yüklemek demek; yön ters.",
+    "“Delete” silmek demek; yararlı dosya silinmez.",
+    null,
+    "“Log off” oturumu kapatmak demek; dosya için söylenmez."
+   ],
+   "ipucu": [
+    "Yön önemli: “from the website to my computer” nereden nereye?",
+    "“Down” aşağı, “up” yukarı. Siteden sana gelen iner."
+   ],
+   "cozum": [
+    "“From the website to my computer”: siteden bilgisayarıma.",
+    "Bu yön, indirmektir.",
+    "İndirmek: “download”."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "internet-10",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "Baran: Our wi-fi is off, so I can’t -⁠-⁠-⁠- the Internet at the moment.",
+   "kok": "Which of the following completes the sentence?",
+   "sik": [
+    "connect to",
+    "turn off",
+    "write down",
+    "look after"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "“Turn off” kapatmak demek; wi-fi zaten kapalı.",
+    "“Write down” not almak demek; internetle ilgisi yok.",
+    "“Look after” bakmak, ilgilenmek demek."
+   ],
+   "ipucu": [
+    "“Off” kapalı demek. Wi-fi kapalıysa ne yapılamaz?",
+    "“Connect” bağlanmak demek."
+   ],
+   "cozum": [
+    "Wi-fi kapalı.",
+    "Öyleyse internete bağlanamaz.",
+    "Bağlanmak: “connect to”."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "internet-11",
+   "rol": "calis",
+   "basamak": 2,
+   "metin": "Kerem goes online early in the morning, during lunch and before he sleeps. He feels unhappy when there isn’t any connection.",
+   "kok": "Which of the following describes Kerem?",
+   "sik": [
+    "He seldom goes online.",
+    "He can’t stand the Internet.",
+    "He is afraid of computers.",
+    "He is an Internet addict."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "“Seldom” nadiren demek; Kerem günde birkaç kez giriyor.",
+    "“Can’t stand” hiç sevmemek demek; Kerem bağlantı olmayınca mutsuz.",
+    "“Afraid of” korkmak demek; metinde böyle bir şey yok.",
+    null
+   ],
+   "ipucu": [
+    "Günde kaç kez giriyor? Bağlantı olmayınca ne hissediyor?",
+    "“Addict” bağımlı demek."
+   ],
+   "cozum": [
+    "Sabah, öğle ve yatmadan önce çevrim içi.",
+    "Bağlantı yoksa mutsuz.",
+    "Bu, internet bağımlılığıdır: “Internet addict”."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "internet-12",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Nehir: Hi, Alp! Are you online?\nAlp: Yes, I’m doing research for my history project.\nNehir: -⁠-⁠-⁠-\nAlp: Sorry, not now. I have to finish it today.",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "Did you finish your project yesterday?",
+    "Would you like to have a video chat?",
+    "Which website are you using?",
+    "When does your history lesson start?"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Dünü soruyor; “Sorry, not now” buna cevap olmaz.",
+    null,
+    "Site adı sorar; “Sorry, not now” cevabı uymaz.",
+    "Saat sorar; cevap bir ret."
+   ],
+   "ipucu": [
+    "Alp “Üzgünüm, şimdi olmaz” diyor. Neye olmaz?",
+    "Davet bildiren kalıbı ara."
+   ],
+   "cozum": [
+    "“Sorry, not now.” bir rettir.",
+    "Reddedilen şey bir davet olmalı.",
+    "“Would you like to have a video chat?”: Görüntülü konuşmak ister misin?"
+   ],
+   "sure": 80
+  },
+  {
+   "id": "internet-13",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "Our computer teacher, Ms. Yalın, gave us four rules for a safe Internet:\n1. Use a strong password and change it often.\n2. Don’t open emails from people you don’t know.\n3. Don’t share your address or school name.\n4. Tell an adult if something makes you sad or afraid.\nYesterday, Ece got an email from a stranger. It said, “You are the winner! Click here!” She deleted it and didn’t open it.",
+   "kok": "Which rule did Ece follow?",
+   "sik": [
+    "Rule 2",
+    "Rule 1",
+    "Rule 3",
+    "Rule 4"
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Birinci kural şifreyle ilgili; Ece’nin yaptığı şifreyle ilgili değil.",
+    "Üçüncü kural bilgi paylaşmamakla ilgili; Ece’den bilgi istenmemiş.",
+    "Dördüncü kural bir büyüğe söylemek; metinde kimseye söylediği geçmiyor."
+   ],
+   "ipucu": [
+    "“Stranger” yabancı, tanımadığın kişi demek.",
+    "Ece e-postayı açmadan sildi. Hangi kural e-posta açmaktan söz ediyor?"
+   ],
+   "cozum": [
+    "Ece’ye tanımadığı birinden e-posta gelmiş.",
+    "Açmamış ve silmiş.",
+    "Kural 2: tanımadığın kişilerden gelen e-postaları açma."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "internet-14",
+   "rol": "calis",
+   "basamak": 3,
+   "metin": "The chart shows what 60 teenagers use the Internet for.",
+   "kok": "Which of the following is correct according to the chart?",
+   "sekil": "<svg viewBox='0 0 320 152'><text class='c-yazi' x='160' y='18' font-size='14' text-anchor='middle'>Internet use (60 teenagers)</text><text class='c-yazi' x='118' y='46' font-size='13' text-anchor='end'>Chatting</text><rect class='c-dolu' x='126' y='30' width='140' height='22' rx='2'/><text class='c-yazi' x='274' y='46' font-size='13' text-anchor='start'>24</text><text class='c-yazi' x='118' y='76' font-size='13' text-anchor='end'>Doing homework</text><rect class='c-dolu' x='126' y='60' width='93.3333' height='22' rx='2'/><text class='c-yazi' x='227.333' y='76' font-size='13' text-anchor='start'>16</text><text class='c-yazi' x='118' y='106' font-size='13' text-anchor='end'>Watching videos</text><rect class='c-dolu' x='126' y='90' width='81.6667' height='22' rx='2'/><text class='c-yazi' x='215.667' y='106' font-size='13' text-anchor='start'>14</text><text class='c-yazi' x='118' y='136' font-size='13' text-anchor='end'>Reading the news</text><rect class='c-dolu' x='126' y='120' width='35' height='22' rx='2'/><text class='c-yazi' x='169' y='136' font-size='13' text-anchor='start'>6</text><line class='c-cizgi' x1='126' y1='26' x2='126' y2='146'/></svg>",
+   "sik": [
+    "Most teenagers go online to read the news.",
+    "Nobody uses the Internet to watch videos.",
+    "Doing homework is less popular than chatting with friends.",
+    "Chatting is as popular as watching videos."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Haber okumak 6 kişiyle en düşük.",
+    "“Nobody” hiç kimse demek; 14 kişi video izliyor.",
+    null,
+    "“As … as” eşit demek; 24 ile 14 eşit değil."
+   ],
+   "ipucu": [
+    "“Less popular than”: -den daha az yaygın. İki sayıyı karşılaştır.",
+    "Chatting 24, homework 16. Hangisi az?"
+   ],
+   "cozum": [
+    "Chatting 24, homework 16, videos 14, news 6.",
+    "16, 24’ten az.",
+    "“Doing homework is less popular than chatting” doğru."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "internet-15",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Dear Mr. Computer,\nMy laptop is only one year old, but it has a problem. When I press a key, nothing happens. The screen is fine and I can use the mouse. I turned it off and on again, but it didn’t help. I have to write an essay by Friday! What should I do?\nWorried Student",
+   "kok": "Which part of the laptop doesn’t work?",
+   "sik": [
+    "The screen",
+    "The keyboard",
+    "The mouse",
+    "The printer"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "“The screen is fine” diyor: ekran sağlam.",
+    null,
+    "“I can use the mouse” diyor: fare çalışıyor.",
+    "Yazıcıdan hiç söz edilmiyor."
+   ],
+   "ipucu": [
+    "“Press a key” tuşa basmak demek.",
+    "Tuşlar bilgisayarın hangi parçasında bulunur?"
+   ],
+   "cozum": [
+    "Tuşa basınca bir şey olmuyor.",
+    "Ekran iyi, fare çalışıyor.",
+    "Tuşlar klavyededir: “keyboard”."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "internet-16",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "Kaan’s school has a computer room. Look at the timetable. The room has a teacher only on Tuesdays and Thursdays. Kaan wants to learn how to make a website, so he needs a teacher. He has football practice from 3 p.m. to 4 p.m. every weekday, and he must be at home at 6 p.m. His home is thirty minutes away from school.",
+   "kok": "When should Kaan go to the computer room?",
+   "sekil": "<svg viewBox='0 0 320 160'><rect class='c-dolu' x='20' y='5' width='110' height='30' rx='0'/><text class='c-yazi' x='75' y='25' font-size='13' text-anchor='middle'>Day</text><rect class='c-dolu' x='130' y='5' width='170' height='30' rx='0'/><text class='c-yazi' x='215' y='25' font-size='13' text-anchor='middle'>The room is open</text><rect class='c-cizgi' x='20' y='35' width='110' height='30' rx='0'/><text class='c-yazi' x='75' y='55' font-size='13' text-anchor='middle'>Tuesday</text><rect class='c-cizgi' x='130' y='35' width='170' height='30' rx='0'/><text class='c-yazi' x='215' y='55' font-size='13' text-anchor='middle'>3 p.m. - 4 p.m.</text><rect class='c-cizgi' x='20' y='65' width='110' height='30' rx='0'/><text class='c-yazi' x='75' y='85' font-size='13' text-anchor='middle'>Wednesday</text><rect class='c-cizgi' x='130' y='65' width='170' height='30' rx='0'/><text class='c-yazi' x='215' y='85' font-size='13' text-anchor='middle'>4 p.m. - 5 p.m.</text><rect class='c-cizgi' x='20' y='95' width='110' height='30' rx='0'/><text class='c-yazi' x='75' y='115' font-size='13' text-anchor='middle'>Thursday</text><rect class='c-cizgi' x='130' y='95' width='170' height='30' rx='0'/><text class='c-yazi' x='215' y='115' font-size='13' text-anchor='middle'>4 p.m. - 5 p.m.</text><rect class='c-cizgi' x='20' y='125' width='110' height='30' rx='0'/><text class='c-yazi' x='75' y='145' font-size='13' text-anchor='middle'>Friday</text><rect class='c-cizgi' x='130' y='125' width='170' height='30' rx='0'/><text class='c-yazi' x='215' y='145' font-size='13' text-anchor='middle'>5 p.m. - 6 p.m.</text></svg>",
+   "sik": [
+    "On Tuesday, 3 p.m. - 4 p.m.",
+    "On Wednesday, 4 p.m. - 5 p.m.",
+    "On Friday, 5 p.m. - 6 p.m.",
+    "On Thursday, 4 p.m. - 5 p.m."
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "O gün öğretmen var ama aynı saatte futbol antrenmanı da var.",
+    "Saat uygun ama çarşamba öğretmen yok.",
+    "Cuma öğretmen yok; ayrıca 6’da evde olması gerekiyor.",
+    null
+   ],
+   "ipucu": [
+    "Üç koşul yaz: öğretmen olsun, futbolla çakışmasın, 5.30’da okuldan çıkabilsin.",
+    "Öğretmen hangi iki gün var? Önce öteki günleri ele."
+   ],
+   "cozum": [
+    "Öğretmen: yalnız salı ve perşembe. Çarşamba ve cuma elenir.",
+    "Futbol: her gün 3-4. Salı 3-4 elenir.",
+    "Perşembe 4-5: öğretmen var, futbol bitmiş, 5.30’da yola çıkabilir."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "internet-17",
+   "rol": "calis",
+   "basamak": 4,
+   "metin": "My grandmother is seventy and she lives in a small village. Two years ago, she didn’t know how to turn on a computer. She said, “It isn’t for me.” Then my uncle moved to Canada. She missed his voice and wanted to see his children. So I taught her how to make video calls. At first, she pressed the wrong buttons and got angry. But she tried every day. Now she calls them every Sunday, reads the news online and even teaches her neighbours! She says, “You are never too old to click.”",
+   "kok": "What does the text mainly tell us?",
+   "sik": [
+    "Old people shouldn’t use computers.",
+    "Living in a village is better than living in Canada.",
+    "People can learn new things at any age if they want to.",
+    "Video calls are too difficult for beginners."
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Metin tersini gösteriyor; büyükanne başarıyor ve öğretiyor.",
+    "Metinde köy ile Kanada karşılaştırılmıyor.",
+    null,
+    "Başta zorlanıyor ama her gün deneyip öğreniyor."
+   ],
+   "ipucu": [
+    "Büyükannenin sözü ana düşünceyi veriyor: “You are never too old to click.”",
+    "“Too old” fazla yaşlı demek. “Never too old”: hiçbir zaman fazla yaşlı değilsin."
+   ],
+   "cozum": [
+    "Önce bilgisayar açmayı bilmiyordu.",
+    "İstedi, her gün denedi ve öğrendi.",
+    "Şimdi komşularına öğretiyor.",
+    "Ana düşünce: istersen her yaşta öğrenebilirsin."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "internet-18",
+   "rol": "kanit7",
+   "basamak": 2,
+   "metin": "Seda: Shall we meet online at seven to prepare the presentation?\nCem: -⁠-⁠-⁠- I’ll send you the link.",
+   "kok": "Which of the following completes the conversation?",
+   "sik": [
+    "Yes, seven is fine.",
+    "I’m afraid I can’t.",
+    "No, I don’t have time.",
+    "I didn’t meet her."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Ret bildirir; oysa Cem bağlantıyı göndereceğini söylüyor.",
+    "“Zamanım yok” demek; sonraki cümleyle çelişir.",
+    "Geçmişten ve başka birinden söz ediyor."
+   ],
+   "ipucu": [
+    "Cem “sana bağlantıyı göndereceğim” diyor. Kabul mü ediyor, ret mi?",
+    "Önerilen saat yedi. Onu uygun bulan cümleyi ara."
+   ],
+   "cozum": [
+    "Seda saat yedi için öneride bulunuyor.",
+    "Cem bağlantı gönderecek; demek ki kabul ediyor.",
+    "“Yes, seven is fine.”: Evet, yedi uygun."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "internet-19",
+   "rol": "kanit7",
+   "basamak": 2,
+   "metin": "Before you leave the computer room, -⁠-⁠-⁠- your account and turn off the computer. Other students shouldn’t see your files.",
+   "kok": "Which of the following completes the text?",
+   "sik": [
+    "sign up for",
+    "log off from",
+    "log in to",
+    "search for"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "“Sign up” kayıt olmak, hesap açmak demek; çıkarken yapılmaz.",
+    null,
+    "“Log in” giriş yapmak demek; çıkarken tersini yaparsın.",
+    "“Search for” aramak demek; dosyaları gizlemez."
+   ],
+   "ipucu": [
+    "Odadan çıkıyorsun ve dosyalarının görülmesini istemiyorsun. Hesabı ne yaparsın?",
+    "“In” içeri, “off” kapalı. Çıkış yapmak hangisi?"
+   ],
+   "cozum": [
+    "“Before you leave”: çıkmadan önce.",
+    "Dosyalar görülmesin diye oturum kapatılır.",
+    "Oturumu kapatmak: “log off”."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "internet-20",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Ayla: Do you want to come to the Internet café with me on Saturday?\nTunç: No, thanks. I don’t like noisy places. I can do everything on my tablet at home.\nAyla: What do you usually do online?\nTunç: I listen to podcasts and read about space. What about you?\nAyla: I play chess with people from other countries. I practise my English, too!",
+   "kok": "Why does Tunç refuse Ayla’s invitation?",
+   "sik": [
+    "Because he doesn’t have a tablet",
+    "Because he is busy on Saturday",
+    "Because he doesn’t like chess",
+    "Because Internet cafés are noisy for him"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "“I can do everything on my tablet” diyor: tableti var.",
+    "Cumartesi meşgul olduğunu söylemiyor.",
+    "Satrançtan söz eden Ayla; Tunç bu konuda bir şey demiyor.",
+    null
+   ],
+   "ipucu": [
+    "“Refuse” reddetmek demek. “No, thanks” sözünden sonraki cümleyi oku.",
+    "“Noisy” gürültülü demek."
+   ],
+   "cozum": [
+    "Davet: internet kafeye gitmek.",
+    "Tunç: “No, thanks. I don’t like noisy places.”",
+    "Neden: gürültülü yerleri sevmiyor."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "internet-21",
+   "rol": "kanit7",
+   "basamak": 3,
+   "metin": "Read the steps to send an email with a photo.\nI. Then click on “attach” and choose your photo.\nII. Finally, press “send”.\nIII. First, log in to your email account.\nIV. After that, open a new email and write the address of your friend.\nThe photo goes into the new email, so you must open it before you attach the photo.",
+   "kok": "Which is the correct order?",
+   "sik": [
+    "III - I - IV - II",
+    "IV - III - I - II",
+    "III - IV - I - II",
+    "III - IV - II - I"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Fotoğrafı eklemek için önce yeni e-posta açılmış olmalı.",
+    "“First” ile başlayan giriş adımı en başta olmalı.",
+    null,
+    "“Finally, press send” son adım; ondan sonra fotoğraf eklenemez."
+   ],
+   "ipucu": [
+    "“First” ile “Finally” olanları uçlara koy.",
+    "Son cümleyi oku: önce e-posta mı açılıyor, fotoğraf mı ekleniyor?"
+   ],
+   "cozum": [
+    "III: “First”, hesaba giriş.",
+    "IV: yeni e-posta aç, adresi yaz.",
+    "I: fotoğrafı ekle.",
+    "II: “Finally”, gönder."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "internet-22",
+   "rol": "kanit7",
+   "basamak": 4,
+   "metin": "Mr. Aras wrote a report about his students’ Internet habits:\n“In our class, 25 students have a computer at home. Ten of them use it for less than one hour a day. Twelve students spend one or two hours online. The other three go online for more than three hours. I talked to these three students and their parents. We made a plan: first two hours a day, then one hour. After a month, all three of them said, ‘I have time for my friends now!’”",
+   "kok": "Which of the following is correct according to the report?",
+   "sik": [
+    "Most of the students are online for more than three hours a day.",
+    "The three students spend less time online now.",
+    "Ten students don’t have a computer at home.",
+    "The plan didn’t work for the students."
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Yalnız üç öğrenci; “most” çoğu demek.",
+    null,
+    "On öğrencinin bilgisayarı var; günde bir saatten az kullanıyorlar.",
+    "Bir ay sonra arkadaşlarına zaman bulmuşlar; plan işe yaramış."
+   ],
+   "ipucu": [
+    "25 öğrenciyi üçe ayır: 10, 12, 3. Her birinin yanına süreyi yaz.",
+    "Plandan sonra üç öğrenci ne diyor?"
+   ],
+   "cozum": [
+    "10 kişi: bir saatten az. 12 kişi: bir iki saat. 3 kişi: üç saatten çok.",
+    "Plan üç kişi için: önce iki saat, sonra bir saat.",
+    "Sonuç: arkadaşlarına zaman var.",
+    "Yani artık daha az çevrim içiler."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "internet-23",
+   "rol": "kanit21",
+   "basamak": 2,
+   "metin": "If you want to find information about a topic, type the keywords into a -⁠-⁠-⁠- and click “search”.",
+   "kok": "Which of the following completes the sentence?",
+   "sik": [
+    "memory stick",
+    "chat room",
+    "printer",
+    "search engine"
+   ],
+   "dogru": 3,
+   "tuzak": [
+    "“Memory stick” taşınabilir bellek demek; dosya taşır.",
+    "“Chat room” sohbet odası demek; konuşmak içindir.",
+    "“Printer” yazıcı demek; bilgi aramaz.",
+    null
+   ],
+   "ipucu": [
+    "“Keywords” anahtar sözcükler, “type” yazmak demek.",
+    "Bilgi aramak için anahtar sözcüklerin yazıldığı yer neresi?"
+   ],
+   "cozum": [
+    "“Find information”: bilgi bulmak.",
+    "Anahtar sözcükler arama motoruna yazılır.",
+    "Arama motoru: “search engine”."
+   ],
+   "sure": 50
+  },
+  {
+   "id": "internet-24",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Hi, Rüya!\nThanks for inviting me to your online book club. It sounds wonderful, but I can’t join this month. I have to share the computer with my two sisters, and Saturday is my sister’s day. Next month I’m going to get my own laptop for my birthday. Can I join the club then? By the way, which book are you reading now?\nSevgi",
+   "kok": "What is Sevgi’s excuse for this month?",
+   "sik": [
+    "Her sister uses the computer on Saturdays.",
+    "She doesn’t like reading books.",
+    "It is her birthday this month.",
+    "Her laptop is broken."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "Okudukları kitabı merak ediyor; kulübe katılmak istiyor.",
+    "Doğum günü gelecek ay; ayrıca bahanesi bu değil.",
+    "Daha kendi dizüstü bilgisayarı yok; bozuk olduğu söylenmiyor."
+   ],
+   "ipucu": [
+    "“Excuse” bahane, mazeret demek. “But I can’t” sözünden sonrasını oku.",
+    "“Saturday is my sister’s day”: cumartesi kardeşinin günü."
+   ],
+   "cozum": [
+    "Bu ay katılamıyor.",
+    "Bilgisayarı iki kardeşiyle paylaşıyor.",
+    "Cumartesi günü bilgisayar kardeşinin.",
+    "Bahane bu."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "internet-25",
+   "rol": "kanit21",
+   "basamak": 3,
+   "metin": "Interviewer: When did you open your website, Ms. Oral?\nMs. Oral: Two years ago.\nInterviewer: What is it about?\nMs. Oral: It’s about making toys from old boxes. I upload a new video every Sunday.\nInterviewer: Who watches your videos?\nMs. Oral: Mostly primary school teachers and parents.\nInterviewer: Do you read the comments?\nMs. Oral: Always! They give me new ideas.",
+   "kok": "Which question does __NOT__ have an answer in the interview?",
+   "sik": [
+    "How often does she upload a video?",
+    "What does she make toys from?",
+    "How many people visit the website?",
+    "Why does she read the comments?"
+   ],
+   "dogru": 2,
+   "tuzak": [
+    "Cevabı var: “every Sunday”.",
+    "Cevabı var: “from old boxes”.",
+    null,
+    "Cevabı var: “They give me new ideas”."
+   ],
+   "ipucu": [
+    "“How many” kaç tane demek. Konuşmada kişi sayısı var mı?",
+    "Öteki üç sorunun cevabının altını çiz."
+   ],
+   "cozum": [
+    "Sıklık: her pazar, var.",
+    "Malzeme: eski kutular, var.",
+    "Yorumları okuma nedeni: yeni fikirler, var.",
+    "Ziyaretçi sayısı söylenmiyor; yalnız kimlerin izlediği var."
+   ],
+   "sure": 80
+  },
+  {
+   "id": "internet-26",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Look at the online course page. Fatih is thirteen. He wants to learn how to make computer games. He is free at weekends and he can pay 200 liras at most.",
+   "kok": "Which course is suitable for Fatih?",
+   "sekil": "<svg viewBox='0 0 320 232'><rect class='c-dolu' x='6' y='5' width='132' height='30' rx='0'/><text class='c-yazi' x='72' y='25' font-size='13' text-anchor='middle'>Course</text><rect class='c-dolu' x='138' y='5' width='52' height='30' rx='0'/><text class='c-yazi' x='164' y='25' font-size='13' text-anchor='middle'>Age</text><rect class='c-dolu' x='190' y='5' width='48' height='30' rx='0'/><text class='c-yazi' x='214' y='25' font-size='13' text-anchor='middle'>Day</text><rect class='c-dolu' x='238' y='5' width='76' height='30' rx='0'/><text class='c-yazi' x='276' y='25' font-size='13' text-anchor='middle'>Price</text><rect class='c-cizgi' x='6' y='35' width='132' height='48' rx='0'/><text class='c-yazi' x='72' y='55' font-size='13' text-anchor='middle'>Little Coders</text><text class='c-yazi' x='72' y='73' font-size='13' text-anchor='middle'>(easy games)</text><rect class='c-cizgi' x='138' y='35' width='52' height='48' rx='0'/><text class='c-yazi' x='164' y='64' font-size='13' text-anchor='middle'>7-10</text><rect class='c-cizgi' x='190' y='35' width='48' height='48' rx='0'/><text class='c-yazi' x='214' y='64' font-size='13' text-anchor='middle'>Sat</text><rect class='c-cizgi' x='238' y='35' width='76' height='48' rx='0'/><text class='c-yazi' x='276' y='64' font-size='13' text-anchor='middle'>150 liras</text><rect class='c-cizgi' x='6' y='83' width='132' height='48' rx='0'/><text class='c-yazi' x='72' y='103' font-size='13' text-anchor='middle'>Game Maker (your</text><text class='c-yazi' x='72' y='121' font-size='13' text-anchor='middle'>first game)</text><rect class='c-cizgi' x='138' y='83' width='52' height='48' rx='0'/><text class='c-yazi' x='164' y='112' font-size='13' text-anchor='middle'>11-14</text><rect class='c-cizgi' x='190' y='83' width='48' height='48' rx='0'/><text class='c-yazi' x='214' y='112' font-size='13' text-anchor='middle'>Sun</text><rect class='c-cizgi' x='238' y='83' width='76' height='48' rx='0'/><text class='c-yazi' x='276' y='112' font-size='13' text-anchor='middle'>180 liras</text><rect class='c-cizgi' x='6' y='131' width='132' height='48' rx='0'/><text class='c-yazi' x='72' y='151' font-size='13' text-anchor='middle'>Game Studio Pro</text><text class='c-yazi' x='72' y='169' font-size='13' text-anchor='middle'>(big games)</text><rect class='c-cizgi' x='138' y='131' width='52' height='48' rx='0'/><text class='c-yazi' x='164' y='160' font-size='13' text-anchor='middle'>12-16</text><rect class='c-cizgi' x='190' y='131' width='48' height='48' rx='0'/><text class='c-yazi' x='214' y='160' font-size='13' text-anchor='middle'>Tue</text><rect class='c-cizgi' x='238' y='131' width='76' height='48' rx='0'/><text class='c-yazi' x='276' y='160' font-size='13' text-anchor='middle'>350 liras</text><rect class='c-cizgi' x='6' y='179' width='132' height='48' rx='0'/><text class='c-yazi' x='72' y='199' font-size='13' text-anchor='middle'>Photo Magic (edit</text><text class='c-yazi' x='72' y='217' font-size='13' text-anchor='middle'>photos)</text><rect class='c-cizgi' x='138' y='179' width='52' height='48' rx='0'/><text class='c-yazi' x='164' y='208' font-size='13' text-anchor='middle'>11-15</text><rect class='c-cizgi' x='190' y='179' width='48' height='48' rx='0'/><text class='c-yazi' x='214' y='208' font-size='13' text-anchor='middle'>Sat</text><rect class='c-cizgi' x='238' y='179' width='76' height='48' rx='0'/><text class='c-yazi' x='276' y='208' font-size='13' text-anchor='middle'>100 liras</text></svg>",
+   "sik": [
+    "Little Coders",
+    "Game Maker",
+    "Game Studio Pro",
+    "Photo Magic"
+   ],
+   "dogru": 1,
+   "tuzak": [
+    "Yaş 7-10; Fatih on üç yaşında.",
+    null,
+    "Konusu uygun ama 350 lira ve salı günü.",
+    "Gün ve fiyat uygun ama oyun yapmayı öğretmiyor."
+   ],
+   "ipucu": [
+    "Dört koşul: yaş 13, oyun yapmak, hafta sonu, en çok 200 lira.",
+    "“At most” en fazla demek. Her satırda bir koşulu bozan sütunu bul."
+   ],
+   "cozum": [
+    "Little Coders: yaş uymaz.",
+    "Photo Magic: konu fotoğraf, uymaz.",
+    "Game Studio Pro: salı ve 350 lira, uymaz.",
+    "Game Maker: 11-14 yaş, pazar, 180 lira, oyun yapma. Uygun."
+   ],
+   "sure": 120
+  },
+  {
+   "id": "internet-27",
+   "rol": "kanit21",
+   "basamak": 4,
+   "metin": "Tarkan: Mum, can I use your computer? Mine is very slow today.\nMum: What are you going to do?\nTarkan: I have to upload my science video to the school website before five.\nMum: It’s half past four now! OK, but don’t open my work files, please.\nTarkan: I won’t. How long will the upload take?\nMum: It took ten minutes last time. The connection is good.\nTarkan: Great. Then I’ll have time to check it once more.",
+   "kok": "Which of the following is correct according to the conversation?",
+   "sik": [
+    "Tarkan has thirty minutes to upload the video.",
+    "Tarkan’s mother doesn’t let him use her computer.",
+    "Tarkan needs to download a video from the website.",
+    "The upload takes half an hour."
+   ],
+   "dogru": 0,
+   "tuzak": [
+    null,
+    "“OK, but…” diyor: izin veriyor, yalnız bir koşul koyuyor.",
+    "“Upload” siteye yüklemek demek; indirmek “download”.",
+    "Yarım saat, saat 5’e kalan süre; yükleme on dakika sürmüş."
+   ],
+   "ipucu": [
+    "“Before five” ve “half past four” saatlerini yan yana yaz. Arada kaç dakika var?",
+    "“Upload” ile “download” yönlerini karıştırma."
+   ],
+   "cozum": [
+    "Şu an 4.30, son saat 5.00: 30 dakika var.",
+    "Anne izin veriyor, iş dosyalarını açmamasını istiyor.",
+    "Yükleme geçen sefer on dakika sürmüş.",
+    "Videoyu yükleyecek, indirmeyecek."
+   ],
+   "sure": 120
+  }
+ ],
+ "hata": [
+  {
+   "soru": "“Ali uploads his photos to the website.” Ali ne yapıyor?",
+   "satir": [
+    "“his photos”: fotoğraflarını.",
+    "“uploads”: indiriyor.",
+    "“to the website”: siteye."
+   ],
+   "yanlis": 1,
+   "neden": "“Upload” yüklemek demek; fotoğraf Ali’den siteye gidiyor. İndirmek “download”.",
+   "dogrusu": "Ali fotoğraflarını siteye yüklüyor."
+  },
+  {
+   "soru": "“How often do you go online?” sorusuna cevap bul.",
+   "satir": [
+    "“How often”: ne sıklıkta.",
+    "“go online”: internete girmek.",
+    "Cevap: “For two hours.”"
+   ],
+   "yanlis": 2,
+   "neden": "“For two hours” iki saat boyunca demek, yani süre. Soru sıklık istiyor.",
+   "dogrusu": "Örneğin “Every evening.” ya da “Twice a day.”"
+  },
+  {
+   "soru": "“Don’t write your real address on the website.” Kural ne diyor?",
+   "satir": [
+    "“write”: yaz.",
+    "“real address”: gerçek adres.",
+    "Demek ki gerçek adresimizi yazmalıyız."
+   ],
+   "yanlis": 2,
+   "neden": "Cümle “Don’t” ile başlıyor; bu bir yasaktır.",
+   "dogrusu": "Gerçek adresini siteye yazma."
+  }
+ ],
+ "soy": [
+  {
+   "cumle": [
+    {
+     "t": "Yusuf’s laptop is grey.",
+     "g": false
+    },
+    {
+     "t": "Yusuf goes online every evening.",
+     "g": true
+    },
+    {
+     "t": "His desk is near the window.",
+     "g": false
+    },
+    {
+     "t": "He watches videos to learn drawing.",
+     "g": true
+    },
+    {
+     "t": "His cat likes the keyboard.",
+     "g": false
+    }
+   ],
+   "asil": "Yusuf her akşam çizim öğrenmek için internete giriyor."
+  },
+  {
+   "cumle": [
+    {
+     "t": "Ada invites Efe to a video chat at six.",
+     "g": true
+    },
+    {
+     "t": "Ada has got a new pen.",
+     "g": false
+    },
+    {
+     "t": "Efe’s Internet connection is very bad today.",
+     "g": true
+    },
+    {
+     "t": "Efe lives on the third floor.",
+     "g": false
+    },
+    {
+     "t": "It is Wednesday today.",
+     "g": false
+    },
+    {
+     "t": "Efe can’t join.",
+     "g": true
+    }
+   ],
+   "asil": "Efe, bağlantısı kötü olduğu için görüntülü sohbete katılamıyor."
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 // Hedef puan, kalan süre ve sınav tekrarı. Ekrandan bağımsızdır; araclar/test.mjs dener.
 import {GUN,gunNo,net,ADIMLAR,adimNo} from './motor.js';
 // Yeni sınav (YKS) buraya eklenir. `kayip`: bütün netler 0 iken 500'den düşen yaklaşık puan.
-export const SINAVLAR={lgs:{ad:'LGS',tarih:[2027,5,13],enaz:200,encok:500,kayip:305,ders:{matematik:20,turkce:20,fen:20},
+export const SINAVLAR={lgs:{ad:'LGS',tarih:[2027,5,13],enaz:200,encok:500,kayip:305,ders:{matematik:20,turkce:20,fen:20,inkilap:10,din:10,ingilizce:10},
   // [soru, katsayı]
   hepsi:{matematik:[20,4],turkce:[20,4],fen:[20,4],inkilap:[10,1],din:[10,1],ingilizce:[10,1]}}};
 export const sinavi=d=>SINAVLAR[d.hedef?.sinav]||SINAVLAR.lgs;
@@ -20,6 +20,7 @@ export const simdiNet=(d,ders)=>{const l=d.deneme.filter(x=>x.ders?.[ders]).slic
 // Sınavda ağırlığı yüksek olan önce: Türkçede okuma ve anlam, dil bilgisinden çok soru getirir.
 const AGIR={sozcuk:3,cumle:3,'ana-dusunce':3,yapi:3,mantik:3,gorsel:3,yazim:2,sanat:1,fiilimsi:1,ogeler:1,cati:1,bozukluk:1};
 export const agirlik=id=>AGIR[id]||2;
+const HAFIF=new Set(['inkilap','din','ingilizce']);
 export const acikSinav=d=>d.sinavlar.filter(x=>!x.gecti);
 export function sira(d,konular){
   const acik=acikKonular(d,konular),aday=konular.filter(k=>(acik?acik.has(k.id):d.islenen[k.id]!==false)&&!d.konu[k.id]),p={};
@@ -28,15 +29,18 @@ export function sira(d,konular){
   // Dersler dönüşümlü gider; hedefe uzaklığı belirgin olan ders iki konu üst üste gelebilir.
   const ac=x=>{const n=simdiNet(d,x),g=hedefNet(d,x);return n==null||g==null?null:g-n},fk=['matematik','turkce','fen'].filter(x=>konular.some(k=>k.ders===x)).map(x=>[x,ac(x)]).filter(x=>x[1]!=null).sort((a,b)=>b[1]-a[1]),zayif=fk.length>1&&fk[0][1]-fk[1][1]>=3?fk[0][0]:'';
   const dur=son[0]&&!(son[0]===zayif&&son[1]!==zayif)?son[0]:'';
-  const uzak=x=>x===zayif&&dur!==x?-1:!dur?0:x===son[0]?2:x===son.find(y=>y!==son[0])?1:0;
+  // Matematik, Türkçe ve Fen 4 katsayılıdır: öteki üç dersten bir konu, üç ağır konudan sonra gelir.
+  const sonHafif=son.slice(0,3).some(x=>HAFIF.has(x)),uzak=x=>HAFIF.has(x)?(son.length>=3&&!sonHafif?(son.includes(x)?-.2-son.indexOf(x)/1e3:-.5):9):x===zayif&&dur!==x?-1:!dur?0:x===son[0]?2:x===son.find(y=>y!==son[0])?1:0;
   return {puan:p,liste:[...aday].sort((a,b)=>(p[b.id]||0)-(p[a.id]||0)||(uzak(a.ders)-uzak(b.ders))||(h?agirlik(b.id)-agirlik(a.id):0)||konular.indexOf(a)-konular.indexOf(b))}}
+// Önümüzdeki n konu: her biri başlanmış sayılarak sıra ilerletilir.
+export function siradaki(d,konular,n){const e={...d,konu:{...d.konu}},r=[];let t=Math.max(0,...Object.values(d.konu).map(x=>x.tarih||0));while(r.length<n){const k=sira(e,konular).liste[0];if(!k)break;r.push(k);e.konu[k.id]={asama:'bekle7',tarih:++t}}return r}
 const yuk=k=>!k?ADIMLAR.reduce((a,x)=>a+x.dk,0)+10:k.asama==='kapandi'?0:k.asama==='bekle21'?5:k.asama==='bekle7'?10:ADIMLAR.slice(k.adim).reduce((a,x)=>a+x.dk,0)+10;
 export const SURELER=[5,10,20,30,45,60];
 // Kalan işi kalan güne böler. Hedefe uzak dersin konusuna anlatım ve ek soru payı biner. Haftada bir gün dinlenme, sonda üç hafta genel tekrar, %40 takılma payı.
 export function hedefPlan(d,konular,t){const gun=kalanGun(d,t),oran=hedefOran(d);if(gun==null||oran==null)return null;
-  const calis=Math.max(5,Math.round((gun-Math.min(TEKRAR_GUN,gun/3))*6/7)),uzak=x=>{const n=simdiNet(d,x),h=hedefNet(d,x);return n==null?.4:Math.max(0,(h-n)/20)},is=konular.reduce((a,k)=>a+yuk(d.konu[k.id])+(d.konu[k.id]&&d.konu[k.id].asama!=='calis'?0:uzak(k.ders)*100),0),biten=konular.filter(k=>d.konu[k.id]&&d.konu[k.id].asama!=='calis').length;
+  const calis=Math.max(5,Math.round((gun-Math.min(TEKRAR_GUN,gun/3))*6/7)),uzak=x=>{const n=simdiNet(d,x),h=hedefNet(d,x);return n==null?.4:Math.max(0,(h-n)/sinavi(d).ders[x])},is=konular.reduce((a,k)=>a+yuk(d.konu[k.id])+(d.konu[k.id]&&d.konu[k.id].asama!=='calis'?0:uzak(k.ders)*100),0),biten=konular.filter(k=>d.konu[k.id]&&d.konu[k.id].asama!=='calis').length;
   const ham=is*1.4/calis+30/7,gunluk=SURELER.slice(1).find(x=>x>=ham)||60;
-  const ders=Object.keys(sinavi(d).ders).map(x=>{const n=simdiNet(d,x),h=hedefNet(d,x);return {ders:x,simdi:n,hedef:h,ara:n==null||n>=h?null:Math.min(h,Math.max(Math.ceil(n+1),Math.round(n+(h-n)*Math.min(1,28/Math.max(28,gun-7)))))}});
+  const ders=Object.keys(sinavi(d).ders).map(x=>{const n=simdiNet(d,x),h=hedefNet(d,x);return {ders:x,n:sinavi(d).ders[x],simdi:n,hedef:h,ara:n==null||n>=h?null:Math.min(h,Math.max(Math.ceil(n+1),Math.round(n+(h-n)*Math.min(1,28/Math.max(28,gun-7)))))}});
   return {gun,gunluk,dar:ham>60,tekrar:gun<=TEKRAR_GUN,kalanKonu:konular.length-biten,biten,ders}}
 // Geçme çizgisi hedefe göre değişir: hedefi yüksek olanın çizgisi de yüksektir.
 export const gecmeSayisi=(d,n)=>Math.ceil(n*Math.max(.5,Math.min(.85,hedefOran(d)??.6))-1e-9);
@@ -58,10 +62,10 @@ export const tekrarHazir=(d,r,t)=>!r.gecti&&gunNo(r.sonra)<=gunNo(t)&&(r.konular
 // Kapı sınavı yalnız bitirilmiş konulardan sorar; o kadar konu yoksa sınav seviye görmek içindir, kapı olmaz.
 export const KAPI_KONU=3;
 export function sinavKonulari(d,konular,ders,odak=[]){const l=konular.filter(k=>k.ders===ders),bit=l.filter(k=>odak.includes(k.id)||d.konu[k.id]&&d.konu[k.id].asama!=='calis').map(k=>k.id);return odak.length||bit.length>=KAPI_KONU?{kapi:true,ids:bit}:{kapi:false,ids:l.filter(k=>d.islenen[k.id]!==false).map(k=>k.id)}}
-export const sinavDk=r=>r.ders==='matematik'?40:30;
+export const sinavDk=r=>({matematik:40,turkce:30,fen:30})[r.ders]||15;
 export function sinavIsi(d,konular,t){const r=acikSinav(d).find(x=>tekrarHazir(d,x,t));if(r)return {tur:'sinav',key:r.key,dk:sinavDk(r),neden:'Geçemediğin sınavın tekrarı.'};
   if(!d.hedef?.puan||kalanGun(d,t)==null)return null;const hs=[0,6].includes(new Date(t).getDay()),son=Math.max(0,...d.sinavlar.map(x=>x.t));if(!hs||t-son<6*GUN)return null;
-  const say=x=>konular.filter(k=>k.ders===x&&d.konu[k.id]&&d.konu[k.id].asama!=='calis').length,once=d.sinavlar.filter(x=>x.tur==='sinav').slice(-2).map(x=>x.ders),l=['matematik','turkce','fen'].filter(x=>say(x)>=KAPI_KONU&&!acikSinav(d).some(r=>r.key===x+'|sinav|')).sort((a,b)=>once.lastIndexOf(a)-once.lastIndexOf(b));
-  return l.length?{tur:'sinav',key:l[0]+'|sinav|',dk:l[0]==='matematik'?40:30,neden:'Hafta sonu sınavı.'}:null}
+  const say=x=>konular.filter(k=>k.ders===x&&d.konu[k.id]&&d.konu[k.id].asama!=='calis').length,once=d.sinavlar.filter(x=>x.tur==='sinav').slice(-5).map(x=>x.ders),l=Object.keys(sinavi(d).ders).filter(x=>say(x)>=KAPI_KONU&&!acikSinav(d).some(r=>r.key===x+'|sinav|')).sort((a,b)=>once.lastIndexOf(a)-once.lastIndexOf(b));
+  return l.length?{tur:'sinav',key:l[0]+'|sinav|',dk:sinavDk({ders:l[0]}),neden:'Hafta sonu sınavı.'}:null}
 export function hedefOnar(b){const nes=o=>o&&typeof o==='object'&&!Array.isArray(o),say=Number.isFinite,h=b.hedef;b.hedef={sinav:SINAVLAR[h?.sinav]?h.sinav:'lgs',puan:say(h?.puan)&&h.puan>=200&&h.puan<=500?h.puan:0};
   b.sinavlar=b.sinavlar.filter(x=>nes(x)&&typeof x.key==='string'&&typeof x.ders==='string'&&typeof x.tur==='string'&&say(x.t)&&say(x.gecer)&&Array.isArray(x.konular)&&Array.isArray(x.yanlis)&&Array.isArray(x.gecmis)&&x.gecmis.length&&x.gecmis.every(g=>nes(g)&&say(g.d)&&say(g.n)&&say(g.t)));return b}
