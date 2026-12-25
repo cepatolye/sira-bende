@@ -38,7 +38,7 @@ try{
   for(const o of YAPI.oturum)for(const [d,ad,n] of o.ders){await bas(`#oders [data-d="${d}"]`);await bekle(()=>$('#obas').textContent===ad&&$$('.ogsatir').length===n,ad);tasma('optik '+d);
     for(let k=0;k<n;k++,i++)if(harf[i])[...$$('.ogsatir')[k].querySelectorAll('button')].find(b=>b.textContent===harf[i]).click()}
   await ac('optik/'+id);yaz('optik taslağı yenilemeden sonra duruyor',kayit().optik[id].c.flat().filter(x=>x!=null).length===harf.filter(Boolean).length);
-  await bas('#obit,#ola');await bas('#evet');await bekle(()=>/^#\/sonuc\//.test(W().location.hash)&&$('.sonuctablo'),'optik sonucu');const k2=kayit(),r2=k2.sonuclar[0];
+  await bas('#obit');await bas('#evet');await bekle(()=>/^#\/sonuc\//.test(W().location.hash)&&$('.sonuctablo'),'optik sonucu');const k2=kayit(),r2=k2.sonuclar[0];
   const sn=r=>r.s.map(x=>x.slice(0,5)),dn=k=>k.deneme.map(x=>[x.ad,x.ders,x.konular]),tz=k=>k.tuzak.map(x=>[x.q,x.konu,x.secilen]);
   yaz('kâğıttan işlenen cevaplar ekrandakiyle aynı sonucu verdi',ayni(sn(r1),sn(r2))&&ayni(dn(k1),dn(k2))&&ayni(tz(k1),tz(k2))&&ayni(k1.gordum,k2.gordum));
   const m=$('#ana').textContent;yaz('sonuçta “Kâğıttan işlendi” yazıyor, süre bölümü yok',/Kâğıttan işlendi/.test(m)&&!/Süren nereye gitti/.test(m));

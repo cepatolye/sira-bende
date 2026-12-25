@@ -19,7 +19,7 @@ export function sutunla(boy,kap,bosluk=0){const n=boy.length;if(!(kap>0)){boy=bo
 const daire=()=>S.HARF.map(h=>`<i>${h}</i>`).join('');
 // Oturumun ilk yaprağı: kurallar ve cevap kâğıdı.
 export const kapakKagit=(ad,o,no)=>`<div class="kkapak"><p class="kust"><b>Sıra Bende</b><span>${K(ad)}</span></p><h2>${no}. oturum: ${K(o.ad)}</h2>
-  <ul><li><b>${o.ders.reduce((a,x)=>a+x[2],0)} soru, ${o.dk} dakika.</b> Süreyi sen tut, bitince kalemi bırak.</li><li>Her sorunun tek doğru cevabı var. 3 yanlış 1 doğruyu götürür.</li><li>Cevaplarını bu sayfaya işaretle. Bitince uygulamada <b>Optik formu doldur</b>a gir, sonucunu gör.</li></ul>
+  <ul><li><b>${o.ders.reduce((a,x)=>a+x[2],0)} soru, ${o.dk} dakika.</b> Süreyi sen tut, bitince kalemi bırak.</li><li>Her sorunun tek doğru cevabı var. 3 yanlış 1 doğruyu götürür.</li><li>Cevaplarını bu sayfaya işaretle. Bitince uygulamada <b>Optik formu doldur</b> düğmesine bas, sonucunu gör.</li></ul>
   <p class="ksaat"><span>Tarih:</span><span>Başladığım saat:</span><span>Bitirdiğim saat:</span></p>
   <div class="kform">${o.ders.map(([,a,n])=>`<section><h3>${K(a)}</h3>${Array.from({length:n},(_,i)=>`<p><b>${i+1}</b>${daire()}</p>`).join('')}</section>`).join('')}</div>
   <p class="kalt">Bu deneme Sıra Bende uygulamasının kendi sorularıdır; resmî sınav değildir.</p></div>`;
