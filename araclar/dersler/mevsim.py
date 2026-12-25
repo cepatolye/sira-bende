@@ -1,0 +1,52 @@
+from ortak import *
+d=Ders('mevsim','Mevsimler neden olur?')
+import math as m
+# Dünya: ekseni hep aynı yana yatık
+def dunya(id,x,y,r=26):
+    a=m.radians(23.5);dx,dy=m.sin(a)*(r+14),-m.cos(a)*(r+14);ex,ey=m.cos(a)*r,m.sin(a)*r
+    return [daire(id+'d',x,y,r,d='acikmavi',r='mavi'),cizgi(id+'e',x-dx,y-dy,x+dx,y+dy,k=3,r='kirmizi'),cizgi(id+'q',x-ex,y-ey,x+ex,y+ey,k=2,r='yazi')]
+s=d.sahne('Yakınlık değil, eğiklik')
+s.a('“Yazın Güneş’e yaklaşırız, ondan ısınırız.” Çok kişi böyle sanır. Doğru mu?',yaz('a',24,36,'yaz = Güneş’e yakınlık?',29,'kirmizi'),oku='Yazın Güneş’e yaklaşırız, ondan ısınırız. Çok kişi böyle sanır. Doğru mu?')
+s.a('Dünya Güneş’e en çok **ocak başında** yaklaşır. O sırada bizde kış var!',yaz('b',24,76,'en yakın: ocak, bizde kış',27))
+s.a('Üstelik biz kışı yaşarken Avustralya’da yaz var. İkisi de aynı Dünya’nın üstünde. Demek ki neden uzaklık değil.',vur('a','cember'),yaz('c',24,112,'aynı gün Avustralya: yaz',27,'mavi'))
+s.a('Asıl neden: Dünya **eğik** durur ve Güneş’in çevresinde hep aynı yana yatık dolanır.',['temizle'],daire('g',160,100,20,d='sari',r='turuncu'),*dunya('u',55,100),*dunya('v',265,100),ok('o',95,170,225,170,r='soluk'))
+s.a('Eksen iki yerde de aynı yana yatık. Bu yüzden bir ucunda kuzey, öteki ucunda güney Güneş’e döner.',vur('ue ve'),ort('y1',55,205,'kuzey dönük',21,'kirmizi'),ort('y2',265,205,'güney dönük',21,'mavi'))
+s.a('İki şey birlikte gerekir: eksenin eğik olması **ve** Dünya’nın Güneş’in çevresinde dolanması.',ort('z',160,20,'eğiklik + dolanma = mevsimler',25,'yesil'),oku='İki şey birlikte gerekir. Eksenin eğik olması ve Dünya’nın Güneş’in çevresinde dolanması.')
+s.soru('Mevsimlerin oluşmasının nedeni hangisidir?',['Dünya’nın yazın Güneş’e yaklaşması','Dünya’nın kendi çevresinde dönmesi','Eksen eğikliği ve Güneş çevresinde dolanma'],2,['Dünya Güneş’e en yakınken bizde kıştır.','Bu dönme gece ile gündüzü oluşturur.'],'Evet: eğik eksen ve dolanma birlikte.')
+s.a('Bir şiş geçirilmiş portakal düşün, şiş yana yatık. Lambanın çevresinde gezdir ama şişin yönünü hiç bozma.',daire('l',160,110,18,d='sari',r='turuncu'),*dunya('p',60,110),*dunya('q',260,110))
+s.a('Bir yanda üst yarı lambaya bakar, karşı yanda alt yarı bakar.',ort('a',60,175,'üst yarı',24,'kirmizi'),ort('b',260,175,'alt yarı',24,'mavi'))
+s.a('Şiş dik dursaydı iki yarı hep eşit ışık alırdı. Mevsim olmazdı.',ort('c',160,212,'dik olsaydı mevsim olmazdı',25,'yesil'))
+s.soru2('Dünya’nın ekseni eğik olmasaydı ne olurdu?',['Belirgin mevsimler oluşmazdı.','Gece ile gündüz oluşmazdı.','Bir yıl daha kısa sürerdi.'],0,['Gece ve gündüz, kendi çevresinde dönmeden oluşur; o sürerdi.','Yılın süresini dolanma belirler, eğiklik değil.'],'Evet: her yer yıl boyunca aynı açıyla ışık alırdı.')
+
+s=d.sahne('Aynı ışık, dar alan, geniş alan')
+s.a('El fenerini yere tam yukarıdan tut. Küçük, parlak bir leke görürsün.',cizgi('yer',10,150,310,150,k=3),dik('f1',62,18,26,26,4,d='acikturuncu'),ciz('i1','M62 44L88 44L95 150L55 150Z',d='sari',r='yok'),cizgi('l1',55,150,95,150,k=7,r='kirmizi'))
+s.a('Şimdi feneri yatır. Leke büyüdü ama soldu. Işık aynı ışık!',dik('f2',178,24,26,26,4,d='acikturuncu'),ciz('i2','M180 50L204 46L300 150L200 150Z',d='sari',r='yok'),cizgi('l2',200,150,300,150,k=7,r='mavi'))
+s.a('Dik gelen ışık **dar** alana toplanır, çok ısıtır. Eğik gelen **geniş** alana yayılır, az ısıtır.',ort('a1',75,176,'dik: çok ısınır',22,'kirmizi'),ort('a2',250,176,'eğik: az ısınır',22,'mavi'))
+s.a('Bir kavanoz reçel gibi. Küçük dilime kalın sürülür, büyük dilime ince.',ort('r',160,208,'aynı reçel, büyük dilim: ince',24,'yesil'))
+s.a('Yazın ışınlar bize dike yakın gelir. Kışın eğik gelir. Gündüzler de yazın uzun, kışın kısadır.',vur('a1 a2'))
+s.a('Bu deney çok sorulur. Fener, uzaklık, süre **aynı** kalır; yalnız ışığın geliş açısı değiştirilir.',['temizle'],yaz('d1',24,50,'aynı: lamba, uzaklık, süre',26),yaz('d2',24,95,'değişen: ışığın geliş açısı',26,'kirmizi'),yaz('d3',24,140,'ölçülen: sıcaklık',26,'mavi'))
+s.soru('Kışın hava neden soğuktur?',['Işınlar eğik gelir, enerji geniş alana yayılır.','Güneş kışın daha az ışık yayar.','Dünya Güneş’ten çok uzaklaşır.'],0,['Güneş’in yaydığı ışık mevsime göre değişmez.','Bizde kışken Dünya Güneş’e yakındır.'],'Evet: aynı enerji daha geniş yere yayılır.')
+s.a('Gölgeni düşün. Yazın öğlen kısacık: Güneş tepede, ışık dike yakın.',cizgi('y',10,140,310,140,k=3),dik('a',60,90,14,50,3,d='mavi'),cizgi('ga',74,142,92,142,k=7,r='soluk'),ort('ta',75,170,'yaz: kısa gölge',23,'kirmizi'))
+s.a('Kışın öğlen upuzun: Güneş alçakta, ışık eğik.',dik('b',190,90,14,50,3,d='mavi'),cizgi('gb',204,142,300,142,k=7,r='soluk'),ort('tb',240,170,'kış: uzun gölge',23,'mavi'))
+s.a('Gölge uzadıysa ışık yatıktır, yer az ısınır.',ort('z',160,208,'uzun gölge = eğik ışık = soğuk',24,'yesil'),oku='Gölge uzadıysa ışık yatıktır, yer az ısınır.')
+s.soru2('Aynı lamba iki kartonu ısıtıyor. Hangi karton daha çok ısınır?',['Işığın eğik geldiği karton','İkisi aynı ısınır','Işığın dik geldiği karton'],2,['Eğik ışık geniş alana yayılır; santimetrekareye az enerji düşer.','Geliş açısı farklıysa birim alana düşen enerji de farklıdır.'],'Evet: dik gelen ışık dar alana toplanır.')
+
+s=d.sahne('Dört tarih')
+s.a('Dört tarihi tek tabloda kuralım. Türkiye **Kuzey** Yarım Küre’dedir, ona göre yazıyoruz.',yaz('t',20,28,'Kuzey Yarım Küre',27,'soluk'))
+s.a('21 Haziran: ışınlar Yengeç Dönencesi’ne dik. Yaz başlar, **en uzun gündüz**.',yaz('a',20,66,'21 Haziran',26,'kirmizi'),yaz('a2',140,66,'yaz, en uzun gündüz',23))
+s.a('21 Aralık: ışınlar Oğlak Dönencesi’ne dik. Kış başlar, **en uzun gece**.',yaz('b',20,102,'21 Aralık',26,'mavi'),yaz('b2',140,102,'kış, en uzun gece',23))
+s.a('21 Mart ve 23 Eylül: ışınlar Ekvator’a dik. Her yerde gece ile gündüz **eşit**.',yaz('c',20,138,'21 Mart',26,'yesil'),yaz('c2',140,138,'ilkbahar, eşit',23),yaz('e',20,174,'23 Eylül',26,'turuncu'),yaz('e2',140,174,'sonbahar, eşit',23))
+s.a('Güney Yarım Küre’de her şey **tersidir**. Bizde yaz başlarken orada kış başlar.',yaz('g',20,210,'Güney: tam tersi',27,'kirmizi'),vur('g','cember'))
+s.a('Tuzak: 21 Haziran’dan sonra gündüzler **kısalmaya** başlar ama hâlâ geceden uzundur.',vur('a2'))
+s.soru('21 Aralık’ta Güney Yarım Küre’deki bir kentte ne yaşanır?',['Kış başlar, en uzun gece','Yaz başlar, en uzun gündüz','Gece ile gündüz eşitlenir'],1,['Bu, Kuzey Yarım Küre’de olur; güney onun tersidir.','Eşitlik 21 Mart ve 23 Eylül’de olur.'],'Evet: kuzeyin tam tersi.')
+s.a('Önce tarihi kuzeye göre söyle: 21 Aralık, kış, uzun gece.',yaz('a',24,50,'kuzey: kış, uzun gece',27,'mavi'))
+s.a('Soru güneyi soruyorsa iki sözü de çevir.',yaz('b',24,100,'güney: yaz, uzun gündüz',27,'kirmizi'),ok('o',60,62,60,86,r='soluk'))
+s.a('Eşitlik günlerinde çevirmene gerek yok; gece gündüz her yerde eşittir. Yalnız mevsimi çevir.',yaz('c',24,160,'21 Mart, 23 Eylül: her yerde eşit',24,'yesil'))
+s.soru2('Türkiye’de en uzun gündüzün yaşandığı gün Avustralya’da ne başlar?',['Kış','Yaz','İlkbahar'],0,['Yaz o gün bizde başlar; Avustralya güneydedir.','İlkbahar, 23 Eylül’de başlar orada.'],'Evet: 21 Haziran’da güneyde kış başlar.')
+
+s=d.sahne('Aklında kalsın')
+s.a('Neden uzaklık değil; eğik eksen ve dolanma.',yaz('a',24,40,'eğiklik + dolanma',30,'kirmizi'),oku='Neden uzaklık değil. Eğik eksen ve dolanma.')
+s.a('Dik ışık dar alan, çok ısı. Eğik ışık geniş alan, az ısı.',yaz('b',24,88,'dik: çok ısı,  eğik: az ısı',27,'mavi'))
+s.a('Haziran ve aralıkta uçlar, mart ve eylülde eşitlik.',yaz('c',24,136,'haziran, aralık: uçlar',26),yaz('c2',24,166,'mart, eylül: eşitlik',26))
+s.a('Güney sorulursa mevsimi ters çevir.',yaz('e',24,208,'güney = ters',29,'yesil'),vur('e'),oku='Güney sorulursa mevsimi ters çevir.')
+d.kaydet()
