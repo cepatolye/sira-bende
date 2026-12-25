@@ -1,6 +1,6 @@
 # Sıra Bende
 
-LGS yolunda altı ders: basamak basamak, kâğıt üzerinde, kendi hızında. **Sürüm 1.5, deneme.**
+LGS yolunda altı ders: basamak basamak, kâğıt üzerinde, kendi hızında. **Sürüm 1.5.1, deneme.**
 
 Uygulama: https://cepatolye.github.io/sira-bende/
 

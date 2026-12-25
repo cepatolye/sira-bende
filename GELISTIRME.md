@@ -79,6 +79,8 @@ Yeni oturum buradan devam eder. Her çalışmada **tek aşama** yapılır, bitir
 | 1.5 | 397 | 59 | 1881 + 50 deneme | 55 (motor değişmedi, oynatma çalıştırılmadı) | 9,53 MB |
 
 ## Sürüm notları
+**1.5.1 (25 Aralık 2026):** Bugün ekranına ve Ayarlar’a “Uygulamayı paylaş” düğmesi eklendi; yalnız bağlantı gider.
+
 **1.5 (25 Aralık 2026):** 1. denemenin sözel oturumu yazıldı: 50 özgün soru, 7 şekil, 1 resimli şık sorusu. Sayısal oturum gelene kadar öğrenciye görünmez; uygulamada başka değişiklik yok.
 
 **1.4 (25 Aralık 2026):** Ders denemesi yenilendi: gerçek saatle işleyen süre, süreyi gizleme, son 10 ve son 1 dakika uyarısı, “sonra bak”, soru ızgarası, optik form, konu seçme. Sonuçta net tablosu, hedefe uzaklık, konu haritası, süre dökümü, yanlışlardan deneme, konudan tekrar sına, net çizgisi. İki oturumlu tam denemenin motoru hazır; soruları gelene kadar görünmez.
