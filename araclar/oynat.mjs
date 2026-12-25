@@ -17,7 +17,7 @@ const kur=()=>localStorage.setItem(ANAH,JSON.stringify(eski));
 const oz=k=>[k.ad,k.neden,k.hedef,k.hafta,k.konu.uslu.asama,k.konu.uslu.ilk,k.gunler['2026-12-01'],k.gordum['x-1'],k.deneme[0]],eskiAyni=k=>ayni(oz(k),oz(eski));
 const sec=(q,i)=>{const z=(i*7)%20;return z<11?q.dogru:z<17?(q.dogru+1+i%3)%4:null},ogrenci=localStorage.getItem(OGR);
 try{
-  kur();await ac('tam/'+id);await bas('#tb');const harf=[];let g=0;
+  kur();await ac('tam/'+id);await bas('#tb');await bas('#tk');const harf=[];let g=0;
   for(const [oi,l] of ders.entries()){
     for(const [i,q] of l.entries()){
       await bekle(()=>{const y=kayit().denemeYarim;return $('.kokcumle')&&$$('.sik').length===4&&y.o===oi&&y.i===i},`${oi+1}. oturum ${i+1}. soru`);
