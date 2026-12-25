@@ -41,6 +41,11 @@ export default function dersEkran(u){
   // Konu sayfasındaki satır
   const satir=id=>{const x=liste()[id],z=D().izle[id];return x&&{h:'izle/'+id,s:'oynat',dz:kon(id).ders,ad:z?.s&&!z.bitti?'Dersi kaldığın yerden izle':'Dersi izle',alt:`${x.dk} dakika, sesli ve altyazılı${z?.bitti?'. İzledin':''}`}};
 
+  // Kısa video: sessiz ve altyazılı, pakette yoktur. Boyutu yazılır, dokunmadan inmez.
+  const vb=v=>`${v.sn} saniye, ${String(v.mb).replace('.',',')} MB`,videoSatir=id=>{const v=liste()[id]?.video;return v&&{h:'video/'+id,s:'video',dz:kon(id).ders,ad:'Kısa video',alt:`${vb(v)}, internet ister`}};
+  E.video=id=>{const v=liste()[id]?.video;if(!v)return git(kon(id)?'konu/'+id:'konular');koy(`<h1>${K(v.ad)}</h1><p>Sessiz ve altyazılı. Telefonda durmaz, her izleyişte internetten gelir.</p><div class="videokap" id="vk"><img src="video/${id}.jpg" alt="Videonun kapağı: ${K(v.ad)}" width="720" height="1280"><button class="dg" id="vac">${sim('oynat')}Videoyu aç (${String(v.mb).replace('.',',')} MB)</button></div><p id="vd" class="soluk" role="status">${v.sn} saniye.</p>${u.liste(satir(id))}`,{dz:kon(id).ders});
+    $('#vac').onclick=()=>{const e=document.createElement('video');Object.assign(e,{controls:true,playsInline:true,muted:true,src:`video/${id}.mp4`,poster:`video/${id}.jpg`,width:720,height:1280});e.setAttribute('aria-label',v.ad+', altyazılı video');e.onerror=()=>{$('#vd').textContent='Video açılamadı. İnternetini kontrol et; aynı bölüm aşağıdaki derste internetsiz de var.'};e.onended=()=>{$('#vd').textContent='Bitti. Sırada ders var, ya da konunun sorularına geç.'};$('#vk').replaceChildren(e);e.play?.().catch(()=>{});M.islendi(D(),simdi(),1);yaz()}};
+
   E.izle=async id=>{kapat();const z=kon(id);if(!z||!liste()[id])return git('dersler');const L=await u.al(`icerik/ders-${id}.json`),eski=D().izle[id];if(location.hash.split('/')[2]!==id)return;
     const a=D().ayar;P={id,L,i:eski&&!eski.bitti?Math.min(eski.s,L.sahne.length-1):0,j:0,yine:false,oynuyor:false,no:0,hiz:HIZ.includes(a.dersHiz)?a.dersHiz:1,ses:undefined,sesli:a.dersSes!==false,top:L.sahne.map(s=>s.adim.length),bas:simdi()};
     u.oturum({is:{dk:0},izle:1,t:simdi()});
@@ -85,4 +90,4 @@ export default function dersEkran(u){
     $('#km').hidden=true;$('#akis').innerHTML=`<h2>Ders bitti</h2><p>Şimdi sıra elinde. ${k?.asama==='calis'?'Konunun kaldığın basamağından sürdür.':'Beş soruyla dene, oturmuş mu gör.'}</p><div class="sira">${k?.asama==='calis'?bag('Konuya geç','konu/'+id):dg('5 soruyla dene','benzer:'+id)}<button class="dg iki" id="yb">Baştan izle</button></div>`;$$('#ic b').forEach(b=>b.style.width='100%');$('#yb').onclick=()=>{P.bas=simdi();atla(0,0,true)}}
   document.addEventListener('visibilitychange',()=>{if(document.hidden&&P?.oynuyor&&!P.sor)dur()});
   Object.assign(olay,{izCik(){const id=P?.id;kapat();u.oturum(null);git(id?'konu/'+id:'dersler')}});
-  return {E,olay,satir,kapat,oynatici:()=>P}}
+  return {E,olay,satir,videoSatir,kapat,oynatici:()=>P}}
