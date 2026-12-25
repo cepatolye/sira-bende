@@ -1,7 +1,9 @@
 // ekran.html'in kodu: istenen ekrana uygun önizleme kaydını kurar, uygulamayı çerçevelerde açar.
 import {bos,GUN} from '../js/motor.js';import * as S from '../js/deneme.js';import {geciciDeneme} from './gecici-deneme.mjs';
 const p=new URLSearchParams(location.search),s=p.get('s')||'denemeler',i=+(p.get('i')||0),gecen=+(p.get('gecen')||22),DK=6e4,t=Date.now();
-const YAPI=await(await fetch('../icerik/sinav-yapisi.json')).json(),G=geciciDeneme(YAPI),Q=new Map(Object.values(G.ders).flat().map(q=>[q.id,q])),bul=id=>Q.get(id);
+// d=deneme-01: gerçek deneme dosyası. Eksik dersler (daha yazılmamış oturum) geçici sorularla doldurulur; yazılmış oturum gerçek sorularla açılır.
+const dosya=async id=>{const g=geciciDeneme(YAPI);if(!id)return g;const x=await(await fetch(`../icerik/${id}.json`)).json();return {...x,ders:{...g.ders,...x.ders}}};
+const YAPI=await(await fetch('../icerik/sinav-yapisi.json')).json(),G=await dosya(p.get('d')),Q=new Map(Object.values(G.ders).flat().map(q=>[q.id,q])),bul=id=>Q.get(id);
 const doldur=(y,oran,ot=[0,1])=>ot.forEach(k=>y.ot[k].q.forEach(([id],j)=>{const z=(j*7+k*3)%20/20,d=bul(id).dogru;y.ot[k].c[j]=z<oran?d:z<oran+.25?(d+1)%4:null;y.ot[k].sn[j]=j%17===5?250:40+j*13%90;y.ot[k].im[j]=+(j%11===4)}));
 const bitmis=(t0,oran)=>{const y=S.tamKur(G,YAPI,false,t0);doldur(y,oran);S.oturumBitir(y,t0+66*DK);S.oturumBasla(y,t0+80*DK);S.ilerlet(y,t0+400*DK);return S.sonucYap(y,bul)};
 const d={...bos(),basla:t-20*GUN,ad:'Deneme',dakika:20};d.hedef.puan=450;d.ayar.tema=p.get('tema')||'acik';d.ayar.yazi=+(p.get('yazi')||1);
