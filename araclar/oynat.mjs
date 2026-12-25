@@ -7,13 +7,13 @@ const yaz=(t,ok=true)=>{if(!ok)throw Error(t);satir('tamam: '+t,'')},ayni=(a,b)=
 const uyu=ms=>new Promise(r=>setTimeout(r,ms)),W=()=>F.contentWindow,D=()=>F.contentDocument,$=s=>D().querySelector(s),$$=s=>[...D().querySelectorAll(s)],kayit=()=>JSON.parse(localStorage.getItem(ANAH));
 const bekle=async(f,ne)=>{for(let i=0;i<500;i++){try{const x=f();if(x)return x}catch{}await uyu(20)}throw Error('beklenen gelmedi: '+ne)};
 const bas=async s=>(await bekle(()=>{const e=$(s);return e&&!e.disabled&&e},s)).click();
-const ac=async h=>{F.src='about:blank';await uyu(80);F.src='../?onizleme#/'+h;await bekle(()=>$('#ana h1'),h)};
+let konacak=null;const ac=async h=>{F.src='about:blank';await uyu(80);if(konacak){localStorage.setItem(ANAH,konacak);konacak=null}F.src='../?onizleme#/'+h;await bekle(()=>$('#ana h1'),h)};
 const tasma=ne=>{if(D().documentElement.scrollWidth>W().innerWidth+1)yaz(ne+': yana taşıyor',false)};
 // Eski sürümden kalma bir öğrenci kaydı: yeni alanlar (optik, sonuclar, gorulen, denemeYarim) yok.
 const t=Date.now(),{optik,sonuclar,gorulen,denemeYarim,...eski}=bos();
 Object.assign(eski,{basla:t-40*GUN,ad:'Eski',dakika:20,neden:'Lise',hedef:{sinav:'lgs',puan:450},hafta:[{t:t-8*GUN,iyi:'a',engel:'b',plan:'c'}],gunler:{'2026-12-01':{dk:20,soru:12}},gordum:{'x-1':2},
   konu:{uslu:{asama:'kapandi',adim:9,sorular:{},ilk:{d:4,n:5,t:1},yedi:null,yirmibir:null,tarih:t-30*GUN,sonra:0}},deneme:[{t:t-9*GUN,ad:'Okul',ders:{turkce:{d:12,y:4},matematik:{d:7,y:6}},konular:[]}]});
-const kur=()=>localStorage.setItem(ANAH,JSON.stringify(eski));
+const kur=()=>{konacak=JSON.stringify(eski)};
 const oz=k=>[k.ad,k.neden,k.hedef,k.hafta,k.konu.uslu.asama,k.konu.uslu.ilk,k.gunler['2026-12-01'],k.gordum['x-1'],k.deneme[0]],eskiAyni=k=>ayni(oz(k),oz(eski));
 const sec=(q,i)=>{const z=(i*7)%20;return z<11?q.dogru:z<17?(q.dogru+1+i%3)%4:null},ogrenci=localStorage.getItem(OGR);
 try{
