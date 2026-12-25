@@ -1,7 +1,7 @@
 // oynat-arayuz.html'in kodu: her ekranı dar ve olağan telefonda açar, sonra odak sayacı, iki tur, haftalık görsel ve raporu dener.
 import {KOK,tamam,uyu,W,D,$,$$,kayit,kur,bekle,bas,yazili,ac,tasma,doldur,eskiKayit,eskiAyni,oynat} from './oynat-ortak.mjs?2';
 const F=document.getElementById('f'),git=async(h,ne)=>{W().location.hash='#/'+h;await uyu(60);await bekle(()=>$('#ana h1')&&W().location.hash==='#/'+h,ne||h);await uyu(60)};
-const EKRAN='bugun,konular,konu/uslu,konu/karekoklu,konu/tourism,dersler,denemeler,tam/deneme-01,optik/deneme-01,deneme,plan,defter,tuzak,kaliplar,kalip/uslu,hap,gorusme,onceki,sorular,soruekle,soruyaz,odak,yol,yol/hayat,yol/insanlar,yol/liseler,yol/sorular,yol/sinavgunu,hedef,ayar,veli,rapor,dusunce,zor'.split(',');
+const EKRAN='bugun,konular,konu/uslu,konu/karekoklu,konu/tourism,video/basinc,dersler,denemeler,tam/deneme-01,optik/deneme-01,deneme,plan,defter,tuzak,kaliplar,kalip/uslu,hap,gorusme,onceki,sorular,soruekle,soruyaz,odak,yol,yol/hayat,yol/insanlar,yol/liseler,yol/sorular,yol/sinavgunu,hedef,ayar,veli,rapor,dusunce,zor'.split(',');
 // Dokunulan her şey en az 44 piksel mi? Cümle içindeki bağlantılar ölçüye girmez.
 const gorunur=e=>{const r=e.getBoundingClientRect(),s=W().getComputedStyle(e);return r.width>2&&r.height>2&&s.visibility!=='hidden'&&!e.closest('[hidden],details:not([open])>:not(summary)')};
 const kucuk=()=>$$('a,button,summary,input,select,textarea').filter(e=>gorunur(e)&&!e.closest('p,li:not(.mr),td,.atla')&&!e.matches('.atla,input[type=checkbox],input[type=radio],input[type=file]')).filter(e=>e.getBoundingClientRect().height<43.5||e.getBoundingClientRect().width<43.5).map(e=>`${(e.textContent.trim()||e.getAttribute('aria-label')||e.id).slice(0,24)} ${Math.round(e.getBoundingClientRect().width)}x${Math.round(e.getBoundingClientRect().height)}`);
@@ -19,6 +19,7 @@ oynat(async()=>{
   tamam(`${EKRAN.length} ekran, iki genişlik: taşma yok, düğmeler en az 44 piksel, her ögenin adı ve her ekranın geri yolu var`,!kotu.length);
   tamam('eski kayıt gezinmeden sonra yerinde',eskiAyni(kayit(),eski));
   // İlk soruya kaç dokunuş?
+  kur(eski);await ac('video/basinc');const vk=$('#vk'),once=!$('#vk video');$('#vac').click();await bekle(()=>$('#vk video')?.currentTime>.5,'video oynadı');tamam('kısa video: dokunmadan inmiyor, dokununca oynuyor',once&&$('#vk video').videoHeight===1280);
   kur({...eski,tuzak:[]});await ac('bugun');let n=0;while(!$('.kokcumle')&&n<5){const b=$('#ana .dg');b.click();n++;await uyu(500)}tamam(`Bugün ekranından ilk soruya ${n} dokunuş`,n<=2);
   // Geri yolu
   await ac('konu/uslu');await bas('.geridon');await bekle(()=>W().location.hash==='#/konular','geri');tamam('konudan geri: Konular');
