@@ -1,6 +1,6 @@
 from ortak import *
 d=Ders('ana-dusunce','Ana düşünceyi bulmak')
-def cum(id,y,m,r=None,b=18):return yaz(id,18,y,m,b,r,f='duz',en=288)
+def cum(id,y,m,r=None,b=15.2):return yaz(id,18,y,m,b,r,f='duz',en=288)
 s=d.sahne('Konu mu, ana düşünce mi?')
 s.a('Kısa bir parça okuyalım. Cümleler tek tek gelsin.',cum('c1',26,'Kütüphanemize her ay yeni kitap geliyor.'))
 s.a('Raflar doldu, ama tozlanan kitaplar çoğaldı.',cum('c2',56,'Raflar doldu, tozlanan kitaplar çoğaldı.'))
@@ -9,11 +9,11 @@ s.a('O günden beri rafların önü kalabalık.',cum('c4',140,'O günden beri ra
 s.a('İlk soru: **neyden** söz ediyor? Kütüphanedeki kitaplardan. Buna konu denir.',yaz('k',18,176,'konu: kütüphanedeki kitaplar',23,'mavi'))
 s.a('İkinci soru: bu konuda **ne diyor**? Asıl söylediği şey ana düşüncedir.',yaz('a',18,208,'ana düşünce: ne diyor?',23,'kirmizi'))
 s.a('Konu bir iki sözcüktür. Ana düşünce ise bir **yargıdır**, tam cümledir.',vur('a'))
-s.a('Bu parçada: Okuyanın önerisi, kitabın çok olmasından daha çok ilgi çeker.',['temizle'],yaz('k',18,40,'konu: kütüphanedeki kitaplar',24,'mavi'),yaz('a',18,85,'ana düşünce:',24,'kirmizi'),yaz('a2',18,125,'Okuyanın önerisi, kitabın çok olmasından daha çok ilgi çeker.',25,'kirmizi',en=288))
+s.a('Bu parçada: Okuyanın önerisi, kitabın çok olmasından daha çok ilgi çeker.',['temizle'],yaz('k',18,40,'konu: kütüphanedeki kitaplar',24,'mavi'),yaz('a',18,85,'ana düşünce:',24,'kirmizi'),yaz('a2',18,133,'Okuyanın önerisi, kitabın çok olmasından daha çok ilgi çeker.',25,'kirmizi',en=288))
 s.a('Bak, bu cümle parçada yazmıyor. Olanlardan **sen çıkardın**.',yaz('e',18,195,'yazmıyor, ama hepsi bunu gösteriyor',21,'yesil'))
 s.soru('Hangisi bir parçanın ana düşüncesi olabilir?',['Kitapların tarihi','Kütüphane ve gençler','İnsan, önerilen kitabı daha çok okur.'],2,['Bu bir konu: neyden söz edildiğini söylüyor, ne dendiğini söylemiyor.','Bu da konu. Yargı yok, cümle değil.'],'Evet: tam cümle, bir yargı bildiriyor.')
 s.a('“Kitapların tarihi” dersen biri sana sorar: Eee, ne olmuş kitapların tarihine?',yaz('a',18,45,'Kitapların tarihi',28,'mavi'),yaz('b',18,85,'Eee? Ne olmuş?',26,'turuncu'))
-s.a('“İnsan, önerilen kitabı daha çok okur.” Burada soru kalmadı, söz bitti.',yaz('c',18,145,'İnsan, önerilen kitabı daha çok okur.',25,'kirmizi',en=288),yaz('e',18,200,'Söz tamam: bu bir yargı.',24,'yesil'))
+s.a('“İnsan, önerilen kitabı daha çok okur.” Burada soru kalmadı, söz bitti.',yaz('c',18,140,'İnsan, önerilen kitabı daha çok okur.',22,'kirmizi',en=288),yaz('e',18,200,'Söz tamam: bu bir yargı.',24,'yesil'))
 s.soru2('Hangisi ana düşünce olabilir?',['Doğa sevgisi','Doğayı koruyan, kendini de korur.','Ormanlarımız ve biz'],1,['Yalnız konuyu söylüyor; doğa sevgisi hakkında ne dendiği belli değil.','Konu adı gibi duruyor, yargı bildirmiyor.'],'Evet: doğa hakkında bir yargı söylüyor.')
 
 s=d.sahne('“Ama”dan sonrasına bak')
@@ -31,7 +31,7 @@ s.a('Şimdi bunu satrançtan çıkarıp herkes için söyle.',yaz('p',18,203,'Ha
 s.soru2('“Pahalı boya aldım, geniş tuval aldım. Oysa resmim, her gün çizmeye başlayınca güzelleşti.” Bu sözün ana düşüncesi hangisidir?',['İyi resim için pahalı malzeme gerekir.','Resim yapmak insanı dinlendirir.','İnsanı geliştiren, düzenli çalışmaktır.'],2,['“Oysa” ile bunun yetmediği söyleniyor.','Parçada dinlenmekten söz edilmiyor.'],'Evet: “oysa”dan sonra gelen söz bunu söylüyor.')
 
 s=d.sahne('Yanlış şıkkı üç süzgeçten geçir')
-s.a('Sınavda üç yanlış şık seni bekler. Onları tanırsan kolay elersin.',yaz('b',18,32,'Yanlış şık ya DAR, ya GENİŞ, ya da YOK',22,'kirmizi',en=290))
+s.a('Sınavda üç yanlış şık seni bekler. Onları tanırsan kolay elersin.',yaz('b',18,24,'Yanlış şık ya DAR, ya GENİŞ, ya da YOK',19,'kirmizi',en=290))
 s.a('Dar şık: parçadaki **tek bir cümleyi** söyler, gerisini dışarıda bırakır.',daire('d',70,120,46,r='mavi',d='acikmavi'),daire('d1',70,120,15,r='kirmizi',d='acikkirmizi'),ort('dt',70,188,'dar',24))
 s.a('Geniş şık: parçayı aşar, çok daha büyük bir laf eder.',daire('g1',160,120,52,r='kirmizi',d='acikkirmizi'),daire('g',160,120,28,r='mavi',d='acikmavi'),ort('gt',160,188,'geniş',24))
 s.a('Yok şıkkı: doğru bile olsa parçada **hiç geçmez**.',daire('y',245,130,28,r='mavi',d='acikmavi'),daire('y1',288,82,18,r='kirmizi',d='acikkirmizi'),ort('yt',255,188,'yok',24))
