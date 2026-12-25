@@ -37,8 +37,9 @@ export default function dersEkran(u){
   const kapat=()=>{if(!P)return;clearTimeout(P.z);P.no++;if('speechSynthesis'in window)speechSynthesis.cancel();P.kilit?.release?.().catch(()=>{});P.T?.kapat();P=null};addEventListener('hashchange',kapat);
   const liste=()=>u.dersListe();
   const durumAd=k=>{const z=D().izle[k];return z?.bitti?'İzledin. İstersen yeniden aç.':z?.s?'Yarım kaldı, kaldığın yerden sürer.':''};
-  E.dersler=()=>{const L=liste();koy(`<h1>Ders izle</h1><p>Kısa, sesli dersler. Defter kendi yazar, kendi çizer; arada durup sana sorar. İnternet gerekmez.</p>${u.dersler().filter(d=>u.konular().some(k=>k.ders===d&&L[k.id])).map(d=>`<section><h2>${DERS[d]}</h2>${u.konular().filter(k=>k.ders===d&&L[k.id]).map(k=>`<a class="konu" href="#/izle/${k.id}"><span class="oynatsim" aria-hidden="true">${sim('oynat')}</span><span><b>${K(L[k.id].ad)}</b><small>${L[k.id].dk} dakika. ${durumAd(k.id)||K(k.ad)}</small></span><span aria-hidden="true">›</span></a>`).join('')}</section>`).join('')}`)};
-  const kart=id=>{const x=liste()[id];return x?`<section class="kutu yigin izlekart"><h2>Dersi izle</h2><p>${K(x.ad)}. ${x.dk} dakika, sesli ve altyazılı. ${durumAd(id)}</p>${bag(`${D().izle[id]?.s&&!D().izle[id].bitti?'Kaldığın yerden izle':'Dersi aç'}`,'izle/'+id)}</section>`:''};
+  E.dersler=()=>{const L=liste();koy(`<h1>Ders izle</h1><p>Kısa, sesli dersler. Defter kendi yazar, kendi çizer; arada durup sana sorar. İnternet gerekmez.</p>${u.dersler().filter(d=>u.konular().some(k=>k.ders===d&&L[k.id])).map(d=>`<section class="yigin"><h2>${DERS[d]}</h2>${u.liste(u.konular().filter(k=>k.ders===d&&L[k.id]).map(k=>({h:'izle/'+k.id,s:'oynat',dz:d,ad:K(L[k.id].ad),alt:`${L[k.id].dk} dakika. ${durumAd(k.id)||K(k.ad)}`})))}</section>`).join('')}`)};
+  // Konu sayfasındaki satır
+  const satir=id=>{const x=liste()[id],z=D().izle[id];return x&&{h:'izle/'+id,s:'oynat',dz:kon(id).ders,ad:z?.s&&!z.bitti?'Dersi kaldığın yerden izle':'Dersi izle',alt:`${x.dk} dakika, sesli ve altyazılı${z?.bitti?'. İzledin':''}`}};
 
   E.izle=async id=>{kapat();const z=kon(id);if(!z||!liste()[id])return git('dersler');const L=await u.al(`icerik/ders-${id}.json`),eski=D().izle[id];if(location.hash.split('/')[2]!==id)return;
     const a=D().ayar;P={id,L,i:eski&&!eski.bitti?Math.min(eski.s,L.sahne.length-1):0,j:0,yine:false,oynuyor:false,no:0,hiz:HIZ.includes(a.dersHiz)?a.dersHiz:1,ses:undefined,sesli:a.dersSes!==false,top:L.sahne.map(s=>s.adim.length),bas:simdi()};
@@ -84,4 +85,4 @@ export default function dersEkran(u){
     $('#km').hidden=true;$('#akis').innerHTML=`<h2>Ders bitti</h2><p>Şimdi sıra elinde. ${k?.asama==='calis'?'Konunun kaldığın basamağından sürdür.':'Beş soruyla dene, oturmuş mu gör.'}</p><div class="sira">${k?.asama==='calis'?bag('Konuya geç','konu/'+id):dg('5 soruyla dene','benzer:'+id)}<button class="dg iki" id="yb">Baştan izle</button></div>`;$$('#ic b').forEach(b=>b.style.width='100%');$('#yb').onclick=()=>{P.bas=simdi();atla(0,0,true)}}
   document.addEventListener('visibilitychange',()=>{if(document.hidden&&P?.oynuyor&&!P.sor)dur()});
   Object.assign(olay,{izCik(){const id=P?.id;kapat();u.oturum(null);git(id?'konu/'+id:'dersler')}});
-  return {E,olay,kart,kapat,oynatici:()=>P}}
+  return {E,olay,satir,kapat,oynatici:()=>P}}

@@ -2,6 +2,7 @@
 // Sınavın yapısı icerik/sinav-yapisi.json dosyasından gelir. Süre her zaman gerçek saatle ölçülür:
 // oturumun başlangıç anı saklanır, kalan süre her bakışta yeniden hesaplanır.
 import {net} from './motor.js';
+import {turOzet} from './ek.js';
 import {netPuan,gerekenNet,yaklasikPuan,SINAVLAR} from './hedef.js';
 const DK=6e4;
 export const HARF=['A','B','C','D'];
@@ -57,7 +58,7 @@ export const sayim=o=>({n:o.q.length,dolu:o.c.filter(x=>x!=null).length,bos:o.c.
 
 /* ---------- sonuç ---------- */
 // bul(id) → soru. Sonuç satırı: [soru, konu, ders, cevap (null: boş), doğru mu, saniye]
-export function sonucYap(y,bul){const s=[],ot=y.ot.map(o=>{let n=0;o.q.forEach(([id,konu,ders],i)=>{const q=bul(id);if(!q)return;n++;s.push([id,konu,ders,o.c[i],o.c[i]===q.dogru?1:0,Math.round(o.sn[i])])});return {id:o.id,ad:o.ad,dk:o.dk,n,sn:Math.round((o.son-o.bas)/1000),doldu:!!o.doldu}});
+export function sonucYap(y,bul){const s=[],ot=y.ot.map(o=>{let n=0;o.q.forEach(([id,konu,ders],i)=>{const q=bul(id);if(!q)return;n++;s.push([id,konu,ders,o.c[i],o.c[i]===q.dogru?1:0,Math.round(o.sn[i])])});const z=y.kagit?null:turOzet(o,i=>o.c[i]!=null&&o.c[i]===bul(o.q[i][0])?.dogru);return {id:o.id,ad:o.ad,dk:o.dk,n,sn:Math.round((o.son-o.bas)/1000),doldu:!!o.doldu,...(z?{tur:z}:{})}});
   return {t:y.ot.at(-1).son,tur:y.tur,kaynak:y.kaynak,ad:y.ad,ders:y.ders,secmeli:y.secmeli,tekrar:y.tekrar,...(y.kagit?{kagit:true}:{}),ot,s}}
 const topla=(r,al)=>{const m=new Map();for(const x of r.s){const k=al(x);if(!m.has(k))m.set(k,{konu:x[1],ders:x[2],d:0,y:0,b:0,n:0});const z=m.get(k);z.n++;x[4]?z.d++:x[3]==null?z.b++:z.y++}return [...m.values()]};
 export const dersTablo=r=>topla(r,x=>x[2]).map(({ders,d,y,b,n})=>({ders,d,y,b,n,net:net(d,y)}));

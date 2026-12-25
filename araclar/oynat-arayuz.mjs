@@ -40,5 +40,5 @@ oynat(async()=>{
   await bas('#don');await uyu(80);await bas('[data-e="dIzgara"]');await bas('[data-g="1"]');await bekle(()=>kayit().denemeYarim.i===1&&$('.kokcumle'),'2. soruya dönüş');await bas('.sik[data-i="0"]>button');await uyu(30);
   await bas('[data-e="dIzgara"]');await bas('#kon');await bas('#bit');await bas('#evet');
   await bekle(()=>/^#\/sonuc\//.test(W().location.hash)&&$('.sonuctablo'),'sonuç');m=$('#ana').textContent;tamam('sonuçta iki tur yazıyor: '+$('.turson').textContent.trim(),/2 soruyu sona bıraktın/.test(m)&&/1 tanesine döndün/.test(m));
-  tamam('“bir daha gösterme” tutuldu',kayit().ayar.turGizli===true);tamam('eski kayıt en sonda da yerinde',eskiAyni({...kayit(),deneme:kayit().deneme.filter(x=>x.ad==='Okul'),tuzak:kayit().tuzak.filter(x=>x.q==='uslu-01')},eski));
+  tamam('“bir daha gösterme” tutuldu',kayit().ayar.turGizli===true);tamam('eski kayıt en sonda da yerinde',eskiAyni({...kayit(),hafta:kayit().hafta.filter(x=>x.iyi==='a'),deneme:kayit().deneme.filter(x=>x.ad==='Okul'),tuzak:kayit().tuzak.filter(x=>x.q==='uslu-01')},eski));
 });

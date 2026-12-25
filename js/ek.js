@@ -25,7 +25,7 @@ export function turBitir(o,t){if(o.t1||!o.bas)return;const l=o.q.map((_,i)=>i).f
 export const turDon=(o,i)=>{if(o.t1&&o.t1.kalan.includes(i)&&!o.t1.don.includes(i))o.t1.don.push(i)};
 // Sonuçta gösterilecek özet. dogru(i): o sorunun cevabı doğru mu.
 export const turOzet=(o,dogru)=>o.t1?{sn:o.t1.sn,kalan:o.t1.kalan.length,don:o.t1.don.length,kazan:o.t1.kalan.filter(i=>o.t1.don.includes(i)&&dogru(i)).length,uzun:o.t1.uzun}:null;
-export function turYorum(z,dk){if(!z)return null;const d=Math.round(z.sn/60),k=Math.max(0,dk-d);
+export function turYorum(z,dk){if(!z)return null;const d=Math.max(1,Math.round(z.sn/60)),k=Math.max(0,dk-d);
   if(!z.kalan)return {uydu:true,m:`Bütün soruları ilk turda bitirdin (${d} dakika). Dönülecek soru kalmadı.`};
   if(!z.don)return {uydu:false,m:`İlk turda ${z.kalan} soruyu boş ya da işaretli bıraktın ama geri dönmedin. ${k>=2?`Önünde ${k} dakika vardı.`:'Süre ilk turda bitti.'} Gelecek sefer takıldığını daha erken atla.`};
   return {uydu:true,m:`İlk turu ${d} dakikada bitirdin, ${z.kalan} soruyu sona bıraktın, ${z.don} tanesine döndün.${z.kazan?` Dönüşte ${z.kazan} soru kazandın.`:''}`}}
