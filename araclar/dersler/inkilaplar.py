@@ -20,7 +20,7 @@ s.a('Laiklik dine karşı olmak **değildir**. İnancını devlet güvence altı
 s.a('İnkılapçılık: yenilikleri korumak ve çağa göre yenilenmeyi sürdürmek. Anahtarı **sürekli yenilenme**.',*kutu('i',14,108,130,'inkılapçılık','yesil','acikyesil'),yaz('i2',156,125,'sürekli yenilenme',22))
 s.a('Şimdi bir gün: **3 Mart 1924**. Halifelik kaldırıldı. Aynı gün öğretim birleştirildi.',yaz('t',24,168,'3 Mart 1924',27,'turuncu'),yaz('t2',150,168,'halifelik, öğretim',23),oku='Şimdi bir gün. Üç Mart bin dokuz yüz yirmi dört. Halifelik kaldırıldı. Aynı gün öğretim birleştirildi.')
 s.a('Öğretimi birleştiren yasanın adı **Tevhid-i Tedrisat**. Bütün okullar tek bakanlığa bağlandı.',yaz('u',24,204,'Tevhid-i Tedrisat: okullar tek elde',23))
-s.a('Halifeliğin kalkması en çok **laiklikle** ilgilidir. Saltanatın kalkması ise en çok **cumhuriyetçilikle**. Bu ikisi çok karışır.',vur('l2','cember'))
+s.a('Halifeliğin kalkması en çok **laiklikle** ilgilidir. Saltanatın kalkması ise en çok **cumhuriyetçilikle**. Bu ikisi çok karışır.',vur('l2'))
 s.soru('Tevhid-i Tedrisat Kanunu neyi sağladı?',['Kadınların milletvekili seçilmesini','Bütün okulların tek bakanlığa bağlanmasını','Yeni harflere geçilmesini'],1,['Kadınlar bu hakkı 1934’te kazandı.','Yeni harfler 1928’de kabul edildi.'],'Evet: eğitimde birlik sağlandı.')
 s.a('“Tevhid” birleştirme, “tedrisat” öğretim demek. Adı işini söylüyor.',yaz('a',24,50,'tevhid = birleştirme',28,'mavi'),yaz('a2',24,88,'tedrisat = öğretim',28,'mavi'),oku='Tevhid birleştirme, tedrisat öğretim demek. Adı işini söylüyor.')
 s.a('Önceden her okul ayrı program okutuyordu. Aynı kentin gençleri farklı düşüncelerle yetişiyordu.',yaz('b',24,140,'ayrı ayrı okullar',26,'soluk'))

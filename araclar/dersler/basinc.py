@@ -6,7 +6,7 @@ s.a('Aynı tuğla, iki duruş. Birinde yatık, birinde dik. Ağırlığı hiç d
 s.a('Altlarında sünger olsa hangisi daha çok çöker? **Dik** duran.',ort('o1',80,140,'az çöker',23,'soluk'),ort('o2',230,140,'çok çöker',23,'kirmizi'))
 s.a('Çünkü aynı ağırlık dar bir yere toplandı. Bir kareye düşen kuvvete **basınç** diyoruz.',ok('k1',80,60,80,86,r='mavi'),ok('k2',230,12,230,36,r='kirmizi',k=4))
 s.a('Tuğla 24 newton olsun. Yatıkken 8 kareye, dikken 2 kareye bassın.',yaz('h1',20,172,'24 ÷ 8 = 3',28,'mavi'),yaz('h2',185,172,'24 ÷ 2 = 12',28,'kirmizi'))
-s.a('Bölmeyi gördün: basınç, kuvvet bölü alan. Alan küçülünce basınç büyür.',ort('f',160,210,'basınç = {{ağırlık|alan}}',27,'yesil'),oku='Bölmeyi gördün. Basınç, kuvvet bölü alan. Alan küçülünce basınç büyür.')
+s.a('Bölmeyi gördün: basınç, kuvvet bölü alan. Alan küçülünce basınç büyür.',ort('f',160,208,'basınç = ağırlık ÷ alan',27,'yesil'),oku='Bölmeyi gördün. Basınç, kuvvet bölü alan. Alan küçülünce basınç büyür.')
 s.a('Tuzak: ağır olanın basıncı hep büyük değildir. Tahmin etme, **böl**.',vur('f'))
 s.soru('Hangisinin yere yaptığı basınç en büyüktür?',['60 N, 6 kare','40 N, 2 kare','80 N, 10 kare'],1,['60 bölü 6, bir kareye 10 düşer.','En ağırı bu ama 10 kareye yayılmış: 80 bölü 10, yalnız 8.'],'Evet: 40 bölü 2, bir kareye 20 düşer.')
 s.a('24 lokmayı düşün. 8 kişiye paylaştırırsan kişi başı 3 düşer.',yaz('a',24,45,'24 lokma, 8 kişi: 3’er',27,'mavi'),oku='Yirmi dört lokmayı düşün. Sekiz kişiye paylaştırırsan kişi başı üç düşer.')
