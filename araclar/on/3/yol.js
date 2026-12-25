@@ -1,0 +1,1 @@
+const Y=new Set(["icerik/ders-ana-dusunce.json","icerik/ders-fiilimsi.json","icerik/ders-karekoklu.json","icerik/ders-ogeler.json","icerik/ders-olasilik.json","icerik/ders-uslu.json","icerik/dersler.json","icerik/sinav-yapisi.json"]),F=window.fetch;window.fetch=(u,a)=>F(typeof u==='string'&&/^(icerik|video)\//.test(u)&&!Y.has(u)?'../../../'+u:u,a);
