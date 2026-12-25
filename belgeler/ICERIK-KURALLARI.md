@@ -65,7 +65,7 @@ Okuma parçaları senin yazdığın özgün metinler olsun: basamak 1-2'de 20-60
 - Matematik: 12 sorunun en az 9'u ŞEKİLLİ. Katlama, kesme, birleştirme, iki aşamalı şekil (Şekil I / Şekil II), kapı-araç-düzenek, tablo, grafik, sayı doğrulu şık. Metin 50-110 kelime. Birkaç soru kısa ve temiz olsun, hepsi maraton olmasın.
 - Türkçe: metin 40-130 kelime arasında DEĞİŞSİN (sınavda orta değer 50-60). Her konuda en az 3 soruda şıklar uzun olsun: her şık 25-55 kelimelik ayrı bir paragraf/cümle öbeği. Uygun konularda (gorsel, mantik, yapi, cumle) düzenek/yönerge okuma, tabloyu ya da grafiği metne eşleme, `sikSekil` ile tablo/şekil şıkkı.
 - Dolgu cümleyle uzatma: metindeki her cümle sorunun işine yarasın ya da gerçekçi çeldirici olsun.
-Kaynak kuralı aynı: hiçbir gerçek sınav ya da yayınevi sorusunu, kurgusunu, düzeneğini kopyalama ya da uyarlama. Yelken camadanı, silindirli kilit, tahterevalli, lunapark boy sınırı, gözleme, sunum tabağı, toryum, imalathane mumu, yumurta kolisi, robot halkası gibi çıkmış kurgular YASAK.
+Kaynak kuralı aynı: hiçbir gerçek sınav ya da yayınevi sorusunu, kurgusunu, düzeneğini kopyalama ya da uyarlama. Yelken camadanı, silindirli kilit, tahterevalli, lunapark boy sınırı, gözleme, sunum tabağı, toryum, imalathane mumu, yumurta kolisi, robot halkası, fotokopi toneri, çamura batan traktör, çaydan yapılan ayıraç, sıcak su torbası, afişte biten mürekkep, şarjı biten oyuncak tren, tarlada başak sayma, ışık renkleri ve alg deneyi gibi çıkmış kurgular YASAK.
 Konunun mevcut 27 sorusunu önce oku; aynı kurguyu tekrarlama.
 
 ## Baştan anlat: `icerik/anlat-<id>.json` (konular.json'da 4. değer 1 olur)
@@ -92,3 +92,16 @@ Dört gözlü incelemeden çıkan kurallar:
 - Sınav: çizgi hedef puana göre %50-85. Geçilmezse yeni konu açılmaz; takılınan konular 3. basamaktan, yanlış sorular tuzak defterinden geri gelir; en erken 2 gün sonra tekrar sınavı olur.
 - Kapı sınavı yalnız bitirilmiş konulardan sorar. Konu anlatımı hiçbir zaman kilitlenmez.
 - Dil: sonuç açık söylenir (“geçemedin”, kaç doğru, kaç gerekli, şimdi ne yapılacak). Kişiye değil işe konuşulur.
+
+## Deneme dosyası: `icerik/deneme-NN.json` (sürüm 1.4)
+Sınavın yapısı `icerik/sinav-yapisi.json` dosyasındadır: oturumlar, ders sırası, soru sayısı, süre. Soru soru tip ve şekil hedefi `DENEME-PLANI.md`'dedir.
+```json
+{"id":"deneme-01", "ad":"1. deneme",
+ "ders":{"turkce":[ {"id":"deneme-01-turkce-01", "konu":"sozcuk", "tip":["olumsuz"], "...":"havuz sorusuyla aynı alanlar"} ], "inkilap":[]}}
+```
+- Alanlar havuz sorusuyla aynıdır (`metin`, `kok`, `sekil`, `sik`, `sikSekil`, `dogru`, `tuzak`, `ipucu`, `cozum`, `sure`, matematikte `kontrol`); `rol` yazılmaz, `basamak` 3 ya da 4, `konu` konular.json'daki id. İpucu ve çözüm sınavda görünmez, tuzak defterinde kullanılır.
+- `tip` isteğe bağlı: `"onculu"` (I, II, III), `"olumsuz"` (olumsuz kök). Denetim plandaki sayılarla karşılaştırır.
+- Hepsi 4 şıklı. Şıklar denemede **karışmaz**: dosyadaki sıra kitapçıktaki A, B, C, D sırasıdır. Ders içinde aynı harf art arda en çok 2 kez doğru olur, harfler dengeli dağılır.
+- Deneme soruları günlük çalışmada çıkmaz. Yalnız çözüldükten sonra, yanlış ya da boşsa tuzak defterine girer.
+- Havuzdaki bir soruya benzeyen soru giremez (`araclar/denetle.mjs` karşılaştırır).
+- Dosya eksikken yayına girmez. Öğrencinin görmesi için id'si `sinav-yapisi.json` içindeki `denemeler` listesine yazılır; o anda altı dersin de sayısı tam olmalıdır.
