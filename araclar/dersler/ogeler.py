@@ -40,7 +40,7 @@ s.a('Hangi ağaç olduğunu anlatan sözlerin hepsi öznenin içindedir. Beş s�
 s.soru('“Köyün küçük okulu yeniden açıldı.” cümlesinin öznesi hangisidir?',['okulu','Köyün','Köyün küçük okulu'],2,['Öbek bölünmüş. Hangi okul? Köyün küçük okulu.','“Köyün” tek başına açılmadı; okulu anlatıyor.'],'Evet: açılan ne? Üç sözcük birlikte tek özne.')
 s.a('Yüklemi ayır: açıldı. Açılan ne diye sor.',yaz('a',18,45,'Köyün küçük okulu',27,'mavi'),yaz('b',200,45,'yeniden',27),yaz('c',18,80,'açıldı.',27,'kirmizi'))
 s.a('“Okulu açıldı” desen eksik kalır. Kimin okulu, nasıl okul?',yaz('e',18,130,'kimin? köyün   nasıl? küçük',24,'turuncu'))
-s.a('Bu soruların cevabı da öznenin içinde kalır. Hepsini birlikte al.',dik('k',10,28,180,34,8,r='mavi'),yaz('f',18,190,'hepsi tek öge',28,'yesil'))
+s.a('Bu soruların cevabı da öznenin içinde kalır. Hepsini birlikte al.',dik('k',10,28,194,34,8,r='mavi'),yaz('f',18,190,'hepsi tek öge',28,'yesil'))
 s.soru2('“Annemin ördüğü mavi atkı kayboldu.” cümlesinin öznesi hangisidir?',['Annemin ördüğü mavi atkı','mavi atkı','Annemin'],0,['Hangi mavi atkı? “Annemin ördüğü” de öbeğin içinde.','Kaybolan annem değil, atkı.'],'Evet: kaybolan ne? Dört sözcük tek özne.')
 
 s=d.sahne('Aklında kalsın')

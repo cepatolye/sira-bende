@@ -105,3 +105,18 @@ Sınavın yapısı `icerik/sinav-yapisi.json` dosyasındadır: oturumlar, ders s
 - Deneme soruları günlük çalışmada çıkmaz. Yalnız çözüldükten sonra, yanlış ya da boşsa tuzak defterine girer.
 - Havuzdaki bir soruya benzeyen soru giremez (`araclar/denetle.mjs` karşılaştırır).
 - Dosya eksikken yayına girmez. Öğrencinin görmesi için id'si `sinav-yapisi.json` içindeki `denemeler` listesine yazılır; o anda altı dersin de sayısı tam olmalıdır.
+
+## Oynatılan ders: `icerik/ders-<konu>.json` (sürüm 1.8)
+`araclar/dersler/<konu>.py` ile yazılır, `node araclar/ders-liste.mjs` listeyi çıkarır. Tuval 320 × 230 birim kareli defterdir.
+```json
+{"konu":"uslu", "ad":"Üslü sayıların kuralları",
+ "sahne":[{"baslik":"Üs neyi sayar?",
+   "adim":[{"de":"altyazı", "oku":"sembolsüz okunuş", "yap":[["yaz","a",30,40,"2^{3}",{"b":32,"r":"mavi","h":"orta"}], ["vurgula","a","cember"]]}],
+   "soru":{"kok":"", "sik":["","",""], "dogru":0, "neden":[null,"",""], "evet":""},
+   "yine":[], "soru2":{}}]}
+```
+- İşler: `yaz` (id, x, y, metin, ayar), `ciz` (id, şekil, ayar; şekil `daire`, `dik`, `cizgi`, `ok`, `dilim` ya da yol), `vurgula` (altı çizgi ya da `cember`), `soluklastir`, `canlandir`, `tasi`, `renklendir`, `sil`, `temizle`. Birden çok parça boşlukla ayrılır.
+- Altyazı en çok 26 kelime, kısa cümle. İçinde işaret (√, ×, üs) varsa `oku` zorunludur; telefon işaretleri doğru okumaz.
+- Soruya kadar 45-110 saniye geçer; ders 3-5 dakikadır, en az 2 soru sorar. Soru 3 şıklıdır, her yanlış şıkkın nedeni yazılır.
+- `yine`, aynı şeyi tekrar etmez: başka bir örnek ya da başka bir bakışla anlatır; `soru2` aynı bilgiyi başka sayıyla yoklar.
+- Ezber cümlesi değil neden anlatılır; en sık yapılan hata adıyla söylenir. Denetim `js/ders.js` içindeki `dersDenet`tir.

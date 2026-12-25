@@ -3,7 +3,7 @@
 Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gönderilir. 25 Aralık 2026'da proje sahibi 4-8. aşamaların durmadan art arda bitirilmesini istedi.
 Önce oku: `README.md`, `belgeler/ANAYASA.md`, `belgeler/ICERIK-KURALLARI.md`, `belgeler/DENEME-PLANI.md`, `js/`.
 
-**Şu an:** 4. aşama bitti (sürüm 1.7, 25 Aralık 2026). Soru defterim ve hata bildirimi yayında. Sıradaki: **5. aşama, ders oynatıcısı ve ilk 6 ders.**
+**Şu an:** 5. aşama bitti (sürüm 1.8, 25 Aralık 2026). Ders oynatıcısı ve ilk 6 ders yayında. Sıradaki: **6. aşama, arayüz ve ek işlevler.** Kemal 25 Aralık'ta kalan aşamaların onay beklemeden, arka arkaya bitirilmesini istedi.
 
 ## Aşamalar
 
@@ -87,9 +87,16 @@ Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gö
 - Yedek yüklenince bu telefondaki öbür fotoğraflar silinmez; yalnız “Defterimi sil” depoyu boşaltır.
 - Hata bildirimi beş hazır seçenek ve isteğe bağlı bir cümledir; soru kimliği ve sürümle paylaş menüsüne gider. Deneme sonucundaki her sorunun altında da vardır.
 
+**5. aşama**
+- Ders bir veri dosyasıdır (`icerik/ders-<konu>.json`), `araclar/dersler/<konu>.py` ile yazılır, `node araclar/ders-liste.mjs` listeyi çıkarır. Yeni ders için uygulama koduna dokunulmaz.
+- Üç hâl: telefonda Türkçe ses varsa okur; yoksa altyazıyla, okuma süresi kadar bekleyerek akar; “hareketi azalt” açıksa hiçbir şey canlanmaz, yazı ve şekil doğrudan gelir. Üçü de gerçek tarayıcıda baştan sona oynatıldı (ses, sahte sesle denendi; gerçek telefon sesi denenmedi).
+- Soru yanlışsa bölüm başka bir yoldan anlatılır, sonra ikinci bir soru gelir. İkincisi de yanlışsa doğrusu söylenir ve ders sürer; kimse derste takılı kalmaz.
+- Ders izlemek konuyu bitmiş saydırmaz; yalnız günün dakikasına yazılır. Yarım bırakılan ders kaldığı bölümden sürer.
+- Ses süresi güvenilmezdir (bazı telefonlar “bitti” demez): okuma süresinin 2,4 katı dolunca ders kendi ilerler.
+
 ## Sonraki aşamalar için notlar
 - **8 (2. deneme soruları):** Özgün yazılır; gerçek sınavdan ya da yayınevinden soru, kurgu, sayı, şekil alınmaz (yasak kurgu listesi içerik kurallarında). Sayısal cevaplar kodla hesaplanır, öbürleri cevap anahtarı görülmeden ikinci kez çözülür; uyuşmayan soru düzeltilir ya da atılır. Şekiller görüntü olarak açılıp ölçüsüne bakılır. Zorluk hedefi planda.
-- **5 ve 7 (ders oynatıcısı):** `anlat-*.json` üstüne; telefonun kendi Türkçe sesi, altyazı hep açık, `oku` alanı, 60-90 saniyede bir soru, `prefers-reduced-motion`. Animasyon veri olarak tanımlanır (`yaz`, `ciz`, `vurgula`, `soluklastir`, `tasi`, `renklendir`).
+- **7 (kalan dersler):** 12 ders aynı yolla yazılır (`araclar/dersler/`), `araclar/ders-bak.html` ile bütün tuvallerine bakılır, `araclar/oynat-ders.html` ile oynatılır. 3 dikey MP4 aynı veriden üretilir; pakete girmez, dokununca ve boyutu söylenerek açılır.
 - **6 (arayüz):** Defter kimliği korunur; renk, boşluk, köşe değişken olur; ders renkleri ve simgeleri; yazı tipleri önden yüklenir; ana ekran “bugün ne yapacağım?” sorusuna cevap verir; bozulan seri yok. Dokunma alanı en az 44 px, karşıtlık WCAG AA.
 - **Her aşamada:** hiçbir soru ve anlatım silinmez; önce ve sonra sayılır. Uygulamada başka uygulamanın adı geçmez.
 
@@ -102,8 +109,11 @@ Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gö
 | 1.5 | 397 | 59 | 1881 + 50 deneme | 55 (motor değişmedi, oynatma çalıştırılmadı) | 9,53 MB |
 | 1.6 | 397 | 59 | 1881 + 90 deneme | 60, gerçek tarayıcıda 90 soruluk oynatma | 9,67 MB |
 | 1.7 | 397 | 59 | 1881 + 90 deneme | 66, gerçek tarayıcıda 21 adımlık soru defteri oynatması | 9,70 MB |
+| 1.8 | 397 | 59 | 1881 + 90 deneme | 70, gerçek tarayıcıda 6 dersin üç hâliyle oynatılması | 9,79 MB |
 
 ## Sürüm notları
+**1.8 (25 Aralık 2026):** Ders izle geldi: defter kendi yazar, kendi çizer, telefon Türkçe okur, altyazı hep açıktır; arada durup sorar, bilemezsen başka türlü anlatır. İlk 6 ders: üslü sayıların kuralları, karekökü sadeleştirmek, olasılık, ana düşünce, fiilimsiler, cümlenin ögeleri. İnternetsiz çalışır.
+
 **1.7 (25 Aralık 2026):** Soru defterim geldi: takıldığın soruyu fotoğrafla ya da yaz, 1, 3 ve 7 gün sonra yeniden dene, konusunun anlatımına ve 5 benzer soruya tek dokunuşla geç, istersen soruyu ve notunu tek görsel olarak birine gönder. Bitirdiğin konudan kendi sorunu yazabilirsin. Yedek fotoğraflı ya da fotoğrafsız alınır. “Bu soruda hata var” hazır seçeneklerle paylaş menüsünü açar.
 
 **1.6 (25 Aralık 2026):** 1. deneme açıldı: 90 özgün soru, iki oturum, gerçek sınavdaki sıra ve süre. Sayısal oturumun 40 sorusu ve 30 şekli yazıldı. Deneme kâğıtta da çözülebilir: A4 kitapçık yazdırılır, cevaplar “Optik formu doldur”dan işlenir, sonuç ekranda çözülmüş gibi çıkar.

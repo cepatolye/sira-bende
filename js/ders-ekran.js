@@ -10,7 +10,7 @@ export function tuvalKur(el,boy=X.BOY){el.innerHTML=`<div class="tuval" style="a
   const kap=el.firstChild,[alt,ust]=kap.querySelectorAll('svg'),yz=kap.querySelector('.tyazi'),v=new Map(),olc=()=>kap.style.setProperty('--o',kap.clientWidth/X.EN+'px');olc();const g=new ResizeObserver(olc);g.observe(kap);
   const kutu=o=>{if(o.tur==='ciz'){const b=o.el.getBBox();return [b.x+o.x,b.y+o.y,b.width,b.height]}const r=o.el.firstChild.getBoundingClientRect(),k=kap.getBoundingClientRect(),s=X.EN/k.width;return [(r.left-k.left)*s,(r.top-k.top)*s,r.width*s,r.height*s]};
   // Elle çizilmiş gibi duran altı çizgi ya da çember
-  const vurgu=(o,tip)=>{const [x,y,w,h]=kutu(o),p=document.createElementNS(NS,'path');p.setAttribute('d',tip==='cember'?`M${x+w*.15} ${y-3}C${x+w*.7} ${y-9} ${x+w+11} ${y+h*.1} ${x+w+8} ${y+h*.6}C${x+w+4} ${y+h+9} ${x+w*.2} ${y+h+9} ${x-6} ${y+h*.7}C${x-12} ${y+h*.2} ${x+w*.1} ${y-7} ${x+w*.45} ${y-6}`:`M${x-2} ${y+h+1}C${x+w*.3} ${y+h+4} ${x+w*.6} ${y+h-1} ${x+w+3} ${y+h+2}`);p.setAttribute('pathLength',1);p.setAttribute('class','tvurgu');ust.append(p);(o.ek??=[]).push(p);return p};
+  const vurgu=(o,tip)=>{const [x,y,w,h]=kutu(o),p=document.createElementNS(NS,'path');p.setAttribute('d',tip==='cember'?`M${x+w*.15} ${y-3}C${x+w*.7} ${y-9} ${x+w+17} ${y+h*.1} ${x+w+12} ${y+h*.6}C${x+w+6} ${y+h+9} ${x+w*.2} ${y+h+9} ${x-6} ${y+h*.7}C${x-12} ${y+h*.2} ${x+w*.1} ${y-7} ${x+w*.45} ${y-6}`:`M${x-2} ${y+h+1}C${x+w*.3} ${y+h+4} ${x+w*.6} ${y+h-1} ${x+w+3} ${y+h+2}`);p.setAttribute('pathLength',1);p.setAttribute('class','tvurgu');ust.append(p);(o.ek??=[]).push(p);return p};
   const canlandir=(p,s,t)=>{p.classList.add('ciziliyor');p.style.setProperty('--s',s+'s');p.style.setProperty('--t',t+'s')};
   const yerles=o=>{o.el.style.translate=o.tur==='ciz'?`${o.x}px ${o.y}px`:`calc(${o.x}*var(--o)) calc(${o.y}*var(--o))`;(o.ek||[]).forEach(e=>e.style.translate=`${o.x-(e.bx||0)}px ${o.y-(e.by||0)}px`)};
   // is: tek iş. t: başlama gecikmesi, h: hız, can: canlandırılsın mı
@@ -51,7 +51,7 @@ export default function dersEkran(u){
     $('#kses').onclick=()=>{if(!P.ses)return;P.sesli=!P.sesli;D().ayar.dersSes=P.sesli;yaz();sesYaz();if(P.oynuyor)oynatAdim(false)};
     const ben=P;sesBul().then(s=>{if(P!==ben)return;P.ses=s;sesYaz()})};
   const hizYaz=()=>{const e=$('#khz');e.textContent=String(P.hiz).replace('.',',')+'×';e.setAttribute('aria-label',`Hız ${String(P.hiz).replace('.',',')}. Değiştirmek için dokun.`)};
-  const sesYaz=()=>{const e=$('#kses');if(!e)return;e.disabled=!P.ses;e.innerHTML=P.ses===undefined?'Ses aranıyor…':!P.ses?`${sim('sessiz')}Bu telefonda Türkçe ses yok, altyazıyla oynar`:P.sesli?`${sim('ses')}Ses açık`:`${sim('sessiz')}Ses kapalı`;if(P.ses)e.setAttribute('aria-pressed',P.sesli)};
+  const sesYaz=()=>{const e=$('#kses');if(!e)return;e.disabled=!P.ses;e.innerHTML=P.ses===undefined?'Ses aranıyor…':!P.ses?`${sim('sessiz')}Türkçe ses yok, altyazıyla oynar`:P.sesli?`${sim('ses')}Ses açık`:`${sim('sessiz')}Ses kapalı`;if(P.ses)e.setAttribute('aria-pressed',P.sesli)};
   const sahne=()=>P.L.sahne[P.i],adimlar=()=>P.yine?sahne().yine:sahne().adim;
   const cubuk=()=>{const c=$('#ic');if(!c)return;c.innerHTML=P.L.sahne.map((s,k)=>`<i data-k="${k}" style="flex:${P.top[k]}"><b></b>${s.soru?'<u></u>':''}</i>`).join('');
     const yer=x=>{const r=c.getBoundingClientRect(),o=Math.max(0,Math.min(.999,(x-r.left)/r.width))*P.top.reduce((a,b)=>a+b,0);let t=0;for(let k=0;k<P.top.length;k++){if(o<t+P.top[k])return [k,Math.floor(o-t)];t+=P.top[k]}return [0,0]};
