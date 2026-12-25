@@ -24,7 +24,8 @@ const dene=async(ad,f)=>{hatalar.length=0;await f();assert.deepEqual(hatalar,[],
 const kayit=(x={})=>({...bos(),basla:BAS-9*GUN,ad:'Deneme',dakika:20,...x});
 const suan=o=>{const y=D(o).denemeYarim;return {y,o:y.ot[y.o],i:y.i,q:y.ot[y.o].q[y.i]}};
 // Ekrandaki soruyu istenen sonuçla geçer: d doğru, y yanlış, b boş
-async function yanitla(k,o=true,bul=id=>GQ.get(id)){const {q}=suan(o),s=bul(q[0]);if(k!=='b')await bas(`.sik[data-i="${k==='d'?s.dogru:(s.dogru+1)%4}"]>button`)}
+let resimli=0;
+async function yanitla(k,o=true,bul=id=>GQ.get(id)){const {q}=suan(o),s=bul(q[0]);if(s.sikSekil){resimli++;assert.equal($$('.sik[data-i] svg').length,4,'resimli şıklar')}if(k!=='b')await bas(`.sik[data-i="${k==='d'?s.dogru:(s.dogru+1)%4}"]>button`)}
 
 await dene('yayında geçici deneme görünmez',async()=>{await ac({kayit:kayit({hedef:{sinav:'lgs',puan:450}})});for(const h of ['bugun','denemeler','defter','prova','konular','hedef','yol','ayar','tam/deneme-00','sonuc/1','sinav']){await git(h);assert.doesNotMatch(document.body.textContent,/Geçici|Tam deneme|önizleme/i,h)}
   await git('tam/deneme-00');assert.equal(location.hash,'#/denemeler');assert.match(metin(),/Ders denemesi/);assert.ok(!istek.some(u=>/deneme-0|gecici/.test(u)));assert.deepEqual(YAPI.denemeler,[])});
@@ -82,4 +83,4 @@ await dene('karışık 10 soru turu eskisi gibi çalışır, yarım kalırsa dö
 await dene('günlük akış bozulmadı: ilk açılış, yoklama, karalama, sesli oku, hata bildir, basamak',async()=>{dom.window.localStorage.clear();await ac({hash:'#/bugun'});dom.window.HTMLCanvasElement.prototype.getContext=()=>({scale(){},clearRect(){}});let soz='';globalThis.SpeechSynthesisUtterance=function(t){this.t=t};dom.window.speechSynthesis=globalThis.speechSynthesis={speaking:false,cancel(){},getVoices:()=>[],speak(u){soz=u.t}};
   assert.match(metin(),/Sırada sen varsın/);for(let i=0;i<6;i++)await bas('#hi');assert.ok($('.anakart'));await bas('[data-e=basla]');await bas('#ana .dg');assert.ok($('.siklar')||$('#cevap'));await bas('#kr');assert.ok($('canvas'));await bas('#kr');assert.ok(!$('canvas'));await bas('#ok');assert.ok(soz.length>5);await bas('[data-e^=hataBildir]');assert.match($('#posta').href,/^mailto:/);await bas('#bilme');await bas('#bilme');assert.match(metin(),/Yerini bulduk/);
   const id=Object.keys(D().konu)[0],d=D();d.konu[id].adim=3;delete d.konu[id].anlat;d.yarim=null;delete dom.window.speechSynthesis;await ac({hash:'#/konu/'+id,kayit:d});await bas(`[data-e="adim:${id}:b1"]`);assert.ok($('#ip'));await bas('#ip');assert.equal($$('.ipucu').length,1);await bas('#bilme');assert.match(metin(),/Birlikte çözelim/);await bas('#dev')});
-saatler.forEach(clearInterval);console.error=asilErr;console.log('Deneme baştan sona temiz oynandı');process.exit(0);
+assert.ok(resimli>0,'resimli şık hiç çıkmadı');saatler.forEach(clearInterval);console.error=asilErr;console.log('Deneme baştan sona temiz oynandı');process.exit(0);

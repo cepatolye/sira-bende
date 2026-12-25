@@ -66,7 +66,7 @@ Yeni oturum buradan devam eder. Her çalışmada **tek aşama** yapılır, bitir
 | Sürüm | Kart | Konu | Havuz sorusu | Test | Çevrimdışı paket |
 |---|---|---|---|---|---|
 | 1.3 | 397 | 59 | 1881 | 37 | 9,39 MB |
-| 1.4 | 397 | 59 | 1881 | 54 + 14 oynatma | 9,43 MB |
+| 1.4 | 397 | 59 | 1881 | 55 + 14 oynatma | 9,43 MB |
 
 ## Sürüm notları
 **1.4 (25 Aralık 2026):** Ders denemesi yenilendi: gerçek saatle işleyen süre, süreyi gizleme, son 10 ve son 1 dakika uyarısı, “sonra bak”, soru ızgarası, optik form, konu seçme. Sonuçta net tablosu, hedefe uzaklık, konu haritası, süre dökümü, yanlışlardan deneme, konudan tekrar sına, net çizgisi. İki oturumlu tam denemenin motoru hazır; soruları gelene kadar görünmez.
