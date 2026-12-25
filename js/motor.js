@@ -4,7 +4,7 @@ import {denemeOnar} from './deneme.js';
 export const GUN=864e5;
 export const gunNo=t=>{const d=new Date(t);return Math.floor((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()))/GUN)};
 export const gunAd=t=>{const d=new Date(t);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
-export const bos=()=>({v:1,ad:'',ilgi:'',neden:'',dakika:10,yazili:false,basla:0,islenen:{},konu:{},aktif:'',gunler:{},gordum:{},hafta:[],tuzak:[],deneme:[],hedef:{sinav:'lgs',puan:0},sinavlar:[],sinavYarim:null,denemeYarim:null,sonuclar:[],gorulen:{},yarim:null,ayar:{tema:'',ses:false,yazi:1,gunGizle:false,sureGizli:false}});
+export const bos=()=>({v:1,ad:'',ilgi:'',neden:'',dakika:10,yazili:false,basla:0,islenen:{},konu:{},aktif:'',gunler:{},gordum:{},hafta:[],tuzak:[],deneme:[],hedef:{sinav:'lgs',puan:0},sinavlar:[],sinavYarim:null,denemeYarim:null,optik:{},sonuclar:[],gorulen:{},yarim:null,ayar:{tema:'',ses:false,yazi:1,gunGizle:false,sureGizli:false}});
 // Bir konunun yolu. Süreler dakika.
 export const ADIMLAR=[
  {id:'yoklama',ad:'Yoklama',alt:'Nerede olduğunu görelim',dk:5},

@@ -13,8 +13,10 @@ let hash=s,tikla=[];
 if(['soru','izgara','kontrol','cikis'].includes(s)){const bas=t-gecen*DK,y=S.tamKur(G,YAPI,false,bas);if(p.get('o')==='1'){S.oturumBitir(y,bas+1);S.oturumBasla(y,bas)}doldur(y,.5,[y.o]);y.i=i;d.denemeYarim=y;hash='sinav';tikla={izgara:['[data-e=dIzgara]'],kontrol:['[data-e=dIzgara]','#kon'],cikis:['[data-e=dCik]']}[s]||[]}
 else if(s==='mola'||s==='bugun'){const y=S.tamKur(G,YAPI,false,t-60*DK);doldur(y,.5,[0]);S.oturumBitir(y,t-DK);d.denemeYarim=y;hash=s==='mola'?'sinav':'bugun'}
 else if(s==='sonuc'||s==='defter'){const r=S.sonucKaydet(d,bitmis(t-180*DK,+(p.get('oran')||.55)));for(const x of S.yanlislar(r))d.tuzak.push({q:x.id,konu:x.konu,t,sonra:t+GUN,kez:1,ok:0,bitti:0,secilen:null,sebep:''});if(s==='sonuc')hash='sonuc/'+r.t}
-else if(s==='tam')hash='tam/'+G.id;
+else if(s==='tam'||s==='kitapcik')hash=s+'/'+G.id;
+else if(s==='optik'){const f=S.optikKur(G,YAPI,t);f.c[0]=f.c[0].map((_,j)=>j%9===4?null:j%4);if(p.get('o')==='1')f.c[1]=f.c[1].map((_,j)=>j%4);d.optik[G.id]=f;hash='optik/'+G.id;if(p.get('ders'))tikla=[`#oders [data-d=${p.get('ders')}]`];if(p.get('sor'))tikla.push('#obit,#ola')}
 localStorage.setItem('sira-bende-onizleme',JSON.stringify(d));
 const bekle=ms=>new Promise(r=>setTimeout(r,ms));
 for(const w of (p.get('w')||'360,414').split(',')){const f=document.createElement('iframe');f.style.width=w+'px';f.style.height=(p.get('h')||800)+'px';f.title=w;f.src='../?onizleme#/'+hash;document.body.append(f);
-  f.onload=async()=>{for(const k of tikla)for(let n=0;n<60;n++){await bekle(100);const e=f.contentDocument.querySelector(k);if(e){e.click();break}}const y=+(p.get('y')||0);if(y){await bekle(900);f.contentWindow.scrollTo(0,y)}}}
+  f.onload=async()=>{for(const k of tikla)for(let n=0;n<60;n++){await bekle(100);const e=f.contentDocument.querySelector(k);if(e){e.click();break}}if(p.get('baski'))for(const c of [...f.contentDocument.styleSheets])for(const r of [...c.cssRules])if(r.media?.mediaText==='print')for(const x of r.cssRules)c.insertRule(x.cssText,c.cssRules.length);
+    const y=+(p.get('y')||0);if(y){await bekle(900);f.contentWindow.scrollTo(0,y)}}}

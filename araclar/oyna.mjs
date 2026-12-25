@@ -27,8 +27,8 @@ const suan=o=>{const y=D(o).denemeYarim;return {y,o:y.ot[y.o],i:y.i,q:y.ot[y.o].
 let resimli=0;
 async function yanitla(k,o=true,bul=id=>GQ.get(id)){const {q}=suan(o),s=bul(q[0]);if(s.sikSekil){resimli++;assert.equal($$('.sik[data-i] svg').length,4,'resimli şıklar')}if(k!=='b')await bas(`.sik[data-i="${k==='d'?s.dogru:(s.dogru+1)%4}"]>button`)}
 
-await dene('yayında geçici deneme görünmez',async()=>{await ac({kayit:kayit({hedef:{sinav:'lgs',puan:450}})});for(const h of ['bugun','denemeler','defter','prova','konular','hedef','yol','ayar','tam/deneme-00','sonuc/1','sinav']){await git(h);assert.doesNotMatch(document.body.textContent,/Geçici|Tam deneme|önizleme/i,h)}
-  await git('tam/deneme-00');assert.equal(location.hash,'#/denemeler');assert.match(metin(),/Ders denemesi/);assert.ok(!istek.some(u=>/deneme-0|gecici/.test(u)));assert.deepEqual(YAPI.denemeler,[])});
+await dene('yayında geçici deneme görünmez',async()=>{await ac({kayit:kayit({hedef:{sinav:'lgs',puan:450}})});for(const h of ['bugun','denemeler','defter','prova','konular','hedef','yol','ayar','tam/deneme-00','sonuc/1','sinav']){await git(h);assert.doesNotMatch(document.body.textContent,/Geçici|önizleme/i,h)}
+  await git('tam/deneme-00');assert.equal(location.hash,'#/denemeler');assert.match(metin(),/Ders denemesi/);assert.ok(!istek.some(u=>/deneme-00|gecici/.test(u)));assert.ok(!YAPI.denemeler.includes('deneme-00'))});
 
 await dene('ders denemesi: 20 soru, harfler dengeli, ipucu yok, sonuç ve tuzak',async()=>{await git('denemeler');await bas('#dders [data-d="fen"]');assert.match(metin(),/20 soru, 30 dakika/);await bas('#dbas');assert.equal(location.hash,'#/sinav');
   let {o}=suan(false);assert.equal(o.q.length,20);assert.equal(o.dk,30);assert.equal(new Set(o.q.map(x=>x[0])).size,20);assert.ok(o.q.every(x=>x[2]==='fen'));for(let i=1;i<20;i++)assert.notEqual(o.q[i][1],o.q[i-1][1],'aynı konu art arda');

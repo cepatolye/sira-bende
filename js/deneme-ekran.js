@@ -16,7 +16,7 @@ export default function denemeEkran(u){
   let hD='matematik',hK=new Set();
   E.denemeler=async()=>{const L=await Promise.all((Y().denemeler||[]).map(id=>denemeAl(id).catch(()=>null))),d=D();
     const konular=()=>u.konular().filter(k=>k.ders===hD);
-    koy(`<h1>Deneme</h1>${yarimKutu()}
+    koy(`<h1>Deneme</h1>${yarimKutu()}${u.optikKutu(L)}
     ${L.some(Boolean)?`<section class="yigin"><h2>Tam deneme</h2><p>Altı ders, iki oturum. Sıra, soru sayısı ve süre gerçek sınavdaki gibi.</p>${L.filter(Boolean).map(x=>`<a class="konu" href="#/tam/${x.id}"><span></span><span><b>${K(x.ad)}</b><small>${d.gorulen[x.id]?'Çözdün. Yeniden çözersen “tekrar” sayılır.':'90 soru, 75 + 80 dakika'}</small></span><span aria-hidden="true">›</span></a>`).join('')}</section>`:''}
     <section class="yigin"><h2>Ders denemesi</h2><p>Tek ders, sınavdaki soru sayısı ve süreyle. İpucu yok, sonuç en sonda.</p>
     <div class="cipler" id="dders">${Object.keys(Y().dersDk).map(x=>`<button class="cip" data-d="${x}" aria-pressed="${hD===x}">${DERS[x]}</button>`).join('')}</div>
@@ -43,7 +43,8 @@ export default function denemeEkran(u){
     ${Y().oturum.map((o,i)=>`<section class="kutu yigin"><h2>${i+1}. oturum: ${K(o.ad)}, ${o.dk} dakika</h2><ul class="duz">${o.ders.map(([,a,n])=>`<li>${K(a)}: ${n} soru</li>`).join('')}</ul></section>`).join('')}
     <ul class="duz"><li>Arada mola var. İkinci oturumun süresi sen başlatınca işler.</li><li>Biten oturuma geri dönülmez.</li><li>Süre gerçek saatle işler; uygulamayı kapatsan da durmaz.</li><li>Sonucu iki oturum bitince görürsün.</li></ul>
     ${g?`<p class="ipucu">Bu denemeyi ${tarih(g)} günü gördün. Sonucun “tekrar” diye yazılır, gelişim grafiğine girmez.</p>`:'<p>Önünde kesintisiz 75 dakika var mı? Kâğıdını, kalemini al, telefonu sessize çek.</p>'}
-    <p class="hata" id="uyari" role="alert"></p><div class="sira"><button class="dg" id="tb">1. oturumu başlat</button>${bag('Şimdi değil','denemeler','iki')}</div>`);
+    <p class="hata" id="uyari" role="alert"></p><div class="sira"><button class="dg" id="tb">1. oturumu başlat</button>${bag('Şimdi değil','denemeler','iki')}</div>
+    <section class="kutu yigin"><h2>Kâğıtta da çözebilirsin</h2><p>Kitapçığı yazdır, süreni tutarak çöz, sonra cevaplarını buraya işle. Sonuç ekranda çözmüşsün gibi çıkar.</p><div class="sira">${bag('Kitapçığı yazdır','kitapcik/'+id,'iki')}${bag('Optik formu doldur','optik/'+id,'iki')}</div></section>`);
     $('#tb').onclick=()=>{if(mesgul())return;D().denemeYarim=S.tamKur(x,Y(),!!g,simdi());yaz();git('sinav')}};
   // Yanlış ve boşlardan yeni deneme: dersler yine karışmaz, süre soru başına hedefle aynıdır.
   const YANLIS_EN=20;
@@ -103,11 +104,13 @@ export default function denemeEkran(u){
   addEventListener('pagehide',()=>{if(R){olc();yaz()}});document.addEventListener('visibilitychange',()=>{if(!R)return;if(document.hidden){olc();yaz();R.gizli=R.acik?.i;R.acik=null}else{if(R.gizli!=null&&$('#im'))R.acik={i:R.gizli,t:simdi()};R.gizli=null;tik()}});
 
   /* ---------- bitiş: kayıt ---------- */
-  async function bitir(){const d=D(),y=d.denemeYarim,m=new Map();for(const o of y.ot)for(const [id,k] of o.q)if(!m.has(id))m.set(id,await soruBul(id,k));if(d.denemeYarim!==y)return;
-    const r=S.sonucYap(y,id=>m.get(id));d.denemeYarim=null;if(!r.s.length){yaz();return git('denemeler')}
+  // Ekranda biten deneme de kâğıttan işlenen de buradan geçer: aynı cevap aynı sonucu verir.
+  async function denemeKaydet(y,hazir){const d=D(),m=new Map();for(const o of y.ot)for(const [id,k] of o.q)if(!m.has(id))m.set(id,await soruBul(id,k));if(hazir()===false)return null;
+    const r=S.sonucYap(y,id=>m.get(id));if(!r.s.length){yaz();return null}
     if(y.kapi){const k=Z.sinavBitti(d,{ders:y.ders,tur:'sinav'},r.s.map(x=>({q:x[0],konu:x[1],dogru:!!x[4]})),simdi());if(k)r.kapi={gecti:!!k.gecti,gecer:k.gecer,dogru:k.dogru,ilk:k.ilk}}
     for(const x of r.s){const q=m.get(x[0]);u.kayitSoru(q,x[1],!!x[4],x[3],x[5],0);if(!x[4])M.tuzakEkle(d,x[0],x[1],x[3],simdi());else if(y.tur==='yanlis'){M.tuzakTekrar(d,x[0],true,simdi())}}
-    M.islendi(d,r.t,Math.max(1,Math.round(r.ot.reduce((a,o)=>a+o.sn,0)/60)));S.sonucKaydet(d,r);yaz();location.replace('#/sonuc/'+r.t)}
+    M.islendi(d,r.t,Math.max(1,Math.round(r.ot.reduce((a,o)=>a+o.sn,0)/60)));S.sonucKaydet(d,r);yaz();return r}
+  async function bitir(){const d=D(),y=d.denemeYarim;let baska=false;const r=await denemeKaydet(y,()=>{if(d.denemeYarim!==y){baska=true;return false}d.denemeYarim=null});if(baska)return;r?location.replace('#/sonuc/'+r.t):git('denemeler')}
 
   /* ---------- sonuç ---------- */
   const SIMGE={yesil:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l5 5L19 7"/></svg>',sari:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg>',kirmizi:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v9M12 18.500v.5"/></svg>'},RENKAD={yesil:'oturmuş',sari:'az kaldı',kirmizi:'çalışılacak'};
@@ -122,7 +125,7 @@ export default function denemeEkran(u){
   const sureBolum=r=>{const z=S.sureOzet(r);if(!z.ort)return '';return `<section class="yigin"><h2>Süren nereye gitti?</h2><p>Soru başına ortalama <strong>${sureAd(z.ort)}</strong>. Sınavda soru başına ${sureAd(z.hedef)} düşüyor.</p><h3>En çok zaman alan ${z.uzun.length} soru</h3><ul class="duz">${z.uzun.map(x=>`<li>${yerAd(r,x)}: ${sureAd(x.sn)}, ${x.dogru?'doğru':x.bos?'boş':'yanlış'}</li>`).join('')}</ul>${z.uzunYanlis.length?`<div class="ipucu"><p>${z.uzunYanlis.map(x=>`<strong>${yerAd(r,x)}:</strong> ${Math.round(x.sn/60)} dakika verdin, yanlış çıktı.`).join('<br>')}</p><p>Böyle soruyu ikinci tura bırak.</p></div>`:''}</section>`};
   E.sonuc=async t=>{const d=D(),r=d.sonuclar.find(x=>x.t===+t);if(!r)return git('denemeler');const l=S.dersTablo(r),yn=S.yanlislar(r).length,kl=yanlisKalan(r),tam=r.tur==='tam',kp=r.kapi,ac=kp&&!kp.gecti&&Z.acikSinav(d).find(x=>x.ders===r.ders&&x.tur==='sinav');
     const bas=kp?(kp.gecti?(kp.ilk?'Sınavı geçtin':'Bu sefer geçtin'):'Sınavı geçemedin'):r.tur==='yanlis'?`${r.s.length} yanlışından ${r.s.length-yn} tanesini çözdün`:`${r.ad}: ${ond(S.toplamNet(l))} net`;
-    koy(`<h1>${K(bas)}</h1><p class="soluk">${tarih(r.t)}${r.tekrar&&tam?' · <strong>Tekrar</strong>: soruları daha önce gördün, bu sonuç gelişim grafiğine girmez.':''}</p>
+    koy(`<h1>${K(bas)}</h1><p class="soluk">${tarih(r.t)}${r.kagit?' · Kâğıttan işlendi':''}${r.tekrar&&tam?' · <strong>Tekrar</strong>: soruları daha önce gördün, bu sonuç gelişim grafiğine girmez.':''}</p>
     ${kp?`<p>${r.s.length} sorudan ${kp.dogru} doğru yaptın. Geçme çizgisi ${kp.gecer}.${kp.gecti?' Yol açık, sıradaki konuya geçebilirsin.':''}</p>`:''}${ac?u.sinavKutu(ac,1):''}
     ${tablo(l)}${r.ot.some(o=>o.doldu)?`<p class="soluk">${tam?r.ot.filter(o=>o.doldu).map(o=>o.ad).join(' ve ')+' oturumda':'Bu denemede'} süre doldu.</p>`:''}
     ${tam?u.puanKutu(S.dersNet(r)):''}${r.tur==='yanlis'?'':hedefCumle(r)}${d.hedef.puan||r.tur==='yanlis'?'':bag('Hedef puanımı seç','hedef','iki')}
@@ -149,4 +152,4 @@ export default function denemeEkran(u){
     dBirak(){let v=$('.cikis');if(!v){v=document.createElement('div');v.className='cikis kutu yigin';ana.prepend(v);window.scrollTo(0,0)}v.innerHTML=`<p><strong>Bu denemedeki cevapların silinir, sonuç çıkmaz.</strong>${R?' Bunun yerine “Son kontrol”den bitirip çözdüklerinin sonucunu görebilirsin.':''}</p><div class="sira">${dg('Vazgeç','kal')}${dg('Evet, bırak','dSil','iki sil')}</div>`;$('.dg',v).focus()},
     dSil(){if(R){clearInterval(R.saat);R=null}S.denemeBirak(D(),simdi());yaz();git('denemeler')},
     dYanlis(t){const r=D().sonuclar.find(x=>x.t===+t);if(r)yanlisBasla(r)},dSina(k){u.provaBasla(kon(k).ders,k)}});
-  return {E,olay,dersBasla,yarimKutu}}
+  return {E,olay,dersBasla,yarimKutu,denemeKaydet}}

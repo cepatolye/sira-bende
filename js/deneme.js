@@ -40,6 +40,9 @@ export const dagit=(sorular,r=Math.random)=>{const h=harfSirasi(sorular.length,r
 export const denemeKur=({tur,kaynak='',ad,ders='',kapi=false,secmeli=false,tekrar=false,ot},t)=>{ot[0].bas=t;return {tur,kaynak,ad,ders,kapi,secmeli,tekrar,t,o:0,i:0,ot}};
 // Deneme dosyasından tam deneme: dersler yapıdaki sırayla, oturum oturum gelir.
 export const tamKur=(dosya,yapi,tekrar,t)=>denemeKur({tur:'tam',kaynak:dosya.id,ad:dosya.ad,tekrar,ot:yapi.oturum.map(o=>oturumKur({id:o.id,ad:o.ad,dk:o.dk,sorular:o.ders.flatMap(([d])=>dosya.ders[d].map(q=>({id:q.id,konu:q.konu,ders:d})))}))},t);
+// Kâğıtta çözülen deneme: cevaplar oturum oturum taslakta birikir, sonuç ekranda çözülenle aynı yoldan çıkar. Süre bilinmez, 0 yazılır.
+export const optikKur=(dosya,yapi,t)=>({t,c:yapi.oturum.map(o=>o.ders.flatMap(([d])=>dosya.ders[d].map(()=>null)))});
+export function optikTam(f,dosya,yapi,tekrar,t){const y=tamKur(dosya,yapi,tekrar,t);y.kagit=true;y.o=y.ot.length-1;y.ot.forEach((o,i)=>{o.c=[...f.c[i]];o.bas=o.son=t;o.doldu=false});return y}
 export const kalan=(o,t)=>Math.max(0,Math.min(o.dk*60,Math.ceil((o.bas+o.dk*DK-t)/1000)));
 export const durum=y=>{const o=y.ot[y.o];return o.son?'bitti':o.bas?'soru':'mola'};
 const kapat=(y,t,doldu)=>{const o=y.ot[y.o];o.son=t;o.doldu=doldu;if(y.o<y.ot.length-1){y.o++;y.i=0}};
@@ -55,7 +58,7 @@ export const sayim=o=>({n:o.q.length,dolu:o.c.filter(x=>x!=null).length,bos:o.c.
 /* ---------- sonuç ---------- */
 // bul(id) → soru. Sonuç satırı: [soru, konu, ders, cevap (null: boş), doğru mu, saniye]
 export function sonucYap(y,bul){const s=[],ot=y.ot.map(o=>{let n=0;o.q.forEach(([id,konu,ders],i)=>{const q=bul(id);if(!q)return;n++;s.push([id,konu,ders,o.c[i],o.c[i]===q.dogru?1:0,Math.round(o.sn[i])])});return {id:o.id,ad:o.ad,dk:o.dk,n,sn:Math.round((o.son-o.bas)/1000),doldu:!!o.doldu}});
-  return {t:y.ot.at(-1).son,tur:y.tur,kaynak:y.kaynak,ad:y.ad,ders:y.ders,secmeli:y.secmeli,tekrar:y.tekrar,ot,s}}
+  return {t:y.ot.at(-1).son,tur:y.tur,kaynak:y.kaynak,ad:y.ad,ders:y.ders,secmeli:y.secmeli,tekrar:y.tekrar,...(y.kagit?{kagit:true}:{}),ot,s}}
 const topla=(r,al)=>{const m=new Map();for(const x of r.s){const k=al(x);if(!m.has(k))m.set(k,{konu:x[1],ders:x[2],d:0,y:0,b:0,n:0});const z=m.get(k);z.n++;x[4]?z.d++:x[3]==null?z.b++:z.y++}return [...m.values()]};
 export const dersTablo=r=>topla(r,x=>x[2]).map(({ders,d,y,b,n})=>({ders,d,y,b,n,net:net(d,y)}));
 export const dersNet=r=>Object.fromEntries(dersTablo(r).map(x=>[x.ders,{d:x.d,y:x.y}]));
@@ -92,6 +95,7 @@ const nes=o=>!!o&&typeof o==='object'&&!Array.isArray(o),say=Number.isFinite,met
 const uclu=x=>Array.isArray(x)&&x.length===3&&x.every(met),sik=v=>v===null||[0,1,2,3].includes(v),sirali=a=>Array.isArray(a)&&a.length===4&&[...a].sort().join()==='0,1,2,3';
 const otSaglam=o=>nes(o)&&say(o.dk)&&o.dk>0&&say(o.bas)&&say(o.son)&&Array.isArray(o.q)&&o.q.length>0&&o.q.every(uclu)&&['sr','c','im','el','sn'].every(a=>Array.isArray(o[a])&&o[a].length===o.q.length)&&o.sr.every(sirali)&&o.c.every(sik)&&o.sn.every(say)&&Array.isArray(o.uy);
 export const yarimSaglam=y=>nes(y)&&['tam','ders','yanlis'].includes(y.tur)&&['kaynak','ad','ders'].every(a=>met(y[a]))&&Array.isArray(y.ot)&&y.ot.length>0&&y.ot.every(otSaglam)&&Number.isInteger(y.o)&&!!y.ot[y.o]&&y.ot[0].bas>0;
+const optikSaglam=f=>nes(f)&&say(f.t)&&Array.isArray(f.c)&&f.c.length>0&&f.c.every(c=>Array.isArray(c)&&c.every(sik));
 const sonucSaglam=r=>nes(r)&&say(r.t)&&['tam','ders','yanlis'].includes(r.tur)&&['kaynak','ad','ders'].every(a=>met(r[a]))&&Array.isArray(r.ot)&&r.ot.every(o=>nes(o)&&say(o.dk)&&say(o.n)&&say(o.sn))&&Array.isArray(r.s)&&r.s.length>0&&r.s.every(x=>Array.isArray(x)&&x.length===6&&x.slice(0,3).every(met)&&sik(x[3])&&say(x[5]))&&r.ot.reduce((a,o)=>a+o.n,0)===r.s.length;
 // 1.3'te yarım kalan "Sınav gibi" sınavı ders denemesine çevirir. Eski sınavın saati yalnız ekran açıkken işliyordu;
 // geçen süre aynen sayılır, ama en az 5 dakika kalır ki güncelleme kimsenin sınavını kapatmasın.
@@ -100,4 +104,5 @@ export function gecis(b,t){const e=b.sinavYarim;if(!e?.sinav)return b;b.sinavYar
   const o=oturumKur({id:e.ders,ad:'',dk,sr:e.sr,sorular:e.q.map(([id,konu])=>({id,konu,ders:e.ders}))});o.c=[...e.c];
   b.denemeYarim=denemeKur({tur:'ders',ad:'Ders denemesi',ders:e.ders,kapi:!!e.kapi,ot:[o]},t-(dk-kal)*DK);b.denemeYarim.i=Number.isInteger(e.i)&&e.i>=0&&e.i<n?e.i:0;return b}
 export function denemeOnar(b,t=Date.now()){if(!yarimSaglam(b.denemeYarim))b.denemeYarim=null;else{const y=b.denemeYarim;if(!(Number.isInteger(y.i)&&y.i>=0&&y.i<y.ot[y.o].q.length))y.i=0}
+  b.optik=Object.fromEntries(Object.entries(b.optik).filter(([,f])=>optikSaglam(f)));
   b.sonuclar=b.sonuclar.filter(sonucSaglam);b.gorulen=Object.fromEntries(Object.entries(b.gorulen).filter(([,v])=>say(v)));return gecis(b,t)}
