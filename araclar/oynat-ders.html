@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Ders oynatma (geliştirme)</title>
+<!-- Geliştirme aracı: ders oynatıcısını sesli (sahte sesle), sessiz ve hareketsiz hâliyle baştan sona dener. Zaman hızlandırılır.
+     Yalnız önizleme kaydını kullanır. u=on/3/: önizleme kopyasını dener (boşsa yayındaki sürüm). -->
+<style>body{margin:0;padding:12px;font:15px/1.5 sans-serif;display:flex;gap:16px;align-items:flex-start}iframe{width:390px;height:844px;border:1px solid #999;flex:none}ol{margin:0;padding-left:1.4em}.kotu{color:#b00;font-weight:700}</style></head>
+<body><iframe id="f" title="uygulama"></iframe><div><h1 id="durum">Oynuyor…</h1><ol id="liste"></ol></div><script type="module">import("./oynat-ders.mjs?"+Date.now())</script></body></html>
