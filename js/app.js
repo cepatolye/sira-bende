@@ -4,7 +4,7 @@ const AY=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos',
 const tarih=(t,g)=>{const d=new Date(t);return `${d.getDate()} ${AY[d.getMonth()]}${g?` ${d.getFullYear()}, ${GN[d.getDay()]}`:''}`};
 /* ---------- kayıt ---------- */
 // ?onizleme: geliştirme sırasında geçici denemeyi açar. Ayrı kayda yazar, öğrencinin defterine dokunmaz; hiçbir yerden bağlantı verilmez.
-const SURUM='1.4',ONIZLEME=/[?&]onizleme\b/.test(location.search),GECICI='deneme-00',ANAHTAR=ONIZLEME?'sira-bende-onizleme':'sira-bende-1';let D=M.bos(),kayitsiz=false;
+const SURUM='1.5',ONIZLEME=/[?&]onizleme\b/.test(location.search),GECICI='deneme-00',ANAHTAR=ONIZLEME?'sira-bende-onizleme':'sira-bende-1';let D=M.bos(),kayitsiz=false;
 const birles=M.onar;let bozuk=false;
 try{const h=localStorage.getItem(ANAHTAR);if(h){let x=null;try{x=birles(JSON.parse(h))}catch{}if(x)D=x;else{bozuk=true;localStorage.setItem(ANAHTAR+'-bozuk',h)}}}catch{kayitsiz=true}
 const yaz=()=>{try{localStorage.setItem(ANAHTAR,JSON.stringify(D));kayitsiz=false}catch{kayitsiz=true}};
