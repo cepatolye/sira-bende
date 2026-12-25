@@ -104,9 +104,9 @@ with sync_playwright() as pw:
     if p.locator('#dahaSoru').count():
         p.click('#dahaSoru');p.wait_for_selector('.numara');cek(p,'32-dahasoru',True);p.click('#bit');p.click('#bit');p.wait_for_selector('details')
     for d in('matematik','turkce'):
-        p.goto(URL+'#/prova');p.wait_for_selector('[data-s]');p.click(f'[data-s={d}]');p.wait_for_selector('.numara');n=p.locator('.numara button').count();print('sınav gibi',d,n,p.inner_text('#saat'));cek(p,'30-sinav-'+d,True)
-        if not 9<=n<=20:hatalar.append(f'sınav gibi {d}: {n} soru')
-        p.click('#bit');p.click('#bit');p.wait_for_selector('details')
+        p.goto(URL+'#/denemeler');p.wait_for_selector('#dders');p.click(f'#dders [data-d={d}]');cek(p,'30-denemeler-'+d,True);p.click('#dbas');p.wait_for_selector('.harfli');cek(p,'30-deneme-soru-'+d,True)
+        p.locator('.sik>button:first-child').first.click();p.click('#im');p.click('[data-e=dIzgara]');n=p.locator('.izgara button').count();cek(p,'30-izgara-'+d,True);n==20 or hatalar.append(f'ders denemesi {d}: {n} soru')
+        p.click('#kon');cek(p,'30-optik-'+d,True);p.click('#bit');p.click('#evet');p.wait_for_selector('.sonuctablo');cek(p,'30-sonuc-'+d,True)
     for r in('bugun','konular','defter','hap','yol','veli','ayar','zor','dusunce'):
         p.goto(URL+'#/'+r);p.wait_for_timeout(350);cek(p,'30-'+r,True)
     yed=p.evaluate("localStorage.getItem('sira-bende-1')");open('/tmp/yedek.json','w').write(yed)
