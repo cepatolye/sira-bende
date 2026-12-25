@@ -1,5 +1,5 @@
 // oynat-ders.html'in kodu. d=uslu: hangi ders; boşsa hepsi sessiz, ilki üç hâliyle de oynatılır.
-import {KOK,tamam,uyu,W,D,$,$$,kayit,kur,bekle,bas,ac,tasma,eskiKayit,eskiAyni,oynat} from './oynat-ortak.mjs';
+import {KOK,tamam,uyu,W,D,$,$$,kayit,kur,bekle,bas,ac,tasma,eskiKayit,eskiAyni,oynat} from './oynat-ortak.mjs?2';
 const p=new URLSearchParams(location.search),{duz,bicim}=await import(KOK+'js/bicim.js');
 const al=async f=>{for(const y of [KOK,'../']){const r=await fetch(`${y}icerik/${f}.json`);if(r.ok)return r.json()}};
 const liste=Object.keys(await al('dersler')),ids=p.get('d')?p.get('d').split(','):liste;

@@ -1,5 +1,5 @@
 // oynat-arayuz.html'in kodu: her ekranı dar ve olağan telefonda açar, sonra odak sayacı, iki tur, haftalık görsel ve raporu dener.
-import {KOK,tamam,uyu,W,D,$,$$,kayit,kur,bekle,bas,yazili,ac,tasma,doldur,eskiKayit,eskiAyni,oynat} from './oynat-ortak.mjs';
+import {KOK,tamam,uyu,W,D,$,$$,kayit,kur,bekle,bas,yazili,ac,tasma,doldur,eskiKayit,eskiAyni,oynat} from './oynat-ortak.mjs?2';
 const F=document.getElementById('f'),git=async(h,ne)=>{W().location.hash='#/'+h;await uyu(60);await bekle(()=>$('#ana h1')&&W().location.hash==='#/'+h,ne||h);await uyu(60)};
 const EKRAN='bugun,konular,konu/uslu,konu/karekoklu,konu/tourism,dersler,denemeler,tam/deneme-01,optik/deneme-01,deneme,plan,defter,tuzak,kaliplar,kalip/uslu,hap,gorusme,onceki,sorular,soruekle,soruyaz,odak,yol,yol/hayat,yol/insanlar,yol/liseler,yol/sorular,yol/sinavgunu,hedef,ayar,veli,rapor,dusunce,zor'.split(',');
 // Dokunulan her şey en az 44 piksel mi? Cümle içindeki bağlantılar ölçüye girmez.

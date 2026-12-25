@@ -1,5 +1,5 @@
 // oynat-defter.html'in kodu.
-import {KOK,GUN,tamam,uyu,W,D,$,$$,kayit,kur,bekle,bas,yazili,ac,tasma,doldur,dosyaVer,eskiKayit,eskiAyni,oynat} from './oynat-ortak.mjs';
+import {KOK,GUN,tamam,uyu,W,D,$,$$,kayit,kur,bekle,bas,yazili,ac,tasma,doldur,dosyaVer,eskiKayit,eskiAyni,oynat} from './oynat-ortak.mjs?2';
 const {fotoDepo}=await import(KOK+'js/foto.js'),depo=fotoDepo('sira-bende-foto-onizleme');
 // Konum bilgisi taşıyan sahte bir telefon fotoğrafı: JPEG'in başına Exif bölümü eklenir.
 async function sahteFoto(){const c=document.createElement('canvas');c.width=3000;c.height=2200;const x=c.getContext('2d');x.fillStyle='#fdfcf7';x.fillRect(0,0,3000,2200);x.fillStyle='#111';x.font='110px serif';['12. Kenarları 5√2 cm olan','karenin alanı kaçtır?','A) 25   B) 50   C) 100   D) 20'].forEach((s,i)=>x.fillText(s,300,500+i*260));
