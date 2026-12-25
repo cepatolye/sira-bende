@@ -1,19 +1,20 @@
 # Sıra Bende
 
-LGS yolunda altı ders: basamak basamak, kâğıt üzerinde, kendi hızında. **Sürüm 1.5.1, deneme.**
+LGS yolunda altı ders: basamak basamak, kâğıt üzerinde, kendi hızında. **Sürüm 1.6, deneme.**
 
 Uygulama: https://cepatolye.github.io/sira-bende/
 
 - 59 konu, altı ders (Matematik 12, Türkçe 12, Fen 13, İnkılap 7, Din 5, İngilizce 10), 1881 özgün soru, her konuda sıfırdan “Baştan anlat” dersi, hap bilgi, balonlu görsel, satır satır yazılan çözüm
 - Yoklama → hap → kâğıt → 4 basamak → hatayı bul → soruyu soy → 7. ve 21. gün kanıtı
 - “Soruyu tanı”: 397 kart; soruda hangi sözü görünce ne yapılacak, aranacak söz kırmızı ve altı çizili
+- 1. deneme: 90 özgün soru, iki oturum, gerçek sınavdaki sıra ve süre; ekranda ya da kâğıtta (A4 kitapçık yazdırılır, cevaplar optik formdan işlenir)
 - Ders denemesi: sınavdaki soru sayısı ve süreyle; gerçek saatle işleyen süre, “sonra bak”, soru ızgarası, optik form, konu haritası, süre dökümü
 - Deneme netlerinden son beş yılın (2022-2026) katsayılarıyla yaklaşık puan; denemeden denemeye net çizgisi
 - Hedef puan: kalan güne göre günlük süre ve konu sırası; geçilemeyen sınavda takılınan konu ve sorular geri gelir, tekrar sınavı geçilmeden yeni konu açılmaz
 - Kayıt yalnız telefonda; hesap, reklam, sunucu, dış istek yok; bir kez açılınca internetsiz çalışır
 
 ## Dosyalar
-`js/motor.js` öğrenme kuralları · `js/hedef.js` hedef puan ve sınav kapısı · `js/deneme.js` deneme motoru · `js/deneme-ekran.js` deneme ekranları · `js/app.js` öbür ekranlar · `js/bicim.js` metin dili · `icerik/` konular · `belgeler/` anayasa ve içerik kuralları · `GELISTIRME.md` yol haritası
+`js/motor.js` öğrenme kuralları · `js/hedef.js` hedef puan ve sınav kapısı · `js/deneme.js` deneme motoru · `js/deneme-ekran.js` deneme ekranları · `js/kitapcik.js` kitapçık ve optik form · `js/app.js` öbür ekranlar · `js/bicim.js` metin dili · `icerik/` konular · `belgeler/` anayasa ve içerik kuralları · `GELISTIRME.md` yol haritası
 
 ## Denetim
 ```

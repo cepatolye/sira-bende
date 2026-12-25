@@ -3,7 +3,7 @@
 Yeni oturum buradan devam eder. Her çalışmada **tek aşama** yapılır, bitirilir, gönderilir, durulur. Sıra değişmez.
 Önce oku: `README.md`, `belgeler/ANAYASA.md`, `belgeler/ICERIK-KURALLARI.md`, `belgeler/DENEME-PLANI.md`, `js/`.
 
-**Şu an:** 2. aşama bitti (sürüm 1.5, 25 Aralık 2026). Sıradaki: **3. aşama, 1. denemenin sayısal oturumu (40 özgün soru ve şekiller), kitapçık yazdırma ve “optik formu doldur”.**
+**Şu an:** 3. aşama bitti (sürüm 1.6, 25 Aralık 2026). 1. deneme altı dersle öğrenciye açık. Sıradaki: **4. aşama, Soru defterim (öğrencinin kendi sorusu) ve hata bildirme düğmesinin paylaş menüsü.**
 
 ## Aşamalar
 
@@ -11,32 +11,35 @@ Yeni oturum buradan devam eder. Her çalışmada **tek aşama** yapılır, bitir
 |---|---|---|---|
 | 1 | Bu dosya, deneme planı düzeltmesi, deneme motoru, sonuç ekranı, testler | Geçici soru dosyasıyla tam deneme baştan sona oynanıyor, yayında görünmüyor | Bitti |
 | 2 | 1. deneme, sözel: 50 özgün soru | Cevap anahtarını görmeyen ikinci çözüm tutuyor, denetim temiz | Bitti |
-| 3 | 1. deneme, sayısal: 40 özgün soru ve şekiller; kitapçık yazdırma ve “optik formu doldur” | Tam deneme yayında | Sırada |
-| 4 | Soru defterim (öğrencinin kendi sorusu) ve hata bildirme düğmesinin paylaş menüsü | Fotoğraf ekleme, tekrar ve yedek gerçek akışta çalışıyor | |
+| 3 | 1. deneme, sayısal: 40 özgün soru ve şekiller; kitapçık yazdırma ve “optik formu doldur” | Tam deneme yayında | Bitti |
+| 4 | Soru defterim (öğrencinin kendi sorusu) ve hata bildirme düğmesinin paylaş menüsü | Fotoğraf ekleme, tekrar ve yedek gerçek akışta çalışıyor | Sırada |
 | 5 | Ders oynatıcısı ve ilk 6 ders (Matematik 3, Türkçe 3) | Sesli, sessiz ve hareketsiz üç hâli de çalışıyor | |
 | 6 | Arayüz, odak sayacı, iki tur taktiği, haftalık özet görseli, öğrenci raporu | Ekran görüntüleri kontrol edildi | |
 | 7 | Kalan 12 oynatılan ders, 3 kısa videoluk pilot | Boyut sınırları tutuyor (video en çok 4 MB, çevrimdışı pakete girmez) | |
 | 8 | 2. deneme | 2. ve 3. aşamadaki ölçülerle | |
 
 ## Ne var
-- **`icerik/sinav-yapisi.json`**: oturumlar, ders sırası, soru sayısı, süre; ders denemesi süreleri; uyarı dakikaları; `denemeler` = öğrenciye açık tam denemelerin listesi (**şimdilik boş, bu yüzden tam deneme görünmüyor**).
-- **`icerik/deneme-01.json`**: 1. denemenin sözel 50 sorusu (Türkçe 20, İnkılap 10, Din 10, İngilizce 10). Matematik ve Fen 3. aşamada aynı dosyaya eklenir; dosya listeye alınana kadar öğrenci görmez.
+- **`icerik/sinav-yapisi.json`**: oturumlar, ders sırası, soru sayısı, süre; ders denemesi süreleri; uyarı dakikaları; `denemeler` = öğrenciye açık tam denemelerin listesi (`deneme-01`); `hazirlanan` = yalnız `?onizleme`’de görünen, yazılmakta olan denemeler.
+- **`icerik/deneme-01.json`**: 1. denemenin 90 sorusu (Türkçe 20, İnkılap 10, Din 10, İngilizce 10, Matematik 20, Fen 20).
 - **`js/deneme.js`**: motor. Süre, oturum, mola, seçim, harf dağılımı, sonuç, konu haritası, kazanç, süre özeti, kayıt onarımı ve 1.3 kaydının geçişi.
-- **`js/deneme-ekran.js`**: `#/denemeler` (seçim, sonuçlar, gelişim), `#/tam/<id>` (başlangıç), `#/sinav` (soru, ızgara, son kontrol, mola), `#/sonuc/<t>`.
+- **`js/deneme-ekran.js`**: `#/denemeler` (seçim, sonuçlar, gelişim), `#/tam/<id>` (başlangıç), `#/sinav` (soru, ızgara, son kontrol, mola), `#/sonuc/<t>`. `denemeKaydet` ortak bitiş yoludur: ekranda biten de kâğıttan işlenen de buradan geçer.
+- **`js/kitapcik.js`**: `#/kitapcik/<id>` (A4 kitapçık, önizleme, yazdır) ve `#/optik/<id>` (optik formu doldur). Dizgi işlevleri (`sutunla`, `soruKagit`, `kapakKagit`) ekrandan bağımsız, testleri var.
 - **`araclar/denetle-deneme.mjs`**: deneme dosyası denetimi (sayı, sıra, harf dağılımı, boş alan, çözüm, şekil, `kontrol`, havuzla ve birbiriyle benzerlik, plandaki şekil/öncüllü/olumsuz sayısı). `npm test` içinde çalışır.
 - **`araclar/plan.mjs`**: `DENEME-PLANI.md`'deki sayılar, denetimin okuduğu biçimde.
-- Kayıtta yeni alanlar: `denemeYarim` (süren deneme), `sonuclar` (son 30 sonuç, soru soru), `gorulen` (görülmüş denemeler), `ayar.sureGizli`. Tam denemenin ders netleri eskisi gibi `deneme` listesine de yazılır. `v` hâlâ 1: eski kayıt olduğu gibi açılır.
+- Kayıtta yeni alanlar: `denemeYarim` (süren deneme), `optik` (deneme başına yarım optik form), `sonuclar` (son 30 sonuç, soru soru), `gorulen` (görülmüş denemeler), `ayar.sureGizli`. Tam denemenin ders netleri eskisi gibi `deneme` listesine de yazılır. `v` hâlâ 1: eski kayıt olduğu gibi açılır.
 
 ## Deneme dosyası nasıl eklenir
 1. `icerik/deneme-01.json` yaz (biçim: `ICERIK-KURALLARI.md`, son bölüm). Eksikken durabilir, öğrenci görmez.
 2. `npm test` temiz olsun; “not” satırları plandan sapmayı söyler.
-3. Altı ders tamamlanınca id'yi `sinav-yapisi.json` → `denemeler` listesine ekle, `node araclar/paket.mjs`.
+3. id'yi `sinav-yapisi.json` → `hazirlanan` listesine ekle, gönder; canlıda `araclar/oynat.html?d=deneme-01` ile baştan sona oynat, kitapçığa bak.
+4. Altı ders tamamlanıp oynatma “HEPSİ TAMAM” deyince id'yi `denemeler` listesine taşı, `node araclar/paket.mjs`.
 
 ## Nasıl denenir
 - `npm test`: motor testleri ve bütün içerik.
 - `npm run oyna`: denemeyi gerçek uygulama koduyla baştan sona oynatır, saati ileri alır (jsdom gerekir, tarayıcı gerekmez).
+- `araclar/oynat.html?d=deneme-01`: bir denemeyi gerçek tarayıcıda, gerçek düğmelerle baştan sona çözer; aynı cevapları optik formdan işler, iki sonucu ve eski bir öğrenci kaydını karşılaştırır, kitapçıkta taşan sayfa arar. Canlı adresten açılır, yalnız önizleme kaydını kullanır.
 - `?onizleme`: uygulamayı geçici soruların göründüğü önizlemede açar. Kaydı ayrıdır, öğrencinin defterine dokunmaz, hiçbir yerden bağlantı verilmez.
-- `araclar/ekran.html?s=soru&w=360,414&tema=koyu`: istenen ekranı telefon genişliğinde yan yana açar (seçenekler dosyanın başında). Yerel tarayıcı olmayan ortamda gönderdikten sonra canlı adresten bakmak için. `&d=deneme-01` eklenince geçici sorular yerine gerçek deneme dosyasını açar (`i=0`-`49` sözel sorular).
+- `araclar/ekran.html?s=soru&w=360,414&tema=koyu`: istenen ekranı telefon genişliğinde yan yana açar (seçenekler dosyanın başında). Yerel tarayıcı olmayan ortamda gönderdikten sonra canlı adresten bakmak için. `&d=deneme-01` eklenince geçici sorular yerine gerçek deneme dosyasını açar (`i=0`-`49` sözel, `o=1` ile `i=0`-`39` sayısal sorular). `s=kitapcik&baski=1&yan=0.42&w=1880`: basılacak bütün sayfalar yan yana.
 - `python3 araclar/uctan.py`, `tara.py`: Chrome olan bir makinede.
 
 ## Kararlar
@@ -62,9 +65,18 @@ Yeni oturum buradan devam eder. Her çalışmada **tek aşama** yapılır, bitir
 - Kelime sayısı plana yakın: Türkçe 102 (plan 110), İnkılap 87 (100), Din 72 (80), İngilizce 100 (90). Denetim bunları “not” olarak yazar, hata değildir.
 - Hedef sürelerin toplamı 72 dakika; oturum 75 dakika.
 
+**3. aşama**
+- 40 sayısal sorunun hepsinde matematik ve sayısal Fen cevapları kodla hesaplandı (`kontrol` alanı, `npm test` içinde). Cevap anahtarını görmeyen iki ayrı çözüm yapıldı (40 soru, 80 cevap): 80'i de anahtarla aynı. Çözenlerin ve ayrıca okuyanın itirazlarıyla 13 soru yeniden yazıldı ya da düzeltildi; değişenler üçüncü kez, yine anahtarsız çözüldü, hepsi tuttu.
+- 30 şeklin hepsi renkli ve siyah beyaz görüntü olarak açıldı, ölçü ve oranı soruyla karşılaştırıldı; on kadarında yazı ve ölçü çizgisi düzeltildi.
+- **Zorluk ölçülmedi.** Çözenlerin tahmini Matematik'te yaklaşık 0,43, Fen'de 0,61 doğru oranı; plandaki hedef 0,28 ve 0,45. Yani sayısal da plandan kolay kalmış görünüyor. Gerçek sonuçlar gelince 2. denemede ayarlanacak.
+- Matematik 53 kelime (plan 60), Fen 81 kelime (plan 115). Hedef sürelerin toplamı 80 dakika.
+- Kitapçık: her oturumun ilk yaprağı kurallar ve cevap kâğıdı, sonra iki sütun sorular. Soru sütuna bölünmez; her ders yeni sayfadan başlar; Matematik sorularının altında karalama yeri kalır. Kitapçıkta cevap yoktur, kendi sorularımız olduğu ve resmî sınav olmadığı yazar.
+- Sayfa boyu yazı tipi indikten sonra ölçülür; kenar boşluğu `@page` ile gelir, sayfa kutusu ondan biraz küçüktür ki boş sayfa çıkmasın.
+- Kökteki I, II, III yargıları `kokBicim` ile ayrı satırlara, ince yazıyla dizilir (bütün sorularda).
+- Optik form: tek oturum işlenip bitirilmek istenirse öbür oturumun boş sayılacağı söylenir, “Sonra devam ederim” öne çıkar. Aynı deneme ekranda yarımsa optik açılmaz. Kâğıtta süre bilinmediği için sonuçta süre bölümü çıkmaz, “Kâğıttan işlendi” yazar.
+
 ## Sonraki aşamalar için notlar
-- **2 ve 3 (sorular):** Özgün yazılır; gerçek sınavdan ya da yayınevinden soru, kurgu, sayı, şekil alınmaz (yasak kurgu listesi içerik kurallarında). Sayısal cevaplar kodla hesaplanır, öbürleri cevap anahtarı görülmeden ikinci kez çözülür; uyuşmayan soru düzeltilir ya da atılır. Şekiller görüntü olarak açılıp ölçüsüne bakılır. Zorluk hedefi planda.
-- **3 (kâğıt):** Yazdır: iki sütun, A4, siyah beyazda okunur, tarayıcının yazdırmasıyla. “Optik formu doldur”: kâğıttaki cevaplar işlenir, aynı sonuç ekranı çıkar.
+- **8 (2. deneme soruları):** Özgün yazılır; gerçek sınavdan ya da yayınevinden soru, kurgu, sayı, şekil alınmaz (yasak kurgu listesi içerik kurallarında). Sayısal cevaplar kodla hesaplanır, öbürleri cevap anahtarı görülmeden ikinci kez çözülür; uyuşmayan soru düzeltilir ya da atılır. Şekiller görüntü olarak açılıp ölçüsüne bakılır. Zorluk hedefi planda.
 - **4 (Soru defterim):** Fotoğraflar yalnız telefonda (IndexedDB, uzun kenar 1400 px, JPEG, konum bilgisi silinir), uygulama havuzuna karışmaz. Tekrar 1, 3, 7 gün. Uygulama fotoğraftaki soruyu çözmez; konu anlatımı, “Soruyu tanı” ve 5 benzer soru önerir. Yedek fotoğraflı ve fotoğrafsız.
 - **5 ve 7 (ders oynatıcısı):** `anlat-*.json` üstüne; telefonun kendi Türkçe sesi, altyazı hep açık, `oku` alanı, 60-90 saniyede bir soru, `prefers-reduced-motion`. Animasyon veri olarak tanımlanır (`yaz`, `ciz`, `vurgula`, `soluklastir`, `tasi`, `renklendir`).
 - **6 (arayüz):** Defter kimliği korunur; renk, boşluk, köşe değişken olur; ders renkleri ve simgeleri; yazı tipleri önden yüklenir; ana ekran “bugün ne yapacağım?” sorusuna cevap verir; bozulan seri yok. Dokunma alanı en az 44 px, karşıtlık WCAG AA.
@@ -77,8 +89,11 @@ Yeni oturum buradan devam eder. Her çalışmada **tek aşama** yapılır, bitir
 | 1.3 | 397 | 59 | 1881 | 37 | 9,39 MB |
 | 1.4 | 397 | 59 | 1881 | 55 + 14 oynatma | 9,43 MB |
 | 1.5 | 397 | 59 | 1881 + 50 deneme | 55 (motor değişmedi, oynatma çalıştırılmadı) | 9,53 MB |
+| 1.6 | 397 | 59 | 1881 + 90 deneme | 60, gerçek tarayıcıda 90 soruluk oynatma | 9,67 MB |
 
 ## Sürüm notları
+**1.6 (25 Aralık 2026):** 1. deneme açıldı: 90 özgün soru, iki oturum, gerçek sınavdaki sıra ve süre. Sayısal oturumun 40 sorusu ve 30 şekli yazıldı. Deneme kâğıtta da çözülebilir: A4 kitapçık yazdırılır, cevaplar “Optik formu doldur”dan işlenir, sonuç ekranda çözülmüş gibi çıkar.
+
 **1.5.1 (25 Aralık 2026):** Bugün ekranına ve Ayarlar’a “Uygulamayı paylaş” düğmesi eklendi; yalnız bağlantı gider.
 
 **1.5 (25 Aralık 2026):** 1. denemenin sözel oturumu yazıldı: 50 özgün soru, 7 şekil, 1 resimli şık sorusu. Sayısal oturum gelene kadar öğrenciye görünmez; uygulamada başka değişiklik yok.
