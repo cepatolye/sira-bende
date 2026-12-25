@@ -31,7 +31,7 @@ export default function ekEkran(u){
     <ol class="takvim">
     ${kn.length?`<li class="${kn[0].bu?'bu':''}"><span class="pt">${kn.length>1?`${tarih(kn[0].bas)} - ${tarih(kn.at(-1).son)}`:ara(kn[0])}${kn[0].bu?' · <strong>şimdi buradasın</strong>':''}</span><b>Konu haftaları (${kn.length} hafta)</b><small>Her gün kısa iş. Eksiğini görmek için ayda bir deneme yeter.</small></li>`:''}
     ${dn.map(x=>hf(x,x.yapildi?'Tam deneme çözüldü':'1 tam deneme',x.yapildi?'':x.bu?'Hafta sonu, sınav saatinde çöz. Sonra yanlışlarına bak.':'',x.yapildi?'ol':'')).join('')}
-    ${sn.length?`<li class="${sn[0].bu?'bu':''}"><span class="pt">${tarih(sn[0].bas)} - ${tarih(sn.at(-1).son)}${sn[0].bu?' · <strong>şimdi buradasın</strong>':''}</span><b>Son hafta: yeni konu yok</b><small>Tuzak defteri, hap bilgiler, kısa turlar. Uykunu düzene koy.</small></li>`:''}
+    ${sn.length?`<li class="${sn[0].bu?'bu':''}"><span class="pt">${ara({bas:sn[0].bas,son:sn.at(-1).son})}${sn[0].bu?' · <strong>şimdi buradasın</strong>':''}</span><b>Son hafta: yeni konu yok</b><small>Tuzak defteri, hap bilgiler, kısa turlar. Uykunu düzene koy.</small></li>`:''}
     <li class="son"><span class="pt">${tarih(+new Date(...s.tarih,12),1)}</span><b>${s.ad}</b></li></ol>
     <p class="soluk">Son 8 haftada haftada bir tam deneme var. Uygulamada çözmediğin ${coz?`${coz} deneme duruyor`:'deneme kalmadı'}; öbür haftalarda okulunun ya da elindeki kitabın denemesini çöz, sonucunu gir.</p><div class="sira">${bag('Denemelere git','denemeler')}${bag('Deneme sonucu gir','deneme','iki')}</div>`)};
   /* ---------- haftalık görsel ---------- */
