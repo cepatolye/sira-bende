@@ -17,6 +17,7 @@ else if(s==='tam'||s==='kitapcik')hash=s+'/'+G.id;
 else if(s==='optik'){const f=S.optikKur(G,YAPI,t);f.c[0]=f.c[0].map((_,j)=>j%9===4?null:j%4);if(p.get('o')==='1')f.c[1]=f.c[1].map((_,j)=>j%4);d.optik[G.id]=f;hash='optik/'+G.id;if(p.get('ders'))tikla=[`#oders [data-d=${p.get('ders')}]`];if(p.get('sor'))tikla.push(p.get('ders')==='fen'?'#ola':'#obit')}
 localStorage.setItem('sira-bende-onizleme',JSON.stringify(d));
 const bekle=ms=>new Promise(r=>setTimeout(r,ms));
+await bekle(+(p.get('gec')||0)); // gec=6000: çerçeveyi geç açar (uzun sayfada önce boş görüntü almak için)
 for(const w of (p.get('w')||'360,414').split(',')){const f=document.createElement('iframe');f.style.width=w+'px';f.style.height=(p.get('h')||800)+'px';f.title=w;f.src='../?onizleme#/'+hash;document.body.append(f);
   f.onload=async()=>{for(const k of tikla)for(let n=0;n<60;n++){await bekle(100);const e=f.contentDocument.querySelector(k);if(e){e.click();break}}if(s==='kitapcik')for(let n=0;n<150;n++){await bekle(100);const e=f.contentDocument.querySelector('#kyaz');if(e&&!e.disabled)break}
     if(p.get('yan'))f.setAttribute('aria-hidden','true');if(p.get('baski'))for(const c of [...f.contentDocument.styleSheets])for(const r of [...c.cssRules])if(r.media?.mediaText==='print')for(const x of r.cssRules)c.insertRule(x.cssText,c.cssRules.length);
