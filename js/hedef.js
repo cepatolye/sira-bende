@@ -21,10 +21,10 @@ export const hedefNet=(d,ders)=>{const o=hedefOran(d);return o==null?null:Math.r
 // Bütün dersler için gereken yaklaşık net. {ders:[{ders,n,net}],toplam,soru}
 export function gerekenNet(puan,s=SINAVLAR.lgs){const o=hedefOran({hedef:{puan}}),ders=Object.entries(s.hepsi).map(([d,[n]])=>({ders:d,n,net:Math.round(o*n)}));return {ders,toplam:ders.reduce((a,x)=>a+x.net,0),soru:ders.reduce((a,x)=>a+x.n,0)}}
 // Altı dersin de girildiği son denemeden yaklaşık puan; eksik ders varsa null.
-export function tahminPuan(d){const s=sinavi(d),x=d.deneme.filter(x=>Object.keys(s.hepsi).every(k=>x.ders?.[k])).at(-1);if(!x)return null;return {...yaklasikPuan(x.ders,s),t:x.t}}
+export function tahminPuan(d){const s=sinavi(d),x=d.deneme.filter(x=>!x.tekrar&&Object.keys(s.hepsi).every(k=>x.ders?.[k])).at(-1);if(!x)return null;return {...yaklasikPuan(x.ders,s),t:x.t}}
 // 1 netin yaklaşık puan karşılığı
 export const netPuan=(ders,s=SINAVLAR.lgs)=>{const y=Object.values(s.yil),i=SIRA.indexOf(ders)+1;return y.reduce((a,k)=>a+k[i],0)/y.length};
-export const simdiNet=(d,ders)=>{const l=d.deneme.filter(x=>x.ders?.[ders]).slice(-2).map(x=>net(x.ders[ders].d,x.ders[ders].y));return l.length?Math.round(l.reduce((a,b)=>a+b,0)/l.length*10)/10:null};
+export const simdiNet=(d,ders)=>{const l=d.deneme.filter(x=>!x.tekrar&&x.ders?.[ders]).slice(-2).map(x=>net(x.ders[ders].d,x.ders[ders].y));return l.length?Math.round(l.reduce((a,b)=>a+b,0)/l.length*10)/10:null};
 // Sınavda ağırlığı yüksek olan önce: Türkçede okuma ve anlam, dil bilgisinden çok soru getirir.
 const AGIR={sozcuk:3,cumle:3,'ana-dusunce':3,yapi:3,mantik:3,gorsel:3,yazim:2,sanat:1,fiilimsi:1,ogeler:1,cati:1,bozukluk:1};
 export const agirlik=id=>AGIR[id]||2;

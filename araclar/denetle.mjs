@@ -1,14 +1,12 @@
 // Kullanım: node araclar/denetle.mjs [konu-id ...]
-import fs from 'node:fs'; import path from 'node:path'; import vm from 'node:vm'; import {fileURLToPath} from 'node:url';
+import fs from 'node:fs'; import path from 'node:path'; import {fileURLToPath} from 'node:url';
+import {kelime,svgHata,kontrolHata} from './ortak.mjs';import {denemeDenet} from './denetle-deneme.mjs';
 const kok=path.join(path.dirname(fileURLToPath(import.meta.url)),'..','icerik');
 const liste=JSON.parse(fs.readFileSync(path.join(kok,'konular.json'),'utf8'));
 const tum=Object.entries(liste).flatMap(([d,a])=>a.map(k=>({ders:d,id:k[0]})));
 const ist=process.argv.slice(2); const secili=ist.length?tum.filter(k=>ist.includes(k.id)):tum;
 let hata=0,soru=0; const gorulen=new Set();
-const kelime=s=>String(s||'').trim().split(/\s+/).filter(Boolean).length;
 const ROL={yoklama:[1,1,2,3,4],calis:[1,1,1,2,2,2,3,3,3,4,4,4],kanit7:[2,2,3,3,4],kanit21:[2,3,3,4,4]};
-const ETIKET=new Set(['svg','g','path','line','polyline','polygon','rect','circle','ellipse','text','tspan']);
-const SINIF=new Set(['s-soluk','s-yari','s-bos','s-hale','s-kalin','s-ince','s-hale2','s-ince2','s-yuzey','s-cizgisiz','c-cizgi','c-ince','c-dolu','c-dolu2','c-dolu3','c-yazi','c-vurgu']);
 for(const {ders,id} of secili){
  const E=m=>{hata++;console.log(`${id}: ${m}`)}; const yol=path.join(kok,id+'.json');
  if(!fs.existsSync(yol)){E('dosya yok');continue}
@@ -17,11 +15,7 @@ for(const {ders,id} of secili){
  for(const a of['ad','soz','nerede'])if(!k[a])E(a+' yok');
  const adet=(a,x,y)=>{const n=(k[a]||[]).length;if(n<x||n>y)E(`${a} sayısı ${n}, ${x}-${y} olmalı`)};
  adet('temel',1,3);adet('hap',4,6);adet('gorsel',1,2);adet('kagit',2,3);adet('hata',3,3);adet('soy',2,2);
- const svg=(s,y)=>{if(!/^<svg viewBox='0 0 320 \d+'>/.test(s))E(y+": svg \"<svg viewBox='0 0 320 N'>\" ile başlamalı");
-  for(const m of s.matchAll(/<\/?([a-zA-Z]+)/g))if(!ETIKET.has(m[1]))E(y+': yasak etiket '+m[1]);
-  if(/<[^>]*\s(style|fill|stroke|href|on\w+)\s*=/.test(s))E(y+': yasak öznitelik');
-  for(const m of s.matchAll(/class='([^']*)'/g))for(const c of m[1].split(' '))if(!SINIF.has(c))E(y+': yasak sınıf '+c);
-  for(const t of ['g','text','svg'])if((s.match(new RegExp('<'+t+'[ >]','g'))||[]).length!==(s.match(new RegExp('</'+t+'>','g'))||[]).length)E(y+': kapanmayan '+t)};
+ const svg=(s,y)=>svgHata(s).forEach(m=>E(y+': '+m));
  (function gez(o,y){if(typeof o==='string'){if(/svg|sekil/.test(y))return;
    if(!/ifade/.test(y)&&/<[a-zA-Z\/]|\\frac|\\sqrt|\$/.test(o))E(y+': HTML/LaTeX var');
    if(/\b[ABCD] şıkkı|yukarıdaki şık|[\u{1F300}-\u{1FAFF}]/u.test(o))E(y+': şık harfi ya da emoji');
@@ -44,10 +38,7 @@ for(const {ders,id} of secili){
    if(s.tuzak?.length!==4||s.tuzak[s.dogru]!==null||s.tuzak.some((t,i)=>i!==s.dogru&&!t))Q('tuzak');if(s.sik.some(x=>typeof x!=='string'))Q('şık metin değil');if(s.sik.some(x=>/^(hepsi|hiçbiri)/i.test(x)))Q('hepsi/hiçbiri')}
   else if(!/^-?\d+$/.test(s.cevap||''))Q('sik ya da tam sayı cevap');
   if(s.basamak<3){kisa++;if(!s.sik)kisaYaz++}
-  if(ders==='matematik'){if(!s.kontrol)Q('kontrol yok');else{if(/^[\s\d.\-'"]+$/.test(s.kontrol.ifade))Q('kontrol düz sayı');
-    try{const eb=(a,b)=>b?eb(b,a%b):Math.abs(a);const v=vm.runInNewContext('('+s.kontrol.ifade+')',{Math,ebob:eb,ekok:(a,b)=>a*b/eb(a,b),asalMi:n=>{if(n<2)return false;for(let i=2;i*i<=n;i++)if(n%i===0)return false;return true},aralik:(a,b)=>Array.from({length:b-a+1},(_, i)=>a+i)},{timeout:500});
-     const b=s.kontrol.sonuc;const es=typeof b==='number'?Math.abs(v-b)<1e-9*Math.max(1,Math.abs(b)):typeof b==='object'?JSON.stringify(v)===JSON.stringify(b):v===b;if(!es)Q(`kontrol ${JSON.stringify(v)} ≠ ${JSON.stringify(b)}`);
-     if(!s.sik&&Number(s.cevap)!==Number(b))Q('cevap ≠ kontrol')}catch(e){Q('kontrol çalışmadı: '+e.message)}}}
+  if(ders==='matematik')kontrolHata(s).forEach(Q);
   else if(!s.sik)Q('Türkçe sorusu şıklı olmalı')}
  if(sikli&&Math.max(...yer)>sikli*.42)E('doğru şık yeri dengesiz '+yer);
  if(ders==='matematik'&&kisaYaz<kisa/2)E(`basamak 1-2: ${kisa} sorudan ${kisaYaz} şıksız`);
@@ -70,10 +61,7 @@ for(const {ders,id} of secili){
    if(s.tuzak?.length!==4||s.tuzak[s.dogru]!==null||s.tuzak.some((t,i)=>i!==s.dogru&&!t))Q('tuzak');if(s.sik.some(x=>typeof x!=='string'))Q('şık metin değil');if(s.sik.some(x=>/^(hepsi|hiçbiri)/i.test(x)))Q('hepsi/hiçbiri')}
   else if(!/^-?\d+$/.test(s.cevap||''))Q('sik ya da tam sayı cevap');
   if(s.basamak<3){kisa++;if(!s.sik)kisaYaz++}
-  if(ders==='matematik'){if(!s.kontrol)Q('kontrol yok');else{if(/^[\s\d.\-'"]+$/.test(s.kontrol.ifade))Q('kontrol düz sayı');
-    try{const eb=(a,b)=>b?eb(b,a%b):Math.abs(a);const v=vm.runInNewContext('('+s.kontrol.ifade+')',{Math,ebob:eb,ekok:(a,b)=>a*b/eb(a,b),asalMi:n=>{if(n<2)return false;for(let i=2;i*i<=n;i++)if(n%i===0)return false;return true},aralik:(a,b)=>Array.from({length:b-a+1},(_, i)=>a+i)},{timeout:500});
-     const b=s.kontrol.sonuc;const es=typeof b==='number'?Math.abs(v-b)<1e-9*Math.max(1,Math.abs(b)):typeof b==='object'?JSON.stringify(v)===JSON.stringify(b):v===b;if(!es)Q(`kontrol ${JSON.stringify(v)} ≠ ${JSON.stringify(b)}`);
-     if(!s.sik&&Number(s.cevap)!==Number(b))Q('cevap ≠ kontrol')}catch(e){Q('kontrol çalışmadı: '+e.message)}}}
+  if(ders==='matematik')kontrolHata(s).forEach(Q);
   else if(!s.sik)Q('Türkçe sorusu şıklı olmalı')}
   if(S.length>=8&&Math.max(...yer)>S.length*.42)E('havuz doğru yeri dengesiz '+yer)}
 
@@ -83,4 +71,9 @@ let kart=0;for(const ders of Object.keys(liste)){const y=path.join(kok,`kalip-${
  const j=JSON.parse(fs.readFileSync(y,'utf8'));for(const [id] of liste[ders])if((j[id]||[]).length<5){hata++;console.log(`kalip ${id}: en az 5 kart olmalı`)}
  for(const [id,l] of Object.entries(j)){if(!tum.some(k=>k.id===id&&k.ders===ders)){hata++;console.log(`kalip ${id}: konu yok`)}
   l.forEach((c,i)=>{kart++;const E=m=>{hata++;console.log(`kalip ${id} ${i+1}: ${m}`)};for(const a of['gor','yap','kok','cevap','neden'])if(!c[a])E(a+' yok');for(const [a,v] of Object.entries(c)){for(const s of['!!','**','==','__'])if(v.split(s).length%2===0)E(`${a}: ${s} kapanmamış`);if(/[<>]\w|[—–]/.test(v))E(a+': HTML ya da uzun çizgi')}if(!/!!/.test(c.gor+c.kok))E('kırmızı söz yok')})}}
+// Deneme dosyaları: sayı, sıra, harf dağılımı, benzer soru. Yayındakiler (sinav-yapisi.json) tam olmalı.
+const yapi=JSON.parse(fs.readFileSync(path.join(kok,'sinav-yapisi.json'),'utf8')),dosya=fs.readdirSync(kok).filter(f=>/^deneme-\d\d\.json$/.test(f)).map(f=>f.slice(0,-5));
+for(const id of yapi.denemeler)if(!dosya.includes(id)){hata++;console.log(`${id}: yayında yazıyor ama dosyası yok`)}
+{const havuz=[];if(dosya.length)for(const {id} of tum)for(const f of [id,'havuz-'+id]){const y=path.join(kok,f+'.json');if(fs.existsSync(y))havuz.push(...JSON.parse(fs.readFileSync(y,'utf8')).sorular)}
+ for(const id of dosya){const j=JSON.parse(fs.readFileSync(path.join(kok,id+'.json'),'utf8')),r=denemeDenet(j,yapi,tum,{yayinda:yapi.denemeler.includes(id),havuz});if(j.id!==id)r.hata.push('id dosya adıyla tutmuyor');r.hata.forEach(m=>console.log(`${id}: ${m}`));r.uyari.forEach(m=>console.log(`${id} (not): ${m}`));hata+=r.hata.length;havuz.push(...Object.values(j.ders).flat())}}
 console.log(`${kart} kart, ${secili.length} konu, ${soru} soru, ${hata} hata`);process.exit(hata?1:0);

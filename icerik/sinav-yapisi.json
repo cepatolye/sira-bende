@@ -1,0 +1,9 @@
+{
+ "oturum":[
+  {"id": "sozel", "ad": "Sözel", "dk": 75, "ders": [["turkce", "Türkçe", 20], ["inkilap", "T.C. İnkılap Tarihi ve Atatürkçülük", 10], ["din", "Din Kültürü ve Ahlak Bilgisi", 10], ["ingilizce", "Yabancı Dil (İngilizce)", 10]]},
+  {"id": "sayisal", "ad": "Sayısal", "dk": 80, "ders": [["matematik", "Matematik", 20], ["fen", "Fen Bilimleri", 20]]}
+ ],
+ "dersDk":{"matematik": 40, "turkce": 30, "fen": 30, "inkilap": 15, "din": 15, "ingilizce": 15},
+ "uyariDk":[10,1],
+ "denemeler":[]
+}

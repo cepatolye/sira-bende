@@ -1,9 +1,10 @@
 // Öğrenme motoru. Ekrandan bağımsızdır; araclar/test.mjs bunu dener.
 import {sira,sinavIsi,acikSinav,hedefOnar,SURELER} from './hedef.js';
+import {denemeOnar} from './deneme.js';
 export const GUN=864e5;
 export const gunNo=t=>{const d=new Date(t);return Math.floor((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()))/GUN)};
 export const gunAd=t=>{const d=new Date(t);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
-export const bos=()=>({v:1,ad:'',ilgi:'',neden:'',dakika:10,yazili:false,basla:0,islenen:{},konu:{},aktif:'',gunler:{},gordum:{},hafta:[],tuzak:[],deneme:[],hedef:{sinav:'lgs',puan:0},sinavlar:[],sinavYarim:null,yarim:null,ayar:{tema:'',ses:false,yazi:1,gunGizle:false}});
+export const bos=()=>({v:1,ad:'',ilgi:'',neden:'',dakika:10,yazili:false,basla:0,islenen:{},konu:{},aktif:'',gunler:{},gordum:{},hafta:[],tuzak:[],deneme:[],hedef:{sinav:'lgs',puan:0},sinavlar:[],sinavYarim:null,denemeYarim:null,sonuclar:[],gorulen:{},yarim:null,ayar:{tema:'',ses:false,yazi:1,gunGizle:false,sureGizli:false}});
 // Bir konunun yolu. Süreler dakika.
 export const ADIMLAR=[
  {id:'yoklama',ad:'Yoklama',alt:'Nerede olduğunu görelim',dk:5},
@@ -92,5 +93,5 @@ export function onar(x){const b=bos();if(!x||typeof x!=='object'||Array.isArray(
   const ASAMA=['calis','bekle7','bekle21','kapandi'],puan=p=>nes(p)&&say(p.d)&&say(p.n)&&say(p.t)?p:null,konu={};
   for(const [i,k] of Object.entries(b.konu))if(nes(k)&&ASAMA.includes(k.asama)){const adim=say(k.adim)?Math.max(0,Math.min(ADIMLAR.length,k.adim)):0;konu[i]={...k,anlat:nes(k.anlat)&&say(k.anlat.i)?{...k.anlat,zor:Array.isArray(k.anlat.zor)?k.anlat.zor.filter(say):[]}:undefined,adim,sorular:nes(k.sorular)?Object.fromEntries(Object.entries(k.sorular).filter(([,q])=>nes(q)&&say(q.t))):{},ilk:puan(k.ilk),yedi:puan(k.yedi),yirmibir:puan(k.yirmibir),tarih:say(k.tarih)?k.tarih:0,sonra:say(k.sonra)?k.sonra:0};if(k.asama==='calis'&&adim>=ADIMLAR.length)konu[i].adim=ADIMLAR.length-1}b.konu=konu;
   b.hafta=b.hafta.filter(h=>nes(h)&&say(h.t)&&['iyi','engel','plan'].every(a=>typeof h[a]==='string'));b.gordum=Object.fromEntries(Object.entries(b.gordum).filter(([,n])=>say(n)));b.tuzak=b.tuzak.filter(t=>nes(t)&&typeof t.q==='string'&&typeof t.konu==='string'&&say(t.sonra)&&say(t.t));b.deneme=b.deneme.filter(t=>nes(t)&&say(t.t)&&nes(t.ders)&&Array.isArray(t.konular)&&Object.values(t.ders).every(v=>nes(v)&&say(v.d)&&say(v.y)));b.gunler=Object.fromEntries(Object.entries(b.gunler).filter(([,g])=>nes(g)&&say(g.dk)));
-  hedefOnar(b);
+  hedefOnar(b);denemeOnar(b);
   if(nes(x.yarim)&&nes(x.yarim.is)&&say(x.yarim.t))b.yarim=x.yarim;return b}
