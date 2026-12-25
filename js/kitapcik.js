@@ -51,7 +51,7 @@ export default function kitapcikEkran(u){
       <div class="cipler" id="kot">${[['hepsi','İki oturum'],...ot.map(o=>[o.id,ad(o)])].map(([i,a])=>`<button class="cip" data-o="${i}" aria-pressed="${secili===i}">${K(a)}</button>`).join('')}</div>
       <p id="kbilgi" role="status"></p><div class="sira"><button class="dg" id="kyaz" disabled>Yazdır</button>${bag('Optik formu doldur','optik/'+id,'iki')}</div>
       <details><summary>Yazıcın yoksa</summary><div><p>“Yazdır”a bas, yazıcı yerine <strong>PDF olarak kaydet</strong>’i seç. Dosyayı kırtasiyede ya da okulda bastırabilirsin.</p></div></details>
-      <h2>Önizleme</h2></div><div class="kitapkap"><div class="kitap" id="kitap"></div></div><div class="ekranda">${bag('Geri dön','tam/'+id,'iki')}</div>`);
+      <h2>Önizleme</h2></div><div class="kitapkap" role="img" aria-label="Basılacak sayfaların küçük görünümü"><div class="kitap" id="kitap"></div></div><div class="ekranda">${bag('Geri dön','tam/'+id,'iki')}</div>`);
     const ciz=()=>diz(x,ot.filter(o=>secili==='hepsi'||o.id===secili));
     $$('#kot .cip',ana).forEach(c=>c.onclick=()=>{secili=c.dataset.o;$$('#kot .cip',ana).forEach(z=>z.setAttribute('aria-pressed',z===c));ciz()});
     $('#kyaz').onclick=()=>{const b=document.title;document.title=`${x.ad}${secili==='hepsi'?'':', '+ot.find(o=>o.id===secili).ad.toLocaleLowerCase('tr')}`;const geri=()=>{document.title=b};addEventListener('afterprint',geri,{once:true});if(window.print)window.print();else{geri();$('#kbilgi').textContent='Bu tarayıcı yazdıramıyor. Sayfayı telefonun kendi tarayıcısında aç.'}};
