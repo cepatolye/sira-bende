@@ -42,11 +42,11 @@ s.a('Kural çıktı: DNA’da kaç nükleotit varsa ortamdan o kadar alınır.',
 s.a('Bir de hesap: 20 nükleotidin 6’sı A olsun. T de 6. Geriye 8 kalır.',yaz('c',24,122,'A = 6, T = 6,  kalan 8',26),oku='Bir de hesap yapalım. Yirmi nükleotidin altısı adenin olsun. Timin de altı. Geriye sekiz kalır.')
 s.a('Kalan 8’i G ile C eşit paylaşır: dörder tane. İkiye bölmeyi unutma, en sık hata bu!',yaz('e',24,160,'G = 4, C = 4',28,'yesil'),vur('e','cember'),oku='Kalan sekizi guanin ile sitozin eşit paylaşır. Dörder tane. İkiye bölmeyi unutma, en sık hata bu!')
 s.a('Son bilgi: bir zincirden bir harf koparsa karşısına bakılıp onarılır. Karşılıklı ikisi birden koparsa onarılamaz.',yaz('f',24,204,'karşılıklı kopuk onarılamaz',24,'mavi'))
-s.soru('30 nükleotitlik bir DNA’da 9 adenin var. Kaç guanin vardır?',['12','6','21'],1,['12, guanin ile sitozinin toplamıdır; ikiye bölünmeli.','21, yalnız adenin çıkarılınca kalan sayıdır; timin de 9 tanedir.'],'Evet: 9 + 9 = 18, kalan 12, yarısı 6.')
+s.soru('30 nükleotitlik bir DNA’da 9 adenin var. Kaç guanin vardır?',['12','6','21'],1,['12, guanin ile sitozinin toplamıdır; ikiye bölünmeli.','21, yalnız adenin çıkarılınca kalan sayıdır; timin de 9 tanedir.'],'Evet: 9 ile 9, 18 eder. Kalan 12, yarısı 6.')
 s.a('Dört kutu çiz: A, T, G, C.',*[dik(f'k{i}',30+i*68,40,56,50,6,r=R[h]) for i,h in enumerate('ATGC')],*[ort(f'h{i}',58+i*68,108,h,25,R[h]) for i,h in enumerate('ATGC')],oku='Dört kutu çiz. Adenin, timin, guanin, sitozin.')
 s.a('Verilen sayıyı kutusuna yaz, aynısını eşinin kutusuna da yaz.',ort('n0',58,65,'9',28,'kirmizi'),ort('n1',126,65,'9',28,'mavi'))
 s.a('İkisini toplamdan çıkar, kalanı öteki iki kutuya eşit paylaştır.',yaz('z',30,150,'30 − 18 = 12',27),ort('n2',194,65,'6',28,'yesil'),ort('n3',262,65,'6',28,'turuncu'))
-s.soru2('40 nükleotitlik bir DNA’da 12 sitozin var. Kaç timin vardır?',['16','28','8'],2,['16, adenin ile timinin toplamıdır; ikiye bölünmeli.','28, yalnız sitozin çıkarılınca kalan sayıdır; guanin de 12 tanedir.'],'Evet: 12 + 12 = 24, kalan 16, yarısı 8.')
+s.soru2('40 nükleotitlik bir DNA’da 12 sitozin var. Kaç timin vardır?',['16','28','8'],2,['16, adenin ile timinin toplamıdır; ikiye bölünmeli.','28, yalnız sitozin çıkarılınca kalan sayıdır; guanin de 12 tanedir.'],'Evet: 12 ile 12, 24 eder. Kalan 16, yarısı 8.')
 
 s=d.sahne('Aklında kalsın')
 s.a('A ile T, G ile C eşleşir. Eşler eşit sayıdadır.',yaz('a',24,40,'A = T      G = C',31,'kirmizi'),oku='Adenin ile timin, guanin ile sitozin eşleşir. Eşler eşit sayıdadır.')
