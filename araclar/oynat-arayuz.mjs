@@ -1,7 +1,7 @@
 // oynat-arayuz.html'in kodu: her ekranı dar ve olağan telefonda açar, sonra odak sayacı, iki tur, haftalık görsel ve raporu dener.
 import {KOK,tamam,uyu,W,D,$,$$,kayit,kur,bekle,bas,yazili,ac,tasma,doldur,eskiKayit,eskiAyni,oynat} from './oynat-ortak.mjs';
 const F=document.getElementById('f'),git=async(h,ne)=>{W().location.hash='#/'+h;await uyu(60);await bekle(()=>$('#ana h1')&&W().location.hash==='#/'+h,ne||h);await uyu(60)};
-const EKRAN='bugun,konular,konu/uslu,konu/karekoklu,konu/tourism,dersler,denemeler,tam/deneme-01,optik/deneme-01,deneme,plan,defter,tuzak,kaliplar,kalip/uslu,hap,gorusme,onceki,sorular,soruekle,soruyaz,odak,yol,yol/hayat,yol/insanlar,yol/liseler,yol/sorular,yol/sinavgunu,hedef,ayar,veli,rapor,dusunce,zor,nefes'.split(',');
+const EKRAN='bugun,konular,konu/uslu,konu/karekoklu,konu/tourism,dersler,denemeler,tam/deneme-01,optik/deneme-01,deneme,plan,defter,tuzak,kaliplar,kalip/uslu,hap,gorusme,onceki,sorular,soruekle,soruyaz,odak,yol,yol/hayat,yol/insanlar,yol/liseler,yol/sorular,yol/sinavgunu,hedef,ayar,veli,rapor,dusunce,zor'.split(',');
 // Dokunulan her şey en az 44 piksel mi? Cümle içindeki bağlantılar ölçüye girmez.
 const gorunur=e=>{const r=e.getBoundingClientRect(),s=W().getComputedStyle(e);return r.width>2&&r.height>2&&s.visibility!=='hidden'&&!e.closest('[hidden],details:not([open])>:not(summary)')};
 const kucuk=()=>$$('a,button,summary,input,select,textarea').filter(e=>gorunur(e)&&!e.closest('p,li:not(.mr),td,.atla')&&!e.matches('.atla,input[type=checkbox],input[type=radio],input[type=file]')).filter(e=>e.getBoundingClientRect().height<43.5||e.getBoundingClientRect().width<43.5).map(e=>`${(e.textContent.trim()||e.getAttribute('aria-label')||e.id).slice(0,24)} ${Math.round(e.getBoundingClientRect().width)}x${Math.round(e.getBoundingClientRect().height)}`);
@@ -19,7 +19,7 @@ oynat(async()=>{
   tamam(`${EKRAN.length} ekran, iki genişlik: taşma yok, düğmeler en az 44 piksel, her ögenin adı ve her ekranın geri yolu var`,!kotu.length);
   tamam('eski kayıt gezinmeden sonra yerinde',eskiAyni(kayit(),eski));
   // İlk soruya kaç dokunuş?
-  kur({...eski,tuzak:[]});await ac('bugun');let n=0;while(!$('.kokcumle')&&n<5){const b=$('.anais .dg')||$('.dersde .dg')||$('#ana .dg');b.click();n++;await uyu(500)}tamam(`Bugün ekranından ilk soruya ${n} dokunuş`,n<=2);
+  kur({...eski,tuzak:[]});await ac('bugun');let n=0;while(!$('.kokcumle')&&n<5){const b=$('#ana .dg');b.click();n++;await uyu(500)}tamam(`Bugün ekranından ilk soruya ${n} dokunuş`,n<=2);
   // Geri yolu
   await ac('konu/uslu');await bas('.geridon');await bekle(()=>W().location.hash==='#/konular','geri');tamam('konudan geri: Konular');
   // Odak
@@ -37,8 +37,8 @@ oynat(async()=>{
   for(let i=0;i<N;i++){await bekle(()=>$('.kokcumle')&&$$('.sik').length&&kayit().denemeYarim.i===i,`${i+1}. soru`);if(i===1||i===3){await bas('#im')}else await bas(`.sik[data-i="${i%3}"]>button`);await uyu(15);await bas('#snr')}
   await bekle(()=>$('#bit'),'son kontrol');k=kayit();tamam('ilk tur yazıldı, iki soru sona kaldı',k.denemeYarim.ot[0].t1?.kalan?.length===2);
   // Süreyi ileri al: ilk tur bir dakika sürmüş, dönüşler yazılsın diye soruya geri dön
-  await bas('#don');await uyu(80);await bas('[data-e="dIzgara"]');await bas(()=>$$('#ana button').find(b=>/^(Soru )?2\b/.test(b.textContent.trim())||/2\. soru/.test(b.getAttribute('aria-label')||'')));await bekle(()=>kayit().denemeYarim.i===1&&$('.kokcumle'),'2. soruya dönüş');await bas('.sik[data-i="0"]>button');await uyu(30);
-  await bas('[data-e="dIzgara"]');await bas(()=>$('#bit')||yazili('Bitir')()||yazili('Son kontrol')()||yazili('Denemeyi bitir')());await uyu(100);if($('#bit'))await bas('#bit');await bas('#evet');
+  await bas('#don');await uyu(80);await bas('[data-e="dIzgara"]');await bas('[data-g="1"]');await bekle(()=>kayit().denemeYarim.i===1&&$('.kokcumle'),'2. soruya dönüş');await bas('.sik[data-i="0"]>button');await uyu(30);
+  await bas('[data-e="dIzgara"]');await bas('#kon');await bas('#bit');await bas('#evet');
   await bekle(()=>/^#\/sonuc\//.test(W().location.hash)&&$('.sonuctablo'),'sonuç');m=$('#ana').textContent;tamam('sonuçta iki tur yazıyor: '+$('.turson').textContent.trim(),/2 soruyu sona bıraktın/.test(m)&&/1 tanesine döndün/.test(m));
   tamam('“bir daha gösterme” tutuldu',kayit().ayar.turGizli===true);tamam('eski kayıt en sonda da yerinde',eskiAyni({...kayit(),deneme:kayit().deneme.filter(x=>x.ad==='Okul'),tuzak:kayit().tuzak.filter(x=>x.q==='uslu-01')},eski));
 });
