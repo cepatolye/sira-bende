@@ -43,6 +43,6 @@ oynat(async()=>{
   await bas('#khz');tamam('hız değişti ve saklandı: '+$('#khz').textContent,kayit().ayar.dersHiz===1.5);
   // yarım bırakıp dönme
   const k=kayit();k.izle={[id]:{s:1,bitti:0,kez:0,t:1}};kur(k);await gir(id,{});await bas('#koy');tamam('kaldığı bölümden sürüyor',ay()===de(1,0));
-  W().location.hash='#/konu/'+id;await bekle(()=>$('.izlekart'),'konu sayfasında ders kartı');tamam('konu sayfasında ders kartı var',true);
+  W().location.hash='#/konu/'+id;await bekle(()=>$('.mr[href*="izle/'+id+'"]'),'konu sayfasında ders satırı');tamam('konu sayfasında ders satırı var',true);
   for(const x of ids.slice(1)){const l=await al('ders-'+x);kur(eski);await gir(x,{});r=await izle(x,l);tamam(x+': bütün adımlar',hepsi(r,l))}
 });
