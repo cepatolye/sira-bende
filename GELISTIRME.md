@@ -3,7 +3,7 @@
 Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gönderilir. 25 Aralık 2026'da proje sahibi 4-8. aşamaların durmadan art arda bitirilmesini istedi.
 Önce oku: `README.md`, `belgeler/ANAYASA.md`, `belgeler/ICERIK-KURALLARI.md`, `belgeler/DENEME-PLANI.md`, `js/`.
 
-**Şu an:** 6. aşama bitti (sürüm 1.9, 25 Aralık 2026). Yeni arayüz, odak sayacı, plan, iki tur taktiği, haftalık görsel ve deneme raporu yayında. Sıradaki: **7. aşama, kalan 12 ders ve 3 kısa video.** Proje sahibi 25 Aralık'ta kalan aşamaların onay beklemeden, arka arkaya bitirilmesini istedi.
+**Şu an:** 7. aşama bitti (sürüm 2.0, 25 Aralık 2026). 18 oynatılan ders ve 3 kısa video yayında. Sıradaki: **8. aşama, 2. deneme (90 soru).** Proje sahibi 25 Aralık'ta kalan aşamaların onay beklemeden, arka arkaya bitirilmesini istedi.
 
 ## Aşamalar
 
@@ -15,7 +15,7 @@ Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gö
 | 4 | Soru defterim (öğrencinin kendi sorusu) ve hata bildirme düğmesinin paylaş menüsü | Fotoğraf ekleme, tekrar ve yedek gerçek akışta çalışıyor | Bitti |
 | 5 | Ders oynatıcısı ve ilk 6 ders (Matematik 3, Türkçe 3) | Sesli, sessiz ve hareketsiz üç hâli de çalışıyor | Bitti |
 | 6 | Arayüz, odak sayacı, iki tur taktiği, haftalık özet görseli, öğrenci raporu | Ekran görüntüleri kontrol edildi | Bitti |
-| 7 | Kalan 12 oynatılan ders, 3 kısa videoluk pilot | Boyut sınırları tutuyor (video en çok 4 MB, çevrimdışı pakete girmez) | |
+| 7 | Kalan 12 oynatılan ders, 3 kısa videoluk pilot | Boyut sınırları tutuyor (video en çok 4 MB, çevrimdışı pakete girmez) | Bitti |
 | 8 | 2. deneme | 2. ve 3. aşamadaki ölçülerle | |
 
 ## Ne var
@@ -26,6 +26,7 @@ Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gö
 - **`js/kitapcik.js`**: `#/kitapcik/<id>` (A4 kitapçık, önizleme, yazdır) ve `#/optik/<id>` (optik formu doldur). Dizgi işlevleri (`sutunla`, `soruKagit`, `kapakKagit`) ekrandan bağımsız, testleri var.
 - **`js/sorum.js`**: soru defterimin kuralları (ekleme, 1-3-7 gün tekrar, kendi sorusunun eksikleri, yedek, onarım). **`js/foto.js`**: fotoğraf deposu (IndexedDB `sira-bende-foto`, anahtar = sorunun kimliği), kırpma, JPEG. **`js/sorum-ekran.js`**: `#/sorular`, `#/soruekle`, `#/sorum/<id>`, `#/soruyaz`, tekrar ekranı. **`js/kart.js`**: paylaşılan görseli tuvale çizer.
 - **`js/simge.js`**: kendi çizdiğimiz simgeler (24 birimlik kutu, tek çizgi kalınlığı). **`js/ek.js`**: odak sayacı, sınava kadar takvim, son hafta, iki tur, net değişimi ve deneme raporunun kuralları. **`js/ek-ekran.js`**: `#/odak`, `#/plan`, haftalık görsel. `#/rapor` ve `#/yol/<bölüm>` `app.js`'dedir.
+- **`video/<konu>.mp4|jpg|json`**: kısa videolar. `python3 araclar/video.py <konu> <sahne>` ders verisinden üretir (Pillow ve ffmpeg gerekir), `node araclar/ders-liste.mjs` listeye boyutuyla yazar, `#/video/<konu>` açar. `araclar/paket.mjs` bunları pakete koymaz.
 - **`stil.css` değişkenleri**: `--a1..6` boşluk, `--k1..3` köşe, `--y1..7` yazı boyu, `--g1` gölge, `--d-<ders>` ve `--z-<ders>` ders renkleri (açık ve koyu görünümde ayrı). Yeni ekran bunları ve `satir()`/`liste()` satırlarını kullanır.
 - **`araclar/denetle-deneme.mjs`**: deneme dosyası denetimi (sayı, sıra, harf dağılımı, boş alan, çözüm, şekil, `kontrol`, havuzla ve birbiriyle benzerlik, plandaki şekil/öncüllü/olumsuz sayısı). `npm test` içinde çalışır.
 - **`araclar/plan.mjs`**: `DENEME-PLANI.md`'deki sayılar, denetimin okuduğu biçimde.
@@ -42,7 +43,7 @@ Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gö
 - `npm run oyna`: denemeyi gerçek uygulama koduyla baştan sona oynatır, saati ileri alır (jsdom gerekir, tarayıcı gerekmez).
 - `araclar/oynat.html?d=deneme-01`: bir denemeyi gerçek tarayıcıda, gerçek düğmelerle baştan sona çözer; aynı cevapları optik formdan işler, iki sonucu ve eski bir öğrenci kaydını karşılaştırır, kitapçıkta taşan sayfa arar. Canlı adresten açılır, yalnız önizleme kaydını kullanır.
 - `araclar/oynat-defter.html`: soru defterimi gerçek düğmelerle dener (fotoğraf, kırpma, konum bilgisinin silinmesi, tekrar, iki yedek, geri yükleme, yer dolması, hata bildirimi).
-- `araclar/oynat-arayuz.html`: 34 ekranı iki telefon genişliğinde açar (yana taşma, 44 piksel, adsız öge, geri yolu), odak sayacını, iki turu, haftalık görseli ve raporu dener.
+- `araclar/oynat-arayuz.html`: 35 ekranı iki telefon genişliğinde açar (yana taşma, 44 piksel, adsız öge, geri yolu), odak sayacını, iki turu, haftalık görseli ve raporu dener.
 - `araclar/bak.html?h=bugun,konular,defter`: birkaç ekranı dolu bir öğrenci kaydıyla yan yana açar.
 - **Göndermeden bakmak:** `sh araclar/gonder.sh <n>` çalışılan hâli `araclar/on/<n>/` altına kopyalar ve yalnız onu gönderir; kök, yani öğrencinin gördüğü sürüm değişmez. Araçlara `&u=on/<n>/` eklenince kopya denenir. Aşama bitince `node araclar/on-yayin.mjs sil`, `sh araclar/yayinla.sh "mesaj"`.
 - `?onizleme`: uygulamayı geçici soruların göründüğü önizlemede açar. Kaydı ayrıdır, öğrencinin defterine dokunmaz, hiçbir yerden bağlantı verilmez.
@@ -109,9 +110,14 @@ Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gö
 - Yazı tipleri önden yüklenir; yedek yazı tipi ölçüsü ayarlı olduğu için ilk açılışta satırlar kaymaz.
 - Ders renklerinin hepsi açık ve koyu görünümde en az 5,0 karşıtlıkta. Renk tek başına anlam taşımaz; simge ya da yazı eşlik eder.
 
+**7. aşama**
+- 18 ders oldu: Matematik 3, Türkçe 3, Fen 3 (DNA, basınç, mevsimler), İnkılap 3 (Milli Uyanış, Milli Destan, inkılaplar), Din 3 (kader, zekât, din ve hayat), İngilizce 3 (tourism, friendship, in the kitchen). Her biri 3-5 dakika. Hepsi gerçek tarayıcıda baştan sona oynatıldı, bütün tuvallerine bakıldı.
+- İngilizce derste telefonun Türkçe sesi konuştuğu için İngilizce sözlerin okunuşu Türkçe harflerle, yaklaşık verilir; doğrusu altyazıda yazılıdır.
+- 3 kısa video: köklü sayının dışına çıkarma (90 sn), fiilimsi (79 sn), katı basıncı (66 sn). Hepsi 1 MB'ın altında, sessiz, altyazısı görüntüde. **Konular tahminle seçildi:** öğrencilerin en çok takıldığı konu için elimizde henüz sonuç yok; veri gelince değiştirilebilir.
+- Video dokunmadan inmez, düğmede boyutu yazar, internet yoksa derse yönlendirir. Dışarıdan video gömülmez.
+
 ## Sonraki aşamalar için notlar
 - **8 (2. deneme soruları):** Özgün yazılır; gerçek sınavdan ya da yayınevinden soru, kurgu, sayı, şekil alınmaz (yasak kurgu listesi içerik kurallarında). Sayısal cevaplar kodla hesaplanır, öbürleri cevap anahtarı görülmeden ikinci kez çözülür; uyuşmayan soru düzeltilir ya da atılır. Şekiller görüntü olarak açılıp ölçüsüne bakılır. Zorluk hedefi planda.
-- **7 (kalan dersler):** 12 ders aynı yolla yazılır (`araclar/dersler/`), `araclar/ders-bak.html` ile bütün tuvallerine bakılır, `araclar/oynat-ders.html` ile oynatılır. 3 dikey MP4 aynı veriden üretilir; pakete girmez, dokununca ve boyutu söylenerek açılır.
 - **Her aşamada:** hiçbir soru ve anlatım silinmez; önce ve sonra sayılır. Uygulamada başka uygulamanın adı geçmez.
 
 ## Ölçüler
@@ -125,8 +131,10 @@ Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gö
 | 1.7 | 397 | 59 | 1881 + 90 deneme | 66, gerçek tarayıcıda 21 adımlık soru defteri oynatması | 9,70 MB |
 | 1.8 | 397 | 59 | 1881 + 90 deneme | 70, gerçek tarayıcıda 6 dersin üç hâliyle oynatılması | 9,79 MB |
 | 1.9 | 397 | 59 | 1881 + 90 deneme | 76, gerçek tarayıcıda 34 ekran iki genişlikte, odak, iki tur, görsel, rapor | 9,83 MB |
+| 2.0 | 397 | 59 | 1881 + 90 deneme | 77, gerçek tarayıcıda 12 yeni dersin oynatılması, 35 ekran, video | 9,95 MB |
 
 ## Sürüm notları
+**2.0 (25 Aralık 2026):** Ders izle 18 derse çıktı: Fen, İnkılap, Din ve İngilizce de geldi. Üç konuya (kareköklü ifadeler, fiilimsiler, basınç) altyazılı kısa video eklendi; internetle açılır, boyutu önceden yazar. Eski defterin olduğu gibi durur.
 **1.9 (25 Aralık 2026):** Arayüz baştan düzenlendi: Bugün ekranında tek büyük iş, her dersin kendi rengi ve simgesi, alt menüde Deneme, her ekranda adıyla yazan geri yolu. Odak sayacı (25 dakika çalışma, 5 dakika mola), sınava kadar plan, denemeden önce iki tur taktiği, haftanın görseli ve tek düğmeyle deneme raporu eklendi. Eski defterin olduğu gibi durur.
 
 **1.8 (25 Aralık 2026):** Ders izle geldi: defter kendi yazar, kendi çizer, telefon Türkçe okur, altyazı hep açıktır; arada durup sorar, bilemezsen başka türlü anlatır. İlk 6 ders: üslü sayıların kuralları, karekökü sadeleştirmek, olasılık, ana düşünce, fiilimsiler, cümlenin ögeleri. İnternetsiz çalışır.
