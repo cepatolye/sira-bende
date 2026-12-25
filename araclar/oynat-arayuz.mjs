@@ -34,7 +34,7 @@ oynat(async()=>{
   // İki tur taktiği, sonra ders denemesi
   await ac('denemeler');const al=yazili('Denemeyi başlat');await bekle(al,'başlat');await bas(al);await bekle(()=>$('#tk'),'taktik');tamam('denemeden önce iki tur anlatılıyor',/İki turda çöz/.test($('h1').textContent)&&!kayit().denemeYarim);await bas('#tg');await bas('#tk');
   await bekle(()=>$('.kokcumle')&&kayit().denemeYarim,'ilk soru');const N=kayit().denemeYarim.ot[0].q.length;
-  for(let i=0;i<N;i++){await bekle(()=>$('.kokcumle')&&$$('.sik').length&&kayit().denemeYarim.i===i,`${i+1}. soru`);if(i===1||i===3){await bas('#im')}else await bas(`.sik[data-i="${i%3}"]>button`);await uyu(15);await bas('#snr')}
+  for(let i=0;i<N;i++){await bekle(()=>$('.kokcumle')&&$$('.sik').length&&kayit().denemeYarim.i===i,`${i+1}. soru`);if(i===1||i===3){await bas('#im')}else await bas(`.sik[data-i="${i%3}"]>button`);await uyu(i===N-1?1300:15);await bas('#snr')}
   await bekle(()=>$('#bit'),'son kontrol');k=kayit();tamam('ilk tur yazıldı, iki soru sona kaldı',k.denemeYarim.ot[0].t1?.kalan?.length===2);
   // Süreyi ileri al: ilk tur bir dakika sürmüş, dönüşler yazılsın diye soruya geri dön
   await bas('#don');await uyu(80);await bas('[data-e="dIzgara"]');await bas('[data-g="1"]');await bekle(()=>kayit().denemeYarim.i===1&&$('.kokcumle'),'2. soruya dönüş');await bas('.sik[data-i="0"]>button');await uyu(30);

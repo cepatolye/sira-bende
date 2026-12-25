@@ -76,7 +76,7 @@ export default function denemeEkran(u){
   const blok=()=>{const g=[];R.o.q.forEach(([,,d],i)=>{if(g.at(-1)?.ders!==d)g.push({ders:d,ilk:i,n:0});g.at(-1).n++});return g};
   const yeri=i=>{const g=blok().findLast(g=>g.ilk<=i);return {...g,no:i-g.ilk+1}};
   // Son soru görüldükten sonra başka yere gidilince birinci tur biter.
-  const tur=()=>{const o=R.o;if(o.sn.at(-1)>0)X.turBitir(o,simdi())};
+  const tur=()=>{const o=R.o;if(!o.t1&&o.sn.at(-1)>0){X.turBitir(o,simdi());yaz()}};
   function soru(i){olc();const {y,o,m}=R,n=o.q.length;if(i!==n-1)tur();X.turDon(o,i);y.i=i;R.acik={i,t:simdi()};yaz();const q=m.get(o.q[i][0]),b=yeri(i),son=i===n-1;
     ekran(`<div class="dbas"><p><b>${K(dersAd(b.ders))}</b><span>${b.no}. soru <span class="soluk">/ ${b.n}</span></span></p><button class="dimle" id="im" aria-pressed="${!!o.im[i]}">${BAYRAK}Sonra bak</button></div>
     ${q.metin?u.metinHtml(q.metin):''}${q.sekil?`<div class="sekil">${q.sekil}</div>`:''}<h1 class="kokcumle">${kokBicim(q.kok)}</h1>
