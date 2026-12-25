@@ -36,7 +36,7 @@ nav a[aria-current]{color:var(--murekkep);font-weight:700}nav a[aria-current] sv
 mark{background:linear-gradient(transparent 8%,var(--fosfor) 8% 92%,transparent 92%);color:var(--fosforyazi);padding:0 .15em;border-radius:3px}
 sup{font-size:.68em;line-height:0;vertical-align:.55em}u{text-underline-offset:3px;text-decoration-thickness:2px}
 .kesir{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.15;font-size:.88em;margin:0 .15em}.kesir>span:first-child{border-bottom:1.5px solid;padding:0 .25em 1px}.kesir>span:last-child{padding:1px .25em 0}
-.kok{white-space:nowrap}.kok::before{content:"√"}.kokic{border-top:1.5px solid;padding:0 .12em}
+.kok,.bosyer{white-space:nowrap}.kok::before{content:"√"}.kokic{border-top:1.5px solid;padding:0 .12em}
 /* Bugün: defter sayfası */
 .sayfa{position:relative;margin:0 -18px;padding:0 18px 0 62px;display:flex;flex-direction:column;gap:18px}.sayfa::before{content:"";position:absolute;left:48px;top:-24px;bottom:-8px;border-left:2px solid var(--kenar)}
 .tarih{font-family:Kalem;font-size:1.22rem;text-align:right;color:var(--mavi)}

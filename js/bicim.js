@@ -13,7 +13,7 @@ export function bicim(s){
     o+=kacis(s[i]);i++;
   }
   for(const k in ac)if(ac[k])o+=`</${isaret[k]}>`;
-  return o;
+  return o.replace(/-{4,}/g,'<span class="bosyer">$&</span>'); // boşluk çizgisi satır sonunda bölünmesin
 }
 // Sesli okuma için düz metin
 export const duz=s=>String(s??'').replace(/\{\{([^|{}]*(?:\{[^}]*\}[^|{}]*)*)\|((?:[^{}]|\{[^}]*\})*)\}\}/g,'$1 bölü $2').replace(/√\{([^}]*)\}/g,'karekök $1').replace(/\^\{([^}]*)\}/g,' üssü $1').replace(/\*\*|==|__|!!/g,'').replace(/×|·/g,' çarpı ').replace(/÷/g,' bölü ').replace(/→/g,', yani ').replace(/−/g,' eksi ').replace(/\n/g,'. ');
