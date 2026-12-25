@@ -19,13 +19,13 @@ export function sutunla(boy,kap,bosluk=0){const n=boy.length;if(!(kap>0)){boy=bo
 const daire=()=>S.HARF.map(h=>`<i>${h}</i>`).join('');
 // Oturumun ilk yaprağı: kurallar ve cevap kâğıdı.
 export const kapakKagit=(ad,o,no)=>`<div class="kkapak"><p class="kust"><b>Sıra Bende</b><span>${K(ad)}</span></p><h2>${no}. oturum: ${K(o.ad)}</h2>
-  <ul><li><b>${o.ders.reduce((a,x)=>a+x[2],0)} soru, ${o.dk} dakika.</b> Süreyi sen tut, bitince kalemi bırak.</li><li>Her sorunun tek doğru cevabı var. 3 yanlış 1 doğruyu götürür.</li><li>Cevaplarını bu sayfaya işaretle. Bitince uygulamada <b>Optik formu doldur</b> düğmesine bas, sonucunu gör.</li></ul>
+  <ul><li><b>${o.ders.reduce((a,x)=>a+x[2],0)} soru, ${o.dk} dakika.</b> Süreyi sen tut, bitince kalemi bırak.</li><li>Her sorunun tek doğru cevabı var. 3 yanlış 1 doğruyu götürür.</li><li>Cevaplarını bu sayfaya işaretle; bitince uygulamada <b>Optik formu doldur</b> düğmesine bas.</li></ul>
   <p class="ksaat"><span>Tarih:</span><span>Başladığım saat:</span><span>Bitirdiğim saat:</span></p>
   <div class="kform">${o.ders.map(([,a,n])=>`<section><h3>${K(a)}</h3>${Array.from({length:n},(_,i)=>`<p><b>${i+1}</b>${daire()}</p>`).join('')}</section>`).join('')}</div>
   <p class="kalt">Bu deneme Sıra Bende uygulamasının kendi sorularıdır; resmî sınav değildir.</p></div>`;
 export const sayfaKagit=({ad,oturum,ders,sol,sag,no,not})=>`<div class="kbas"><span>Sıra Bende, ${K(ad)}</span><b>${K(ders)}</b><span>${K(oturum)} oturum</span></div><div class="kiki"><div class="kkol">${sol}</div><div class="kkol">${sag}</div></div><div class="kson"><span>${K(not)}</span><b>${no}</b></div>`;
 // Karalama yeri isteyen derslerde sorunun altı geniş bırakılır (mm).
-const BOSLUK={matematik:34,fen:8},AZ=5,MM=96/25.4;
+const BOSLUK={matematik:26,fen:6},AZ=4,MM=96/25.4;
 
 export default function kitapcikEkran(u){
   const {$,$$,ana,K,koy,dg,bag,git,yaz,simdi,denemeAl,soyle,tarih}=u,D=u.D,Y=()=>u.yapi(),E={},olay={};let tur=0;
@@ -51,7 +51,7 @@ export default function kitapcikEkran(u){
       <div class="cipler" id="kot">${[['hepsi','İki oturum'],...ot.map(o=>[o.id,ad(o)])].map(([i,a])=>`<button class="cip" data-o="${i}" aria-pressed="${secili===i}">${K(a)}</button>`).join('')}</div>
       <p id="kbilgi" role="status"></p><div class="sira"><button class="dg" id="kyaz" disabled>Yazdır</button>${bag('Optik formu doldur','optik/'+id,'iki')}</div>
       <details><summary>Yazıcın yoksa</summary><div><p>“Yazdır”a bas, yazıcı yerine <strong>PDF olarak kaydet</strong>’i seç. Dosyayı kırtasiyede ya da okulda bastırabilirsin.</p></div></details>
-      <h2>Önizleme</h2></div><div class="kitapkap" role="img" aria-label="Basılacak sayfaların küçük görünümü"><div class="kitap" id="kitap"></div></div><div class="ekranda">${bag('Geri dön','tam/'+id,'iki')}</div>`);
+      <h2>Önizleme</h2></div><div class="kitapkap" aria-hidden="true"><div class="kitap" id="kitap"></div></div><div class="ekranda">${bag('Geri dön','tam/'+id,'iki')}</div>`);
     const ciz=()=>diz(x,ot.filter(o=>secili==='hepsi'||o.id===secili));
     $$('#kot .cip',ana).forEach(c=>c.onclick=()=>{secili=c.dataset.o;$$('#kot .cip',ana).forEach(z=>z.setAttribute('aria-pressed',z===c));ciz()});
     $('#kyaz').onclick=()=>{const b=document.title;document.title=`${x.ad}${secili==='hepsi'?'':', '+ot.find(o=>o.id===secili).ad.toLocaleLowerCase('tr')}`;const geri=()=>{document.title=b};addEventListener('afterprint',geri,{once:true});if(window.print)window.print();else{geri();$('#kbilgi').textContent='Bu tarayıcı yazdıramıyor. Sayfayı telefonun kendi tarayıcısında aç.'}};

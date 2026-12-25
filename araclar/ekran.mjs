@@ -18,6 +18,7 @@ else if(s==='optik'){const f=S.optikKur(G,YAPI,t);f.c[0]=f.c[0].map((_,j)=>j%9==
 localStorage.setItem('sira-bende-onizleme',JSON.stringify(d));
 const bekle=ms=>new Promise(r=>setTimeout(r,ms));
 for(const w of (p.get('w')||'360,414').split(',')){const f=document.createElement('iframe');f.style.width=w+'px';f.style.height=(p.get('h')||800)+'px';f.title=w;f.src='../?onizleme#/'+hash;document.body.append(f);
-  f.onload=async()=>{for(const k of tikla)for(let n=0;n<60;n++){await bekle(100);const e=f.contentDocument.querySelector(k);if(e){e.click();break}}if(p.get('baski'))for(const c of [...f.contentDocument.styleSheets])for(const r of [...c.cssRules])if(r.media?.mediaText==='print')for(const x of r.cssRules)c.insertRule(x.cssText,c.cssRules.length);
+  f.onload=async()=>{for(const k of tikla)for(let n=0;n<60;n++){await bekle(100);const e=f.contentDocument.querySelector(k);if(e){e.click();break}}if(s==='kitapcik')for(let n=0;n<150;n++){await bekle(100);const e=f.contentDocument.querySelector('#kyaz');if(e&&!e.disabled)break}
+    if(p.get('yan'))f.setAttribute('aria-hidden','true');if(p.get('baski'))for(const c of [...f.contentDocument.styleSheets])for(const r of [...c.cssRules])if(r.media?.mediaText==='print')for(const x of r.cssRules)c.insertRule(x.cssText,c.cssRules.length);
     if(p.get('yan'))f.contentDocument.styleSheets[0].insertRule(`.kitap{display:flex!important;flex-flow:row wrap!important;gap:24px!important;width:auto!important;zoom:${+p.get('yan')}!important}`,f.contentDocument.styleSheets[0].cssRules.length);
     const y=+(p.get('y')||0);if(y){await bekle(900);f.contentWindow.scrollTo(0,y)}}}
