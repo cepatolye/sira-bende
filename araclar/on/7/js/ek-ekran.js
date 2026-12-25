@@ -20,7 +20,7 @@ export default function ekEkran(u){
   olay.odakBasla=t=>{X.odakBasla(D(),t,simdi());yaz();E.odak()};
   olay.odakBitir=()=>{dur();const cl=D().odak.tur==='calis',dk=X.odakBitir(D(),simdi());yaz();koy(`<h1>${cl?dk?`${dk} dakika yazıldı`:'Sayaç durdu':'Mola bitti'}</h1><p>${cl?dk?'Yarım kalan süre de sayılır.':'Bir dakika dolmadan bırakınca süre yazılmaz.':'Hazırsan yeniden başlayabilirsin.'} ${haftaYazi()}</p><div class="sira">${dg('25 dakikayı başlat','odakBasla:calis')}${bag('Bugüne dön','bugun','iki')}</div>`)};
   // Bugün ekranındaki satır: sayaç işliyorsa kalan süreyi yazar.
-  const odakSatir=()=>{const x=X.odakDurum(D(),simdi()),h=X.odakHafta(D(),simdi());return {h:'odak',s:'saat',ad:x?(x.bitti?'Süren doldu':x.tur==='calis'?'Odak sayacın işliyor':'Moladasın'):'Odak sayacı',alt:x?(x.bitti?'Bakmak için dokun':`${Math.ceil(x.kalan/60)} dakika kaldı`):h?`Bu hafta ${h} dakika`:'Kâğıtta çalışırken: 25 dakika, sonra mola'}};
+  const odakSatir=()=>{const x=X.odakDurum(D(),simdi()),h=X.odakHafta(D(),simdi());return {h:'odak',s:'saat',ad:x?(x.bitti?'Süren doldu':x.tur==='calis'?'Odak sayacın işliyor':'Moladasın'):'Odak sayacı',alt:x?(x.bitti?'Bakmak için dokun':`${Math.ceil(x.kalan/60)} dakika kaldı`):h?`Bu hafta ${h} dakika`:'25 dakika çalış, 5 dakika mola'}};
   /* ---------- sınava kadar plan ---------- */
   const ara=x=>{const a=new Date(x.bas),b=new Date(x.son);return a.getMonth()===b.getMonth()?`${a.getDate()}-${tarih(x.son)}`:`${tarih(x.bas)} - ${tarih(x.son)}`};
   E.plan=()=>{const t=simdi(),l=X.takvim(D(),t),s=Z.sinavi(D()),g=Z.kalanGun(D(),t);if(!l.length)return koy(`<h1>Planım</h1><p>Sınav tarihi geçti. Yeni dönemin tarihi açıklanınca planın yenilenir.</p>`);
