@@ -4,4 +4,4 @@
      iki sonucu ve eski kaydı karşılaştırır, kitapçık sayfalarının taşmadığına bakar. Yalnız önizleme kaydını kullanır.
      Örnek: araclar/oynat.html?d=deneme-01 -->
 <style>body{margin:0;padding:12px;font:15px/1.5 sans-serif;display:flex;gap:16px;align-items:flex-start}iframe{width:414px;height:860px;border:1px solid #999;flex:none}ol{margin:0;padding-left:1.4em}.kotu{color:#b00;font-weight:700}</style></head>
-<body><iframe id="f" title="uygulama"></iframe><div><h1 id="durum">Oynuyor…</h1><ol id="liste"></ol></div><script type="module" src="oynat.mjs"></script></body></html>
+<body><iframe id="f" title="uygulama"></iframe><div><h1 id="durum">Oynuyor…</h1><ol id="liste"></ol></div><script type="module">import("./oynat.mjs?"+Date.now())</script></body></html>
