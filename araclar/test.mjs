@@ -1,8 +1,9 @@
 import assert from 'node:assert/strict';import * as H from '../js/hedef.js';
-import * as M from '../js/motor.js';import {bicim,duz,cumleler} from '../js/bicim.js';
+import * as M from '../js/motor.js';import {bicim,kokBicim,duz,cumleler} from '../js/bicim.js';
 const T=+new Date('2026-12-23T18:00');const K=[{id:'a',ders:'matematik',ad:'A',onkosul:[]},{id:'b',ders:'turkce',ad:'B',onkosul:[]},{id:'c',ders:'matematik',ad:'C',onkosul:['a']}];
 const S=(...x)=>x.map((d,i)=>({dogru:!!d,basamak:[1,1,2,3,4][i]}));let n=0;const dene=(ad,f)=>{f();n++;console.log('  geçti:',ad)};
 dene('HTML kaçışı',()=>assert.equal(bicim('<img onerror=x>'),'&lt;img onerror=x&gt;'));
+dene('soru kökündeki I, II, III yargıları ayrı dizilir',()=>{const h=kokBicim('Buna göre,\nI. A **doğrudur**.\nII. B < C\nyargılarından hangileri doğrudur?');assert.equal(h,'Buna göre,<span class="oncul"><b>I.</b> <span>A <strong>doğrudur</strong>.</span></span><span class="oncul"><b>II.</b> <span>B &lt; C</span></span>yargılarından hangileri doğrudur?');assert.equal(kokBicim('Tek satır\nikinci satır'),bicim('Tek satır\nikinci satır'));assert.equal(kokBicim('I. **a\nII. b**'),bicim('I. **a\nII. b**'))});
 dene('üs, kök, kesir iç içe',()=>{const h=bicim('{{1|2^{3}}} + √{2^{4}}');assert.match(h,/kesir/);assert.match(h,/2<sup>3<\/sup>/);assert.match(h,/kokic">2<sup>4/);assert.ok(!h.includes('{')&&!h.includes('}'))});
 dene('işaretler kapanır',()=>assert.equal(bicim('**a** ==b'),'<strong>a</strong> <mark>b</mark>'));
 dene('sesli okuma düz metin',()=>assert.equal(duz('2^{3}×4').includes('üssü 3 çarpı'),true));

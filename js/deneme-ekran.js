@@ -1,5 +1,6 @@
 // Deneme ekranları: seçim, sınav, ızgara, optik form, mola, sonuç. Kurallar deneme.js'dedir; burada yalnız çizim ve düğmeler var.
 import * as S from './deneme.js';
+import {kokBicim} from './bicim.js';
 const BAYRAK='<svg class="bayrak" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4M6 4h12l-3 4.500 3 4.500H6"/></svg>';
 export const sureAd=sn=>{sn=Math.round(sn);if(sn<60)return `${sn} sn`;const d=sn/60|0,s=sn%60;return s?`${d} dk ${s} sn`:`${d} dk`};
 const kalanAd=sn=>sn<=60?'1 dakikadan az':`${Math.ceil(sn/60)} dk`;
@@ -72,7 +73,7 @@ export default function denemeEkran(u){
   const yeri=i=>{const g=blok().findLast(g=>g.ilk<=i);return {...g,no:i-g.ilk+1}};
   function soru(i){olc();const {y,o,m}=R,n=o.q.length;y.i=i;R.acik={i,t:simdi()};yaz();const q=m.get(o.q[i][0]),b=yeri(i),son=i===n-1;
     ekran(`<div class="dbas"><p><b>${K(dersAd(b.ders))}</b><span>${b.no}. soru <span class="soluk">/ ${b.n}</span></span></p><button class="dimle" id="im" aria-pressed="${!!o.im[i]}">${BAYRAK}Sonra bak</button></div>
-    ${q.metin?u.metinHtml(q.metin):''}${q.sekil?`<div class="sekil">${q.sekil}</div>`:''}<h1 class="kokcumle">${B(q.kok)}</h1>
+    ${q.metin?u.metinHtml(q.metin):''}${q.sekil?`<div class="sekil">${q.sekil}</div>`:''}<h1 class="kokcumle">${kokBicim(q.kok)}</h1>
     <div class="siklar harfli">${o.sr[i].map((x,h)=>`<div class="sik ${o.c[i]===x?'sec':''} ${o.el[i]>>x&1?'elendi':''}" data-i="${x}"><button aria-pressed="${o.c[i]===x}"><span class="harf">${S.HARF[h]}</span><span class="sikic">${u.sikIc(q,x)}</span></button><button class="ele" aria-label="${S.HARF[h]} şıkkını ${o.el[i]>>x&1?'geri al':'ele'}">${o.el[i]>>x&1?'Geri al':'Ele'}</button></div>`).join('')}</div>
     <div class="arac"><button class="dg sade" id="sil" ${o.c[i]==null?'hidden':''}>Cevabı sil</button><button class="dg sade" id="kr">Karalama kâğıdı</button>${u.sesVar()?'<button class="dg sade" id="ok">Sesli oku</button>':''}<button class="dg sade" data-e="hataBildir:${K(q.id)}">Bu soruda hata var</button></div><div id="hb"></div><div id="karala"></div>
     <div class="sira altta"><button class="dg iki" id="onc" ${i?'':'disabled'}>Önceki</button><button class="dg" id="snr">${son?'Son kontrol':'Sonraki'}</button></div>`);

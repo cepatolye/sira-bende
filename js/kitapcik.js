@@ -1,13 +1,13 @@
 // Kâğıtta deneme: kitapçığı A4 sayfalara dizip yazdırır, kâğıttaki cevapları optik formdan alır.
 // Yazdırmayı tarayıcı yapar, ek kütüphane yoktur. Kitapçıkta cevap, ipucu ve çözüm bulunmaz.
-import {bicim as B,kacis as K} from './bicim.js';
+import {bicim as B,kokBicim,kacis as K} from './bicim.js';
 import * as S from './deneme.js';
 
 /* ---------- dizgi: ekrandan bağımsız, araclar/test.mjs dener ---------- */
 const sade=s=>String(s).replace(/\^\{|√\{|\{\{|\*\*|==|__|!!|[{}|]/g,'');
 // Kısa şıklar yan yana (4), orta boylar ikişerli, uzunlar alt alta dizilir.
 export const sikDuzen=q=>{if(q.sikSekil)return 2;const n=Math.max(...q.sik.map(x=>sade(x).length));return n<=6?4:n<=17?2:1};
-export const soruKagit=(q,no)=>`<article class="ksoru"><b class="kno">${no}.</b><div class="kgov">${q.metin?`<div class="kmetin">${q.metin.split('\n').map(p=>`<p>${B(p)}</p>`).join('')}</div>`:''}${q.sekil?`<div class="sekil">${q.sekil}</div>`:''}<p class="kkok">${B(q.kok)}</p><div class="ksik k${sikDuzen(q)}">${q.sik.map((s,i)=>`<p><b>${S.HARF[i]})</b><span>${q.sikSekil?q.sikSekil[i]:B(s)}</span></p>`).join('')}</div></div></article>`;
+export const soruKagit=(q,no)=>`<article class="ksoru"><b class="kno">${no}.</b><div class="kgov">${q.metin?`<div class="kmetin">${q.metin.split('\n').map(p=>`<p>${B(p)}</p>`).join('')}</div>`:''}${q.sekil?`<div class="sekil">${q.sekil}</div>`:''}<p class="kkok">${kokBicim(q.kok)}</p><div class="ksik k${sikDuzen(q)}">${q.sik.map((s,i)=>`<p><b>${S.HARF[i]})</b><span>${q.sikSekil?q.sikSekil[i]:B(s)}</span></p>`).join('')}</div></div></article>`;
 // Soruları sırayı bozmadan sütunlara böler: sayfa sayısı en az, sütunlardaki boşluk en eşit olacak biçimde.
 // boy: soruların yüksekliği, kap: sütunun yüksekliği, bosluk: her sorunun altında kalması istenen yer.
 export function sutunla(boy,kap,bosluk=0){const n=boy.length;if(!(kap>0)){boy=boy.map(()=>1);kap=3;bosluk=0}
