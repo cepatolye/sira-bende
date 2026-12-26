@@ -9,9 +9,9 @@ const bak=ne=>{if(D().documentElement.scrollWidth>W().innerWidth+1){const e=$$('
 const temizMi=ne=>{for(const k of [...kotu].slice(0,30)){const li=document.createElement('li');li.className='kotu';li.textContent=k;document.getElementById('liste').append(li)}tamam(ne,!kotu.size)};
 oynat(async()=>{bosalt(KIP);bosalt(YON);
   // 1. Ayarlar'dan giriş
-  kur(eskiKayit(['odak','iz','izle','sorum']));await ac('yonetici');tamam('öğrenci panel adresini yazsa da Bugün açılır',!$('#yserit')&&/Bugün/.test(baslik()));
+  const ek=eskiKayit(['odak','iz','izle','sorum']);ek.ayar={...ek.ayar,tema:'koyu',yazi:1.12};kur(ek);await ac('yonetici');tamam('öğrenci panel adresini yazsa da Bugün açılır',!$('#yserit')&&/Bugün/.test(baslik()));
   await ac('ayar');doldur('#ad','Elif');await bekle(()=>JSON.parse(ogr()).ad==='Elif','ad yazıldı');tamam('başka ad yazınca ad olarak kaydoluyor',!localStorage.getItem(KIP));
-  const once=ogr();doldur('#ad',' sınama  DEFTERİ ');await panelde();tamam('kelime yazılınca panel açıldı, öğrencinin adı ve kaydı aynı',ogr()===once&&!localStorage.getItem(YON).toLowerCase().includes(DENEME_KELIME.toLowerCase()));tamam('yönetici kaydının adı: Yönetici',yon().ad==='Yönetici');
+  const once=ogr();doldur('#ad',' sınama  DEFTERİ ');await panelde();tamam('kelime yazılınca panel açıldı, öğrencinin adı ve kaydı aynı',ogr()===once&&!localStorage.getItem(YON).toLowerCase().includes(DENEME_KELIME.toLowerCase()));tamam('yönetici kaydının adı: Yönetici',yon().ad==='Yönetici');const gor=()=>D().documentElement.dataset.tema==='koyu'&&yon().ayar.yazi===1.12;tamam('panel öğrencinin görünüm ayarıyla açılıyor',gor());
   // 2. Bütün ekranlar, iki genişlik
   let n=0;for(const g of [340,390]){F.style.width=g+'px';await git('yonetici');bak(g+' panel');await git('yekranlar');bak(g+' ekranlar');const l=$$('#ana .mr').map(a=>a.getAttribute('href').slice(2));n=l.length;for(const h of l){await git(h);if(/^sonuc|^kitapcik|^izle/.test(h))await uyu(400);bak(g+' '+h)}}
   temizMi(`${n} ekranın hepsi iki genişlikte açıldı`);
@@ -35,6 +35,7 @@ oynat(async()=>{bosalt(KIP);bosalt(YON);
   await git('yara/uslu-h01');await bekle(()=>$('.ysoru'),'arama');tamam('kimlikle arama tek soru buluyor',$$('.ysoru').length===1&&$('.ysoru').open);await git('yara/'+encodeURIComponent('Çanakkale'));await bekle(()=>/sonuç/.test($('#ys').textContent),'kelime');tamam('kelimeyle arama: '+$('#ys').textContent.trim(),$$('.ysoru').length>1);bak('arama');
   // 8. Örnek öğrenciler
   for(const [d,h] of [['ilk','bugun'],['takildi','bugun'],['acilis','hos'],['dolu','bugun']]){await git('yonetici');await bas(`[data-e="yDefter:${d}"]`);await bekle(()=>W().location.hash==='#/'+h&&$('#ana h1')&&baslik()!=='Yönetici paneli',d);bak('defter '+d);if(d==='takildi'){tamam('sınavı geçemeyen örnekte uyarı var',/sınavını geç/.test($('#ana').textContent));await git('konu/kalitim');if($$('#ana button[disabled]').length||/Önce sınavı geç/.test($('#ana').textContent))kotu.add('takılan öğrencide konu kilitli')}}temizMi('dört örnek öğrenci açılıyor, hiçbirinde konu kilitlenmiyor');
+  tamam('örnek öğrenci seçince görünüm ayarı değişmiyor',gor());
   // 9. Ayarlar, silme, çıkış
   await git('ayar');tamam('yönetici ayarında ad kutusu yok',!$('#ad'));await bas('[data-e=sil1]');await bas('[data-e=sil2]');await uyu(300);tamam('yöneticide “sil” öğrencinin kaydına dokunmuyor',ogr()===once);
   await git('tuzak');await git('yonetici');await bas('[data-e=yCik]');await dis();tamam('çıkınca öğrenci kaydı harfi harfine aynı',ogr()===once&&!localStorage.getItem(KIP));tamam('öğrencinin adı yerinde',/Elif/.test(baslik()));tasma('bugün');

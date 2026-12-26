@@ -80,7 +80,7 @@ export default function yoneticiEkran(u){
     yCik(){u.kipDegis(0)},hders(d){u.dersKoy(d);git('hap')},
     async yKur(ne){const t=simdi(),Yp=u.yapi(),G=ne==='dolu'||ne==='takildi'?await denemeAl(u.yapi().acik[0]).catch(()=>null):null,d=Y.ornek(ne,{Y:Yp,G,t});await u.fotoDepo().bosalt().catch(()=>{});
       if(d.sorum.length)try{const id=t-3*M.GUN-1;await u.fotoDepo().koy(id,await ornekFoto());d.sorum.push({...d.sorum[0],id,t:id,tur:'foto',ders:'matematik',konu:'karekoklu',metin:'',sik:null,tuzak:null,dogru:1,not:'Kökü nasıl çarpacağımı bulamadım',sonra:t-1})}catch{}
-      u.oturum(null);u.defterKoy(d)},
+      Object.assign(d.ayar,u.gorunusu());u.oturum(null);u.defterKoy(d)},
     async yDefter(ne){await olay.yKur(ne);git(ne==='acilis'?'hos':'bugun')},
     // Her adım, konuya ilk kez giren öğrencideki gibi baştan açılır.
     yAdim(id,a){const d=D(),t=simdi();d.yarim=null;if(a==='yoklama')delete d.konu[id];else{const k=M.konuBasla(d,id,t);if(a.startsWith('kanit'))Object.assign(k,{asama:a==='kanit7'?'bekle7':'bekle21',adim:M.ADIMLAR.length,sonra:t});else if(k.asama!=='calis')Object.assign(k,{asama:'calis',sonra:0})}u.yaz();u.baslat(a.startsWith('kanit')?{tur:'kanit',konu:id,dk:5}:{tur:'adim',konu:id,adim:a,dk:M.ADIMLAR[M.adimNo(a)].dk})},
