@@ -4,7 +4,7 @@ const AY=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos',
 const tarih=(t,g)=>{const d=new Date(t);return `${d.getDate()} ${AY[d.getMonth()]}${g?` ${d.getFullYear()}, ${GN[d.getDay()]}`:''}`};
 /* ---------- kayıt ---------- */
 // ?onizleme: geliştirme sırasında geçici denemeyi açar (?onizleme=ad: aynı anda süren denemeler karışmasın diye kendi adıyla). Ayrı kayda yazar, öğrencinin defterine dokunmaz; hiçbir yerden bağlantı verilmez.
-const SURUM='2.1',ONIZLEME=/[?&]onizleme\b/.test(location.search),ONEK=/[?&]onizleme=(\w+)/.exec(location.search)?.[1],GECICI='deneme-00',OGRENCI=ONIZLEME?'sira-bende-onizleme'+(ONEK?'-'+ONEK:''):'sira-bende-1',KIP=YN.kipAnahtari(OGRENCI);let D=M.bos(),kayitsiz=false;
+const SURUM='2.2',ONIZLEME=/[?&]onizleme\b/.test(location.search),ONEK=/[?&]onizleme=(\w+)/.exec(location.search)?.[1],GECICI='deneme-00',OGRENCI=ONIZLEME?'sira-bende-onizleme'+(ONEK?'-'+ONEK:''):'sira-bende-1',KIP=YN.kipAnahtari(OGRENCI);let D=M.bos(),kayitsiz=false;
 // Yönetici görünümü: isim kısmına yönetici kelimesi yazılınca açılır. Kendi kaydına yazar; öğrencinin kaydından yalnız görünüm ayarı okunur, kayıt değişmez.
 const YONETICI=(()=>{try{return localStorage.getItem(KIP)==='1'}catch{return false}})(),ANAHTAR=YN.kayitAnahtari(OGRENCI,YONETICI);let dondu=false;
 const kipDegis=ac=>{try{ac?localStorage.setItem(KIP,'1'):localStorage.removeItem(KIP)}catch{return}dondu=true;history.replaceState(null,'',location.pathname+location.search+(ac?'#/yonetici':'#/bugun'));location.reload()};
