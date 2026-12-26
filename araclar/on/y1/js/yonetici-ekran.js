@@ -1,7 +1,6 @@
 // Yönetici paneli: bütün konu, soru, anlatım, ders ve denemeler tek yerde, kilitsiz. Yalnız yönetici görünümünde yüklenir.
 // Panelin kendi kaydı vardır (yonetici.js); buradaki hiçbir düğme öğrencinin kaydına yazmaz.
 import * as Y from './yonetici.js';
-import {duz} from './bicim.js';
 const PANEL=new Set(['yonetici','yders','ykonu','yanlat','ydeneme','yara','yekranlar']),HARF='ABCD';
 export default function yoneticiEkran(u){
   const {$,$$,ana,K,B,KB,M,koy,dg,git,simdi,kon,konuAl,soruBul,denemeAl,DERS,dersler,al,liste,metinHtml,sikIc}=u,D=u.D,E={},olay={};
@@ -35,12 +34,11 @@ export default function yoneticiEkran(u){
     $$('#yk .cip',ana).forEach(c=>c.onclick=()=>{kume=c.dataset.k;$$('#yk .cip',ana).forEach(z=>z.setAttribute('aria-pressed',z===c));ciz()});ciz()};
 
   /* ---------- soru: kök, şıklar, cevap, tuzaklar, ipucu ve çözüm bir arada ---------- */
-  const kisa=t=>{t=duz(t).replace(/\s+/g,' ');return K(t.length>100?t.slice(0,97)+'…':t)};
   const kunye=q=>[q.rol==='calis'||!q.rol?`${q.basamak}. basamak`:`${Y.ROL[q.rol]}, ${q.basamak}. basamak`,q.sekil||q.sikSekil?'şekilli':'','cevap '+K(Y.dogruYazi(q))].filter(Boolean).join(' · ');
   const icerik=({q,konu})=>`${q.metin?metinHtml(q.metin):''}${q.sekil?`<div class="sekil">${q.sekil}</div>`:''}<p class="kokcumle">${KB(q.kok)}</p>${q.sik?`<ol class="duzsik">${q.sik.map((_,i)=>`<li class="${i===q.dogru?'dogru':''}"><b>${HARF[i]}</b><span>${sikIc(q,i)}${i===q.dogru?'<small>Doğru cevap</small>':q.tuzak?.[i]?`<small>Tuzağı: ${B(q.tuzak[i])}</small>`:''}</span></li>`).join('')}</ol>`:`<p>Cevap: <strong>${B(q.cevap)}</strong></p>`}
     ${q.ipucu?.length?`<div class="ipucu"><p><strong>İpuçları</strong></p><ol>${q.ipucu.map(x=>`<li>${B(x)}</li>`).join('')}</ol></div>`:''}<h3>Çözüm</h3><div class="ycoz"><div class="kagit">${q.cozum.map(c=>`<span class="satir">${B(c)}</span>`).join('')}</div></div>
     <div class="arac"><button class="dg sade" data-y="izle">Çözümü öğrenci gibi izle</button>${dg('Soruyu öğrenci gibi çöz',`yCoz:${q.id}:${konu}`,'sade')}</div><p class="soluk kucuk">${q.id} · hedef süre ${q.sure} saniye · ${K(kon(konu)?.ad||'')}</p>`;
-  function soruListe(el,l){el.innerHTML=`${l.length>1?'<div class="arac"><button class="dg sade" data-y="hepsi">Hepsini aç</button></div>':''}<div class="ysorular">${l.map(({q},i)=>`<details class="ysoru"><summary><span class="yno">${i+1}</span><span class="yoz">${kisa(q.kok)}<small>${kunye(q)}</small></span></summary><div></div></details>`).join('')}</div>`;
+  function soruListe(el,l){el.innerHTML=`${l.length>1?'<div class="arac"><button class="dg sade" data-y="hepsi">Hepsini aç</button></div>':''}<div class="ysorular">${l.map(({q},i)=>`<details class="ysoru"><summary><span class="yno">${i+1}</span><span class="yoz"><span class="ykok">${B(String(q.kok).replace(/\n/g,' '))}</span><small>${kunye(q)}</small></span></summary><div></div></details>`).join('')}</div>`;
     const d=$$('.ysoru',el);d.forEach((e,i)=>e.ontoggle=()=>{const k=$('div',e);if(!e.open||k.innerHTML)return;k.innerHTML=icerik(l[i]);$('[data-y=izle]',k).onclick=()=>u.cozumIzle($('.ycoz',k),l[i].q)});
     const h=$('[data-y=hepsi]',el);if(h)h.onclick=()=>{const ac=d.some(e=>!e.open);d.forEach(e=>e.open=ac);h.textContent=ac?'Hepsini kapat':'Hepsini aç'};if(l.length===1)d[0].open=true}
 
