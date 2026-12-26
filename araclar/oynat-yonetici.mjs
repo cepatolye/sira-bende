@@ -24,7 +24,7 @@ oynat(async()=>{bosalt(KIP);bosalt(YON);
   temizMi(`${konu} konu kilitsiz, ${soru} soru cevap ve çözümüyle açılıyor`);
   await git('yanlat/uslu');await bas('#yh');await bekle(()=>$$('.yparca>div').every(e=>e.innerHTML),'anlatım parçaları');bak('anlatım');temizMi(`anlatımın ${$$('.yparca').length} parçası alt alta okunuyor`);
   // 4. Adımlar baştan açılır
-  const AD=['yoklama','hap','kagit','b1','b2','b3','hata','soy','b4','kanit7','kanit21'];for(const a of AD){await git('ykonu/kalitim');$('#ana details').open=true;await bas(`[data-e="yAdim:kalitim:${a}"]`);await bekle(()=>W().location.hash==='#/calis'&&$('#ana h1'),a);bak('adım '+a)}temizMi(`${AD.length} adım sıra beklemeden açılıyor`);
+  const AD=['yoklama','hap','kagit','b1','b2','b3','hata','soy','b4','kanit7','kanit21'];for(const a of AD){await git('ykonu/kalitim');$('#ana details').open=true;await bas(`[data-e="yAdim:kalitim:${a}"]`);await bekle(()=>W().location.hash==='#/calis'&&$('#ana h1'),a);if($('.yaziliyor'))await uyu(2600);bak('adım '+a)}temizMi(`${AD.length} adım sıra beklemeden açılıyor`);
   await bas('#yserit a');await bekle(()=>W().location.hash==='#/ykonu/kalitim'&&$('#yl .ysoru'),'panele dönüş');tamam('“Panele dön” kaldığın konuya getiriyor');
   // 5. Tek soruyu öğrenci gibi çözmek
   await bas('.ysoru summary');await bas(yazili('Soruyu öğrenci gibi çöz'));await bekle(()=>$('#bilme'),'soru');await bas('#bilme');await bas('#dev');await bekle(()=>W().location.hash==='#/ykonu/kalitim'&&$('#yl .ysoru'),'soruya dönüş');tamam('soru öğrenci gibi çözülüp listeye dönülüyor');
