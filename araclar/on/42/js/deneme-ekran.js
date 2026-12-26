@@ -14,9 +14,9 @@ export default function denemeEkran(u){
   /* ---------- seçim ekranı ---------- */
   // Yarım kalan deneme: adı, durumu ve düğmesi. Deneme ve Bugün ekranları kendi biçiminde çizer.
   const yarimBilgi=()=>{const y=D().denemeYarim;if(!y)return null;const t=simdi(),h=S.ilerlet(y,t),o=y.ot[y.o],s=S.sayim(o);
-    return {ad:`${y.ad}: ${h==='bitti'?'bitti':'sürüyor'}`,dugme:h==='bitti'?'Sonucu gör':h==='mola'?'Devam et':'Denemeye dön',
+    return {ad:y.ad,hal:h==='bitti'?'bitti':'sürüyor',dugme:h==='bitti'?'Sonucu gör':h==='mola'?'Devam et':'Denemeye dön',
       m:h==='soru'?`${o.ad?o.ad+' oturum: ':''}${s.dolu}/${s.n} cevaplı, <strong>${kalanAd(S.kalan(o,t))}</strong> kaldı. Süre işliyor.`:h==='mola'?`${y.ot[y.o-1].ad} oturum bitti. ${o.ad} oturum seni bekliyor.`:'Süre doldu. Cevapların saklandı, sonucun hazır.'}};
-  const yarimKutu=()=>{const y=yarimBilgi();return y?`<section class="kutu yigin denemekutu"><h2>${K(y.ad)}</h2><p>${y.m}</p>${dg(y.dugme,'dDon')}</section>`:''};
+  const yarimKutu=()=>{const y=yarimBilgi();return y?`<section class="kutu yigin denemekutu"><h2>${K(y.ad)}: ${y.hal}</h2><p>${y.m}</p>${dg(y.dugme,'dDon')}</section>`:''};
   let hD='matematik',hK=new Set();
   E.denemeler=async()=>{const L=await Promise.all((Y().denemeler||[]).map(id=>denemeAl(id).catch(()=>null))),d=D();
     const konular=()=>u.konular().filter(k=>k.ders===hD);
