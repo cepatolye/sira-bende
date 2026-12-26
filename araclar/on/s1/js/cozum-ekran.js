@@ -7,9 +7,9 @@ import {bicim as B,duz} from './bicim.js';
 import {isSure} from './ders.js';
 const temiz=s=>s.replace(/[\u2060\u200b]/g,'').replace(/\u00a0/g,' ');
 // Sorunun içinde verilen sözün altını çizer; söz birden çok ögeye bölünmüş olsa da bulur.
-export function isaretle(kap,soz){const t=document.createElement('div');t.innerHTML=B(soz);const ara=temiz(t.textContent).replace(/\s+/g,' ').trim();if(!ara)return false;const w=document.createTreeWalker(kap,NodeFilter.SHOW_TEXT);let s='';const yer=[];while(w.nextNode()){const d=w.currentNode;if(d.parentElement.closest('.isr'))return false;[...d.data].forEach((c,i)=>{if(/[\u2060\u200b]/.test(c))return;c=/\s/.test(c)?' ':c;if(c===' '&&s.endsWith(' '))return;s+=c;yer.push([d,i])})}
+export function isaretle(kap,soz){const t=document.createElement('div');t.innerHTML=B(soz);const ara=temiz(t.textContent).replace(/\s+/g,' ').trim();if(!ara)return false;const w=document.createTreeWalker(kap,NodeFilter.SHOW_TEXT);let s='';const yer=[];while(w.nextNode()){const d=w.currentNode;[...d.data].forEach((c,i)=>{if(/[\u2060\u200b]/.test(c))return;c=/\s/.test(c)?' ':c;if(c===' '&&s.endsWith(' '))return;s+=c;yer.push([d,i])})}
   const b=s.indexOf(ara);if(b<0)return false;const m=new Map();for(let i=b;i<b+ara.length;i++){const [d,o]=yer[i];const x=m.get(d)||[o,o];m.set(d,[Math.min(x[0],o),Math.max(x[1],o)])}
-  for(const [d,[x,y]] of m){const r=document.createRange();r.setStart(d,x);r.setEnd(d,y+1);const e=document.createElement('span');e.className='isr';r.surroundContents(e)}return true}
+  for(const [d,[x,y]] of m){if(d.parentElement.closest('.isr,sup,.gizli'))continue;const r=document.createRange();r.setStart(d,x);r.setEnd(d,y+1);const e=document.createElement('span');e.className='isr';r.surroundContents(e)}return true}
 const S={geri:'<path d="M15 5l-7 7 7 7"/>',ses:'<path d="M4 10v4h3l5 4V6L7 10zM16 9a4 4 0 0 1 0 6M18.500 6.500a8 8 0 0 1 0 11"/>',oynat:'<path d="M8 5l11 7-11 7z" fill="currentColor"/>',dur:'<path d="M8 5v14M16 5v14" stroke-width="4"/>'},sim=x=>`<svg class="sim" viewBox="0 0 24 24" aria-hidden="true">${S[x]}</svg>`;
 export default function cozumEkran(u){
   const {$,$$,al,yaz,sesVar,oku,sus,soyle}=u,D=u.D,depo=new Map(),hareketsiz=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
