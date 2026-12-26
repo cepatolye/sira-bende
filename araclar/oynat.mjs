@@ -1,13 +1,13 @@
 // oynat.html'in kodu. Her adım bir satır yazar; biri tutmazsa başlık "TUTMADI" olur.
 import {bos,GUN} from '../js/motor.js';
-const id=new URLSearchParams(location.search).get('d')||'deneme-01',ANAH='sira-bende-onizleme',OGR='sira-bende-1',F=document.getElementById('f'),al=async f=>(await fetch('../icerik/'+f+'.json')).json();
+const id=new URLSearchParams(location.search).get('d')||'deneme-01',ANAH='sira-bende-onizleme',OGR='sira-bende-1',F=document.getElementById('f'),U=new URLSearchParams(location.search).get('u'),KOK=U?'./'+U:'../',al=async f=>{for(const y of [KOK,'../']){const r=await fetch(`${y}icerik/${f}.json`);if(r.ok)return r.json()}throw Error('dosya yok: '+f)};
 const [X,YAPI]=await Promise.all([al(id),al('sinav-yapisi')]),ders=YAPI.oturum.map(o=>o.ders.flatMap(([d])=>X.ders[d])),Q=ders.flat();
 const satir=(t,c)=>{const li=document.createElement('li');li.textContent=t;li.className=c;document.getElementById('liste').append(li)};
 const yaz=(t,ok=true)=>{if(!ok)throw Error(t);satir('tamam: '+t,'')},ayni=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
 const uyu=ms=>new Promise(r=>setTimeout(r,ms)),W=()=>F.contentWindow,D=()=>F.contentDocument,$=s=>D().querySelector(s),$$=s=>[...D().querySelectorAll(s)],kayit=()=>JSON.parse(localStorage.getItem(ANAH));
 const bekle=async(f,ne)=>{for(let i=0;i<500;i++){try{const x=f();if(x)return x}catch{}await uyu(20)}throw Error('beklenen gelmedi: '+ne)};
 const bas=async s=>(await bekle(()=>{const e=$(s);return e&&!e.disabled&&e},s)).click();
-let konacak=null;const ac=async h=>{F.src='about:blank';await uyu(80);if(konacak){localStorage.setItem(ANAH,konacak);konacak=null}F.src='../?onizleme#/'+h;await bekle(()=>$('#ana h1'),h)};
+let konacak=null;const ac=async h=>{F.src='about:blank';await uyu(80);if(konacak){localStorage.setItem(ANAH,konacak);konacak=null}F.src=KOK+'?onizleme#/'+h;await bekle(()=>$('#ana h1'),h)};
 const tasma=ne=>{if(D().documentElement.scrollWidth>W().innerWidth+1)yaz(ne+': yana taşıyor',false)};
 // Eski sürümden kalma bir öğrenci kaydı: yeni alanlar (optik, sonuclar, gorulen, denemeYarim) yok.
 const t=Date.now(),{optik,sonuclar,gorulen,denemeYarim,...eski}=bos();
