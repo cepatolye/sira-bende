@@ -1,6 +1,6 @@
 // oynat-yonetici.html'in kodu: isimle giriş, kilitsiz gezinme, içerik sayımı, örnek defterler, çıkış ve öğrenci kaydının değişmediği.
-import {KOK,tamam,uyu,W,D,$,$$,kur,bekle,bas,yazili,ac,tasma,doldur,eskiKayit,oynat} from './oynat-ortak.mjs?2';
-const F=document.getElementById('f'),OGR='sira-bende-onizleme',KIP=OGR+'-kip',YON=OGR+'-yonetici',ogr=()=>localStorage.getItem(OGR),yon=()=>JSON.parse(localStorage.getItem(YON)),bosalt=k=>localStorage.removeItem(k),{DENEME_KELIME}=await import(KOK+'js/yonetici.js');
+globalThis.OYNAT_EK='yonetici';const {KOK,ANAH,tamam,uyu,W,D,$,$$,kur,bekle,bas,yazili,ac,tasma,doldur,eskiKayit,oynat}=await import('./oynat-ortak.mjs?3');
+const F=document.getElementById('f'),OGR=ANAH,KIP=OGR+'-kip',YON=OGR+'-yonetici',ogr=()=>localStorage.getItem(OGR),yon=()=>JSON.parse(localStorage.getItem(YON)),bosalt=k=>localStorage.removeItem(k),{DENEME_KELIME}=await import(KOK+'js/yonetici.js');
 const baslik=()=>$('#ana h1')?.textContent||'',git=async h=>{W().location.hash='#/'+h;await uyu(40);await bekle(()=>W().location.hash==='#/'+h&&$('#ana h1')&&$('#yserit a,#yserit button'),h);await uyu(40)};
 const panelde=()=>bekle(()=>$('#yserit')&&baslik()==='Yönetici paneli','panel açıldı'),dis=()=>bekle(()=>D().readyState==='complete'&&!$('#yserit')&&$('#ana h1'),'öğrenci görünümü');
 const kotu=new Set(),gorunur=e=>{const r=e.getBoundingClientRect();return r.width>2&&r.height>2&&!e.closest('[hidden],details:not([open])>:not(summary)')};

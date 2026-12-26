@@ -1,1 +1,1 @@
-const Y=new Set(["icerik/sinav-yapisi.json"]),F=window.fetch;window.fetch=(u,a)=>F(typeof u==='string'&&/^(icerik|video)\//.test(u)&&!Y.has(u)?'../../../'+u:u,a);
+const Y=new Set(["icerik/sinav-yapisi.json"]),F=window.fetch,G=+new URLSearchParams(location.search).get('gun');if(G){const N=Date.now;Date.now=()=>N()+G*864e5}window.fetch=(u,a)=>F(typeof u==='string'&&/^(icerik|video)\//.test(u)&&!Y.has(u)?'../../../'+u:u,a);

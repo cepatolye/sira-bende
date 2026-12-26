@@ -1,5 +1,5 @@
 // Gerçek tarayıcıda oynatma araçlarının ortak parçaları. Uygulama bir çerçevede açılır, düğmelerine basılır.
-const P=new URLSearchParams(location.search);export const KOK=P.get('u')?`./${P.get('u')}`:'../',ANAH='sira-bende-onizleme',OGR='sira-bende-1',F=document.getElementById('f');
+const P=new URLSearchParams(location.search);export const KOK=P.get('u')?`./${P.get('u')}`:'../',EK=P.get('ek')||globalThis.OYNAT_EK||'',ANAH='sira-bende-onizleme'+(EK?'-'+EK:''),OGR='sira-bende-1',F=document.getElementById('f');
 export const {bos,GUN}=await import(KOK+'js/motor.js');
 const satir=(t,c)=>{const li=document.createElement('li');li.textContent=t;li.className=c;document.getElementById('liste').append(li)};
 export const tamam=(t,ok=true)=>{if(!ok)throw Error(t);satir('tamam: '+t,'')},ayni=(a,b)=>JSON.stringify(a)===JSON.stringify(b),uyu=ms=>new Promise(r=>setTimeout(r,ms));
@@ -9,7 +9,7 @@ let konacak=null;export const kur=k=>{konacak=JSON.stringify(k)};
 export const bekle=async(f,ne)=>{for(let i=0;i<600;i++){try{const x=await f();if(x)return x}catch{}await uyu(20)}throw Error('beklenen gelmedi: '+ne)};
 export const bas=async s=>(await bekle(()=>{const e=typeof s==='string'?$(s):s();return e&&!e.disabled&&e},String(s))).click();
 export const yazili=t=>()=>$$('button,a.dg').find(b=>b.textContent.trim().startsWith(t)&&b.offsetParent);
-export const ac=async(h,once)=>{F.src='about:blank';await uyu(80);if(konacak){localStorage.setItem(ANAH,konacak);konacak=null}F.src=KOK+'?onizleme#/'+h;await bekle(()=>$('#ana h1')&&$('#alt').innerHTML,h);once?.()};
+export const ac=async(h,once)=>{F.src='about:blank';await uyu(80);if(konacak){localStorage.setItem(ANAH,konacak);konacak=null}F.src=`${KOK}?onizleme${EK?'='+EK:''}#/${h}`;await bekle(()=>$('#ana h1')&&$('#alt').innerHTML,h);once?.()};
 export const tasma=ne=>{if(D().documentElement.scrollWidth>W().innerWidth+1)tamam(ne+': yana taşıyor',false)};
 export const doldur=(s,v)=>{const e=$(s);e.value=v;e.dispatchEvent(new (W().Event)('input',{bubbles:true}));e.dispatchEvent(new (W().Event)('change',{bubbles:true}))};
 export const dosyaVer=(s,dosya)=>{const t=new (W().DataTransfer)();t.items.add(dosya);const e=$(s);e.files=t.files;e.dispatchEvent(new (W().Event)('change',{bubbles:true}))};
