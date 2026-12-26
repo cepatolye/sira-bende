@@ -1,6 +1,6 @@
 # Sıra Bende
 
-LGS yolunda altı ders: basamak basamak, kâğıt üzerinde, kendi hızında. **Sürüm 2.1, deneme.**
+LGS yolunda altı ders: basamak basamak, kâğıt üzerinde, kendi hızında. **Sürüm 2.2, deneme.**
 
 Uygulama: https://cepatolye.github.io/sira-bende/
 
@@ -15,7 +15,7 @@ Uygulama: https://cepatolye.github.io/sira-bende/
 - Kayıt yalnız telefonda; hesap, reklam, sunucu, dış istek yok; bir kez açılınca internetsiz çalışır
 
 ## Dosyalar
-`js/motor.js` öğrenme kuralları · `js/hedef.js` hedef puan ve sınav kapısı · `js/deneme.js` deneme motoru · `js/deneme-ekran.js` deneme ekranları · `js/kitapcik.js` kitapçık ve optik form · `js/sorum.js`, `js/sorum-ekran.js` soru defterim · `js/foto.js` fotoğraf deposu ve kırpma · `js/kart.js` paylaşılan görsel · `js/app.js` öbür ekranlar · `js/bicim.js` metin dili · `icerik/` konular · `belgeler/` anayasa ve içerik kuralları · `GELISTIRME.md` yol haritası
+`js/motor.js` öğrenme kuralları · `js/hedef.js` hedef puan ve sınav kapısı · `js/deneme.js` deneme motoru · `js/deneme-ekran.js` deneme ekranları · `js/kitapcik.js` kitapçık ve optik form · `js/sorum.js`, `js/sorum-ekran.js` soru defterim · `js/foto.js` fotoğraf deposu ve kırpma · `js/kart.js` paylaşılan görsel · `js/yonetici.js`, `js/yonetici-ekran.js` yönetici görünümü · `js/app.js` öbür ekranlar · `js/bicim.js` metin dili · `icerik/` konular · `belgeler/` anayasa ve içerik kuralları · `GELISTIRME.md` yol haritası
 
 ## Denetim
 ```

@@ -3,7 +3,7 @@
 Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gönderilir. 25 Aralık 2026'da proje sahibi 4-8. aşamaların durmadan art arda bitirilmesini istedi.
 Önce oku: `README.md`, `belgeler/ANAYASA.md`, `belgeler/ICERIK-KURALLARI.md`, `belgeler/DENEME-PLANI.md`, `js/`.
 
-**Şu an:** 8 aşamanın hepsi bitti (sürüm 2.1, 26 Aralık 2026). 2 tam deneme, 18 oynatılan ders ve 3 kısa video yayında. Sırada yazılı bir aşama yok; ilk iş, gerçek öğrenci sonuçlarına bakmak (aşağıda, “Sonraki işler için notlar”).
+**Şu an:** 8 aşamanın hepsi bitti (sürüm 2.1). Sonra 2.2 geldi: yönetici görünümü (aşağıda). 2 tam deneme, 18 oynatılan ders ve 3 kısa video yayında. Sırada yazılı bir aşama yok; ilk iş, gerçek öğrenci sonuçlarına bakmak (aşağıda, “Sonraki işler için notlar”).
 
 ## Aşamalar
 
@@ -27,6 +27,8 @@ Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gö
 - **`js/sorum.js`**: soru defterimin kuralları (ekleme, 1-3-7 gün tekrar, kendi sorusunun eksikleri, yedek, onarım). **`js/foto.js`**: fotoğraf deposu (IndexedDB `sira-bende-foto`, anahtar = sorunun kimliği), kırpma, JPEG. **`js/sorum-ekran.js`**: `#/sorular`, `#/soruekle`, `#/sorum/<id>`, `#/soruyaz`, tekrar ekranı. **`js/kart.js`**: paylaşılan görseli tuvale çizer.
 - **`js/simge.js`**: kendi çizdiğimiz simgeler (24 birimlik kutu, tek çizgi kalınlığı). **`js/ek.js`**: odak sayacı, sınava kadar takvim, son hafta, iki tur, net değişimi ve deneme raporunun kuralları. **`js/ek-ekran.js`**: `#/odak`, `#/plan`, haftalık görsel. `#/rapor` ve `#/yol/<bölüm>` `app.js`'dedir.
 - **`video/<konu>.mp4|jpg|json`**: kısa videolar. `python3 araclar/video.py <konu> <sahne>` ders verisinden üretir (Pillow ve ffmpeg gerekir), `node araclar/ders-liste.mjs` listeye boyutuyla yazar, `#/video/<konu>` açar. `araclar/paket.mjs` bunları pakete koymaz.
+- **Yönetici görünümü** (`js/yonetici.js` kurallar, `js/yonetici-ekran.js` ekranlar): isim kısmına (ilk açılışta ya da Ayarlar'da) yönetici kelimesi yazılınca açılır. `#/yonetici` panel, `#/yders/<ders>`, `#/ykonu/<konu>` (adımlar ve cevaplı, çözümlü bütün sorular), `#/yanlat/<konu>` (anlatımın tamamı), `#/ydeneme/<id>`, `#/yara/<kelime>` (soru arama; hata bildirimindeki kimlik de yazılır), `#/yekranlar`. Kendi kaydına yazar (`sira-bende-1-yonetici`, fotoğraf `sira-bende-foto-yonetici`); öğrencinin kaydı açılmaz, değişmez. Görünüm `sira-bende-1-kip` ile anılır, “Çık” siler. Kod yalnız yöneticide yüklenir.
+- **Yöneticide açılan kilitler:** konu sayfasındaki sıra ve “önce sınavı geç”, sorudaki `gerek` süzgeci, karışık soruda ve hap bilgide “başlanmış konu” süzgeci, kendi sorusunu yazmada “bitmiş konu” şartı. Yeni bir kilit eklenince `YONETICI` / `u.yonetici` ile yöneticiye açılır. Yeni ekran `#/yekranlar` listesine, soruya yeni bir alan gelirse `yonetici-ekran.js` içindeki `icerik` işlevine eklenir.
 - **`stil.css` değişkenleri**: `--a1..6` boşluk, `--k1..3` köşe, `--y1..7` yazı boyu, `--g1` gölge, `--d-<ders>` ve `--z-<ders>` ders renkleri (açık ve koyu görünümde ayrı). Yeni ekran bunları ve `satir()`/`liste()` satırlarını kullanır.
 - **`araclar/denetle-deneme.mjs`**: deneme dosyası denetimi (sayı, sıra, harf dağılımı, boş alan, çözüm, şekil, `kontrol`, havuzla ve birbiriyle benzerlik, plandaki şekil/öncüllü/olumsuz sayısı). `npm test` içinde çalışır.
 - **`araclar/plan.mjs`**: `DENEME-PLANI.md`'deki sayılar, denetimin okuduğu biçimde.
@@ -45,6 +47,8 @@ Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gö
 - `araclar/sekil-bak.html?d=deneme-02`: bir denemenin bütün şekillerini yan yana açar, üst üste binen yazıları arar (`&ders=matematik`, siyah beyaz baskı için `&gri=1`).
 - `araclar/oynat-defter.html`: soru defterimi gerçek düğmelerle dener (fotoğraf, kırpma, konum bilgisinin silinmesi, tekrar, iki yedek, geri yükleme, yer dolması, hata bildirimi).
 - `araclar/oynat-arayuz.html`: 35 ekranı iki telefon genişliğinde açar (yana taşma, 44 piksel, adsız öge, geri yolu), odak sayacını, iki turu, haftalık görseli ve raporu dener.
+- `araclar/oynat-yonetici.html`: isimle girer, bütün ekranları, konuları, adımları ve denemeleri kilitsiz açar, çıkınca öğrenci kaydının harfi harfine aynı kaldığına bakar. Sınama kelimesi `yonetici.js` içindedir ve yalnız `?onizleme`'de geçer.
+- `?onizleme=ad`: önizleme kaydı kendi adıyla durur; aynı anda süren denemeler birbirinin kaydını bozmaz (araçlarda `&ek=ad`).
 - `araclar/bak.html?h=bugun,konular,defter`: birkaç ekranı dolu bir öğrenci kaydıyla yan yana açar.
 - **Göndermeden bakmak:** `sh araclar/gonder.sh <n>` çalışılan hâli `araclar/on/<n>/` altına kopyalar ve yalnız onu gönderir; kök, yani öğrencinin gördüğü sürüm değişmez. Araçlara `&u=on/<n>/` eklenince kopya denenir. Aşama bitince `node araclar/on-yayin.mjs sil`, `sh araclar/yayinla.sh "mesaj"`.
 - `?onizleme`: uygulamayı geçici soruların göründüğü önizlemede açar. Kaydı ayrıdır, öğrencinin defterine dokunmaz, hiçbir yerden bağlantı verilmez.
@@ -124,6 +128,12 @@ Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gö
 - Ortalama kelime: Türkçe 92, İnkılap 89, Din 82, İngilizce 117, Matematik 49, Fen 82 (plan 115).
 - İnkılap ve Din bilgilerinin çoğu kaynaktan doğrulandı. Kaynağın kendisi açılamayanlar: Mondros 7. ve 24. maddelerin tam metni, ayet anlamlarının tam sözleri, cemiyet adları. Kütahya-Eskişehir için ders kitaplarındaki 10-24 Temmuz yazıldı; bazı kaynaklar taarruzun başlangıcını 8 Temmuz verir. Öğretmen kontrolü yapılmadı.
 
+**Yönetici görünümü**
+- Giriş yolunu proje sahibi seçti: isim kısmına yazılan kelime. **Kelime hiçbir yere açık yazılmaz** (kod, test, belge, commit); kodda tuzlu PBKDF2 özetinin ilk 5 hanesi durur. Kısaltma bilerek: özet kırılsa bile tek bir kelimeyi göstermez. Büyük küçük harf, boşluk, İ/I/ı farkı girişi bozmaz.
+- Bu bir güvenlik sınırı değildir: uygulama sunucusuz, depo herkese açık. Panele öğrenci bilgisi ya da gizli bir şey konmaz; görünen her şey zaten yayındaki içeriktir.
+- Panelde ad her yerde “Yönetici” yazar; kelime ad olarak kaydolmaz.
+- Sekmeler boş görünmesin diye panel örnek bir öğrenciyle açılır (çalışan, ilk gün, sınavı geçemeyen, ilk açılış). Örnekler uydurmadır, kimsenin kaydı değildir.
+
 ## Sonraki işler için notlar
 - **Gerçek sonuçlar:** Öğrenciler 1. ve 2. denemeyi çözünce soru soru doğru oranına bak, plandaki hedefle karşılaştır; 3. denemenin zorluğunu buna göre ayarla.
 - **Yeni deneme soruları:** Özgün yazılır; gerçek sınavdan ya da yayınevinden soru, kurgu, sayı, şekil alınmaz (yasak kurgu listesi içerik kurallarında). Sayısal cevaplar kodla hesaplanır, öbürleri cevap anahtarı görülmeden ikinci kez çözülür; uyuşmayan soru düzeltilir ya da atılır. Şekiller görüntü olarak açılıp ölçüsüne bakılır. Zorluk hedefi planda.
@@ -142,8 +152,10 @@ Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gö
 | 1.9 | 397 | 59 | 1881 + 90 deneme | 76, gerçek tarayıcıda 34 ekran iki genişlikte, odak, iki tur, görsel, rapor | 9,83 MB |
 | 2.0 | 397 | 59 | 1881 + 90 deneme | 77, gerçek tarayıcıda 12 yeni dersin oynatılması, 35 ekran, video | 9,95 MB |
 | 2.1 | 397 | 59 | 1881 + 180 deneme | 77, gerçek tarayıcıda 2. denemenin 90 sorusu ekranda ve optikle | 10,15 MB |
+| 2.2 | 397 | 59 | 1881 + 180 deneme | 81, gerçek tarayıcıda yönetici görünümünün 38 ekranı, 59 konusu ve 2 denemesi | 10,18 MB |
 
 ## Sürüm notları
+**2.2 (26 Aralık 2026):** Kâğıtta izle ve “çözümü kâğıtta gör” düzeldi: 1.6'dan beri yazı satırı sayfa boyunca boş yer kaplıyordu. İlk açılışta isim yazıp klavyeden onaylamak da yeter. Geliştirici için yönetici görünümü eklendi; öğrencinin ekranında değişen bir şey yok, eski defter olduğu gibi durur.
 **2.1 (26 Aralık 2026):** 2. deneme geldi: 90 yeni soru, 39'u şekilli. Ekranda çözülür ya da kitapçığı yazdırılıp optik formdan işlenir. Eski defterin olduğu gibi durur.
 **2.0 (25 Aralık 2026):** Ders izle 18 derse çıktı: Fen, İnkılap, Din ve İngilizce de geldi. Üç konuya (kareköklü ifadeler, fiilimsiler, basınç) altyazılı kısa video eklendi; internetle açılır, boyutu önceden yazar. Eski defterin olduğu gibi durur.
 **1.9 (25 Aralık 2026):** Arayüz baştan düzenlendi: Bugün ekranında tek büyük iş, her dersin kendi rengi ve simgesi, alt menüde Deneme, her ekranda adıyla yazan geri yolu. Odak sayacı (25 dakika çalışma, 5 dakika mola), sınava kadar plan, denemeden önce iki tur taktiği, haftanın görseli ve tek düğmeyle deneme raporu eklendi. Eski defterin olduğu gibi durur.
