@@ -1,6 +1,6 @@
 // Kullanım: node araclar/denetle.mjs [konu-id ...]
 import fs from 'node:fs'; import path from 'node:path'; import {fileURLToPath} from 'node:url';
-import {kelime,svgHata,kontrolHata} from './ortak.mjs';import {denemeDenet} from './denetle-deneme.mjs';
+import {kelime,svgHata,kontrolHata} from './ortak.mjs';import {denemeDenet} from './denetle-deneme.mjs';import {cozumHata} from '../js/cozum.js';
 const kok=path.join(path.dirname(fileURLToPath(import.meta.url)),'..','icerik');
 const liste=JSON.parse(fs.readFileSync(path.join(kok,'konular.json'),'utf8'));
 const tum=Object.entries(liste).flatMap(([d,a])=>a.map(k=>({ders:d,id:k[0]})));
@@ -54,7 +54,7 @@ for(const {ders,id} of secili){
  if(h.konu!==id)E('havuz konu uyuşmuyor');const S=h.sorular||[];soru+=S.length;const yer=[0,0,0,0];let sikli=0,kisa=0,kisaYaz=0;
  (function gez(o,y){if(typeof o==='string'){if(/sekil/i.test(y))return;if(!/ifade/.test(y)&&/<[a-zA-Z\/]|\\frac|\\sqrt|\$/.test(o))E(y+': HTML/LaTeX var');if(/\b[ABCD] şıkkı|yukarıdaki şık|[\u{1F300}-\u{1FAFF}]/u.test(o))E(y+': şık harfi ya da emoji');if(!/ifade/.test(y))for(const t of['__','\\*\\*','=='])if((o.match(new RegExp(t,'g'))||[]).length%2)E(y+': işaret çifti kapanmamış')}else if(o&&typeof o==='object')for(const[a,b]of Object.entries(o))gez(b,y+'.'+a)})(h,'havuz');
  for(const s of S){const Q=m=>E(`${s.id}: ${m}`);
-  if(!s.id||gorulen.has(s.id))Q('id tekrar');gorulen.add(s.id);if(!s.id?.startsWith(id+'-'))Q('id öneki');if(!/-h\d\d$/.test(s.id))Q('id -hNN olmalı');if(![3,4].includes(s.basamak))Q('basamak 3-4');if(s.sikSekil){if(s.sikSekil.length!==4)Q('sikSekil 4');s.sikSekil.forEach((x,i)=>svg(x,s.id+' sikSekil'+i))}
+  if(!s.id||gorulen.has(s.id))Q('id tekrar');gorulen.add(s.id);if(!s.id?.startsWith(id+'-'))Q('id öneki');if(!/-h\d\d$/.test(s.id))Q('id -hNN olmalı');if(![2,3,4].includes(s.basamak))Q('basamak 2-4');if(s.sikSekil){if(s.sikSekil.length!==4)Q('sikSekil 4');s.sikSekil.forEach((x,i)=>svg(x,s.id+' sikSekil'+i))}
   if(!s.kok)Q('kok yok');if(!(s.ipucu?.length===2))Q('2 ipucu');if(!(s.cozum?.length>=1&&s.cozum.length<=6))Q('cozum');if(!(s.sure>=20&&s.sure<=180))Q('sure');
   if(s.sekil)svg(s.sekil,s.id+' sekil');
   if(s.sik){sikli++;if(s.sik.length!==4||new Set(s.sik.map(x=>String(x).trim())).size!==4)Q('4 farklı şık');if(!(s.dogru>=0&&s.dogru<4))Q('dogru');else yer[s.dogru]++;
@@ -76,4 +76,7 @@ const yapi=JSON.parse(fs.readFileSync(path.join(kok,'sinav-yapisi.json'),'utf8')
 for(const id of yapi.denemeler)if(!dosya.includes(id)){hata++;console.log(`${id}: yayında yazıyor ama dosyası yok`)}
 {const havuz=[];if(dosya.length)for(const {id} of tum)for(const f of [id,'havuz-'+id]){const y=path.join(kok,f+'.json');if(fs.existsSync(y))havuz.push(...JSON.parse(fs.readFileSync(y,'utf8')).sorular)}
  for(const id of dosya){const j=JSON.parse(fs.readFileSync(path.join(kok,id+'.json'),'utf8')),r=denemeDenet(j,yapi,tum,{yayinda:yapi.denemeler.includes(id),havuz});if(j.id!==id)r.hata.push('id dosya adıyla tutmuyor');r.hata.forEach(m=>console.log(`${id}: ${m}`));r.uyari.forEach(m=>console.log(`${id} (not): ${m}`));hata+=r.hata.length;havuz.push(...Object.values(j.ders).flat())}}
-console.log(`${kart} kart, ${secili.length} konu, ${soru} soru, ${hata} hata`);process.exit(hata?1:0);
+// Çözüm anlatımları: icerik/cozum-<konu>.json ve cozum-deneme-NN.json (dosya varsa her kaydı denetlenir)
+let anlatim=0;for(const f of [...secili.map(k=>k.id),...(ist.length?[]:dosya)]){const y=path.join(kok,`cozum-${f}.json`);if(!fs.existsSync(y))continue;const j=x=>JSON.parse(fs.readFileSync(path.join(kok,x+'.json'),'utf8')),S=/^deneme-/.test(f)?Object.values(j(f).ders).flat():[...j(f).sorular,...(fs.existsSync(path.join(kok,`havuz-${f}.json`))?j('havuz-'+f).sorular:[])];
+ let a;try{a=j('cozum-'+f)}catch(e){hata++;console.log(`cozum-${f}: JSON bozuk ${e.message}`);continue}if(a.konu!==f){hata++;console.log(`cozum-${f}: konu`)}for(const [id,x] of Object.entries(a.anlat)){const q=S.find(z=>z.id===id);anlatim++;if(!q){hata++;console.log(`cozum-${f}: ${id} diye soru yok`);continue}cozumHata(q,x).forEach(m=>{hata++;console.log(`${f}: ${m}`)})}}
+console.log(`${kart} kart, ${secili.length} konu, ${soru} soru, ${anlatim} çözüm anlatımı, ${hata} hata`);process.exit(hata?1:0);
