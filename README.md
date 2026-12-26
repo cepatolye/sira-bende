@@ -1,13 +1,13 @@
 # Sıra Bende
 
-LGS yolunda altı ders: basamak basamak, kâğıt üzerinde, kendi hızında. **Sürüm 2.0, deneme.**
+LGS yolunda altı ders: basamak basamak, kâğıt üzerinde, kendi hızında. **Sürüm 2.1, deneme.**
 
 Uygulama: https://cepatolye.github.io/sira-bende/
 
 - 59 konu, altı ders (Matematik 12, Türkçe 12, Fen 13, İnkılap 7, Din 5, İngilizce 10), 1881 özgün soru, her konuda sıfırdan “Baştan anlat” dersi, hap bilgi, balonlu görsel, satır satır yazılan çözüm
 - Yoklama → hap → kâğıt → 4 basamak → hatayı bul → soruyu soy → 7. ve 21. gün kanıtı
 - “Soruyu tanı”: 397 kart; soruda hangi sözü görünce ne yapılacak, aranacak söz kırmızı ve altı çizili
-- 1. deneme: 90 özgün soru, iki oturum, gerçek sınavdaki sıra ve süre; ekranda ya da kâğıtta (A4 kitapçık yazdırılır, cevaplar optik formdan işlenir)
+- İki tam deneme: her birinde 90 özgün soru, iki oturum, gerçek sınavdaki sıra ve süre; ekranda ya da kâğıtta (A4 kitapçık yazdırılır, cevaplar optik formdan işlenir)
 - Ders denemesi: sınavdaki soru sayısı ve süreyle; gerçek saatle işleyen süre, “sonra bak”, soru ızgarası, optik form, konu haritası, süre dökümü
 - Soru defterim: takıldığın soruyu fotoğrafla ya da yaz; 1, 3 ve 7 gün sonra geri gelir, birine tek görselle sorulur. Bitirdiğin konudan kendi sorunu yaz
 - Deneme netlerinden son beş yılın (2022-2026) katsayılarıyla yaklaşık puan; denemeden denemeye net çizgisi

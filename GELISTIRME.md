@@ -3,7 +3,7 @@
 Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gönderilir. 25 Aralık 2026'da proje sahibi 4-8. aşamaların durmadan art arda bitirilmesini istedi.
 Önce oku: `README.md`, `belgeler/ANAYASA.md`, `belgeler/ICERIK-KURALLARI.md`, `belgeler/DENEME-PLANI.md`, `js/`.
 
-**Şu an:** 7. aşama bitti (sürüm 2.0, 25 Aralık 2026). 18 oynatılan ders ve 3 kısa video yayında. Sıradaki: **8. aşama, 2. deneme (90 soru).** Proje sahibi 25 Aralık'ta kalan aşamaların onay beklemeden, arka arkaya bitirilmesini istedi.
+**Şu an:** 8 aşamanın hepsi bitti (sürüm 2.1, 26 Aralık 2026). 2 tam deneme, 18 oynatılan ders ve 3 kısa video yayında. Sırada yazılı bir aşama yok; ilk iş, gerçek öğrenci sonuçlarına bakmak (aşağıda, “Sonraki işler için notlar”).
 
 ## Aşamalar
 
@@ -16,11 +16,11 @@ Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gö
 | 5 | Ders oynatıcısı ve ilk 6 ders (Matematik 3, Türkçe 3) | Sesli, sessiz ve hareketsiz üç hâli de çalışıyor | Bitti |
 | 6 | Arayüz, odak sayacı, iki tur taktiği, haftalık özet görseli, öğrenci raporu | Ekran görüntüleri kontrol edildi | Bitti |
 | 7 | Kalan 12 oynatılan ders, 3 kısa videoluk pilot | Boyut sınırları tutuyor (video en çok 4 MB, çevrimdışı pakete girmez) | Bitti |
-| 8 | 2. deneme | 2. ve 3. aşamadaki ölçülerle | |
+| 8 | 2. deneme | 2. ve 3. aşamadaki ölçülerle | Bitti |
 
 ## Ne var
-- **`icerik/sinav-yapisi.json`**: oturumlar, ders sırası, soru sayısı, süre; ders denemesi süreleri; uyarı dakikaları; `denemeler` = öğrenciye açık tam denemelerin listesi (`deneme-01`); `hazirlanan` = yalnız `?onizleme`’de görünen, yazılmakta olan denemeler.
-- **`icerik/deneme-01.json`**: 1. denemenin 90 sorusu (Türkçe 20, İnkılap 10, Din 10, İngilizce 10, Matematik 20, Fen 20).
+- **`icerik/sinav-yapisi.json`**: oturumlar, ders sırası, soru sayısı, süre; ders denemesi süreleri; uyarı dakikaları; `denemeler` = öğrenciye açık tam denemelerin listesi (`deneme-01`, `deneme-02`); `hazirlanan` = yalnız `?onizleme`’de görünen, yazılmakta olan denemeler.
+- **`icerik/deneme-01.json`, `deneme-02.json`**: birer tam denemenin 90 sorusu (Türkçe 20, İnkılap 10, Din 10, İngilizce 10, Matematik 20, Fen 20).
 - **`js/deneme.js`**: motor. Süre, oturum, mola, seçim, harf dağılımı, sonuç, konu haritası, kazanç, süre özeti, kayıt onarımı ve 1.3 kaydının geçişi.
 - **`js/deneme-ekran.js`**: `#/denemeler` (seçim, sonuçlar, gelişim), `#/tam/<id>` (başlangıç), `#/sinav` (soru, ızgara, son kontrol, mola), `#/sonuc/<t>`. `denemeKaydet` ortak bitiş yoludur: ekranda biten de kâğıttan işlenen de buradan geçer.
 - **`js/kitapcik.js`**: `#/kitapcik/<id>` (A4 kitapçık, önizleme, yazdır) ve `#/optik/<id>` (optik formu doldur). Dizgi işlevleri (`sutunla`, `soruKagit`, `kapakKagit`) ekrandan bağımsız, testleri var.
@@ -42,6 +42,7 @@ Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gö
 - `npm test`: motor testleri ve bütün içerik.
 - `npm run oyna`: denemeyi gerçek uygulama koduyla baştan sona oynatır, saati ileri alır (jsdom gerekir, tarayıcı gerekmez).
 - `araclar/oynat.html?d=deneme-01`: bir denemeyi gerçek tarayıcıda, gerçek düğmelerle baştan sona çözer; aynı cevapları optik formdan işler, iki sonucu ve eski bir öğrenci kaydını karşılaştırır, kitapçıkta taşan sayfa arar. Canlı adresten açılır, yalnız önizleme kaydını kullanır.
+- `araclar/sekil-bak.html?d=deneme-02`: bir denemenin bütün şekillerini yan yana açar, üst üste binen yazıları arar (`&ders=matematik`, siyah beyaz baskı için `&gri=1`).
 - `araclar/oynat-defter.html`: soru defterimi gerçek düğmelerle dener (fotoğraf, kırpma, konum bilgisinin silinmesi, tekrar, iki yedek, geri yükleme, yer dolması, hata bildirimi).
 - `araclar/oynat-arayuz.html`: 35 ekranı iki telefon genişliğinde açar (yana taşma, 44 piksel, adsız öge, geri yolu), odak sayacını, iki turu, haftalık görseli ve raporu dener.
 - `araclar/bak.html?h=bugun,konular,defter`: birkaç ekranı dolu bir öğrenci kaydıyla yan yana açar.
@@ -116,8 +117,16 @@ Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gö
 - 3 kısa video: köklü sayının dışına çıkarma (90 sn), fiilimsi (79 sn), katı basıncı (66 sn). Hepsi 1 MB'ın altında, sessiz, altyazısı görüntüde. **Konular tahminle seçildi:** öğrencilerin en çok takıldığı konu için elimizde henüz sonuç yok; veri gelince değiştirilebilir.
 - Video dokunmadan inmez, düğmede boyutu yazar, internet yoksa derse yönlendirir. Dışarıdan video gömülmez.
 
-## Sonraki aşamalar için notlar
-- **8 (2. deneme soruları):** Özgün yazılır; gerçek sınavdan ya da yayınevinden soru, kurgu, sayı, şekil alınmaz (yasak kurgu listesi içerik kurallarında). Sayısal cevaplar kodla hesaplanır, öbürleri cevap anahtarı görülmeden ikinci kez çözülür; uyuşmayan soru düzeltilir ya da atılır. Şekiller görüntü olarak açılıp ölçüsüne bakılır. Zorluk hedefi planda.
+**8. aşama**
+- 2. deneme 90 soru: Türkçe 20, İnkılap 10, Din 10, İngilizce 10, Matematik 20, Fen 20; 39'u şekilli. Dağılım `DENEME-PLANI.md`'ye göre.
+- Sorular cevap anahtarını görmeden iki kez, ayrı ayrı çözüldü; ikisinde de 90 cevabın 90'ı tuttu. Bulunan ifade ve şekil kusurları düzeltildi. Matematik cevapları ayrıca kodla hesaplanır (`kontrol`).
+- **Zorluk ölçülmedi, yalnız tahmin var.** Çözenlerin tahmini (parantezde plan): Türkçe 0,63-0,66 (0,47), İnkılap 0,68-0,72 (0,53), Din 0,80 (0,63), İngilizce 0,57-0,60 (0,44), Matematik 0,40-0,45 (0,28), Fen 0,56-0,60 (0,45). Yine plandan kolay görünüyor; en çok sözel bölüm.
+- Ortalama kelime: Türkçe 92, İnkılap 89, Din 82, İngilizce 117, Matematik 49, Fen 82 (plan 115).
+- İnkılap ve Din bilgilerinin çoğu kaynaktan doğrulandı. Kaynağın kendisi açılamayanlar: Mondros 7. ve 24. maddelerin tam metni, ayet anlamlarının tam sözleri, cemiyet adları. Kütahya-Eskişehir için ders kitaplarındaki 10-24 Temmuz yazıldı; bazı kaynaklar taarruzun başlangıcını 8 Temmuz verir. Öğretmen kontrolü yapılmadı.
+
+## Sonraki işler için notlar
+- **Gerçek sonuçlar:** Öğrenciler 1. ve 2. denemeyi çözünce soru soru doğru oranına bak, plandaki hedefle karşılaştır; 3. denemenin zorluğunu buna göre ayarla.
+- **Yeni deneme soruları:** Özgün yazılır; gerçek sınavdan ya da yayınevinden soru, kurgu, sayı, şekil alınmaz (yasak kurgu listesi içerik kurallarında). Sayısal cevaplar kodla hesaplanır, öbürleri cevap anahtarı görülmeden ikinci kez çözülür; uyuşmayan soru düzeltilir ya da atılır. Şekiller görüntü olarak açılıp ölçüsüne bakılır. Zorluk hedefi planda.
 - **Her aşamada:** hiçbir soru ve anlatım silinmez; önce ve sonra sayılır. Uygulamada başka uygulamanın adı geçmez.
 
 ## Ölçüler
@@ -132,8 +141,10 @@ Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gö
 | 1.8 | 397 | 59 | 1881 + 90 deneme | 70, gerçek tarayıcıda 6 dersin üç hâliyle oynatılması | 9,79 MB |
 | 1.9 | 397 | 59 | 1881 + 90 deneme | 76, gerçek tarayıcıda 34 ekran iki genişlikte, odak, iki tur, görsel, rapor | 9,83 MB |
 | 2.0 | 397 | 59 | 1881 + 90 deneme | 77, gerçek tarayıcıda 12 yeni dersin oynatılması, 35 ekran, video | 9,95 MB |
+| 2.1 | 397 | 59 | 1881 + 180 deneme | 77, gerçek tarayıcıda 2. denemenin 90 sorusu ekranda ve optikle | 10,15 MB |
 
 ## Sürüm notları
+**2.1 (26 Aralık 2026):** 2. deneme geldi: 90 yeni soru, 39'u şekilli. Ekranda çözülür ya da kitapçığı yazdırılıp optik formdan işlenir. Eski defterin olduğu gibi durur.
 **2.0 (25 Aralık 2026):** Ders izle 18 derse çıktı: Fen, İnkılap, Din ve İngilizce de geldi. Üç konuya (kareköklü ifadeler, fiilimsiler, basınç) altyazılı kısa video eklendi; internetle açılır, boyutu önceden yazar. Eski defterin olduğu gibi durur.
 **1.9 (25 Aralık 2026):** Arayüz baştan düzenlendi: Bugün ekranında tek büyük iş, her dersin kendi rengi ve simgesi, alt menüde Deneme, her ekranda adıyla yazan geri yolu. Odak sayacı (25 dakika çalışma, 5 dakika mola), sınava kadar plan, denemeden önce iki tur taktiği, haftanın görseli ve tek düğmeyle deneme raporu eklendi. Eski defterin olduğu gibi durur.
 
