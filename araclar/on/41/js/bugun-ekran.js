@@ -10,7 +10,7 @@ export default function bugunEkran(u){
   const kucuk=s=>s.toLocaleLowerCase('tr'),sirala=l=>l.map((x,i)=>i?kucuk(x):x).join(', ');
   // Aynı konunun art arda gelen adımları tek iştir.
   const grupla=p=>{const g=[];for(const i of p){const s=g.at(-1);if(s&&i.tur==='adim'&&s.i.tur==='adim'&&s.i.konu===i.konu){s.l.push(i);s.dk+=i.dk}else g.push({i,l:[i],dk:i.dk})}return g};
-  const isAlt=x=>x.i.tur==='adim'?x.l.length>1?sirala(x.l.map(adimAd))+'.':`${adimAd(x.i)}. ${M.ADIMLAR[M.adimNo(x.i.adim)].alt}.`:isAd(x.i)[1].replace(/([^.?!])$/,'$1.');
+  const isAlt=x=>x.i.tur==='adim'?x.l.length>1?sirala(x.l.map(adimAd))+'.':`${adimAd(x.i)}. ${M.ADIMLAR[M.adimNo(x.i.adim)].alt}.`:x.i.tur==='kanit'?'Aklında kalmış mı? 5 yeni soru.':isAd(x.i)[1].replace(/([^.?!])$/,'$1.');
   const isSim=i=>isDz(i)||(i.tur==='sorum'?'foto':'tuzak'),isRenk=i=>isDz(i)||'tekrar';
   const isAdi=i=>i.konu?kon(i.konu).ad:isAd(i)[0];
   const veri=()=>{const d=D(),t=simdi(),g=d.gunler[M.gunAd(t)]?.dk||0,kalan=M.sureDk(d)-g,bitti=g>0&&kalan<2,yr=yarimIs();
@@ -21,7 +21,7 @@ export default function bugunEkran(u){
   /* ---------- parçalar ---------- */
   // Merdiven: konunun dokuz adımı. Dolu olanlar bitti, sarı olan sırada, çerçeveliler bugünün kalanı.
   const merdiven=x=>{if(!x.i.konu||!['adim','anlat'].includes(x.i.tur))return '';const k=D().konu[x.i.konu],ad=x.i.tur==='adim'?M.adimNo(x.i.adim):k?.adim||0,n=x.i.tur==='adim'?x.l.length:1;
-    return `<div class="merdiven" role="img" aria-label="Konunun 9 adımından ${ad} tanesi bitti">${M.ADIMLAR.map((_,j)=>`<i class="${j<ad?'ol':j===ad?'bu':j<ad+n?'gun':''}" style="--n:${j}">${j===ad?j+1:''}</i>`).join('')}</div>`};
+    return `<div class="merdiven" role="img" aria-label="${M.ADIMLAR.length} adımdan ${ad} tanesi bitti">${ad?`<b>${M.ADIMLAR.length} adımdan ${ad} tanesi bitti</b>`:`<b>${M.ADIMLAR.length} adımda biter</b>`}${M.ADIMLAR.map((_,j)=>`<i class="${j<ad?'ol':j===ad?'bu':j<ad+n?'gun':''}" style="--n:${j}">${j===ad?j+1:''}</i>`).join('')}</div>`};
   // Soru sayısı belli işlerde optik formdaki satırlar.
   const optikSus=x=>{const n={tuzak:x.i.adet,sorum:x.i.adet,kanit:5}[x.i.tur];return n?`<div class="optiksus" aria-hidden="true">${Array.from({length:n},(_,j)=>`<p><b>${j+1}</b>${'ABCD'.replace(/./g,'<i>$&</i>')}</p>`).join('')}</div>`:''};
   const boy=s=>s.length>26?'uzun':s.length>19?'orta':'';
@@ -45,7 +45,7 @@ export default function bugunEkran(u){
     if(v.yd)return b('tekrar',adSira(v),v.yd.ad,v.yd.m,'',dg(v.yd.dugme,'dDon','tam bas'));
     if(v.bitti)return b('bitti',v.d.ad?`Eline sağlık, ${K(v.d.ad)}`:'Eline sağlık','Bugünlük tamam',`${v.g} dakika çalıştın. Yarın kaldığın yerden.`,'',dg('Biraz daha çalışayım','fazla','iki tam'));
     if(!v.l.length)return b('bitti',adSira(v),'Bekleyen iş yok','Bir konu seçebilir ya da karışık soru çözebilirsin.','','<a class="dg tam bas" href="#/konular">Konulara bak</a>');
-    const x=v.l[0];return b(isRenk(x.i),adSira(v),isAdi(x.i),`${K(isAlt(x))}${v.yr?' Kaldığın yerden sürüyor.':x.i.neden?' '+K(x.i.neden):''}`,merdiven(x)||optikSus(x),dg(`<span>${v.yr?'Devam et':'Başla'}</span><small>${x.dk} dk</small>`,'basla','tam bas'))};
+    const x=v.l[0];return b(isRenk(x.i),adSira(v),isAdi(x.i),`${K(isAlt(x))}${x.i.neden?' '+K(x.i.neden):''}`,merdiven(x)||optikSus(x),dg(`<span>${v.yr?'Devam et':'Başla'}</span><small>${x.dk} dk</small>`,'basla','tam bas'))};
   const T1=v=>{const l=v.yd?v.l:v.l.slice(1),b=v.yd?0:1,d=l.reduce((a,x)=>a+x.dk,0);return `<div class="gunluk t1">${sahne(v)}${gecNot(v)}
     ${l.length?`<section class="yigin"><h2 class="baslik">${v.yd?'Bugünün işi':'Sonra'}<span>${d} dk</span></h2><div class="liste">${l.map((x,i)=>satirIs(x,i+b)).join('')}</div></section>`:''}
     ${uyari(v)}${yarimTur(v)}
@@ -54,9 +54,9 @@ export default function bugunEkran(u){
     ${liste(odakSatir(),paylasSatir)}${not(v)}<p id="kopya" role="status" class="soluk"></p></div>`};
   /* ---------- 2. tasarım: günün programı ---------- */
   const T2=v=>{const x=v.l[0],say=v.l.length,bas=v.yd?`${K(v.yd.ad)}`:v.bitti?'Bugünlük tamam':say?`Bugün ${say} iş, ${v.top} dakika`:'Bekleyen iş yok';
-    const alt=v.yd?v.yd.m:v.bitti?`${v.g} dakika çalıştın. Yarın kaldığın yerden.`:say?`${adSira(v)}. ${tarih(v.t)}, ${new Date(v.t).toLocaleDateString('tr',{weekday:'long'})}.`:'Bir konu seçebilir ya da karışık soru çözebilirsin.';
-    const ilk=x&&!v.yd?`<li class="simdi anakart" data-dz="${isRenk(x.i)}"><span class="dk"><b>${x.dk}</b>dk</span><div class="yigin"><h2 class="${boy(isAdi(x.i))}">${K(isAdi(x.i))}</h2><p>${K(isAlt(x))}${v.yr?' Kaldığın yerden sürüyor.':x.i.neden?' '+K(x.i.neden):''}</p>${merdiven(x)}</div>${dg(v.yr?'Devam et':'Başla','basla','tam bas')}</li>`:'';
-    return `<div class="gunluk t2"><header class="gbas"><h1>${bas}</h1><p>${alt}</p></header>
+    const alt=v.yd?v.yd.m:v.bitti?`${v.g} dakika çalıştın. Yarın kaldığın yerden.`:say?`${new Date(v.t).toLocaleDateString('tr',{weekday:'long'})}, ${tarih(v.t)}. ${v.d.ad?`Sıra sende, ${K(v.d.ad)}.`:'Sıra sende.'}`:'Bir konu seçebilir ya da karışık soru çözebilirsin.';
+    const ilk=x&&!v.yd?`<li class="simdi anakart" data-dz="${isRenk(x.i)}"><span class="dk"><b>${x.dk}</b>dk</span><div class="yigin"><h2 class="${boy(isAdi(x.i))}">${K(isAdi(x.i))}</h2><p>${K(isAlt(x))}${x.i.neden?' '+K(x.i.neden):''}</p>${merdiven(x)}</div>${dg(v.yr?'Devam et':'Başla','basla','tam bas')}</li>`:'';
+    return `<div class="gunluk t2"><div class="gbas"><h1>${bas}</h1><p>${alt}</p></div>
     ${v.yd?dg(v.yd.dugme,'dDon','tam bas'):v.bitti?dg('Biraz daha çalışayım','fazla','iki tam'):say?'':'<a class="dg tam bas" href="#/konular">Konulara bak</a>'}
     ${say?`<ol class="program">${ilk}${v.l.slice(ilk?1:0).map((y,i)=>`<li data-dz="${isRenk(y.i)}"><button data-e="isBasla:${i+(ilk?1:0)}"><span class="dk"><b>${y.dk}</b>dk</span><span class="mt"><b>${K(isAdi(y.i))}</b><small>${K(isAlt(y))}</small></span>${simge(isSim(y.i))}</button></li>`).join('')}</ol>`:''}${gecNot(v)}
     ${uyari(v)}${yarimTur(v)}

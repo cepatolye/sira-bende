@@ -41,6 +41,8 @@ function koy(html,{ders=false,ust='',odak=true,dz=''}={}){susun();document.body.
   $('#ust').innerHTML=ders?ust:`${geri?`<a class="geridon" href="#/${geri[0]}">${simge('geri')}<span>${K(geri[1])}</span></a>`:`<a class="marka" href="#/bugun">${LOGO}Sıra Bende</a>`}<span class="bosluk"></span>${r==='zor'?'':'<a class="zor" href="#/zor">Zorlanıyorum</a>'}`;
   ana.innerHTML=(kayitsiz==='dolu'?'<p class="kutu hata">Telefonun bu uygulamaya ayırdığı yer doldu; yeni ilerlemen kaydedilmiyor. Soru defterinden eski fotoğrafları sil ya da telefonda yer aç.</p>':kayitsiz?'<p class="kutu hata">Telefon kayda izin vermiyor; bu sayfa kapanınca ilerlemen silinir. Gizli sekmede olabilirsin.</p>':bozuk&&!D.basla?'<p class="kutu">Eski kaydın okunamadı, bu yüzden yeni bir defter açtık. Yedeğin varsa Ayarlar’dan geri yükleyebilirsin.</p>':'')+html;
   const mn=menusu(r);$('#alt').innerHTML=NAV.map(([h,a])=>`<a href="#/${h}" ${mn===h?'aria-current="page"':''}>${simge(h)}<span>${a}</span></a>`).join('');
+  // Telefonun üst çubuğu sayfanın üst rengini alır.
+  const sh=$('.sahne',ana);$$('meta[name=theme-color]').forEach(m=>m.content=sh?getComputedStyle(sh).getPropertyValue('--dz').trim():getComputedStyle(document.body).backgroundColor);
   ana.oninput=null;if(odak){window.scrollTo(0,0);($('h1',ana)||ana).tabIndex=-1;($('h1',ana)||ana).focus({preventScroll:true})}}
 /* ---------- sesli okuma ---------- */
 const sesVar=()=>'speechSynthesis'in window;function susun(){if(sesVar())speechSynthesis.cancel()}
