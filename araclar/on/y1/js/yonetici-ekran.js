@@ -41,7 +41,7 @@ export default function yoneticiEkran(u){
     ${q.ipucu?.length?`<div class="ipucu"><p><strong>İpuçları</strong></p><ol>${q.ipucu.map(x=>`<li>${B(x)}</li>`).join('')}</ol></div>`:''}<h3>Çözüm</h3><div class="ycoz"><div class="kagit">${q.cozum.map(c=>`<span class="satir">${B(c)}</span>`).join('')}</div></div>
     <div class="arac"><button class="dg sade" data-y="izle">Çözümü öğrenci gibi izle</button>${dg('Soruyu öğrenci gibi çöz',`yCoz:${q.id}:${konu}`,'sade')}</div><p class="soluk kucuk">${q.id} · hedef süre ${q.sure} saniye · ${K(kon(konu)?.ad||'')}</p>`;
   function soruListe(el,l){el.innerHTML=`${l.length>1?'<div class="arac"><button class="dg sade" data-y="hepsi">Hepsini aç</button></div>':''}<div class="ysorular">${l.map(({q},i)=>`<details class="ysoru"><summary><span class="yno">${i+1}</span><span class="yoz">${kisa(q.kok)}<small>${kunye(q)}</small></span></summary><div></div></details>`).join('')}</div>`;
-    const d=$$('.ysoru',el);d.forEach((e,i)=>e.ontoggle=()=>{const k=$('div',e);if(!e.open||k.innerHTML)return;k.innerHTML=icerik(l[i]);$('[data-y=izle]',k).onclick=()=>u.kagit($('.ycoz',k),l[i].q.cozum.map(y=>({yaz:y})),'')});
+    const d=$$('.ysoru',el);d.forEach((e,i)=>e.ontoggle=()=>{const k=$('div',e);if(!e.open||k.innerHTML)return;k.innerHTML=icerik(l[i]);$('[data-y=izle]',k).onclick=()=>u.cozumIzle($('.ycoz',k),l[i].q)});
     const h=$('[data-y=hepsi]',el);if(h)h.onclick=()=>{const ac=d.some(e=>!e.open);d.forEach(e=>e.open=ac);h.textContent=ac?'Hepsini kapat':'Hepsini aç'};if(l.length===1)d[0].open=true}
 
   /* ---------- anlatımın tamamı ---------- */

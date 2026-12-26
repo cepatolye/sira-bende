@@ -1,7 +1,7 @@
 // oynat-yonetici.html'in kodu: isimle giriş, kilitsiz gezinme, içerik sayımı, örnek defterler, çıkış ve öğrenci kaydının değişmediği.
 globalThis.OYNAT_EK='yonetici';const {KOK,ANAH,tamam,uyu,W,D,$,$$,kur,bekle,bas,yazili,ac,tasma,doldur,eskiKayit,oynat}=await import('./oynat-ortak.mjs?3');
 const F=document.getElementById('f'),OGR=ANAH,KIP=OGR+'-kip',YON=OGR+'-yonetici',ogr=()=>localStorage.getItem(OGR),yon=()=>JSON.parse(localStorage.getItem(YON)),bosalt=k=>localStorage.removeItem(k),{DENEME_KELIME}=await import(KOK+'js/yonetici.js');
-const baslik=()=>$('#ana h1')?.textContent||'',git=async h=>{W().location.hash='#/'+h;await uyu(40);await bekle(()=>W().location.hash==='#/'+h&&$('#ana h1')&&$('#yserit a,#yserit button'),h);await uyu(40)};
+const baslik=()=>$('#ana h1')?.textContent||'',git=async h=>{const e=$('#ana').firstElementChild,ayni=W().location.hash==='#/'+h;if(e)e.dataset.eski=1;W().location.hash='#/'+h;if(!ayni)await bekle(()=>W().location.hash==='#/'+h&&!$('#ana [data-eski]')&&$('#ana h1')&&$('#yserit a,#yserit button'),h);await uyu(30)};// eski ekran gidene kadar bekler: bazı ekranlar içeriği sonradan getirir
 const panelde=()=>bekle(()=>$('#yserit')&&baslik()==='Yönetici paneli','panel açıldı'),dis=()=>bekle(()=>D().readyState==='complete'&&!$('#yserit')&&$('#ana h1'),'öğrenci görünümü');
 const kotu=new Set(),gorunur=e=>{const r=e.getBoundingClientRect();return r.width>2&&r.height>2&&!e.closest('[hidden],details:not([open])>:not(summary)')};
 const bak=ne=>{if(D().documentElement.scrollWidth>W().innerWidth+1)kotu.add(ne+': yana taşıyor');if($$('h1').length!==1)kotu.add(`${ne}: ${$$('h1').length} başlık`);if(/açılamadı|bulunamadı/.test(baslik()))kotu.add(ne+': '+baslik());
