@@ -1,0 +1,1375 @@
+{
+ "id": "deneme-02",
+ "ad": "2. deneme",
+ "ders": {
+  "matematik": [
+   {
+    "id": "deneme-02-matematik-01",
+    "konu": "karekoklu",
+    "basamak": 3,
+    "kok": "n bir doğal sayıdır ve √{6} · √{27} − √{8} + √{n} = 12√{2} eşitliği sağlanıyor.\nBuna göre n kaçtır?",
+    "sik": [
+     "2",
+     "10",
+     "25",
+     "50"
+    ],
+    "dogru": 3,
+    "tuzak": [
+     "√{8} çıkarılmak yerine toplandı; geriye √{2} kaldı sanıldı.",
+     "5√{2} ifadesinde 5 ile 2 çarpıldı; 5 kökün içine karesiyle girer.",
+     "5’in karesi alındı, kökün içindeki 2 unutuldu.",
+     null
+    ],
+    "ipucu": [
+     "Önce √{6} · √{27} çarpımını tek kökte yaz ve sadeleştir.",
+     "√{n} yerine kaç tane √{2} gelmeli? Onu tek kök biçiminde yaz."
+    ],
+    "cozum": [
+     "√{6} · √{27} = √{162} = 9√{2}",
+     "9√{2} − √{8} = 9√{2} − 2√{2} = 7√{2}",
+     "√{n} = 12√{2} − 7√{2} = 5√{2} = √{25 · 2} = √{50}",
+     "n = 50"
+    ],
+    "sure": 75,
+    "kontrol": {
+     "ifade": "Math.round((12*Math.sqrt(2)-Math.sqrt(6)*Math.sqrt(27)+Math.sqrt(8))**2)",
+     "sonuc": 50
+    }
+   },
+   {
+    "id": "deneme-02-matematik-02",
+    "konu": "donusum",
+    "basamak": 3,
+    "metin": "Koordinat sistemindeki ABC üçgenine sırasıyla şu dönüşümler uygulanıyor:\n1. y eksenine göre yansıma\n2. 3 birim aşağı öteleme\n3. x eksenine göre yansıma",
+    "kok": "C köşesinin en son görüntüsünün koordinatları aşağıdakilerden hangisidir?",
+    "sekil": "<svg viewBox='0 0 320 190'><line class='c-ince' x1='28' y1='8' x2='28' y2='184'/><line class='c-ince' x1='50' y1='8' x2='50' y2='184'/><line class='c-ince' x1='72' y1='8' x2='72' y2='184'/><line class='c-ince' x1='94' y1='8' x2='94' y2='184'/><line class='c-ince' x1='116' y1='8' x2='116' y2='184'/><line class='c-ince' x1='138' y1='8' x2='138' y2='184'/><line class='c-ince' x1='160' y1='8' x2='160' y2='184'/><line class='c-ince' x1='182' y1='8' x2='182' y2='184'/><line class='c-ince' x1='204' y1='8' x2='204' y2='184'/><line class='c-ince' x1='226' y1='8' x2='226' y2='184'/><line class='c-ince' x1='248' y1='8' x2='248' y2='184'/><line class='c-ince' x1='270' y1='8' x2='270' y2='184'/><line class='c-ince' x1='292' y1='8' x2='292' y2='184'/><line class='c-ince' x1='28' y1='184' x2='292' y2='184'/><line class='c-ince' x1='28' y1='162' x2='292' y2='162'/><line class='c-ince' x1='28' y1='140' x2='292' y2='140'/><line class='c-ince' x1='28' y1='118' x2='292' y2='118'/><line class='c-ince' x1='28' y1='96' x2='292' y2='96'/><line class='c-ince' x1='28' y1='74' x2='292' y2='74'/><line class='c-ince' x1='28' y1='52' x2='292' y2='52'/><line class='c-ince' x1='28' y1='30' x2='292' y2='30'/><line class='c-ince' x1='28' y1='8' x2='292' y2='8'/><line class='c-cizgi' x1='20' y1='118' x2='304' y2='118'/><polyline class='c-cizgi' points='297.7,121 304,118 297.7,115'/><line class='c-cizgi' x1='160' y1='188' x2='160' y2='4'/><polyline class='c-cizgi' points='163,10.3 160,4 157,10.3'/><text class='c-yazi' x='300' y='134' font-size='14' text-anchor='middle' font-weight='700'>x</text><text class='c-yazi' x='150' y='12' font-size='14' text-anchor='middle' font-weight='700'>y</text><polygon class='c-dolu' points='204,96 270,96 204,30'/><text class='c-yazi' x='195' y='110' font-size='14' text-anchor='middle' font-weight='700'>A</text><text class='c-yazi' x='279' y='110' font-size='14' text-anchor='middle' font-weight='700'>B</text><text class='c-yazi' x='194' y='32' font-size='14' text-anchor='middle' font-weight='700'>C</text><text class='c-yazi' x='182' y='132' font-size='12' text-anchor='middle'>1</text><text class='c-yazi' x='151' y='100' font-size='12' text-anchor='middle'>1</text><text class='c-yazi' x='152' y='132' font-size='12' text-anchor='middle'>0</text></svg>",
+    "sik": [
+     "(−2, −1)",
+     "(−2, −7)",
+     "(−2, 1)",
+     "(2, −1)"
+    ],
+    "dogru": 0,
+    "tuzak": [
+     null,
+     "Öteleme, x eksenine göre yansımadan sonra yapıldı; sıra değişince sonuç da değişir.",
+     "Son yansıma yapılmadı; bu, ikinci adımın sonucudur.",
+     "y eksenine göre yansımada x’in işareti değişir; bu adım atlandı."
+    ],
+    "ipucu": [
+     "C noktasının koordinatlarını şekilden oku ve her adımı ayrı satıra yaz.",
+     "y eksenine göre yansımada x’in, x eksenine göre yansımada y’nin işareti değişir."
+    ],
+    "cozum": [
+     "C(2, 4)",
+     "1. adım: (−2, 4)",
+     "2. adım: (−2, 4 − 3) = (−2, 1)",
+     "3. adım: (−2, −1)"
+    ],
+    "sure": 70,
+    "kontrol": {
+     "ifade": "(()=>{let [x,y]=[2,4];x=-x;y-=3;y=-y;return x+','+y})()",
+     "sonuc": "-2,-1"
+    }
+   },
+   {
+    "id": "deneme-02-matematik-03",
+    "konu": "denklem",
+    "basamak": 4,
+    "metin": "Bir kooperatif, elindeki balın tamamını eş kavanozlara dolduracaktır. Her kavanoza 450 gram konursa 3 kavanoz boş kalmakta, 360 gram konursa bütün kavanozlar dolmakta ve 1,8 kilogram bal artmaktadır.",
+    "kok": "Buna göre kooperatifin elinde kaç kilogram bal vardır?",
+    "sik": [
+     "9",
+     "12,6",
+     "14,4",
+     "15,75"
+    ],
+    "dogru": 2,
+    "tuzak": [
+     "Boş kalan 3 kavanoz hesaba katılmadı.",
+     "Kavanozlara giren bal bulundu, artan 1,8 kilogram eklenmedi.",
+     null,
+     "Kavanoz sayısının tamamı 450 ile çarpıldı; 3 kavanoz boş kalıyordu."
+    ],
+    "ipucu": [
+     "Kavanoz sayısına x de. Aynı balı iki ayrı biçimde yaz.",
+     "450 · (x − 3) ile 360 · x + 1800 aynı miktardır."
+    ],
+    "cozum": [
+     "Kavanoz sayısı x olsun: 450(x − 3) = 360x + 1800",
+     "450x − 1350 = 360x + 1800",
+     "90x = 3150, x = 35",
+     "Bal: 450 · 32 = 14 400 gram = 14,4 kilogram"
+    ],
+    "sure": 110,
+    "kontrol": {
+     "ifade": "(()=>{const x=(1800+450*3)/(450-360);return 450*(x-3)/1000})()",
+     "sonuc": 14.4
+    }
+   },
+   {
+    "id": "deneme-02-matematik-04",
+    "konu": "cebirsel",
+    "basamak": 4,
+    "metin": "Kare biçimindeki bir sebze bahçesi ile kare biçimindeki bir çiçek bahçesi, şekildeki gibi yan yanadır. İki bahçenin alanları toplamı 116 m²’dir. Bahçelerin önünden geçen AB yolunun uzunluğu 14 m’dir.",
+    "kok": "Bahçeler, sarı bölge de eklenerek dikdörtgen biçimine getirilecektir. Buna göre sarı bölgenin alanı kaç metrekaredir?",
+    "sekil": "<svg viewBox='0 0 320 202'><rect class='c-dolu3' x='50' y='28' width='140' height='140'/><rect class='c-dolu' x='190' y='112' width='56' height='56'/><rect class='c-dolu2' x='190' y='28' width='56' height='84'/><text class='c-yazi' x='120' y='102' font-size='14' text-anchor='middle'>sebze</text><text class='c-yazi' x='218' y='144' font-size='13' text-anchor='middle'>çiçek</text><text class='c-yazi' x='41' y='174' font-size='14' text-anchor='middle' font-weight='700'>A</text><text class='c-yazi' x='255' y='174' font-size='14' text-anchor='middle' font-weight='700'>B</text><line class='c-ince' x1='50' y1='184' x2='246' y2='184'/><polyline class='c-ince' points='241.5,186.2 246,184 241.5,181.8'/><polyline class='c-ince' points='54.5,181.8 50,184 54.5,186.2'/><text class='c-yazi' x='148' y='199' font-size='13' text-anchor='middle'>14 m</text></svg>",
+    "sik": [
+     "24",
+     "36",
+     "40",
+     "80"
+    ],
+    "dogru": 0,
+    "tuzak": [
+     null,
+     "Kenarlar farkının karesi bulundu; sarı bölgenin kenarları birbirinden farklı.",
+     "İki kenarın çarpımı bulundu; bunun içinde çiçek bahçesi de var.",
+     "(a + b)^{2} açılımındaki 2ab bulundu, işlem yarıda kaldı."
+    ],
+    "ipucu": [
+     "Kenarlara a ve b de: a + b = 14, a^{2} + b^{2} = 116. (a + b)^{2} açılımı sana a · b’yi verir.",
+     "Sarı bölgenin bir kenarı b, öbür kenarı a − b’dir."
+    ],
+    "cozum": [
+     "(a + b)^{2} = a^{2} + 2ab + b^{2}, yani 196 = 116 + 2ab ve ab = 40",
+     "Toplamı 14, çarpımı 40 olan kenarlar: a = 10, b = 4",
+     "Sarı bölge: b · (a − b) = 4 · 6 = 24 m²"
+    ],
+    "sure": 120,
+    "kontrol": {
+     "ifade": "(()=>{const ab=(14**2-116)/2,f=Math.sqrt(14**2-4*ab),b=(14-f)/2;return b*f})()",
+     "sonuc": 24
+    }
+   },
+   {
+    "id": "deneme-02-matematik-05",
+    "konu": "olasilik",
+    "basamak": 4,
+    "metin": "Şekilde, K harfi kırmızı, M harfi mavi bilyeleri göstermektedir. Bilyeler renkleri dışında özdeştir. L kutusundan bir miktar **kırmızı** bilye alınıp J kutusuna konuyor. Bundan sonra J kutusundan rastgele çekilen bir bilyenin kırmızı olma olasılığı ile mavi olma olasılığı eşit oluyor.",
+    "kok": "Buna göre son durumda L kutusundan rastgele çekilen bir bilyenin kırmızı olma olasılığı kaçtır?",
+    "sekil": "<svg viewBox='0 0 320 140'><path class='c-cizgi' d='M20 40 L20 128 L140 128 L140 40'/><text class='c-yazi' x='80' y='24' font-size='14' text-anchor='middle' font-weight='700'>J kutusu</text><circle class='c-dolu2' cx='36' cy='112' r='10'/><text class='c-yazi' x='36' y='116.5' font-size='12' text-anchor='middle' font-weight='700'>K</text><circle class='c-dolu2' cx='58' cy='112' r='10'/><text class='c-yazi' x='58' y='116.5' font-size='12' text-anchor='middle' font-weight='700'>K</text><circle class='c-dolu2' cx='80' cy='112' r='10'/><text class='c-yazi' x='80' y='116.5' font-size='12' text-anchor='middle' font-weight='700'>K</text><circle class='c-dolu' cx='102' cy='112' r='10'/><text class='c-yazi' x='102' y='116.5' font-size='12' text-anchor='middle' font-weight='700'>M</text><circle class='c-dolu' cx='124' cy='112' r='10'/><text class='c-yazi' x='124' y='116.5' font-size='12' text-anchor='middle' font-weight='700'>M</text><circle class='c-dolu' cx='36' cy='86' r='10'/><text class='c-yazi' x='36' y='90.5' font-size='12' text-anchor='middle' font-weight='700'>M</text><circle class='c-dolu' cx='58' cy='86' r='10'/><text class='c-yazi' x='58' y='90.5' font-size='12' text-anchor='middle' font-weight='700'>M</text><circle class='c-dolu' cx='80' cy='86' r='10'/><text class='c-yazi' x='80' y='90.5' font-size='12' text-anchor='middle' font-weight='700'>M</text><circle class='c-dolu' cx='102' cy='86' r='10'/><text class='c-yazi' x='102' y='90.5' font-size='12' text-anchor='middle' font-weight='700'>M</text><path class='c-cizgi' d='M180 40 L180 128 L300 128 L300 40'/><text class='c-yazi' x='240' y='24' font-size='14' text-anchor='middle' font-weight='700'>L kutusu</text><circle class='c-dolu2' cx='196' cy='112' r='10'/><text class='c-yazi' x='196' y='116.5' font-size='12' text-anchor='middle' font-weight='700'>K</text><circle class='c-dolu2' cx='218' cy='112' r='10'/><text class='c-yazi' x='218' y='116.5' font-size='12' text-anchor='middle' font-weight='700'>K</text><circle class='c-dolu2' cx='240' cy='112' r='10'/><text class='c-yazi' x='240' y='116.5' font-size='12' text-anchor='middle' font-weight='700'>K</text><circle class='c-dolu2' cx='262' cy='112' r='10'/><text class='c-yazi' x='262' y='116.5' font-size='12' text-anchor='middle' font-weight='700'>K</text><circle class='c-dolu2' cx='284' cy='112' r='10'/><text class='c-yazi' x='284' y='116.5' font-size='12' text-anchor='middle' font-weight='700'>K</text><circle class='c-dolu2' cx='196' cy='86' r='10'/><text class='c-yazi' x='196' y='90.5' font-size='12' text-anchor='middle' font-weight='700'>K</text><circle class='c-dolu2' cx='218' cy='86' r='10'/><text class='c-yazi' x='218' y='90.5' font-size='12' text-anchor='middle' font-weight='700'>K</text><circle class='c-dolu' cx='240' cy='86' r='10'/><text class='c-yazi' x='240' y='90.5' font-size='12' text-anchor='middle' font-weight='700'>M</text><circle class='c-dolu' cx='262' cy='86' r='10'/><text class='c-yazi' x='262' y='90.5' font-size='12' text-anchor='middle' font-weight='700'>M</text></svg>",
+    "sik": [
+     "{{4|9}}",
+     "{{1|2}}",
+     "{{2|3}}",
+     "{{7|9}}"
+    ],
+    "dogru": 2,
+    "tuzak": [
+     "Alınan bilyeler kırmızılardan düşüldü, toplam bilye sayısından düşülmedi.",
+     "J kutusundaki olasılık yazıldı; soru L kutusunu istiyor.",
+     null,
+     "L kutusunun ilk durumu kullanıldı; oradan bilye alındı."
+    ],
+    "ipucu": [
+     "J kutusunda kırmızı sayısı mavi sayısına eşitlenmeli. Kaç kırmızı eklendi?",
+     "L kutusunun hem kırmızı sayısı hem toplamı değişti."
+    ],
+    "cozum": [
+     "J’de 3 kırmızı, 6 mavi var; eşitlenmesi için 3 kırmızı eklenmiştir.",
+     "L’de 7 kırmızı, 2 mavi vardı; 4 kırmızı, 2 mavi kaldı.",
+     "Olasılık: {{4|6}} = {{2|3}}"
+    ],
+    "sure": 90,
+    "kontrol": {
+     "ifade": "(()=>{const e=6-3;return (7-e)/(9-e)*3})()",
+     "sonuc": 2
+    }
+   },
+   {
+    "id": "deneme-02-matematik-06",
+    "konu": "karekoklu",
+    "basamak": 4,
+    "metin": "Kenar uzunlukları √{162} cm ve √{32} cm olan dikdörtgen biçimindeki karton, artık kalmayacak biçimde karelere ayrılacaktır. Bunun için kartondan her seferinde kesilebilecek **en büyük** kare kesilmektedir. Şekilde ilk kesilen kare gösterilmiştir.",
+    "kok": "Elde edilen bütün karelerin çevreleri toplamı kaç santimetredir?",
+    "sekil": "<svg viewBox='0 0 320 160'><rect class='c-dolu' x='34' y='20' width='252' height='112'/><rect class='c-dolu2' x='34' y='20' width='112' height='112'/><line class='c-vurgu' x1='146' y1='20' x2='146' y2='132' stroke-dasharray='5 4'/><text class='c-yazi' x='90' y='80' font-size='13' text-anchor='middle'>ilk kare</text><line class='c-ince' x1='34' y1='144' x2='286' y2='144'/><polyline class='c-ince' points='281.5,146.2 286,144 281.5,141.8'/><polyline class='c-ince' points='38.5,141.8 34,144 38.5,146.2'/><text class='c-yazi' x='160' y='158' font-size='13' text-anchor='middle'>√162 cm</text><text class='c-yazi' x='28' y='70' font-size='13' text-anchor='end'>√32</text><text class='c-yazi' x='28' y='85' font-size='13' text-anchor='end'>cm</text></svg>",
+    "sik": [
+     "20√{2}",
+     "26√{2}",
+     "32√{2}",
+     "48√{2}"
+    ],
+    "dogru": 3,
+    "tuzak": [
+     "Büyük ve küçük kareden yalnız birer tane sayıldı.",
+     "Kartonun çevresi bulundu; kareler kesilince yeni kenarlar ortaya çıkar.",
+     "Yalnız iki büyük karenin çevresi alındı; kalan parçadan küçük kareler çıkar.",
+     null
+    ],
+    "ipucu": [
+     "Kenarları a√{2} biçiminde yaz: 9√{2} ve 4√{2}.",
+     "İki büyük kareden sonra kalan parçanın kenarları kaça kaçtır? Ondan kaç kare çıkar?"
+    ],
+    "cozum": [
+     "√{162} = 9√{2}, √{32} = 4√{2}",
+     "Kenarı 4√{2} olan 2 kare kesilir; kalan parça √{2} cm’ye 4√{2} cm’dir.",
+     "Kalan parçadan kenarı √{2} olan 4 kare çıkar.",
+     "Çevreler: 2 · 16√{2} + 4 · 4√{2} = 32√{2} + 16√{2} = 48√{2}"
+    ],
+    "sure": 115,
+    "kontrol": {
+     "ifade": "(()=>{let a=9,b=4,t=0;while(a>0&&b>0){if(a<b)[a,b]=[b,a];t+=4*b;a-=b}return t})()",
+     "sonuc": 48
+    }
+   },
+   {
+    "id": "deneme-02-matematik-07",
+    "konu": "esitsizlik",
+    "basamak": 4,
+    "metin": "Eşit kollu iki terazide özdeş bilyeler ile üzerinde kütlesi gram olarak yazan ağırlıklar kullanılmıştır. Teraziler şekildeki gibi dengesiz durmaktadır.",
+    "kok": "Bir bilyenin kütlesi gram cinsinden tam sayı olduğuna göre, bu kütle kaç farklı değer alabilir?",
+    "sekil": "<svg viewBox='0 0 320 140'><text class='c-yazi' x='80' y='14' font-size='13' text-anchor='middle' font-weight='700'>1. terazi</text><line class='c-cizgi' x1='80' y1='44' x2='80' y2='128'/><polygon class='c-dolu' points='55,134 105,134 80,122'/><line class='c-vurgu' x1='35' y1='35' x2='125' y2='53'/><line class='c-ince' x1='35' y1='35' x2='11' y2='87'/><line class='c-ince' x1='35' y1='35' x2='59' y2='87'/><path class='c-dolu' d='M6 87 L64 87 L57 95 L13 95 Z'/><circle class='c-dolu2' cx='12.5' cy='81.5' r='4.6'/><circle class='c-dolu2' cx='22.5' cy='81.5' r='4.6'/><circle class='c-dolu2' cx='32.5' cy='81.5' r='4.6'/><rect class='c-dolu3' x='38.5' y='70' width='24' height='17'/><text class='c-yazi' x='50.5' y='83' font-size='12' text-anchor='middle' font-weight='700'>20</text><line class='c-ince' x1='125' y1='53' x2='101' y2='105'/><line class='c-ince' x1='125' y1='53' x2='149' y2='105'/><path class='c-dolu' d='M96 105 L154 105 L147 113 L103 113 Z'/><circle class='c-dolu2' cx='112.5' cy='99.5' r='4.6'/><rect class='c-dolu3' x='118.5' y='88' width='24' height='17'/><text class='c-yazi' x='130.5' y='101' font-size='12' text-anchor='middle' font-weight='700'>50</text><text class='c-yazi' x='240' y='14' font-size='13' text-anchor='middle' font-weight='700'>2. terazi</text><line class='c-cizgi' x1='240' y1='44' x2='240' y2='128'/><polygon class='c-dolu' points='215,134 265,134 240,122'/><line class='c-vurgu' x1='195' y1='53' x2='285' y2='35'/><line class='c-ince' x1='195' y1='53' x2='171' y2='105'/><line class='c-ince' x1='195' y1='53' x2='219' y2='105'/><path class='c-dolu' d='M166 105 L224 105 L217 113 L173 113 Z'/><circle class='c-dolu2' cx='180' cy='99.5' r='4.6'/><circle class='c-dolu2' cx='190' cy='99.5' r='4.6'/><circle class='c-dolu2' cx='200' cy='99.5' r='4.6'/><circle class='c-dolu2' cx='210' cy='99.5' r='4.6'/><line class='c-ince' x1='285' y1='35' x2='261' y2='87'/><line class='c-ince' x1='285' y1='35' x2='309' y2='87'/><path class='c-dolu' d='M256 87 L314 87 L307 95 L263 95 Z'/><circle class='c-dolu2' cx='272.5' cy='81.5' r='4.6'/><rect class='c-dolu3' x='278.5' y='70' width='24' height='17'/><text class='c-yazi' x='290.5' y='83' font-size='12' text-anchor='middle' font-weight='700'>24</text></svg>",
+    "sik": [
+     "5",
+     "6",
+     "7",
+     "8"
+    ],
+    "dogru": 1,
+    "tuzak": [
+     "8 ile 15 arasındaki tam sayılar eksik sayıldı; 9 ve 14 de olur.",
+     null,
+     "8 ya da 15’ten biri de sayıldı; terazi o değerlerde dengede kalırdı.",
+     "8 ile 15 de sayıldı; bu değerlerde teraziler dengede kalırdı."
+    ],
+    "ipucu": [
+     "Aşağı inen kefe ağırdır. Bilyenin kütlesine x de ve her terazi için bir eşitsizlik yaz.",
+     "Bir terazi x’in üst sınırını, öbürü alt sınırını verir. Sınır değerler olur mu?"
+    ],
+    "cozum": [
+     "1. terazi: 3x + 20 < x + 50, 2x < 30, x < 15",
+     "2. terazi: 4x > x + 24, 3x > 24, x > 8",
+     "8 < x < 15: 9, 10, 11, 12, 13, 14; 6 değer"
+    ],
+    "sure": 110,
+    "kontrol": {
+     "ifade": "aralik(1,60).filter(x=>3*x+20<x+50&&4*x>x+24).length",
+     "sonuc": 6
+    }
+   },
+   {
+    "id": "deneme-02-matematik-08",
+    "konu": "cebirsel",
+    "basamak": 3,
+    "metin": "Bir kenarı 3x cm olan kare biçimindeki kartonun dört köşesinden, kenarı 2 cm olan kareler şekildeki gibi kesilip atılıyor. Kalan parça kesikli çizgilerden katlanarak üstü açık bir kutu yapılıyor.",
+    "kok": "Kutunun dış yüzeyinin alanını santimetrekare cinsinden veren ifade aşağıdakilerden hangisidir?",
+    "sekil": "<svg viewBox='0 0 320 190'><polygon class='c-dolu2' points='68,14 162,14 162,42 190,42 190,136 162,136 162,164 68,164 68,136 40,136 40,42 68,42'/><rect class='c-ince' x='40' y='14' width='28' height='28'/><rect class='c-ince' x='40' y='136' width='28' height='28'/><rect class='c-ince' x='162' y='14' width='28' height='28'/><rect class='c-ince' x='162' y='136' width='28' height='28'/><line class='c-cizgi' x1='68' y1='42' x2='162' y2='42' stroke-dasharray='5 4'/><line class='c-cizgi' x1='68' y1='136' x2='162' y2='136' stroke-dasharray='5 4'/><line class='c-cizgi' x1='68' y1='42' x2='68' y2='136' stroke-dasharray='5 4'/><line class='c-cizgi' x1='162' y1='42' x2='162' y2='136' stroke-dasharray='5 4'/><line class='c-ince' x1='40' y1='174' x2='190' y2='174'/><polyline class='c-ince' points='185.5,176.2 190,174 185.5,171.8'/><polyline class='c-ince' points='44.5,171.8 40,174 44.5,176.2'/><text class='c-yazi' x='115' y='188' font-size='13' text-anchor='middle'>3x cm</text><text class='c-yazi' x='34' y='32' font-size='13' text-anchor='end'>2 cm</text><path class='c-dolu' d='M250 74 L236 62 L236 108 L250 122 Z'/><path class='c-dolu2' d='M250 74 L306 74 L306 122 L250 122 Z'/><path class='c-cizgi' d='M236 62 L292 62 L306 74'/><line class='c-cizgi' x1='292' y1='62' x2='292' y2='74'/><line class='c-vurgu' x1='202' y1='92' x2='226' y2='92'/><polyline class='c-vurgu' points='219.7,95 226,92 219.7,89'/><text class='c-yazi' x='271' y='140' font-size='13' text-anchor='middle'>kutu</text></svg>",
+    "sik": [
+     "(3x − 4)(3x + 4)",
+     "(3x − 4)^{2}",
+     "(3x − 2)(3x + 2)",
+     "(3x − 16)(3x + 16)"
+    ],
+    "dogru": 0,
+    "tuzak": [
+     null,
+     "Yalnız kutunun tabanı alındı; dört yan yüz de dış yüzeydir.",
+     "Bir köşeden kesilen kare çıkarıldı; dört köşeden de kesildi.",
+     "16’nın karekökü yerine 16’nın kendisi yazıldı."
+    ],
+    "ipucu": [
+     "Kutunun dış yüzeyi, karton parçasının tek yüzünden oluşur.",
+     "Kartonun alanından kesilen dört karenin alanını çıkar, sonra iki kare farkı gibi çarpanlara ayır."
+    ],
+    "cozum": [
+     "Kartonun alanı: (3x)^{2} = 9x^{2}",
+     "Kesilen dört kare: 4 · 2^{2} = 16",
+     "9x^{2} − 16 = (3x − 4)(3x + 4)"
+    ],
+    "sure": 85,
+    "kontrol": {
+     "ifade": "(()=>{const x=5;return (3*x)**2-4*2**2===(3*x-4)*(3*x+4)})()",
+     "sonuc": true
+    }
+   },
+   {
+    "id": "deneme-02-matematik-09",
+    "konu": "uslu",
+    "basamak": 4,
+    "metin": "Bir telefonun belleği 2^{35} bayttır. Bellekte, her biri 3 · 2^{28} bayt yer kaplayan 40 video bulunmaktadır. Kalan yerin tamamı, her biri 2^{22} bayt yer kaplayan fotoğraflarla doldurulacaktır.",
+    "kok": "Buna göre bu belleğe en çok kaç fotoğraf sığar?",
+    "sik": [
+     "2^{6}",
+     "2^{9}",
+     "2^{13}",
+     "2^{53}"
+    ],
+    "dogru": 1,
+    "tuzak": [
+     "Kalan yer 2^{28} bayt sanıldı; 128 − 120 = 8 tane 2^{28} kalır.",
+     null,
+     "Videoların kapladığı yer düşülmedi.",
+     "Bölme yapılırken üsler çıkarılacağı yerde toplandı."
+    ],
+    "ipucu": [
+     "2^{35} sayısını 2^{28}’in katı olarak yaz: kaç tane 2^{28} eder?",
+     "Videolar 120 tane 2^{28} kaplıyor. Kalanı 2’nin kuvveti olarak yazıp 2^{22}’ye böl."
+    ],
+    "cozum": [
+     "2^{35} = 2^{7} · 2^{28} = 128 · 2^{28}",
+     "Videolar: 40 · 3 · 2^{28} = 120 · 2^{28}",
+     "Kalan: 8 · 2^{28} = 2^{3} · 2^{28} = 2^{31}",
+     "2^{31} : 2^{22} = 2^{9}"
+    ],
+    "sure": 120,
+    "kontrol": {
+     "ifade": "Math.log2((2**35-40*3*2**28)/2**22)",
+     "sonuc": 9
+    }
+   },
+   {
+    "id": "deneme-02-matematik-10",
+    "konu": "benzerlik",
+    "basamak": 4,
+    "metin": "ABC dik üçgeni biçimindeki bir parkta |AB| = 120 m, |BC| = 160 m ve |AC| = 200 m’dir. [AC] üzerindeki D noktasından, [AC]’ye dik olan [DE] yolu yapılmıştır. |DC| = 80 m’dir.",
+    "kok": "Buna göre ABED dörtgeninin çevresi kaç metredir?",
+    "sekil": "<svg viewBox='0 0 320 200'><polygon class='c-dolu3' points='40,22 40,178 248,178'/><line class='c-vurgu' x1='164.8' y1='115.6' x2='118' y2='178'/><polyline class='c-ince' points='40,169 49,169 49,178'/><polyline class='c-ince' points='172,121 166.6,128.2 159.4,122.8'/><text class='c-yazi' x='30' y='28' font-size='14' text-anchor='middle' font-weight='700'>A</text><text class='c-yazi' x='30' y='190' font-size='14' text-anchor='middle' font-weight='700'>B</text><text class='c-yazi' x='258' y='186' font-size='14' text-anchor='middle' font-weight='700'>C</text><text class='c-yazi' x='172.8' y='107.6' font-size='14' text-anchor='middle' font-weight='700'>D</text><text class='c-yazi' x='118' y='194' font-size='14' text-anchor='middle' font-weight='700'>E</text><text class='c-yazi' x='33' y='104' font-size='13' text-anchor='end'>120</text><text class='c-yazi' x='218.4' y='141.8' font-size='13' text-anchor='middle'>80</text><text class='c-yazi' x='105' y='139' font-size='13' text-anchor='middle'>park</text></svg>",
+    "sik": [
+     "240",
+     "360",
+     "384",
+     "480"
+    ],
+    "dogru": 1,
+    "tuzak": [
+     "DEC üçgeninin çevresi bulundu.",
+     null,
+     "[DC] kenarı [AC] ile eşlendi. Dik açıların karşısındaki kenarlar eşlenir: [EC] ile [AC].",
+     "Bütün parkın çevresi bulundu."
+    ],
+    "ipucu": [
+     "ABC ile EDC üçgenlerinin iki açısı eşit: dik açılar ve ortak olan C açısı.",
+     "C açısından başla: [DC] kenarı [BC]’ye, [EC] kenarı [AC]’ye karşılık gelir."
+    ],
+    "cozum": [
+     "EDC ile ABC benzerdir: dik açılar D ve B, ortak açı C.",
+     "Benzerlik oranı |DC| : |BC| = 80 : 160 = 1 : 2",
+     "|DE| = 120 : 2 = 60, |EC| = 200 : 2 = 100",
+     "|BE| = 160 − 100 = 60, |AD| = 200 − 80 = 120",
+     "Çevre: 120 + 60 + 60 + 120 = 360 m"
+    ],
+    "sure": 140,
+    "kontrol": {
+     "ifade": "(()=>{const k=80/160,DE=120*k,EC=200*k;return 120+(160-EC)+DE+(200-80)})()",
+     "sonuc": 360
+    }
+   },
+   {
+    "id": "deneme-02-matematik-11",
+    "konu": "carpanlar",
+    "basamak": 4,
+    "metin": "Bir belediye, A parkını 6 günde bir, B parkını 8 günde bir sulamaktadır. İki park aynı pazartesi günü birlikte sulanmıştır. Görevli, parkların bir sonraki kez yine bir **pazartesi** günü birlikte sulanacağı tarihi takvime işaretlemiştir.",
+    "kok": "İlk sulamadan işaretlenen tarihe kadar, **yalnız** A parkının sulandığı kaç gün vardır?",
+    "sik": [
+     "3",
+     "14",
+     "21",
+     "28"
+    ],
+    "dogru": 2,
+    "tuzak": [
+     "İlk birlikte sulamaya kadar olan 24 gün alındı; o gün pazartesi değildir.",
+     "Yalnız B parkının sulandığı günler sayıldı.",
+     null,
+     "A parkının bütün sulamaları sayıldı; bunların bir bölümünde B de sulanıyor."
+    ],
+    "ipucu": [
+     "Parklar kaç günde bir birlikte sulanır? Bunun pazartesiye denk gelmesi için süre 7’nin de katı olmalı.",
+     "A’nın sulandığı gün sayısından, ikisinin birlikte sulandığı gün sayısını çıkar."
+    ],
+    "cozum": [
+     "EKOK(6, 8) = 24; pazartesi olması için EKOK(24, 7) = 168 gün",
+     "A parkı bu sürede 168 : 6 = 28 kez sulanır.",
+     "Birlikte sulama: 168 : 24 = 7 kez",
+     "Yalnız A: 28 − 7 = 21 gün"
+    ],
+    "sure": 120,
+    "kontrol": {
+     "ifade": "(()=>{const t=ekok(ekok(6,8),7);return aralik(1,t).filter(g=>g%6===0&&g%8!==0).length})()",
+     "sonuc": 21
+    }
+   },
+   {
+    "id": "deneme-02-matematik-12",
+    "konu": "karekoklu",
+    "basamak": 4,
+    "metin": "Sayı doğrusunda 5 ile 8 arası altı eş parçaya ayrılmıştır. a ve b birer doğal sayıdır; √{a} ve √{b} sayılarının yerleri şekildeki gibidir ve ikisi de bölme çizgilerinin üzerinde değildir.",
+    "kok": "Buna göre b − a farkı **en çok** kaç olabilir?",
+    "sekil": "<svg viewBox='0 0 320 84'><line class='c-cizgi' x1='14' y1='50' x2='308' y2='50'/><polyline class='c-cizgi' points='301.7,53 308,50 301.7,47'/><polyline class='c-cizgi' points='20.3,47 14,50 20.3,53'/><line class='c-cizgi' x1='34' y1='43' x2='34' y2='57'/><line class='c-cizgi' x1='76' y1='43' x2='76' y2='57'/><line class='c-cizgi' x1='118' y1='43' x2='118' y2='57'/><line class='c-cizgi' x1='160' y1='43' x2='160' y2='57'/><line class='c-cizgi' x1='202' y1='43' x2='202' y2='57'/><line class='c-cizgi' x1='244' y1='43' x2='244' y2='57'/><line class='c-cizgi' x1='286' y1='43' x2='286' y2='57'/><text class='c-yazi' x='34' y='74' font-size='14' text-anchor='middle' font-weight='700'>5</text><text class='c-yazi' x='286' y='74' font-size='14' text-anchor='middle' font-weight='700'>8</text><circle class='c-dolu2' cx='183.5' cy='50' r='4'/><circle class='c-dolu2' cx='266.7' cy='50' r='4'/><text class='c-yazi' x='183.5' y='34' font-size='14' text-anchor='middle' font-weight='700'>√a</text><text class='c-yazi' x='266.7' y='34' font-size='14' text-anchor='middle' font-weight='700'>√b</text></svg>",
+    "sik": [
+     "9",
+     "20",
+     "21",
+     "22"
+    ],
+    "dogru": 1,
+    "tuzak": [
+     "Farkın en küçük değeri bulundu.",
+     null,
+     "Sınır değerlerden biri de alındı; 42 ile 64 aralığın dışında kalır.",
+     "a için 42, b için 64 alındı; √{42} soldaki aralıkta, √{64} ise tam 8’dedir."
+    ],
+    "ipucu": [
+     "Her parça 0,5 birimdir. √{a} hangi iki sayının, √{b} hangi iki sayının arasında?",
+     "Fark en çok olsun diye b’nin en büyük, a’nın en küçük değerini seç."
+    ],
+    "cozum": [
+     "6,5 < √{a} < 7, yani 42,25 < a < 49; a en az 43",
+     "7,5 < √{b} < 8, yani 56,25 < b < 64; b en çok 63",
+     "b − a en çok 63 − 43 = 20"
+    ],
+    "sure": 110,
+    "kontrol": {
+     "ifade": "(()=>{const A=aralik(1,99).filter(n=>Math.sqrt(n)>6.5&&Math.sqrt(n)<7),B=aralik(1,99).filter(n=>Math.sqrt(n)>7.5&&Math.sqrt(n)<8);return Math.max(...B)-Math.min(...A)})()",
+     "sonuc": 20
+    }
+   },
+   {
+    "id": "deneme-02-matematik-13",
+    "konu": "uslu",
+    "basamak": 4,
+    "metin": "Kalınlığı 2^{−3} mm olan bir kâğıt ikiye katlanınca kalınlığı iki katına çıkmaktadır. Bu kâğıtlardan 12 tanesinin her biri 5 kez art arda ikiye katlanıp şekildeki gibi, iç yüksekliği 2^{6} mm olan kutuya üst üste konmuştur. Kutunun kalan yüksekliği, **katlanmamış** kâğıtlarla tam olarak doldurulacaktır.",
+    "kok": "Bunun için kaç tane katlanmamış kâğıt gerekir?",
+    "sekil": "<svg viewBox='0 0 320 180'><path class='c-cizgi' d='M126 32 L126 160 L246 160 L246 32'/><rect class='c-dolu2' x='132' y='151' width='108' height='8'/><rect class='c-dolu2' x='132' y='143' width='108' height='8'/><rect class='c-dolu2' x='132' y='135' width='108' height='8'/><rect class='c-dolu2' x='132' y='127' width='108' height='8'/><rect class='c-dolu2' x='132' y='119' width='108' height='8'/><rect class='c-dolu2' x='132' y='111' width='108' height='8'/><rect class='c-dolu2' x='132' y='103' width='108' height='8'/><rect class='c-dolu2' x='132' y='95' width='108' height='8'/><rect class='c-dolu2' x='132' y='87' width='108' height='8'/><rect class='c-dolu2' x='132' y='79' width='108' height='8'/><rect class='c-dolu2' x='132' y='71' width='108' height='8'/><rect class='c-dolu2' x='132' y='63' width='108' height='8'/><line class='c-ince' x1='126' y1='32' x2='246' y2='32' stroke-dasharray='5 4'/><line class='c-ince' x1='260' y1='32' x2='260' y2='160'/><polyline class='c-ince' points='257.8,155.5 260,160 262.2,155.5'/><polyline class='c-ince' points='262.2,36.5 260,32 257.8,36.5'/><text class='c-yazi' x='268' y='100' font-size='13' text-anchor='start'>2⁶ mm</text><text class='c-yazi' x='186' y='52' font-size='13' text-anchor='middle'>boş</text><text class='c-yazi' x='116' y='108' font-size='13' text-anchor='end'>12 katlanmış</text><text class='c-yazi' x='116' y='124' font-size='13' text-anchor='end'>kâğıt</text></svg>",
+    "sik": [
+     "2^{1}",
+     "2^{4}",
+     "2^{7}",
+     "2^{9}"
+    ],
+    "dogru": 2,
+    "tuzak": [
+     "2^{4} sayısı 2^{−3}’e bölünürken 4 ile −3 toplandı; oysa bölmede üsler çıkarılır.",
+     "Kalan yükseklik bulundu; kâğıt sayısı için bir kâğıdın kalınlığına bölünmeli.",
+     null,
+     "Kutunun bütün yüksekliği alındı; katlanmış kâğıtların yeri düşülmedi."
+    ],
+    "ipucu": [
+     "5 kez katlanan kâğıdın kalınlığı 2^{−3} · 2^{5} mm’dir.",
+     "Kalan yüksekliği 2’nin kuvveti olarak yaz, sonra 2^{−3}’e böl."
+    ],
+    "cozum": [
+     "Katlanmış bir kâğıt: 2^{−3} · 2^{5} = 2^{2} = 4 mm",
+     "12 tanesi: 48 mm",
+     "Kalan yükseklik: 2^{6} − 48 = 16 = 2^{4} mm",
+     "2^{4} : 2^{−3} = 2^{4−(−3)} = 2^{7}"
+    ],
+    "sure": 130,
+    "kontrol": {
+     "ifade": "Math.log2((2**6-12*2**-3*2**5)/2**-3)",
+     "sonuc": 7
+    }
+   },
+   {
+    "id": "deneme-02-matematik-14",
+    "konu": "denklem",
+    "basamak": 4,
+    "tip": [
+     "olumsuz"
+    ],
+    "metin": "Bir oyun parkına yapılacak K, L ve M kaydıraklarının yandan görünümü şekilde verilmiştir. Uzunluklar metre cinsindendir. Bir kaydırağın eğimi, yüksekliğinin yatay uzunluğuna oranıdır.",
+    "kok": "Buna göre aşağıdakilerden hangisi __yanlıştır__?",
+    "sekil": "<svg viewBox='0 0 320 134'><polygon class='c-dolu' points='32,92 32,51.2 86.4,92'/><polyline class='c-ince' points='32,85 39,85 39,92'/><text class='c-yazi' x='27' y='75.6' font-size='12' text-anchor='end'>2,4</text><text class='c-yazi' x='59.2' y='126' font-size='14' text-anchor='middle' font-weight='700'>K</text><text class='c-yazi' x='59.2' y='107' font-size='12' text-anchor='middle'>3,2</text><polygon class='c-dolu' points='134,92 134,61.4 168,92'/><polyline class='c-ince' points='134,85 141,85 141,92'/><text class='c-yazi' x='129' y='80.7' font-size='12' text-anchor='end'>1,8</text><text class='c-yazi' x='151' y='126' font-size='14' text-anchor='middle' font-weight='700'>L</text><text class='c-yazi' x='151' y='107' font-size='12' text-anchor='middle'>2</text><polygon class='c-dolu' points='222,92 222,41 290,92'/><polyline class='c-ince' points='222,85 229,85 229,92'/><text class='c-yazi' x='217' y='70.5' font-size='12' text-anchor='end'>3</text><text class='c-yazi' x='256' y='126' font-size='14' text-anchor='middle' font-weight='700'>M</text><text class='c-yazi' x='264' y='61.5' font-size='12' text-anchor='start'>5</text></svg>",
+    "sik": [
+     "K ve M kaydıraklarının eğimleri eşittir.",
+     "Eğimi en büyük olan, L kaydırağıdır.",
+     "M’nin yatay uzunluğu değişmeden yüksekliği 1 m artırılırsa eğimi 1 olur.",
+     "K’nin yüksekliği ve yatay uzunluğu 1’er metre artırılırsa eğimi değişmez."
+    ],
+    "dogru": 3,
+    "tuzak": [
+     "Doğru: K’nin eğimi 2,4 : 3,2 = 0,75; M’nin yatay uzunluğu 4 m, eğimi 3 : 4 = 0,75.",
+     "Doğru: L’nin eğimi 1,8 : 2 = 0,9; öbürlerininki 0,75.",
+     "Doğru: M’nin yatay uzunluğu 4 m; yüksekliği 4 m olunca eğim 4 : 4 = 1 olur.",
+     null
+    ],
+    "ipucu": [
+     "M’de verilen 5 m eğik uzunluktur; yatay uzunluğu dik üçgenden bul.",
+     "Pay ve paydaya aynı sayıyı eklemek oranı korur mu? Hesapla."
+    ],
+    "cozum": [
+     "K: 2,4 : 3,2 = 0,75 · L: 1,8 : 2 = 0,9",
+     "M: yatay uzunluk 4 m (3, 4, 5 üçgeni), eğim 3 : 4 = 0,75",
+     "K’ye 1’er metre eklenirse 3,4 : 4,2 yaklaşık 0,81 olur; eğim değişir."
+    ],
+    "sure": 135,
+    "kontrol": {
+     "ifade": "(()=>{const y=Math.sqrt(25-9);return [Math.abs(2.4/3.2-3/y)<1e-9,1.8/2>.75,(3+1)/y===1,Math.abs(3.4/4.2-.75)<1e-9].indexOf(false)})()",
+     "sonuc": 3
+    }
+   },
+   {
+    "id": "deneme-02-matematik-15",
+    "konu": "esitsizlik",
+    "basamak": 4,
+    "metin": "Bir çiftçi, bir kenarı duvar olan dikdörtgen biçimindeki kümesin öbür üç kenarına tel çekecektir. Kümesin kenarları şekildeki gibi x ve x + 6 metredir. Duvara paralel kenardaki 4 m genişliğindeki kapıya tel çekilmeyecektir. Tel, 5 metrelik toplar hâlinde satılmaktadır; bir top 140 liradır ve çiftçinin 1700 lirası vardır. x bir tam sayıdır.",
+    "kok": "Buna göre duvara paralel kenar **en çok** kaç metre olabilir?",
+    "sekil": "<svg viewBox='0 0 320 150'><rect class='c-dolu2' x='30' y='18' width='260' height='12'/><text class='c-yazi' x='160' y='13' font-size='13' text-anchor='middle'>duvar</text><polyline class='c-vurgu' points='60,30 60,116 140,116'/><polyline class='c-vurgu' points='180,116 260,116 260,30'/><line class='c-ince' x1='140' y1='116' x2='180' y2='116' stroke-dasharray='5 4'/><text class='c-yazi' x='160' y='110' font-size='12' text-anchor='middle'>kapı</text><line class='c-ince' x1='140' y1='124' x2='180' y2='124'/><polyline class='c-ince' points='175.5,126.2 180,124 175.5,121.8'/><polyline class='c-ince' points='144.5,121.8 140,124 144.5,126.2'/><text class='c-yazi' x='160' y='140' font-size='13' text-anchor='middle'>4 m</text><text class='c-yazi' x='52' y='77' font-size='14' text-anchor='end'>x</text><text class='c-yazi' x='268' y='77' font-size='14' text-anchor='start'>x</text><text class='c-yazi' x='160' y='74' font-size='14' text-anchor='middle'>x + 6</text><line class='c-ince' x1='62' y1='82' x2='258' y2='82'/><polyline class='c-ince' points='253.5,84.2 258,82 253.5,79.8'/><polyline class='c-ince' points='66.5,79.8 62,82 66.5,84.2'/><text class='c-yazi' x='160' y='82' font-size='13' text-anchor='middle'></text></svg>",
+    "sik": [
+     "19",
+     "24",
+     "25",
+     "26"
+    ],
+    "dogru": 2,
+    "tuzak": [
+     "x’in en büyük değeri yazıldı; duvara paralel kenar x + 6’dır.",
+     "Kapının 4 metresi düşülmedi.",
+     null,
+     "58 : 3 yukarı yuvarlandı; x = 20 olursa 62 metre tel gerekir."
+    ],
+    "ipucu": [
+     "Önce kaç top tel alınabileceğini, sonra bunun kaç metre ettiğini bul.",
+     "Gereken tel: x + x + (x + 6) − 4. Bu, eldeki telden fazla olamaz."
+    ],
+    "cozum": [
+     "1700 : 140 = 12,1…; en çok 12 top, yani 60 m tel alınır.",
+     "2x + (x + 6) − 4 ≤ 60, 3x ≤ 58",
+     "x en çok 19",
+     "Duvara paralel kenar: 19 + 6 = 25 m"
+    ],
+    "sure": 145,
+    "kontrol": {
+     "ifade": "(()=>{const t=Math.floor(1700/140)*5;return Math.max(...aralik(1,99).filter(x=>2*x+(x+6)-4<=t))+6})()",
+     "sonuc": 25
+    }
+   },
+   {
+    "id": "deneme-02-matematik-16",
+    "konu": "ucgen",
+    "basamak": 4,
+    "metin": "Bir yüzü renkli, ABCD dikdörtgeni biçimindeki kâğıtta |AB| = 9 cm ve |AD| = 15 cm’dir. Kâğıt, [AE] boyunca katlanınca D köşesi, şekildeki gibi [BC] kenarı üzerindeki F noktasına gelmiştir.",
+    "kok": "Buna göre kâğıdın üst üste gelen (iki kat olan) bölümünün alanı kaç santimetrekaredir?",
+    "sekil": "<svg viewBox='0 0 320 168'><polygon class='c-dolu' points='62,23 62,140 257,140 257,88'/><polygon class='c-dolu2' points='62,23 218,140 257,88'/><line class='c-ince' x1='62' y1='23' x2='257' y2='23' stroke-dasharray='5 4'/><line class='c-ince' x1='257' y1='23' x2='257' y2='88' stroke-dasharray='5 4'/><polyline class='c-ince' points='62,131 71,131 71,140'/><polyline class='c-ince' points='248,140 248,131 257,131'/><text class='c-yazi' x='52' y='27' font-size='14' text-anchor='middle' font-weight='700'>A</text><text class='c-yazi' x='52' y='152' font-size='14' text-anchor='middle' font-weight='700'>B</text><text class='c-yazi' x='268' y='150' font-size='14' text-anchor='middle' font-weight='700'>C</text><text class='c-yazi' x='268' y='27' font-size='14' text-anchor='middle' font-weight='700'>D</text><text class='c-yazi' x='268' y='93' font-size='14' text-anchor='middle' font-weight='700'>E</text><text class='c-yazi' x='218' y='156' font-size='14' text-anchor='middle' font-weight='700'>F</text><text class='c-yazi' x='54' y='85.5' font-size='13' text-anchor='end'>9 cm</text><text class='c-yazi' x='159.5' y='16' font-size='13' text-anchor='middle'>15 cm</text></svg>",
+    "sik": [
+     "30",
+     "37,5",
+     "54",
+     "75"
+    ],
+    "dogru": 1,
+    "tuzak": [
+     "|FE| uzunluğu 4 cm alındı; 4 cm, [EC] kenarının uzunluğudur.",
+     null,
+     "ABF üçgeninin alanı bulundu; orası tek kattır.",
+     "Üst üste gelen iki katın alanları toplandı."
+    ],
+    "ipucu": [
+     "Katlanan kenar değişmez: |AF| = 15 cm. ABF dik üçgeninden |BF|’yi bul.",
+     "|EC| = y olsun. |FE| = |DE| = 9 − y ve FCE bir dik üçgen."
+    ],
+    "cozum": [
+     "|AF| = |AD| = 15, |AB| = 9, |BF| = 12, |FC| = 3",
+     "|EC| = y ise |FE| = 9 − y: (9 − y)^{2} = y^{2} + 3^{2}",
+     "81 − 18y = 9, y = 4 ve |FE| = 5",
+     "Üst üste gelen bölüm AFE dik üçgenidir: {{15 · 5|2}} = 37,5 cm²"
+    ],
+    "sure": 160,
+    "kontrol": {
+     "ifade": "(()=>{const BF=Math.sqrt(15**2-9**2),FC=15-BF,y=(81-FC**2)/18;return 15*(9-y)/2})()",
+     "sonuc": 37.5
+    }
+   },
+   {
+    "id": "deneme-02-matematik-17",
+    "konu": "denklem",
+    "basamak": 4,
+    "metin": "Bir çiftlikteki K deposu boşaltılırken aynı anda, başlangıçta boş olan L deposu doldurulmaya başlanıyor. İki deponun da su miktarı sabit hızla değişmektedir. Grafik, ilk 10 dakikayı göstermektedir.",
+    "kok": "Depolardaki su miktarları eşit olduktan 5 dakika sonra, iki depodaki su miktarları arasındaki fark kaç litredir?",
+    "sekil": "<svg viewBox='0 0 320 186'><line class='c-cizgi' x1='52' y1='160' x2='300' y2='160'/><polyline class='c-cizgi' points='293.7,163 300,160 293.7,157'/><line class='c-cizgi' x1='52' y1='160' x2='52' y2='8'/><polyline class='c-cizgi' points='55,14.3 52,8 49,14.3'/><text class='c-yazi' x='52' y='12' font-size='12' text-anchor='middle'></text><text class='c-yazi' x='60' y='16' font-size='13' text-anchor='start'>Su (L)</text><text class='c-yazi' x='298' y='178' font-size='13' text-anchor='end'>Süre (dk)</text><line class='c-vurgu' x1='52' y1='30' x2='228' y2='70'/><line class='c-vurgu' x1='52' y1='160' x2='228' y2='135'/><line class='c-ince' x1='52' y1='70' x2='228' y2='70' stroke-dasharray='5 4'/><line class='c-ince' x1='52' y1='135' x2='228' y2='135' stroke-dasharray='5 4'/><line class='c-ince' x1='228' y1='160' x2='228' y2='70' stroke-dasharray='5 4'/><text class='c-yazi' x='46' y='34' font-size='13' text-anchor='end'>260</text><text class='c-yazi' x='46' y='74' font-size='13' text-anchor='end'>180</text><text class='c-yazi' x='46' y='139' font-size='13' text-anchor='end'>50</text><text class='c-yazi' x='44' y='174' font-size='13' text-anchor='middle'>0</text><text class='c-yazi' x='228' y='176' font-size='13' text-anchor='middle'>10</text><text class='c-yazi' x='240' y='74' font-size='14' text-anchor='middle' font-weight='700'>K</text><text class='c-yazi' x='240' y='139' font-size='14' text-anchor='middle' font-weight='700'>L</text></svg>",
+    "sik": [
+     "15",
+     "60",
+     "65",
+     "125"
+    ],
+    "dogru": 2,
+    "tuzak": [
+     "İki deponun hızlarının farkı alındı; biri azalırken öbürü arttığı için hızlar toplanır.",
+     "K deposunda kalan su yazıldı.",
+     null,
+     "L deposundaki su yazıldı."
+    ],
+    "ipucu": [
+     "K dakikada kaç litre azalıyor, L dakikada kaç litre artıyor?",
+     "Eşitlendikleri andan sonra fark, her dakika iki değişimin toplamı kadar büyür."
+    ],
+    "cozum": [
+     "K: (260 − 180) : 10 = 8 L/dk azalır. L: 50 : 10 = 5 L/dk artar.",
+     "260 − 8x = 5x, x = 20: 20. dakikada eşitlenirler.",
+     "25. dakikada K: 260 − 200 = 60 L, L: 125 L",
+     "Fark: 125 − 60 = 65 L"
+    ],
+    "sure": 140,
+    "kontrol": {
+     "ifade": "(()=>{const k=(260-180)/10,l=50/10,x=260/(k+l)+5;return Math.abs((260-k*x)-l*x)})()",
+     "sonuc": 65
+    }
+   },
+   {
+    "id": "deneme-02-matematik-18",
+    "konu": "ucgen",
+    "basamak": 4,
+    "metin": "24 cm uzunluğundaki düz bir tel, üzerindeki santimetre çizgilerinden **iki** yerinden bükülerek üçgen yapılacaktır. Telin uçları birleştirilecektir. İlk büküm, sol uçtan 7 cm uzaklıktaki K noktasından yapılmıştır. İkinci büküm noktası, K’nin sağındaki çizgilerden seçilecektir.",
+    "kok": "Buna göre ikinci büküm için kaç farklı çizgi seçilebilir?",
+    "sekil": "<svg viewBox='0 0 320 80'><line class='c-vurgu' x1='28' y1='40' x2='292' y2='40'/><line class='c-ince' x1='28' y1='34' x2='28' y2='46'/><line class='c-ince' x1='39' y1='34' x2='39' y2='46'/><line class='c-ince' x1='50' y1='34' x2='50' y2='46'/><line class='c-ince' x1='61' y1='34' x2='61' y2='46'/><line class='c-ince' x1='72' y1='34' x2='72' y2='46'/><line class='c-ince' x1='83' y1='34' x2='83' y2='46'/><line class='c-ince' x1='94' y1='34' x2='94' y2='46'/><line class='c-ince' x1='105' y1='34' x2='105' y2='46'/><line class='c-ince' x1='116' y1='34' x2='116' y2='46'/><line class='c-ince' x1='127' y1='34' x2='127' y2='46'/><line class='c-ince' x1='138' y1='34' x2='138' y2='46'/><line class='c-ince' x1='149' y1='34' x2='149' y2='46'/><line class='c-ince' x1='160' y1='34' x2='160' y2='46'/><line class='c-ince' x1='171' y1='34' x2='171' y2='46'/><line class='c-ince' x1='182' y1='34' x2='182' y2='46'/><line class='c-ince' x1='193' y1='34' x2='193' y2='46'/><line class='c-ince' x1='204' y1='34' x2='204' y2='46'/><line class='c-ince' x1='215' y1='34' x2='215' y2='46'/><line class='c-ince' x1='226' y1='34' x2='226' y2='46'/><line class='c-ince' x1='237' y1='34' x2='237' y2='46'/><line class='c-ince' x1='248' y1='34' x2='248' y2='46'/><line class='c-ince' x1='259' y1='34' x2='259' y2='46'/><line class='c-ince' x1='270' y1='34' x2='270' y2='46'/><line class='c-ince' x1='281' y1='34' x2='281' y2='46'/><line class='c-ince' x1='292' y1='34' x2='292' y2='46'/><circle class='c-dolu2' cx='105' cy='40' r='4.5'/><text class='c-yazi' x='105' y='26' font-size='14' text-anchor='middle' font-weight='700'>K</text><line class='c-ince' x1='28' y1='58' x2='105' y2='58'/><polyline class='c-ince' points='100.5,60.2 105,58 100.5,55.8'/><polyline class='c-ince' points='32.5,55.8 28,58 32.5,60.2'/><text class='c-yazi' x='66.5' y='74' font-size='13' text-anchor='middle'>7 cm</text><line class='c-ince' x1='105' y1='58' x2='292' y2='58'/><polyline class='c-ince' points='287.5,60.2 292,58 287.5,55.8'/><polyline class='c-ince' points='109.5,55.8 105,58 109.5,60.2'/><text class='c-yazi' x='198.5' y='74' font-size='13' text-anchor='middle'>17 cm</text></svg>",
+    "sik": [
+     "4",
+     "6",
+     "8",
+     "16"
+    ],
+    "dogru": 1,
+    "tuzak": [
+     "İkizkenar üçgenler elendi; soru böyle bir koşul vermiyor.",
+     null,
+     "Uçtaki iki değer de sayıldı; o durumda kenarlar üst üste düşer, üçgen oluşmaz.",
+     "K’nin sağındaki bütün çizgiler sayıldı; üçgen eşitsizliği gözetilmedi."
+    ],
+    "ipucu": [
+     "Bir kenar 7 cm. Öbür iki kenarın toplamı 17 cm; birine y de.",
+     "İki kenarın farkı 7’den küçük olmalı."
+    ],
+    "cozum": [
+     "Kenarlar 7, y ve 17 − y",
+     "y < 7 + (17 − y) ise y < 12",
+     "17 − y < 7 + y ise y > 5",
+     "y: 6, 7, 8, 9, 10, 11; 6 farklı çizgi"
+    ],
+    "sure": 130,
+    "kontrol": {
+     "ifade": "aralik(1,16).filter(y=>{const z=17-y;return y<7+z&&z<7+y&&7<y+z}).length",
+     "sonuc": 6
+    }
+   },
+   {
+    "id": "deneme-02-matematik-19",
+    "konu": "veri",
+    "basamak": 4,
+    "metin": "Bir okulda her öğrenci yalnız bir kulübe üyedir. Kulüplere üye olan öğrenci sayısı birinci dönem 180, ikinci dönem 240’tır. Daire grafikleri, üyelerin kulüplere dağılımını göstermektedir.",
+    "kok": "Buna göre ikinci dönemle ilgili aşağıdakilerden hangisi doğrudur?",
+    "sekil": "<svg viewBox='0 0 320 178'><text class='c-yazi' x='80' y='14' font-size='13' text-anchor='middle' font-weight='700'>1. dönem</text><text class='c-yazi' x='240' y='14' font-size='13' text-anchor='middle' font-weight='700'>2. dönem</text><path class='c-dolu' d='M80 98 L80 24 A74 74 0 0 1 152.9 85.2 Z'/><text class='c-yazi' x='109.5' y='61.9' font-size='12' text-anchor='middle' font-weight='700'>Tiyatro</text><text class='c-yazi' x='109.5' y='74.9' font-size='12' text-anchor='middle'>80°</text><path class='c-dolu2' d='M80 98 L152.9 85.2 A74 74 0 0 1 80 172 Z'/><text class='c-yazi' x='115.1' y='126.5' font-size='12' text-anchor='middle' font-weight='700'>Robotik</text><text class='c-yazi' x='115.1' y='139.5' font-size='12' text-anchor='middle'>100°</text><path class='c-dolu3' d='M80 98 L80 172 A74 74 0 0 1 15.9 61 Z'/><text class='c-yazi' x='40.3' y='119.9' font-size='12' text-anchor='middle' font-weight='700'>Koro</text><text class='c-yazi' x='40.3' y='132.9' font-size='12' text-anchor='middle'>120°</text><path class='c-cizgi' d='M80 98 L15.9 61 A74 74 0 0 1 80 24 Z'/><text class='c-yazi' x='57.1' y='57.3' font-size='12' text-anchor='middle' font-weight='700'>Gezi</text><text class='c-yazi' x='57.1' y='70.3' font-size='12' text-anchor='middle'>60°</text><path class='c-dolu' d='M240 98 L240 24 A74 74 0 0 1 314 98 Z'/><text class='c-yazi' x='272.4' y='64.6' font-size='12' text-anchor='middle' font-weight='700'>Tiyatro</text><text class='c-yazi' x='272.4' y='77.6' font-size='12' text-anchor='middle'>90°</text><path class='c-dolu2' d='M240 98 L314 98 A74 74 0 0 1 259.2 169.5 Z'/><text class='c-yazi' x='276.4' y='124.9' font-size='12' text-anchor='middle' font-weight='700'>Robotik</text><text class='c-yazi' x='276.4' y='137.9' font-size='12' text-anchor='middle'>75°</text><path class='c-dolu3' d='M240 98 L259.2 169.5 A74 74 0 0 1 166 98 Z'/><text class='c-yazi' x='212.1' y='133.4' font-size='12' text-anchor='middle' font-weight='700'>Koro</text><text class='c-yazi' x='212.1' y='146.4' font-size='12' text-anchor='middle'>105°</text><path class='c-cizgi' d='M240 98 L166 98 A74 74 0 0 1 240 24 Z'/><text class='c-yazi' x='207.6' y='64.6' font-size='12' text-anchor='middle' font-weight='700'>Gezi</text><text class='c-yazi' x='207.6' y='77.6' font-size='12' text-anchor='middle'>90°</text></svg>",
+    "sik": [
+     "Robotik kulübünün üye sayısı değişmemiştir.",
+     "Koro kulübünün üye sayısı azalmıştır.",
+     "Gezi kulübünün üye sayısı birinci dönemin 1,5 katına çıkmıştır.",
+     "Tiyatro kulübünün üye sayısı 10 kişi artmıştır."
+    ],
+    "dogru": 0,
+    "tuzak": [
+     null,
+     "Açı küçüldü ama toplam arttı: koro 60 kişiden 70 kişiye çıktı.",
+     "Açı 1,5 katına çıktı; üye sayısı 30’dan 60’a, yani 2 katına çıktı.",
+     "Açı 10° arttı; üye sayısı 40’tan 60’a, yani 20 kişi arttı."
+    ],
+    "ipucu": [
+     "İki grafiğin toplam öğrenci sayısı farklı; açıları doğrudan karşılaştırma.",
+     "Birinci dönem 1° yarım öğrenciye, ikinci dönem 1° kaç öğrenciye denk gelir?"
+    ],
+    "cozum": [
+     "1. dönem: 180 : 360 = {{1|2}} öğrenci/derece. Tiyatro 40, robotik 50, koro 60, gezi 30",
+     "2. dönem: 240 : 360 = {{2|3}} öğrenci/derece. Tiyatro 60, robotik 50, koro 70, gezi 60",
+     "Robotik iki dönemde de 50 kişidir."
+    ],
+    "sure": 140,
+    "kontrol": {
+     "ifade": "(()=>{const a=[80,100,120,60].map(x=>x*180/360),b=[90,75,105,90].map(x=>x*240/360);return [Math.abs(a[1]-b[1])<1e-9,b[2]<a[2],Math.abs(b[3]/a[3]-1.5)<1e-9,Math.abs(b[0]-a[0]-10)<1e-9].map(Number).join(\"\")})()",
+     "sonuc": "1000"
+    }
+   },
+   {
+    "id": "deneme-02-matematik-20",
+    "konu": "cisim",
+    "basamak": 4,
+    "metin": "Dik dairesel silindir biçimindeki bir kütüğün taban yarıçapı 10 cm, yüksekliği 45 cm’dir. Kütük, tabanına paralel iki kesimle üç eş parçaya ayrılıyor. Sonra bu parçalardan **biri**, taban merkezlerinden geçen dik bir kesimle iki eş parçaya bölünüyor.",
+    "kok": "Bu kesimler sonunda oluşan bütün parçaların yüzey alanları toplamı, kütüğün ilk yüzey alanından kaç santimetrekare fazladır? (π = 3 alınız.)",
+    "sekil": "<svg viewBox='0 0 320 204'><path class='c-dolu2' d='M30 28 L30 163 A30 9 0 0 0 90 163 L90 28'/><ellipse class='c-dolu2' cx='60' cy='28' rx='30' ry='9'/><line class='c-ince' x1='102' y1='28' x2='102' y2='163'/><polyline class='c-ince' points='99.8,158.5 102,163 104.2,158.5'/><polyline class='c-ince' points='104.2,32.5 102,28 99.8,32.5'/><text class='c-yazi' x='108' y='99.5' font-size='13' text-anchor='start'>45 cm</text><line class='c-cizgi' x1='60' y1='28' x2='90' y2='28'/><text class='c-yazi' x='60' y='13' font-size='12' text-anchor='middle'>10 cm</text><line class='c-ince' x1='30' y1='73' x2='90' y2='73' stroke-dasharray='5 4'/><line class='c-ince' x1='30' y1='118' x2='90' y2='118' stroke-dasharray='5 4'/><text class='c-yazi' x='60' y='197' font-size='13' text-anchor='middle'>kütük</text><line class='c-vurgu' x1='152' y1='92' x2='184' y2='92'/><polyline class='c-vurgu' points='177.7,95 184,92 177.7,89'/><path class='c-dolu2' d='M220 18 L220 56 A30 9 0 0 0 280 56 L280 18'/><ellipse class='c-dolu2' cx='250' cy='18' rx='30' ry='9'/><path class='c-dolu2' d='M220 76 L220 114 A30 9 0 0 0 280 114 L280 76'/><ellipse class='c-dolu2' cx='250' cy='76' rx='30' ry='9'/><path class='c-dolu' d='M244 145 L244 183 A30 9 0 0 1 214 174 L214 136 A30 9 0 0 0 244 145 Z'/><path class='c-dolu2' d='M244 127 A30 9 0 0 0 214 136 A30 9 0 0 0 244 145 Z'/><path class='c-dolu' d='M256 145 L256 183 A30 9 0 0 0 286 174 L286 136 A30 9 0 0 1 256 145 Z'/><path class='c-dolu2' d='M256 127 A30 9 0 0 1 286 136 A30 9 0 0 1 256 145 Z'/></svg>",
+    "sik": [
+     "900",
+     "1200",
+     "1500",
+     "1800"
+    ],
+    "dogru": 3,
+    "tuzak": [
+     "Her kesimde tek yeni yüz sayıldı; kesim iki parçada da birer yüz açar.",
+     "Yalnız tabana paralel iki kesim hesaplandı.",
+     "Dik kesimde tek dikdörtgen sayıldı; iki yarımda da birer tane vardır.",
+     null
+    ],
+    "ipucu": [
+     "Her kesim, iki parçada da birer yeni yüz oluşturur.",
+     "Tabana paralel kesimde yeni yüz dairedir; dik kesimde kenarları çap ve parçanın yüksekliği olan dikdörtgendir."
+    ],
+    "cozum": [
+     "Tabana paralel 2 kesim: 4 daire, 4 · 3 · 10^{2} = 1200 cm²",
+     "Bir parçanın yüksekliği: 45 : 3 = 15 cm",
+     "Dik kesim: 2 dikdörtgen, 2 · (20 · 15) = 600 cm²",
+     "Artış: 1200 + 600 = 1800 cm²"
+    ],
+    "sure": 150,
+    "kontrol": {
+     "ifade": "4*3*10**2+2*(2*10*(45/3))",
+     "sonuc": 1800
+    }
+   }
+  ],
+  "fen": [
+   {
+    "id": "deneme-02-fen-01",
+    "konu": "dna",
+    "basamak": 4,
+    "metin": "Bir öğrenci, 200 nükleotitten oluşan iki zincirli bir DNA molekülünü inceliyor. Molekülün **yalnız 1. zincirindeki** nükleotitleri sayıp sütun grafiğini çiziyor, ancak sitozin sütununu boş bırakıyor. Öğrencinin saydığı zincirde eksik ya da eşleşmemiş nükleotit bulunmamaktadır.",
+    "kok": "Grafiğe göre bu DNA molekülüyle ilgili aşağıdakilerden hangisi doğrudur?",
+    "sekil": "<svg viewBox='0 0 320 172'><line class='c-cizgi' x1='60' y1='150' x2='312' y2='150'/><polyline class='c-cizgi' points='305.7,153 312,150 305.7,147'/><line class='c-cizgi' x1='60' y1='150' x2='60' y2='14'/><polyline class='c-cizgi' points='63,20.3 60,14 57,20.3'/><text class='c-yazi' x='66' y='20' font-size='12' text-anchor='start'>Sayı</text><line class='c-cizgi' x1='56' y1='120' x2='60' y2='120'/><text class='c-yazi' x='52' y='124' font-size='12' text-anchor='end'>10</text><line class='c-cizgi' x1='56' y1='90' x2='60' y2='90'/><text class='c-yazi' x='52' y='94' font-size='12' text-anchor='end'>20</text><line class='c-cizgi' x1='56' y1='60' x2='60' y2='60'/><text class='c-yazi' x='52' y='64' font-size='12' text-anchor='end'>30</text><line class='c-cizgi' x1='56' y1='30' x2='60' y2='30'/><text class='c-yazi' x='52' y='34' font-size='12' text-anchor='end'>40</text><rect class='c-dolu' x='76' y='60' width='34' height='90'/><line class='c-ince' x1='60' y1='60' x2='76' y2='60' stroke-dasharray='5 4'/><text class='c-yazi' x='93' y='166' font-size='12' text-anchor='middle'>Adenin</text><rect class='c-dolu2' x='138' y='90' width='34' height='60'/><line class='c-ince' x1='60' y1='90' x2='138' y2='90' stroke-dasharray='5 4'/><text class='c-yazi' x='155' y='166' font-size='12' text-anchor='middle'>Timin</text><rect class='c-dolu3' x='200' y='45' width='34' height='105'/><line class='c-ince' x1='60' y1='45' x2='200' y2='45' stroke-dasharray='5 4'/><text class='c-yazi' x='217' y='166' font-size='12' text-anchor='middle'>Guanin</text><text class='c-yazi' x='279' y='142' font-size='16' text-anchor='middle' font-weight='700'>?</text><text class='c-yazi' x='279' y='166' font-size='12' text-anchor='middle'>Sitozin</text></svg>",
+    "sik": [
+     "2. zincirde 20 timin nükleotidi bulunur.",
+     "Molekülün tamamında 50 adenin nükleotidi bulunur.",
+     "Molekülün tamamında 35 guanin nükleotidi bulunur.",
+     "Molekül kendini eşlerken 100 yeni nükleotit kullanılır."
+    ],
+    "dogru": 1,
+    "tuzak": [
+     "2. zincirdeki timin, 1. zincirdeki adeninle eşleşir; sayısı 30’dur.",
+     null,
+     "35, yalnız 1. zincirdeki guanindir; 2. zincirde de 15 guanin vardır.",
+     "Eşlenme sonunda iki molekül olur; iki yeni zincir için 200 nükleotit gerekir."
+    ],
+    "ipucu": [
+     "Bir zincirde kaç nükleotit var? Buradan sitozin sayısını bul.",
+     "1. zincirdeki her nükleotidin karşısına eşini yaz: A ile T, G ile C."
+    ],
+    "cozum": [
+     "Bir zincir 100 nükleotittir: C = 100 − (30 + 20 + 35) = 15",
+     "2. zincir: T 30, A 20, C 35, G 15",
+     "Molekülün tamamında adenin: 30 + 20 = 50"
+    ],
+    "sure": 110
+   },
+   {
+    "id": "deneme-02-fen-02",
+    "konu": "kalitim",
+    "basamak": 4,
+    "tip": [
+     "onculu"
+    ],
+    "metin": "Bir bitki türünde uzun boy geni (B), kısa boy genine (b) baskındır. Bir araştırmacı K, L ve M adını verdiği üç **uzun boylu** bitkiyi ikişer ikişer çaprazlıyor ve oluşan tohumlardan çok sayıda bitki yetiştiriyor:\n• K × L: Bitkilerin hepsi uzun boylu.\n• K × M: Bitkilerin hepsi uzun boylu.\n• L × M: Bitkilerin yaklaşık dörtte üçü uzun, dörtte biri kısa boylu.",
+    "kok": "Buna göre,\nI. K bitkisi saf döldür.\nII. K × L çaprazlamasında oluşan bitkilerin hepsi saf döl uzun boyludur.\nIII. L bitkisi kısa boylu bir bitkiyle çaprazlanırsa kısa boylu bitkiler oluşabilir.\nyargılarından hangileri doğrudur?",
+    "sik": [
+     "Yalnız I",
+     "I ve II",
+     "I ve III",
+     "II ve III"
+    ],
+    "dogru": 2,
+    "tuzak": [
+     "III de doğru: L melezdir (Bb), kısa boylu bitkiyle (bb) çaprazlanınca bb oluşabilir.",
+     "II yanlış: Dış görünüşleri aynı ama yarısı melez (Bb) olur.",
+     null,
+     "II yanlış, I doğru: K melez olsaydı K × L’den kısa boylu bitki de çıkabilirdi."
+    ],
+    "ipucu": [
+     "Kısa boylu bir bitki, iki ebeveynden de b geni almıştır. L ile M’nin genotipi ne olmalı?",
+     "K’nin melez olduğunu varsay: K × L’den ne beklerdin?"
+    ],
+    "cozum": [
+     "L × M’den kısa boylu (bb) çıktığına göre L ve M melezdir: Bb.",
+     "K × L’den hiç kısa çıkmadığına göre K saf döldür: BB. I doğru.",
+     "BB × Bb: yarısı BB, yarısı Bb. II yanlış.",
+     "Bb × bb: bb oluşabilir. III doğru."
+    ],
+    "sure": 115
+   },
+   {
+    "id": "deneme-02-fen-03",
+    "konu": "mutasyon",
+    "basamak": 4,
+    "metin": "K ve L, aynı türden iki bitkidir. L, radyasyona uğramış bir tohumdan yetişmiştir. Bitkiler önce ovada, sonra yaylada, en son yeniden ovada büyütülüyor; her seferinde aynı bitkiden alınan bir dal dikilip boyu ölçülüyor. Grafikler, ölçülen boyları santimetre olarak göstermektedir. Ayrıca ovada, K’nin tohumlarından uzun, L’nin tohumlarından kısa bitkiler yetişmiştir.",
+    "kok": "Bu bilgilere göre aşağıdakilerden hangisi söylenebilir?",
+    "sekil": "<svg viewBox='0 0 320 166'><text class='c-yazi' x='78' y='16' font-size='13' text-anchor='middle' font-weight='700'>K bitkisi</text><line class='c-cizgi' x1='12' y1='132' x2='146' y2='132'/><rect class='c-dolu3' x='20' y='42' width='26' height='90'/><text class='c-yazi' x='33' y='37' font-size='12' text-anchor='middle'>60</text><text class='c-yazi' x='33' y='147' font-size='11' text-anchor='middle'>ovada</text><text class='c-yazi' x='33' y='160' font-size='11' text-anchor='middle'></text><rect class='c-dolu2' x='62' y='94.5' width='26' height='37.5'/><text class='c-yazi' x='75' y='89.5' font-size='12' text-anchor='middle'>25</text><text class='c-yazi' x='75' y='147' font-size='11' text-anchor='middle'>yaylada</text><text class='c-yazi' x='75' y='160' font-size='11' text-anchor='middle'></text><rect class='c-dolu3' x='104' y='42' width='26' height='90'/><text class='c-yazi' x='117' y='37' font-size='12' text-anchor='middle'>60</text><text class='c-yazi' x='117' y='147' font-size='11' text-anchor='middle'>yeniden</text><text class='c-yazi' x='117' y='160' font-size='11' text-anchor='middle'>ovada</text><text class='c-yazi' x='240' y='16' font-size='13' text-anchor='middle' font-weight='700'>L bitkisi</text><line class='c-cizgi' x1='174' y1='132' x2='308' y2='132'/><rect class='c-dolu3' x='182' y='94.5' width='26' height='37.5'/><text class='c-yazi' x='195' y='89.5' font-size='12' text-anchor='middle'>25</text><text class='c-yazi' x='195' y='147' font-size='11' text-anchor='middle'>ovada</text><text class='c-yazi' x='195' y='160' font-size='11' text-anchor='middle'></text><rect class='c-dolu2' x='224' y='94.5' width='26' height='37.5'/><text class='c-yazi' x='237' y='89.5' font-size='12' text-anchor='middle'>25</text><text class='c-yazi' x='237' y='147' font-size='11' text-anchor='middle'>yaylada</text><text class='c-yazi' x='237' y='160' font-size='11' text-anchor='middle'></text><rect class='c-dolu3' x='266' y='94.5' width='26' height='37.5'/><text class='c-yazi' x='279' y='89.5' font-size='12' text-anchor='middle'>25</text><text class='c-yazi' x='279' y='147' font-size='11' text-anchor='middle'>yeniden</text><text class='c-yazi' x='279' y='160' font-size='11' text-anchor='middle'>ovada</text></svg>",
+    "sik": [
+     "K’nin yaylada kısa kalması, genlerinin yapısının değiştiğini gösterir.",
+     "K ile L’nin yaylada kısa olması aynı nedene dayanır.",
+     "L ovada yeterince uzun süre tutulursa boyu K’ninkine ulaşır.",
+     "L’nin kısa boyu gen yapısındaki, K’nin yayladaki kısa boyu ise gen işleyişindeki değişimle açıklanır."
+    ],
+    "dogru": 3,
+    "tuzak": [
+     "K ovaya dönünce yine uzuyor; gen yapısı değişseydi eski boyuna dönmezdi.",
+     "L ovada da kısa ve tohumları da kısa; onun kısalığı ortamdan gelmiyor.",
+     "L yeniden ovaya getirilince de 25 cm kalmış; ortam değişikliği boyunu etkilemiyor.",
+     null
+    ],
+    "ipucu": [
+     "Ortam eski hâline dönünce hangi bitkinin boyu da eski hâline dönüyor?",
+     "Tohumlarına, yani yeni kuşağa geçen özellik hangisi?"
+    ],
+    "cozum": [
+     "K: ovada 60, yaylada 25, yeniden ovada 60. Ortam, genlerin işleyişini etkilemiş: modifikasyon.",
+     "L: her yerde 25 ve tohumlarına geçiyor. Gen yapısı değişmiş: mutasyon."
+    ],
+    "sure": 110
+   },
+   {
+    "id": "deneme-02-fen-04",
+    "konu": "besin",
+    "basamak": 4,
+    "metin": "Bir gölde K, L, M ve N canlıları tek bir besin zinciri oluşturmaktadır. Göle karışan ve canlıların vücudundan atılamayan zehirli bir maddenin, bu canlıların dokularındaki yoğunluğu ölçülmüş ve tabloya yazılmıştır. Bu tür maddeler besin zincirinde üst basamaklara çıkıldıkça birikir.",
+    "kok": "Buna göre bu besin zinciriyle ilgili aşağıdakilerden hangisi doğrudur?",
+    "sekil": "<svg viewBox='0 0 320 106'><rect class='c-dolu' x='34' y='8' width='252' height='32'/><text class='c-yazi' x='69' y='28' font-size='13' text-anchor='middle' font-weight='700'>Canlı</text><line class='c-ince' x1='104' y1='8' x2='104' y2='40'/><text class='c-yazi' x='126.5' y='28' font-size='13' text-anchor='middle' font-weight='700'>K</text><line class='c-ince' x1='149' y1='8' x2='149' y2='40'/><text class='c-yazi' x='171.5' y='28' font-size='13' text-anchor='middle' font-weight='700'>L</text><line class='c-ince' x1='194' y1='8' x2='194' y2='40'/><text class='c-yazi' x='216.5' y='28' font-size='13' text-anchor='middle' font-weight='700'>M</text><line class='c-ince' x1='239' y1='8' x2='239' y2='40'/><text class='c-yazi' x='262.5' y='28' font-size='13' text-anchor='middle' font-weight='700'>N</text><rect class='c-cizgi' x='34' y='40' width='252' height='32'/><text class='c-yazi' x='69' y='60' font-size='13' text-anchor='middle' font-weight='700'>Yoğunluk</text><line class='c-ince' x1='104' y1='40' x2='104' y2='72'/><text class='c-yazi' x='126.5' y='60' font-size='13' text-anchor='middle'>0,4</text><line class='c-ince' x1='149' y1='40' x2='149' y2='72'/><text class='c-yazi' x='171.5' y='60' font-size='13' text-anchor='middle'>12</text><line class='c-ince' x1='194' y1='40' x2='194' y2='72'/><text class='c-yazi' x='216.5' y='60' font-size='13' text-anchor='middle'>1,9</text><line class='c-ince' x1='239' y1='40' x2='239' y2='72'/><text class='c-yazi' x='262.5' y='60' font-size='13' text-anchor='middle'>0,01</text><text class='c-yazi' x='160' y='94' font-size='12' text-anchor='middle'>Yoğunluk birimi: mg/kg</text></svg>",
+    "sik": [
+     "Vücudundaki toplam enerjinin en çok olduğu basamak L’nin bulunduğu basamaktır.",
+     "M, otçul bir canlıyla beslenir.",
+     "K’nin sayısı azalırsa ilk olarak N’nin sayısı da azalır.",
+     "Zehirli madde göle yalnız L tarafından taşınmıştır."
+    ],
+    "dogru": 1,
+    "tuzak": [
+     "Enerji üst basamaklara azalarak geçer; en çok enerji üreticide, yani N’dedir.",
+     null,
+     "N, K’nin besinidir; K azalınca ilk olarak N’nin sayısı artar.",
+     "Madde N’de bile var; zincire üreticiden girip üst basamaklarda birikmiş."
+    ],
+    "ipucu": [
+     "Yoğunluğu en az olandan en çok olana doğru sırala; zincirin yönü budur.",
+     "Zincir N → K → M → L. İlk basamakta üretici, ikincide otçul bulunur."
+    ],
+    "cozum": [
+     "Birikime göre zincir: N → K → M → L",
+     "N üretici, K otçul (1. tüketici), M 2. tüketici, L 3. tüketici",
+     "M, otçul olan K ile beslenir."
+    ],
+    "sure": 105
+   },
+   {
+    "id": "deneme-02-fen-05",
+    "konu": "besin",
+    "basamak": 4,
+    "metin": "Hava geçirmeyen saydam bir seranın içinde yalnız yeşil bitkiler vardır. Seradaki karbondioksit miktarı bir gün boyunca ölçülmüş, sonuçlar sadeleştirilerek grafiğe aktarılmıştır. Güneş 06.00’da doğmuş, 18.00’de batmıştır; seranın içinde başka ışık kaynağı yoktur.",
+    "kok": "Grafiğe göre aşağıdakilerden hangisi doğrudur?",
+    "sekil": "<svg viewBox='0 0 320 178'><line class='c-cizgi' x1='44' y1='150' x2='312' y2='150'/><polyline class='c-cizgi' points='305.7,153 312,150 305.7,147'/><line class='c-cizgi' x1='44' y1='150' x2='44' y2='8'/><polyline class='c-cizgi' points='47,14.3 44,8 41,14.3'/><text class='c-yazi' x='52' y='16' font-size='12' text-anchor='start'>Karbondioksit miktarı</text><polyline class='c-vurgu' points='44,81 106.4,35 231.2,127 293.6,81'/><line class='c-ince' x1='106.4' y1='35' x2='106.4' y2='150' stroke-dasharray='5 4'/><line class='c-ince' x1='231.2' y1='127' x2='231.2' y2='150' stroke-dasharray='5 4'/><line class='c-cizgi' x1='44' y1='150' x2='44' y2='154'/><text class='c-yazi' x='44' y='168' font-size='11' text-anchor='middle'>00.00</text><line class='c-cizgi' x1='106.4' y1='150' x2='106.4' y2='154'/><text class='c-yazi' x='106.4' y='168' font-size='11' text-anchor='middle'>06.00</text><line class='c-cizgi' x1='168.8' y1='150' x2='168.8' y2='154'/><text class='c-yazi' x='168.8' y='168' font-size='11' text-anchor='middle'>12.00</text><line class='c-cizgi' x1='231.2' y1='150' x2='231.2' y2='154'/><text class='c-yazi' x='231.2' y='168' font-size='11' text-anchor='middle'>18.00</text><line class='c-cizgi' x1='293.6' y1='150' x2='293.6' y2='154'/><text class='c-yazi' x='293.6' y='168' font-size='11' text-anchor='middle'>24.00</text><text class='c-yazi' x='300' y='142' font-size='12' text-anchor='middle'>Saat</text></svg>",
+    "sik": [
+     "06.00 ile 18.00 arasında bitkiler hem fotosentez hem solunum yapmıştır.",
+     "Karbondioksitin arttığı saatlerde bitkiler yalnız fotosentez yapmıştır.",
+     "Seradaki oksijen miktarı en az değerine 18.00’de ulaşmıştır.",
+     "18.00’den sonra bitkilerin solunumu durmuştur."
+    ],
+    "dogru": 0,
+    "tuzak": [
+     null,
+     "Fotosentezde karbondioksit kullanılır; artması, yalnız solunum yapıldığını gösterir.",
+     "18.00’de karbondioksit en az, bu yüzden oksijen en çoktur.",
+     "18.00’den sonra karbondioksit artıyor; bunu solunum sağlıyor."
+    ],
+    "ipucu": [
+     "Bitkiler solunumu günün hangi saatlerinde yapar? Ya fotosentezi?",
+     "Karbondioksit azalıyorsa kullanılan, üretilenden fazladır. Oksijen bunun tersine değişir."
+    ],
+    "cozum": [
+     "Solunum gece gündüz sürer; fotosentez ışıkta yapılır.",
+     "Gündüz iki olay birlikte olur; fotosentez daha hızlı olduğu için karbondioksit azalır.",
+     "Gece yalnız solunum olur, karbondioksit artar."
+    ],
+    "sure": 100
+   },
+   {
+    "id": "deneme-02-fen-06",
+    "konu": "dongu",
+    "basamak": 4,
+    "tip": [
+     "olumsuz"
+    ],
+    "metin": "Azot döngüsünün bir bölümü şekilde sadeleştirilerek gösterilmiştir. Oklar azotun geçtiği yönü, numaralar bu geçişleri sağlayan olayları göstermektedir. Azot, canlıların proteinlerinin yapısında bulunur; ancak canlıların çoğu havadaki azot gazını doğrudan kullanamaz.",
+    "kok": "Buna göre aşağıdakilerden hangisi __söylenemez__?",
+    "sekil": "<svg viewBox='0 0 320 206'><rect class='c-dolu' x='95' y='7' width='130' height='30' rx='5'/><text class='c-yazi' x='160' y='26' font-size='12' text-anchor='middle' font-weight='700'>havadaki azot</text><rect class='c-dolu3' x='17' y='89' width='90' height='30' rx='5'/><text class='c-yazi' x='62' y='108' font-size='12' text-anchor='middle' font-weight='700'>bitkiler</text><rect class='c-dolu3' x='213' y='89' width='90' height='30' rx='5'/><text class='c-yazi' x='258' y='108' font-size='12' text-anchor='middle' font-weight='700'>otçullar</text><rect class='c-dolu2' x='60' y='169' width='200' height='30' rx='5'/><text class='c-yazi' x='160' y='188' font-size='12' text-anchor='middle' font-weight='700'>topraktaki azotlu bileşikler</text><line class='c-cizgi' x1='140' y1='37' x2='140' y2='169'/><polyline class='c-cizgi' points='137,162.7 140,169 143,162.7'/><line class='c-cizgi' x1='180' y1='169' x2='180' y2='37'/><polyline class='c-cizgi' points='183,43.3 180,37 177,43.3'/><line class='c-cizgi' x1='76' y1='169' x2='62' y2='119'/><polyline class='c-cizgi' points='66.6,124.2 62,119 60.8,125.9'/><path class='c-cizgi' d='M107 98 L128 98'/><path class='c-ince' d='M107 98 L213 98'/><line class='c-cizgi' x1='107' y1='98' x2='213' y2='98'/><polyline class='c-cizgi' points='206.7,101 213,98 206.7,95'/><line class='c-cizgi' x1='258' y1='119' x2='244' y2='169'/><polyline class='c-cizgi' points='242.8,162.1 244,169 248.6,163.8'/><circle class='c-dolu2' cx='140' cy='66' r='9'/><text class='c-yazi' x='140' y='70' font-size='12' text-anchor='middle' font-weight='700'>1</text><circle class='c-dolu2' cx='180' cy='140' r='9'/><text class='c-yazi' x='180' y='144' font-size='12' text-anchor='middle' font-weight='700'>5</text><circle class='c-dolu2' cx='69' cy='146' r='9'/><text class='c-yazi' x='69' y='150' font-size='12' text-anchor='middle' font-weight='700'>2</text><circle class='c-dolu2' cx='160' cy='98' r='9'/><text class='c-yazi' x='160' y='102' font-size='12' text-anchor='middle' font-weight='700'>3</text><circle class='c-dolu2' cx='252' cy='146' r='9'/><text class='c-yazi' x='252' y='150' font-size='12' text-anchor='middle' font-weight='700'>4</text></svg>",
+    "sik": [
+     "1 numaralı olayda yıldırımlar ve bazı bakteriler görev alır.",
+     "4 numaralı olayı gerçekleştiren canlılar, azotun yeniden kullanılmasını sağlar.",
+     "3 numaralı olay gerçekleşmezse otçullar gereken azotu havadan alır.",
+     "5 numaralı olay, havadaki azotun tükenmemesine katkı sağlar."
+    ],
+    "dogru": 2,
+    "tuzak": [
+     "Söylenebilir: Havadaki azotu toprağa bağlayan olaylar bunlardır.",
+     "Söylenebilir: Ayrıştırıcılar, ölü canlı ve atıklardaki azotu toprağa döndürür.",
+     null,
+     "Söylenebilir: Topraktaki azotun bir bölümü bakterilerle yeniden havaya verilir."
+    ],
+    "ipucu": [
+     "Her okun başladığı ve bittiği yeri oku, sonra olaya ad ver.",
+     "Metnin son cümlesi, hayvanların azotu nereden alamayacağını söylüyor."
+    ],
+    "cozum": [
+     "3 numaralı olay beslenmedir: Azot, bitkiden otçula geçer.",
+     "Hayvanlar havadaki azot gazını doğrudan kullanamaz; beslenemezse azot alamaz.",
+     "Bu yüzden “havadan alır” denemez."
+    ],
+    "sure": 100
+   },
+   {
+    "id": "deneme-02-fen-07",
+    "konu": "dongu",
+    "basamak": 4,
+    "metin": "Bir okulda “Doğru neden, doğru sonuç” adlı bir çevre panosu hazırlanacaktır. Panoya, bir çevre sorununu **doğru nedeniyle ve doğru sonucuyla** anlatan tek bir kart asılacaktır. Öğretmen, çevre sorunlarının birbirine karıştırıldığını, bu yüzden her karttaki neden ile sonucun ayrı ayrı kontrol edilmesi gerektiğini söylemiştir. Dört öğrenci birer kart yazmıştır.",
+    "kok": "Buna göre panoya aşağıdaki kartlardan hangisi asılmalıdır?",
+    "sik": [
+     "Kömür ve petrol kullanımı arttıkça ozon tabakası incelir, bu incelme de küresel ısınmaya yol açar.",
+     "Ozon tabakasına zarar veren gazlar yağmur suyuna karışır ve asit yağmurlarını oluşturur.",
+     "Sera etkisi insanlardan kaynaklanır; insan olmasaydı yeryüzünde sera etkisi bulunmazdı.",
+     "Ormanlar azaldıkça havadan alınan karbondioksit azalır, bu da sera etkisini güçlendirir."
+    ],
+    "dogru": 3,
+    "tuzak": [
+     "Kömür ve petrol yakılınca karbondioksit artar; ısınmanın nedeni ozonun incelmesi değil, sera gazlarıdır.",
+     "Asit yağmurlarına kükürt ve azot oksitleri yol açar; ozonu incelten gazlar başkadır.",
+     "Sera etkisi doğal bir olaydır; insan etkisi onu güçlendirir.",
+     null
+    ],
+    "ipucu": [
+     "Her kartı ikiye böl: önce neden, sonra sonuç. İkisi de doğru mu?",
+     "Sera etkisi, ozon tabakasının incelmesi ve asit yağmuru ayrı sorunlardır; her birinin gazı farklıdır."
+    ],
+    "cozum": [
+     "Bitkiler fotosentezle havadan karbondioksit alır.",
+     "Orman azalırsa alınan karbondioksit azalır, havadaki miktarı artar.",
+     "Karbondioksit bir sera gazıdır; artınca sera etkisi güçlenir."
+    ],
+    "sure": 90
+   },
+   {
+    "id": "deneme-02-fen-08",
+    "konu": "mevsim",
+    "basamak": 4,
+    "metin": "K ve L şehirlerinde, yere dik duran eşit uzunluktaki birer direğin **öğle vaktindeki** gölge boyları 21 Haziran’da ve 21 Aralık’ta ölçülmüştür. Ölçüm sonuçları şekilde verilmiştir. Güneş ışınları yere ne kadar dik gelirse cisimlerin gölgesi o kadar kısa olur. İki şehir de dönencelerin dışındadır.",
+    "kok": "Buna göre aşağıdakilerden hangisi doğrudur?",
+    "sekil": "<svg viewBox='0 0 320 146'><text class='c-yazi' x='18' y='14' font-size='13' text-anchor='start' font-weight='700'>K şehri</text><line class='c-cizgi' x1='14' y1='66' x2='148' y2='66'/><line class='c-cizgi' x1='36' y1='66' x2='36' y2='32'/><line class='c-vurgu' x1='36' y1='66' x2='51.6' y2='66'/><text class='c-yazi' x='55' y='80' font-size='12' text-anchor='middle'>3 m</text><text class='c-yazi' x='48' y='46' font-size='12' text-anchor='start'>21 Haziran</text><line class='c-cizgi' x1='14' y1='128' x2='148' y2='128'/><line class='c-cizgi' x1='36' y1='128' x2='36' y2='94'/><line class='c-vurgu' x1='36' y1='128' x2='114' y2='128'/><text class='c-yazi' x='81' y='142' font-size='12' text-anchor='middle'>15 m</text><text class='c-yazi' x='48' y='108' font-size='12' text-anchor='start'>21 Aralık</text><text class='c-yazi' x='176' y='14' font-size='13' text-anchor='start' font-weight='700'>L şehri</text><line class='c-cizgi' x1='172' y1='66' x2='306' y2='66'/><line class='c-cizgi' x1='194' y1='66' x2='194' y2='32'/><line class='c-vurgu' x1='194' y1='66' x2='266.8' y2='66'/><text class='c-yazi' x='236.4' y='80' font-size='12' text-anchor='middle'>14 m</text><text class='c-yazi' x='206' y='46' font-size='12' text-anchor='start'>21 Haziran</text><line class='c-cizgi' x1='172' y1='128' x2='306' y2='128'/><line class='c-cizgi' x1='194' y1='128' x2='194' y2='94'/><line class='c-vurgu' x1='194' y1='128' x2='204.4' y2='128'/><text class='c-yazi' x='213' y='142' font-size='12' text-anchor='middle'>2 m</text><text class='c-yazi' x='206' y='108' font-size='12' text-anchor='start'>21 Aralık</text></svg>",
+    "sik": [
+     "21 Aralık’ta L şehrinde gündüz, geceden uzundur.",
+     "21 Haziran’da K şehrinde kış mevsimi başlar.",
+     "İki şehir de aynı yarım kürededir.",
+     "21 Aralık’ta Güneş ışınları K’ye, L’ye göre daha dik gelir."
+    ],
+    "dogru": 0,
+    "tuzak": [
+     null,
+     "K’de gölge 21 Haziran’da kısa: Işınlar dik geliyor, yaz başlıyor.",
+     "Kısa gölgeler farklı tarihlerde; şehirler farklı yarım kürelerdedir.",
+     "21 Aralık’ta K’nin gölgesi 15 m, L’ninki 2 m; ışınlar L’ye daha dik gelir."
+    ],
+    "ipucu": [
+     "Her şehirde gölge hangi tarihte kısa? O tarihte ışınlar daha dik gelir.",
+     "L şehrinde 21 Aralık’ta hangi mevsim başlar? O gün gündüz mü gece mi uzundur?"
+    ],
+    "cozum": [
+     "K: gölge 21 Haziran’da kısa, K Kuzey Yarım Küre’dedir.",
+     "L: gölge 21 Aralık’ta kısa, L Güney Yarım Küre’dedir.",
+     "21 Aralık’ta Güney Yarım Küre’de yaz başlar; o gün gündüz, geceden uzundur."
+    ],
+    "sure": 105
+   },
+   {
+    "id": "deneme-02-fen-09",
+    "konu": "basinc",
+    "basamak": 4,
+    "tip": [
+     "onculu"
+    ],
+    "metin": "Bir öğrenci, dikdörtgenler prizması biçimindeki özdeş tuğlaları ince kumun üzerine şekildeki gibi üç farklı biçimde koyuyor. Tuğlanın geniş yüzünün alanı, dar yüzünün alanının üç katıdır. Öğrenci, tuğlaların kumda bıraktığı izlerin derinliğini ölçerek katı basıncını karşılaştırıyor. Batmanın az olduğu, bu yüzden tuğlaların yan yüzlerinin kuma değmediği kabul ediliyor.",
+    "kok": "Buna göre,\nI. En derin iz M düzeneğinde oluşur.\nII. L’deki üstteki tuğla alınıp alttakinin yanına yatık konursa kuma yapılan basınç, K’dekine eşit olur.\nIII. M’deki tuğla kuma, K’deki tuğladan daha büyük bir kuvvet uygular.\nyargılarından hangileri doğrudur?",
+    "sekil": "<svg viewBox='0 0 320 170'><path class='c-dolu2' d='M4 118 L120 118 L120 142 L4 142 Z'/><path class='c-dolu2' d='M102 118 L218 118 L218 142 L102 142 Z'/><path class='c-dolu2' d='M206 118 L314 118 L314 142 L206 142 Z'/><rect class='c-dolu' x='26' y='100' width='72' height='22'/><rect class='c-dolu' x='124' y='100' width='72' height='22'/><rect class='c-dolu' x='124' y='78' width='72' height='22'/><rect class='c-dolu' x='249' y='50' width='24' height='72'/><text class='c-yazi' x='62' y='162' font-size='14' text-anchor='middle' font-weight='700'>K</text><text class='c-yazi' x='160' y='162' font-size='14' text-anchor='middle' font-weight='700'>L</text><text class='c-yazi' x='261' y='162' font-size='14' text-anchor='middle' font-weight='700'>M</text><text class='c-yazi' x='20' y='134' font-size='11' text-anchor='start'>kum</text></svg>",
+    "sik": [
+     "Yalnız I",
+     "I ve II",
+     "II ve III",
+     "I, II ve III"
+    ],
+    "dogru": 1,
+    "tuzak": [
+     "II de doğru: Ağırlık da alan da iki katına çıkar, basınç K’deki gibi olur.",
+     null,
+     "III yanlış, I doğru: K ve M’de birer tuğla var, ağırlıkları eşittir.",
+     "III yanlış: Tuğlayı dik koymak ağırlığını değiştirmez, yalnız alanı küçültür."
+    ],
+    "ipucu": [
+     "Bir tuğlanın ağırlığına G, dar yüzünün alanına S de. Her düzenek için ağırlık ÷ alan yaz.",
+     "Kuvvet ile basınç aynı şey değildir. Tuğla dik durunca hangisi değişir?"
+    ],
+    "cozum": [
+     "K: G : 3S · L: 2G : 3S · M: G : S. En büyük basınç M’de; I doğru.",
+     "L yan yana konunca 2G : 6S = G : 3S, K ile aynı; II doğru.",
+     "K ve M’de ağırlık G’dir; III yanlış."
+    ],
+    "sure": 115
+   },
+   {
+    "id": "deneme-02-fen-10",
+    "konu": "basinc",
+    "basamak": 4,
+    "tip": [
+     "onculu"
+    ],
+    "metin": "Biri geniş, öbürü dar olan silindir biçimindeki K ve L kaplarına **eşit hacimde** su konuyor. Kaplardaki suyun yükseklikleri şekildeki gibi oluyor. Bir öğrenci, kapların tabanındaki sıvı basınçlarını önce bu durumda, sonra L kabındaki su miktarını değiştirerek karşılaştırmak istiyor.",
+    "kok": "Buna göre,\nI. K’nin tabanındaki sıvı basıncı, L’nin tabanındakinden küçüktür.\nII. Tabanlardaki sıvı basınçlarının farklı olmasının nedeni, kaplardaki suların ağırlıklarının farklı olmasıdır.\nIII. L’deki suyun yarısı boşaltılırsa iki kabın tabanındaki sıvı basınçları eşitlenir.\nyargılarından hangileri doğrudur?",
+    "sekil": "<svg viewBox='0 0 320 158'><path class='c-dolu' d='M44 85 L144 85 L144 130 L44 130 Z'/><path class='c-cizgi' d='M44 30 L44 130 L144 130 L144 30'/><text class='c-yazi' x='94' y='150' font-size='14' text-anchor='middle' font-weight='700'>K</text><path class='c-dolu' d='M204 40 L254 40 L254 130 L204 130 Z'/><path class='c-cizgi' d='M204 30 L204 130 L254 130 L254 30'/><text class='c-yazi' x='229' y='150' font-size='14' text-anchor='middle' font-weight='700'>L</text><line class='c-ince' x1='154' y1='85' x2='154' y2='130'/><polyline class='c-ince' points='151.8,125.5 154,130 156.2,125.5'/><polyline class='c-ince' points='156.2,89.5 154,85 151.8,89.5'/><text class='c-yazi' x='160' y='111.5' font-size='13' text-anchor='start'>10 cm</text><line class='c-ince' x1='264' y1='40' x2='264' y2='130'/><polyline class='c-ince' points='261.8,125.5 264,130 266.2,125.5'/><polyline class='c-ince' points='266.2,44.5 264,40 261.8,44.5'/><text class='c-yazi' x='270' y='89' font-size='13' text-anchor='start'>20 cm</text></svg>",
+    "sik": [
+     "Yalnız I",
+     "Yalnız II",
+     "I ve III",
+     "II ve III"
+    ],
+    "dogru": 2,
+    "tuzak": [
+     "III de doğru: L’de yükseklik 10 cm’ye iner, K ile aynı derinlik olur.",
+     "II yanlış: Eşit hacimde suyun ağırlığı da eşittir; farkı yaratan derinliktir.",
+     null,
+     "II yanlış: Sular eşit hacimde, ağırlıkları da eşit."
+    ],
+    "ipucu": [
+     "Sıvı basıncı nelere bağlı? Suyun miktarı bunlardan biri mi?",
+     "L’nin suyunun yarısı alınırsa yeni yükseklik kaç santimetre olur?"
+    ],
+    "cozum": [
+     "Sıvı aynı; basıncı derinlik belirler: 10 cm < 20 cm. I doğru.",
+     "Hacimler eşit, ağırlıklar da eşit. II yanlış.",
+     "L’nin suyu yarıya inince yükseklik 10 cm olur, basınçlar eşitlenir. III doğru."
+    ],
+    "sure": 105
+   },
+   {
+    "id": "deneme-02-fen-11",
+    "konu": "makine",
+    "basamak": 4,
+    "tip": [
+     "onculu"
+    ],
+    "metin": "Bir inşaatta, ağırlığı 60 N olan iki özdeş yük, K ve L makara düzenekleriyle sabit hızla yukarı çekiliyor. K düzeneğinde sabit makara, L düzeneğinde hareketli makara kullanılmıştır. Makaraların ve iplerin ağırlıkları ile sürtünmeler önemsizdir. İpler düşey doğrultudadır.",
+    "kok": "Buna göre,\nI. K ve L’de uygulanan kuvvetlerin büyüklükleri eşittir.\nII. L’deki yükün 1 metre yükselmesi için ip 2 metre çekilmelidir.\nIII. Yükler aynı yüksekliğe çıkarıldığında iki düzenekte yapılan işler eşit olur.\nyargılarından hangileri doğrudur?",
+    "sekil": "<svg viewBox='0 0 320 186'><line class='c-vurgu' x1='30' y1='12' x2='130' y2='12'/><line class='c-ince' x1='32' y1='12' x2='38' y2='5'/><line class='c-ince' x1='41' y1='12' x2='47' y2='5'/><line class='c-ince' x1='50' y1='12' x2='56' y2='5'/><line class='c-ince' x1='59' y1='12' x2='65' y2='5'/><line class='c-ince' x1='68' y1='12' x2='74' y2='5'/><line class='c-ince' x1='77' y1='12' x2='83' y2='5'/><line class='c-ince' x1='86' y1='12' x2='92' y2='5'/><line class='c-ince' x1='95' y1='12' x2='101' y2='5'/><line class='c-ince' x1='104' y1='12' x2='110' y2='5'/><line class='c-ince' x1='113' y1='12' x2='119' y2='5'/><line class='c-ince' x1='122' y1='12' x2='128' y2='5'/><line class='c-cizgi' x1='80' y1='12' x2='80' y2='40'/><circle class='c-dolu' cx='80' cy='56' r='16'/><circle class='c-dolu2' cx='80' cy='56' r='2.5'/><line class='c-cizgi' x1='64' y1='56' x2='64' y2='118'/><rect class='c-dolu3' x='48' y='118' width='32' height='26'/><text class='c-yazi' x='64' y='135' font-size='11' text-anchor='middle' font-weight='700'>60 N</text><line class='c-vurgu' x1='96' y1='56' x2='96' y2='120'/><polyline class='c-vurgu' points='93,113.7 96,120 99,113.7'/><text class='c-yazi' x='108' y='114' font-size='11' text-anchor='start'>kuvvet</text><text class='c-yazi' x='80' y='178' font-size='14' text-anchor='middle' font-weight='700'>K</text><line class='c-vurgu' x1='190' y1='12' x2='290' y2='12'/><line class='c-ince' x1='192' y1='12' x2='198' y2='5'/><line class='c-ince' x1='201' y1='12' x2='207' y2='5'/><line class='c-ince' x1='210' y1='12' x2='216' y2='5'/><line class='c-ince' x1='219' y1='12' x2='225' y2='5'/><line class='c-ince' x1='228' y1='12' x2='234' y2='5'/><line class='c-ince' x1='237' y1='12' x2='243' y2='5'/><line class='c-ince' x1='246' y1='12' x2='252' y2='5'/><line class='c-ince' x1='255' y1='12' x2='261' y2='5'/><line class='c-ince' x1='264' y1='12' x2='270' y2='5'/><line class='c-ince' x1='273' y1='12' x2='279' y2='5'/><line class='c-ince' x1='282' y1='12' x2='288' y2='5'/><line class='c-cizgi' x1='212' y1='12' x2='212' y2='78'/><circle class='c-dolu' cx='228' cy='78' r='16'/><circle class='c-dolu2' cx='228' cy='78' r='2.5'/><line class='c-vurgu' x1='244' y1='78' x2='244' y2='26'/><polyline class='c-vurgu' points='247,32.3 244,26 241,32.3'/><text class='c-yazi' x='251' y='38' font-size='11' text-anchor='start'>kuvvet</text><line class='c-cizgi' x1='228' y1='94' x2='228' y2='118'/><rect class='c-dolu3' x='212' y='118' width='32' height='26'/><text class='c-yazi' x='228' y='135' font-size='11' text-anchor='middle' font-weight='700'>60 N</text><text class='c-yazi' x='228' y='178' font-size='14' text-anchor='middle' font-weight='700'>L</text></svg>",
+    "sik": [
+     "Yalnız I",
+     "I ve II",
+     "II ve III",
+     "I, II ve III"
+    ],
+    "dogru": 2,
+    "tuzak": [
+     "I yanlış: K’de 60 N, L’de 30 N gerekir.",
+     "I yanlış: Hareketli makarada yükü iki ip taşır, kuvvet yarıya iner.",
+     null,
+     "I yanlış: Sabit makara yalnız kuvvetin yönünü değiştirir; kuvvetler eşit değildir."
+    ],
+    "ipucu": [
+     "Her düzenekte yükü taşıyan ip sayısını say.",
+     "Basit makineler işten kazanç sağlamaz. Kuvvet yarıya inerse yol ne olur?"
+    ],
+    "cozum": [
+     "K sabit makara: kuvvet 60 N. L hareketli makara: kuvvet 30 N. I yanlış.",
+     "L’de kuvvetten kazanç kadar yoldan kayıp vardır: 1 m için 2 m ip. II doğru.",
+     "Aynı yükseklik için iş: 60 · 1 = 30 · 2. III doğru."
+    ],
+    "sure": 110
+   },
+   {
+    "id": "deneme-02-fen-12",
+    "konu": "makine",
+    "basamak": 4,
+    "metin": "Şekildeki bileşik düzenekte, eşit bölmelere ayrılmış bir çubuk O noktasından desteklenmiştir. Hareketli makarayı taşıyan ipin bir ucu tavana, öbür ucu çubuğun sol ucuna bağlıdır. Makaraya 240 N ağırlığında bir yük asılmıştır. Çubuk, sağ ucuna uygulanan düşey F kuvvetiyle yatay dengede tutulmaktadır. Çubuğun, makaranın ve iplerin ağırlıkları ile sürtünmeler önemsizdir.",
+    "kok": "Buna göre F kuvveti kaç newtondur?",
+    "sekil": "<svg viewBox='0 0 320 210'><line class='c-vurgu' x1='22' y1='12' x2='70' y2='12'/><line class='c-ince' x1='24' y1='12' x2='30' y2='5'/><line class='c-ince' x1='33' y1='12' x2='39' y2='5'/><line class='c-ince' x1='42' y1='12' x2='48' y2='5'/><line class='c-ince' x1='51' y1='12' x2='57' y2='5'/><line class='c-ince' x1='60' y1='12' x2='66' y2='5'/><line class='c-cizgi' x1='48' y1='12' x2='48' y2='124'/><circle class='c-dolu' cx='64' cy='124' r='16'/><circle class='c-dolu2' cx='64' cy='124' r='2.5'/><line class='c-cizgi' x1='80' y1='66' x2='80' y2='124'/><line class='c-cizgi' x1='64' y1='140' x2='64' y2='162'/><rect class='c-dolu3' x='42' y='162' width='44' height='28'/><text class='c-yazi' x='64' y='180' font-size='12' text-anchor='middle' font-weight='700'>240 N</text><rect class='c-dolu2' x='80' y='61' width='176' height='10'/><line class='c-cizgi' x1='80' y1='61' x2='80' y2='71'/><line class='c-cizgi' x1='102' y1='61' x2='102' y2='71'/><line class='c-cizgi' x1='124' y1='61' x2='124' y2='71'/><line class='c-cizgi' x1='146' y1='61' x2='146' y2='71'/><line class='c-cizgi' x1='168' y1='61' x2='168' y2='71'/><line class='c-cizgi' x1='190' y1='61' x2='190' y2='71'/><line class='c-cizgi' x1='212' y1='61' x2='212' y2='71'/><line class='c-cizgi' x1='234' y1='61' x2='234' y2='71'/><line class='c-cizgi' x1='256' y1='61' x2='256' y2='71'/><polygon class='c-dolu' points='124,71 112,96 136,96'/><text class='c-yazi' x='124' y='55' font-size='13' text-anchor='middle' font-weight='700'>O</text><line class='c-vurgu' x1='256' y1='71' x2='256' y2='116'/><polyline class='c-vurgu' points='253,109.7 256,116 259,109.7'/><text class='c-yazi' x='264' y='114' font-size='14' text-anchor='start' font-weight='700'>F</text></svg>",
+    "sik": [
+     "40",
+     "80",
+     "120",
+     "360"
+    ],
+    "dogru": 0,
+    "tuzak": [
+     null,
+     "Makara hesaba katılmadı; yükün tamamı çubuğun ucuna asılı sayıldı.",
+     "Yalnız makara hesaplandı; bu, ipin çubuğu çektiği kuvvettir.",
+     "Kuvvet kolu ile yük kolu yer değiştirdi."
+    ],
+    "ipucu": [
+     "Önce makaraya bak: Yükü iki ip taşıyor. Çubuğun sol ucunu ip kaç newtonla çeker?",
+     "Sonra çubukta kuvvet × kuvvet kolu = yük × yük kolu bağıntısını kullan. Bölmeleri say."
+    ],
+    "cozum": [
+     "Hareketli makarada ip gerilmesi: 240 : 2 = 120 N",
+     "Çubukta yük kolu 2, kuvvet kolu 6 bölmedir.",
+     "120 · 2 = F · 6, F = 40 N"
+    ],
+    "sure": 125
+   },
+   {
+    "id": "deneme-02-fen-13",
+    "konu": "elektrik",
+    "basamak": 4,
+    "tip": [
+     "onculu"
+    ],
+    "metin": "Yalıtkan ayaklar üzerinde duran K, L ve M küreleri özdeş ve iletkendir. Başlangıçta K’nin yükü +6 birim, L’nin yükü −2 birimdir; M ise nötrdür. Bir öğrenci önce K ile L’yi birbirine dokundurup ayırıyor. Ardından K’yi M’ye dokundurup ayırıyor. Özdeş iletken küreler birbirine dokununca toplam yükü eşit paylaşır; bu sırada kürelere dışarıdan yük gelmiyor, kürelerden dışarı yük gitmiyor.",
+    "kok": "Buna göre,\nI. İlk dokunmada L’den K’ye negatif yük geçmiştir.\nII. Son durumda K ile M’nin yükleri eşittir.\nIII. Son durumda L ile M birbirini çeker.\nyargılarından hangileri doğrudur?",
+    "sik": [
+     "Yalnız I",
+     "I ve II",
+     "II ve III",
+     "I, II ve III"
+    ],
+    "dogru": 1,
+    "tuzak": [
+     "II de doğru: K’nin yükü M ile eşit paylaşılır; ikisi de +1 birim olur.",
+     null,
+     "III yanlış, I doğru: L ve M’nin ikisi de pozitif yüklüdür; aynı cins yükler birbirini iter.",
+     "III yanlış: L +2, M +1 birimdir; birbirini iterler."
+    ],
+    "ipucu": [
+     "İlk dokunmada toplam yük: (+6) + (−2). Bunu ikiye böl.",
+     "Katılarda yalnız negatif yükler hareket eder. L −2’den +2’ye nasıl geçti?"
+    ],
+    "cozum": [
+     "İlk dokunma: toplam +4; K +2, L +2 birim.",
+     "L’nin −2’den +2’ye çıkması için negatif yük vermesi gerekir. I doğru.",
+     "İkinci dokunma: toplam +2; K +1, M +1 birim. II doğru.",
+     "L +2, M +1: aynı cins yük, iterler. III yanlış."
+    ],
+    "sure": 120
+   },
+   {
+    "id": "deneme-02-fen-14",
+    "konu": "elektrik",
+    "basamak": 4,
+    "tip": [
+     "onculu"
+    ],
+    "metin": "Yalıtkan ayaklı, nötr ve iletken K ile L küreleri birbirine değecek biçimde yan yana duruyor (1. durum). Negatif yüklü bir çubuk, K küresine **dokundurulmadan** yaklaştırılıyor (2. durum). Çubuk yerindeyken L küresi, yalıtkan ayağından tutularak K’den uzaklaştırılıyor. En son çubuk da ortamdan alınıyor.",
+    "kok": "Buna göre,\nI. Son durumda K pozitif, L negatif yüklüdür.\nII. Çubuktaki negatif yüklerin bir bölümü kürelere geçmiştir.\nIII. Küreler yeniden birbirine dokundurulursa ikisi de nötr olur.\nyargılarından hangileri doğrudur?",
+    "sekil": "<svg viewBox='0 0 320 150'><text class='c-yazi' x='70' y='16' font-size='13' text-anchor='middle' font-weight='700'>1. durum</text><circle class='c-dolu' cx='46' cy='62' r='24'/><text class='c-yazi' x='46' y='58' font-size='14' text-anchor='middle' font-weight='700'>K</text><rect class='c-dolu2' x='42' y='86' width='8' height='40'/><rect class='c-dolu2' x='30' y='126' width='32' height='6'/><circle class='c-dolu' cx='94' cy='62' r='24'/><text class='c-yazi' x='94' y='58' font-size='14' text-anchor='middle' font-weight='700'>L</text><rect class='c-dolu2' x='90' y='86' width='8' height='40'/><rect class='c-dolu2' x='78' y='126' width='32' height='6'/><text class='c-yazi' x='236' y='16' font-size='13' text-anchor='middle' font-weight='700'>2. durum</text><circle class='c-dolu' cx='230' cy='62' r='24'/><text class='c-yazi' x='230' y='58' font-size='14' text-anchor='middle' font-weight='700'>K</text><rect class='c-dolu2' x='226' y='86' width='8' height='40'/><rect class='c-dolu2' x='214' y='126' width='32' height='6'/><circle class='c-dolu' cx='278' cy='62' r='24'/><text class='c-yazi' x='278' y='58' font-size='14' text-anchor='middle' font-weight='700'>L</text><rect class='c-dolu2' x='274' y='86' width='8' height='40'/><rect class='c-dolu2' x='262' y='126' width='32' height='6'/><rect class='c-dolu3' x='136' y='54' width='58' height='16' rx='4'/><text class='c-yazi' x='165' y='66' font-size='12' text-anchor='middle' font-weight='700'>− − − −</text></svg>",
+    "sik": [
+     "Yalnız III",
+     "I ve II",
+     "I ve III",
+     "I, II ve III"
+    ],
+    "dogru": 2,
+    "tuzak": [
+     "I de doğru: Çubuk, kürelerdeki negatif yükleri L’ye doğru iter.",
+     "II yanlış: Çubuk küreye dokunmadı; yük geçişi yalnız K ile L arasında oldu.",
+     null,
+     "II yanlış: Etki ile elektriklenmede çubuk yük vermez."
+    ],
+    "ipucu": [
+     "Çubuk, kürelerdeki negatif yükleri çeker mi iter mi? Bu yükler hangi küreye gider?",
+     "K’den giden negatif yük sayısı, L’ye gelen kadardır. Küreler yeniden değince ne olur?"
+    ],
+    "cozum": [
+     "Negatif çubuk, küredeki negatif yükleri L’ye iter: K pozitif, L negatif kalır. I doğru.",
+     "Dokunma olmadığı için çubuktan yük geçmez. II yanlış.",
+     "Yük miktarları eşit, işaretleri zıttır; dokununca nötrlenirler. III doğru."
+    ],
+    "sure": 115
+   },
+   {
+    "id": "deneme-02-fen-15",
+    "konu": "elektrik",
+    "basamak": 3,
+    "tip": [
+     "onculu"
+    ],
+    "metin": "Bir dağ köyündeki okul, elektriğini bahçesindeki küçük bir rüzgâr türbininden sağlamaktadır. Rüzgâr türbinin kanatlarını döndürür, türbine bağlı düzenek de elektrik üretir. Üretilen elektriğin fazlası bir akünün doldurulmasında kullanılır; akü, rüzgârsız günlerde okulu besler. Okulda aydınlatma için lambalar, sınıfları havalandırmak için de elektrik motoruyla çalışan pervaneler vardır.",
+    "kok": "Buna göre,\nI. Türbinde hareket enerjisi elektrik enerjisine dönüşür.\nII. Akü dolarken elektrik enerjisi kimyasal enerjiye dönüşerek depolanır.\nIII. Pervanenin motorundaki enerji dönüşümü, türbindekinin tersidir.\nyargılarından hangileri doğrudur?",
+    "sik": [
+     "Yalnız I",
+     "I ve II",
+     "II ve III",
+     "I, II ve III"
+    ],
+    "dogru": 3,
+    "tuzak": [
+     "II ve III de doğru: Akü enerjiyi kimyasal olarak depolar, motor elektriği harekete çevirir.",
+     "III de doğru: Türbinde hareketten elektrik, motorda elektrikten hareket elde edilir.",
+     "I de doğru: Kanatların dönme hareketinden elektrik üretilir.",
+     null
+    ],
+    "ipucu": [
+     "Her araç için “ne girer, ne çıkar?” diye yaz.",
+     "Türbin: hareket → elektrik. Pervane: elektrik → ?"
+    ],
+    "cozum": [
+     "Türbin: hareket enerjisi → elektrik enerjisi. I doğru.",
+     "Dolan akü: elektrik enerjisi → kimyasal enerji. II doğru.",
+     "Motor: elektrik enerjisi → hareket enerjisi, türbinin tersi. III doğru."
+    ],
+    "sure": 90
+   },
+   {
+    "id": "deneme-02-fen-16",
+    "konu": "periyodik",
+    "basamak": 4,
+    "tip": [
+     "onculu"
+    ],
+    "metin": "Periyodik sistemin ilk dört periyodu şekilde verilmiş, yalnız X, Y, Z ve T elementlerinin yerleri harfle gösterilmiştir. Bir öğrenci, elementlerin yerlerine bakarak özelliklerini karşılaştırıyor. Periyodik sistemde elementler artan atom numaralarına göre soldan sağa ve yukarıdan aşağıya doğru sıralanır.",
+    "kok": "Buna göre,\nI. T’nin atom numarası, Z’nin atom numarasından büyüktür.\nII. X ile Z’nin kimyasal özellikleri benzerdir.\nIII. Y katı hâldeyken parlaktır; tel ve levha hâline getirilebilir.\nyargılarından hangileri doğrudur?",
+    "sekil": "<svg viewBox='0 0 320 104'><rect class='c-ince' x='25' y='34' width='15' height='15'/><rect class='c-ince' x='280' y='34' width='15' height='15'/><rect class='c-ince' x='25' y='49' width='15' height='15'/><rect class='c-ince' x='40' y='49' width='15' height='15'/><rect class='c-ince' x='205' y='49' width='15' height='15'/><rect class='c-ince' x='220' y='49' width='15' height='15'/><rect class='c-ince' x='235' y='49' width='15' height='15'/><rect class='c-ince' x='250' y='49' width='15' height='15'/><rect class='c-ince' x='265' y='49' width='15' height='15'/><rect class='c-ince' x='280' y='49' width='15' height='15'/><rect class='c-ince' x='25' y='64' width='15' height='15'/><rect class='c-ince' x='40' y='64' width='15' height='15'/><rect class='c-ince' x='205' y='64' width='15' height='15'/><rect class='c-ince' x='220' y='64' width='15' height='15'/><rect class='c-ince' x='235' y='64' width='15' height='15'/><rect class='c-ince' x='250' y='64' width='15' height='15'/><rect class='c-ince' x='265' y='64' width='15' height='15'/><rect class='c-ince' x='280' y='64' width='15' height='15'/><rect class='c-ince' x='25' y='79' width='15' height='15'/><rect class='c-ince' x='40' y='79' width='15' height='15'/><rect class='c-ince' x='55' y='79' width='15' height='15'/><rect class='c-ince' x='70' y='79' width='15' height='15'/><rect class='c-ince' x='85' y='79' width='15' height='15'/><rect class='c-ince' x='100' y='79' width='15' height='15'/><rect class='c-ince' x='115' y='79' width='15' height='15'/><rect class='c-ince' x='130' y='79' width='15' height='15'/><rect class='c-ince' x='145' y='79' width='15' height='15'/><rect class='c-ince' x='160' y='79' width='15' height='15'/><rect class='c-ince' x='175' y='79' width='15' height='15'/><rect class='c-ince' x='190' y='79' width='15' height='15'/><rect class='c-ince' x='205' y='79' width='15' height='15'/><rect class='c-ince' x='220' y='79' width='15' height='15'/><rect class='c-ince' x='235' y='79' width='15' height='15'/><rect class='c-ince' x='250' y='79' width='15' height='15'/><rect class='c-ince' x='265' y='79' width='15' height='15'/><rect class='c-ince' x='280' y='79' width='15' height='15'/><rect class='c-dolu2' x='40' y='64' width='15' height='15'/><text class='c-yazi' x='47.5' y='76' font-size='12' text-anchor='middle' font-weight='700'>X</text><rect class='c-dolu2' x='265' y='49' width='15' height='15'/><text class='c-yazi' x='272.5' y='61' font-size='12' text-anchor='middle' font-weight='700'>Y</text><rect class='c-dolu2' x='40' y='79' width='15' height='15'/><text class='c-yazi' x='47.5' y='91' font-size='12' text-anchor='middle' font-weight='700'>Z</text><rect class='c-dolu2' x='280' y='64' width='15' height='15'/><text class='c-yazi' x='287.5' y='76' font-size='12' text-anchor='middle' font-weight='700'>T</text><text class='c-yazi' x='32.5' y='30' font-size='10' text-anchor='middle'>1A</text><text class='c-yazi' x='47.5' y='45' font-size='10' text-anchor='middle'>2A</text><text class='c-yazi' x='212.5' y='45' font-size='10' text-anchor='middle'>3A</text><text class='c-yazi' x='272.5' y='45' font-size='10' text-anchor='middle'>7A</text><text class='c-yazi' x='287.5' y='30' font-size='10' text-anchor='middle'>8A</text><text class='c-yazi' x='17' y='46' font-size='11' text-anchor='middle'>1</text><text class='c-yazi' x='17' y='61' font-size='11' text-anchor='middle'>2</text><text class='c-yazi' x='17' y='76' font-size='11' text-anchor='middle'>3</text><text class='c-yazi' x='17' y='91' font-size='11' text-anchor='middle'>4</text></svg>",
+    "sik": [
+     "Yalnız II",
+     "I ve II",
+     "I ve III",
+     "II ve III"
+    ],
+    "dogru": 0,
+    "tuzak": [
+     null,
+     "I yanlış: T 3. periyodun sonunda, Z 4. periyottadır; Z’nin atom numarası büyüktür.",
+     "II doğru, öbürleri yanlış: X ile Z aynı gruptadır.",
+     "III yanlış: Y bir ametaldir (7A); tel ve levha hâline gelmez."
+    ],
+    "ipucu": [
+     "Aynı grupta olmak neyi, aynı periyotta olmak neyi gösterir?",
+     "T’den sonraki element hangi periyotta başlar? Y hangi element sınıfındadır?"
+    ],
+    "cozum": [
+     "T: 3. periyodun son elementi. Z: 4. periyotta, T’den sonra gelir. I yanlış.",
+     "X ve Z 2A grubunda: kimyasal özellikleri benzer. II doğru.",
+     "Y ametaldir; parlaklık, tel ve levha hâline gelme metallerin özelliğidir. III yanlış."
+    ],
+    "sure": 100
+   },
+   {
+    "id": "deneme-02-fen-17",
+    "konu": "tepkime",
+    "basamak": 4,
+    "tip": [
+     "onculu"
+    ],
+    "metin": "Ağzı sıkıca kapatılmış bir kaptaki maddelerin tanecikleri, tepkimeden önce ve sonra şekildeki gibi gösterilmiştir. Küçük mavi daireler bir elementin, büyük sarı daireler başka bir elementin atomlarını; birbirine değen daireler aynı moleküldeki atomları göstermektedir. Tepkime sırasında kaba madde girişi ve kaptan madde çıkışı olmamıştır.",
+    "kok": "Buna göre,\nI. Tepkimede atomların türü değişmiştir.\nII. Kaptaki molekül sayısı azalmış, toplam kütle ise değişmemiştir.\nIII. Tepkimeye giren maddelerden birinin bir bölümü artmıştır.\nyargılarından hangileri doğrudur?",
+    "sekil": "<svg viewBox='0 0 320 140'><rect class='c-cizgi' x='14' y='26' width='124' height='104' rx='8'/><rect class='c-cizgi' x='182' y='26' width='124' height='104' rx='8'/><text class='c-yazi' x='76' y='16' font-size='12' text-anchor='middle' font-weight='700'>tepkimeden önce</text><text class='c-yazi' x='244' y='16' font-size='12' text-anchor='middle' font-weight='700'>tepkimeden sonra</text><line class='c-vurgu' x1='146' y1='78' x2='174' y2='78'/><polyline class='c-vurgu' points='167.7,81 174,78 167.7,75'/><circle class='c-dolu' cx='38' cy='48' r='6'/><circle class='c-dolu' cx='50' cy='48' r='6'/><circle class='c-dolu' cx='100' cy='52' r='6'/><circle class='c-dolu' cx='112' cy='52' r='6'/><circle class='c-dolu2' cx='66' cy='78' r='8.5'/><circle class='c-dolu2' cx='82' cy='78' r='8.5'/><circle class='c-dolu' cx='34' cy='108' r='6'/><circle class='c-dolu' cx='46' cy='108' r='6'/><circle class='c-dolu' cx='104' cy='106' r='6'/><circle class='c-dolu' cx='116' cy='106' r='6'/><circle class='c-dolu' cx='200' cy='53' r='6'/><circle class='c-dolu' cx='224' cy='53' r='6'/><circle class='c-dolu' cx='212' cy='61' r='6'/><circle class='c-dolu2' cx='212' cy='48' r='8.5'/><circle class='c-dolu' cx='260' cy='61' r='6'/><circle class='c-dolu' cx='284' cy='61' r='6'/><circle class='c-dolu' cx='272' cy='69' r='6'/><circle class='c-dolu2' cx='272' cy='56' r='8.5'/><circle class='c-dolu' cx='224' cy='110' r='6'/><circle class='c-dolu' cx='236' cy='110' r='6'/></svg>",
+    "sik": [
+     "Yalnız I",
+     "Yalnız II",
+     "I ve III",
+     "II ve III"
+    ],
+    "dogru": 3,
+    "tuzak": [
+     "I yanlış: Mavi ve sarı atomlar tepkimeden sonra da aynı; yalnız bağları değişti.",
+     "III de doğru: Sağdaki kapta hâlâ ikili mavi molekül var.",
+     "I yanlış, II doğru: Atom sayısı aynı kaldığı için kütle değişmez.",
+     null
+    ],
+    "ipucu": [
+     "İki kapta mavi ve sarı daireleri ayrı ayrı say.",
+     "Molekülleri de say. Sağ kapta, sol kaptaki moleküllerden kalan var mı?"
+    ],
+    "cozum": [
+     "Atomlar: iki kapta da 8 mavi, 2 sarı. Türü ve sayısı aynı; I yanlış.",
+     "Molekül: önce 5, sonra 3. Atomlar korunduğu için kütle aynı. II doğru.",
+     "Sağda bir tane ikili mavi molekül kalmış; bu madde artmış. III doğru."
+    ],
+    "sure": 110
+   },
+   {
+    "id": "deneme-02-fen-18",
+    "konu": "asit",
+    "basamak": 3,
+    "metin": "Etiketi olmayan K, L ve M sıvıları mavi ve kırmızı turnusol kâğıtlarıyla deneniyor. Ayrıca her sıvının içine küçük bir mermer parçası atılıyor. Gözlemler tabloya yazılmıştır. Asitler mavi turnusolu kırmızıya, bazlar kırmızı turnusolu maviye çevirir; asitler mermere etki ederek gaz çıkışına yol açar.",
+    "kok": "Tabloya göre aşağıdakilerden hangisi doğrudur?",
+    "sekil": "<svg viewBox='0 0 320 132'><rect class='c-dolu' x='8' y='8' width='304' height='29'/><text class='c-yazi' x='53' y='26.5' font-size='12' text-anchor='middle' font-weight='700'></text><line class='c-ince' x1='98' y1='8' x2='98' y2='37'/><text class='c-yazi' x='133.5' y='26.5' font-size='12' text-anchor='middle' font-weight='700'>K</text><line class='c-ince' x1='169' y1='8' x2='169' y2='37'/><text class='c-yazi' x='204.5' y='26.5' font-size='12' text-anchor='middle' font-weight='700'>L</text><line class='c-ince' x1='240' y1='8' x2='240' y2='37'/><text class='c-yazi' x='276' y='26.5' font-size='12' text-anchor='middle' font-weight='700'>M</text><rect class='c-cizgi' x='8' y='37' width='304' height='29'/><text class='c-yazi' x='53' y='55.5' font-size='12' text-anchor='middle' font-weight='700'>mavi turnusol</text><line class='c-ince' x1='98' y1='37' x2='98' y2='66'/><text class='c-yazi' x='133.5' y='55.5' font-size='12' text-anchor='middle'>mavi</text><line class='c-ince' x1='169' y1='37' x2='169' y2='66'/><text class='c-yazi' x='204.5' y='55.5' font-size='12' text-anchor='middle'>kırmızı</text><line class='c-ince' x1='240' y1='37' x2='240' y2='66'/><text class='c-yazi' x='276' y='55.5' font-size='12' text-anchor='middle'>mavi</text><rect class='c-cizgi' x='8' y='66' width='304' height='29'/><text class='c-yazi' x='53' y='84.5' font-size='12' text-anchor='middle' font-weight='700'>kırmızı turnusol</text><line class='c-ince' x1='98' y1='66' x2='98' y2='95'/><text class='c-yazi' x='133.5' y='84.5' font-size='12' text-anchor='middle'>mavi</text><line class='c-ince' x1='169' y1='66' x2='169' y2='95'/><text class='c-yazi' x='204.5' y='84.5' font-size='12' text-anchor='middle'>kırmızı</text><line class='c-ince' x1='240' y1='66' x2='240' y2='95'/><text class='c-yazi' x='276' y='84.5' font-size='12' text-anchor='middle'>kırmızı</text><rect class='c-cizgi' x='8' y='95' width='304' height='29'/><text class='c-yazi' x='53' y='113.5' font-size='12' text-anchor='middle' font-weight='700'>mermer</text><line class='c-ince' x1='98' y1='95' x2='98' y2='124'/><text class='c-yazi' x='133.5' y='113.5' font-size='12' text-anchor='middle'>etki yok</text><line class='c-ince' x1='169' y1='95' x2='169' y2='124'/><text class='c-yazi' x='204.5' y='113.5' font-size='12' text-anchor='middle'>gaz çıkışı</text><line class='c-ince' x1='240' y1='95' x2='240' y2='124'/><text class='c-yazi' x='276' y='113.5' font-size='12' text-anchor='middle'>etki yok</text></svg>",
+    "sik": [
+     "M’nin pH değeri 0’dır.",
+     "L’ye azar azar K eklenirse karışımın pH değeri önce yükselir.",
+     "K, limon suyu olabilir.",
+     "L, sabunlu su olabilir."
+    ],
+    "dogru": 1,
+    "tuzak": [
+     "M nötrdür; nötr maddenin pH değeri 7’dir. 0, çok kuvvetli asitlerin değeridir.",
+     null,
+     "K bazdır; limon suyu ise asittir.",
+     "L asittir; sabunlu su ise bazdır."
+    ],
+    "ipucu": [
+     "Tablodan her sıvıya ad ver: asit, baz ya da nötr.",
+     "Asidin pH değeri 7’den küçüktür. Üzerine baz eklenince asitliği azalır; pH değeri ne olur?"
+    ],
+    "cozum": [
+     "K: kırmızı turnusol maviye döndü, baz. L: mavi turnusol kırmızıya döndü, asit. M: değişme yok, nötr.",
+     "Aside baz eklenince nötrleşme olur, asitlik azalır.",
+     "pH değeri 7’ye doğru yükselir."
+    ],
+    "sure": 95
+   },
+   {
+    "id": "deneme-02-fen-19",
+    "konu": "isi",
+    "basamak": 4,
+    "tip": [
+     "onculu"
+    ],
+    "metin": "Bir kiraz bahçesinde, ağaçlar çiçekteyken gece hava sıcaklığının 0 °C’nin birkaç derece altına ineceği haber veriliyor. Bahçenin sahibi, gece boyunca ağaçlara ince ince su püskürtüyor. Su, çiçeklerin üzerinde donup sürekli yeni bir buz tabakası oluşturuyor. Donma sürdükçe çiçeklerin sıcaklığı 0 °C dolayında kalıyor ve çiçekler zarar görmüyor. Sabah hava ısınınca çiçeklerin üzerindeki buz eriyor.",
+    "kok": "Buna göre,\nI. Su donarken çevresine, bu arada çiçeklere ısı verir.\nII. Donma sürerken suyun sıcaklığı sürekli düşer.\nIII. Sabah buz erirken çevresine ısı verir.\nyargılarından hangileri doğrudur?",
+    "sik": [
+     "Yalnız I",
+     "I ve II",
+     "I ve III",
+     "II ve III"
+    ],
+    "dogru": 0,
+    "tuzak": [
+     null,
+     "II yanlış: Saf madde hâl değiştirirken sıcaklığı sabit kalır.",
+     "III yanlış: Erime için ısı gerekir; buz çevresinden ısı alır.",
+     "I doğru, ötekiler yanlış: Çiçekleri koruyan, donan suyun verdiği ısıdır."
+    ],
+    "ipucu": [
+     "Donma ile erime birbirinin tersidir: Birinde ısı verilir, öbüründe alınır.",
+     "Metinde çiçeklerin sıcaklığı neden 0 °C dolayında kalıyor? Hâl değişirken sıcaklık ne yapar?"
+    ],
+    "cozum": [
+     "Sıvıdan katıya geçen madde çevresine ısı verir. I doğru.",
+     "Hâl değişimi sırasında sıcaklık sabit kalır. II yanlış.",
+     "Buz erirken çevresinden ısı alır. III yanlış."
+    ],
+    "sure": 95
+   },
+   {
+    "id": "deneme-02-fen-20",
+    "konu": "isi",
+    "basamak": 4,
+    "tip": [
+     "onculu"
+    ],
+    "metin": "Özdeş üç kaba konan K, L ve M sıvıları, özdeş ısıtıcılarla eşit süre ısıtılıyor. Sıvıların kütleleri ile ilk ve son sıcaklıkları tabloda verilmiştir. Isıtıcıların verdiği ısının tamamını sıvıların aldığı kabul ediliyor; deney sırasında sıvıların hiçbiri kaynamıyor ve sıvılarda azalma olmuyor.",
+    "kok": "Buna göre,\nI. Sıcaklıkları eşit miktarda arttığı için K ile L aynı madde olabilir.\nII. Öz ısısı en büyük olan sıvı M’dir.\nIII. L’den 100 g alınıp aynı deney yapılsaydı sıcaklığı 60 °C olurdu.\nyargılarından hangileri doğrudur?",
+    "sekil": "<svg viewBox='0 0 320 134'><rect class='c-dolu' x='8' y='8' width='304' height='29'/><text class='c-yazi' x='31' y='26.5' font-size='12' text-anchor='middle' font-weight='700'>Sıvı</text><line class='c-ince' x1='54' y1='8' x2='54' y2='37'/><text class='c-yazi' x='95' y='26.5' font-size='12' text-anchor='middle' font-weight='700'>Kütle (g)</text><line class='c-ince' x1='136' y1='8' x2='136' y2='37'/><text class='c-yazi' x='180' y='26.5' font-size='12' text-anchor='middle' font-weight='700'>İlk sıc. (°C)</text><line class='c-ince' x1='224' y1='8' x2='224' y2='37'/><text class='c-yazi' x='268' y='26.5' font-size='12' text-anchor='middle' font-weight='700'>Son sıc. (°C)</text><rect class='c-cizgi' x='8' y='37' width='304' height='29'/><text class='c-yazi' x='31' y='55.5' font-size='12' text-anchor='middle' font-weight='700'>K</text><line class='c-ince' x1='54' y1='37' x2='54' y2='66'/><text class='c-yazi' x='95' y='55.5' font-size='12' text-anchor='middle'>100</text><line class='c-ince' x1='136' y1='37' x2='136' y2='66'/><text class='c-yazi' x='180' y='55.5' font-size='12' text-anchor='middle'>20</text><line class='c-ince' x1='224' y1='37' x2='224' y2='66'/><text class='c-yazi' x='268' y='55.5' font-size='12' text-anchor='middle'>40</text><rect class='c-cizgi' x='8' y='66' width='304' height='29'/><text class='c-yazi' x='31' y='84.5' font-size='12' text-anchor='middle' font-weight='700'>L</text><line class='c-ince' x1='54' y1='66' x2='54' y2='95'/><text class='c-yazi' x='95' y='84.5' font-size='12' text-anchor='middle'>200</text><line class='c-ince' x1='136' y1='66' x2='136' y2='95'/><text class='c-yazi' x='180' y='84.5' font-size='12' text-anchor='middle'>20</text><line class='c-ince' x1='224' y1='66' x2='224' y2='95'/><text class='c-yazi' x='268' y='84.5' font-size='12' text-anchor='middle'>40</text><rect class='c-cizgi' x='8' y='95' width='304' height='29'/><text class='c-yazi' x='31' y='113.5' font-size='12' text-anchor='middle' font-weight='700'>M</text><line class='c-ince' x1='54' y1='95' x2='54' y2='124'/><text class='c-yazi' x='95' y='113.5' font-size='12' text-anchor='middle'>100</text><line class='c-ince' x1='136' y1='95' x2='136' y2='124'/><text class='c-yazi' x='180' y='113.5' font-size='12' text-anchor='middle'>20</text><line class='c-ince' x1='224' y1='95' x2='224' y2='124'/><text class='c-yazi' x='268' y='113.5' font-size='12' text-anchor='middle'>30</text></svg>",
+    "sik": [
+     "Yalnız II",
+     "I ve II",
+     "I ve III",
+     "II ve III"
+    ],
+    "dogru": 3,
+    "tuzak": [
+     "III de doğru: Kütle yarıya inince sıcaklık artışı iki katına, 40 °C’ye çıkar.",
+     "I yanlış: L’nin kütlesi iki kat; aynı artış, öz ısısının daha küçük olduğunu gösterir.",
+     "I yanlış, II doğru: Kütleleri farklı, artışları aynı olan sıvıların öz ısıları farklıdır.",
+     null
+    ],
+    "ipucu": [
+     "Üç sıvı da eşit ısı aldı. Karşılaştırırken yalnız sıcaklığa değil, kütleye de bak.",
+     "Aynı ısıyı alan iki sıvıda kütle × öz ısı × sıcaklık artışı eşittir."
+    ],
+    "cozum": [
+     "Alınan ısı eşit: K 100 · 20, L 200 · 20, M 100 · 10. Çarpımı küçük olanın öz ısısı büyüktür.",
+     "K ile L’nin öz ısıları farklı; aynı madde olamaz. I yanlış.",
+     "En küçük çarpım M’de; öz ısısı en büyük M. II doğru.",
+     "L 100 g olsaydı artış 40 °C, son sıcaklık 60 °C olurdu. III doğru."
+    ],
+    "sure": 135
+   }
+  ]
+ }
+}
