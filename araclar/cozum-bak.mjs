@@ -1,0 +1,14 @@
+// cozum-bak.html'in kodu.
+const p=new URLSearchParams(location.search),U=p.get('u')?'./'+p.get('u'):'../',css=document.createElement('link');css.rel='stylesheet';css.href=U+'stil.css';document.head.prepend(css);await new Promise(r=>css.onload=r);
+document.documentElement.dataset.tema=p.get('tema')||'acik';
+const {bicim:B,kokBicim:KB}=await import(U+'js/bicim.js'),{canli,goster,canliHata}=await import(U+'js/canli.js'),{default:cozumEkran}=await import(U+'js/cozum-ekran.js'),{ORNEK}=await import('./canli-ornek.mjs?'+Date.now());
+const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)],k=$('#k'),w=+(p.get('w')||354),ist=u=>u.startsWith('http')?u:u,al=async u=>{for(const y of [U,'../']){const r=await fetch(y+u);if(r.ok)return r.json()}throw new Error(u)};
+k.style.gridTemplateColumns=`repeat(${p.get('kol')||4},${w+28}px)`;const D={ayar:{ses:false}},CZ=cozumEkran({$,$$,al,yaz(){},sesVar:()=>false,oku(){},sus(){},soyle(){},D:()=>D}),sorun=[];
+await document.fonts.ready;
+if(p.get('sekil')){const l=ORNEK.slice(+(p.get('a')||0),+(p.get('b')||999));for(const s of l){const e=document.createElement('div');e.innerHTML=`<h6>${s[0]}</h6>`;const h=canliHata(s,{sekil:"<svg viewBox='0 0 320 100'></svg>"});if(h.length)sorun.push(h);const c=canli(s,{sekil:"<svg viewBox='0 0 320 100'><rect class='c-dolu' x='40' y='20' width='120' height='60'/></svg>"}),z=document.createElement('div');z.innerHTML=c.html;e.append(z);k.append(e);goster(z,+(p.get('ad')||99),false)}}
+else{const K=p.get('k'),S=/^deneme/.test(K)?Object.values((await al(`icerik/${K}.json`)).ders).flat():[...(await al(`icerik/${K}.json`)).sorular,...((await al(`icerik/havuz-${K}.json`).catch(()=>null))?.sorular||[])],l=p.get('id')?S.filter(q=>p.get('id').split(',').some(x=>q.id.endsWith(x))):S.slice(+(p.get('a')||0),+(p.get('b')||8));
+  for(const q of l){const e=document.createElement('div');e.innerHTML=`<h6>${q.id} · ${q.basamak}. basamak</h6>${p.get('soru')==='0'?'':`<div class="sorug">${q.metin?`<p>${B(q.metin)}</p>`:''}${q.sekil?`<div class="sekil">${q.sekil}</div>`:''}<p><b>${KB(q.kok)}</b></p>${q.sik?`<ol type="A">${q.sik.map((s,i)=>`<li>${i===q.dogru?'<mark>':''}${q.sikSekil?q.sikSekil[i]:B(s)}${i===q.dogru?'</mark>':''}</li>`).join('')}</ol>`:`<p>Cevap: ${q.cevap}</p>`}</div>`}<div class="c"></div>`;k.append(e);const ce=$('.c',e);await CZ.anlat(ce,q,{sec:null,kap:$('.sorug',e)});
+    if(p.get('ad'))for(let i=1;i<+p.get('ad');i++)$('[data-c=ileri]',ce)?.click();else $('[data-c=hepsi]',ce)?.click()}}
+await new Promise(r=>setTimeout(r,600));
+for(const e of k.children){const ad=$('h6',e).textContent,g=e.getBoundingClientRect();if([...e.querySelectorAll('.cn *,.satir,.balon')].some(x=>{const r=x.getBoundingClientRect();return r.width&&(r.right>g.right+1||r.left<g.left-1)}))sorun.push(ad+' taşıyor')}
+$('#d').textContent=`${k.children.length} kutu, ${sorun.length} uyarı. ${sorun.join(' · ')}`;document.title='hazır';
