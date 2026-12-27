@@ -3,7 +3,7 @@
 Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gönderilir. 25 Aralık 2026'da proje sahibi 4-8. aşamaların durmadan art arda bitirilmesini istedi.
 Önce oku: `README.md`, `belgeler/ANAYASA.md`, `belgeler/ICERIK-KURALLARI.md`, `belgeler/DENEME-PLANI.md`, `js/`.
 
-**Şu an:** 8 aşamanın hepsi bitti (sürüm 2.1). Sonra 2.2'de yönetici görünümü (aşağıda), 2.3'te yeni Bugün sayfası geldi. 2 tam deneme, 18 oynatılan ders ve 3 kısa video yayında. Sırada yazılı bir aşama yok; ilk iş, gerçek öğrenci sonuçlarına bakmak (aşağıda, “Sonraki işler için notlar”).
+**Şu an:** 8 aşamanın hepsi bitti (sürüm 2.1). Sonra 2.2'de yönetici görünümü (aşağıda), 2.3'te yeni Bugün sayfası, 2.4'te adım adım çözüm ekranı ve “Soru çöz” geldi. 2 tam deneme, 18 oynatılan ders ve 3 kısa video yayında. **Süren iş: havuzu büyütmek ve bütün soruların çözümünü yeni anlatıma geçirmek**, konu konu; nerede kalındığı `belgeler/HAVUZ-DURUMU.md`'de, nasıl yazılacağı `belgeler/COZUM-ANLATIMI.md`'de. Gerçek öğrenci sonuçları gelince önce onlara bakılır (aşağıda, “Sonraki işler için notlar”).
 
 ## Aşamalar
 
@@ -26,6 +26,11 @@ Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gö
 - **`js/kitapcik.js`**: `#/kitapcik/<id>` (A4 kitapçık, önizleme, yazdır) ve `#/optik/<id>` (optik formu doldur). Dizgi işlevleri (`sutunla`, `soruKagit`, `kapakKagit`) ekrandan bağımsız, testleri var.
 - **`js/sorum.js`**: soru defterimin kuralları (ekleme, 1-3-7 gün tekrar, kendi sorusunun eksikleri, yedek, onarım). **`js/foto.js`**: fotoğraf deposu (IndexedDB `sira-bende-foto`, anahtar = sorunun kimliği), kırpma, JPEG. **`js/sorum-ekran.js`**: `#/sorular`, `#/soruekle`, `#/sorum/<id>`, `#/soruyaz`, tekrar ekranı. **`js/kart.js`**: paylaşılan görseli tuvale çizer.
 - **`js/bugun-ekran.js`**: Bugün sayfası. Günün ilk işi üstteki renkli alandadır (`.sahne`, rengi `data-dz` ile dersten gelir), kalanı “Sonra” listesinde; satıra dokunan o işe başlar (`isBasla`). Planı `motor.js` çıkarır, burada yalnız çizim vardır.
+- **`js/cozum-ekran.js`** (`js/cozum.js` kurallar): “Adım adım çözelim” kâğıdı. Soruyu anla, satır satır çöz, öbür şıklar neden olmuyor, bir örnek daha, aklında kalsın. Verisi `icerik/cozum-<konu>.json` ve `cozum-deneme-NN.json`; kaydı olmayan soru `cozum` satırlarından kurulur.
+- **`js/canli.js`**: 30 tür canlı şekil (denklem terazisi, sayı doğrusu, tablo, zaman çizgisi, cümle çözümleme, bölme algoritması, kaldıraç, DNA…). Veri yazılır, çizim ve canlanma koddan gelir; “hareketi azalt” açıksa durağan gelir. Örnekleri `araclar/canli-ornek.mjs`, ekranda bakmak için `araclar/cozum-bak.html`.
+- **`js/havuz-ekran.js`** (`js/havuz.js` kurallar): `#/havuz` ders ve konu, `#/havuz/<konu>` seçim (çözmediklerim, yanlışlarım, düzey, kaç soru) ve seri. Kayıtta `coz`: sorunun son cevabı doğru (1) mu yanlış (0) mı. Yoklama ve kanıt soruları vakti gelmeden bu listede görünmez.
+- **`icerik/soru-sayisi.json`**: konu başına soru sayısı; `araclar/paket.mjs` yazar, elle değiştirilmez.
+- **`araclar/soru/`**: soru ve anlatım yazma araçları. `ortak.py` (yazma), `oku.py` (okunur döküm, `--kor` anahtarsız), `bak.py` (şekilleri resme çevirir), `denet.mjs` (tek konu denetimi), `durum.mjs` (ilerleme tablosu). `y:1` alanı, sorunun bu betikle yazıldığını gösterir.
 - **`js/simge.js`**: kendi çizdiğimiz simgeler (24 birimlik kutu, tek çizgi kalınlığı). **`js/ek.js`**: odak sayacı, sınava kadar takvim, son hafta, iki tur, net değişimi ve deneme raporunun kuralları. **`js/ek-ekran.js`**: `#/odak`, `#/plan`, haftalık görsel. `#/rapor` ve `#/yol/<bölüm>` `app.js`'dedir.
 - **`video/<konu>.mp4|jpg|json`**: kısa videolar. `python3 araclar/video.py <konu> <sahne>` ders verisinden üretir (Pillow ve ffmpeg gerekir), `node araclar/ders-liste.mjs` listeye boyutuyla yazar, `#/video/<konu>` açar. `araclar/paket.mjs` bunları pakete koymaz.
 - **Yönetici görünümü** (`js/yonetici.js` kurallar, `js/yonetici-ekran.js` ekranlar): isim kısmına (ilk açılışta ya da Ayarlar'da) yönetici kelimesi yazılınca açılır. `#/yonetici` panel, `#/yders/<ders>`, `#/ykonu/<konu>` (adımlar ve cevaplı, çözümlü bütün sorular), `#/yanlat/<konu>` (anlatımın tamamı), `#/ydeneme/<id>`, `#/yara/<kelime>` (soru arama; hata bildirimindeki kimlik de yazılır), `#/yekranlar`. Kendi kaydına yazar (`sira-bende-1-yonetici`, fotoğraf `sira-bende-foto-yonetici`); öğrencinin kaydı açılmaz, değişmez. Görünüm `sira-bende-1-kip` ile anılır, “Çık” siler. Kod yalnız yöneticide yüklenir.
@@ -110,6 +115,14 @@ Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gö
 - Alanın yerini sırasıyla süren deneme, yarım kalan iş, planın ilk işi, “Bugünlük tamam” ve “Bekleyen iş yok” alır. Aynı konunun art arda gelen adımları tek satırdır.
 - Bu sayfada defter çizgisi yoktur; çizgi, üstünde soru çözülen sayfalarda kalır. Koyu görünümde düğme sarı, açık görünümde laciverttir (`--basla`).
 
+**Çözüm anlatımı ve havuz (2.4)**
+- Her anlatım satırı iki parçadır: kâğıda yazılan (“ne yaptık”) ve altındaki açıklama (“neden yaptık”). Öğrenci dokundukça ilerler; istersen kendi akar, telefon okur.
+- Yanlış şıkların nedeni sorudaki `tuzak` alanından gelir; iki yerde yazılmaz ki çelişmesin. Öğrencinin seçtiği şık işaretlenir.
+- Anlatım soru dosyasına yazılmaz: soruya dokunulmadığı için öğrencinin kaydı ve denetimler bozulmaz.
+- Havuza 2. basamak da girdi (ısınma soruları). Basamağı geçemeyen öğrenci ikinci denemede aynı üç soruyu değil, havuzdan başka soruları görür.
+- Yeni sorular cevap anahtarı görülmeden ikinci kez çözülür; ilk 132 soruda 132 cevap da tuttu. Zorluk ölçülmedi, yalnız tahmin var.
+- Güncellemede telefon yalnız değişen dosyaları indirir (`sw.js`, her dosyanın özetini karşılaştırır). Havuz büyüdükçe her sürümde bütün paketin inmesin diye.
+
 **6. aşama**
 - Alt menü beş yer: Bugün, Konular, Deneme, Defterim, Yolum. Öbür her ekranın sol üstünde nereye döneceğini adıyla söyleyen bir geri yolu vardır.
 - Bugün ekranında tek büyük iş ve tek sarı düğme. Bozulan seri yok: çalışılan gün sayılır, boş gün için söz edilmez. Sayfanın çizimi 2.3'te değişti (aşağıda).
@@ -161,8 +174,10 @@ Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gö
 | 2.1 | 397 | 59 | 1881 + 180 deneme | 77, gerçek tarayıcıda 2. denemenin 90 sorusu ekranda ve optikle | 10,15 MB |
 | 2.2 | 397 | 59 | 1881 + 180 deneme | 81, gerçek tarayıcıda yönetici görünümünün 38 ekranı, 59 konusu ve 2 denemesi | 10,18 MB |
 | 2.3 | 397 | 59 | 1881 + 180 deneme | 81, gerçek tarayıcıda Bugün sayfasının 9 hâli, 35 ekran iki genişlikte | 10,18 MB |
+| 2.4 | 397 | 59 | 2013 + 180 deneme, 318 adım adım anlatım | 93, gerçek tarayıcıda soru çözme ve anlatım, açık ve koyu | 10,91 MB |
 
 ## Sürüm notları
+**2.4 (27 Aralık 2026):** Çözümler artık adım adım canlanıyor: önce ne istendiğini anlıyorsun, sonra her satırın neden öyle yapıldığını görüyorsun; şekiller kendini çiziyor, öbür şıkların neden olmadığı ve kısa bir örnek de var. “Soru çöz” geldi: konuyu, düzeyi ve sayıyı seç, istediğin kadar çöz; çözmediklerin ya da yanlışların ayrı seçilir. Basınç, Milli Destan, Kader İnancı, Tourism, Üslü İfadeler ve Ana Düşünce konularına 132 yeni soru eklendi. Defterin olduğu gibi durur.
 **2.3 (27 Aralık 2026):** Bugün sayfası yeniden tasarlandı: günün işi üstte, büyük ve dersinin renginde; kaçıncı adımda olduğun ve kaç dakika süreceği hemen altında. “Sonra” listesindeki bir işe dokununca doğrudan o iş başlar. Netin ve haftan daha sade çizildi. Defterin olduğu gibi durur.
 **2.2 (26 Aralık 2026):** Kâğıtta izle ve “çözümü kâğıtta gör” düzeldi: 1.6'dan beri yazı satırı sayfa boyunca boş yer kaplıyordu. İlk açılışta isim yazıp klavyeden onaylamak da yeter. Geliştirici için yönetici görünümü eklendi; öğrencinin ekranında değişen bir şey yok, eski defter olduğu gibi durur.
 **2.1 (26 Aralık 2026):** 2. deneme geldi: 90 yeni soru, 39'u şekilli. Ekranda çözülür ya da kitapçığı yazdırılıp optik formdan işlenir. Eski defterin olduğu gibi durur.

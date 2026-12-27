@@ -4,7 +4,8 @@ LGS yolunda altı ders: basamak basamak, kâğıt üzerinde, kendi hızında. **
 
 Uygulama: https://cepatolye.github.io/sira-bende/
 
-- 59 konu, altı ders (Matematik 12, Türkçe 12, Fen 13, İnkılap 7, Din 5, İngilizce 10), 1881 özgün soru, her konuda sıfırdan “Baştan anlat” dersi, hap bilgi, balonlu görsel, satır satır yazılan çözüm
+- 59 konu, altı ders (Matematik 12, Türkçe 12, Fen 13, İnkılap 7, Din 5, İngilizce 10), 2013 özgün soru, her konuda sıfırdan “Baştan anlat” dersi, hap bilgi, balonlu görsel, adım adım canlanan, örnekli çözüm
+- “Soru çöz”: konuyu, düzeyi ve soru sayısını seç; çözmediklerin ya da yanlışların ayrı gelir
 - Yoklama → hap → kâğıt → 4 basamak → hatayı bul → soruyu soy → 7. ve 21. gün kanıtı
 - “Soruyu tanı”: 397 kart; soruda hangi sözü görünce ne yapılacak, aranacak söz kırmızı ve altı çizili
 - İki tam deneme: her birinde 90 özgün soru, iki oturum, gerçek sınavdaki sıra ve süre; ekranda ya da kâğıtta (A4 kitapçık yazdırılır, cevaplar optik formdan işlenir)
@@ -15,7 +16,7 @@ Uygulama: https://cepatolye.github.io/sira-bende/
 - Kayıt yalnız telefonda; hesap, reklam, sunucu, dış istek yok; bir kez açılınca internetsiz çalışır
 
 ## Dosyalar
-`js/motor.js` öğrenme kuralları · `js/hedef.js` hedef puan ve sınav kapısı · `js/deneme.js` deneme motoru · `js/deneme-ekran.js` deneme ekranları · `js/kitapcik.js` kitapçık ve optik form · `js/sorum.js`, `js/sorum-ekran.js` soru defterim · `js/foto.js` fotoğraf deposu ve kırpma · `js/kart.js` paylaşılan görsel · `js/bugun-ekran.js` Bugün sayfası · `js/yonetici.js`, `js/yonetici-ekran.js` yönetici görünümü · `js/app.js` öbür ekranlar · `js/bicim.js` metin dili · `icerik/` konular · `belgeler/` anayasa ve içerik kuralları · `GELISTIRME.md` yol haritası
+`js/motor.js` öğrenme kuralları · `js/hedef.js` hedef puan ve sınav kapısı · `js/deneme.js` deneme motoru · `js/deneme-ekran.js` deneme ekranları · `js/kitapcik.js` kitapçık ve optik form · `js/sorum.js`, `js/sorum-ekran.js` soru defterim · `js/foto.js` fotoğraf deposu ve kırpma · `js/kart.js` paylaşılan görsel · `js/bugun-ekran.js` Bugün sayfası · `js/cozum.js`, `js/cozum-ekran.js` adım adım çözüm · `js/canli.js` canlı şekiller · `js/havuz.js`, `js/havuz-ekran.js` soru çöz · `js/yonetici.js`, `js/yonetici-ekran.js` yönetici görünümü · `js/app.js` öbür ekranlar · `js/bicim.js` metin dili · `icerik/` konular · `belgeler/` anayasa ve içerik kuralları · `GELISTIRME.md` yol haritası
 
 ## Denetim
 ```

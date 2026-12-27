@@ -20,11 +20,11 @@ export default function havuzEkran(u){
     const cip=(g,i,ad,say)=>`<button class="cip" data-g="${g}" data-v="${i}" aria-pressed="${String(S[g])===String(i)}" ${say===0?'disabled':''}>${ad}${say===undefined?'':` <span class="say">${say}</span>`}</button>`;
     const ciz=()=>{if(!n(S.duzey,S.ne))S.duzey='hepsi';const kac=Math.min(S.adet,n(S.duzey,S.ne));
       koy(`<h1>${K(k.ad)}</h1><div class="konuozet"><p>${sayi(o)}.</p>${cubuk(o)}</div>
+      ${kac?`<button class="dg tam buyuk" id="hb">${kac} soru çöz</button>`:bag('Başka konu seç','havuz')}
       <section class="yigin"><h2>Hangi sorular?</h2><div class="cipler">${H.HANGI.map(([i,a])=>cip('ne',i,a,n('hepsi',i))).join('')}</div></section>
       <section class="yigin"><h2>Düzey</h2><div class="cipler">${H.DUZEY.map(([i,a])=>cip('duzey',i,a,n(i,S.ne))).join('')}</div></section>
       <section class="yigin"><h2>Kaç soru?</h2><div class="cipler">${H.ADET.map(x=>cip('adet',x,x)).join('')}</div></section>
-      <section class="yigin"><h2>Çözüm ne zaman açılsın?</h2><div class="cipler">${cip('cozum','hemen','Her sorudan sonra')}${cip('cozum','son','Hepsi bitince')}</div></section>
-      <div class="sira altta">${kac?`<button class="dg" id="hb">${kac} soru çöz</button>`:bag('Başka konu seç','havuz')}</div>`,{dz:z.ders});
+      <section class="yigin"><h2>Çözüm ne zaman açılsın?</h2><div class="cipler">${cip('cozum','hemen','Her sorudan sonra')}${cip('cozum','son','Hepsi bitince')}</div></section>`,{dz:z.ders});
       $$('.cip',ana).forEach(b=>b.onclick=()=>{const {g,v}=b.dataset,y=window.scrollY;S[g]=g==='adet'?+v:v;ciz();window.scrollTo(0,y);$(`.cip[data-g="${g}"][data-v="${v}"]`,ana)?.focus({preventScroll:true})});
       const b=$('#hb',ana);if(b)b.onclick=()=>basla(id,H.sec(H.suz(hepsi,d,S.duzey,S.ne),d,S.adet))};ciz()}
   const basla=(id,l)=>S.cozum==='son'?u.provaBasla(kon(id).ders,id,null,l.length,l.map(q=>({q,k:id}))):seri(id,l);

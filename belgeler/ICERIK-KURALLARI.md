@@ -59,7 +59,7 @@ Okuma parçaları senin yazdığın özgün metinler olsun: basamak 1-2'de 20-60
 `tuzak` şunu söylesin: "metinde var ama ana düşünce değil", "metinde hiç yok" gibi. `kagit` bölümünde satırlar bir okurun kâğıtta yaptıklarıdır: altını çiz, tablo çiz, ele. `kontrol` yazılmaz. Dil bilgisi kuralları MEB 8. sınıf kabulüyle, yazım TDK ile uyumlu olsun; tartışmalı örnek kullanma. Bütün Türkçe soruları şıklıdır.
 
 ## Ek havuz: `icerik/havuz-<id>.json`
-`{"konu":"<id>","sorular":[...]}`. Alanlar üstteki sorularla aynı, `rol` yazılmaz, id `"<id>-h01"` biçiminde. Hepsi 4 şıklı. Basamak 3 (3 adet) ve 4 (9 adet).
+`{"konu":"<id>","sorular":[...]}`. Alanlar üstteki sorularla aynı, `rol` yazılmaz, id `"<id>-h01"` biçiminde. Hepsi 4 şıklı. İlk 12 soru basamak 3 (3 adet) ve 4 (9 adet); 2.4'ten sonra eklenenler basamak 2, 3 ve 4. Yazma rehberi ve çözüm anlatımı: `COZUM-ANLATIMI.md`, konu konu durum: `HAVUZ-DURUMU.md`.
 İsteğe bağlı `sikSekil`: 4 svg'lik dizi; şıkkın kendisi şekil/tablo/afiş olduğunda. O zaman `sik` içindeki metin o şeklin kısa sözel betimidir (görmeyen çocuk da çözebilsin), birbirinden farklıdır.
 2025-2026 LGS'de ölçülen ve bizde az olan biçimler (havuz bunları kapatır):
 - Matematik: 12 sorunun en az 9'u ŞEKİLLİ. Katlama, kesme, birleştirme, iki aşamalı şekil (Şekil I / Şekil II), kapı-araç-düzenek, tablo, grafik, sayı doğrulu şık. Metin 50-110 kelime. Birkaç soru kısa ve temiz olsun, hepsi maraton olmasın.
