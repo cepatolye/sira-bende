@@ -4,13 +4,13 @@
 
 | Ders | 2.3'te | Şimdi | Adım adım anlatım |
 |---|---|---|---|
-| Matematik | 468 | 486 | 57 |
+| Matematik | 468 | 504 | 114 |
 | Türkçe | 468 | 486 | 57 |
-| Fen | 351 | 375 | 51 |
+| Fen | 351 | 399 | 102 |
 | İnkılap | 189 | 213 | 51 |
 | Din | 135 | 159 | 51 |
-| İngilizce | 270 | 294 | 51 |
-| **Toplam** | 1881 | **2013** | 318 |
+| İngilizce | 270 | 318 | 102 |
+| **Toplam** | 1881 | **2079** | 477 |
 | Tam denemeler | 180 | 180 | 0 |
 
 ### Matematik
@@ -18,7 +18,7 @@
 |---|---|---|---|---|
 | Çarpanlar ve katlar | `carpanlar` | 39 | 39 | yok |
 | Üslü ifadeler | `uslu` | 39 | 57 | hepsi |
-| Kareköklü ifadeler | `karekoklu` | 39 | 39 | yok |
+| Kareköklü ifadeler | `karekoklu` | 39 | 57 | hepsi |
 | Veri analizi | `veri` | 39 | 39 | yok |
 | Basit olayların olasılığı | `olasilik` | 39 | 39 | yok |
 | Cebirsel ifadeler ve özdeşlikler | `cebirsel` | 39 | 39 | yok |
@@ -48,7 +48,7 @@
 ### Fen
 | Konu | Dosya | 2.3'te | Şimdi | Adım adım anlatım |
 |---|---|---|---|---|
-| Mevsimler ve iklim | `mevsim` | 27 | 27 | yok |
+| Mevsimler ve iklim | `mevsim` | 27 | 51 | hepsi |
 | DNA ve genetik kod | `dna` | 27 | 27 | yok |
 | Kalıtım | `kalitim` | 27 | 27 | yok |
 | Mutasyon, modifikasyon, adaptasyon | `mutasyon` | 27 | 27 | yok |
@@ -85,7 +85,7 @@
 ### İngilizce
 | Konu | Dosya | 2.3'te | Şimdi | Adım adım anlatım |
 |---|---|---|---|---|
-| Friendship (Arkadaşlık) | `friendship` | 27 | 27 | yok |
+| Friendship (Arkadaşlık) | `friendship` | 27 | 51 | hepsi |
 | Teen Life (Gençlik) | `teenlife` | 27 | 27 | yok |
 | In the Kitchen (Mutfakta) | `kitchen` | 27 | 27 | yok |
 | On the Phone (Telefonda) | `phone` | 27 | 27 | yok |

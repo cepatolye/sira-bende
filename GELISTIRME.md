@@ -175,8 +175,10 @@ Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gö
 | 2.2 | 397 | 59 | 1881 + 180 deneme | 81, gerçek tarayıcıda yönetici görünümünün 38 ekranı, 59 konusu ve 2 denemesi | 10,18 MB |
 | 2.3 | 397 | 59 | 1881 + 180 deneme | 81, gerçek tarayıcıda Bugün sayfasının 9 hâli, 35 ekran iki genişlikte | 10,18 MB |
 | 2.4 | 397 | 59 | 2013 + 180 deneme, 318 adım adım anlatım | 93, gerçek tarayıcıda soru çözme ve anlatım, açık ve koyu | 10,91 MB |
+| 2.4.1 | 397 | 59 | 2079 + 180 deneme, 477 adım adım anlatım |  | 11,26 MB |
 
 ## Sürüm notları
+**2.4.1 (27 Aralık 2026):** Kareköklü İfadeler, Mevsimler ve İklim, Friendship konularına 66 yeni soru geldi; bu konuların bütün sorularının çözümü adım adım anlatıma geçti. Defterin olduğu gibi durur.
 **2.4 (27 Aralık 2026):** Çözümler artık adım adım canlanıyor: önce ne istendiğini anlıyorsun, sonra her satırın neden öyle yapıldığını görüyorsun; şekiller kendini çiziyor, öbür şıkların neden olmadığı ve kısa bir örnek de var. “Soru çöz” geldi: konuyu, düzeyi ve sayıyı seç, istediğin kadar çöz; çözmediklerin ya da yanlışların ayrı seçilir. Basınç, Milli Destan, Kader İnancı, Tourism, Üslü İfadeler ve Ana Düşünce konularına 132 yeni soru eklendi. Defterin olduğu gibi durur.
 **2.3 (27 Aralık 2026):** Bugün sayfası yeniden tasarlandı: günün işi üstte, büyük ve dersinin renginde; kaçıncı adımda olduğun ve kaç dakika süreceği hemen altında. “Sonra” listesindeki bir işe dokununca doğrudan o iş başlar. Netin ve haftan daha sade çizildi. Defterin olduğu gibi durur.
 **2.2 (26 Aralık 2026):** Kâğıtta izle ve “çözümü kâğıtta gör” düzeldi: 1.6'dan beri yazı satırı sayfa boyunca boş yer kaplıyordu. İlk açılışta isim yazıp klavyeden onaylamak da yeter. Geliştirici için yönetici görünümü eklendi; öğrencinin ekranında değişen bir şey yok, eski defter olduğu gibi durur.
