@@ -5,7 +5,7 @@ import {kartCiz,gorselDosya,gorselGonder,gonderYazi} from './kart.js';
 const H=['A','B','C','D'];
 export default function sorumEkran(u){
   const {$,$$,ana,K,M,koy,dg,bag,git,yaz,simdi,kon,DERS,dersler,tarih,soyle,indir}=u,D=u.D,E={},olay={};
-  const depo=F.fotoDepo(u.onizleme?'sira-bende-foto-onizleme':'sira-bende-foto');
+  const depo=F.fotoDepo('sira-bende-foto'+(u.yonetici?'-yonetici':'')+(u.onizleme?'-onizleme':''));
   // Ekrandaki fotoğrafların adresleri; ekran değişince bırakılır.
   let adres=[];const birak=()=>{adres.forEach(a=>URL.revokeObjectURL(a));adres=[]};addEventListener('hashchange',birak);
   const fotoUrl=async id=>{const b=await depo.al(id).catch(()=>null);if(!b)return null;const a=URL.createObjectURL(b);adres.push(a);return a};
@@ -89,7 +89,7 @@ export default function sorumEkran(u){
 
   /* ---------- kendi sorunu yaz ---------- */
   let kd=null;
-  E.soruyaz=()=>{const biten=u.konular().filter(k=>D().konu[k.id]&&D().konu[k.id].asama!=='calis');if(!biten.length)return koy(`<h1>Kendi sorunu yaz</h1><p>Bir konuyu bitirince o konudan kendi sorunu yazarsın. Soru yazabilen, konuyu anlamıştır.</p>${bag('Konulara bak','konular')}${bag('Soru defterime dön','sorular','iki')}`);
+  E.soruyaz=()=>{const biten=u.konular().filter(k=>u.yonetici||D().konu[k.id]&&D().konu[k.id].asama!=='calis');if(!biten.length)return koy(`<h1>Kendi sorunu yaz</h1><p>Bir konuyu bitirince o konudan kendi sorunu yazarsın. Soru yazabilen, konuyu anlamıştır.</p>${bag('Konulara bak','konular')}${bag('Soru defterime dön','sorular','iki')}`);
     kd??={tur:'kendi',ders:biten[0].ders,konu:'',metin:'',sik:['','','',''],dogru:null,tuzak:['','','','']};const x=kd;
     koy(`<h1>Kendi sorunu yaz</h1><p>Bitirdiğin bir konudan soru kur. Yanlış şıkları gelişigüzel yazma: her biri, bir öğrencinin düşebileceği hata olsun.</p>
     <div class="yigin"><label for="ek">Konu</label><select class="yazi" id="ek"><option value="">Bitirdiğin konulardan seç</option>${biten.map(k=>`<option value="${k.id}" ${k.id===x.konu?'selected':''}>${DERS[k.ders]}: ${K(k.ad)}</option>`).join('')}</select></div>
