@@ -12,9 +12,11 @@ export default function denemeEkran(u){
   const E={},olay={};let R=null;
 
   /* ---------- seçim ekranı ---------- */
-  const yarimKutu=()=>{const y=D().denemeYarim;if(!y)return '';const t=simdi(),h=S.ilerlet(y,t),o=y.ot[y.o],s=S.sayim(o);
-    const m=h==='soru'?`${o.ad?o.ad+' oturum: ':''}${s.dolu}/${s.n} cevaplı, <strong>${kalanAd(S.kalan(o,t))}</strong> kaldı. Süre işliyor.`:h==='mola'?`${y.ot[y.o-1].ad} oturum bitti. ${o.ad} oturum seni bekliyor.`:'Süre doldu. Cevapların saklandı, sonucun hazır.';
-    return `<section class="kutu yigin denemekutu"><h2>${K(y.ad)}: ${h==='bitti'?'bitti':'sürüyor'}</h2><p>${m}</p>${dg(h==='bitti'?'Sonucu gör':h==='mola'?'Devam et':'Denemeye dön','dDon')}</section>`};
+  // Yarım kalan deneme: adı, durumu ve düğmesi. Deneme ve Bugün ekranları kendi biçiminde çizer.
+  const yarimBilgi=()=>{const y=D().denemeYarim;if(!y)return null;const t=simdi(),h=S.ilerlet(y,t),o=y.ot[y.o],s=S.sayim(o);
+    return {ad:y.ad,hal:h==='bitti'?'bitti':'sürüyor',dugme:h==='bitti'?'Sonucu gör':h==='mola'?'Devam et':'Denemeye dön',
+      m:h==='soru'?`${o.ad?o.ad+' oturum: ':''}${s.dolu}/${s.n} cevaplı, <strong>${kalanAd(S.kalan(o,t))}</strong> kaldı. Süre işliyor.`:h==='mola'?`${y.ot[y.o-1].ad} oturum bitti. ${o.ad} oturum seni bekliyor.`:'Süre doldu. Cevapların saklandı, sonucun hazır.'}};
+  const yarimKutu=()=>{const y=yarimBilgi();return y?`<section class="kutu yigin denemekutu"><h2>${K(y.ad)}: ${y.hal}</h2><p>${y.m}</p>${dg(y.dugme,'dDon')}</section>`:''};
   let hD='matematik',hK=new Set();
   E.denemeler=async()=>{const L=await Promise.all((Y().denemeler||[]).map(id=>denemeAl(id).catch(()=>null))),d=D();
     const konular=()=>u.konular().filter(k=>k.ders===hD);
@@ -163,4 +165,4 @@ export default function denemeEkran(u){
     dBirak(){let v=$('.cikis');if(!v){v=document.createElement('div');v.className='cikis kutu yigin';ana.prepend(v);window.scrollTo(0,0)}v.innerHTML=`<p><strong>Bu denemedeki cevapların silinir, sonuç çıkmaz.</strong>${R?' Bunun yerine “Son kontrol”den bitirip çözdüklerinin sonucunu görebilirsin.':''}</p><div class="sira">${dg('Vazgeç','kal')}${dg('Evet, bırak','dSil','iki sil')}</div>`;$('.dg',v).focus()},
     dSil(){if(R){clearInterval(R.saat);R=null}S.denemeBirak(D(),simdi());yaz();git('denemeler')},
     dYanlis(t){const r=D().sonuclar.find(x=>x.t===+t);if(r)yanlisBasla(r)},dSina(k){u.provaBasla(kon(k).ders,k)}});
-  return {E,olay,dersBasla,yarimKutu,denemeKaydet}}
+  return {E,olay,dersBasla,yarimBilgi,denemeKaydet}}
