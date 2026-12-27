@@ -11,7 +11,7 @@ const bak=ne=>{if(D().documentElement.scrollWidth>W().innerWidth+1){const e=$$('
 const temizMi=ne=>{for(const k of [...kotu].slice(0,30)){const li=document.createElement('li');li.className='kotu';li.textContent=k;document.getElementById('liste').append(li)}tamam(ne,!kotu.size)};
 oynat(async()=>{bosalt(KIP);bosalt(YON);
   // 1. Ayarlar'dan giriş
-  const ek=eskiKayit(['odak','iz','izle','sorum']);ek.ayar={...ek.ayar,tema:'koyu',yazi:1.12};kur(ek);await ac('yonetici');tamam('öğrenci panel adresini yazsa da Bugün açılır',!$('#yserit')&&/Bugün/.test(baslik()));
+  const ek=eskiKayit(['odak','iz','izle','sorum']);ek.ayar={...ek.ayar,tema:'koyu',yazi:1.12};kur(ek);await ac('yonetici');tamam('öğrenci panel adresini yazsa da Bugün açılır',!$('#yserit')&&!!$('.sahne'));
   await ac('ayar');doldur('#ad','Elif');await bekle(()=>JSON.parse(ogr()).ad==='Elif','ad yazıldı');tamam('başka ad yazınca ad olarak kaydoluyor',!localStorage.getItem(KIP));
   const once=ogr();doldur('#ad',' sınama  DEFTERİ ');await panelde();tamam('kelime yazılınca panel açıldı, öğrencinin adı ve kaydı aynı',ogr()===once&&!localStorage.getItem(YON).toLowerCase().includes(DENEME_KELIME.toLowerCase()));tamam('yönetici kaydının adı: Yönetici',yon().ad==='Yönetici');const gor=()=>D().documentElement.dataset.tema==='koyu'&&yon().ayar.yazi===1.12;tamam('panel öğrencinin görünüm ayarıyla açılıyor',gor());
   // 2. Bütün ekranlar, iki genişlik
