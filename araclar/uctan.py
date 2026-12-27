@@ -99,7 +99,7 @@ with sync_playwright() as pw:
         p.wait_for_selector('.anla')
         while not p.locator('.siklar').count():(p.locator('.sonuc-ac') if p.locator('.sonuc-ac').count() else p.locator('#ab .dg:not(.dinle)')).first.click()
         p.locator(f".siklar .sik[data-i='{AL[j]['soru']['dogru']}'] button").click();cek(p,f'33-anlat{j}',True);p.locator('#ab .dg').click()
-    p.click('#ay');p.wait_for_selector('.sayfa');'4. parça' in metin(p) or hatalar.append('anlatım kaldığı yerden sürmüyor')
+    p.click('#ay');p.wait_for_selector('.gunluk');'4. parça' in metin(p) or hatalar.append('anlatım kaldığı yerden sürmüyor')
     p.goto(URL+'#/konu/uslu');p.wait_for_selector('.adimlar')
     if p.locator('#dahaSoru').count():
         p.click('#dahaSoru');p.wait_for_selector('.numara');cek(p,'32-dahasoru',True);p.click('#bit');p.click('#bit');p.wait_for_selector('details')
@@ -118,9 +118,9 @@ with sync_playwright() as pw:
     # yarıda bırakma, geri tuşu, Bilmiyorum, bozuk kayıt
     p.set_viewport_size({'width':390,'height':844});p.evaluate("localStorage.removeItem('sira-bende-1')");p.goto(URL+'#/bugun');p.reload();p.wait_for_selector('#hi')
     for i in range(6):p.click("#hi")
-    p.wait_for_selector('.anakart');p.click('[data-e=basla]');p.wait_for_selector('.dersde #ana .dg');p.locator('#ana .dg').click();cevapla(p);iki=p.inner_text('.kokcumle');p.go_back();p.wait_for_selector('.anakart');'Kaldığın yerden' in metin(p) or hatalar.append('yarım kalan görünmüyor');p.locator('.hafta .is').count()==1 or hatalar.append('yarım gün sayılmadı')
+    p.wait_for_selector('.anakart');p.click('[data-e=basla]');p.wait_for_selector('.dersde #ana .dg');p.locator('#ana .dg').click();cevapla(p);iki=p.inner_text('.kokcumle');p.go_back();p.wait_for_selector('.anakart');'Devam et' in metin(p) or hatalar.append('yarım kalan görünmüyor');p.locator('.gunler .is').count()==1 or hatalar.append('yarım gün sayılmadı')
     p.click('[data-e=basla]');p.wait_for_selector('.kokcumle');p.inner_text('.kokcumle')==iki or hatalar.append('kaldığı sorudan açılmadı')
-    p.click('#bilme');p.click('#bilme');p.wait_for_selector('details');p.locator('#ana .dg').last.click();p.wait_for_selector('.isler');p.locator('[data-e=bugunluk]').click();p.wait_for_selector('.sayfa')
+    p.click('#bilme');p.click('#bilme');p.wait_for_selector('details');p.locator('#ana .dg').last.click();p.wait_for_selector('.isler');p.locator('[data-e=bugunluk]').click();p.wait_for_selector('.gunluk')
     kid=p.evaluate("Object.keys(JSON.parse(localStorage.getItem('sira-bende-1')).konu)[0]")
     p.evaluate("k=>{const a='sira-bende-1',d=JSON.parse(localStorage.getItem(a));d.konu[k].adim=8;localStorage.setItem(a,JSON.stringify(d))}",kid);p.reload();p.goto(URL+'#/konu/'+kid);p.wait_for_selector('.adimlar');p.locator('.adimlar button').nth(8).click()
     p.click('#bilme');p.wait_for_timeout(500);cek(p,'50-bilmiyorum',True);p.click('#dev');p.click('#bilme');p.click('#dev');p.wait_for_selector('#t');cek(p,'51-in',True);p.click('#t');cevapla(p);p.click('#dev');p.click('#bilme');p.click('#dev');p.click('#bilme');p.click('#dev');expect(p.locator('#ana')).to_contain_text('basamağı geçemedin');'şimdilik tamam' in metin(p) and hatalar.append('yapamayana tamam dendi');cek(p,'52-gecemedi',True)
