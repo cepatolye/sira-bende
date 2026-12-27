@@ -1,4 +1,5 @@
-"""Bir konunun yeni şekillerini ve canlı şekillerini yan yana tek resme dizer: python3 araclar/soru/bak.py <konu> [hepsi]
+"""Bir konunun yeni şekillerini ve canlı şekillerini yan yana tek resme dizer: python3 araclar/soru/bak.py <konu> [hepsi | kor]
+kor: yalnız yeni soruların kendi şekilleri, çözüm adımları olmadan (ikinci göz için).
 Çıktı: /tmp/bak/<konu>-1.png, -2.png ... (cairosvg ve Pillow gerekir)"""
 import cairosvg, glob, io, os, subprocess, sys, tempfile
 from PIL import Image, ImageDraw, ImageFont
