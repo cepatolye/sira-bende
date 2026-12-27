@@ -49,7 +49,7 @@ export default function bugunEkran(u){
     ${uyari(v)}${yarimTur(v)}
     <section class="kutu yigin"><h2>${netCumle(v)}</h2>${v.son?olcek(v.son.net,v.ger):''}${netAlt(v)?`<p>${netAlt(v)}</p>`:''}<a class="altbag" href="#/hedef"><span>${v.d.hedef.puan?'Hedefime bak':'Hedef puanımı seç'}</span>${v.kl!=null?`<small>${Z.sinavi(v.d).ad}’ye ${v.kl} gün</small>`:''}${simge('ileri','ok')}</a></section>
     <section class="kutu yigin"><h2>${gunSay(v)?`Bu hafta ${gunSay(v)} gün çalıştın`:'Bu hafta'}</h2>${hafta(v)}</section>
-    ${liste(odakSatir(),paylasSatir)}${not(v)}<p id="kopya" role="status" class="soluk"></p></div>`};
+    ${liste(u.havuzSatir(),odakSatir(),paylasSatir)}${not(v)}<p id="kopya" role="status" class="soluk"></p></div>`};
   const E={bugun(){if(!D().basla)return u.hos();koy(sayfa(veri()))}};
   const olay={isBasla(n){const x=veri().l[+n];x&&u.baslat({...x.i})}};
   return {E,olay}}

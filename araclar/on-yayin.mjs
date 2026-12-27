@@ -2,9 +2,9 @@
 // (kopyada ?gun=150: 150 gün sonrası gibi açar) çevrimdışı pakete girmez, hiçbir yerden bağlantı verilmez. Gönderilince canlı adresten gerçek tarayıcıda bakılır.
 // Kullanım: node araclar/on-yayin.mjs <n> [karşılaştırılacak commit]   ·   temizlemek için: node araclar/on-yayin.mjs sil [n]
 // Aynı anda birkaç iş sürebilir: her iş yalnız kendi numarasını yeniler ve siler. Numarasız "sil" hepsini siler.
-import fs from 'node:fs';import {execSync} from 'node:child_process';
+import fs from 'node:fs';import {execSync} from 'node:child_process';import {sayiYaz} from './sayi.mjs';
 const [n,ek]=process.argv.slice(2),taban=ek||'origin/main';if(!n||n==='sil'){fs.rmSync('araclar/on'+(n&&ek?'/'+ek:''),{recursive:true,force:true});console.log('önizleme silindi');process.exit()}
-const k=`araclar/on/${n}`;fs.rmSync(k,{recursive:true,force:true});fs.mkdirSync(k+'/js',{recursive:true});
+sayiYaz();const k=`araclar/on/${n}`;fs.rmSync(k,{recursive:true,force:true});fs.mkdirSync(k+'/js',{recursive:true});
 const degis=execSync(`git diff --name-only ${taban} -- icerik; git ls-files -o --exclude-standard icerik`,{encoding:'utf8'}).split('\n').filter(f=>f&&fs.existsSync(f));
 for(const f of [...degis,'icerik/sinav-yapisi.json']){fs.mkdirSync(k+'/icerik',{recursive:true});fs.copyFileSync(f,`${k}/${f}`)}
 const yeniVideo=fs.existsSync('video')&&execSync('git ls-files -o --exclude-standard video',{encoding:'utf8'});if(yeniVideo)fs.cpSync('video',k+'/video',{recursive:true});

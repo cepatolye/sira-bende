@@ -67,7 +67,7 @@ class Konu:
         assert id not in s.kayit, id; s.kayit[id] = kayit(ne, bak, adim, ornek, akil)
     def soru(s, b, kok, sik, tuzak, ipucu, cozum, sure, ne, bak, adim, ornek, akil=None, metin=None, sekil=None, sikSekil=None, kontrol=None):
         s.no += 1; i = s.no; id = f'{s.id}-h{i:02d}'; assert len(sik) == 4 and len(tuzak) == 3, (id, 'sik 4, tuzak 3 (yanlışlar için)')
-        yer = [2, 0, 3, 1, 1, 3, 0, 2][(i * 3 + i // 4) % 8]; w = [1, 2, 3]
+        o = sum(map(ord, s.id)); yer = [2, 0, 3, 1, 1, 3, 0, 2][((i + o) * (3 if o % 2 else 5) + i // 4) % 8]; w = [1, 2, 3]
         if i % 3 == 0: w = [2, 3, 1]
         if i % 3 == 1: w = [3, 1, 2]
         w.insert(yer, 0); q = {'id': id, 'basamak': b, 'y': 1}
