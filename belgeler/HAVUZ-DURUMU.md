@@ -5,12 +5,12 @@
 | Ders | 2.3'te | Şimdi | Adım adım anlatım |
 |---|---|---|---|
 | Matematik | 468 | 504 | 114 |
-| Türkçe | 468 | 486 | 57 |
-| Fen | 351 | 399 | 102 |
-| İnkılap | 189 | 213 | 51 |
+| Türkçe | 468 | 504 | 114 |
+| Fen | 351 | 423 | 153 |
+| İnkılap | 189 | 237 | 102 |
 | Din | 135 | 159 | 51 |
 | İngilizce | 270 | 318 | 102 |
-| **Toplam** | 1881 | **2079** | 477 |
+| **Toplam** | 1881 | **2145** | 636 |
 | Tam denemeler | 180 | 180 | 0 |
 
 ### Matematik
@@ -39,7 +39,7 @@
 | Sözel mantık | `mantik` | 39 | 39 | yok |
 | Görsel ve tablo okuma | `gorsel` | 39 | 39 | yok |
 | Yazım ve noktalama | `yazim` | 39 | 39 | yok |
-| Fiilimsiler | `fiilimsi` | 39 | 39 | yok |
+| Fiilimsiler | `fiilimsi` | 39 | 57 | hepsi |
 | Cümlenin ögeleri | `ogeler` | 39 | 39 | yok |
 | Fiilde çatı ve cümle türleri | `cati` | 39 | 39 | yok |
 | Anlatım bozuklukları | `bozukluk` | 39 | 39 | yok |
@@ -49,7 +49,7 @@
 | Konu | Dosya | 2.3'te | Şimdi | Adım adım anlatım |
 |---|---|---|---|---|
 | Mevsimler ve iklim | `mevsim` | 27 | 51 | hepsi |
-| DNA ve genetik kod | `dna` | 27 | 27 | yok |
+| DNA ve genetik kod | `dna` | 27 | 51 | hepsi |
 | Kalıtım | `kalitim` | 27 | 27 | yok |
 | Mutasyon, modifikasyon, adaptasyon | `mutasyon` | 27 | 27 | yok |
 | Basınç | `basinc` | 27 | 51 | hepsi |
@@ -66,7 +66,7 @@
 | Konu | Dosya | 2.3'te | Şimdi | Adım adım anlatım |
 |---|---|---|---|---|
 | Bir Kahraman Doğuyor | `kahraman` | 27 | 27 | yok |
-| Millî Uyanış | `uyanis` | 27 | 27 | yok |
+| Millî Uyanış | `uyanis` | 27 | 51 | hepsi |
 | Millî Bir Destan: Ya İstiklal Ya Ölüm | `destan` | 27 | 51 | hepsi |
 | Atatürkçülük ve Çağdaşlaşan Türkiye | `inkilaplar` | 27 | 27 | yok |
 | Demokratikleşme Çabaları | `demokrasi` | 27 | 27 | yok |
