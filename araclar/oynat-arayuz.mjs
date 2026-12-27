@@ -21,7 +21,7 @@ oynat(async()=>{
   // İlk soruya kaç dokunuş?
   kur(eski);await ac('video/basinc');const vk=$('#vk'),once=!$('#vk video');$('#vac').click();await bekle(()=>$('#vk video')?.currentTime>.5,'video oynadı');tamam('kısa video: dokunmadan inmiyor, dokununca oynuyor',once&&$('#vk video').videoHeight===1280);
   kur({...eski,tuzak:[]});await ac('bugun');let n=0;while(!$('.kokcumle')&&n<5){const b=$('#ana .dg');b.click();n++;await uyu(500)}tamam(`Bugün ekranından ilk soruya ${n} dokunuş`,n<=2);
-  kur({...eski,dakika:40});await ac('bugun');const sr=$('[data-e^=isBasla]'),sa=sr?.querySelector('b').textContent;sr?.click();await bekle(()=>!$('.sahne'),'“Sonra” satırı');tamam(`“Sonra” satırına dokununca o iş açılıyor: ${sa}`,!!sr&&$('#ana').textContent.length>40);
+  kur({...eski,dakika:40,konu:{...eski.konu,dna:{asama:'bekle7',adim:9,sorular:{},ilk:{d:2,n:5,t:1},yedi:null,yirmibir:null,tarih:1,sonra:1}}});await ac('bugun');const sr=$('[data-e^=isBasla]'),sa=sr?.querySelector('b').textContent;sr?.click();await bekle(()=>!$('.sahne'),'“Sonra” satırı');tamam(`“Sonra” satırına dokununca o iş açılıyor: ${sa}`,!!sr&&$('#ana').textContent.length>40);
   // Geri yolu
   await ac('konu/uslu');await bas('.geridon');await bekle(()=>W().location.hash==='#/konular','geri');tamam('konudan geri: Konular');
   // Odak
