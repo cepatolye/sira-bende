@@ -4,13 +4,13 @@
 
 | Ders | 2.3'te | Şimdi | Adım adım anlatım |
 |---|---|---|---|
-| Matematik | 468 | 522 | 171 |
+| Matematik | 468 | 576 | 342 |
 | Türkçe | 468 | 504 | 114 |
-| Fen | 351 | 447 | 204 |
+| Fen | 351 | 519 | 357 |
 | İnkılap | 189 | 237 | 102 |
-| Din | 135 | 183 | 102 |
-| İngilizce | 270 | 318 | 102 |
-| **Toplam** | 1881 | **2211** | 795 |
+| Din | 135 | 255 | 255 |
+| İngilizce | 270 | 390 | 255 |
+| **Toplam** | 1881 | **2481** | 1425 |
 | Tam denemeler | 180 | 180 | 0 |
 
 ### Matematik
@@ -19,9 +19,9 @@
 | Çarpanlar ve katlar | `carpanlar` | 39 | 57 | hepsi |
 | Üslü ifadeler | `uslu` | 39 | 57 | hepsi |
 | Kareköklü ifadeler | `karekoklu` | 39 | 57 | hepsi |
-| Veri analizi | `veri` | 39 | 39 | yok |
-| Basit olayların olasılığı | `olasilik` | 39 | 39 | yok |
-| Cebirsel ifadeler ve özdeşlikler | `cebirsel` | 39 | 39 | yok |
+| Veri analizi | `veri` | 39 | 57 | hepsi |
+| Basit olayların olasılığı | `olasilik` | 39 | 57 | hepsi |
+| Cebirsel ifadeler ve özdeşlikler | `cebirsel` | 39 | 57 | hepsi |
 | Doğrusal denklemler | `denklem` | 39 | 39 | yok |
 | Eşitsizlikler | `esitsizlik` | 39 | 39 | yok |
 | Üçgenler | `ucgen` | 39 | 39 | yok |
@@ -50,14 +50,14 @@
 |---|---|---|---|---|
 | Mevsimler ve iklim | `mevsim` | 27 | 51 | hepsi |
 | DNA ve genetik kod | `dna` | 27 | 51 | hepsi |
-| Kalıtım | `kalitim` | 27 | 27 | yok |
+| Kalıtım | `kalitim` | 27 | 51 | hepsi |
 | Mutasyon, modifikasyon, adaptasyon | `mutasyon` | 27 | 27 | yok |
 | Basınç | `basinc` | 27 | 51 | hepsi |
-| Periyodik sistem | `periyodik` | 27 | 27 | yok |
+| Periyodik sistem | `periyodik` | 27 | 51 | hepsi |
 | Değişimler ve kimyasal tepkimeler | `tepkime` | 27 | 27 | yok |
 | Asitler ve bazlar | `asit` | 27 | 27 | yok |
 | Maddenin ısı ile etkileşimi | `isi` | 27 | 51 | hepsi |
-| Basit makineler | `makine` | 27 | 27 | yok |
+| Basit makineler | `makine` | 27 | 51 | hepsi |
 | Besin zinciri ve enerji dönüşümleri | `besin` | 27 | 27 | yok |
 | Madde döngüleri ve çevre | `dongu` | 27 | 27 | yok |
 | Elektrik yükleri ve elektrik enerjisi | `elektrik` | 27 | 27 | yok |
@@ -78,17 +78,17 @@
 |---|---|---|---|---|
 | Kader İnancı | `kader` | 27 | 51 | hepsi |
 | Zekât ve Sadaka | `zekat` | 27 | 51 | hepsi |
-| Din ve Hayat | `dinhayat` | 27 | 27 | yok |
-| Hz. Muhammed’in Örnekliği | `ornek` | 27 | 27 | yok |
-| Kur’an-ı Kerim ve Özellikleri | `kuran` | 27 | 27 | yok |
+| Din ve Hayat | `dinhayat` | 27 | 51 | hepsi |
+| Hz. Muhammed’in Örnekliği | `ornek` | 27 | 51 | hepsi |
+| Kur’an-ı Kerim ve Özellikleri | `kuran` | 27 | 51 | hepsi |
 
 ### İngilizce
 | Konu | Dosya | 2.3'te | Şimdi | Adım adım anlatım |
 |---|---|---|---|---|
 | Friendship (Arkadaşlık) | `friendship` | 27 | 51 | hepsi |
-| Teen Life (Gençlik) | `teenlife` | 27 | 27 | yok |
-| In the Kitchen (Mutfakta) | `kitchen` | 27 | 27 | yok |
-| On the Phone (Telefonda) | `phone` | 27 | 27 | yok |
+| Teen Life (Gençlik) | `teenlife` | 27 | 51 | hepsi |
+| In the Kitchen (Mutfakta) | `kitchen` | 27 | 51 | hepsi |
+| On the Phone (Telefonda) | `phone` | 27 | 51 | hepsi |
 | The Internet (İnternet) | `internet` | 27 | 27 | yok |
 | Adventures (Macera) | `adventures` | 27 | 27 | yok |
 | Tourism (Turizm) | `tourism` | 27 | 51 | hepsi |
