@@ -177,8 +177,10 @@ Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gö
 | 2.4 | 397 | 59 | 2013 + 180 deneme, 318 adım adım anlatım | 93, gerçek tarayıcıda soru çözme ve anlatım, açık ve koyu | 10,91 MB |
 | 2.4.1 | 397 | 59 | 2079 + 180 deneme, 477 adım adım anlatım |  | 11,26 MB |
 | 2.4.2 | 397 | 59 | 2145 + 180 deneme, 636 adım adım anlatım |  | 11,61 MB |
+| 2.4.3 | 397 | 59 | 2211 + 180 deneme, 795 adım adım anlatım | 93 | 11,99 MB |
 
 ## Sürüm notları
+**2.4.3 (28 Aralık 2026):** Zekât ve Sadaka, Çarpanlar ve Katlar, Isı konularına 66 yeni soru geldi; bu konuların bütün sorularının çözümü adım adım anlatıma geçti. Dar telefonda ve büyük yazıda taşan çözüm tabloları artık sığıyor. Defterin olduğu gibi durur.
 **2.4.2 (27 Aralık 2026):** DNA ve Genetik Kod, Milli Uyanış ve Fiilimsiler konularına 66 yeni soru geldi; bu konuların bütün sorularının çözümü adım adım anlatıma geçti. Defterin olduğu gibi durur.
 **2.4.1 (27 Aralık 2026):** Kareköklü İfadeler, Mevsimler ve İklim, Friendship konularına 66 yeni soru geldi; bu konuların bütün sorularının çözümü adım adım anlatıma geçti. Defterin olduğu gibi durur.
 **2.4 (27 Aralık 2026):** Çözümler artık adım adım canlanıyor: önce ne istendiğini anlıyorsun, sonra her satırın neden öyle yapıldığını görüyorsun; şekiller kendini çiziyor, öbür şıkların neden olmadığı ve kısa bir örnek de var. “Soru çöz” geldi: konuyu, düzeyi ve sayıyı seç, istediğin kadar çöz; çözmediklerin ya da yanlışların ayrı seçilir. Basınç, Milli Destan, Kader İnancı, Tourism, Üslü İfadeler ve Ana Düşünce konularına 132 yeni soru eklendi. Defterin olduğu gibi durur.

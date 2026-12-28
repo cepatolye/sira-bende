@@ -4,19 +4,19 @@
 
 | Ders | 2.3'te | Şimdi | Adım adım anlatım |
 |---|---|---|---|
-| Matematik | 468 | 504 | 114 |
+| Matematik | 468 | 522 | 171 |
 | Türkçe | 468 | 504 | 114 |
-| Fen | 351 | 423 | 153 |
+| Fen | 351 | 447 | 204 |
 | İnkılap | 189 | 237 | 102 |
-| Din | 135 | 159 | 51 |
+| Din | 135 | 183 | 102 |
 | İngilizce | 270 | 318 | 102 |
-| **Toplam** | 1881 | **2145** | 636 |
+| **Toplam** | 1881 | **2211** | 795 |
 | Tam denemeler | 180 | 180 | 0 |
 
 ### Matematik
 | Konu | Dosya | 2.3'te | Şimdi | Adım adım anlatım |
 |---|---|---|---|---|
-| Çarpanlar ve katlar | `carpanlar` | 39 | 39 | yok |
+| Çarpanlar ve katlar | `carpanlar` | 39 | 57 | hepsi |
 | Üslü ifadeler | `uslu` | 39 | 57 | hepsi |
 | Kareköklü ifadeler | `karekoklu` | 39 | 57 | hepsi |
 | Veri analizi | `veri` | 39 | 39 | yok |
@@ -56,7 +56,7 @@
 | Periyodik sistem | `periyodik` | 27 | 27 | yok |
 | Değişimler ve kimyasal tepkimeler | `tepkime` | 27 | 27 | yok |
 | Asitler ve bazlar | `asit` | 27 | 27 | yok |
-| Maddenin ısı ile etkileşimi | `isi` | 27 | 27 | yok |
+| Maddenin ısı ile etkileşimi | `isi` | 27 | 51 | hepsi |
 | Basit makineler | `makine` | 27 | 27 | yok |
 | Besin zinciri ve enerji dönüşümleri | `besin` | 27 | 27 | yok |
 | Madde döngüleri ve çevre | `dongu` | 27 | 27 | yok |
@@ -77,7 +77,7 @@
 | Konu | Dosya | 2.3'te | Şimdi | Adım adım anlatım |
 |---|---|---|---|---|
 | Kader İnancı | `kader` | 27 | 51 | hepsi |
-| Zekât ve Sadaka | `zekat` | 27 | 27 | yok |
+| Zekât ve Sadaka | `zekat` | 27 | 51 | hepsi |
 | Din ve Hayat | `dinhayat` | 27 | 27 | yok |
 | Hz. Muhammed’in Örnekliği | `ornek` | 27 | 27 | yok |
 | Kur’an-ı Kerim ve Özellikleri | `kuran` | 27 | 27 | yok |

@@ -1,7 +1,7 @@
 // Çözüm anlatımı ekranı: soru bitince açılan, dokundukça ilerleyen kâğıt. Şekil üstte çizilir, satırlar altta birikir, açıklama her adımda değişir.
 // Verinin dili cozum.js'de, şekiller canli.js'dedir. Kaydı olmayan soruda çözüm satırları aynı düzenle oynar.
 import * as C from './cozum.js';
-import {goster} from './canli.js';
+import {goster,sigdir} from './canli.js';
 import {tuvalKur} from './ders-ekran.js';
 import {bicim as B,duz} from './bicim.js';
 import {isSure} from './ders.js';
@@ -27,7 +27,7 @@ export default function cozumEkran(u){
     const satirKoy=(x,j,can)=>{const e=document.createElement('div');e.className='czad '+x.tur+(can?' yaziliyor':'');e.dataset.j=j;e.style.setProperty('--s',Math.min(1.8,.45+duz(x.yaz||'').length*.03)+'s');e.innerHTML=ic(x,false);sat.append(e);if(x.tur==='adim'&&x.de){e.tabIndex=0;e.setAttribute('role','button');e.title='Açıklamasını yeniden aç';const d=()=>{if(j===i)return;$$('.czad',sat).forEach(y=>y.classList.toggle('bak2',y===e));acikla(x,j);sahneKoy(j,false)};e.onclick=d;e.onkeydown=v=>{if(v.key==='Enter'||v.key===' '){v.preventDefault();d()}}}
       const b=$('[data-c="ac"]',e);if(b)b.onclick=()=>{b.remove();const o=$('.czoc',e);o.hidden=false;[...o.children].forEach((s,t)=>s.style.setProperty('--g',t*.7+'s'));o.classList.add('gelsin');navigator.vibrate?.(8);son();o.scrollIntoView({block:'nearest',behavior:hareketsiz()?'auto':'smooth'})}};
     const acikla=(x,j)=>{de.innerHTML=x.de?`<p class="balon">${B(x.de)}</p>`:''};
-    const sahneKoy=(j,can)=>{const s=C.sahne(l,j,q);if(!s){sh.hidden=true;sh.innerHTML='';bas=-1;return}if(s.bas!==bas){tuval?.kapat();tuval=null;sh.hidden=false;sh.innerHTML=s.html;bas=s.bas;const c=$('.cciz',sh);if(c){tuval=tuvalKur(c,+c.dataset.boy);tuval.g=0}void sh.offsetWidth}
+    const sahneKoy=(j,can)=>{const s=C.sahne(l,j,q);if(!s){sh.hidden=true;sh.innerHTML='';bas=-1;return}if(s.bas!==bas){tuval?.kapat();tuval=null;sh.hidden=false;sh.innerHTML=s.html;bas=s.bas;sigdir(sh);const c=$('.cciz',sh);if(c){tuval=tuvalKur(c,+c.dataset.boy);tuval.g=0}void sh.offsetWidth}
       if(tuval){const g=l[s.bas].can[1];if(tuval.g>s.k){tuval.yap(['temizle']);tuval.g=0}let t=0;for(let k=tuval.g;k<s.k;k++){const yeni=can&&!hareketsiz();for(const is of g[k]){tuval.yap(is,t,1,yeni);t+=isSure(is)}}tuval.g=s.k}else goster(sh,s.k,can&&!hareketsiz())};
     const son=()=>{if(bitti)return;bitti=true;if(a?.akil)de.insertAdjacentHTML('beforeend',`<p class="czakil"><b>Aklında kalsın</b>${B(a.akil)}</p>`);bitince?.()};
     const durum=()=>{$('.czno',K).textContent=`${Math.max(1,i+1)}/${n}`;$$('.czcub i',K).forEach((e,j)=>e.className=l[j].tur+(j<=i?' ol':'')+(j===i?' bu':''));q$('geri').disabled=i<=0;const b=q$('ileri'),s=l[i+1];b.hidden=i>=n-1;b.textContent=!s?'':s.tur==='ele'?'Öbür şıklara bakalım':s.tur==='ornek'?'Bir örnek daha':i<0?'Başla':'Sonraki adım';q$('hepsi').hidden=i>=n-1;const o=q$('oto');o.hidden=i>=n-1&&!oto;o.innerHTML=sim(oto?'dur':'oynat');o.setAttribute('aria-label',oto?'Duraklat':'Kendiliğinden aksın')};

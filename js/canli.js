@@ -161,3 +161,6 @@ export function canliHata(s,q){if(!Array.isArray(s)||!TUR[s[0]])return ['bilinme
 export function canli(s,q){const [html,n]=TUR[s[0]].c(s,q);return {html:`<div class="cn cn-${s[0]}">${html}</div>`,n}}
 // n. parçaya kadar açar. Yeni gelenler sırayla belirir; geri gidilince kapanır.
 export function goster(el,n,can=true){let i=0;el.querySelectorAll('[data-k]').forEach(e=>{const ac=+e.dataset.k<=n,yeni=ac&&!e.classList.contains('ac');e.style.setProperty('--g',yeni&&can?Math.min(2.4,i*.16).toFixed(2)+'s':'0s');if(yeni)i++;e.classList.toggle('ac',ac)});el.querySelectorAll('[data-s]').forEach(e=>e.classList.toggle('sl',+e.dataset.s<=n))}
+// Dar telefonda ve büyük yazıda taşan tablo ile dar çubuk yazısını, sığana kadar küçültür. Ekrana konduktan sonra çağrılır.
+export function sigdir(el){const dene=(kap,e)=>{for(const o of [1,.92,.85,.78,.71]){e.style.setProperty('--tk',o);if(kap.scrollWidth<=kap.clientWidth+1)return}e.classList.add('cbol')};
+  el.querySelectorAll('.ctk').forEach(k=>dene(k,k.firstElementChild));el.querySelectorAll('.cbc i').forEach(i=>dene(i,i))}
