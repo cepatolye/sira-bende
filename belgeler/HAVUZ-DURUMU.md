@@ -4,14 +4,14 @@
 
 | Ders | 2.3'te | Şimdi | Adım adım anlatım |
 |---|---|---|---|
-| Matematik | 468 | 630 | 513 |
-| Türkçe | 468 | 612 | 456 |
+| Matematik | 468 | 648 | 570 |
+| Türkçe | 468 | 648 | 609 |
 | Fen | 351 | 663 | 663 |
 | İnkılap | 189 | 357 | 357 |
 | Din | 135 | 255 | 255 |
 | İngilizce | 270 | 510 | 510 |
-| **Toplam** | 1881 | **3027** | 2754 |
-| Tam denemeler | 180 | 180 | 0 |
+| **Toplam** | 1881 | **3081** | 2964 |
+| Tam denemeler | 180 | 180 | 180 |
 
 ### Matematik
 | Konu | Dosya | 2.3'te | Şimdi | Adım adım anlatım |
@@ -25,7 +25,7 @@
 | Doğrusal denklemler | `denklem` | 39 | 57 | hepsi |
 | Eşitsizlikler | `esitsizlik` | 39 | 57 | hepsi |
 | Üçgenler | `ucgen` | 39 | 57 | hepsi |
-| Eşlik ve benzerlik | `benzerlik` | 39 | 39 | yok |
+| Eşlik ve benzerlik | `benzerlik` | 39 | 57 | hepsi |
 | Dönüşüm geometrisi | `donusum` | 39 | 39 | yok |
 | Geometrik cisimler | `cisim` | 39 | 39 | yok |
 
@@ -40,9 +40,9 @@
 | Görsel ve tablo okuma | `gorsel` | 39 | 57 | hepsi |
 | Yazım ve noktalama | `yazim` | 39 | 57 | hepsi |
 | Fiilimsiler | `fiilimsi` | 39 | 57 | hepsi |
-| Cümlenin ögeleri | `ogeler` | 39 | 39 | yok |
-| Fiilde çatı ve cümle türleri | `cati` | 39 | 39 | yok |
-| Anlatım bozuklukları | `bozukluk` | 39 | 39 | yok |
+| Cümlenin ögeleri | `ogeler` | 39 | 57 | hepsi |
+| Fiilde çatı ve cümle türleri | `cati` | 39 | 39 | hepsi |
+| Anlatım bozuklukları | `bozukluk` | 39 | 57 | hepsi |
 | Söz sanatları ve metin türleri | `sanat` | 39 | 39 | yok |
 
 ### Fen

@@ -155,6 +155,7 @@ Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gö
 - Sekmeler boş görünmesin diye panel örnek bir öğrenciyle açılır (çalışan, ilk gün, sınavı geçemeyen, ilk açılış). Örnekler uydurmadır, kimsenin kaydı değildir.
 
 ## Sonraki işler için notlar
+- **Soru havuzunu büyütme (2.4 ile başladı, 28 Aralık 2026'da 2.4.7'de isteğe bağlı durduruldu):** Konu konu durum `belgeler/HAVUZ-DURUMU.md` içinde. Kalanlar: Dönüşüm geometrisi (`donusum`), Geometrik cisimler (`cisim`) ve Söz sanatları (`sanat`) hiç yazılmadı (18'er yeni soru ve 39'ar eski sorunun anlatımı); Fiil çatısı (`cati`) eski sorularının anlatımı yayında, 18 yeni sorusu yazılmadı. Devam etmek için: yazma rehberi `belgeler/COZUM-ANLATIMI.md`, yardımcılar `araclar/soru/ortak.py`, denetim `araclar/soru/denet.mjs` ve `bak.py`, anahtarsız ikinci çözüm `araclar/soru/oku.py <konu> --yeni --kor`. Bu dört konu bitince konu başına ikinci tur (12-18 soru daha) için kapsam yeterli; sonrasında tekrar başlar.
 - **Gerçek sonuçlar:** Öğrenciler 1. ve 2. denemeyi çözünce soru soru doğru oranına bak, plandaki hedefle karşılaştır; 3. denemenin zorluğunu buna göre ayarla.
 - **Yeni deneme soruları:** Özgün yazılır; gerçek sınavdan ya da yayınevinden soru, kurgu, sayı, şekil alınmaz (yasak kurgu listesi içerik kurallarında). Sayısal cevaplar kodla hesaplanır, öbürleri cevap anahtarı görülmeden ikinci kez çözülür; uyuşmayan soru düzeltilir ya da atılır. Şekiller görüntü olarak açılıp ölçüsüne bakılır. Zorluk hedefi planda.
 - **Her aşamada:** hiçbir soru ve anlatım silinmez; önce ve sonra sayılır. Uygulamada başka uygulamanın adı geçmez.
@@ -181,8 +182,10 @@ Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gö
 | 2.4.4 | 397 | 59 | 2481 + 180 deneme, 1425 adım adım anlatım |  | 13,14 MB |
 | 2.4.5 | 397 | 59 | 2751 + 180 deneme, 2055 adım adım anlatım |  | 14,34 MB |
 | 2.4.6 | 397 | 59 | 3027 + 180 deneme, 2754 adım adım anlatım |  | 15,62 MB |
+| 2.4.7 | 397 | 59 | 3081 + 180 deneme, 2964 adım adım anlatım |  | 16,21 MB |
 
 ## Sürüm notları
+**2.4.7 (28 Aralık 2026):** Eşlik ve benzerlik, cümlenin ögeleri ve anlatım bozuklukları konularına 54 yeni soru geldi, bu üç konu ile fiil çatısının bütün eski sorularının çözümü adım adım anlatıma geçti. İki tam denemenin 180 sorusunun hepsinde de adım adım, canlanan çözüm var. Defterin ve deneme sonuçların olduğu gibi durur.
 **2.4.6 (28 Aralık 2026):** Besin zinciri, madde döngüleri, elektrik; doğrusal denklemler, eşitsizlikler, üçgenler; sözel mantık, görsel okuma, yazım ve noktalama; dış politika, Atatürk’ün ölümü ve sonrası; Science ve Natural Forces konularına 276 yeni soru geldi, bu 13 konunun bütün çözümleri adım adım anlatıma geçti. Defterin olduğu gibi durur.
 **2.4.5 (28 Aralık 2026):** Mutasyon ve biyoteknoloji, kimyasal tepkimeler, asitler ve bazlar; sözcükte anlam, cümlede anlam, metin yapısı; Bir Kahraman Doğuyor, Atatürkçülük ve inkılaplar, demokratikleşme; The Internet, Adventures ve Chores konularına 270 yeni soru geldi, bu 12 konunun bütün çözümleri adım adım anlatıma geçti. “Yalnız I, I ve II” gibi numaralı şıklar artık sınavdaki gibi küçükten büyüğe sıralı geliyor. Çözümde öbür şıklar konuşulurken şeklin tamamı görünüyor. Defterin olduğu gibi durur.
 **2.4.4 (28 Aralık 2026):** Fen (basit makineler, kalıtım, periyodik sistem), Matematik (olasılık, veri analizi, cebirsel ifadeler), İngilizce (In the Kitchen, On the Phone, Teen Life) ve Din (Din ve Hayat, Hz. Muhammed’in Örnekliği, Kur’an-ı Kerim) konularına 270 yeni soru geldi; bu 12 konunun bütün sorularının çözümü adım adım anlatıma geçti. Defterin olduğu gibi durur.
