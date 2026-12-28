@@ -4,7 +4,7 @@ LGS yolunda altı ders: basamak basamak, kâğıt üzerinde, kendi hızında. **
 
 Uygulama: https://cepatolye.github.io/sira-bende/
 
-- 59 konu, altı ders (Matematik 12, Türkçe 12, Fen 13, İnkılap 7, Din 5, İngilizce 10), 2751 özgün soru, her konuda sıfırdan “Baştan anlat” dersi, hap bilgi, balonlu görsel, adım adım canlanan, örnekli çözüm
+- 59 konu, altı ders (Matematik 12, Türkçe 12, Fen 13, İnkılap 7, Din 5, İngilizce 10), 3027 özgün soru, her konuda sıfırdan “Baştan anlat” dersi, hap bilgi, balonlu görsel, adım adım canlanan, örnekli çözüm
 - “Soru çöz”: konuyu, düzeyi ve soru sayısını seç; çözmediklerin ya da yanlışların ayrı gelir
 - Yoklama → hap → kâğıt → 4 basamak → hatayı bul → soruyu soy → 7. ve 21. gün kanıtı
 - “Soruyu tanı”: 397 kart; soruda hangi sözü görünce ne yapılacak, aranacak söz kırmızı ve altı çizili

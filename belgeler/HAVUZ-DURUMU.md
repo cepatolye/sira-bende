@@ -4,13 +4,13 @@
 
 | Ders | 2.3'te | Şimdi | Adım adım anlatım |
 |---|---|---|---|
-| Matematik | 468 | 576 | 342 |
-| Türkçe | 468 | 558 | 285 |
-| Fen | 351 | 591 | 510 |
-| İnkılap | 189 | 309 | 255 |
+| Matematik | 468 | 630 | 513 |
+| Türkçe | 468 | 612 | 456 |
+| Fen | 351 | 663 | 663 |
+| İnkılap | 189 | 357 | 357 |
 | Din | 135 | 255 | 255 |
-| İngilizce | 270 | 462 | 408 |
-| **Toplam** | 1881 | **2751** | 2055 |
+| İngilizce | 270 | 510 | 510 |
+| **Toplam** | 1881 | **3027** | 2754 |
 | Tam denemeler | 180 | 180 | 0 |
 
 ### Matematik
@@ -22,9 +22,9 @@
 | Veri analizi | `veri` | 39 | 57 | hepsi |
 | Basit olayların olasılığı | `olasilik` | 39 | 57 | hepsi |
 | Cebirsel ifadeler ve özdeşlikler | `cebirsel` | 39 | 57 | hepsi |
-| Doğrusal denklemler | `denklem` | 39 | 39 | yok |
-| Eşitsizlikler | `esitsizlik` | 39 | 39 | yok |
-| Üçgenler | `ucgen` | 39 | 39 | yok |
+| Doğrusal denklemler | `denklem` | 39 | 57 | hepsi |
+| Eşitsizlikler | `esitsizlik` | 39 | 57 | hepsi |
+| Üçgenler | `ucgen` | 39 | 57 | hepsi |
 | Eşlik ve benzerlik | `benzerlik` | 39 | 39 | yok |
 | Dönüşüm geometrisi | `donusum` | 39 | 39 | yok |
 | Geometrik cisimler | `cisim` | 39 | 39 | yok |
@@ -36,9 +36,9 @@
 | Cümlede anlam | `cumle` | 39 | 57 | hepsi |
 | Paragrafta ana düşünce | `ana-dusunce` | 39 | 57 | hepsi |
 | Paragrafta yapı ve anlatım | `yapi` | 39 | 57 | hepsi |
-| Sözel mantık | `mantik` | 39 | 39 | yok |
-| Görsel ve tablo okuma | `gorsel` | 39 | 39 | yok |
-| Yazım ve noktalama | `yazim` | 39 | 39 | yok |
+| Sözel mantık | `mantik` | 39 | 57 | hepsi |
+| Görsel ve tablo okuma | `gorsel` | 39 | 57 | hepsi |
+| Yazım ve noktalama | `yazim` | 39 | 57 | hepsi |
 | Fiilimsiler | `fiilimsi` | 39 | 57 | hepsi |
 | Cümlenin ögeleri | `ogeler` | 39 | 39 | yok |
 | Fiilde çatı ve cümle türleri | `cati` | 39 | 39 | yok |
@@ -58,9 +58,9 @@
 | Asitler ve bazlar | `asit` | 27 | 51 | hepsi |
 | Maddenin ısı ile etkileşimi | `isi` | 27 | 51 | hepsi |
 | Basit makineler | `makine` | 27 | 51 | hepsi |
-| Besin zinciri ve enerji dönüşümleri | `besin` | 27 | 27 | yok |
-| Madde döngüleri ve çevre | `dongu` | 27 | 27 | yok |
-| Elektrik yükleri ve elektrik enerjisi | `elektrik` | 27 | 27 | yok |
+| Besin zinciri ve enerji dönüşümleri | `besin` | 27 | 51 | hepsi |
+| Madde döngüleri ve çevre | `dongu` | 27 | 51 | hepsi |
+| Elektrik yükleri ve elektrik enerjisi | `elektrik` | 27 | 51 | hepsi |
 
 ### İnkılap
 | Konu | Dosya | 2.3'te | Şimdi | Adım adım anlatım |
@@ -70,8 +70,8 @@
 | Millî Bir Destan: Ya İstiklal Ya Ölüm | `destan` | 27 | 51 | hepsi |
 | Atatürkçülük ve Çağdaşlaşan Türkiye | `inkilaplar` | 27 | 51 | hepsi |
 | Demokratikleşme Çabaları | `demokrasi` | 27 | 51 | hepsi |
-| Atatürk Dönemi Dış Politika | `dispolitika` | 27 | 27 | yok |
-| Atatürk’ün Ölümü ve Sonrası | `sonrasi` | 27 | 27 | yok |
+| Atatürk Dönemi Dış Politika | `dispolitika` | 27 | 51 | hepsi |
+| Atatürk’ün Ölümü ve Sonrası | `sonrasi` | 27 | 51 | hepsi |
 
 ### Din
 | Konu | Dosya | 2.3'te | Şimdi | Adım adım anlatım |
@@ -93,5 +93,5 @@
 | Adventures (Macera) | `adventures` | 27 | 51 | hepsi |
 | Tourism (Turizm) | `tourism` | 27 | 51 | hepsi |
 | Chores (Ev işleri) | `chores` | 27 | 51 | hepsi |
-| Science (Bilim) | `science` | 27 | 27 | yok |
-| Natural Forces (Doğa olayları) | `naturalforces` | 27 | 27 | yok |
+| Science (Bilim) | `science` | 27 | 51 | hepsi |
+| Natural Forces (Doğa olayları) | `naturalforces` | 27 | 51 | hepsi |

@@ -180,8 +180,10 @@ Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gö
 | 2.4.3 | 397 | 59 | 2211 + 180 deneme, 795 adım adım anlatım | 93 | 11,99 MB |
 | 2.4.4 | 397 | 59 | 2481 + 180 deneme, 1425 adım adım anlatım |  | 13,14 MB |
 | 2.4.5 | 397 | 59 | 2751 + 180 deneme, 2055 adım adım anlatım |  | 14,34 MB |
+| 2.4.6 | 397 | 59 | 3027 + 180 deneme, 2754 adım adım anlatım |  | 15,62 MB |
 
 ## Sürüm notları
+**2.4.6 (28 Aralık 2026):** Besin zinciri, madde döngüleri, elektrik; doğrusal denklemler, eşitsizlikler, üçgenler; sözel mantık, görsel okuma, yazım ve noktalama; dış politika, Atatürk’ün ölümü ve sonrası; Science ve Natural Forces konularına 276 yeni soru geldi, bu 13 konunun bütün çözümleri adım adım anlatıma geçti. Defterin olduğu gibi durur.
 **2.4.5 (28 Aralık 2026):** Mutasyon ve biyoteknoloji, kimyasal tepkimeler, asitler ve bazlar; sözcükte anlam, cümlede anlam, metin yapısı; Bir Kahraman Doğuyor, Atatürkçülük ve inkılaplar, demokratikleşme; The Internet, Adventures ve Chores konularına 270 yeni soru geldi, bu 12 konunun bütün çözümleri adım adım anlatıma geçti. “Yalnız I, I ve II” gibi numaralı şıklar artık sınavdaki gibi küçükten büyüğe sıralı geliyor. Çözümde öbür şıklar konuşulurken şeklin tamamı görünüyor. Defterin olduğu gibi durur.
 **2.4.4 (28 Aralık 2026):** Fen (basit makineler, kalıtım, periyodik sistem), Matematik (olasılık, veri analizi, cebirsel ifadeler), İngilizce (In the Kitchen, On the Phone, Teen Life) ve Din (Din ve Hayat, Hz. Muhammed’in Örnekliği, Kur’an-ı Kerim) konularına 270 yeni soru geldi; bu 12 konunun bütün sorularının çözümü adım adım anlatıma geçti. Defterin olduğu gibi durur.
 **2.4.3 (28 Aralık 2026):** Zekât ve Sadaka, Çarpanlar ve Katlar, Isı konularına 66 yeni soru geldi; bu konuların bütün sorularının çözümü adım adım anlatıma geçti. Dar telefonda ve büyük yazıda taşan çözüm tabloları artık sığıyor. Defterin olduğu gibi durur.
