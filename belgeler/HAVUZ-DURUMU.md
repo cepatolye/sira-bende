@@ -5,12 +5,12 @@
 | Ders | 2.3'te | Şimdi | Adım adım anlatım |
 |---|---|---|---|
 | Matematik | 468 | 576 | 342 |
-| Türkçe | 468 | 504 | 114 |
-| Fen | 351 | 519 | 357 |
-| İnkılap | 189 | 237 | 102 |
+| Türkçe | 468 | 558 | 285 |
+| Fen | 351 | 591 | 510 |
+| İnkılap | 189 | 309 | 255 |
 | Din | 135 | 255 | 255 |
-| İngilizce | 270 | 390 | 255 |
-| **Toplam** | 1881 | **2481** | 1425 |
+| İngilizce | 270 | 462 | 408 |
+| **Toplam** | 1881 | **2751** | 2055 |
 | Tam denemeler | 180 | 180 | 0 |
 
 ### Matematik
@@ -32,10 +32,10 @@
 ### Türkçe
 | Konu | Dosya | 2.3'te | Şimdi | Adım adım anlatım |
 |---|---|---|---|---|
-| Sözcükte anlam | `sozcuk` | 39 | 39 | yok |
-| Cümlede anlam | `cumle` | 39 | 39 | yok |
+| Sözcükte anlam | `sozcuk` | 39 | 57 | hepsi |
+| Cümlede anlam | `cumle` | 39 | 57 | hepsi |
 | Paragrafta ana düşünce | `ana-dusunce` | 39 | 57 | hepsi |
-| Paragrafta yapı ve anlatım | `yapi` | 39 | 39 | yok |
+| Paragrafta yapı ve anlatım | `yapi` | 39 | 57 | hepsi |
 | Sözel mantık | `mantik` | 39 | 39 | yok |
 | Görsel ve tablo okuma | `gorsel` | 39 | 39 | yok |
 | Yazım ve noktalama | `yazim` | 39 | 39 | yok |
@@ -51,11 +51,11 @@
 | Mevsimler ve iklim | `mevsim` | 27 | 51 | hepsi |
 | DNA ve genetik kod | `dna` | 27 | 51 | hepsi |
 | Kalıtım | `kalitim` | 27 | 51 | hepsi |
-| Mutasyon, modifikasyon, adaptasyon | `mutasyon` | 27 | 27 | yok |
+| Mutasyon, modifikasyon, adaptasyon | `mutasyon` | 27 | 51 | hepsi |
 | Basınç | `basinc` | 27 | 51 | hepsi |
 | Periyodik sistem | `periyodik` | 27 | 51 | hepsi |
-| Değişimler ve kimyasal tepkimeler | `tepkime` | 27 | 27 | yok |
-| Asitler ve bazlar | `asit` | 27 | 27 | yok |
+| Değişimler ve kimyasal tepkimeler | `tepkime` | 27 | 51 | hepsi |
+| Asitler ve bazlar | `asit` | 27 | 51 | hepsi |
 | Maddenin ısı ile etkileşimi | `isi` | 27 | 51 | hepsi |
 | Basit makineler | `makine` | 27 | 51 | hepsi |
 | Besin zinciri ve enerji dönüşümleri | `besin` | 27 | 27 | yok |
@@ -65,11 +65,11 @@
 ### İnkılap
 | Konu | Dosya | 2.3'te | Şimdi | Adım adım anlatım |
 |---|---|---|---|---|
-| Bir Kahraman Doğuyor | `kahraman` | 27 | 27 | yok |
+| Bir Kahraman Doğuyor | `kahraman` | 27 | 51 | hepsi |
 | Millî Uyanış | `uyanis` | 27 | 51 | hepsi |
 | Millî Bir Destan: Ya İstiklal Ya Ölüm | `destan` | 27 | 51 | hepsi |
-| Atatürkçülük ve Çağdaşlaşan Türkiye | `inkilaplar` | 27 | 27 | yok |
-| Demokratikleşme Çabaları | `demokrasi` | 27 | 27 | yok |
+| Atatürkçülük ve Çağdaşlaşan Türkiye | `inkilaplar` | 27 | 51 | hepsi |
+| Demokratikleşme Çabaları | `demokrasi` | 27 | 51 | hepsi |
 | Atatürk Dönemi Dış Politika | `dispolitika` | 27 | 27 | yok |
 | Atatürk’ün Ölümü ve Sonrası | `sonrasi` | 27 | 27 | yok |
 
@@ -89,9 +89,9 @@
 | Teen Life (Gençlik) | `teenlife` | 27 | 51 | hepsi |
 | In the Kitchen (Mutfakta) | `kitchen` | 27 | 51 | hepsi |
 | On the Phone (Telefonda) | `phone` | 27 | 51 | hepsi |
-| The Internet (İnternet) | `internet` | 27 | 27 | yok |
-| Adventures (Macera) | `adventures` | 27 | 27 | yok |
+| The Internet (İnternet) | `internet` | 27 | 51 | hepsi |
+| Adventures (Macera) | `adventures` | 27 | 51 | hepsi |
 | Tourism (Turizm) | `tourism` | 27 | 51 | hepsi |
-| Chores (Ev işleri) | `chores` | 27 | 27 | yok |
+| Chores (Ev işleri) | `chores` | 27 | 51 | hepsi |
 | Science (Bilim) | `science` | 27 | 27 | yok |
 | Natural Forces (Doğa olayları) | `naturalforces` | 27 | 27 | yok |

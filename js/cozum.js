@@ -10,7 +10,7 @@ export function adimlar(q,a){const l=[];
   if(q.sik&&q.tuzak)l.push({tur:'ele'});
   if(a?.ornek)l.push({tur:'ornek',...a.ornek});return l}
 // i. adımda ekranda hangi şekil, kaç parçası açık? Şekli bir adım getirir (can), sonrakiler k ile sürdürür.
-export function sahne(l,i,q){let b=-1;for(let j=i;j>=0;j--)if(l[j].can){b=j;break}if(b<0)return null;const {html,n}=canli(l[b].can,q),surer=l.slice(b+1).findIndex(x=>x.can),son=l.slice(b+1,surer<0?undefined:b+1+surer);let k=l[b].k||(son.some(x=>x.k)?1:n);for(let j=b+1;j<=i;j++)if(l[j].k)k=l[j].k;return {bas:b,html,n,k:Math.min(k,n)}}
+export function sahne(l,i,q){let b=-1;for(let j=i;j>=0;j--)if(l[j].can){b=j;break}if(b<0)return null;const {html,n}=canli(l[b].can,q),surer=l.slice(b+1).findIndex(x=>x.can),son=l.slice(b+1,surer<0?undefined:b+1+surer);let k=l[b].k||(son.some(x=>x.k)?1:n);for(let j=b+1;j<=i;j++)if(l[j].k)k=l[j].k;if(l[i].tur==='ele'||l[i].tur==='ornek')k=n;return {bas:b,html,n,k:Math.min(k,n)}}
 export const adimMetni=(x,q)=>x.tur==='ele'?'Öbür şıklar neden olmuyor, bakalım.':x.tur==='ornek'?'Bir örnek daha. '+x.soru:x.de||x.yaz;
 /* ---------- denetim ---------- */
 const kel=s=>duz(s||'').trim().split(/\s+/).filter(Boolean).length;
