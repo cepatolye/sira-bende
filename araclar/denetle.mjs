@@ -1,4 +1,5 @@
 // Kullanım: node araclar/denetle.mjs [konu-id ...]
+import {KONU,hamleHata} from '../js/hamle.js';
 import fs from 'node:fs'; import path from 'node:path'; import {fileURLToPath} from 'node:url';
 import {kelime,svgHata,kontrolHata} from './ortak.mjs';import {denemeDenet} from './denetle-deneme.mjs';import {cozumHata} from '../js/cozum.js';
 const kok=path.join(path.dirname(fileURLToPath(import.meta.url)),'..','icerik');
@@ -79,4 +80,6 @@ for(const id of yapi.denemeler)if(!dosya.includes(id)){hata++;console.log(`${id}
 // Çözüm anlatımları: icerik/cozum-<konu>.json ve cozum-deneme-NN.json (dosya varsa her kaydı denetlenir)
 let anlatim=0;for(const f of [...secili.map(k=>k.id),...(ist.length?[]:dosya)]){const y=path.join(kok,`cozum-${f}.json`);if(!fs.existsSync(y))continue;const j=x=>JSON.parse(fs.readFileSync(path.join(kok,x+'.json'),'utf8')),S=/^deneme-/.test(f)?Object.values(j(f).ders).flat():[...j(f).sorular,...(fs.existsSync(path.join(kok,`havuz-${f}.json`))?j('havuz-'+f).sorular:[])];
  let a;try{a=j('cozum-'+f)}catch(e){hata++;console.log(`cozum-${f}: JSON bozuk ${e.message}`);continue}if(a.konu!==f){hata++;console.log(`cozum-${f}: konu`)}for(const [id,x] of Object.entries(a.anlat)){const q=S.find(z=>z.id===id);anlatim++;if(!q){hata++;console.log(`cozum-${f}: ${id} diye soru yok`);continue}cozumHata(q,x).forEach(m=>{hata++;console.log(`${f}: ${m}`)})}}
+// "İlk hamle" antrenmanı: icerik/hamle-<konu>.json
+for(const f of KONU.filter(i=>secili.some(k=>k.id===i))){const j=x=>JSON.parse(fs.readFileSync(path.join(kok,x+'.json'),'utf8'));hamleHata(j('hamle-'+f),[...j(f).sorular,...j('havuz-'+f).sorular]).forEach(m=>{hata++;console.log('hamle '+m)})}
 console.log(`${kart} kart, ${secili.length} konu, ${soru} soru, ${anlatim} çözüm anlatımı, ${hata} hata`);process.exit(hata?1:0);

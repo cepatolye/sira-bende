@@ -1,4 +1,4 @@
-import assert from 'node:assert/strict';import * as H from '../js/hedef.js';
+import * as HM from '../js/hamle.js';import assert from 'node:assert/strict';import * as H from '../js/hedef.js';
 import * as M from '../js/motor.js';import {bicim,kokBicim,duz,cumleler} from '../js/bicim.js';
 const T=+new Date('2026-12-23T18:00');const K=[{id:'a',ders:'matematik',ad:'A',onkosul:[]},{id:'b',ders:'turkce',ad:'B',onkosul:[]},{id:'c',ders:'matematik',ad:'C',onkosul:['a']}];
 const S=(...x)=>x.map((d,i)=>({dogru:!!d,basamak:[1,1,2,3,4][i]}));let n=0;const dene=(ad,f)=>{f();n++;console.log('  geçti:',ad)};
@@ -162,6 +162,11 @@ await (async()=>{ // Çevrimdışı paket: yalnız değişen dosya iner
   const kos=async(AD,L)=>{inen.length=0;const f=new Function('caches','fetch','Request','Response','AD','L',kurucu()+';return kur()');await f({keys:async()=>[...depo.keys()],open:async k=>C(k)},async r=>{inen.push(r.u);return {ok:true,u:r.u,ad:AD}},class{constructor(u){this.u=u}},class{constructor(m){this.m=m}async json(){return JSON.parse(this.m)}},AD,L);return inen.slice().sort()};
   const bir=await kos('sira-bende-1',[['a','1'],['b','1'],['c','1']]),iki=await kos('sira-bende-2',[['a','1'],['b','2'],['d','1']]);
   dene('çevrimdışı paket: ilk kurulumda hepsi, güncellemede yalnız değişen iner',()=>{assert.deepEqual(bir,['a','b','c']);assert.deepEqual(iki,['b','d']);assert.equal(depo.get('sira-bende-2').get('a').ad,'sira-bende-1');assert.equal(depo.get('sira-bende-2').size,4)})})();
+{const v={hamle:{},soru:[{id:'a-06'},{id:'a-07'},{id:'a-08'}],neden:{'a-h01':'o.yi'}},d=M.bos();
+dene('ilk hamle: önce görülmeyen, sonra en çok kaçırılan gelir',()=>{HM.kayit(d,'a').s={'a-06':'111','a-07':'0-0'};assert.deepEqual(HM.turSec(d,'a',v,3).map(q=>q.id),['a-08','a-07','a-06']);assert.equal(HM.calisilan(d,'a',v),2)});
+dene('ilk hamle: tur özeti atlanan adımı saymaz',()=>{const o=HM.turOzet(['1-0','110','000']);assert.deepEqual(o,[{d:2,n:3},{d:1,n:2},{d:0,n:3}]);assert.equal(HM.enZayif(o),2);assert.equal(HM.enZayif(HM.turOzet(['111'])),-1)});
+dene('ilk hamle: karne yanlış şıkkın türünü ve boşu sayar',()=>{M.tuzakEkle(d,'a-h01','a',2,T);assert.deepEqual(HM.karne(d,'a',v),{n:1,l:[['y',1]]});M.tuzakEkle(d,'a-h01','a',null,T);assert.deepEqual(HM.karne(d,'a',v).l,[['x',1]])});
+dene('ilk hamle: kayıt onarılır, eski kayıt açılır',()=>{const e=M.bos();delete e.hamle;assert.deepEqual(M.onar(e).hamle,{});const f=M.bos();f.hamle={a:{s:{x:'1-1',y:'9',z:5},once:{d:3,n:8,t:1},sonra:{d:'x'}},b:7};assert.deepEqual(M.onar(f).hamle,{a:{s:{x:'1-1'},once:{d:3,n:8,t:1}}})})}
 dene('her ekranın düğme olayları uygulamaya bağlı',()=>{const js=f=>fs.readFileSync(new URL('../js/'+f,import.meta.url),'utf8'),a=js('app.js'),bagli=/Object\.assign\(olay,([^)]*)\)/.exec(a)[1].split(',');let say=0;
   for(const [,ad,dosya] of a.matchAll(/import (\w+) from '\.\/([\w-]+\.js)'/g)){if(!/olay:\{\w|olay=\{\w|\(olay,|\bolay\.\w+=/.test(js(dosya))||dosya==='app.js')continue;const d=new RegExp('(\\w+)='+ad+'\\(').exec(a)?.[1];if(d==='YE')continue;assert.ok(bagli.includes(d+'.olay'),dosya+' olayları bağlı değil');say++}assert.ok(say>=6)});
 console.log(n+' test geçti');
