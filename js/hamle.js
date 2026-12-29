@@ -26,7 +26,7 @@ export function hamleOnar(b){const nes=o=>o&&typeof o==='object'&&!Array.isArray
 // Denetim: sözler soruda aynen geçmeli, ölçü ve antrenman soruları ayrı olmalı.
 const sade=s=>bicim(s||'').replace(/<[^>]+>/g,'').replace(/[\u2060\u200b]/g,'').replace(/\s+/g,' ');
 export function hamleHata(v,sorular){const h=[],m=new Map(sorular.map(q=>[q.id,q])),gor=new Set();
-  for(const [i,x] of Object.entries(v.hamle)){if(!x.ad||!x.gor||!x.yap||!x.o?.soru||!(x.o.satir?.length>1)||!x.o.sonuc)h.push(`hamle ${i}: eksik`);else if(/[<>]\w|[—–]/.test(JSON.stringify(x)))h.push(`hamle ${i}: HTML ya da uzun çizgi`)}
+  for(const [i,x] of Object.entries(v.hamle)){if(!x.ad||!x.gor||!x.yap||[x.o,x.sn].some(o=>!o?.soru||!(o.satir?.length>1)||!o.sonuc))h.push(`hamle ${i}: eksik`);else if(/[<>]\w|[—–]/.test(JSON.stringify(x)))h.push(`hamle ${i}: HTML ya da uzun çizgi`)}
   for(const x of v.soru){const E=t=>h.push(`${x.id}: ${t}`),q=m.get(x.id);if(!q){E('soru yok');continue}const t=sade(q.metin)+' \n '+sade(q.kok);
     if(gor.has(x.id))E('iki kez');gor.add(x.id);if(x.ne?.length!==3||new Set(x.ne).size!==3)E('ne: 3 ayrı seçenek');
     for(const s of [...x.g,...x.s])if(!t.includes(sade(s)))E(`soruda yok: ${s}`);if(x.g.length?!(x.s.length&&x.gn):x.s.length)E('söz seçme eksik');
