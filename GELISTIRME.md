@@ -189,8 +189,10 @@ Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gö
 | 2.4.8 | 397 | 59 | 3081 + 180 deneme, 2964 adım adım anlatım | 95 | 16,21 MB |
 | 2.5 | 397 | 59 | 3081 + 180 deneme, 40 ilk hamle | 99, gerçek tarayıcıda iki konunun ölçüsü ve 40 sorusu, açık ve koyu | 16,24 MB |
 | 2.5.1 | 397 | 59 | 3081 + 180 deneme, 40 ilk hamle, 14 örnek | 99 | 16,25 MB |
+| 2.5.2 | 397 | 59 | 3081 + 180 deneme, 40 ilk hamle, 14 örnek | 99 | 16,25 MB |
 
 ## Sürüm notları
+**2.5.2 (29 Aralık 2026):** Üslü ifadeler hamlelerinin örneklerinde satır atlanmıyor: 9^4'ün neden 3^8 olduğu gibi ara adımlar da yazıyor. Defterin olduğu gibi durur.
 **2.5.1 (29 Aralık 2026):** İlk hamle kartlarında “Bunu görürsen” ve “Bunu yap” ayrı renkli kutularda, büyük yazıyla. Her hamleye satır satır çözülen kısa bir örnek eklendi. Defterin olduğu gibi durur.
 **2.5 (29 Aralık 2026):** “İlk hamle” geldi: uzun soruyu çözmeden önce ne istediğini, hangi sözün işe yaradığını ve nereden başlanacağını çalışırsın. Şimdilik Üslü ifadeler ve Sözel mantık konularında, 20'şer soru. Önce ve sonra kısa bir ölçü var; “Neden kaçırıyorsun?” bölümü yanlışlarının türünü gösterir. Defterin olduğu gibi durur.
 **2.4.8 (28 Aralık 2026):** Soru çöz sayfasında ders değiştirme düzeldi: Matematik, Fen, İnkılap, Din ve İngilizce düğmeleri artık çalışıyor. Defterin olduğu gibi durur.
