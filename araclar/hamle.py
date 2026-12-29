@@ -68,9 +68,25 @@ S=[
 ('mantik-h27',['Hiçbir durumda olamayacak cümle','Her durumda doğru olan cümle','Bazen doğru olabilen cümle'],['birbirinden farklıdır','ne deniz ne de gece','kesinlikle yanlıştır'],['Bir resim sergisine'],'Üç şık “olabilir” türünden. Olabilir gördüğünü işaretleme, ele.','boz','izle','kutu','Şıkkı doğru say, kalanları yerleştirmeyi dene. Yerleşiyorsa şıkkı ele. Hiç yerleşmeyen, cevaptır.')],
 once='h01 h19 h20 h22 h04 h07 h10 h24',sonra='h03 h17 h21 16 h06 h08 h29 h30',
 neden='01yo.y 02.yoo 03oyo. 04y.yy 05yy.y 06.ooo 07o.oo 08ioi. 09.oyo 10oo.o 11o.oo 12ooo. 13o.oo 14.yyy 15yyo. 16yy.y 17o.oo 18yy.o 19.yyy 20ooo. 21y.yy 22yy.y 23ooi. 24.yyy 25yy.y 26yyy. 27.yyy h01ooo. h02o.oo h03oo.o h04.yyy h05yyy. h06o.oo h07yy.y h08ooo. h09y.yy h10oo.o h11.ooo h12yoy. h13oo.o h14ooo. h15ooo. h16oy.o h17bbb. h18oyo. h19yo.o h20ooo. h21ooo. h22oy.y h23y.yy h24ooo. h25oy.y h26y.yy h27.yyy h28yy.y h29i.oo h30.yyy')
+# Her hamlenin kısa örneği: soru, satırlar, sonuç. Uygulamadaki sorulardan ayrıdır.
+ORNEK={
+'taban':('9^{4} ÷ 27^{2} kaçtır?',['9 = 3^{2},  27 = 3^{3}','9^{4} = 3^{8},  27^{2} = 3^{6}','3^{8} ÷ 3^{6} = 3^{2}'],'9'),
+'birim':('3 kilogram un, 2 × 10^{2} gramlık poşetlere konuyor. Kaç poşet dolar?',['3 kg = 3 × 10^{3} g','3000 ÷ 200 = 15'],'15 poşet'),
+'ayir':('(6 × 10^{8}) ÷ (3 × 10^{5}) kaçtır?',['Baştaki sayılar: 6 ÷ 3 = 2','Kuvvetler: 10^{8} ÷ 10^{5} = 10^{3}','Birleştir: 2 × 10^{3}'],'2000'),
+'ac':('2^{5} + 2^{3} kaçtır?',['Arada + var: 2^{8} yazma','2^{5} = 32,  2^{3} = 8','32 + 8 = 40'],'40'),
+'adim':('Bir ip ortadan kesiliyor. Her seferinde eldeki bütün parçalar yine ortadan kesiliyor. 5. kesimin sonunda kaç parça olur?',['1. kesim: 2 parça','2. kesim: 4 parça, yani 2^{2}','5. kesim: 2^{5}'],'32 parça'),
+'geri':('Bir sayı 2^{3} ile çarpılıyor, sonra 2^{2}’ye bölünüyor. Sonuç 2^{6}. Sayı kaçtır?',['Son işlem bölmeydi, çarp: 2^{6} × 2^{2} = 2^{8}','Ondan önce çarpmaydı, böl: 2^{8} ÷ 2^{3} = 2^{5}'],'32'),
+'ortak':('5 × 10^{4} mü büyük, 32 × 10^{3} mü?',['32 × 10^{3} = 3,2 × 10^{4}','Kuvvetler aynı: 5 ile 3,2’yi karşılaştır'],'5 × 10^{4} büyük'),
+'sabit':('Ali, Ece ve Can üç kişilik sırada. Can ikinci. Ece birinci değil. Birinci kim?',['Kesin olan: 2. sıra Can','Ece 1 olamaz, 3’e geçer','Boş kalan yer 1. sıra'],'Ali'),
+'kutu':('Yan yana dört sandalyeden 2 numara dolu. Ada ile Efe yan yana oturacak. Nereye?',['Kutu: Ada ile Efe','1 ile 2 olmaz, 2 ile 3 olmaz: 2 dolu','Kutu yalnız 3 ile 4’e sığar'],'3 ve 4 numara'),
+'boz':('Ali, Berk ve Can sırada. Ali en önde değil. “Berk en öndedir.” kesinlikle doğru mu?',['Bozmayı dene: Can, Ali, Berk','Bu sıra da bilgiye uyuyor'],'Kesin değil, şıkkı ele'),
+'ele':('Kural 1: B başta olmaz. Kural 2: A, C’den önce gelir. Hangisi uyar: BAC, CAB, ACB?',['1. kural: BAC gider','2. kural: CAB gider'],'ACB'),
+'varsay':('Üç kutudan birinde top var ve notlardan yalnız biri doğru. 1: “Top bende.” 2: “Top bende değil.” 3: “Top 1’de değil.” Top nerede?',['Top 1’de olsa: 1 ve 2 doğru, olmaz','Top 3’te olsa: 2 ve 3 doğru, olmaz','Top 2’de olsa: yalnız 3 doğru, olur'],'2 numaralı kutuda'),
+'ok':('“Yağmur yağarsa maç ertelenir.” Maç ertelendi. Yağmur kesin yağmış mıdır?',['Yağmur → erteleme','Erteleme → yağmur diye bir bilgi yok','Maç başka nedenle de ertelenebilir'],'Kesin değil'),
+'izle':('Sayaç 0’da. Kırmızı düğme 3 ekler, mavi düğme sayıyı iki katına çıkarır. Sırayla kırmızı, mavi, kırmızıya basılıyor. Sayaç kaç olur?',['Kırmızı: 0 → 3','Mavi: 3 → 6','Kırmızı: 6 → 9'],'9')}
 for k,v in V.items():
     tam=lambda l:[f'{k}-{x}' for x in l.split()]
-    d=dict(konu=k,hamle={i:dict(ad=a,gor=g,yap=y) for i,(a,g,y) in v['hamle'].items()},
+    d=dict(konu=k,hamle={i:dict(ad=a,gor=g,yap=y,o=dict(zip(('soru','satir','sonuc'),ORNEK[i]))) for i,(a,g,y) in v['hamle'].items()},
       soru=[dict(id=i,ne=ne,g=g,s=s,**({'gn':gn} if g else {}),h=h,o=[o1,o2],hn=hn) for i,ne,g,s,gn,h,o1,o2,hn in v['S']],
       once=tam(v['once']),sonra=tam(v['sonra']),neden={f"{k}-{x[:-4]}":x[-4:] for x in v['neden'].split()})
     json.dump(d,open(f'{K}/icerik/hamle-{k}.json','w'),ensure_ascii=False,separators=(',',':'));print(k,len(d['soru']),len(d['neden']))
