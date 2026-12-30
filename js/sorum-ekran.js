@@ -9,7 +9,7 @@ export default function sorumEkran(u){
   // Ekrandaki fotoğrafların adresleri; ekran değişince bırakılır.
   let adres=[];const birak=()=>{adres.forEach(a=>URL.revokeObjectURL(a));adres=[]};addEventListener('hashchange',birak);
   const fotoUrl=async id=>{const b=await depo.al(id).catch(()=>null);if(!b)return null;const a=URL.createObjectURL(b);adres.push(a);return a};
-  const fotoKoy=async(el,id,kucuk)=>{const a=await fotoUrl(id);if(!el?.isConnected)return;el.innerHTML=a?`<img src="${a}" alt="${kucuk?'':'Eklediğin sorunun fotoğrafı'}">`:kucuk?'':'<p class="soluk">Fotoğrafı bu telefonda yok. Fotoğrafsız yedekten dönmüş olabilir.</p>'};
+  const fotoKoy=async(el,id,kucuk)=>{const a=await fotoUrl(id);if(!el?.isConnected)return;el.innerHTML=a?`<img src="${a}" alt="${kucuk?'':'Eklediğin sorunun fotoğrafı'}">`:kucuk?'':'<p class="soluk">Fotoğrafı bu telefonda yok.</p>'};
   const konuAd=s=>kon(s.konu)?.ad||DERS[s.ders]||'Soru';
   const durum=s=>{if(s.tur==='kendi')return 'Senin yazdığın soru';if(s.bitti)return `Çözdün, ${tarih(s.bitti)}`;const g=M.gunNo(s.sonra)-M.gunNo(simdi());return g<=0?'Bugün sırada':g===1?'Yarın yeniden gelecek':`${g} gün sonra yeniden gelecek`};
   const satir=s=>`<a class="konu sorusatir" href="#/sorum/${s.id}"><span class="kapak" ${s.tur==='foto'?`data-foto="${s.id}"`:''} aria-hidden="true">${s.tur==='foto'?'':s.tur==='kendi'?'?':'Aa'}</span><span><b>${K(konuAd(s))}</b><small>${s.metin?K(s.metin.slice(0,60))+(s.metin.length>60?'…':'')+'<br>':''}${durum(s)}</small></span><span aria-hidden="true">›</span></a>`;
@@ -106,7 +106,4 @@ export default function sorumEkran(u){
     sorumSil(id){$('#sk').innerHTML=`<p>Bu soru ve fotoğrafı telefondan silinir.</p><div class="sira">${dg('Vazgeç','sorumKal:'+id)}${dg('Evet, sil','sorumSil2:'+id,'iki sil')}</div>`},sorumKal(id){$('#sk').innerHTML=dg('Bu soruyu sil','sorumSil:'+id,'sade sil')},
     async sorumSil2(id){Q.sorumSil(D(),id);yaz();await depo.sil(id).catch(()=>{});git('sorular')},
     benzer(k){u.provaBasla(kon(k).ders,k,null,5)}});
-  /* ---------- yedek için ---------- */
-  async function fotolar(){const o={};for(const s of D().sorum)if(s.tur==='foto'){const b=await depo.al(s.id).catch(()=>null);if(b)o[s.id]=await F.veriUrl(b)}return o}
-  async function fotoYukle(o){let kalan=0;for(const [id,v] of Object.entries(o))try{await depo.koy(id,F.veriBlob(v))}catch(e){kalan++;if(F.doluMu(e)){kalan=-1;break}}return kalan}
-  return {E,olay,sorumYap,depo,fotolar,fotoYukle}}
+  return {E,olay,sorumYap,depo}}

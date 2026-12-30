@@ -22,13 +22,5 @@ export function kendiEksik(x){const e=[],sik=(x.sik||[]).map(s=>kisalt(s,300));i
 // Fotoğraf ölçüsü: uzun kenar en çok `en` olur, küçük fotoğraf büyütülmez.
 export const FOTO_EN=1400;
 export function olcekle(g,y,en=FOTO_EN){const o=Math.min(1,en/Math.max(g,y));return [Math.max(1,Math.round(g*o)),Math.max(1,Math.round(y*o))]}
-/* ---------- yedek ---------- */
-const VERI=/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/;
-// fotolar: {id: dataURL}. Fotoğrafsız yedekte `foto` alanı hiç yazılmaz.
-export const yedekYap=(d,fotolar)=>JSON.stringify(fotolar&&Object.keys(fotolar).length?{...d,foto:fotolar}:d);
-// Yedek metnini kayda ve fotoğraflara ayırır. Yalnız defterdeki sorulara ait, gerçekten resim olan fotoğraflar alınır.
-export function yedekAc(metin,onar){const x=JSON.parse(metin),f=x&&typeof x.foto==='object'&&x.foto?x.foto:{};if(x)delete x.foto;const d=onar(x);if(!d)return null;
-  const fotolar={};for(const s of d.sorum)if(s.tur==='foto'&&typeof f[s.id]==='string'&&VERI.test(f[s.id]))fotolar[s.id]=f[s.id];
-  return {d,fotolar,eksik:d.sorum.filter(s=>s.tur==='foto'&&!fotolar[s.id]).map(s=>s.id)}}
 export function sorumOnar(b){const say=Number.isFinite,met=s=>typeof s==='string',gor=new Set();
   b.sorum=b.sorum.filter(s=>s&&typeof s==='object'&&say(s.id)&&say(s.t)&&TUR.includes(s.tur)&&met(s.ders)&&met(s.konu)&&!gor.has(s.id)&&gor.add(s.id)).map(s=>({id:s.id,t:s.t,tur:s.tur,...temiz(s),...Object.fromEntries(['ok','kez','sonra','sonOk','bitti'].map(a=>[a,say(s[a])?s[a]:0]))}));return b}

@@ -12,7 +12,7 @@ Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gö
 | 1 | Bu dosya, deneme planı düzeltmesi, deneme motoru, sonuç ekranı, testler | Geçici soru dosyasıyla tam deneme baştan sona oynanıyor, yayında görünmüyor | Bitti |
 | 2 | 1. deneme, sözel: 50 özgün soru | Cevap anahtarını görmeyen ikinci çözüm tutuyor, denetim temiz | Bitti |
 | 3 | 1. deneme, sayısal: 40 özgün soru ve şekiller; kitapçık yazdırma ve “optik formu doldur” | Tam deneme yayında | Bitti |
-| 4 | Soru defterim (öğrencinin kendi sorusu) ve hata bildirme düğmesinin paylaş menüsü | Fotoğraf ekleme, tekrar ve yedek gerçek akışta çalışıyor | Bitti |
+| 4 | Soru defterim (öğrencinin kendi sorusu) ve hata bildirme düğmesinin paylaş menüsü | Fotoğraf ekleme ve tekrar gerçek akışta çalışıyor | Bitti |
 | 5 | Ders oynatıcısı ve ilk 6 ders (Matematik 3, Türkçe 3) | Sesli, sessiz ve hareketsiz üç hâli de çalışıyor | Bitti |
 | 6 | Arayüz, odak sayacı, iki tur taktiği, haftalık özet görseli, öğrenci raporu | Ekran görüntüleri kontrol edildi | Bitti |
 | 7 | Kalan 12 oynatılan ders, 3 kısa videoluk pilot | Boyut sınırları tutuyor (video en çok 4 MB, çevrimdışı pakete girmez) | Bitti |
@@ -24,7 +24,7 @@ Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gö
 - **`js/deneme.js`**: motor. Süre, oturum, mola, seçim, harf dağılımı, sonuç, konu haritası, kazanç, süre özeti, kayıt onarımı ve 1.3 kaydının geçişi.
 - **`js/deneme-ekran.js`**: `#/denemeler` (seçim, sonuçlar, gelişim), `#/tam/<id>` (başlangıç), `#/sinav` (soru, ızgara, son kontrol, mola), `#/sonuc/<t>`. `denemeKaydet` ortak bitiş yoludur: ekranda biten de kâğıttan işlenen de buradan geçer.
 - **`js/kitapcik.js`**: `#/kitapcik/<id>` (A4 kitapçık, önizleme, yazdır) ve `#/optik/<id>` (optik formu doldur). Dizgi işlevleri (`sutunla`, `soruKagit`, `kapakKagit`) ekrandan bağımsız, testleri var.
-- **`js/sorum.js`**: soru defterimin kuralları (ekleme, 1-3-7 gün tekrar, kendi sorusunun eksikleri, yedek, onarım). **`js/foto.js`**: fotoğraf deposu (IndexedDB `sira-bende-foto`, anahtar = sorunun kimliği), kırpma, JPEG. **`js/sorum-ekran.js`**: `#/sorular`, `#/soruekle`, `#/sorum/<id>`, `#/soruyaz`, tekrar ekranı. **`js/kart.js`**: paylaşılan görseli tuvale çizer.
+- **`js/sorum.js`**: soru defterimin kuralları (ekleme, 1-3-7 gün tekrar, kendi sorusunun eksikleri, onarım). **`js/foto.js`**: fotoğraf deposu (IndexedDB `sira-bende-foto`, anahtar = sorunun kimliği), kırpma, JPEG. **`js/sorum-ekran.js`**: `#/sorular`, `#/soruekle`, `#/sorum/<id>`, `#/soruyaz`, tekrar ekranı. **`js/kart.js`**: paylaşılan görseli tuvale çizer.
 - **`js/bugun-ekran.js`**: Bugün sayfası. Günün ilk işi üstteki renkli alandadır (`.sahne`, rengi `data-dz` ile dersten gelir), kalanı “Sonra” listesinde; satıra dokunan o işe başlar (`isBasla`). Planı `motor.js` çıkarır, burada yalnız çizim vardır.
 - **`js/cozum-ekran.js`** (`js/cozum.js` kurallar): “Adım adım çözelim” kâğıdı. Soruyu anla, satır satır çöz, öbür şıklar neden olmuyor, bir örnek daha, aklında kalsın. Verisi `icerik/cozum-<konu>.json` ve `cozum-deneme-NN.json`; kaydı olmayan soru `cozum` satırlarından kurulur.
 - **`js/canli.js`**: 30 tür canlı şekil (denklem terazisi, sayı doğrusu, tablo, zaman çizgisi, cümle çözümleme, bölme algoritması, kaldıraç, DNA…). Veri yazılır, çizim ve canlanma koddan gelir; “hareketi azalt” açıksa durağan gelir. Örnekleri `araclar/canli-ornek.mjs`, ekranda bakmak için `araclar/cozum-bak.html`.
@@ -52,7 +52,7 @@ Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gö
 - `npm run oyna`: denemeyi gerçek uygulama koduyla baştan sona oynatır, saati ileri alır (jsdom gerekir, tarayıcı gerekmez).
 - `araclar/oynat.html?d=deneme-01`: bir denemeyi gerçek tarayıcıda, gerçek düğmelerle baştan sona çözer; aynı cevapları optik formdan işler, iki sonucu ve eski bir öğrenci kaydını karşılaştırır, kitapçıkta taşan sayfa arar. Canlı adresten açılır, yalnız önizleme kaydını kullanır.
 - `araclar/sekil-bak.html?d=deneme-02`: bir denemenin bütün şekillerini yan yana açar, üst üste binen yazıları arar (`&ders=matematik`, siyah beyaz baskı için `&gri=1`).
-- `araclar/oynat-defter.html`: soru defterimi gerçek düğmelerle dener (fotoğraf, kırpma, konum bilgisinin silinmesi, tekrar, iki yedek, geri yükleme, yer dolması, hata bildirimi).
+- `araclar/oynat-defter.html`: soru defterimi gerçek düğmelerle dener (fotoğraf, kırpma, konum bilgisinin silinmesi, tekrar, silme, yer dolması, hata bildirimi).
 - `araclar/oynat-arayuz.html`: 35 ekranı iki telefon genişliğinde açar (yana taşma, 44 piksel, adsız öge, geri yolu), odak sayacını, iki turu, haftalık görseli ve raporu dener.
 - `araclar/oynat-yonetici.html`: isimle girer, bütün ekranları, konuları, adımları ve denemeleri kilitsiz açar, çıkınca öğrenci kaydının harfi harfine aynı kaldığına bakar. Sınama kelimesi `yonetici.js` içindedir ve yalnız `?onizleme`'de geçer.
 - `?onizleme=ad`: önizleme kaydı kendi adıyla durur; aynı anda süren denemeler birbirinin kaydını bozmaz (araçlarda `&ek=ad`).
@@ -100,7 +100,7 @@ Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gö
 - Fotoğraf her zaman yeniden çizilip JPEG yapılır; konum ve telefon bilgisi böyle silinir (gerçek tarayıcıda, içine sahte konum konmuş bir dosyayla denendi).
 - Notu ve doğru şıkkı çözmeden önce göstermeyiz. Doğru şık yazılmamışsa “Çözebildin mi?” diye sorarız.
 - Kendi sorusunu yalnız bitirdiği konudan yazar; her yanlış şıkkın tuzağı zorunludur. Kart varsayılan olarak cevapsız gider.
-- Yedek yüklenince bu telefondaki öbür fotoğraflar silinmez; yalnız “Defterimi sil” depoyu boşaltır.
+- Yedek alma ve geri yükleme yok (proje sahibinin kararı, 30 Aralık 2026): dışarıdan dosyayla kayıt değiştirilemesin. Yeniden eklenmez. Fotoğraf deposunu yalnız “Defterimi sil” boşaltır.
 - Hata bildirimi beş hazır seçenek ve isteğe bağlı bir cümledir; soru kimliği ve sürümle paylaş menüsüne gider. Deneme sonucundaki her sorunun altında da vardır.
 
 **5. aşama**
@@ -191,8 +191,11 @@ Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gö
 | 2.5.1 | 397 | 59 | 3081 + 180 deneme, 40 ilk hamle, 14 örnek | 99 | 16,25 MB |
 | 2.5.2 | 397 | 59 | 3081 + 180 deneme, 40 ilk hamle, 14 örnek | 99 | 16,25 MB |
 | 2.5.3 | 397 | 59 | 3081 + 180 deneme, 40 ilk hamle, 28 örnek | 99 | 16,25 MB |
+| 2.5.4 | 397 | 59 | 3081 + 180 deneme, 40 ilk hamle, 28 örnek | 98 | 16,25 MB |
 
 ## Sürüm notları
+**2.5.4 (30 Aralık 2026):** Ayarlardan yedek alma ve yedek yükleme kaldırıldı. Fotoğraf kırparken ekran artık yana kaymaz. Defterin olduğu gibi durur.
+
 **2.5.3 (29 Aralık 2026):** Her hamleye “Sınavda böyle gelir” örneği geldi: aynı hamle, hikâyenin içine saklanmış hâliyle. Önce kendin denersin, dokununca satır satır çözümü açılır. Defterin olduğu gibi durur.
 **2.5.2 (29 Aralık 2026):** Üslü ifadeler hamlelerinin örneklerinde satır atlanmıyor: 9^4'ün neden 3^8 olduğu gibi ara adımlar da yazıyor. Defterin olduğu gibi durur.
 **2.5.1 (29 Aralık 2026):** İlk hamle kartlarında “Bunu görürsen” ve “Bunu yap” ayrı renkli kutularda, büyük yazıyla. Her hamleye satır satır çözülen kısa bir örnek eklendi. Defterin olduğu gibi durur.

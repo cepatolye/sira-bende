@@ -23,16 +23,13 @@ oynat(async()=>{
   await ac('soruekle');await bas('#fy');await bekle(()=>$('#em'),'yazarak');$('#em').value='Aşağıdakilerden hangisi fiilimsidir?';doldur('#ek','uslu');await bas('#ak');await bekle(()=>kayit().sorum.length===2,'yazılı soru');ileri();
   await ac('sorular');await bas('[data-e=sorumBasla]');await bekle(()=>$('#ver'),'2. tekrar');for(let i=0;i<2;i++){await bas(()=>$('#bilme'));await bekle(()=>$('#dev'),'devam');if(!i){await bas('#dev');await bekle(()=>$('#ver'),'sıradaki')}}tamam('takılınan soru yarına dönüyor',kayit().sorum.every(x=>x.ok===0&&x.kez>0));
 
-  // yedek: indirilen dosya yakalanır
-  let dosya=null;const yakala=()=>{const u=W().URL,o=u.createObjectURL.bind(u);u.createObjectURL=z=>{dosya=z;return o(z)};W().HTMLAnchorElement.prototype.click=()=>{}};
-  await ac('ayar',yakala);await bas('[data-e="yedek"]');await bekle(()=>dosya,'yedek');const y1=JSON.parse(await dosya.text());dosya=null;await bas('[data-e="yedek:foto"]');await bekle(()=>dosya,'fotoğraflı yedek');const y2=dosya,o2=JSON.parse(await y2.text());
-  tamam(`iki yedek: fotoğrafsız ${Math.round(JSON.stringify(y1).length/1024)} KB, fotoğraflı ${Math.round(y2.size/1024)} KB`,!y1.foto&&Object.keys(o2.foto).length===1);
-  const once=kayit().sorum;await bas('[data-e=sil1]');await bas('[data-e=sil2]');await bekle(()=>!localStorage.getItem('sira-bende-onizleme'),'silme');await bekle(async()=>!(await depo.anahtarlar()).length,'fotoğraf silme');tamam('her şeyi sil fotoğrafları da siliyor');
-  kur(eskiKayit(['sorum']));await ac('ayar');dosyaVer('#yuk',new File([y2],'y.json',{type:'application/json'}));await bekle(()=>/Yedek yüklendi, 1 fotoğrafla/.test($('#yd').textContent),'geri yükleme');
-  await ac('sorum/'+once[0].id);await bekle(()=>$('#fk img'),'geri gelen fotoğraf');tamam('yedekten soru, not ve fotoğraf geri geldi',JSON.stringify(kayit().sorum)===JSON.stringify(once));tamam('eski öğrenci kaydı yerinde',eskiAyni(kayit(),eski));
+  // yedek alma ve geri yükleme 2.5.4'te kaldırıldı
+  await ac('ayar');tamam('ayarlarda yedek ve dosya yükleme yok',!$('#yuk')&&!$('[data-e^="yedek"]'));
+  await bas('[data-e=sil1]');await bas('[data-e=sil2]');await bekle(()=>!localStorage.getItem('sira-bende-onizleme'),'silme');await bekle(async()=>!(await depo.anahtarlar()).length,'fotoğraf silme');tamam('her şeyi sil fotoğrafları da siliyor');
+  kur(eskiKayit(['sorum']));
 
   // telefonda yer yok
-  await ac('soruekle',()=>{W().IDBObjectStore.prototype.put=()=>{throw new (W().DOMException)('dolu','QuotaExceededError')}});dosyaVer('#f1',await sahteFoto());await bekle(()=>$('.kirpcerceve'),'kırpma');await bas('#kt');await bekle(()=>$('#ek'),'ayrıntı');doldur('#ek','uslu');await bas('#ak');await bekle(()=>/yer kalmadı/.test($('#uyari').textContent),'yer uyarısı');tamam('yer dolunca açık uyarı çıkıyor, yarım soru kalmıyor',kayit().sorum.length===2);
+  await ac('soruekle',()=>{W().IDBObjectStore.prototype.put=()=>{throw new (W().DOMException)('dolu','QuotaExceededError')}});dosyaVer('#f1',await sahteFoto());await bekle(()=>$('.kirpcerceve'),'kırpma');await bas('#kt');await bekle(()=>$('#ek'),'ayrıntı');doldur('#ek','uslu');await bas('#ak');await bekle(()=>/yer kalmadı/.test($('#uyari').textContent),'yer uyarısı');tamam('yer dolunca açık uyarı çıkıyor, yarım soru kalmıyor',!(kayit().sorum||[]).length);
 
   await ac('soruyaz');const son=$$('#ek option').at(-1).value;doldur('#ek',son);doldur('#em','2 üzeri 5 kaça eşittir?');$$('[data-s]').forEach((e,i)=>e.value=['10','32','25','64'][i]);await bas(()=>$$('.harfdug')[1]);await bas('#ak');tamam('tuzağı yazılmayan kart kabul edilmiyor',/tuzağını/.test($('#uyari').textContent));$$('[data-t]').forEach((e,i)=>e.value='hata '+i);$('#em').dispatchEvent(new (W().Event)('input',{bubbles:true}));tasma('soru yaz');await bas('#ak');await bekle(()=>/^#\/sorum\//.test(W().location.hash)&&$('#gh'),'kart');await bas('#gh');await bekle(()=>$('canvas.onizle'),'kart görseli');tamam('kendi yazdığı soru kart oldu');
 

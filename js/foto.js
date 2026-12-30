@@ -16,8 +16,6 @@ export function dondur(c){const n=tuval(c.height,c.width),x=n.getContext('2d');x
 // kare: [sol, üst, sağ, alt], 0-1 arası
 export function kirp(c,[a,b,s,t]){const g=Math.max(1,Math.round((s-a)*c.width)),y=Math.max(1,Math.round((t-b)*c.height)),[G,Y]=olcekle(g,y),n=tuval(G,Y);n.getContext('2d').drawImage(c,a*c.width,b*c.height,g,y,0,0,G,Y);return n}
 export const jpeg=(c,k=.82)=>new Promise((r,h)=>c.toBlob(b=>b?r(b):h(new Error('JPEG olmadı')),'image/jpeg',k));
-export const veriUrl=b=>new Promise((r,k)=>{const f=new FileReader();f.onload=()=>r(f.result);f.onerror=()=>k(f.error);f.readAsDataURL(b)});
-export function veriBlob(u){const [bas,ic]=u.split(','),s=atob(ic),a=new Uint8Array(s.length);for(let i=0;i<s.length;i++)a[i]=s.charCodeAt(i);return new Blob([a],{type:bas.slice(5).split(';')[0]})}
 // Kırpma çerçevesi: köşelerden çekilir, içinden taşınır; klavyeyle ok tuşları da çalışır.
 export function kirpici(el,c){const k=[0,0,1,1],EN=.08;el.innerHTML='<div class="kirp"><div class="kirpcerceve"><button class="kose" data-k="0,1" aria-label="Sol üst köşe"></button><button class="kose" data-k="2,1" aria-label="Sağ üst köşe"></button><button class="kose" data-k="0,3" aria-label="Sol alt köşe"></button><button class="kose" data-k="2,3" aria-label="Sağ alt köşe"></button></div></div>';
   const kap=el.firstChild,cer=kap.firstChild;c.className='kirptuval';kap.prepend(c);const ciz=()=>{cer.style.left=k[0]*100+'%';cer.style.top=k[1]*100+'%';cer.style.right=(1-k[2])*100+'%';cer.style.bottom=(1-k[3])*100+'%'};

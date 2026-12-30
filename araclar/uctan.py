@@ -109,8 +109,6 @@ with sync_playwright() as pw:
         p.click('#kon');cek(p,'30-optik-'+d,True);p.click('#bit');p.click('#evet');p.wait_for_selector('.sonuctablo');cek(p,'30-sonuc-'+d,True)
     for r in('bugun','konular','defter','hap','yol','veli','ayar','zor','dusunce'):
         p.goto(URL+'#/'+r);p.wait_for_timeout(350);cek(p,'30-'+r,True)
-    yed=p.evaluate("localStorage.getItem('sira-bende-1')");open('/tmp/yedek.json','w').write(yed)
-    p.goto(URL+'#/ayar');p.set_input_files('#yuk','/tmp/yedek.json');expect(p.locator('#yd')).to_contain_text('yüklendi');open('/tmp/kotu.json','w').write('{"v":1,"ad":"<img src=x onerror=alert(1)>"}');p.set_input_files('#yuk','/tmp/kotu.json');expect(p.locator('#yd')).to_contain_text('değişmedi')
     # koyu + küçük ekran + büyük yazı
     p.evaluate("()=>{const a='sira-bende-1',d=JSON.parse(localStorage.getItem(a));d.ayar.tema='koyu';d.ayar.yazi=1.25;localStorage.setItem(a,JSON.stringify(d))}");p.set_viewport_size({'width':320,'height':640});p.reload()
     for r in('bugun','konu/'+bas,'defter','yol','ayar','deneme'):p.goto(URL+'#/'+r);p.wait_for_timeout(350);cek(p,'40-koyu-'+r.replace('/','-'),True)
