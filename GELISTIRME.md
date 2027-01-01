@@ -192,8 +192,11 @@ Yeni oturum buradan devam eder. Aşamalar sırayla, birer birer bitirilir ve gö
 | 2.5.2 | 397 | 59 | 3081 + 180 deneme, 40 ilk hamle, 14 örnek | 99 | 16,25 MB |
 | 2.5.3 | 397 | 59 | 3081 + 180 deneme, 40 ilk hamle, 28 örnek | 99 | 16,25 MB |
 | 2.5.4 | 397 | 59 | 3081 + 180 deneme, 40 ilk hamle, 28 örnek | 98 | 16,25 MB |
+| 2.5.5 | 397 | 59 | 3081 + 180 deneme, 40 ilk hamle, 28 örnek | 98 | 16,25 MB |
 
 ## Sürüm notları
+**2.5.5 (1 Ocak 2027):** Adsız kullanım sayısı eklendi (`js/sayac.js`, GoatCounter): hangi konu ve adım açıldı, bitti, hangi soru yanlış yapıldı. Ad, cevap, net, not, fotoğraf gitmez; “Zorlanıyorum”, not ve aile ekranları sayılmaz. Ayarlar’dan kapatılır. Yönetici ve önizleme görünümü sayılmaz. Defterin olduğu gibi durur.
+
 **2.5.4 (30 Aralık 2026):** Ayarlardan yedek alma ve yedek yükleme kaldırıldı. Fotoğraf kırparken ekran artık yana kaymaz. Defterin olduğu gibi durur.
 
 **2.5.3 (29 Aralık 2026):** Her hamleye “Sınavda böyle gelir” örneği geldi: aynı hamle, hikâyenin içine saklanmış hâliyle. Önce kendin denersin, dokununca satır satır çözümü açılır. Defterin olduğu gibi durur.

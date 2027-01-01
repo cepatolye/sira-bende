@@ -13,7 +13,7 @@ Uygulama: https://cepatolye.github.io/sira-bende/
 - Soru defterim: takıldığın soruyu fotoğrafla ya da yaz; 1, 3 ve 7 gün sonra geri gelir, birine tek görselle sorulur. Bitirdiğin konudan kendi sorunu yaz
 - Deneme netlerinden son beş yılın (2022-2026) katsayılarıyla yaklaşık puan; denemeden denemeye net çizgisi
 - Hedef puan: kalan güne göre günlük süre ve konu sırası; geçilemeyen sınavda takılınan konu ve sorular geri gelir, tekrar sınavı geçilmeden yeni konu açılmaz
-- Kayıt yalnız telefonda; hesap, reklam, sunucu, dış istek yok; bir kez açılınca internetsiz çalışır
+- Kayıt yalnız telefonda; hesap, reklam, sunucu yok; adsız kullanım sayısı GoatCounter'a gider (kapatılabilir); bir kez açılınca internetsiz çalışır
 
 ## Dosyalar
 `js/motor.js` öğrenme kuralları · `js/hedef.js` hedef puan ve sınav kapısı · `js/deneme.js` deneme motoru · `js/deneme-ekran.js` deneme ekranları · `js/kitapcik.js` kitapçık ve optik form · `js/sorum.js`, `js/sorum-ekran.js` soru defterim · `js/foto.js` fotoğraf deposu ve kırpma · `js/kart.js` paylaşılan görsel · `js/bugun-ekran.js` Bugün sayfası · `js/cozum.js`, `js/cozum-ekran.js` adım adım çözüm · `js/canli.js` canlı şekiller · `js/havuz.js`, `js/havuz-ekran.js` soru çöz · `js/yonetici.js`, `js/yonetici-ekran.js` yönetici görünümü · `js/app.js` öbür ekranlar · `js/bicim.js` metin dili · `icerik/` konular · `belgeler/` anayasa ve içerik kuralları · `GELISTIRME.md` yol haritası
